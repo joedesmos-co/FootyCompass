@@ -170,11 +170,16 @@ a:hover { text-decoration-color: var(--color-accent); }
 .app__footer__feedback, .app__footer__privacy { margin: 0.5rem 0 0; }
 
 /* Typography helpers */
-.eyebrow, .hero__eyebrow, .home-section__eyebrow {
+.eyebrow, .hero__eyebrow, .home-section__eyebrow, .page-header__eyebrow {
   margin: 0 0 var(--space-sm);
   font-size: var(--type-eyebrow); font-weight: 700; letter-spacing: var(--tracking-label);
   text-transform: uppercase; color: var(--color-accent);
 }
+.page-header__meta { color: var(--color-muted); font-size: var(--type-meta); margin: var(--space-sm) 0 0; }
+.privacy-page__section, .about-page__section { padding: var(--space-lg) 0; border-top: 1px solid var(--color-border); }
+.privacy-page__section h2, .about-page__section h2 { margin-top: 0; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin: 0 0 var(--space-md); }
+.tag-list li { padding: 0.25rem 0.6rem; background: var(--color-surface-2); border: 1px solid var(--color-border); border-radius: var(--radius-pill); font-size: var(--type-meta); color: var(--color-soft); }
 h1, .hero__title { margin: 0 0 var(--space-md); font-size: var(--type-h1); line-height: var(--line-tight); letter-spacing: var(--tracking-tight); }
 h2 { margin: 0 0 var(--space-sm); font-size: var(--type-h2); line-height: 1.2; letter-spacing: var(--tracking-tight); }
 h3 { margin: 0 0 var(--space-xs); font-size: var(--type-h3); line-height: 1.3; }

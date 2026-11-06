@@ -64,21 +64,21 @@ export default function AboutPage() {
       <section className="privacy-page__section" aria-labelledby="about-what-title">
         <h2 id="about-what-title">What you can do here</h2>
         <ul className="tag-list" aria-label="Key features">
-          <li>Browse and search thousands of player profiles</li>
-          <li>Explore club, league, and national team pages</li>
-          <li>Follow curated collections and learning paths</li>
-          <li>Play player and club quizzes (free, no account)</li>
-          <li>Take the daily five-question challenge</li>
+          <li>Search players, clubs, and leagues</li>
+          <li>Explore verified profiles with relationships and context</li>
+          <li>Play player and club quizzes built from structured data</li>
+          <li>Try the daily challenge and random discovery</li>
+          <li>Browse without an account — no sign-in required</li>
         </ul>
         <div className="empty-state__actions">
           <Link to="/browse" className="btn btn--primary">
-            Browse players
+            Explore players
+          </Link>
+          <Link to="/teams" className="btn btn--secondary">
+            Explore clubs
           </Link>
           <Link to="/quiz" className="btn btn--secondary">
             Play quizzes
-          </Link>
-          <Link to="/hubs" className="btn btn--secondary">
-            Explore football
           </Link>
         </div>
       </section>
@@ -119,8 +119,9 @@ export default function AboutPage() {
         <h2 id="about-contact-title">Contact</h2>
         <p>
           Feedback, corrections, or partnership inquiries:{' '}
-          <a href={mailtoContact()}>{SITE_CONTACT_EMAIL}</a>. We read messages when
-          capacity allows and prioritize factual errors on public profile pages.
+          <a href={mailtoContact()}>{SITE_CONTACT_EMAIL}</a>. You can also use the{' '}
+          <Link to="/contact">Contact page</Link>. We prioritize factual errors on public profile
+          pages.
         </p>
       </section>
     </div>
