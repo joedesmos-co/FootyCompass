@@ -72,6 +72,7 @@ const SeoClubQuizCategoryHub = lazy(() =>
 );
 const ContactPage = lazy(() => import('./components/ContactPage'));
 const TermsPage = lazy(() => import('./components/TermsPage'));
+const LeaguesPage = lazy(() => import('./components/LeaguesPage'));
 
 function ScrollToTop() {
   const { pathname, search } = useLocation();
@@ -200,6 +201,10 @@ export default function App() {
               element={<Navigate to="/league/external" replace />}
             />
             <Route
+              path="/leagues"
+              element={withPageSuspense(LeaguesPage, 'Loading leagues…')}
+            />
+            <Route
               path="/league/:leagueId"
               element={withPageSuspense(LeagueProfile, 'Loading league…')}
             />
@@ -311,7 +316,7 @@ export default function App() {
             <nav className="app__footer__links" aria-label="Explore and play">
               <Link to="/browse">Explore players</Link>
               <Link to="/teams">Explore clubs</Link>
-              <Link to="/browse?tab=leagues">Leagues</Link>
+              <Link to="/leagues">Leagues</Link>
               <Link to="/quiz">Player quiz</Link>
               <Link to="/club-quiz">Club quiz</Link>
               <Link to="/daily">Daily challenge</Link>

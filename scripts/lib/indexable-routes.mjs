@@ -75,6 +75,7 @@ export function buildIndexableRoutes(data, { dataAsOf = readDataAsOf() } = {}) {
     '/',
     '/browse',
     '/teams',
+    '/leagues',
     '/collections',
     '/learning-paths',
     '/national-teams',

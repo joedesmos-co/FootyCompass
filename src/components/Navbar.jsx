@@ -15,6 +15,7 @@ function isExploreSectionActive(pathname) {
   return (
     pathname === '/browse' ||
     pathname === '/teams' ||
+    pathname === '/leagues' ||
     pathname.startsWith('/player/') ||
     pathname.startsWith('/team/') ||
     pathname.startsWith('/league/') ||
