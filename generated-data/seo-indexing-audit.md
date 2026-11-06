@@ -1,6 +1,6 @@
 # SEO indexing audit
 
-Generated: 2026-11-06T15:29:05.343Z
+Generated: 2026-11-06T15:49:47.680Z
 
 **Status: pass**
 

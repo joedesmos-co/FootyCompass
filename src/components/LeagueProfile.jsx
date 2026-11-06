@@ -136,6 +136,7 @@ function LeagueProfileContent({ league, leagueTeams, leaguePlayers }) {
   const leagueDescription = truncateLeagueText(league.description, 280);
   const playstyleLine = truncateLeagueText(league.styleOfPlay, 200);
   const leagueIdentityBlurb = buildLeagueIdentitySection(league);
+  const topTier = isTopTierLeague(league);
   const showLeagueIdentity =
     !topTier && (isThinLeague(league, 4) || !leagueDescription);
   const rivalryLinks = resolveLeagueRivalryLinks(league.rivalries, leagueTeams, 6);
@@ -143,7 +144,6 @@ function LeagueProfileContent({ league, leagueTeams, leaguePlayers }) {
   const leagueNationalTeamId = league.country
     ? findNationalTeamIdForCountry(league.country)
     : null;
-  const topTier = isTopTierLeague(league);
   const leagueHeroLede = buildLeagueHeroLede(league);
   const leagueStats = {
     clubs: leagueTeams.length,

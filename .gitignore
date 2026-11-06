@@ -30,3 +30,9 @@ generated-data/*-audit-report.json
 generated-data/*-inspection-summary.json
 generated-data/editorial-backlog-report.json
 generated-data/phase4-raw-probe-report.json
+
+# Playwright QA artifacts
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
