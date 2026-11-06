@@ -7,8 +7,18 @@ function isQuizSectionActive(pathname) {
   return (
     pathname === '/quiz' ||
     pathname.startsWith('/club-quiz') ||
-    pathname === '/daily' ||
-    pathname.startsWith('/hubs/quizzes')
+    pathname === '/daily'
+  );
+}
+
+function isExploreSectionActive(pathname) {
+  return (
+    pathname === '/browse' ||
+    pathname === '/teams' ||
+    pathname.startsWith('/player/') ||
+    pathname.startsWith('/team/') ||
+    pathname.startsWith('/league/') ||
+    pathname.startsWith('/national-team')
   );
 }
 
@@ -17,6 +27,7 @@ export default function Navbar() {
   const searchButtonRef = useRef(null);
   const { pathname } = useLocation();
   const quizNavActive = isQuizSectionActive(pathname);
+  const exploreNavActive = isExploreSectionActive(pathname);
 
   const handleSearchClose = useCallback(() => {
     setSearchOpen(false);
@@ -47,7 +58,7 @@ export default function Navbar() {
           ref={searchButtonRef}
           type="button"
           className="navbar__search-btn"
-          aria-label="Search players, clubs, leagues, and national teams"
+          aria-label="Search players, clubs, and leagues"
           aria-expanded={searchOpen}
           aria-haspopup="dialog"
           onClick={() => setSearchOpen(true)}
@@ -62,27 +73,17 @@ export default function Navbar() {
         <NavLink to="/" end className={({ isActive }) => (isActive ? 'active' : '')}>
           Home
         </NavLink>
-        <NavLink to="/browse" className={({ isActive }) => (isActive ? 'active' : '')}>
-          Browse
-        </NavLink>
-        <NavLink
-          to="/quiz"
-          className={() => (quizNavActive ? 'active' : '')}
-        >
-          Quiz
-        </NavLink>
-        <NavLink
-          to="/collections"
-          className={({ isActive }) => (isActive ? 'active' : '')}
-          end
-        >
-          Collections
-        </NavLink>
-        <NavLink to="/hubs" className={({ isActive }) => (isActive ? 'active' : '')}>
+        <NavLink to="/browse" className={() => (exploreNavActive ? 'active' : '')}>
           Explore
         </NavLink>
-        <NavLink to="/profile" className={({ isActive }) => (isActive ? 'active' : '')}>
-          Profile
+        <NavLink to="/quiz" className={() => (quizNavActive ? 'active' : '')}>
+          Quizzes
+        </NavLink>
+        <NavLink to="/daily" className={({ isActive }) => (isActive ? 'active' : '')}>
+          Daily
+        </NavLink>
+        <NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')}>
+          About
         </NavLink>
       </nav>
       {searchOpen && (

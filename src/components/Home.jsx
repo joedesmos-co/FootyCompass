@@ -10,33 +10,54 @@ import RandomFootballJourney from './RandomFootballJourney';
 const HomePopularNow = lazy(() => import('./HomePopularNow'));
 const HomeSpotlight = lazy(() => import('./HomeSpotlight'));
 
+function openGlobalSearch() {
+  if (typeof document === 'undefined') return;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  const btn = document.querySelector('.navbar__search-btn');
+  if (btn instanceof HTMLElement) btn.click();
+}
+
 export default function Home() {
   const playerCount = DATASET_META.playerCount.toLocaleString();
 
   return (
-    <div className="home home--premium home--sports">
+    <div className="home home--premium home--sports home--v2">
       <section className="hero hero--home hero--redesign hero--polished hero--sports">
         <div className="hero__content">
-          <p className="hero__eyebrow">{SITE_NAME} · football learning</p>
+          <p className="hero__eyebrow">{SITE_NAME}</p>
           <h1 className="hero__title hero__title--seo">
-            Know the game. Quiz yourself.
+            Explore football.
+            <br />
+            Test what you know.
           </h1>
           <p className="hero__subcopy hero__subcopy--lead">
-            Study squads, test yourself on names and club knowledge, and follow the road to World Cup
-            2026 — free, no account.
+            Search verified player, club, and league profiles, discover connections across the game,
+            and play quizzes built from structured football data.
           </p>
 
+          <div className="hero__search" role="search">
+            <button type="button" className="hero__search-btn" onClick={openGlobalSearch}>
+              <span className="hero__search-icon" aria-hidden="true">
+                ⌕
+              </span>
+              <span className="hero__search-label">Search players, clubs, and leagues</span>
+            </button>
+          </div>
+
           <div className="hero__actions hero__actions--inline">
-            <Link to="/quiz" className="btn btn--primary btn--large">
-              Play player quiz
+            <Link to="/browse" className="btn btn--primary btn--large">
+              Explore players
             </Link>
-            <Link to="/browse" className="btn btn--secondary btn--large">
-              Browse players &amp; clubs
+            <Link to="/teams" className="btn btn--secondary btn--large">
+              Explore clubs
+            </Link>
+            <Link to="/quiz" className="btn btn--ghost btn--large">
+              Take a quiz
             </Link>
           </div>
           <RandomFootballJourney variant="inline" className="hero__journey-cta" />
 
-          <dl className="hero__stats hero__scoreboard" aria-label="FootyCompass at a glance">
+          <dl className="hero__stats hero__scoreboard" aria-label="Coverage at a glance">
             <div>
               <dt>{playerCount}</dt>
               <dd>Players</dd>
@@ -52,19 +73,19 @@ export default function Home() {
           </dl>
         </div>
 
-        <aside className="hero-preview" aria-label="Ways to train">
-          <p className="hero-preview__label">Ways to train</p>
+        <aside className="hero-preview" aria-label="Start here">
+          <p className="hero-preview__label">Start here</p>
           <Link to="/quiz" className="hero-preview__item">
-            <span className="hero-preview__mode">Player quiz</span>
-            <span className="hero-preview__desc">Guess players from club, nation &amp; role hints</span>
+            <span className="hero-preview__mode">Player quizzes</span>
+            <span className="hero-preview__desc">Clues, career paths, and fair answer matching</span>
           </Link>
           <Link to="/club-quiz" className="hero-preview__item">
-            <span className="hero-preview__mode">Club quiz</span>
-            <span className="hero-preview__desc">Stadiums, rivalries, history &amp; kits</span>
+            <span className="hero-preview__mode">Club quizzes</span>
+            <span className="hero-preview__desc">Stadiums, rivalries, history, and identity</span>
           </Link>
           <Link to="/daily" className="hero-preview__item">
             <span className="hero-preview__mode">Daily challenge</span>
-            <span className="hero-preview__desc">Five quick questions, build a streak</span>
+            <span className="hero-preview__desc">A deterministic set of questions each day</span>
           </Link>
         </aside>
       </section>

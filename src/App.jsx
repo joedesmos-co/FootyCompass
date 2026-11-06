@@ -70,6 +70,8 @@ const SeoClubQuizzesHub = lazy(() =>
 const SeoClubQuizCategoryHub = lazy(() =>
   import('./components/SeoClubQuizzes').then((m) => ({ default: m.SeoClubQuizCategoryHub })),
 );
+const ContactPage = lazy(() => import('./components/ContactPage'));
+const TermsPage = lazy(() => import('./components/TermsPage'));
 
 function ScrollToTop() {
   const { pathname, search } = useLocation();
@@ -208,6 +210,8 @@ export default function App() {
             <Route path="/quiz" element={<QuizRoute />} />
             <Route path="/club-quiz" element={<ClubQuizRoute />} />
             <Route path="/about" element={withPageSuspense(AboutPage, 'Loading…')} />
+            <Route path="/contact" element={withPageSuspense(ContactPage, 'Loading…')} />
+            <Route path="/terms" element={withPageSuspense(TermsPage, 'Loading…')} />
             <Route path="/editorial" element={withPageSuspense(EditorialPolicyPage, 'Loading…')} />
             <Route path="/saved" element={withPageSuspense(SavedPage, 'Loading saved…')} />
             <Route
@@ -303,30 +307,26 @@ export default function App() {
             </Routes>
           </main>
           <footer className="app__footer app__footer--polished" aria-label="Footer">
-            <p className="app__footer__brand">FootyCompass · Learn players, clubs, and leagues through quizzes.</p>
-            <nav className="app__footer__links" aria-label="Play and explore">
+            <p className="app__footer__brand">FootyCompass — explore football, test what you know.</p>
+            <nav className="app__footer__links" aria-label="Explore and play">
+              <Link to="/browse">Explore players</Link>
+              <Link to="/teams">Explore clubs</Link>
+              <Link to="/browse?tab=leagues">Leagues</Link>
               <Link to="/quiz">Player quiz</Link>
               <Link to="/club-quiz">Club quiz</Link>
               <Link to="/daily">Daily challenge</Link>
-              <Link to="/browse">Browse players</Link>
-              <Link to="/browse?tab=clubs">Clubs</Link>
-              <Link to="/world-cup">World Cup 2026</Link>
-              <Link to="/national-teams">National teams</Link>
-              <Link to="/hubs">Explore</Link>
             </nav>
-            <nav className="app__footer__links app__footer__links--meta" aria-label="Trust and policy">
+            <nav className="app__footer__links app__footer__links--meta" aria-label="Information">
               <Link to="/about">About</Link>
-              <Link to="/editorial">Editorial policy</Link>
+              <Link to="/contact">Contact</Link>
               <Link to="/privacy">Privacy</Link>
+              <Link to="/terms">Terms</Link>
+              <Link to="/editorial">Data &amp; editorial</Link>
             </nav>
-            <p className="app__footer__feedback">
-              Feedback or corrections?{' '}
-              <a href="mailto:joedesmos.co@gmail.com?subject=FootyCompass%20feedback">
-                joedesmos.co@gmail.com
-              </a>
-            </p>
             <p className="app__footer__privacy">
-              No account required — progress and favorites stay on your device.
+              Football data may be incomplete or change over time. Always verify critical facts with
+              official sources. Some imagery uses neutral placeholders when licensed assets are not
+              available.
             </p>
           </footer>
         </div>
