@@ -25,8 +25,9 @@ export default function TeamLearning() {
   return (
     <div className="page teams-page">
       <header className="page-header">
+        <p className="page-header__eyebrow">Explore</p>
         <h1>Clubs</h1>
-        <p>Squads, rivals, legends, and fan culture for every club.</p>
+        <p className="page-header__lead">Search clubs by league and open profiles for squads, identity, and context.</p>
       </header>
 
       <section className="filters" aria-label="Club filters">

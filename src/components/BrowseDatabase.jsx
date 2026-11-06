@@ -55,6 +55,7 @@ export default function BrowseDatabase() {
   const isOtherClubsLeague = isExternalLeagueId(leagueFilter);
   const usesExternalShard = Boolean(leagueFilter) && hasExternalLeagueShard(leagueFilter);
   const shardState = useLeagueShard(usesExternalShard ? leagueFilter : null);
+  // v2 browse: preserve verified data + existing filters; styling handled by design system.
   const activeScopeLabel = useMemo(() => {
     if (isOtherClubsLeague) {
       if (otherClubRegion) {
