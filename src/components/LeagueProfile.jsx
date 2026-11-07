@@ -3,14 +3,12 @@ import { Link, useParams } from 'react-router-dom';
 import { useLeagueShard } from '../hooks/useLeagueShard';
 import { getClubQuizPlayHref } from '../data/clubQuizCategories';
 import { getQuizEligiblePlayers } from '../utils/quizEligibility';
-import { formatCountryLabel, getLeagueDisplayName, isExternalLeagueId } from '../utils/footballDisplay';
+import { formatCountryLabel, getLeagueDisplayName } from '../utils/footballDisplay';
 import { formatLeagueIdentityTags, truncateLeagueText } from '../utils/leagueIdentity';
 import LeagueBadge from './LeagueBadge';
-import LeagueClubChip from './LeagueClubChip';
 import PageFallback from './PageFallback';
-import PlayerVisual from './PlayerVisual';
-import { peekTeamName } from '../data/teamStore';
 import { canonicalUrlForPath } from '../utils/brand.js';
+import { applyPageSeo } from '../utils/seoCtr.js';
 import BreadcrumbNav from './BreadcrumbNav';
 
 export default function LeagueProfile() {
@@ -44,7 +42,6 @@ export default function LeagueProfile() {
   const identityTags = formatLeagueIdentityTags(league.id);
   const leagueDescription = truncateLeagueText(league.description, 280);
   const playstyleLine = truncateLeagueText(league.styleOfPlay, 200);
-  const topTier = true; // Simplify for v2
   const hasLeagueQuiz = quizReadyPlayers.length > 0;
 
   return (

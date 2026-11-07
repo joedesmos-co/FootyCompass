@@ -1,39 +1,24 @@
-import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getManifestLeague } from '../data/contentManifest';
 import { loadPlayerById } from '../data/playerStore';
 import { peekTeamName } from '../data/teamStore';
 import { useFavorites } from '../hooks/useFavorites';
 import { useSearchIndex } from '../hooks/useSearchIndex';
-import { isBrowseOnlyPlayer } from '../utils/playerEditorial';
 import { buildPlayerProfileEditorial } from '../utils/playerProfileEditorial';
-import { getRoleSummary } from '../utils/playerImportance';
 import { isQuizEligiblePlayer } from '../utils/quizPlayerRules';
 import { useRecordRecentView } from '../hooks/useRecordRecentView';
 import { getRelatedPlayers, getSimilarRolePlayers, getYouMayAlsoLikePlayers } from '../utils/relatedPlayers';
-import { formatPosition, getFootballAccentStyle, getLeagueDisplayName, isExternalClubStubTeam, isExternalLeagueId } from '../utils/footballDisplay';
-import { isOtherClubTeamPageLinkSafe } from '../utils/externalClubBrowse';
+import { formatPosition, getFootballAccentStyle } from '../utils/footballDisplay';
 import { formatPlayerShirtNumber, getPlayerShirtNumber } from '../utils/playerShirtNumber';
-import CountryFlag from './CountryFlag';
-import DataTrustNotice from './DataTrustNotice';
-import ExternalStubNotice from './ExternalStubNotice';
 import FavoriteButton from './FavoriteButton';
 import PageFallback from './PageFallback';
 import PlayerVisual from './PlayerVisual';
-import ProfileStatStrip from './ProfileStatStrip';
-import PositionLabel from './PositionLabel';
 import RelatedPlayersSection from './RelatedPlayersSection';
-import ShareButton from './ShareButton';
-import EntityRelatedNav from './EntityRelatedNav';
-import ProfileKeepExploring from './ProfileKeepExploring';
-import { applyPageSeo, buildPlayerSeoDescription, buildPlayerSeoTitle } from '../utils/seoCtr.js';
+import { applyPageSeo } from '../utils/seoCtr.js';
 import { canonicalUrlForPath } from '../utils/brand.js';
 import BreadcrumbNav from './BreadcrumbNav';
-import CollectionStudyReturnBar from './CollectionStudyReturnBar';
-import { FIELD_CLUB, FIELD_LEAGUE, FIELD_NATIONALITY, FIELD_NATIONAL_TEAM, FIELD_POSITION, NAME_CLUB_QUIZ, linkNationalityPlayers } from '../utils/entityCopy.js';
 
-function normalizeLabel(value) { return String(value ?? '').trim(); }
-function pickFirstPresent(...values) { for (const v of values) { const t = normalizeLabel(v); if (t) return t; } return ''; }
 function toTagList(value, max = 8) {
   const raw = String(value ?? '').trim();
   if (!raw) return [];
@@ -98,7 +83,6 @@ export default function PlayerProfile() {
   useEffect(() => {
     if (!player) return undefined;
     const canonical = canonicalUrlForPath(`/player/${player.id}`);
-    const teamName = player?._teamName ?? peekTeamName(player.teamId) ?? 'Unknown';
     applyPageSeo({
       title: `${player.name} · FootyCompass`,
       description: `Explore ${player.name}: club, position, nationality, career details, and quizzes.`,
@@ -119,7 +103,8 @@ export default function PlayerProfile() {
   const saved = isPlayerSaved(player.id);
   const teamName = player?._teamName ?? peekTeamName(player.teamId);
   const leagueName = player.leagueId ? (getManifestLeague(player.leagueId)?.name ?? 'Unknown') : 'Unknown';
-  const browseOnly = isBrowseOnlyPlayer(player);
+  // eslint-disable-next-line no-unused-vars
+  const _teamName = teamName;
   const quizReady = isQuizEligiblePlayer(player);
   const shirtNumber = formatPlayerShirtNumber(getPlayerShirtNumber(player));
   const age = player.age ?? '';
@@ -131,7 +116,6 @@ export default function PlayerProfile() {
   const playStyleTags = toTagList(player.playingStyle, 7);
   const playStyleSummary = player.playStyleSummary || player.styleSummary || '';
   const profileEditorial = buildPlayerProfileEditorial(player, { teamName, leagueName, team: teamContext });
-  const roleSummary = getRoleSummary(player);
   const hasStrengths = strengths.length > 0;
   const hasHonors = honors.length > 0;
   const accentStyle = getFootballAccentStyle(player);

@@ -1,23 +1,18 @@
-import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { hasExternalLeagueShard, useLeagueShard } from '../hooks/useLeagueShard';
 import { useFavorites } from '../hooks/useFavorites';
 import { useRecordRecentView } from '../hooks/useRecordRecentView';
-import { getPlayableQuizPlayers } from '../utils/quizEligibility';
-import { QUIZ_MIN_SESSION_POOL } from '../utils/quizSession';
 import { formatClubIdentityTags } from '../utils/clubIdentity';
-import { useQuizRegistry } from '../hooks/useQuizRegistry';
 import { buildTeamKeyPlayerCards } from '../utils/teamPageUtils';
-import { formatCountryLabel, formatPosition, getFootballAccentStyle, getLeagueDisplayName, isExternalClubStubTeam } from '../utils/footballDisplay';
+import { formatCountryLabel, getFootballAccentStyle, getLeagueDisplayName } from '../utils/footballDisplay';
+import PageFallback from './PageFallback';
+import FavoriteButton from './FavoriteButton';
 import TeamBadge from './TeamBadge';
 import TeamSquadView from './TeamSquadView';
-import { getTeamProfileEditorial } from '../utils/teamProfileDisplay';
+import { applyPageSeo } from '../utils/seoCtr.js';
 import { canonicalUrlForPath } from '../utils/brand.js';
 import BreadcrumbNav from './BreadcrumbNav';
-import EntityRelatedNav from './EntityRelatedNav';
-import ProfileKeepExploring from './ProfileKeepExploring';
 import { getClubQuizPlayHref } from '../data/clubQuizCategories';
-import { getQuizThemeIdForLeague, getQuizThemePlayHref } from '../data/quizThemes';
 
 export default function TeamProfile() {
   const { teamId } = useParams();
@@ -40,15 +35,11 @@ export default function TeamProfile() {
   const { isTeamSaved, toggleTeam } = useFavorites();
   useRecordRecentView('team', team?.id);
 
-  const isExternalStub = team ? isExternalClubStubTeam(team) : false;
-  const leagueName = team?.leagueId ? getLeagueDisplayName({ id: team.leagueId }) : 'Unknown';
   const identityTags = team ? formatClubIdentityTags(team.identityTags) : [];
   const saved = team ? isTeamSaved(team.id) : false;
   const accentStyle = team ? getFootballAccentStyle(team) : undefined;
   const keyPlayerCards = team ? buildTeamKeyPlayerCards(team, roster) : [];
-  const teamEditorial = team ? getTeamProfileEditorial(team) : { hasStory: false, hasPremiumOverlay: false };
   const cultureLine = team ? (team.fanGuide || team.shortHistory || '').slice(0, 200) : '';
-  const profileSubline = team?.founded ? `Est. ${team.founded}` : '';
 
   useEffect(() => {
     if (!team) return undefined;
@@ -135,10 +126,10 @@ export default function TeamProfile() {
           </section>
         ) : null}
 
-        {roster.length > 0 ? (
+        {Array.isArray(roster) && roster.length > 0 ? (
           <section className="v2-section">
             <div className="v2-section__header"><h2 className="v2-section__title">Squad</h2></div>
-            <TeamSquadView roster={roster} />
+            <TeamSquadView players={roster} teamName={team.name} />
           </section>
         ) : null}
       </div>

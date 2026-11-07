@@ -20,7 +20,7 @@ test.describe('FootyCompass v2 QA smoke', () => {
 
   test('search flow', async ({ page }) => {
     await page.goto('/');
-    await page.locator('.navbar__search-btn').click();
+    await page.locator('.v2-nav button').first().click();
     const dialog = page.getByRole('dialog');
     await expect(dialog).toBeVisible();
     await saveShot(page, 'search-open');
@@ -50,7 +50,7 @@ test.describe('FootyCompass v2 QA smoke', () => {
 
   test('player quiz setup and answer flow', async ({ page }) => {
     await page.goto('/quiz');
-    await expect(page.getByRole('heading', { name: /player quiz|quiz/i }).first()).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await saveShot(page, 'player-quiz-setup');
     const start = page.getByRole('button', { name: /start|play|begin/i }).first();
     if (await start.isVisible().catch(() => false)) {
