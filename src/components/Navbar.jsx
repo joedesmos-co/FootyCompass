@@ -36,54 +36,41 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className="navbar">
+    <header className="v2-nav">
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <div className="navbar__start">
-        <NavLink to="/" className="navbar__brand">
-          <span className="navbar__logo" aria-hidden="true">
-            <img
-              className="navbar__logo-img"
-              src="/brand/footycompass-icon.svg"
-              width="32"
-              height="32"
-              alt=""
-              decoding="async"
-              loading="eager"
-            />
-          </span>
-          <span className="navbar__title">FootyCompass</span>
+      <div className="v2-flex v2-items-center v2-gap-md">
+        <NavLink to="/" className="v2-nav__brand">
+          FootyCompass
         </NavLink>
         <button
           ref={searchButtonRef}
           type="button"
-          className="navbar__search-btn"
+          className="v2-btn v2-btn--ghost v2-btn--sm"
           aria-label="Search players, clubs, and leagues"
           aria-expanded={searchOpen}
           aria-haspopup="dialog"
           onClick={() => setSearchOpen(true)}
         >
-          <span className="navbar__search-icon" aria-hidden="true">
-            ⌕
-          </span>
-          <span className="navbar__search-text">Search</span>
+          <span aria-hidden="true">⌕</span>
+          <span>Search</span>
         </button>
       </div>
-      <nav className="navbar__links" aria-label="Main navigation">
-        <NavLink to="/" end className={({ isActive }) => (isActive ? 'active' : '')}>
+      <nav className="v2-nav__links" aria-label="Main navigation">
+        <NavLink to="/" end className={({ isActive }) => `v2-nav__link${isActive ? ' v2-nav__link--active' : ''}`}>
           Home
         </NavLink>
-        <NavLink to="/browse" className={() => (exploreNavActive ? 'active' : '')}>
+        <NavLink to="/browse" className={() => `v2-nav__link${exploreNavActive ? ' v2-nav__link--active' : ''}`}>
           Explore
         </NavLink>
-        <NavLink to="/quiz" className={() => (quizNavActive ? 'active' : '')}>
+        <NavLink to="/quiz" className={() => `v2-nav__link${quizNavActive ? ' v2-nav__link--active' : ''}`}>
           Quizzes
         </NavLink>
-        <NavLink to="/daily" className={({ isActive }) => (isActive ? 'active' : '')}>
+        <NavLink to="/daily" className={({ isActive }) => `v2-nav__link${isActive ? ' v2-nav__link--active' : ''}`}>
           Daily
         </NavLink>
-        <NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')}>
+        <NavLink to="/about" className={({ isActive }) => `v2-nav__link${isActive ? ' v2-nav__link--active' : ''}`}>
           About
         </NavLink>
       </nav>

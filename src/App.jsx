@@ -311,28 +311,28 @@ export default function App() {
             <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </main>
-          <footer className="app__footer app__footer--polished" aria-label="Footer">
-            <p className="app__footer__brand">FootyCompass — explore football, test what you know.</p>
-            <nav className="app__footer__links" aria-label="Explore and play">
-              <Link to="/browse">Explore players</Link>
-              <Link to="/teams">Explore clubs</Link>
-              <Link to="/leagues">Leagues</Link>
-              <Link to="/quiz">Player quiz</Link>
-              <Link to="/club-quiz">Club quiz</Link>
-              <Link to="/daily">Daily challenge</Link>
-            </nav>
-            <nav className="app__footer__links app__footer__links--meta" aria-label="Information">
-              <Link to="/about">About</Link>
-              <Link to="/contact">Contact</Link>
-              <Link to="/privacy">Privacy</Link>
-              <Link to="/terms">Terms</Link>
-              <Link to="/editorial">Data &amp; editorial</Link>
-            </nav>
-            <p className="app__footer__privacy">
-              Football data may be incomplete or change over time. Always verify critical facts with
-              official sources. Some imagery uses neutral placeholders when licensed assets are not
-              available.
-            </p>
+          <footer className="v2-footer">
+            <div className="v2-container">
+              <div className="v2-footer__grid">
+                <div>
+                  <p className="v2-eyebrow">FootyCompass</p>
+                  <p className="v2-p">Explore football. Test what you know.</p>
+                </div>
+                <div className="v2-footer__links">
+                  <Link to="/browse">Explore players</Link>
+                  <Link to="/teams">Explore clubs</Link>
+                  <Link to="/leagues">Leagues</Link>
+                  <Link to="/quiz">Player quiz</Link>
+                  <Link to="/club-quiz">Club quiz</Link>
+                  <Link to="/daily">Daily challenge</Link>
+                  <Link to="/about">About</Link>
+                  <Link to="/contact">Contact</Link>
+                  <Link to="/privacy">Privacy</Link>
+                  <Link to="/terms">Terms</Link>
+                  <Link to="/editorial">Data &amp; editorial</Link>
+                </div>
+              </div>
+            </div>
           </footer>
         </div>
       </ErrorBoundary>

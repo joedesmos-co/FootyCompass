@@ -267,26 +267,26 @@ export default function UniversalSearch({ open, onClose }) {
   if (!open) return null;
 
   return (
-    <div className="universal-search" role="presentation">
+    <div className="v2-search-overlay" role="presentation">
       <button
         type="button"
-        className="universal-search__backdrop"
+        className="v2-search-backdrop"
         aria-label="Close search"
         tabIndex={-1}
         onClick={closeSearch}
       />
       <div
         ref={panelRef}
-        className="universal-search__panel"
+        className="v2-search-panel"
         role="dialog"
         aria-modal="true"
         aria-labelledby={`${inputId}-label`}
       >
-        <div className="universal-search__header">
-          <label id={`${inputId}-label`} className="universal-search__label" htmlFor={inputId}>
+        <div className="v2-search-header">
+          <label id={`${inputId}-label`} className="v2-search-label" htmlFor={inputId}>
             Search FootyCompass
           </label>
-          <button type="button" className="universal-search__close" onClick={closeSearch}>
+          <button type="button" className="v2-btn v2-btn--ghost v2-btn--sm" onClick={closeSearch}>
             Close
           </button>
         </div>
@@ -296,7 +296,7 @@ export default function UniversalSearch({ open, onClose }) {
           id={inputId}
           name="footybrainUniversalLookup"
           type="search"
-          className="universal-search__input"
+          className="v2-search-input"
           placeholder="Players, clubs, leagues, national teams…"
           value={query}
           role="combobox"
@@ -322,24 +322,24 @@ export default function UniversalSearch({ open, onClose }) {
           onKeyDown={handleInputKeyDown}
         />
 
-        <p className="universal-search__hint">
+        <p className="v2-search-hint">
           Nicknames work — try KDB, Vini, Son · spelling can be approximate
         </p>
 
         {!showResults && (
-          <div className="universal-search__idle">
+          <div className="v2-search-idle">
             <RecentlyViewedPanel
               onNavigate={closeSearch}
-              className="universal-search__recent"
+              className="v2-search-recent"
             />
-            <div className="universal-search__popular" aria-label="Popular searches">
-              <p className="universal-search__popular-label">Popular searches</p>
-              <ul className="universal-search__popular-list">
+            <div className="v2-search-popular" aria-label="Popular searches">
+              <p className="v2-search-popular-label">Popular searches</p>
+              <ul className="v2-search-popular-list">
                 {POPULAR_SEARCHES.map((item) => (
                   <li key={item.query}>
                     <button
                       type="button"
-                      className="universal-search__popular-chip"
+                      className="v2-search-popular-chip"
                       onClick={() => {
                         setQuery(item.query);
                         setActiveIndex(-1);
@@ -352,37 +352,37 @@ export default function UniversalSearch({ open, onClose }) {
                 ))}
               </ul>
             </div>
-            <p className="universal-search__empty universal-search__empty--idle">
+            <p className="v2-search-empty">
               {SEARCH_EMPTY_HINT}
             </p>
           </div>
         )}
 
         {showResults && (isSearchPending || isIndexLoading) && (
-          <div className="universal-search__pending-block" aria-live="polite" aria-busy="true">
-            <div className="universal-search__pending-skeleton" aria-hidden="true">
+          <div className="v2-search-pending" aria-live="polite" aria-busy="true">
+            <div className="v2-search-overlay__pending-skeleton" aria-hidden="true">
               <div className="skeleton skeleton--bar" />
               <div className="skeleton skeleton--bar skeleton--short" />
               <div className="skeleton skeleton--row" />
               <div className="skeleton skeleton--row" />
             </div>
-            <p className="universal-search__pending">
+            <p className="v2-search-overlay__pending">
               {isIndexLoading ? 'Loading search…' : 'Searching…'}
             </p>
           </div>
         )}
 
         {showResults && !isSearchPending && !isIndexLoading && !hasResults && (
-          <div className="universal-search__no-results">
-            <p className="universal-search__empty">No matches for &ldquo;{query.trim()}&rdquo;</p>
-            <p className="universal-search__examples">
+          <div className="v2-search-overlay__no-results">
+            <p className="v2-search-empty">No matches for &ldquo;{query.trim()}&rdquo;</p>
+            <p className="v2-search-overlay__examples">
               {SEARCH_EMPTY_HINT} Try{' '}
               {SEARCH_EMPTY_EXAMPLES.slice(0, 4).map((example, index) => (
                 <span key={example}>
                   {index > 0 ? ', ' : ''}
                   <button
                     type="button"
-                    className="universal-search__example-link"
+                    className="v2-search-overlay__example-link"
                     onClick={() => {
                       setQuery(example);
                       setActiveIndex(-1);
@@ -398,13 +398,13 @@ export default function UniversalSearch({ open, onClose }) {
         )}
 
         {showResults && !isSearchPending && !isIndexLoading && hasResults && (
-          <ul className="universal-search__results" id={listId} role="listbox">
+          <ul className="v2-search-overlay__results" id={listId} role="listbox">
             {groups.map((group) => (
-              <li key={group.type} className="universal-search__group" role="presentation">
-                <p className="universal-search__group-label" id={`${listId}-group-${group.type}`}>
+              <li key={group.type} className="v2-search-overlay__group" role="presentation">
+                <p className="v2-search-overlay__group-label" id={`${listId}-group-${group.type}`}>
                   {group.label}
                 </p>
-                <ul className="universal-search__group-list" role="presentation">
+                <ul className="v2-search-overlay__group-list" role="presentation">
                   {group.results.map((result) => {
                     const idx = result.flatIndex;
                     return (
@@ -414,19 +414,19 @@ export default function UniversalSearch({ open, onClose }) {
                           id={`${listId}-opt-${idx}`}
                           role="option"
                           aria-selected={idx === activeIndex}
-                          className={`universal-search__option${
-                            idx === activeIndex ? ' universal-search__option--active' : ''
+                          className={`v2-search-overlay__option${
+                            idx === activeIndex ? ' v2-search-overlay__option--active' : ''
                           }`}
                           onMouseEnter={() => setActiveIndex(idx)}
                           onMouseDown={(e) => e.preventDefault()}
                           onClick={() => selectResult(result)}
                         >
                           <span
-                            className={`universal-search__type universal-search__type--${result.type}`}
+                            className={`v2-search-overlay__type v2-search-overlay__type--${result.type}`}
                           >
                             {RESULT_TYPE_LABELS[result.type]}
                           </span>
-                          <span className="universal-search__visual">
+                          <span className="v2-search-overlay__visual">
                             {result.type === 'player' && (
                               <PlayerVisual
                                 player={result.player}
@@ -444,17 +444,17 @@ export default function UniversalSearch({ open, onClose }) {
                               <NationalTeamBadge nationalTeam={result.nationalTeam} size="thumb" />
                             )}
                             {result.type === 'collection' && (
-                              <span className="universal-search__collection-icon" aria-hidden="true">
+                              <span className="v2-search-overlay__collection-icon" aria-hidden="true">
                                 📚
                               </span>
                             )}
                             {result.type === 'page' && (
-                              <span className="universal-search__page-icon" aria-hidden="true">
+                              <span className="v2-search-overlay__page-icon" aria-hidden="true">
                                 ↗
                               </span>
                             )}
                           </span>
-                          <span className="universal-search__meta">
+                          <span className="v2-search-overlay__meta">
                             <strong>{result.name}</strong>
                             <span>{result.subtitle}</span>
                           </span>

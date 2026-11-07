@@ -5,624 +5,143 @@ import { useFavorites } from '../hooks/useFavorites';
 import { useRecordRecentView } from '../hooks/useRecordRecentView';
 import { getPlayableQuizPlayers } from '../utils/quizEligibility';
 import { QUIZ_MIN_SESSION_POOL } from '../utils/quizSession';
-import { formatClubIdentityTags, truncateClubText } from '../utils/clubIdentity';
-import { QUIZ_COMING_SOON } from '../utils/consumerCopy';
+import { formatClubIdentityTags } from '../utils/clubIdentity';
 import { useQuizRegistry } from '../hooks/useQuizRegistry';
 import { buildTeamKeyPlayerCards } from '../utils/teamPageUtils';
-import {
-  formatCountryLabel,
-  formatPosition,
-  getFootballAccentStyle,
-  getLeagueDisplayName,
-  isExternalClubStubTeam,
-} from '../utils/footballDisplay';
-import ClubQuizDiscoveryStrip from './ClubQuizDiscoveryStrip';
-import TeamClubProfileHub from './TeamClubProfileHub';
-import DataTrustNotice from './DataTrustNotice';
-import ExternalStubNotice from './ExternalStubNotice';
-import FavoriteButton from './FavoriteButton';
-import PageFallback from './PageFallback';
-import PlayerVisual from './PlayerVisual';
-import ProfileStatStrip from './ProfileStatStrip';
+import { formatCountryLabel, formatPosition, getFootballAccentStyle, getLeagueDisplayName, isExternalClubStubTeam } from '../utils/footballDisplay';
 import TeamBadge from './TeamBadge';
 import TeamSquadView from './TeamSquadView';
 import { getTeamProfileEditorial } from '../utils/teamProfileDisplay';
-import { getCanonicalUrl, upsertJsonLdScript } from '../utils/jsonLd';
-import {
-  applyEntityNotFoundSeo,
-  applyPageSeo,
-  buildTeamSeoDescription,
-  buildTeamSeoTitle,
-} from '../utils/seoCtr.js';
 import { canonicalUrlForPath } from '../utils/brand.js';
 import BreadcrumbNav from './BreadcrumbNav';
-import CollectionStudyReturnBar from './CollectionStudyReturnBar';
 import EntityRelatedNav from './EntityRelatedNav';
 import ProfileKeepExploring from './ProfileKeepExploring';
-import FootballJourneyArrival from './FootballJourneyArrival';
-import { dedupeInternalLinks } from '../utils/internalLinking.js';
-import {
-  buildKeepExploringLinks,
-  isHighTrafficTeam,
-  isTopTierClub,
-} from '../utils/topImportanceProfile';
-import { isThinTeam } from '../utils/entityDepthAudit';
-import { getProfileExploreLead } from '../data/profileExploreEnhancements';
-import { getQuizEligiblePlayers } from '../utils/quizEligibility';
 import { getClubQuizPlayHref } from '../data/clubQuizCategories';
 import { getQuizThemeIdForLeague, getQuizThemePlayHref } from '../data/quizThemes';
-import {
-  BADGE_QUIZ_READY,
-  CRUMB_CLUBS,
-  CRUMB_HOME,
-  CTA_BACK_TO_CLUBS,
-} from '../utils/entityCopy.js';
-
-function buildTeamProfileSubline(team) {
-  const parts = [];
-  const country = formatCountryLabel(team.country);
-  if (country && country !== '—') parts.push(country);
-  if (team.founded) parts.push(`Est. ${team.founded}`);
-  if (team.stadium) parts.push(team.stadium);
-  return parts.length > 0 ? parts.join(' · ') : null;
-}
-
-function TeamProfileContent({ team, leagueName, league, roster, squadLoading, leagueTeams }) {
-  const isExternalStub = isExternalClubStubTeam(team);
-
-  useLayoutEffect(() => {
-    const canonical = getCanonicalUrl();
-    if (!canonical) return undefined;
-
-    const homeUrl = canonical.replace(/\/team\/[^/]+$/, '/');
-    const teamsUrl = `${homeUrl.replace(/\/$/, '')}/teams`;
-
-    const quizReady = getQuizEligiblePlayers(roster).length;
-    const title = buildTeamSeoTitle(team, { leagueName });
-    const description = buildTeamSeoDescription(team, {
-      roster,
-      leagueName,
-      league,
-      quizReady,
-    });
-
-    applyPageSeo({
-      title,
-      description,
-      canonicalUrl: canonical,
-      breadcrumbs: [
-        { name: CRUMB_HOME, item: homeUrl },
-        { name: CRUMB_CLUBS, item: teamsUrl },
-        { name: leagueName, item: `${homeUrl.replace(/\/$/, '')}/league/${team.leagueId}` },
-        { name: team.name, item: canonical },
-      ],
-    });
-
-    upsertJsonLdScript('jsonld-sportsteam', {
-      '@context': 'https://schema.org',
-      '@type': 'SportsTeam',
-      name: team.name,
-      sport: 'Soccer',
-      url: canonical,
-      memberOf: {
-        '@type': 'SportsOrganization',
-        name: leagueName,
-        url: `${homeUrl.replace(/\/$/, '')}/league/${team.leagueId}`,
-      },
-    });
-
-    return () => {
-      upsertJsonLdScript('jsonld-breadcrumb', null);
-      upsertJsonLdScript('jsonld-sportsteam', null);
-    };
-  }, [team, leagueName, league, roster]);
-
-  const { isTeamSaved, toggleTeam } = useFavorites();
-  const { status: quizRegistryStatus, registry: quizRegistry } = useQuizRegistry();
-  const registryRoster = useMemo(() => {
-    if (quizRegistryStatus !== 'ready' || !quizRegistry?.players) return null;
-    return quizRegistry.players.filter((player) => player.teamId === team.id);
-  }, [quizRegistry, quizRegistryStatus, team.id]);
-  const quizPool = registryRoster ?? roster;
-  const hasTeamQuiz =
-    quizPool.length >= QUIZ_MIN_SESSION_POOL ||
-    getPlayableQuizPlayers(roster, 'medium').length >= QUIZ_MIN_SESSION_POOL;
-  const hasLeagueQuiz =
-    quizRegistryStatus === 'ready' && quizRegistry?.players
-      ? quizRegistry.players.some((player) => player.leagueId === team.leagueId)
-      : false;
-  const leagueThemeId = getQuizThemeIdForLeague(team.leagueId);
-  const leagueThemeQuizHref = leagueThemeId ? getQuizThemePlayHref(leagueThemeId) : null;
-  const stadiumClubQuizHref = team.stadium
-    ? getClubQuizPlayHref('stadium', { leagueId: team.leagueId })
-    : null;
-  const rivalryClubQuizHref =
-    Array.isArray(team.rivals) && team.rivals.length > 0
-      ? getClubQuizPlayHref('rivalry', { leagueId: team.leagueId })
-      : null;
-  const primaryClubQuizHref =
-    stadiumClubQuizHref ??
-    rivalryClubQuizHref ??
-    getClubQuizPlayHref('league', { leagueId: team.leagueId });
-  const saved = isTeamSaved(team.id);
-  const identityTags = formatClubIdentityTags(team.identityTags);
-  const keyPlayerCards = buildTeamKeyPlayerCards(team, roster);
-  const teamEditorial = getTeamProfileEditorial(team);
-  const topTier = isTopTierClub(team);
-  const premiumClub = topTier || teamEditorial.hasPremiumOverlay;
-  const keyPlayersTitle = teamEditorial.hasStory ? 'Current star players' : 'Players to know';
-  const cultureMax = premiumClub ? 220 : 160;
-  const cultureLine =
-    truncateClubText(team.fanGuide, cultureMax) ||
-    truncateClubText(team.shortHistory, cultureMax);
-  const profileSubline = buildTeamProfileSubline(team);
-  const thinClub = isThinTeam(team, 4);
-  const highTraffic = isHighTrafficTeam(team, roster);
-  const showKeepExploring =
-    topTier ||
-    Boolean(getProfileExploreLead(team.id)) ||
-    thinClub ||
-    highTraffic ||
-    !teamEditorial.hasStory ||
-    (!team.rivals?.length && !team.legends?.length);
-
-  const fanPathSteps = [
-    {
-      label: 'Beginner',
-      title: 'Learn the club basics',
-      text:
-        team.stadium && team.founded
-          ? `${team.name} play in ${leagueName}, at ${team.stadium} since ${team.founded}.`
-          : `${team.name} play in ${leagueName}.`,
-    },
-    {
-      label: 'Squad',
-      title: 'Know the current squad',
-      text: `Browse ${roster.length} player${roster.length === 1 ? '' : 's'} by position.`,
-    },
-    {
-      label: 'Key players',
-      title: 'Know the key players',
-      text: team.currentKeyPlayers?.length
-        ? `Start with ${team.currentKeyPlayers.join(', ')}.`
-        : `Start with the most recognisable names in the squad list below.`,
-    },
-    ...(team.rivals?.length
-      ? [
-          {
-            label: 'History',
-            title: 'Learn the rivals',
-            text: `Understand why matches against ${team.rivals.join(' and ')} matter to supporters.`,
-          },
-        ]
-      : []),
-    ...(team.legends?.length
-      ? [
-          {
-            label: 'History',
-            title: 'Learn the legends',
-            text: `Recognize names like ${team.legends.slice(0, 3).join(', ')} when fans talk about club history.`,
-          },
-        ]
-      : []),
-    ...(team.fanGuide
-      ? [
-          {
-            label: 'Culture',
-            title: 'Understand the fan culture',
-            text: team.fanGuide,
-          },
-        ]
-      : []),
-    {
-      label: 'Quiz',
-      title: 'Take the team quiz',
-      text: 'Test the names, positions, and clues you just learned.',
-    },
-  ];
-
-  return (
-    <div
-      className={`page team-profile${premiumClub ? ' profile--premium team-profile--premium' : ''}`}
-    >
-      <FootballJourneyArrival />
-      <BreadcrumbNav
-        items={[
-          { label: CRUMB_HOME, to: '/' },
-          { label: CRUMB_CLUBS, to: '/teams' },
-          { label: leagueName, to: `/league/${team.leagueId}` },
-          { label: team.name },
-        ]}
-      />
-      <CollectionStudyReturnBar />
-
-      <header
-        className="profile__hero profile__hero--team club-hero club-hero--sports football-accent-surface"
-        style={getFootballAccentStyle(team)}
-      >
-        <div className="club-hero__main">
-          <div className="profile__identity club-hero__identity">
-            <TeamBadge team={team} size="profile" />
-            <div className="club-hero__copy">
-              <Link to={`/league/${team.leagueId}`} className="profile__league profile__league-link">
-                {leagueName}
-              </Link>
-              <h1>{team.name}</h1>
-              {cultureLine && !isExternalStub ? (
-                <p className="club-hero__lede">{cultureLine}</p>
-              ) : profileSubline ? (
-                <p className="profile__sub club-hero__sub">{profileSubline}</p>
-              ) : isExternalStub ? (
-                <p className="profile__sub club-hero__sub">
-                  Limited club page — squad and quiz links below.
-                </p>
-              ) : null}
-              {identityTags.length > 0 && (
-                <ul className="club-hero__tags" aria-label="Playing identity">
-                  {identityTags.map(({ key, label }) => (
-                    <li key={key}>
-                      <span className="player-identity-chip">{label}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          </div>
-
-          <ProfileStatStrip
-            compact
-            items={[
-              { label: 'League', value: <Link to={`/league/${team.leagueId}`}>{leagueName}</Link> },
-              team.stadium ? { label: 'Stadium', value: team.stadium } : null,
-              team.founded ? { label: 'Founded', value: String(team.founded) } : null,
-              roster.length > 0
-                ? { label: 'Squad', value: `${roster.length} players` }
-                : null,
-              hasTeamQuiz
-                ? { label: 'Quiz', value: `${getQuizEligiblePlayers(roster).length} ready` }
-                : null,
-            ]}
-          />
-        </div>
-
-        <div className={`team-profile__actions${premiumClub ? ' team-profile__actions--compact' : ''}`}>
-          <FavoriteButton
-            itemName={team.name}
-            saved={saved}
-            onToggle={() => toggleTeam(team.id)}
-          />
-          {primaryClubQuizHref ? (
-            <>
-              <Link to={primaryClubQuizHref} className="btn btn--primary">
-                Start club quiz
-              </Link>
-              {hasTeamQuiz ? (
-                <Link to={`/quiz?team=${team.id}`} className="btn btn--secondary">
-                  Squad player quiz
-                </Link>
-              ) : (
-                <a href="#team-squad" className="btn btn--secondary">
-                  Browse squad
-                </a>
-              )}
-              <Link to={`/hubs/quizzes/team/${team.id}`} className="btn btn--secondary">
-                Club quiz guide
-              </Link>
-              {leagueThemeQuizHref ? (
-                <Link to={leagueThemeQuizHref} className="btn btn--secondary">
-                  {leagueName} league quiz
-                </Link>
-              ) : null}
-              {stadiumClubQuizHref ? (
-                <Link to={stadiumClubQuizHref} className="btn btn--secondary">
-                  Stadium quiz
-                </Link>
-              ) : null}
-              {rivalryClubQuizHref ? (
-                <Link to={rivalryClubQuizHref} className="btn btn--secondary">
-                  Rivalry quiz
-                </Link>
-              ) : null}
-              <Link to="/hubs/quizzes/clubs" className="btn btn--secondary">
-                Club quizzes
-              </Link>
-            </>
-          ) : (
-            <>
-              <button type="button" className="btn btn--secondary" disabled>
-                {QUIZ_COMING_SOON}
-              </button>
-              <a href="#team-squad" className="btn btn--secondary">
-                Browse squad
-              </a>
-              {hasLeagueQuiz ? (
-                <Link to={`/quiz?league=${team.leagueId}`} className="btn btn--secondary">
-                  Try league quiz
-                </Link>
-              ) : null}
-            </>
-          )}
-        </div>
-      </header>
-
-      {isExternalStub ? <ExternalStubNotice compact /> : null}
-
-      <TeamClubProfileHub
-        team={team}
-        leagueName={leagueName}
-        league={league}
-        rosterSize={roster.length}
-        leagueTeams={leagueTeams}
-        isExternalStub={isExternalStub}
-      />
-
-      {!isExternalStub && !premiumClub ? (
-        <ClubQuizDiscoveryStrip
-          team={team}
-          leagueName={leagueName}
-          hasTeamQuiz={hasTeamQuiz}
-          hasLeagueQuiz={hasLeagueQuiz}
-        />
-      ) : null}
-
-      <div className="team-page-rich">
-        {keyPlayerCards.length > 0 && (
-          <section className="team-key-players profile__section" aria-labelledby="team-key-players-title">
-            <div className="team-key-players__header team-key-players__header--inline">
-              <h2 id="team-key-players-title">{keyPlayersTitle}</h2>
-            </div>
-            <ul className="team-key-players__grid team-key-players__grid--rail">
-              {keyPlayerCards.map((card) => {
-                if (card.player) {
-                  return (
-                    <li key={card.player.id}>
-                      <Link
-                        to={`/player/${card.player.id}`}
-                        className="team-key-players__card"
-                      >
-                        <PlayerVisual player={card.player} size="card" compact />
-                        <span className="team-key-players__text">
-                          <strong>{card.player.name}</strong>
-                          <span>
-                            {card.note || formatPosition(card.player.position) || 'Squad'}
-                            {card.quizReady ? ` · ${BADGE_QUIZ_READY}` : ''}
-                          </span>
-                        </span>
-                      </Link>
-                    </li>
-                  );
-                }
-                return (
-                  <li key={card.label}>
-                    <div className="team-key-players__card team-key-players__card--text">
-                      <span className="team-key-players__text">
-                        <strong>{card.label}</strong>
-                        {card.note ? <span>{card.note}</span> : null}
-                      </span>
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        )}
-
-        <article className="profile-editorial__block profile-editorial__block--flush team-profile__squad-card">
-          {squadLoading ? (
-            <PageFallback label="Loading squad…" />
-          ) : (
-            <TeamSquadView
-              players={roster}
-              teamName={team.name}
-              hideQuizSummary
-            />
-          )}
-        </article>
-
-        <DataTrustNotice compact />
-
-        {showKeepExploring ? (
-          <ProfileKeepExploring
-            variant="team"
-            premium={topTier}
-            entityId={team.id}
-            teamId={team.id}
-            leagueId={team.leagueId}
-            teamName={team.name}
-            leagueName={leagueName}
-            quizReady={hasTeamQuiz}
-            team={team}
-            league={league}
-            leagueTeams={leagueTeams}
-          />
-        ) : (
-          <EntityRelatedNav
-            links={dedupeInternalLinks(
-              buildKeepExploringLinks({
-                team,
-                league,
-                leagueId: team.leagueId,
-                leagueName,
-                leagueTeams,
-                quizReady: hasTeamQuiz,
-              }),
-              8,
-            )}
-          />
-        )}
-
-        {!isExternalStub ? (
-          <details className="fan-path-details info-card info-card--wide">
-            <summary className="fan-path-details__summary">
-              <span className="fan-path__eyebrow">Fan mode</span>
-              <span className="fan-path-details__title">Learning path</span>
-            </summary>
-            <div className="fan-path-details__body">
-              <div className="fan-path__actions fan-path-details__actions">
-                <a href="#team-squad" className="btn btn--secondary">
-                  View squad
-                </a>
-                {hasTeamQuiz ? (
-                  <Link to={`/quiz?team=${team.id}`} className="btn btn--primary">
-                    Start team quiz
-                  </Link>
-                ) : (
-                  <button type="button" className="btn btn--secondary" disabled>
-                    {QUIZ_COMING_SOON}
-                  </button>
-                )}
-              </div>
-              {!hasTeamQuiz ? (
-                <p className="player-study__note">
-                  Explore the full squad now — the club quiz unlocks once more players have quiz
-                  clues.
-                </p>
-              ) : null}
-              <ol className="fan-path__steps fan-path__steps--stacked">
-                {fanPathSteps.map((step, index) => (
-                  <li key={`${step.label}-${step.title}`} className="fan-path__step">
-                    <span className="fan-path__number">{index + 1}</span>
-                    <div>
-                      <span className="fan-path__label">{step.label}</span>
-                      <h3>{step.title}</h3>
-                      <p>{step.text}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </div>
-          </details>
-        ) : null}
-      </div>
-    </div>
-  );
-}
-
-function TeamNotFound({ teamId, message }) {
-  useLayoutEffect(() => {
-    applyEntityNotFoundSeo({
-      label: 'Club',
-      canonicalUrl: canonicalUrlForPath(`/team/${teamId}`),
-    });
-  }, [teamId]);
-
-  return (
-    <div className="page team-profile">
-      <BreadcrumbNav
-        items={[
-          { label: CRUMB_HOME, to: '/' },
-          { label: CRUMB_CLUBS, to: '/teams' },
-          { label: 'Club not found' },
-        ]}
-      />
-      <header className="page-header">
-        <h1>Club not found</h1>
-        <p className="empty-state">{message}</p>
-      </header>
-      <Link to="/teams" className="btn btn--secondary">
-        {CTA_BACK_TO_CLUBS}
-      </Link>
-    </div>
-  );
-}
 
 export default function TeamProfile() {
   const { teamId } = useParams();
-  const [shell, setShell] = useState(null);
-
-  const shellMatchesRoute = shell?.teamId === teamId;
-  const team = shellMatchesRoute ? shell.team : null;
-  const bundledRoster = shellMatchesRoute ? shell.bundledRoster : null;
-  const bundledLeagueTeams = shellMatchesRoute ? shell.bundledLeagueTeams : null;
-  const league = shellMatchesRoute ? shell.league : null;
-
-  useRecordRecentView('team', team?.id);
+  const [team, setTeam] = useState(null);
+  const [roster, setRoster] = useState([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     let cancelled = false;
-
     import('../data/sampleData.js').then((mod) => {
       if (cancelled) return;
-      const resolvedTeam = mod.getTeamById(teamId);
-      if (!resolvedTeam) {
-        setShell({
-          teamId,
-          team: null,
-          getLeagueName: mod.getLeagueName,
-          bundledRoster: null,
-          bundledLeagueTeams: null,
-          league: null,
-        });
-        return;
-      }
-      const usesExternalShard = hasExternalLeagueShard(resolvedTeam.leagueId);
-      setShell({
-        teamId,
-        team: resolvedTeam,
-        getLeagueName: mod.getLeagueName,
-        bundledRoster: usesExternalShard ? null : mod.getPlayersForTeam(teamId),
-        bundledLeagueTeams: usesExternalShard
-          ? null
-          : mod.teams.filter((t) => t.leagueId === resolvedTeam.leagueId),
-        league: mod.getLeagueById(resolvedTeam.leagueId) ?? null,
-      });
+      const t = mod.getTeamById(teamId);
+      setTeam(t ?? null);
+      setRoster(t ? mod.getPlayersForTeam(teamId) ?? [] : []);
+      setLoading(false);
     });
-
-    return () => {
-      cancelled = true;
-    };
+    return () => { cancelled = true; };
   }, [teamId]);
-  const usesShard = Boolean(team && hasExternalLeagueShard(team.leagueId));
-  const shardState = useLeagueShard(usesShard ? team.leagueId : null);
 
-  const roster = useMemo(() => {
-    if (usesShard && shardState.status === 'ready' && shardState.shard) {
-      return shardState.shard.players.filter((player) => player.teamId === teamId);
-    }
-    return bundledRoster ?? [];
-  }, [usesShard, shardState.status, shardState.shard, teamId, bundledRoster]);
+  const { isTeamSaved, toggleTeam } = useFavorites();
+  useRecordRecentView('team', team?.id);
 
-  const leagueTeams = useMemo(() => {
-    if (usesShard && shardState.status === 'ready' && shardState.shard) {
-      return shardState.shard.teams;
-    }
-    return bundledLeagueTeams ?? [];
-  }, [usesShard, shardState.status, shardState.shard, bundledLeagueTeams]);
+  const isExternalStub = team ? isExternalClubStubTeam(team) : false;
+  const leagueName = team?.leagueId ? getLeagueDisplayName({ id: team.leagueId }) : 'Unknown';
+  const identityTags = team ? formatClubIdentityTags(team.identityTags) : [];
+  const saved = team ? isTeamSaved(team.id) : false;
+  const accentStyle = team ? getFootballAccentStyle(team) : undefined;
+  const keyPlayerCards = team ? buildTeamKeyPlayerCards(team, roster) : [];
+  const teamEditorial = team ? getTeamProfileEditorial(team) : { hasStory: false, hasPremiumOverlay: false };
+  const cultureLine = team ? (team.fanGuide || team.shortHistory || '').slice(0, 200) : '';
+  const profileSubline = team?.founded ? `Est. ${team.founded}` : '';
 
-  const squadLoading = usesShard && shardState.status === 'loading';
-  const leagueName =
-    team && shellMatchesRoute
-      ? getLeagueDisplayName({
-          id: team.leagueId,
-          name: shell.getLeagueName(team.leagueId),
-        })
-      : '';
+  useEffect(() => {
+    if (!team) return undefined;
+    const canonical = canonicalUrlForPath(`/team/${team.id}`);
+    applyPageSeo({
+      title: `${team.name} · FootyCompass`,
+      description: `Explore ${team.name}: squad, identity, rivalries, and quizzes.`,
+      canonicalUrl: canonical,
+      robots: 'index,follow',
+    });
+  }, [team]);
 
-  if (!shellMatchesRoute) {
-    return <PageFallback label="Loading team…" />;
-  }
+  if (loading) return <PageFallback label="Loading club…" />;
+  if (!team) return (
+    <div className="v2-page"><div className="v2-container" style={{ padding: '4rem 0' }}>
+      <h1 className="v2-h1">Club not found</h1>
+      <p className="v2-p">We could not find that club in FootyCompass.</p>
+      <Link to="/teams" className="v2-btn v2-btn--secondary">Back to clubs</Link>
+    </div></div>
+  );
 
-  if (!team) {
-    return <TeamNotFound teamId={teamId} message="Team not found." />;
-  }
-
-  if (usesShard && shardState.status === 'error') {
-    return (
-      <TeamNotFound
-        teamId={teamId}
-        message="Could not load this squad. Check your connection and try again."
-      />
-    );
-  }
+  const primaryClubQuizHref = getClubQuizPlayHref('league', { leagueId: team.leagueId });
 
   return (
-    <TeamProfileContent
-      team={team}
-      leagueName={leagueName}
-      league={league}
-      roster={roster}
-      squadLoading={squadLoading}
-      leagueTeams={leagueTeams}
-    />
+    <div className="v2-page">
+      <div className="v2-container">
+        <div className="v2-section" style={{ marginTop: '1rem' }}>
+          <BreadcrumbNav items={[{ label: 'Home', to: '/' }, { label: 'Clubs', to: '/teams' }, { label: team.name }]} />
+        </div>
+
+        <header className="v2-profile-hero" style={accentStyle}>
+          <div className="v2-img-box v2-img-box--crest-lg">
+            <TeamBadge team={team} size="profile" />
+          </div>
+          <div className="v2-profile-hero__content">
+            <p className="v2-profile-hero__sub">{team.leagueId ? getLeagueDisplayName({ id: team.leagueId }) : 'Unknown'}</p>
+            <h1 className="v2-profile-hero__title">{team.name}</h1>
+            {cultureLine ? <p className="v2-p v2-p--lead" style={{ margin: '0.5rem 0' }}>{cultureLine}</p> : null}
+            {identityTags.length > 0 ? (
+              <div className="v2-flex v2-gap-sm" style={{ flexWrap: 'wrap', marginTop: '0.5rem' }}>
+                {identityTags.map(({ key, label }) => <span key={key} className="v2-btn v2-btn--sm" style={{ background: '#1d1d20', cursor: 'default' }}>{label}</span>)}
+              </div>
+            ) : null}
+            <div className="v2-profile-hero__actions">
+              <FavoriteButton itemName={team.name} saved={saved} onToggle={() => toggleTeam(team.id)} />
+              {primaryClubQuizHref ? <Link to={primaryClubQuizHref} className="v2-btn v2-btn--primary v2-btn--sm">Start club quiz</Link> : null}
+              {roster.length > 0 ? <Link to={`/quiz?team=${team.id}`} className="v2-btn v2-btn--secondary v2-btn--sm">Squad player quiz</Link> : null}
+            </div>
+          </div>
+        </header>
+
+        <div className="v2-stat-grid">
+          {team.country ? <div className="v2-stat"><p className="v2-stat__value">{formatCountryLabel(team.country)}</p><p className="v2-stat__label">Country</p></div> : null}
+          {team.stadium ? <div className="v2-stat"><p className="v2-stat__value">{team.stadium}</p><p className="v2-stat__label">Stadium</p></div> : null}
+          {team.founded ? <div className="v2-stat"><p className="v2-stat__value">{team.founded}</p><p className="v2-stat__label">Founded</p></div> : null}
+          {roster.length > 0 ? <div className="v2-stat"><p className="v2-stat__value">{roster.length}</p><p className="v2-stat__label">Squad size</p></div> : null}
+        </div>
+
+        {team.rivals && team.rivals.length > 0 ? (
+          <section className="v2-section">
+            <div className="v2-section__header"><h2 className="v2-section__title">Rivals</h2></div>
+            <p className="v2-p">{team.rivals.join(', ')}</p>
+          </section>
+        ) : null}
+
+        {team.legends && team.legends.length > 0 ? (
+          <section className="v2-section">
+            <div className="v2-section__header"><h2 className="v2-section__title">Legends</h2></div>
+            <p className="v2-p">{team.legends.slice(0, 5).join(', ')}</p>
+          </section>
+        ) : null}
+
+        {keyPlayerCards.length > 0 ? (
+          <section className="v2-section">
+            <div className="v2-section__header"><h2 className="v2-section__title">Key players</h2></div>
+            <div className="v2-grid v2-grid--3">
+              {keyPlayerCards.map((kp, i) => (
+                <Link key={i} to={`/player/${kp.playerId}`} className="v2-card">
+                  <h3 className="v2-card__title">{kp.name}</h3>
+                  <p className="v2-card__meta">{kp.position}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        {roster.length > 0 ? (
+          <section className="v2-section">
+            <div className="v2-section__header"><h2 className="v2-section__title">Squad</h2></div>
+            <TeamSquadView roster={roster} />
+          </section>
+        ) : null}
+      </div>
+    </div>
   );
 }

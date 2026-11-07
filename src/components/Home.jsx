@@ -3,8 +3,6 @@ import { Link } from 'react-router-dom';
 import { DATASET_META } from '../data/datasetMeta';
 import { SITE_NAME } from '../utils/brand';
 import PageFallback from './PageFallback';
-import HomeQuickNav from './HomeQuickNav';
-import HomeTrustStrip from './HomeTrustStrip';
 import RandomFootballJourney from './RandomFootballJourney';
 
 const HomePopularNow = lazy(() => import('./HomePopularNow'));
@@ -12,8 +10,7 @@ const HomeSpotlight = lazy(() => import('./HomeSpotlight'));
 
 function openGlobalSearch() {
   if (typeof document === 'undefined') return;
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-  const btn = document.querySelector('.navbar__search-btn');
+  const btn = document.querySelector('.navbar__search-btn, .v2-btn--ghost');
   if (btn instanceof HTMLElement) btn.click();
 }
 
@@ -21,90 +18,107 @@ export default function Home() {
   const playerCount = DATASET_META.playerCount.toLocaleString();
 
   return (
-    <div className="home home--premium home--sports home--v2">
-      <section className="hero hero--home hero--redesign hero--polished hero--sports">
-        <div className="hero__content">
-          <p className="hero__eyebrow">{SITE_NAME}</p>
-          <h1 className="hero__title hero__title--seo">
-            Explore football.
-            <br />
+    <div className="v2-page">
+      <div className="v2-container">
+        <section className="v2-section" style={{ marginTop: '2rem' }}>
+          <p className="v2-eyebrow">{SITE_NAME}</p>
+          <h1 className="v2-h1">
+            Explore football.<br />
             Test what you know.
           </h1>
-          <p className="hero__subcopy hero__subcopy--lead">
+          <p className="v2-p v2-p--lead">
             Search verified player, club, and league profiles, discover connections across the game,
             and play quizzes built from structured football data.
           </p>
 
-          <div className="hero__search" role="search">
-            <button type="button" className="hero__search-btn" onClick={openGlobalSearch}>
-              <span className="hero__search-icon" aria-hidden="true">
-                ⌕
-              </span>
-              <span className="hero__search-label">Search players, clubs, and leagues</span>
+          <div className="v2-flex v2-gap-md v2-mb-lg" style={{ flexWrap: 'wrap' }}>
+            <button type="button" className="v2-btn v2-btn--primary v2-btn--lg" onClick={openGlobalSearch}>
+              <span aria-hidden="true">⌕</span>
+              Search players, clubs, leagues
             </button>
+            <Link to="/browse" className="v2-btn v2-btn--lg">Explore players</Link>
+            <Link to="/teams" className="v2-btn v2-btn--lg">Explore clubs</Link>
+            <Link to="/quiz" className="v2-btn v2-btn--secondary v2-btn--lg">Take a quiz</Link>
           </div>
 
-          <div className="hero__actions hero__actions--inline">
-            <Link to="/browse" className="btn btn--primary btn--large">
-              Explore players
+          <div className="v2-stat-grid" style={{ marginTop: '2rem' }}>
+            <div className="v2-stat">
+              <p className="v2-stat__value">{playerCount}</p>
+              <p className="v2-stat__label">Players</p>
+            </div>
+            <div className="v2-stat">
+              <p className="v2-stat__value">{DATASET_META.teamCount}</p>
+              <p className="v2-stat__label">Clubs</p>
+            </div>
+            <div className="v2-stat">
+              <p className="v2-stat__value">{DATASET_META.leagueCount}</p>
+              <p className="v2-stat__label">Leagues</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="v2-section">
+          <div className="v2-grid v2-grid--4">
+            <Link to="/quiz" className="v2-card">
+              <h3 className="v2-card__title">Player quizzes</h3>
+              <p className="v2-card__meta">Clues, career paths, and fair answer matching</p>
             </Link>
-            <Link to="/teams" className="btn btn--secondary btn--large">
-              Explore clubs
+            <Link to="/club-quiz" className="v2-card">
+              <h3 className="v2-card__title">Club quizzes</h3>
+              <p className="v2-card__meta">Stadiums, rivalries, history, and identity</p>
             </Link>
-            <Link to="/quiz" className="btn btn--ghost btn--large">
-              Take a quiz
+            <Link to="/daily" className="v2-card">
+              <h3 className="v2-card__title">Daily challenge</h3>
+              <p className="v2-card__meta">Deterministic set of questions each day</p>
+            </Link>
+            <Link to="/leagues" className="v2-card">
+              <h3 className="v2-card__title">Leagues</h3>
+              <p className="v2-card__meta">Explore verified league profiles</p>
             </Link>
           </div>
-          <RandomFootballJourney variant="inline" className="hero__journey-cta" />
+        </section>
 
-          <dl className="hero__stats hero__scoreboard" aria-label="Coverage at a glance">
-            <div>
-              <dt>{playerCount}</dt>
-              <dd>Players</dd>
+        <RandomFootballJourney variant="banner" />
+
+        <section className="v2-section">
+          <div className="v2-section__header">
+            <h2 className="v2-section__title">Featured discovery</h2>
+          </div>
+          <Suspense fallback={<PageFallback label="Loading picks…" />}>
+            <HomePopularNow />
+          </Suspense>
+        </section>
+
+        <section className="v2-section">
+          <Suspense fallback={<PageFallback label="Loading featured pick…" />}>
+            <HomeSpotlight />
+          </Suspense>
+        </section>
+
+        <footer className="v2-footer">
+          <div className="v2-container">
+            <div className="v2-footer__grid">
+              <div>
+                <p className="v2-eyebrow">FootyCompass</p>
+                <p className="v2-p">Explore football. Test what you know.</p>
+              </div>
+              <div className="v2-footer__links">
+                <Link to="/browse">Explore players</Link>
+                <Link to="/teams">Explore clubs</Link>
+                <Link to="/leagues">Leagues</Link>
+                <Link to="/quiz">Player quiz</Link>
+                <Link to="/club-quiz">Club quiz</Link>
+                <Link to="/daily">Daily challenge</Link>
+                <Link to="/about">About</Link>
+                <Link to="/contact">Contact</Link>
+                <Link to="/privacy">Privacy</Link>
+                <Link to="/terms">Terms</Link>
+                <Link to="/editorial">Data &amp; editorial</Link>
+              </div>
             </div>
-            <div>
-              <dt>{DATASET_META.teamCount}</dt>
-              <dd>Clubs</dd>
-            </div>
-            <div>
-              <dt>{DATASET_META.leagueCount}</dt>
-              <dd>Leagues</dd>
-            </div>
-          </dl>
-        </div>
-
-        <aside className="hero-preview" aria-label="Start here">
-          <p className="hero-preview__label">Start here</p>
-          <Link to="/quiz" className="hero-preview__item">
-            <span className="hero-preview__mode">Player quizzes</span>
-            <span className="hero-preview__desc">Clues, career paths, and fair answer matching</span>
-          </Link>
-          <Link to="/club-quiz" className="hero-preview__item">
-            <span className="hero-preview__mode">Club quizzes</span>
-            <span className="hero-preview__desc">Stadiums, rivalries, history, and identity</span>
-          </Link>
-          <Link to="/daily" className="hero-preview__item">
-            <span className="hero-preview__mode">Daily challenge</span>
-            <span className="hero-preview__desc">A deterministic set of questions each day</span>
-          </Link>
-        </aside>
-      </section>
-
-      <HomeQuickNav />
-
-      <RandomFootballJourney variant="banner" />
-
-      <Suspense fallback={<PageFallback label="Loading picks…" />}>
-        <HomePopularNow />
-      </Suspense>
-
-      <Suspense fallback={<PageFallback label="Loading featured pick…" />}>
-        <HomeSpotlight />
-      </Suspense>
-
-      <footer className="home-footer-trust">
-        <HomeTrustStrip />
-      </footer>
+          </div>
+        </footer>
+      </div>
     </div>
   );
 }

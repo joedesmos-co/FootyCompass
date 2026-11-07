@@ -842,12 +842,12 @@ function QuizModeLoaded({ registry, teamById, leagueById }) {
   }, [feedback]);
 
   return (
-    <div className="page quiz">
+    <div className="v2-page"><div className="v2-container">
       <QuizSubNav />
 
-      <header className="page-header">
-        <h1>Player quiz</h1>
-        <p className="page-header__lead">
+      <header className="v2-section" style="margin-top: 1rem;">
+        <h1 className="v2-h1">Player quiz</h1>
+        <p className="v2-p v2-p--lead">
           Guess the player from hints — pick a league, club, or nation, set difficulty, and build a
           streak. End a session anytime to review misses and what to study next.
         </p>
@@ -1612,6 +1612,7 @@ function QuizModeLoaded({ registry, teamById, leagueById }) {
           </>
         )}
       </section>
+    </div>
     </div>
   );
 }
