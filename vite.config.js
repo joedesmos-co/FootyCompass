@@ -1,27 +1,21 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
   build: {
+    target: 'es2020',
     rollupOptions: {
       output: {
         manualChunks(id) {
           if (id.includes('/node_modules/')) return 'vendor';
-          // sample-data first — must stay isolated (nationalTeamData imports it).
-          if (id.includes('/src/data/sampleData')) return 'sample-data';
-          if (
-            id.includes('/src/data/contentManifest') ||
-            id.includes('/src/data/leagueManifest') ||
-            id.includes('/src/data/datasetMeta') ||
-            id.includes('/src/data/worldCupQuizConstants')
-          ) {
-            return 'content-manifest';
-          }
+          if (id.includes('/src/data/football.json')) return 'football-data';
           return undefined;
         },
       },
     },
   },
-})
+  server: {
+    port: 5173,
+  },
+});

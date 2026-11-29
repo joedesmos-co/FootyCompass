@@ -1,0 +1,72 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { clubGuides, historyFeatures, beginnerGuides, rivalries } from '../src/content/articles.js';
+
+const ROOT = process.cwd();
+const data = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/football.json'), 'utf8'));
+const DATA_AS_OF = data.meta.retrievedAt || '2026-11-29';
+
+const staticRoutes = [
+  { path: '/', priority: 1, changefreq: 'weekly', type: 'home' },
+  { path: '/explore', priority: 0.9, changefreq: 'weekly', type: 'hub' },
+  { path: '/explore/players', priority: 0.8, changefreq: 'weekly', type: 'directory' },
+  { path: '/explore/clubs', priority: 0.8, changefreq: 'weekly', type: 'directory' },
+  { path: '/explore/leagues', priority: 0.8, changefreq: 'weekly', type: 'directory' },
+  { path: '/connections', priority: 0.8, changefreq: 'weekly', type: 'explorer' },
+  { path: '/search', priority: 0.1, changefreq: 'monthly', type: 'search', indexable: false },
+  { path: '/play', priority: 0.9, changefreq: 'weekly', type: 'hub' },
+  { path: '/play/daily', priority: 0.9, changefreq: 'daily', type: 'game' },
+  { path: '/play/career-guess', priority: 0.8, changefreq: 'monthly', type: 'game' },
+  { path: '/play/mystery-player', priority: 0.8, changefreq: 'monthly', type: 'game' },
+  { path: '/play/club-mastery', priority: 0.8, changefreq: 'monthly', type: 'game' },
+  { path: '/tools', priority: 0.8, changefreq: 'monthly', type: 'hub' },
+  { path: '/tools/xi-builder', priority: 0.8, changefreq: 'monthly', type: 'tool' },
+  { path: '/tools/dream-team', priority: 0.8, changefreq: 'monthly', type: 'tool' },
+  { path: '/learn', priority: 0.9, changefreq: 'weekly', type: 'hub' },
+  { path: '/learn/club-guides', priority: 0.8, changefreq: 'monthly', type: 'directory' },
+  { path: '/learn/history', priority: 0.8, changefreq: 'monthly', type: 'directory' },
+  { path: '/learn/beginners', priority: 0.8, changefreq: 'monthly', type: 'directory' },
+  { path: '/about', priority: 0.4, changefreq: 'yearly', type: 'trust' },
+  { path: '/contact', priority: 0.3, changefreq: 'yearly', type: 'trust' },
+  { path: '/privacy', priority: 0.2, changefreq: 'yearly', type: 'legal' },
+  { path: '/terms', priority: 0.2, changefreq: 'yearly', type: 'legal' },
+  { path: '/sources', priority: 0.5, changefreq: 'monthly', type: 'trust' },
+  { path: '/editorial', priority: 0.4, changefreq: 'monthly', type: 'trust' },
+  { path: '/404', priority: 0.01, changefreq: 'yearly', type: 'error', indexable: false },
+];
+
+const routes = [...staticRoutes];
+
+for (const player of data.players) {
+  routes.push({ path: `/players/${player.id}`, priority: 0.7, changefreq: 'monthly', type: 'player' });
+}
+const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
+const rivalryIds = new Set(Object.keys(rivalries || {}));
+for (const club of data.clubs.filter((item) => item.playerCount >= 3)) {
+  const eligible = club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0));
+  routes.push({ path: `/clubs/${club.id}`, priority: club.playerCount >= 10 ? 0.8 : 0.7, changefreq: 'monthly', type: 'club', indexable: eligible });
+}
+for (const league of data.leagues) {
+  routes.push({ path: `/leagues/${league.id}`, priority: 0.8, changefreq: 'monthly', type: 'league' });
+}
+for (const article of [...clubGuides, ...historyFeatures, ...beginnerGuides]) {
+  routes.push({ path: article.href, priority: 0.7, changefreq: 'monthly', type: 'article' });
+}
+
+const seen = new Set();
+const unique = routes.filter((route) => {
+  if (seen.has(route.path)) return false;
+  seen.add(route.path);
+  return true;
+});
+
+const output = {
+  generatedAt: new Date().toISOString(),
+  dataAsOf: DATA_AS_OF,
+  total: unique.length,
+  indexable: unique.filter((route) => route.indexable !== false).length,
+  routes: unique,
+};
+
+await fs.writeFile(path.join(ROOT, 'src/data/routes.json'), JSON.stringify(output, null, 2));
+console.log(`routes: ${unique.length} total, ${output.indexable} indexable`);

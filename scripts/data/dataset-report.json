@@ -1,0 +1,1835 @@
+{
+  "stats": {
+    "players": 142,
+    "clubs": 315,
+    "leagues": 9,
+    "supportedClubs": 52,
+    "playersWithDatedSpells": 142,
+    "playersWithFourPlusClubs": 91,
+    "totalClubSpells": 715,
+    "womenPlayers": 12,
+    "droppedPlayers": 0,
+    "overlappingSpells": 94,
+    "excludedSpells": 3,
+    "generatedAt": "2026-11-29T22:40:25.177Z",
+    "retrievedAt": "2026-11-29"
+  },
+  "unresolved": [],
+  "droppedPlayers": [],
+  "excludedSpells": [
+    {
+      "player": "Alfredo Di Stéfano",
+      "club": "Boca Juniors",
+      "qid": "Q170703",
+      "reason": "Wikidata places Di Stéfano at Boca Juniors in the same years as his documented River Plate career. The conflicting statement is excluded pending source review."
+    },
+    {
+      "player": "Mia Hamm",
+      "club": "magicJack",
+      "qid": "Q312181",
+      "reason": "The magicJack statement appears to conflate the later franchise with Washington Freedom. No magicJack spell is included for Mia Hamm."
+    },
+    {
+      "player": "Abby Wambach",
+      "club": "magicJack",
+      "qid": "Q312181",
+      "reason": "The early magicJack statement appears to be a franchise-history conflation. The 2011 spell is kept; the 2002–04 record is excluded."
+    }
+  ],
+  "overlappingSpellCount": 94,
+  "thinPlayers": [
+    {
+      "id": "carles-puyol",
+      "name": "Carles Puyol",
+      "spells": 1
+    },
+    {
+      "id": "jamal-musiala",
+      "name": "Jamal Musiala",
+      "spells": 1
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "spells": 1
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "spells": 1
+    },
+    {
+      "id": "pedri",
+      "name": "Pedri",
+      "spells": 1
+    },
+    {
+      "id": "lamine-yamal",
+      "name": "Lamine Yamal",
+      "spells": 1
+    },
+    {
+      "id": "alphonso-davies",
+      "name": "Alphonso Davies",
+      "spells": 1
+    },
+    {
+      "id": "ryan-giggs",
+      "name": "Ryan Giggs",
+      "spells": 1
+    },
+    {
+      "id": "paolo-maldini",
+      "name": "Paolo Maldini",
+      "spells": 1
+    },
+    {
+      "id": "francesco-totti",
+      "name": "Francesco Totti",
+      "spells": 1
+    },
+    {
+      "id": "franco-baresi",
+      "name": "Franco Baresi",
+      "spells": 1
+    },
+    {
+      "id": "lev-yashin",
+      "name": "Lev Yashin",
+      "spells": 1
+    },
+    {
+      "id": "mia-hamm",
+      "name": "Mia Hamm",
+      "spells": 1
+    },
+    {
+      "id": "aitana-bonmati",
+      "name": "Aitana Bonmatí",
+      "spells": 1
+    },
+    {
+      "id": "wendie-renard",
+      "name": "Wendie Renard",
+      "spells": 1
+    }
+  ],
+  "clubsWithOnePlayer": [
+    {
+      "id": "molde",
+      "name": "Molde FK"
+    },
+    {
+      "id": "birmingham-city",
+      "name": "Birmingham City"
+    },
+    {
+      "id": "al-mokawloon-al-arab",
+      "name": "Al Mokawloon Al Arab SC"
+    },
+    {
+      "id": "basel",
+      "name": "FC Basel"
+    },
+    {
+      "id": "trabzonspor",
+      "name": "Trabzonspor"
+    },
+    {
+      "id": "leyton-orient",
+      "name": "Leyton Orient"
+    },
+    {
+      "id": "millwall",
+      "name": "Millwall"
+    },
+    {
+      "id": "norwich-city",
+      "name": "Norwich City"
+    },
+    {
+      "id": "lech-poznan",
+      "name": "Lech Poznań"
+    },
+    {
+      "id": "znicz-pruszkow",
+      "name": "Znicz Pruszków"
+    },
+    {
+      "id": "chicago-fire",
+      "name": "Chicago Fire"
+    },
+    {
+      "id": "hsk-zrinjski-mostar",
+      "name": "Zrinjski Mostar"
+    },
+    {
+      "id": "nk-inter-zapresic",
+      "name": "NK Inter Zaprešić"
+    },
+    {
+      "id": "gnk-dinamo-zagreb",
+      "name": "Dinamo Zagreb"
+    },
+    {
+      "id": "lyon",
+      "name": "Lyon"
+    },
+    {
+      "id": "club-nacional-de-football",
+      "name": "Nacional"
+    },
+    {
+      "id": "emirates-club",
+      "name": "Emirates Club"
+    },
+    {
+      "id": "bahia",
+      "name": "Bahia"
+    },
+    {
+      "id": "pumas-unam",
+      "name": "Pumas UNAM"
+    },
+    {
+      "id": "vancouver-whitecaps",
+      "name": "Vancouver Whitecaps"
+    },
+    {
+      "id": "rb-leipzig",
+      "name": "RB Leipzig"
+    },
+    {
+      "id": "metz",
+      "name": "Metz"
+    },
+    {
+      "id": "internacional",
+      "name": "Internacional"
+    },
+    {
+      "id": "sbv-vitesse",
+      "name": "SBV Vitesse"
+    },
+    {
+      "id": "novara",
+      "name": "Novara"
+    },
+    {
+      "id": "k-r-c-genk",
+      "name": "K.R.C. Genk"
+    },
+    {
+      "id": "racing-club",
+      "name": "Racing Club"
+    },
+    {
+      "id": "como",
+      "name": "Como"
+    },
+    {
+      "id": "cagliari",
+      "name": "Cagliari"
+    },
+    {
+      "id": "royal-charleroi",
+      "name": "Royal Charleroi"
+    },
+    {
+      "id": "sheffield-united",
+      "name": "Sheffield United"
+    },
+    {
+      "id": "northampton-town",
+      "name": "Northampton Town"
+    },
+    {
+      "id": "queens-park-rangers",
+      "name": "Queens Park Rangers"
+    },
+    {
+      "id": "burnley",
+      "name": "Burnley"
+    },
+    {
+      "id": "olhanense",
+      "name": "S.C. Olhanense"
+    },
+    {
+      "id": "u-d-leiria",
+      "name": "U.D. Leiria"
+    },
+    {
+      "id": "rio-ave",
+      "name": "Rio Ave"
+    },
+    {
+      "id": "lokomotiv-moscow",
+      "name": "FC Lokomotiv Moscow"
+    },
+    {
+      "id": "rustavi",
+      "name": "FC Rustavi"
+    },
+    {
+      "id": "rubin-kazan",
+      "name": "Rubin Kazan"
+    },
+    {
+      "id": "dinamo-batumi",
+      "name": "FC Dinamo Batumi"
+    },
+    {
+      "id": "queretaro",
+      "name": "Querétaro"
+    },
+    {
+      "id": "ravenna-sport",
+      "name": "S.C. Ravenna Sport"
+    },
+    {
+      "id": "america",
+      "name": "America"
+    },
+    {
+      "id": "fort-lauderdale-strikers",
+      "name": "Fort Lauderdale Strikers"
+    },
+    {
+      "id": "adelaide-united",
+      "name": "Adelaide United"
+    },
+    {
+      "id": "mogi-mirim-esporte-clube",
+      "name": "Mogi Mirim Esporte Clube"
+    },
+    {
+      "id": "associacao-desportiva-sao-caetano",
+      "name": "Associação Desportiva São Caetano"
+    },
+    {
+      "id": "aek-athens",
+      "name": "AEK Athens"
+    },
+    {
+      "id": "deportivo-de-a-coruna",
+      "name": "Deportivo de A Coruña"
+    },
+    {
+      "id": "bunyodkor",
+      "name": "F.C. Bunyodkor"
+    },
+    {
+      "id": "santa-cruz-futebol-clube",
+      "name": "Santa Cruz Futebol Clube"
+    },
+    {
+      "id": "kabuscorp",
+      "name": "Kabuscorp"
+    },
+    {
+      "id": "paulista-futebol-clube",
+      "name": "Paulista Futebol Clube"
+    },
+    {
+      "id": "preston-north-end",
+      "name": "Preston North End"
+    },
+    {
+      "id": "swansea-city-a",
+      "name": "Swansea City"
+    },
+    {
+      "id": "dc-united",
+      "name": "D.C. United"
+    },
+    {
+      "id": "derby-county",
+      "name": "Derby County"
+    },
+    {
+      "id": "hfc-haarlem",
+      "name": "HFC Haarlem"
+    },
+    {
+      "id": "levante",
+      "name": "Levante"
+    },
+    {
+      "id": "washington-diplomats",
+      "name": "Washington Diplomats"
+    },
+    {
+      "id": "tsv-1861-nordlingen",
+      "name": "TSV 1861 Nördlingen"
+    },
+    {
+      "id": "borussia-monchengladbach",
+      "name": "Borussia Mönchengladbach"
+    },
+    {
+      "id": "08-homburg",
+      "name": "FC 08 Homburg"
+    },
+    {
+      "id": "1-kaiserslautern",
+      "name": "1. FC Kaiserslautern"
+    },
+    {
+      "id": "shabab-alahli-dubai-club",
+      "name": "Shabab AlAhli Dubai Club"
+    },
+    {
+      "id": "reggina-1914",
+      "name": "AS Reggina 1914"
+    },
+    {
+      "id": "sydney",
+      "name": "Sydney"
+    },
+    {
+      "id": "padova",
+      "name": "Calcio Padova"
+    },
+    {
+      "id": "dukla-prague",
+      "name": "Dukla Prague"
+    },
+    {
+      "id": "sparta-prague",
+      "name": "AC Sparta Prague"
+    },
+    {
+      "id": "viktoria-plzen",
+      "name": "FC Viktoria Plzeň"
+    },
+    {
+      "id": "dukla-prague-q2757426",
+      "name": "FK Dukla Prague"
+    },
+    {
+      "id": "malmo-ff",
+      "name": "Malmö FF"
+    },
+    {
+      "id": "dynamo-kyiv",
+      "name": "FC Dynamo Kyiv"
+    },
+    {
+      "id": "mallorca",
+      "name": "Mallorca"
+    },
+    {
+      "id": "antalyaspor",
+      "name": "Antalyaspor"
+    },
+    {
+      "id": "konyaspor",
+      "name": "Konyaspor"
+    },
+    {
+      "id": "qatar",
+      "name": "Qatar SC"
+    },
+    {
+      "id": "en-avant-de-guingamp",
+      "name": "En Avant de Guingamp"
+    },
+    {
+      "id": "shanghai-shenhua",
+      "name": "Shanghai Shenhua"
+    },
+    {
+      "id": "le-mans",
+      "name": "Le Mans"
+    },
+    {
+      "id": "cf-montreal",
+      "name": "CF Montréal"
+    },
+    {
+      "id": "phoenix-rising",
+      "name": "Phoenix Rising"
+    },
+    {
+      "id": "levallois",
+      "name": "Levallois SC"
+    },
+    {
+      "id": "bong-range-united",
+      "name": "Bong Range United"
+    },
+    {
+      "id": "mighty-barrolle",
+      "name": "Mighty Barrolle"
+    },
+    {
+      "id": "invincible-eleven",
+      "name": "Invincible Eleven"
+    },
+    {
+      "id": "tonnerre-yaounde",
+      "name": "Tonnerre Yaoundé"
+    },
+    {
+      "id": "al-jazira-club",
+      "name": "Al Jazira Club"
+    },
+    {
+      "id": "k-s-k-beveren",
+      "name": "K.S.K. Beveren"
+    },
+    {
+      "id": "metalurh-donetsk",
+      "name": "FC Metalurh Donetsk"
+    },
+    {
+      "id": "qingdao",
+      "name": "Qingdao"
+    },
+    {
+      "id": "asec-mimosas",
+      "name": "ASEC Mimosas"
+    },
+    {
+      "id": "boston-minutemen",
+      "name": "Boston Minutemen"
+    },
+    {
+      "id": "toronto-blizzard",
+      "name": "Toronto Blizzard"
+    },
+    {
+      "id": "las-vegas-quicksilvers",
+      "name": "Las Vegas Quicksilvers"
+    },
+    {
+      "id": "u-i-tomar",
+      "name": "U.F.C.I. Tomar"
+    },
+    {
+      "id": "new-jersey-americans",
+      "name": "New Jersey Americans"
+    },
+    {
+      "id": "club-atletico-banfield",
+      "name": "Club Atlético Banfield"
+    },
+    {
+      "id": "club-atletico-talleres-de-remedios-de-escalada",
+      "name": "Club Atlético Talleres de Remedios de Escalada"
+    },
+    {
+      "id": "al-arabi",
+      "name": "Al-Arabi SC"
+    },
+    {
+      "id": "club-atletico-rosario-central",
+      "name": "Club Atlético Rosario Central"
+    },
+    {
+      "id": "sporting-de-gijon",
+      "name": "Sporting de Gijón"
+    },
+    {
+      "id": "melbourne-city",
+      "name": "Melbourne City"
+    },
+    {
+      "id": "sd-eibar",
+      "name": "SD Eibar"
+    },
+    {
+      "id": "stade-malherbe-caen",
+      "name": "Stade Malherbe Caen"
+    },
+    {
+      "id": "us-boulogne",
+      "name": "US Boulogne"
+    },
+    {
+      "id": "r-anderlecht",
+      "name": "R.S.C. Anderlecht"
+    },
+    {
+      "id": "pedrabranca-futebol-clube",
+      "name": "Pedrabranca Futebol Clube"
+    },
+    {
+      "id": "uniao-sao-joao-e-c",
+      "name": "União São João E.C."
+    },
+    {
+      "id": "blackburn-rovers",
+      "name": "Blackburn Rovers"
+    },
+    {
+      "id": "newcastle-united",
+      "name": "Newcastle United"
+    },
+    {
+      "id": "kispest-honved",
+      "name": "Kispest-Honvéd"
+    },
+    {
+      "id": "millonarios",
+      "name": "Millonarios"
+    },
+    {
+      "id": "club-atletico-huracan",
+      "name": "Club Atlético Huracán"
+    },
+    {
+      "id": "junior-de-barranquilla",
+      "name": "Junior de Barranquilla"
+    },
+    {
+      "id": "associacao-atletica-portuguesa",
+      "name": "Associação Atlética Portuguesa"
+    },
+    {
+      "id": "olaria-atletico-clube",
+      "name": "Olaria Atlético Clube"
+    },
+    {
+      "id": "kashima-antlers",
+      "name": "Kashima Antlers"
+    },
+    {
+      "id": "hvidovre",
+      "name": "Hvidovre IF"
+    },
+    {
+      "id": "gladsaxe-hero",
+      "name": "Gladsaxe-Hero"
+    },
+    {
+      "id": "hong-kong-rangers",
+      "name": "Hong Kong Rangers"
+    },
+    {
+      "id": "nuneaton-town",
+      "name": "Nuneaton Town"
+    },
+    {
+      "id": "sea-bee",
+      "name": "Sea Bee"
+    },
+    {
+      "id": "hibernian",
+      "name": "Hibernian"
+    },
+    {
+      "id": "tobermore-united",
+      "name": "Tobermore United"
+    },
+    {
+      "id": "cork-celtic",
+      "name": "Cork Celtic"
+    },
+    {
+      "id": "stockport-county",
+      "name": "Stockport County"
+    },
+    {
+      "id": "dunstable-town",
+      "name": "Dunstable Town"
+    },
+    {
+      "id": "jewish-guild",
+      "name": "Jewish Guild"
+    },
+    {
+      "id": "bournemouth",
+      "name": "Bournemouth"
+    },
+    {
+      "id": "queensland-lions",
+      "name": "Queensland Lions"
+    },
+    {
+      "id": "fulham",
+      "name": "Fulham"
+    },
+    {
+      "id": "san-jose-earthquakes",
+      "name": "San Jose Earthquakes"
+    },
+    {
+      "id": "san-jose-earthquakes-q575370",
+      "name": "San Jose Earthquakes"
+    },
+    {
+      "id": "auxerre",
+      "name": "Auxerre"
+    },
+    {
+      "id": "montpellier-herault-sport-club",
+      "name": "Montpellier Hérault Sport Club"
+    },
+    {
+      "id": "nimes-olympique",
+      "name": "Nîmes Olympique"
+    },
+    {
+      "id": "leeds-united",
+      "name": "Leeds United"
+    },
+    {
+      "id": "martigues",
+      "name": "FC Martigues"
+    },
+    {
+      "id": "bologna-1909",
+      "name": "Bologna F.C. 1909"
+    },
+    {
+      "id": "ascoli-1898",
+      "name": "Ascoli Calcio 1898"
+    },
+    {
+      "id": "malaga",
+      "name": "Málaga"
+    },
+    {
+      "id": "den-bosch",
+      "name": "FC Den Bosch"
+    },
+    {
+      "id": "ad-fafe",
+      "name": "AD Fafe"
+    },
+    {
+      "id": "kjobenhavns-boldklub",
+      "name": "Kjøbenhavns Boldklub"
+    },
+    {
+      "id": "al-rayyan",
+      "name": "Al-Rayyan"
+    },
+    {
+      "id": "hogaborgs",
+      "name": "Högaborgs BK"
+    },
+    {
+      "id": "helsingborgs",
+      "name": "Helsingborgs IF"
+    },
+    {
+      "id": "raa",
+      "name": "Råå IF"
+    },
+    {
+      "id": "los-angeles-sol",
+      "name": "Los Angeles Sol"
+    },
+    {
+      "id": "gold-pride",
+      "name": "FC Gold Pride"
+    },
+    {
+      "id": "santos-q1321034",
+      "name": "Santos"
+    },
+    {
+      "id": "rosengard",
+      "name": "FC Rosengård"
+    },
+    {
+      "id": "umea-ik-q20792292",
+      "name": "Umeå IK"
+    },
+    {
+      "id": "tyreso-ff",
+      "name": "Tyresö FF"
+    },
+    {
+      "id": "orlando-pride",
+      "name": "Orlando Pride"
+    },
+    {
+      "id": "philadelphia-independence",
+      "name": "Philadelphia Independence"
+    },
+    {
+      "id": "perth-glory",
+      "name": "Perth Glory"
+    },
+    {
+      "id": "gotham",
+      "name": "Gotham"
+    },
+    {
+      "id": "chelsea-women",
+      "name": "Chelsea F.C. Women"
+    },
+    {
+      "id": "1-ffc-turbine-potsdam",
+      "name": "1. FFC Turbine Potsdam"
+    },
+    {
+      "id": "stab-k-kvinner",
+      "name": "Stabæk Fotball Kvinner"
+    },
+    {
+      "id": "levante-women",
+      "name": "Levante UD Women"
+    },
+    {
+      "id": "london-city-lionesses",
+      "name": "London City Lionesses"
+    },
+    {
+      "id": "manchester-city-w",
+      "name": "Manchester City W.F.C."
+    },
+    {
+      "id": "liverpool-women",
+      "name": "Liverpool F.C. Women"
+    },
+    {
+      "id": "sunderland-a-women",
+      "name": "Sunderland A.F.C. Women"
+    },
+    {
+      "id": "everton-women",
+      "name": "Everton F.C. Women"
+    },
+    {
+      "id": "hacken-ff",
+      "name": "BK Häcken FF"
+    },
+    {
+      "id": "atlanta-beat",
+      "name": "Atlanta Beat"
+    },
+    {
+      "id": "saint-louis-athletica",
+      "name": "Saint Louis Athletica"
+    },
+    {
+      "id": "philadelphia-charge",
+      "name": "Philadelphia Charge"
+    },
+    {
+      "id": "nottingham-forest-women",
+      "name": "Nottingham Forest Women"
+    },
+    {
+      "id": "doncaster-rovers-belles-l",
+      "name": "Doncaster Rovers Belles L.F.C."
+    },
+    {
+      "id": "bristol-city-w",
+      "name": "Bristol City W.F.C."
+    },
+    {
+      "id": "reading",
+      "name": "Reading"
+    },
+    {
+      "id": "wolfsburg-q285131",
+      "name": "Wolfsburg"
+    },
+    {
+      "id": "manchester-united-w",
+      "name": "Manchester United W.F.C."
+    }
+  ],
+  "players": [
+    {
+      "id": "lionel-messi",
+      "qid": "Q615",
+      "name": "Lionel Messi",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "qid": "Q11571",
+      "name": "Cristiano Ronaldo",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "kylian-mbappe",
+      "qid": "Q21621995",
+      "name": "Kylian Mbappé",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "erling-haaland",
+      "qid": "Q28967995",
+      "name": "Erling Haaland",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "jude-bellingham",
+      "qid": "Q66241169",
+      "name": "Jude Bellingham",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "vinicius-junior",
+      "qid": "Q28973866",
+      "name": "Vinícius Júnior",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "mohamed-salah",
+      "qid": "Q1354960",
+      "name": "Mohamed Salah",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "qid": "Q357984",
+      "name": "Kevin De Bruyne",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "rodri",
+      "qid": "Q20994118",
+      "name": "Rodri",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "harry-kane",
+      "qid": "Q969725",
+      "name": "Harry Kane",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "robert-lewandowski",
+      "qid": "Q151269",
+      "name": "Robert Lewandowski",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "luka-modric",
+      "qid": "Q483837",
+      "name": "Luka Modrić",
+      "spells": 6,
+      "role": "MF"
+    },
+    {
+      "id": "toni-kroos",
+      "qid": "Q131234",
+      "name": "Toni Kroos",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "sergio-ramos",
+      "qid": "Q483309",
+      "name": "Sergio Ramos",
+      "spells": 5,
+      "role": "DF"
+    },
+    {
+      "id": "karim-benzema",
+      "qid": "Q1912",
+      "name": "Karim Benzema",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "gareth-bale",
+      "qid": "Q184586",
+      "name": "Gareth Bale",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "neymar",
+      "qid": "Q142794",
+      "name": "Neymar",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "luis-suarez",
+      "qid": "Q26517",
+      "name": "Luis Suárez",
+      "spells": 9,
+      "role": "FW"
+    },
+    {
+      "id": "sergio-busquets",
+      "qid": "Q49704",
+      "name": "Sergio Busquets",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "andres-iniesta",
+      "qid": "Q43729",
+      "name": "Andrés Iniesta",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "xavi",
+      "qid": "Q17500",
+      "name": "Xavi",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "gerard-pique",
+      "qid": "Q17507",
+      "name": "Gerard Piqué",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "carles-puyol",
+      "qid": "Q17158",
+      "name": "Carles Puyol",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "dani-alves",
+      "qid": "Q172720",
+      "name": "Dani Alves",
+      "spells": 8,
+      "role": "DF"
+    },
+    {
+      "id": "manuel-neuer",
+      "qid": "Q107365",
+      "name": "Manuel Neuer",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "thomas-muller",
+      "qid": "Q43666",
+      "name": "Thomas Müller",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "jamal-musiala",
+      "qid": "Q96072055",
+      "name": "Jamal Musiala",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "joshua-kimmich",
+      "qid": "Q13865408",
+      "name": "Joshua Kimmich",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "virgil-van-dijk",
+      "qid": "Q133903",
+      "name": "Virgil van Dijk",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "sadio-mane",
+      "qid": "Q209942",
+      "name": "Sadio Mané",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "alisson-becker",
+      "qid": "Q18237361",
+      "name": "Alisson Becker",
+      "spells": 3,
+      "role": "GK"
+    },
+    {
+      "id": "trent-alexander-arnold",
+      "qid": "Q27569376",
+      "name": "Trent Alexander-Arnold",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "bukayo-saka",
+      "qid": "Q59306386",
+      "name": "Bukayo Saka",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "martin-odegaard",
+      "qid": "Q16902219",
+      "name": "Martin Ødegaard",
+      "spells": 6,
+      "role": "MF"
+    },
+    {
+      "id": "declan-rice",
+      "qid": "Q30007142",
+      "name": "Declan Rice",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "phil-foden",
+      "qid": "Q30729096",
+      "name": "Phil Foden",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "bernardo-silva",
+      "qid": "Q15521306",
+      "name": "Bernardo Silva",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "bruno-fernandes",
+      "qid": "Q4979316",
+      "name": "Bruno Fernandes",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "paul-pogba",
+      "qid": "Q129027",
+      "name": "Paul Pogba",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "antoine-griezmann",
+      "qid": "Q455462",
+      "name": "Antoine Griezmann",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "eden-hazard",
+      "qid": "Q214204",
+      "name": "Eden Hazard",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "thibaut-courtois",
+      "qid": "Q73360",
+      "name": "Thibaut Courtois",
+      "spells": 4,
+      "role": "GK"
+    },
+    {
+      "id": "lautaro-martinez",
+      "qid": "Q21484126",
+      "name": "Lautaro Martínez",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "nicolo-barella",
+      "qid": "Q20090225",
+      "name": "Nicolò Barella",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "rafael-leao",
+      "qid": "Q30055335",
+      "name": "Rafael Leão",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "victor-osimhen",
+      "qid": "Q25253293",
+      "name": "Victor Osimhen",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "achraf-hakimi",
+      "qid": "Q26932598",
+      "name": "Achraf Hakimi",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "marquinhos",
+      "qid": "Q39230",
+      "name": "Marquinhos",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "pedri",
+      "qid": "Q66606355",
+      "name": "Pedri",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "lamine-yamal",
+      "qid": "Q113704154",
+      "name": "Lamine Yamal",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "son-heung-min",
+      "qid": "Q439722",
+      "name": "Son Heung-min",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "christian-pulisic",
+      "qid": "Q22279773",
+      "name": "Christian Pulisic",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "alphonso-davies",
+      "qid": "Q23540953",
+      "name": "Alphonso Davies",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "florian-wirtz",
+      "qid": "Q94699949",
+      "name": "Florian Wirtz",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "cole-palmer",
+      "qid": "Q99760796",
+      "name": "Cole Palmer",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "ruben-dias",
+      "qid": "Q21621168",
+      "name": "Rúben Dias",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "kyle-walker",
+      "qid": "Q59108",
+      "name": "Kyle Walker",
+      "spells": 9,
+      "role": "DF"
+    },
+    {
+      "id": "jan-oblak",
+      "qid": "Q2058682",
+      "name": "Jan Oblak",
+      "spells": 6,
+      "role": "GK"
+    },
+    {
+      "id": "mike-maignan",
+      "qid": "Q17274709",
+      "name": "Mike Maignan",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "khvicha-kvaratskhelia",
+      "qid": "Q61780902",
+      "name": "Khvicha Kvaratskhelia",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "pele",
+      "qid": "Q12897",
+      "name": "Pelé",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "diego-maradona",
+      "qid": "Q17515",
+      "name": "Diego Maradona",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "ronaldo-nazario",
+      "qid": "Q529207",
+      "name": "Ronaldo Nazário",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "ronaldinho",
+      "qid": "Q39444",
+      "name": "Ronaldinho",
+      "spells": 9,
+      "role": "FW"
+    },
+    {
+      "id": "romario",
+      "qid": "Q178649",
+      "name": "Romário",
+      "spells": 16,
+      "role": "FW"
+    },
+    {
+      "id": "rivaldo",
+      "qid": "Q483577",
+      "name": "Rivaldo",
+      "spells": 16,
+      "role": "MF"
+    },
+    {
+      "id": "kaka",
+      "qid": "Q531814",
+      "name": "Kaká",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "zinedine-zidane",
+      "qid": "Q1835",
+      "name": "Zinedine Zidane",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "thierry-henry",
+      "qid": "Q45901",
+      "name": "Thierry Henry",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "david-beckham",
+      "qid": "Q10520",
+      "name": "David Beckham",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "steven-gerrard",
+      "qid": "Q459830",
+      "name": "Steven Gerrard",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "frank-lampard",
+      "qid": "Q41533",
+      "name": "Frank Lampard",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "wayne-rooney",
+      "qid": "Q266613",
+      "name": "Wayne Rooney",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "ryan-giggs",
+      "qid": "Q10524",
+      "name": "Ryan Giggs",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "paul-scholes",
+      "qid": "Q45613",
+      "name": "Paul Scholes",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "patrick-vieira",
+      "qid": "Q46347",
+      "name": "Patrick Vieira",
+      "spells": 6,
+      "role": "MF"
+    },
+    {
+      "id": "dennis-bergkamp",
+      "qid": "Q185389",
+      "name": "Dennis Bergkamp",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "marco-van-basten",
+      "qid": "Q483629",
+      "name": "Marco van Basten",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "ruud-gullit",
+      "qid": "Q173972",
+      "name": "Ruud Gullit",
+      "spells": 8,
+      "role": "MF"
+    },
+    {
+      "id": "johan-cruyff",
+      "qid": "Q17163",
+      "name": "Johan Cruyff",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "franz-beckenbauer",
+      "qid": "Q4457",
+      "name": "Franz Beckenbauer",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "gerd-muller",
+      "qid": "Q43744",
+      "name": "Gerd Müller",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "lothar-matthaus",
+      "qid": "Q36386",
+      "name": "Lothar Matthäus",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "miroslav-klose",
+      "qid": "Q80471",
+      "name": "Miroslav Klose",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "iker-casillas",
+      "qid": "Q11584",
+      "name": "Iker Casillas",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "gianluigi-buffon",
+      "qid": "Q68060",
+      "name": "Gianluigi Buffon",
+      "spells": 5,
+      "role": "GK"
+    },
+    {
+      "id": "paolo-maldini",
+      "qid": "Q483027",
+      "name": "Paolo Maldini",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "fabio-cannavaro",
+      "qid": "Q102027",
+      "name": "Fabio Cannavaro",
+      "spells": 7,
+      "role": "DF"
+    },
+    {
+      "id": "andrea-pirlo",
+      "qid": "Q43926",
+      "name": "Andrea Pirlo",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "francesco-totti",
+      "qid": "Q20110",
+      "name": "Francesco Totti",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "alessandro-del-piero",
+      "qid": "Q624",
+      "name": "Alessandro Del Piero",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "pavel-nedved",
+      "qid": "Q171295",
+      "name": "Pavel Nedvěd",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "zlatan-ibrahimovic",
+      "qid": "Q46896",
+      "name": "Zlatan Ibrahimović",
+      "spells": 10,
+      "role": "FW"
+    },
+    {
+      "id": "andriy-shevchenko",
+      "qid": "Q41244",
+      "name": "Andriy Shevchenko",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "samuel-etoo",
+      "qid": "Q1255625",
+      "name": "Samuel Eto'o",
+      "spells": 13,
+      "role": "FW"
+    },
+    {
+      "id": "didier-drogba",
+      "qid": "Q48892",
+      "name": "Didier Drogba",
+      "spells": 10,
+      "role": "FW"
+    },
+    {
+      "id": "george-weah",
+      "qid": "Q173139",
+      "name": "George Weah",
+      "spells": 11,
+      "role": "FW"
+    },
+    {
+      "id": "yaya-toure",
+      "qid": "Q184277",
+      "name": "Yaya Touré",
+      "spells": 9,
+      "role": "MF"
+    },
+    {
+      "id": "eusebio",
+      "qid": "Q162043",
+      "name": "Eusébio",
+      "spells": 8,
+      "role": "FW"
+    },
+    {
+      "id": "juan-roman-riquelme",
+      "qid": "Q192965",
+      "name": "Juan Román Riquelme",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "javier-zanetti",
+      "qid": "Q52876",
+      "name": "Javier Zanetti",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "gabriel-batistuta",
+      "qid": "Q170376",
+      "name": "Gabriel Batistuta",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "sergio-aguero",
+      "qid": "Q119562",
+      "name": "Sergio Agüero",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "angel-di-maria",
+      "qid": "Q251683",
+      "name": "Ángel Di María",
+      "spells": 8,
+      "role": "FW"
+    },
+    {
+      "id": "raul-gonzalez",
+      "qid": "Q11576",
+      "name": "Raúl González",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "david-villa",
+      "qid": "Q83006",
+      "name": "David Villa",
+      "spells": 8,
+      "role": "FW"
+    },
+    {
+      "id": "xabi-alonso",
+      "qid": "Q208104",
+      "name": "Xabi Alonso",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "ngolo-kante",
+      "qid": "Q16665941",
+      "name": "N'Golo Kanté",
+      "spells": 6,
+      "role": "MF"
+    },
+    {
+      "id": "vincent-kompany",
+      "qid": "Q201381",
+      "name": "Vincent Kompany",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "thiago-silva",
+      "qid": "Q210453",
+      "name": "Thiago Silva",
+      "spells": 12,
+      "role": "DF"
+    },
+    {
+      "id": "cafu",
+      "qid": "Q178683",
+      "name": "Cafu",
+      "spells": 6,
+      "role": "DF"
+    },
+    {
+      "id": "roberto-carlos",
+      "qid": "Q429039",
+      "name": "Roberto Carlos",
+      "spells": 9,
+      "role": "DF"
+    },
+    {
+      "id": "alan-shearer",
+      "qid": "Q483583",
+      "name": "Alan Shearer",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "ferenc-puskas",
+      "qid": "Q482931",
+      "name": "Ferenc Puskás",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "alfredo-di-stefano",
+      "qid": "Q164546",
+      "name": "Alfredo Di Stéfano",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "garrincha",
+      "qid": "Q180642",
+      "name": "Garrincha",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "zico",
+      "qid": "Q47526",
+      "name": "Zico",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "franco-baresi",
+      "qid": "Q189984",
+      "name": "Franco Baresi",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "lev-yashin",
+      "qid": "Q167828",
+      "name": "Lev Yashin",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "peter-schmeichel",
+      "qid": "Q182314",
+      "name": "Peter Schmeichel",
+      "spells": 7,
+      "role": "GK"
+    },
+    {
+      "id": "george-best",
+      "qid": "Q164521",
+      "name": "George Best",
+      "spells": 19,
+      "role": "FW"
+    },
+    {
+      "id": "eric-cantona",
+      "qid": "Q170328",
+      "name": "Eric Cantona",
+      "spells": 9,
+      "role": "FW"
+    },
+    {
+      "id": "roberto-baggio",
+      "qid": "Q67964",
+      "name": "Roberto Baggio",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "arjen-robben",
+      "qid": "Q43913",
+      "name": "Arjen Robben",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "ruud-van-nistelrooy",
+      "qid": "Q45626",
+      "name": "Ruud van Nistelrooy",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "clarence-seedorf",
+      "qid": "Q484909",
+      "name": "Clarence Seedorf",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "luis-figo",
+      "qid": "Q483145",
+      "name": "Luís Figo",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "rui-costa",
+      "qid": "Q190608",
+      "name": "Rui Costa",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "michael-laudrup",
+      "qid": "Q188720",
+      "name": "Michael Laudrup",
+      "spells": 10,
+      "role": "MF"
+    },
+    {
+      "id": "henrik-larsson",
+      "qid": "Q179334",
+      "name": "Henrik Larsson",
+      "spells": 9,
+      "role": "FW"
+    },
+    {
+      "id": "marta",
+      "qid": "Q228616",
+      "name": "Marta",
+      "spells": 9,
+      "role": "FW"
+    },
+    {
+      "id": "mia-hamm",
+      "qid": "Q222086",
+      "name": "Mia Hamm",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "abby-wambach",
+      "qid": "Q233112",
+      "name": "Abby Wambach",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "megan-rapinoe",
+      "qid": "Q260725",
+      "name": "Megan Rapinoe",
+      "spells": 8,
+      "role": "FW"
+    },
+    {
+      "id": "sam-kerr",
+      "qid": "Q919634",
+      "name": "Sam Kerr",
+      "spells": 8,
+      "role": "FW"
+    },
+    {
+      "id": "ada-hegerberg",
+      "qid": "Q129118",
+      "name": "Ada Hegerberg",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "aitana-bonmati",
+      "qid": "Q27995553",
+      "name": "Aitana Bonmatí",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "alexia-putellas",
+      "qid": "Q4721366",
+      "name": "Alexia Putellas",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "wendie-renard",
+      "qid": "Q437048",
+      "name": "Wendie Renard",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "lucy-bronze",
+      "qid": "Q6698219",
+      "name": "Lucy Bronze",
+      "spells": 7,
+      "role": "DF"
+    },
+    {
+      "id": "hope-solo",
+      "qid": "Q229619",
+      "name": "Hope Solo",
+      "spells": 8,
+      "role": "GK"
+    },
+    {
+      "id": "mary-earps",
+      "qid": "Q24150891",
+      "name": "Mary Earps",
+      "spells": 7,
+      "role": "GK"
+    }
+  ]
+}

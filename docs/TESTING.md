@@ -1,0 +1,123 @@
+# Testing and QA
+
+## Commands
+
+```bash
+npm run build
+npm run preview              # http://127.0.0.1:4173
+
+npx playwright test          # all projects
+npx playwright test --project=chromium-desktop
+npx playwright test --project=webkit-desktop
+npx playwright test --project=chromium-tablet
+npx playwright test --project=chromium-mobile
+npx playwright test --project=webkit-mobile
+```
+
+The Playwright config starts/reuses the static preview on `4173`. The build's own prerender server uses `4174`, so the two can run together.
+
+## Projects
+
+| Project | Browser | Viewport | Notes |
+|---|---|---|---|
+| chromium-desktop | Chromium | 1440×1000 | Primary desktop |
+| webkit-desktop | WebKit | 1440×1000 | Safari engine |
+| chromium-tablet | Chromium | 820×1180 | Touch + mobile navigation |
+| chromium-mobile | Chromium (Pixel 7) | 412×915 | Touch |
+| webkit-mobile | WebKit (iPhone 13) | 390×844 | Touch, Safari engine |
+
+## Coverage
+
+### `smoke.spec.js`
+- 18 representative routes render with a 200 status.
+- One `H1` per page; title and canonical present.
+- No console/page errors.
+- No horizontal overflow at the project viewport.
+- Unknown route returns a real 404.
+- Skip link moves focus to `<main>`.
+- No `<img>` elements (unlicensed visual policy).
+
+### `search.spec.js`
+- Home search → search page → player profile.
+- `Ctrl+K` dialog, accent-insensitive and typo-tolerant results.
+- Escape closes the dialog.
+- Search page grouped results and empty state.
+- Legacy `/player/haaland` → `/players/erling-haaland`.
+- Mobile menu opens and navigates.
+
+### `profiles.spec.js`
+- Player timeline tabs and selected-spell detail.
+- Documented overlapping teammates and same-club-different-era separation.
+- Club honours/guide navigation.
+- League title history.
+- Connection finder direct-link result.
+- Data Sources provenance and limitations.
+
+### `games.spec.js`
+- Career Guess: wrong answer feedback, correct answer, result, replay.
+- Mystery Player: reveal clues, answer matching, result/feedback.
+- Club Mastery: 5-question Arsenal round, correct answer for every generated question, 5/5 result.
+- Daily Challenge: complete 5 questions, local save, reload persistence, streak display.
+- Share control presence when a daily result exists.
+
+### `tools.spec.js`
+- Formation change preserves selected players.
+- Fill all 11 positions, save to local storage, export PNG download.
+- Dream Team all-time, club, nationality and blank presets.
+- Mobile touch slot selection and player selection.
+
+### `accessibility.spec.js`
+- axe-core WCAG 2.0/2.1 A/AA scan of home, player, club, XI builder, daily and club guide.
+- Runs in Chromium desktop only to avoid duplicate cost; the other browser projects still receive manual keyboard/accessibility checks through the functional tests.
+
+### `screenshots.spec.js`
+- Desktop: home, explore, player, club, play, XI builder, learn, club guide, sources.
+- Tablet: same.
+- Mobile: same plus mobile menu.
+- WebKit desktop/mobile: home, player, XI builder, learn.
+- Search dialog screenshot on desktop.
+- Files in `qa/screenshots/`.
+
+## Latest result
+
+Latest full run: **202 passed, 13 skipped, 0 failed** across 215 cases and five projects. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
+
+Expected skips:
+
+- mobile menu test is desktop/tablet-conditional;
+- touch test is skipped on non-touch desktop projects;
+- daily share test skips when the isolated browser context has no completed daily result.
+
+These are intentional, not failures.
+
+## Static audits
+
+```bash
+node scripts/audit-site.mjs
+node scripts/audit-site.mjs   # writes qa/site-audit.json
+```
+
+The audit checks 253 HTML files for missing titles/descriptions/canonicals, duplicate titles/descriptions, H1 counts, sitemap/indexability consistency, JSON-LD parse errors and internal link resolution.
+
+External links were checked separately with a concurrent status pass; the latest result is in `qa/external-link-audit.json`.
+
+## Visual review
+
+Automated screenshots are not visual approval. Before release, a human should review:
+
+- desktop home, player, club, XI builder, club guide;
+- tablet home, XI builder, player;
+- mobile home, menu, player, club, XI builder, daily;
+- WebKit home/player/XI;
+- one exported PNG.
+
+The current screenshots are in `qa/screenshots/`. The build has been inspected during development, but final sign-off is still required.
+
+## What is not tested
+
+- Physical iOS/Android devices (emulation only).
+- Screen readers (VoiceOver/TalkBack/NVDA) and 200% zoom.
+- Real network latency, CDN behavior and field Core Web Vitals.
+- Payment, accounts, advertising or consent flows (not present).
+- Pixel-diff visual regression (screenshots exist; no baseline comparison).
+- Large-scale external link monitoring.

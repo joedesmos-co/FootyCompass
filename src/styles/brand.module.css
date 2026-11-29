@@ -1,0 +1,155 @@
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--paper);
+  line-height: 1;
+}
+
+.wordmark:hover {
+  color: var(--paper);
+}
+
+.wordmarkText {
+  display: flex;
+  align-items: baseline;
+  gap: 0.32rem;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.wordmarkFooty {
+  font-weight: 850;
+}
+
+.wordmarkCompass {
+  font-weight: 300;
+  letter-spacing: 0.13em;
+}
+
+.wordmarkFooter .wordmarkText {
+  font-size: clamp(1.3rem, 2.6vw, 2rem);
+}
+
+.clubMark {
+  flex: 0 0 auto;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(16, 20, 16, 0.14);
+}
+
+.clubMarkQuiet {
+  filter: grayscale(0.25);
+}
+
+.playerMark {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex: 0 0 auto;
+  width: 56px;
+  height: 56px;
+  border-radius: 2px;
+  background: var(--mark-primary);
+  color: var(--mark-ink);
+  isolation: isolate;
+}
+
+.playerMarkStripe {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--mark-secondary);
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  opacity: 0.95;
+}
+
+.playerMarkRing {
+  position: absolute;
+  inset: 5px;
+  border: 1px solid currentColor;
+  opacity: 0.2;
+}
+
+.playerMarkInitials {
+  position: relative;
+  z-index: 2;
+  padding: 0.06em 0.24em;
+  background: var(--mark-ink);
+  color: var(--mark-primary);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  transform: translateY(-2px);
+}
+
+.playerMarkRole {
+  position: absolute;
+  right: 4px;
+  bottom: 3px;
+  z-index: 2;
+  padding: 1px 3px;
+  background: #101410;
+  color: #f4f4ed;
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  opacity: 0.9;
+}
+
+.playerMark_sm {
+  width: 40px;
+  height: 40px;
+}
+
+.playerMark_sm .playerMarkInitials {
+  font-size: 0.78rem;
+}
+
+.playerMark_md {
+  width: 56px;
+  height: 56px;
+}
+
+.playerMark_lg {
+  width: 88px;
+  height: 88px;
+}
+
+.playerMark_lg .playerMarkInitials {
+  font-size: 1.6rem;
+}
+
+.playerMark_lg .playerMarkRole {
+  font-size: 0.58rem;
+  right: 7px;
+  bottom: 6px;
+}
+
+.playerMark_xl {
+  width: clamp(150px, 22vw, 240px);
+  height: clamp(150px, 22vw, 240px);
+}
+
+.playerMark_xl .playerMarkInitials {
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+}
+
+.playerMark_xl .playerMarkRole {
+  font-size: 0.72rem;
+  right: 12px;
+  bottom: 10px;
+}
+
+@media (max-width: 560px) {
+  .wordmarkText {
+    font-size: 0.84rem;
+  }
+}

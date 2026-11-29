@@ -1,0 +1,505 @@
+.notFound {
+  min-height: 62vh;
+  display: grid;
+  place-items: center;
+  padding: var(--section) 0;
+}
+
+.notFoundInner {
+  display: grid;
+  justify-items: start;
+  gap: 0.8rem;
+  max-width: 780px;
+}
+
+.notFoundCode {
+  color: var(--lime);
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 16vw, 12rem);
+  font-weight: 800;
+  letter-spacing: -0.08em;
+  line-height: 0.8;
+}
+
+.notFound h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  letter-spacing: -0.05em;
+}
+
+.notFound p {
+  max-width: 560px;
+  color: var(--slate-light);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.notFoundLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+  margin-top: 0.8rem;
+  color: var(--lime);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero {
+  padding: clamp(1.2rem, 3vw, 2rem) 0 clamp(2.5rem, 5vw, 4rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero h1 {
+  max-width: 1000px;
+  margin-top: 0.9rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.7rem, 6vw, 5.8rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.9;
+}
+
+.lede {
+  max-width: 820px;
+  margin-top: 1.2rem;
+  color: var(--slate-light);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.body {
+  padding: clamp(2rem, 4vw, 3.5rem) 0 clamp(3rem, 6vw, 6rem);
+}
+
+.articleGrid,
+.legalGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 320px);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.article {
+  max-width: 820px;
+}
+
+.prose h2 {
+  margin-top: 2.2rem;
+  margin-bottom: 0.7rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.prose h2:first-child {
+  margin-top: 0;
+}
+
+.prose p,
+.prose li {
+  color: #d4dacd;
+  font-family: var(--font-serif);
+  font-size: clamp(1.02rem, 1.3vw, 1.15rem);
+  line-height: 1.7;
+}
+
+.prose p + p {
+  margin-top: 1rem;
+}
+
+.prose ul {
+  display: grid;
+  gap: 0.6rem;
+  margin: 1rem 0;
+}
+
+.prose li {
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.prose li::before {
+  content: '';
+  position: absolute;
+  top: 0.7em;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--lime);
+  transform: rotate(45deg);
+}
+
+.prose a {
+  color: var(--lime);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.prose code {
+  padding: 0.1em 0.3em;
+  border: 1px solid var(--line);
+  background: var(--forest-soft);
+  color: var(--lime);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78em;
+}
+
+.aside {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.asideBlock {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.factList {
+  display: grid;
+  margin-top: 0.7rem;
+}
+
+.factList li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.74rem;
+}
+
+.factList li span {
+  color: var(--slate);
+}
+
+.factList li strong {
+  color: var(--paper);
+  font-weight: 550;
+  text-align: right;
+}
+
+.asideLinks {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+}
+
+.asideLinks a {
+  color: var(--lime);
+  font-size: 0.72rem;
+}
+
+.asideLinks a:hover {
+  color: var(--paper);
+}
+
+.asideCopy {
+  margin-top: 0.7rem;
+  color: var(--slate-light);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.contactCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  min-height: 270px;
+  padding: 1.3rem;
+  border: 1px solid var(--line);
+  background: var(--forest-soft);
+  transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+
+.contactCard:hover {
+  border-color: var(--lime);
+  transform: translateY(-3px);
+}
+
+.contactCard h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.2vw, 1.8rem);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.contactCard p {
+  color: var(--slate-light);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.contactCta {
+  margin-top: auto;
+  padding-top: 1rem;
+  color: var(--lime);
+  font-size: 0.64rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contactNote {
+  max-width: 820px;
+  margin-top: 2.5rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.contactNote h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  letter-spacing: -0.04em;
+}
+
+.contactNote p {
+  margin-top: 0.7rem;
+  color: var(--slate-light);
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+.sourceStats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.sourceStats div {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.sourceStats strong {
+  color: var(--lime);
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+}
+
+.sourceStats span {
+  color: var(--slate);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contentBlock {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.blockHeading h2 {
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.6rem);
+  letter-spacing: -0.045em;
+}
+
+.sourceTable {
+  margin-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.sourceRow {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr 2fr;
+  gap: 1.2rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--slate-light);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.sourceRow a {
+  color: var(--paper);
+  font-weight: 600;
+}
+
+.sourceRow a:hover {
+  color: var(--lime);
+}
+
+.sourceRow span:nth-child(2) {
+  color: var(--lime);
+  font-size: 0.7rem;
+}
+
+.sourceHead {
+  color: var(--slate);
+  font-size: 0.58rem;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.smallNote {
+  margin-top: 0.9rem;
+  color: var(--slate);
+  font-size: 0.68rem;
+}
+
+.smallNote a {
+  color: var(--lime);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+
+.step {
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.step > span {
+  color: var(--lime);
+  font-family: var(--font-display);
+  font-size: 0.64rem;
+  font-weight: 700;
+}
+
+.step h3 {
+  margin-top: 0.5rem;
+  font-size: 0.88rem;
+}
+
+.step p {
+  margin-top: 0.4rem;
+  color: var(--slate);
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+.twoColumnBlock {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.limitationList {
+  display: grid;
+  margin-top: 1.2rem;
+}
+
+.limitationList li {
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--slate-light);
+  font-size: 0.76rem;
+  line-height: 1.55;
+}
+
+.limitationList strong {
+  color: var(--paper);
+  font-weight: 600;
+}
+
+.proseSmall {
+  margin-top: 1.2rem;
+}
+
+.proseSmall p {
+  color: var(--slate-light);
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.proseSmall p + p {
+  margin-top: 0.8rem;
+}
+
+.sourceLink {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--lime);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1000px) {
+  .articleGrid,
+  .legalGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .aside {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sourceStats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .twoColumnBlock {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroGrid svg {
+    display: none;
+  }
+
+  .aside {
+    grid-template-columns: 1fr;
+  }
+
+  .sourceStats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .sourceRow {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+
+  .sourceHead {
+    display: none;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

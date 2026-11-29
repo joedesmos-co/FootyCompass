@@ -1,3 +1,140 @@
-Footycompass is a Football(Soccer) website that allows you to learn more about players, clubs, and leagues. It features quizes, collections, and learning paths to learn about players and clubs. I hope you enjoy!
+# FootyCompass
 
-Website: Footycompass.com
+A premium, interactive football discovery site: sourced player careers, club profiles, league context, documented connections, four games, two lineup tools and an original editorial library.
+
+This is the `footycompass-rebirth` rebuild. It does **not** continue the previous interface, global stylesheet or compatibility layer. The old branches, commits and backup tags are preserved.
+
+## Quick start
+
+```bash
+npm install
+npx playwright install chromium webkit
+
+npm run dev          # local development at http://localhost:5173
+npm run build        # production build + static prerender + sitemap + redirects
+npm run preview      # serve the built site at http://127.0.0.1:4173
+npm run test:e2e     # full Playwright suite across Chromium and WebKit
+```
+
+For a clean local preview of the actual release build:
+
+```bash
+npm run build
+npm run preview
+# open http://127.0.0.1:4173
+```
+
+`npm run build` requires Playwright Chromium because the static export is rendered through the real app. The build uses port `4174` for its temporary preview server, so it does not conflict with `npm run preview` on `4173`.
+
+### Useful commands
+
+```bash
+npm run data:build       # rebuild the Wikidata snapshot (network access required)
+npm run routes:build     # regenerate the route manifest from the dataset and articles
+node scripts/audit-site.mjs   # audit titles, canonicals, H1s, sitemap and internal links
+npx playwright test --project=chromium-desktop
+npx playwright test --project=webkit-desktop
+npx playwright test --project=chromium-mobile
+npx playwright test --project=webkit-mobile
+npx playwright test --project=chromium-tablet
+```
+
+## What is in the build
+
+### Explore
+- 142 curated player profiles with dated career spells, positions, nationality, honours, source links and interactive timelines.
+- 41 indexable club profiles; further clubs remain in the career graph and player timelines.
+- 9 league profiles with clubs, players, editorial context and recorded title history.
+- Documented teammate overlaps computed from intersecting dated spells, with a conservative 18th-birthday floor so youth spells do not create false teammate claims.
+- Connection explorer with a direct-link finder and separate labels for direct overlap, shared club in different eras and two-step paths.
+- Universal search with accent-insensitive, partial and typo-tolerant matching.
+
+### Play
+- **Daily Challenge**: five deterministic questions per UTC day, local completion, local streaks, spoiler-free share grid.
+- **Career Guess**: documented club sequence, three difficulty levels, optional hints, fair typed-answer matching.
+- **Mystery Player**: progressive factual clues, reveal costs, difficulty levels, fair typed-answer matching.
+- **Club Mastery**: 17 supported clubs, 5 or 10 sourced multiple-choice questions, immediate explanations.
+- All four have instructions, immediate play, progress, correct/incorrect feedback, results, replay and mobile controls.
+
+### Tools
+- **Starting XI Builder**: seven formations, eleven selectable positions, searchable player pool, role-aware recommendations without restrictions, replace/remove, clear, custom title, local save and 1200×1600 PNG export.
+- **Dream Team Builder**: the same builder with all-time, club legends, nationality and blank-canvas presets.
+- Exports use original typographic marks, not official crests or player photos.
+
+### Learn
+- 10 original club guides.
+- 6 football history features.
+- 8 beginner explainers.
+- Each article has a source list, related players/clubs and links into the product. No mass-generated template articles.
+
+### Trust and SEO
+- 253 prerendered routes, 240 indexable URLs.
+- Unique titles/descriptions, canonicals, Open Graph/Twitter metadata, JSON-LD (`WebSite`, `Organization`, `Person`, `SportsTeam`, `SportsOrganization`, `Article`, `BreadcrumbList`).
+- XML sitemap, robots.txt, `_headers`, legacy `_redirects`.
+- About, Contact, Privacy, Terms, Data Sources and Editorial Standards.
+- No advertising or analytics in the current build; no AdSense approval is claimed.
+
+## Data
+
+- Player identity, dated career spells, club and league metadata, honours and competition winners come from **Wikidata (CC0)**.
+- Wikipedia links are used for further reading under **CC BY-SA**; no Wikipedia article text is copied.
+- Fonts are self-hosted under the **SIL Open Font License**.
+- No player photographs or club crests are used. Player and club marks are original FootyCompass graphics.
+- The snapshot date is **29 November 2026**. It is not a live registration or results feed.
+- The exact runtime snapshot is downloadable at `/data/football.json`.
+
+See [docs/DATA_PROVENANCE.md](docs/DATA_PROVENANCE.md) for the schema, source inventory, exclusions and limitations.
+
+## Tests and screenshots
+
+The latest full run is **202 passed, 13 skipped, 0 failed** (215 cases across five browser/viewport projects). `tests/` contains real end-to-end Playwright coverage for:
+
+- route health and console errors;
+- universal search, accents, typos and keyboard dialog;
+- player timelines, club pages, league pages and connection finder;
+- all four games from setup through results, including daily persistence;
+- formation changes, eleven-player lineups, local saves, PNG export and touch selection;
+- mobile menu and keyboard skip-link focus;
+- automated axe-core accessibility checks on key surfaces;
+- layout overflow at desktop, tablet and mobile sizes.
+
+Screenshots are generated in `qa/screenshots/` by `tests/screenshots.spec.js`. Automated tests are not a substitute for human visual approval; inspect the current screenshots before release.
+
+## Project structure
+
+```text
+src/
+  components/       UI, layout, football, games and learn components
+  content/          original editorial articles (club guides, history, beginners)
+  data/             generated football.json, route manifest, brand data
+  lib/              football queries, search, games, formations, export, presets
+  pages/            route-level pages
+  styles/           tokens, base reset, scoped CSS modules
+scripts/            dataset builder, static prerender, audit, server
+public/             fonts, original brand assets, downloadable dataset
+tests/              Playwright end-to-end tests
+qa/                 audit reports and current screenshots
+docs/               architecture, provenance, QA and release assessment
+```
+
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the data flow and rendering model.
+
+## Branch and deployment safety
+
+- New work lives on `footycompass-rebirth`.
+- `master`, `footycompass-v2` and the backup tags are untouched.
+- The previous production website remains the live deployment; this branch has **not** been merged or deployed.
+- Do not merge, force-push or deploy without explicit approval.
+- The fully audited data scope is intentionally smaller than the old auto-generated dataset. That is a deliberate quality decision, not an unfinished import.
+
+## Known limits
+
+- No live scores, fixtures, tables or current squad registrations.
+- No transfer fees, appearance totals or goals; a spell is a documented association, not a performance record.
+- Honours are source-dependent and may lag.
+- Wikidata can contain conflicting historical statements; three conflicts are excluded and documented, and 94 overlapping spells are flagged (possible loans or dual registrations).
+- Women’s coverage is real but not complete.
+- Only nine men’s top divisions are profiled.
+- National-team profile pages, accounts, leaderboards and server-side progress are not in scope.
+- Advertising, consent management and analytics are not enabled.
+- Automated axe-core checks cover key surfaces; a full manual WCAG conformance review and pixel-diff visual regression baseline are still outstanding.

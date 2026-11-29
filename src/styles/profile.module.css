@@ -1,0 +1,667 @@
+.profileHero {
+  padding: clamp(1.2rem, 3vw, 2rem) 0 clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.profileHeroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(300px, 0.7fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: end;
+}
+
+.profileHeroCopy {
+  min-width: 0;
+}
+
+.profileEyebrowRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.profileTitle {
+  margin-top: 0.9rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6.2vw, 6.4rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 0.88;
+  text-wrap: balance;
+}
+
+.profileMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: var(--slate);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.profileMetaDot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--slate);
+}
+
+.profileLede {
+  max-width: 760px;
+  margin-top: 1.2rem;
+  color: var(--slate-light);
+  font-size: clamp(0.94rem, 1.3vw, 1.06rem);
+  line-height: 1.65;
+}
+
+.profileActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.primaryAction,
+.secondaryAction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 1rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-size: 0.76rem;
+  font-weight: 650;
+  line-height: 1;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.primaryAction {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
+}
+
+.primaryAction:hover {
+  background: var(--paper);
+  border-color: var(--paper);
+}
+
+.secondaryAction {
+  border-color: var(--line);
+  color: var(--paper);
+}
+
+.secondaryAction:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.profileHeroMark {
+  display: grid;
+  justify-items: center;
+  gap: 1.2rem;
+}
+
+.profileFacts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem 1.2rem;
+  width: 100%;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+}
+
+.profileFacts div {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.profileFacts span {
+  color: var(--slate);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.profileFacts strong {
+  color: var(--paper);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.profileFacts a {
+  color: var(--lime);
+}
+
+.profileSection {
+  padding: clamp(2rem, 4vw, 3.2rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.profileColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+.profileMain {
+  min-width: 0;
+}
+
+.profileSide {
+  min-width: 0;
+}
+
+.blockHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  margin-bottom: 1.2rem;
+}
+
+.blockHead h2 {
+  margin-top: 0.55rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.8vw, 2.5rem);
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.blockCount {
+  flex: 0 0 auto;
+  color: var(--slate);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.blockHeadSpaced {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 2.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  margin-bottom: 1rem;
+}
+
+.blockHeadSpaced h2 {
+  margin-top: 0.55rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2.1rem);
+  letter-spacing: -0.04em;
+}
+
+.blockNote {
+  margin-top: 0.9rem;
+  color: var(--slate);
+  font-size: 0.7rem;
+  line-height: 1.55;
+}
+
+.inlineAction {
+  color: var(--lime);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.overlapList {
+  border-top: 1px solid var(--line);
+}
+
+.sharedList {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+
+.sharedList li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.76rem;
+}
+
+.sharedList a {
+  color: var(--paper);
+}
+
+.sharedList a:hover {
+  color: var(--lime);
+}
+
+.sharedList span {
+  color: var(--slate);
+  font-size: 0.68rem;
+  text-align: right;
+}
+
+.sideBlock {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  margin-bottom: 2.2rem;
+}
+
+.sideTitle {
+  margin-top: 0.55rem;
+  margin-bottom: 0.8rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2vw, 1.7rem);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.sideCopy {
+  color: var(--slate);
+  font-size: 0.76rem;
+  line-height: 1.55;
+}
+
+.sideActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.clubList {
+  display: grid;
+  margin-top: 0.8rem;
+}
+
+.clubList li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.clubListBody {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.clubListBody a,
+.clubListBody > span:first-child {
+  overflow: hidden;
+  color: var(--paper);
+  font-size: 0.76rem;
+  font-weight: 550;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.clubListBody a:hover {
+  color: var(--lime);
+}
+
+.clubListBody > span:last-child {
+  color: var(--slate);
+  font-size: 0.64rem;
+}
+
+.nationalList {
+  display: grid;
+  margin-top: 0.8rem;
+}
+
+.nationalList li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.74rem;
+}
+
+.nationalList li span:last-child {
+  color: var(--slate);
+  font-size: 0.66rem;
+}
+
+.rivalryList {
+  display: grid;
+  margin-top: 0.8rem;
+}
+
+.rivalryList li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.rivalryList strong {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.rivalryList p {
+  margin-top: 0.25rem;
+  color: var(--slate);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.rivalryList li > span {
+  display: inline-block;
+  margin-top: 0.45rem;
+  color: var(--slate);
+  font-size: 0.64rem;
+}
+
+.rivalryList a {
+  color: var(--lime);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.titleList {
+  display: grid;
+  margin-top: 0.8rem;
+}
+
+.titleList li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 0.8rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.titleClub {
+  font-size: 0.76rem;
+  font-weight: 550;
+}
+
+.titleClub a:hover {
+  color: var(--lime);
+}
+
+.titleCount {
+  color: var(--lime);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.titleSeasons {
+  grid-column: span 2;
+  color: var(--slate);
+  font-size: 0.62rem;
+  line-height: 1.45;
+}
+
+.guideTeaser {
+  margin-top: 2.6rem;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--lime);
+  background: var(--forest-soft);
+}
+
+.guideTeaser h2 {
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.guideTeaser p {
+  max-width: 680px;
+  margin-top: 0.7rem;
+  color: var(--slate-light);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.guideTeaser a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--lime);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.roleGroups {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.roleGroupTitle {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--lime);
+  font-size: 0.64rem;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.roleGroupTitle span {
+  color: var(--slate);
+  font-weight: 500;
+}
+
+.roleGroupList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2rem;
+}
+
+.leagueIntroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-top: 0.4rem;
+}
+
+.leagueIntroCopy h2 {
+  margin-top: 0.7rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  letter-spacing: -0.045em;
+}
+
+.leagueIntroCopy p {
+  max-width: 720px;
+  margin-top: 0.9rem;
+  color: var(--slate-light);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.leagueWatch {
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--lime);
+  background: var(--forest-soft);
+}
+
+.leagueWatch ul {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+.leagueWatch li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--slate-light);
+  font-size: 0.76rem;
+  line-height: 1.55;
+}
+
+.leagueWatch li::before {
+  content: '';
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border: 1px solid var(--lime);
+  transform: rotate(45deg);
+}
+
+.sourceInline {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--lime);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.leagueClubGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.playerListTwo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.profileNext {
+  padding: clamp(2rem, 4vw, 3rem) 0;
+}
+
+.profileNextGrid {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.profileNext h2 {
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.6rem);
+  letter-spacing: -0.045em;
+}
+
+.nextLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.4rem;
+}
+
+.nextLinks a {
+  color: var(--lime);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nextLinks a:hover {
+  color: var(--paper);
+}
+
+.textLink {
+  color: var(--lime);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.muted {
+  color: var(--slate);
+}
+
+@media (max-width: 1100px) {
+  .profileHeroGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .profileHeroMark {
+    justify-items: start;
+    max-width: 560px;
+  }
+
+  .profileColumns {
+    grid-template-columns: 1fr;
+  }
+
+  .profileSide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 2rem;
+    align-items: start;
+  }
+
+  .leagueIntroGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .leagueClubGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .profileTitle {
+    font-size: clamp(2.7rem, 13vw, 4.6rem);
+  }
+
+  .profileHeroMark {
+    justify-items: center;
+  }
+
+  .profileSide {
+    grid-template-columns: 1fr;
+  }
+
+  .blockHead,
+  .blockHeadSpaced,
+  .profileNextGrid {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .roleGroupList,
+  .playerListTwo,
+  .leagueClubGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sharedList li {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .sharedList span {
+    text-align: left;
+  }
+}

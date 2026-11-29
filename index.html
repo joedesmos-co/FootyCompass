@@ -2,103 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon-180.png" />
-    <link rel="manifest" href="/manifest.webmanifest" />
-    <meta name="theme-color" content="#0b0b0c" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="robots" content="index,follow" />
-    <title>FootyCompass — Explore football. Test what you know.</title>
-    <meta name="google-site-verification" content="n7YTXPq36k80FLyJayzcaNmspwdA3Eik4Rb_wGBQmXE" />
-    <meta name="msvalidate.01" content="65321A276F0CC56F1862D846B7381BF9" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101410" />
+    <meta name="color-scheme" content="dark" />
     <meta
       name="description"
-      content="FootyCompass is a football discovery and trivia platform. Search players, clubs, and leagues, explore verified profiles, and play quizzes built from structured data."
+      content="FootyCompass is a premium football discovery site: sourced player careers, club guides, connections, four games and lineup tools."
     />
-
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8017727208750483"
-      crossorigin="anonymous"
-    ></script>
-
-    <!-- Canonical is refined per-route in src/components/Seo.jsx -->
-    <link rel="canonical" href="https://footycompass.com/" />
-
-    <!-- Open Graph -->
-    <meta property="og:site_name" content="FootyCompass" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="FootyCompass — Explore football. Test what you know." />
-    <meta
-      property="og:description"
-      content="Search players, clubs, and leagues. Explore verified football profiles and play quizzes built from structured data."
-    />
-    <meta property="og:url" content="https://footycompass.com/" />
-    <meta property="og:image" content="https://footycompass.com/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="FootyCompass — Explore football. Test what you know." />
-    <meta
-      name="twitter:description"
-      content="Search players, clubs, and leagues. Explore verified football profiles and play quizzes."
-    />
-    <meta name="twitter:image" content="https://footycompass.com/og.png" />
+    <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+    <link rel="apple-touch-icon" href="/brand/icon-192.png" />
+    <link rel="preload" href="/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/instrument-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <title>FootyCompass — Football is bigger than 90 minutes</title>
   </head>
   <body>
-    <div id="crawl-shell" class="crawl-shell">
-      <header class="crawl-shell__header">
-        <p class="crawl-shell__brand">FootyCompass</p>
-        <h1 data-crawl-h1>Explore football. Test what you know.</h1>
-        <p class="crawl-shell__lede">
-          Search players, clubs, and leagues. Explore verified profiles and play quizzes built from
-          structured football data.
-        </p>
-        <p class="crawl-shell__path" data-crawl-path>/</p>
-      </header>
-      <nav class="crawl-shell__nav" aria-label="Site sections">
-        <ul>
-          <li><a href="/browse">Explore players</a></li>
-          <li><a href="/teams">Explore clubs</a></li>
-          <li><a href="/quiz">Player quizzes</a></li>
-          <li><a href="/club-quiz">Club quizzes</a></li>
-          <li><a href="/daily">Daily challenge</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/privacy">Privacy</a></li>
-          <li><a href="/terms">Terms</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <noscript>
-      <main class="noscript-fallback">
-        <h1>FootyCompass — explore football and test what you know</h1>
-        <p>
-          JavaScript is required for search, interactive profiles, and quizzes. You can still open
-          major sections:
-        </p>
-        <ul>
-          <li><a href="/browse">Explore players</a></li>
-          <li><a href="/teams">Explore clubs</a></li>
-          <li><a href="/quiz">Player quizzes</a></li>
-          <li><a href="/club-quiz">Club quizzes</a></li>
-          <li><a href="/daily">Daily challenge</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-        <p><a href="/sitemap.xml">Sitemap</a> · <a href="/">Home</a></p>
-      </main>
-    </noscript>
-
     <div id="root"></div>
-    <script type="module">
-      import { applyBootSeoFromLocation } from '/src/utils/seoBoot.js';
-      applyBootSeoFromLocation();
-    </script>
+    <noscript>
+      <div style="padding: 2rem; font-family: sans-serif; color: #f4f4ed; background: #101410; min-height: 100vh">
+        <strong style="font-size: 1.5rem">FootyCompass</strong>
+        <p>This site uses JavaScript for search, games and the lineup builder. The main profiles are still readable with JavaScript disabled once prerendered.</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

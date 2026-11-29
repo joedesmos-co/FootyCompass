@@ -1,0 +1,1021 @@
+{
+  "generatedAt": "2026-11-29T23:47:06.143Z",
+  "routes": 253,
+  "errors": [],
+  "missingH1": [],
+  "missingCanonical": [],
+  "files": [
+    {
+      "path": "/",
+      "bytes": 48049
+    },
+    {
+      "path": "/explore",
+      "bytes": 40268
+    },
+    {
+      "path": "/explore/players",
+      "bytes": 154198
+    },
+    {
+      "path": "/explore/clubs",
+      "bytes": 59906
+    },
+    {
+      "path": "/explore/leagues",
+      "bytes": 47161
+    },
+    {
+      "path": "/connections",
+      "bytes": 50583
+    },
+    {
+      "path": "/search",
+      "bytes": 14105
+    },
+    {
+      "path": "/play",
+      "bytes": 16600
+    },
+    {
+      "path": "/play/daily",
+      "bytes": 15446
+    },
+    {
+      "path": "/play/career-guess",
+      "bytes": 19203
+    },
+    {
+      "path": "/play/mystery-player",
+      "bytes": 16332
+    },
+    {
+      "path": "/play/club-mastery",
+      "bytes": 26489
+    },
+    {
+      "path": "/tools",
+      "bytes": 15084
+    },
+    {
+      "path": "/tools/xi-builder",
+      "bytes": 19255
+    },
+    {
+      "path": "/tools/dream-team",
+      "bytes": 23305
+    },
+    {
+      "path": "/learn",
+      "bytes": 22190
+    },
+    {
+      "path": "/learn/club-guides",
+      "bytes": 20795
+    },
+    {
+      "path": "/learn/history",
+      "bytes": 13577
+    },
+    {
+      "path": "/learn/beginners",
+      "bytes": 14264
+    },
+    {
+      "path": "/about",
+      "bytes": 15016
+    },
+    {
+      "path": "/contact",
+      "bytes": 12424
+    },
+    {
+      "path": "/privacy",
+      "bytes": 13488
+    },
+    {
+      "path": "/terms",
+      "bytes": 14334
+    },
+    {
+      "path": "/sources",
+      "bytes": 17110
+    },
+    {
+      "path": "/editorial",
+      "bytes": 13907
+    },
+    {
+      "path": "/404",
+      "bytes": 10334
+    },
+    {
+      "path": "/players/lionel-messi",
+      "bytes": 34121
+    },
+    {
+      "path": "/players/cristiano-ronaldo",
+      "bytes": 37499
+    },
+    {
+      "path": "/players/kylian-mbappe",
+      "bytes": 33835
+    },
+    {
+      "path": "/players/erling-haaland",
+      "bytes": 32994
+    },
+    {
+      "path": "/players/jude-bellingham",
+      "bytes": 30830
+    },
+    {
+      "path": "/players/vinicius-junior",
+      "bytes": 31368
+    },
+    {
+      "path": "/players/mohamed-salah",
+      "bytes": 37755
+    },
+    {
+      "path": "/players/kevin-de-bruyne",
+      "bytes": 34853
+    },
+    {
+      "path": "/players/rodri",
+      "bytes": 33848
+    },
+    {
+      "path": "/players/harry-kane",
+      "bytes": 36523
+    },
+    {
+      "path": "/players/robert-lewandowski",
+      "bytes": 36893
+    },
+    {
+      "path": "/players/luka-modric",
+      "bytes": 36469
+    },
+    {
+      "path": "/players/toni-kroos",
+      "bytes": 33797
+    },
+    {
+      "path": "/players/sergio-ramos",
+      "bytes": 34827
+    },
+    {
+      "path": "/players/karim-benzema",
+      "bytes": 34145
+    },
+    {
+      "path": "/players/gareth-bale",
+      "bytes": 34695
+    },
+    {
+      "path": "/players/neymar",
+      "bytes": 34506
+    },
+    {
+      "path": "/players/luis-suarez",
+      "bytes": 39413
+    },
+    {
+      "path": "/players/sergio-busquets",
+      "bytes": 32042
+    },
+    {
+      "path": "/players/andres-iniesta",
+      "bytes": 32409
+    },
+    {
+      "path": "/players/xavi",
+      "bytes": 31497
+    },
+    {
+      "path": "/players/gerard-pique",
+      "bytes": 33153
+    },
+    {
+      "path": "/players/carles-puyol",
+      "bytes": 30555
+    },
+    {
+      "path": "/players/dani-alves",
+      "bytes": 37377
+    },
+    {
+      "path": "/players/manuel-neuer",
+      "bytes": 32313
+    },
+    {
+      "path": "/players/thomas-muller",
+      "bytes": 31675
+    },
+    {
+      "path": "/players/jamal-musiala",
+      "bytes": 27418
+    },
+    {
+      "path": "/players/joshua-kimmich",
+      "bytes": 29791
+    },
+    {
+      "path": "/players/virgil-van-dijk",
+      "bytes": 29330
+    },
+    {
+      "path": "/players/sadio-mane",
+      "bytes": 35284
+    },
+    {
+      "path": "/players/alisson-becker",
+      "bytes": 29087
+    },
+    {
+      "path": "/players/trent-alexander-arnold",
+      "bytes": 31341
+    },
+    {
+      "path": "/players/bukayo-saka",
+      "bytes": 21534
+    },
+    {
+      "path": "/players/martin-odegaard",
+      "bytes": 36086
+    },
+    {
+      "path": "/players/declan-rice",
+      "bytes": 22698
+    },
+    {
+      "path": "/players/phil-foden",
+      "bytes": 29793
+    },
+    {
+      "path": "/players/bernardo-silva",
+      "bytes": 33957
+    },
+    {
+      "path": "/players/bruno-fernandes",
+      "bytes": 27431
+    },
+    {
+      "path": "/players/paul-pogba",
+      "bytes": 32767
+    },
+    {
+      "path": "/players/antoine-griezmann",
+      "bytes": 33731
+    },
+    {
+      "path": "/players/eden-hazard",
+      "bytes": 32722
+    },
+    {
+      "path": "/players/thibaut-courtois",
+      "bytes": 34253
+    },
+    {
+      "path": "/players/lautaro-martinez",
+      "bytes": 23209
+    },
+    {
+      "path": "/players/nicolo-barella",
+      "bytes": 23555
+    },
+    {
+      "path": "/players/rafael-leao",
+      "bytes": 30166
+    },
+    {
+      "path": "/players/victor-osimhen",
+      "bytes": 30016
+    },
+    {
+      "path": "/players/achraf-hakimi",
+      "bytes": 34092
+    },
+    {
+      "path": "/players/marquinhos",
+      "bytes": 32384
+    },
+    {
+      "path": "/players/pedri",
+      "bytes": 30535
+    },
+    {
+      "path": "/players/lamine-yamal",
+      "bytes": 23573
+    },
+    {
+      "path": "/players/son-heung-min",
+      "bytes": 27021
+    },
+    {
+      "path": "/players/christian-pulisic",
+      "bytes": 30567
+    },
+    {
+      "path": "/players/alphonso-davies",
+      "bytes": 27776
+    },
+    {
+      "path": "/players/florian-wirtz",
+      "bytes": 24006
+    },
+    {
+      "path": "/players/cole-palmer",
+      "bytes": 31111
+    },
+    {
+      "path": "/players/ruben-dias",
+      "bytes": 29375
+    },
+    {
+      "path": "/players/kyle-walker",
+      "bytes": 38552
+    },
+    {
+      "path": "/players/jan-oblak",
+      "bytes": 29832
+    },
+    {
+      "path": "/players/mike-maignan",
+      "bytes": 27019
+    },
+    {
+      "path": "/players/khvicha-kvaratskhelia",
+      "bytes": 28922
+    },
+    {
+      "path": "/players/pele",
+      "bytes": 22417
+    },
+    {
+      "path": "/players/diego-maradona",
+      "bytes": 28409
+    },
+    {
+      "path": "/players/ronaldo-nazario",
+      "bytes": 38049
+    },
+    {
+      "path": "/players/ronaldinho",
+      "bytes": 39306
+    },
+    {
+      "path": "/players/romario",
+      "bytes": 37183
+    },
+    {
+      "path": "/players/rivaldo",
+      "bytes": 46277
+    },
+    {
+      "path": "/players/kaka",
+      "bytes": 36302
+    },
+    {
+      "path": "/players/zinedine-zidane",
+      "bytes": 33480
+    },
+    {
+      "path": "/players/thierry-henry",
+      "bytes": 36921
+    },
+    {
+      "path": "/players/david-beckham",
+      "bytes": 38590
+    },
+    {
+      "path": "/players/steven-gerrard",
+      "bytes": 23956
+    },
+    {
+      "path": "/players/frank-lampard",
+      "bytes": 35344
+    },
+    {
+      "path": "/players/wayne-rooney",
+      "bytes": 33501
+    },
+    {
+      "path": "/players/ryan-giggs",
+      "bytes": 29280
+    },
+    {
+      "path": "/players/paul-scholes",
+      "bytes": 29551
+    },
+    {
+      "path": "/players/patrick-vieira",
+      "bytes": 36059
+    },
+    {
+      "path": "/players/dennis-bergkamp",
+      "bytes": 24635
+    },
+    {
+      "path": "/players/marco-van-basten",
+      "bytes": 25493
+    },
+    {
+      "path": "/players/ruud-gullit",
+      "bytes": 32751
+    },
+    {
+      "path": "/players/johan-cruyff",
+      "bytes": 29954
+    },
+    {
+      "path": "/players/franz-beckenbauer",
+      "bytes": 25936
+    },
+    {
+      "path": "/players/gerd-muller",
+      "bytes": 24401
+    },
+    {
+      "path": "/players/lothar-matthaus",
+      "bytes": 25928
+    },
+    {
+      "path": "/players/miroslav-klose",
+      "bytes": 28614
+    },
+    {
+      "path": "/players/iker-casillas",
+      "bytes": 32290
+    },
+    {
+      "path": "/players/gianluigi-buffon",
+      "bytes": 35806
+    },
+    {
+      "path": "/players/paolo-maldini",
+      "bytes": 31280
+    },
+    {
+      "path": "/players/fabio-cannavaro",
+      "bytes": 37409
+    },
+    {
+      "path": "/players/andrea-pirlo",
+      "bytes": 36704
+    },
+    {
+      "path": "/players/francesco-totti",
+      "bytes": 25755
+    },
+    {
+      "path": "/players/alessandro-del-piero",
+      "bytes": 32487
+    },
+    {
+      "path": "/players/pavel-nedved",
+      "bytes": 33175
+    },
+    {
+      "path": "/players/zlatan-ibrahimovic",
+      "bytes": 41524
+    },
+    {
+      "path": "/players/andriy-shevchenko",
+      "bytes": 35772
+    },
+    {
+      "path": "/players/samuel-etoo",
+      "bytes": 44416
+    },
+    {
+      "path": "/players/didier-drogba",
+      "bytes": 36627
+    },
+    {
+      "path": "/players/george-weah",
+      "bytes": 36321
+    },
+    {
+      "path": "/players/yaya-toure",
+      "bytes": 38656
+    },
+    {
+      "path": "/players/eusebio",
+      "bytes": 28542
+    },
+    {
+      "path": "/players/juan-roman-riquelme",
+      "bytes": 31912
+    },
+    {
+      "path": "/players/javier-zanetti",
+      "bytes": 32548
+    },
+    {
+      "path": "/players/gabriel-batistuta",
+      "bytes": 31590
+    },
+    {
+      "path": "/players/sergio-aguero",
+      "bytes": 33167
+    },
+    {
+      "path": "/players/angel-di-maria",
+      "bytes": 38065
+    },
+    {
+      "path": "/players/raul-gonzalez",
+      "bytes": 34006
+    },
+    {
+      "path": "/players/david-villa",
+      "bytes": 37937
+    },
+    {
+      "path": "/players/xabi-alonso",
+      "bytes": 35453
+    },
+    {
+      "path": "/players/ngolo-kante",
+      "bytes": 30516
+    },
+    {
+      "path": "/players/vincent-kompany",
+      "bytes": 33286
+    },
+    {
+      "path": "/players/thiago-silva",
+      "bytes": 42709
+    },
+    {
+      "path": "/players/cafu",
+      "bytes": 35339
+    },
+    {
+      "path": "/players/roberto-carlos",
+      "bytes": 38649
+    },
+    {
+      "path": "/players/alan-shearer",
+      "bytes": 22682
+    },
+    {
+      "path": "/players/ferenc-puskas",
+      "bytes": 22646
+    },
+    {
+      "path": "/players/alfredo-di-stefano",
+      "bytes": 28108
+    },
+    {
+      "path": "/players/garrincha",
+      "bytes": 26815
+    },
+    {
+      "path": "/players/zico",
+      "bytes": 23384
+    },
+    {
+      "path": "/players/franco-baresi",
+      "bytes": 26550
+    },
+    {
+      "path": "/players/lev-yashin",
+      "bytes": 21119
+    },
+    {
+      "path": "/players/peter-schmeichel",
+      "bytes": 31749
+    },
+    {
+      "path": "/players/george-best",
+      "bytes": 39750
+    },
+    {
+      "path": "/players/eric-cantona",
+      "bytes": 33578
+    },
+    {
+      "path": "/players/roberto-baggio",
+      "bytes": 35773
+    },
+    {
+      "path": "/players/arjen-robben",
+      "bytes": 35643
+    },
+    {
+      "path": "/players/ruud-van-nistelrooy",
+      "bytes": 37356
+    },
+    {
+      "path": "/players/clarence-seedorf",
+      "bytes": 35890
+    },
+    {
+      "path": "/players/luis-figo",
+      "bytes": 34478
+    },
+    {
+      "path": "/players/rui-costa",
+      "bytes": 33494
+    },
+    {
+      "path": "/players/michael-laudrup",
+      "bytes": 31827
+    },
+    {
+      "path": "/players/henrik-larsson",
+      "bytes": 36021
+    },
+    {
+      "path": "/players/marta",
+      "bytes": 28292
+    },
+    {
+      "path": "/players/mia-hamm",
+      "bytes": 20824
+    },
+    {
+      "path": "/players/abby-wambach",
+      "bytes": 25985
+    },
+    {
+      "path": "/players/megan-rapinoe",
+      "bytes": 30659
+    },
+    {
+      "path": "/players/sam-kerr",
+      "bytes": 27810
+    },
+    {
+      "path": "/players/ada-hegerberg",
+      "bytes": 24982
+    },
+    {
+      "path": "/players/aitana-bonmati",
+      "bytes": 22482
+    },
+    {
+      "path": "/players/alexia-putellas",
+      "bytes": 24197
+    },
+    {
+      "path": "/players/wendie-renard",
+      "bytes": 22687
+    },
+    {
+      "path": "/players/lucy-bronze",
+      "bytes": 33958
+    },
+    {
+      "path": "/players/hope-solo",
+      "bytes": 28240
+    },
+    {
+      "path": "/players/mary-earps",
+      "bytes": 26265
+    },
+    {
+      "path": "/clubs/barcelona",
+      "bytes": 48698
+    },
+    {
+      "path": "/clubs/paris-saint-germain",
+      "bytes": 32373
+    },
+    {
+      "path": "/clubs/inter-miami",
+      "bytes": 20209
+    },
+    {
+      "path": "/clubs/manchester-united",
+      "bytes": 33775
+    },
+    {
+      "path": "/clubs/real-madrid",
+      "bytes": 51190
+    },
+    {
+      "path": "/clubs/sporting-cp",
+      "bytes": 22390
+    },
+    {
+      "path": "/clubs/juventus",
+      "bytes": 32701
+    },
+    {
+      "path": "/clubs/monaco",
+      "bytes": 22783
+    },
+    {
+      "path": "/clubs/borussia-dortmund",
+      "bytes": 22930
+    },
+    {
+      "path": "/clubs/manchester-city",
+      "bytes": 32661
+    },
+    {
+      "path": "/clubs/flamengo",
+      "bytes": 23148
+    },
+    {
+      "path": "/clubs/fiorentina",
+      "bytes": 20632
+    },
+    {
+      "path": "/clubs/chelsea",
+      "bytes": 32434
+    },
+    {
+      "path": "/clubs/roma",
+      "bytes": 22780
+    },
+    {
+      "path": "/clubs/liverpool",
+      "bytes": 27370
+    },
+    {
+      "path": "/clubs/napoli",
+      "bytes": 21771
+    },
+    {
+      "path": "/clubs/atletico-madrid",
+      "bytes": 24746
+    },
+    {
+      "path": "/clubs/tottenham-hotspur",
+      "bytes": 22257
+    },
+    {
+      "path": "/clubs/bayern-munich",
+      "bytes": 33529
+    },
+    {
+      "path": "/clubs/ac-milan",
+      "bytes": 41953
+    },
+    {
+      "path": "/clubs/bayer-leverkusen",
+      "bytes": 19659
+    },
+    {
+      "path": "/clubs/sevilla",
+      "bytes": 19935
+    },
+    {
+      "path": "/clubs/southampton",
+      "bytes": 20324
+    },
+    {
+      "path": "/clubs/groningen",
+      "bytes": 19674
+    },
+    {
+      "path": "/clubs/ajax",
+      "bytes": 26113
+    },
+    {
+      "path": "/clubs/vissel-kobe",
+      "bytes": 19379
+    },
+    {
+      "path": "/clubs/al-sadd",
+      "bytes": 19360
+    },
+    {
+      "path": "/clubs/real-zaragoza",
+      "bytes": 19327
+    },
+    {
+      "path": "/clubs/sao-paulo",
+      "bytes": 21276
+    },
+    {
+      "path": "/clubs/arsenal",
+      "bytes": 23891
+    },
+    {
+      "path": "/clubs/real-sociedad",
+      "bytes": 19637
+    },
+    {
+      "path": "/clubs/benfica",
+      "bytes": 24033
+    },
+    {
+      "path": "/clubs/sampdoria",
+      "bytes": 20572
+    },
+    {
+      "path": "/clubs/lille",
+      "bytes": 20561
+    },
+    {
+      "path": "/clubs/inter-milan",
+      "bytes": 34733
+    },
+    {
+      "path": "/clubs/galatasaray",
+      "bytes": 19278
+    },
+    {
+      "path": "/clubs/corinthians",
+      "bytes": 22340
+    },
+    {
+      "path": "/clubs/hamburger-sv",
+      "bytes": 20674
+    },
+    {
+      "path": "/clubs/new-york-cosmos",
+      "bytes": 19415
+    },
+    {
+      "path": "/clubs/boca-juniors",
+      "bytes": 20515
+    },
+    {
+      "path": "/clubs/psv",
+      "bytes": 22301
+    },
+    {
+      "path": "/clubs/fluminense",
+      "bytes": 20123
+    },
+    {
+      "path": "/clubs/palmeiras",
+      "bytes": 20370
+    },
+    {
+      "path": "/clubs/la-galaxy",
+      "bytes": 19781
+    },
+    {
+      "path": "/clubs/new-york-city-fc",
+      "bytes": 19728
+    },
+    {
+      "path": "/clubs/feyenoord",
+      "bytes": 20413
+    },
+    {
+      "path": "/clubs/lazio",
+      "bytes": 19513
+    },
+    {
+      "path": "/clubs/marseille",
+      "bytes": 19828
+    },
+    {
+      "path": "/clubs/western-new-york-flash",
+      "bytes": 19432
+    },
+    {
+      "path": "/clubs/magicjack",
+      "bytes": 19312
+    },
+    {
+      "path": "/clubs/seattle-reign",
+      "bytes": 19565
+    },
+    {
+      "path": "/clubs/lyon-feminin",
+      "bytes": 21955
+    },
+    {
+      "path": "/leagues/premier-league",
+      "bytes": 42934
+    },
+    {
+      "path": "/leagues/la-liga",
+      "bytes": 40251
+    },
+    {
+      "path": "/leagues/bundesliga",
+      "bytes": 36250
+    },
+    {
+      "path": "/leagues/serie-a",
+      "bytes": 44196
+    },
+    {
+      "path": "/leagues/ligue-1",
+      "bytes": 38804
+    },
+    {
+      "path": "/leagues/eredivisie",
+      "bytes": 34541
+    },
+    {
+      "path": "/leagues/primeira-liga",
+      "bytes": 31388
+    },
+    {
+      "path": "/leagues/mls",
+      "bytes": 36254
+    },
+    {
+      "path": "/leagues/brasileirao",
+      "bytes": 40930
+    },
+    {
+      "path": "/learn/club-guides/arsenal",
+      "bytes": 30667
+    },
+    {
+      "path": "/learn/club-guides/barcelona",
+      "bytes": 29944
+    },
+    {
+      "path": "/learn/club-guides/real-madrid",
+      "bytes": 30938
+    },
+    {
+      "path": "/learn/club-guides/manchester-united",
+      "bytes": 30953
+    },
+    {
+      "path": "/learn/club-guides/liverpool",
+      "bytes": 28760
+    },
+    {
+      "path": "/learn/club-guides/bayern-munich",
+      "bytes": 29711
+    },
+    {
+      "path": "/learn/club-guides/ac-milan",
+      "bytes": 30418
+    },
+    {
+      "path": "/learn/club-guides/ajax",
+      "bytes": 29415
+    },
+    {
+      "path": "/learn/club-guides/boca-juniors",
+      "bytes": 22613
+    },
+    {
+      "path": "/learn/club-guides/flamengo",
+      "bytes": 24677
+    },
+    {
+      "path": "/learn/history/total-football",
+      "bytes": 26232
+    },
+    {
+      "path": "/learn/history/el-clasico",
+      "bytes": 26354
+    },
+    {
+      "path": "/learn/history/european-cup-to-champions-league",
+      "bytes": 28888
+    },
+    {
+      "path": "/learn/history/number-ten",
+      "bytes": 27115
+    },
+    {
+      "path": "/learn/history/womens-football",
+      "bytes": 28426
+    },
+    {
+      "path": "/learn/history/world-cup-heroes",
+      "bytes": 26124
+    },
+    {
+      "path": "/learn/beginners/positions",
+      "bytes": 24434
+    },
+    {
+      "path": "/learn/beginners/formations",
+      "bytes": 21330
+    },
+    {
+      "path": "/learn/beginners/offside",
+      "bytes": 21038
+    },
+    {
+      "path": "/learn/beginners/transfer-windows",
+      "bytes": 23434
+    },
+    {
+      "path": "/learn/beginners/champions-league-format",
+      "bytes": 23409
+    },
+    {
+      "path": "/learn/beginners/xg-and-stats",
+      "bytes": 23132
+    },
+    {
+      "path": "/learn/beginners/choose-a-club",
+      "bytes": 23207
+    },
+    {
+      "path": "/learn/beginners/football-vocabulary",
+      "bytes": 23468
+    }
+  ]
+}

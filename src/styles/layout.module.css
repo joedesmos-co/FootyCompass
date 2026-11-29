@@ -1,0 +1,393 @@
+.main {
+  min-height: 60vh;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  border-bottom: 1px solid var(--line);
+  background: rgba(16, 20, 16, 0.93);
+  backdrop-filter: blur(14px);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  height: var(--header-h);
+}
+
+.nav {
+  display: flex;
+  align-items: stretch;
+  align-self: stretch;
+  gap: clamp(1rem, 2.6vw, 2.4rem);
+}
+
+.navLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  color: var(--slate-light);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: color 0.2s var(--ease);
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: var(--lime);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s var(--ease);
+}
+
+.navLink:hover {
+  color: var(--paper);
+}
+
+.navLink:hover::after,
+.navLinkActive::after {
+  transform: scaleX(1);
+}
+
+.navLinkActive {
+  color: var(--paper);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.searchButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 38px;
+  padding: 0 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--slate-light);
+  font-size: 0.68rem;
+  font-weight: 550;
+  letter-spacing: 0.04em;
+  transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.searchButton:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.searchLabel {
+  display: inline;
+}
+
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 0.3rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--slate);
+  font-family: var(--font-body);
+  font-size: 0.56rem;
+  letter-spacing: 0.04em;
+}
+
+.dailyLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0 0.7rem;
+  color: var(--paper);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.2s var(--ease);
+}
+
+.dailyLink:hover {
+  color: var(--lime);
+}
+
+.dailyDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--lime);
+  box-shadow: 0 0 0 3px rgba(196, 250, 98, 0.15);
+}
+
+.menuButton {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+.menuButton span {
+  display: block;
+  width: 16px;
+  height: 1px;
+  background: var(--paper);
+  transition: transform 0.2s var(--ease);
+}
+
+.menuButtonOpen span:first-child {
+  transform: translateY(3px) rotate(45deg);
+}
+
+.menuButtonOpen span:last-child {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+.mobileMenu {
+  position: fixed;
+  inset: var(--header-h) 0 0;
+  z-index: calc(var(--z-header) - 1);
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  padding: 1.4rem var(--gutter) 2rem;
+  background: var(--ink);
+  border-top: 1px solid var(--line);
+  overflow-y: auto;
+}
+
+.mobileNav {
+  display: grid;
+}
+
+.mobileNavLink {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 10vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.mobileNavLink:hover {
+  color: var(--lime);
+}
+
+.mobileNavNumber {
+  color: var(--slate);
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.mobileMenuActions {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.mobileSearch,
+.mobileDaily {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.6rem;
+  min-height: 50px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line);
+  color: var(--paper);
+  font-size: 0.8rem;
+}
+
+.mobileSearch {
+  background: var(--forest);
+}
+
+.mobileDaily {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.mobileMenuFoot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  color: var(--slate);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mobileMenuFoot a:hover {
+  color: var(--lime);
+}
+
+.footer {
+  margin-top: var(--section);
+  padding: clamp(3rem, 6vw, 5rem) 0 1.8rem;
+  border-top: 1px solid var(--line);
+  background: var(--forest-soft);
+}
+
+.footerTop {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(0, 1.9fr);
+  gap: clamp(2rem, 5vw, 6rem);
+  padding-bottom: clamp(2rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.footerBrand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.footerTagline {
+  max-width: 340px;
+  color: var(--slate-light);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.footerFreshness {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  max-width: 320px;
+  color: var(--slate);
+  font-size: 0.68rem;
+  line-height: 1.5;
+}
+
+.footerFreshness svg {
+  flex: 0 0 auto;
+  color: var(--slate);
+}
+
+.footerCols {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.footerColTitle {
+  margin-bottom: 1rem;
+  color: var(--slate);
+  font-size: 0.62rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.footerLinks {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.footerLinks a {
+  color: var(--paper-dim);
+  font-size: 0.8rem;
+  transition: color 0.2s var(--ease);
+}
+
+.footerLinks a:hover {
+  color: var(--lime);
+}
+
+.footerBottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem 1.5rem;
+  padding-top: 1.4rem;
+  color: var(--slate);
+  font-size: 0.66rem;
+}
+
+.footerLegal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footerLegal a:hover {
+  color: var(--lime);
+}
+
+.footerNote {
+  color: #a7b1a8;
+}
+
+@media (max-width: 1080px) {
+  .searchLabel {
+    display: none;
+  }
+
+  .kbd {
+    display: none;
+  }
+
+  .searchButton {
+    width: 38px;
+    justify-content: center;
+    padding: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav,
+  .dailyLink {
+    display: none;
+  }
+
+  .menuButton {
+    display: flex;
+  }
+
+  .footerTop {
+    grid-template-columns: 1fr;
+  }
+
+  .footerCols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .footerCols {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footerBottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

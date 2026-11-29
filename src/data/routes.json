@@ -1,0 +1,1580 @@
+{
+  "generatedAt": "2026-11-29T23:47:05.938Z",
+  "dataAsOf": "2026-11-29",
+  "total": 253,
+  "indexable": 240,
+  "routes": [
+    {
+      "path": "/",
+      "priority": 1,
+      "changefreq": "weekly",
+      "type": "home"
+    },
+    {
+      "path": "/explore",
+      "priority": 0.9,
+      "changefreq": "weekly",
+      "type": "hub"
+    },
+    {
+      "path": "/explore/players",
+      "priority": 0.8,
+      "changefreq": "weekly",
+      "type": "directory"
+    },
+    {
+      "path": "/explore/clubs",
+      "priority": 0.8,
+      "changefreq": "weekly",
+      "type": "directory"
+    },
+    {
+      "path": "/explore/leagues",
+      "priority": 0.8,
+      "changefreq": "weekly",
+      "type": "directory"
+    },
+    {
+      "path": "/connections",
+      "priority": 0.8,
+      "changefreq": "weekly",
+      "type": "explorer"
+    },
+    {
+      "path": "/search",
+      "priority": 0.1,
+      "changefreq": "monthly",
+      "type": "search",
+      "indexable": false
+    },
+    {
+      "path": "/play",
+      "priority": 0.9,
+      "changefreq": "weekly",
+      "type": "hub"
+    },
+    {
+      "path": "/play/daily",
+      "priority": 0.9,
+      "changefreq": "daily",
+      "type": "game"
+    },
+    {
+      "path": "/play/career-guess",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "game"
+    },
+    {
+      "path": "/play/mystery-player",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "game"
+    },
+    {
+      "path": "/play/club-mastery",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "game"
+    },
+    {
+      "path": "/tools",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "hub"
+    },
+    {
+      "path": "/tools/xi-builder",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "tool"
+    },
+    {
+      "path": "/tools/dream-team",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "tool"
+    },
+    {
+      "path": "/learn",
+      "priority": 0.9,
+      "changefreq": "weekly",
+      "type": "hub"
+    },
+    {
+      "path": "/learn/club-guides",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "directory"
+    },
+    {
+      "path": "/learn/history",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "directory"
+    },
+    {
+      "path": "/learn/beginners",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "directory"
+    },
+    {
+      "path": "/about",
+      "priority": 0.4,
+      "changefreq": "yearly",
+      "type": "trust"
+    },
+    {
+      "path": "/contact",
+      "priority": 0.3,
+      "changefreq": "yearly",
+      "type": "trust"
+    },
+    {
+      "path": "/privacy",
+      "priority": 0.2,
+      "changefreq": "yearly",
+      "type": "legal"
+    },
+    {
+      "path": "/terms",
+      "priority": 0.2,
+      "changefreq": "yearly",
+      "type": "legal"
+    },
+    {
+      "path": "/sources",
+      "priority": 0.5,
+      "changefreq": "monthly",
+      "type": "trust"
+    },
+    {
+      "path": "/editorial",
+      "priority": 0.4,
+      "changefreq": "monthly",
+      "type": "trust"
+    },
+    {
+      "path": "/404",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "error",
+      "indexable": false
+    },
+    {
+      "path": "/players/lionel-messi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/cristiano-ronaldo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/kylian-mbappe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/erling-haaland",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/jude-bellingham",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vinicius-junior",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mohamed-salah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/kevin-de-bruyne",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/rodri",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/harry-kane",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/robert-lewandowski",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/luka-modric",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/toni-kroos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sergio-ramos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/karim-benzema",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gareth-bale",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/neymar",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/luis-suarez",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sergio-busquets",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/andres-iniesta",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/xavi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gerard-pique",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/carles-puyol",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dani-alves",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/manuel-neuer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/thomas-muller",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/jamal-musiala",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/joshua-kimmich",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/virgil-van-dijk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sadio-mane",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alisson-becker",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/trent-alexander-arnold",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bukayo-saka",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/martin-odegaard",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/declan-rice",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/phil-foden",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bernardo-silva",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bruno-fernandes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/paul-pogba",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/antoine-griezmann",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/eden-hazard",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/thibaut-courtois",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lautaro-martinez",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/nicolo-barella",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/rafael-leao",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/victor-osimhen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/achraf-hakimi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/marquinhos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/pedri",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lamine-yamal",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/son-heung-min",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/christian-pulisic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alphonso-davies",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/florian-wirtz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/cole-palmer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ruben-dias",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/kyle-walker",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/jan-oblak",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mike-maignan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/khvicha-kvaratskhelia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/pele",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/diego-maradona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ronaldo-nazario",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ronaldinho",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/romario",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/rivaldo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/kaka",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/zinedine-zidane",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/thierry-henry",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/david-beckham",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/steven-gerrard",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frank-lampard",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/wayne-rooney",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ryan-giggs",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/paul-scholes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/patrick-vieira",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dennis-bergkamp",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/marco-van-basten",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ruud-gullit",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/johan-cruyff",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/franz-beckenbauer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gerd-muller",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lothar-matthaus",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/miroslav-klose",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/iker-casillas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gianluigi-buffon",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/paolo-maldini",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/fabio-cannavaro",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/andrea-pirlo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/francesco-totti",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alessandro-del-piero",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/pavel-nedved",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/zlatan-ibrahimovic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/andriy-shevchenko",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/samuel-etoo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/didier-drogba",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/george-weah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/yaya-toure",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/eusebio",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/juan-roman-riquelme",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/javier-zanetti",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gabriel-batistuta",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sergio-aguero",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/angel-di-maria",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/raul-gonzalez",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/david-villa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/xabi-alonso",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ngolo-kante",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vincent-kompany",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/thiago-silva",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/cafu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/roberto-carlos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alan-shearer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ferenc-puskas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alfredo-di-stefano",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/garrincha",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/zico",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/franco-baresi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lev-yashin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/peter-schmeichel",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/george-best",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/eric-cantona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/roberto-baggio",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/arjen-robben",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ruud-van-nistelrooy",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/clarence-seedorf",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/luis-figo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/rui-costa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/michael-laudrup",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/henrik-larsson",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/marta",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mia-hamm",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/abby-wambach",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/megan-rapinoe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sam-kerr",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ada-hegerberg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/aitana-bonmati",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alexia-putellas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/wendie-renard",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lucy-bronze",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/hope-solo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mary-earps",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/clubs/barcelona",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/paris-saint-germain",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/inter-miami",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/manchester-united",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/real-madrid",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/sporting-cp",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/juventus",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/monaco",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/borussia-dortmund",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/manchester-city",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/flamengo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/fiorentina",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/chelsea",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/roma",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/liverpool",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/napoli",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/atletico-madrid",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/tottenham-hotspur",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/bayern-munich",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/ac-milan",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/bayer-leverkusen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sevilla",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/southampton",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/groningen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ajax",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/vissel-kobe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/al-sadd",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/real-zaragoza",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sao-paulo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/arsenal",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/real-sociedad",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/benfica",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/sampdoria",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/lille",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/inter-milan",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/galatasaray",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/corinthians",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/hamburger-sv",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/new-york-cosmos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/boca-juniors",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/psv",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/fluminense",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/palmeiras",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/la-galaxy",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/new-york-city-fc",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/feyenoord",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/lazio",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/marseille",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/western-new-york-flash",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/magicjack",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/seattle-reign",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/lyon-feminin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/leagues/premier-league",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/la-liga",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/bundesliga",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/serie-a",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/ligue-1",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/eredivisie",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/primeira-liga",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/mls",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/leagues/brasileirao",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "league"
+    },
+    {
+      "path": "/learn/club-guides/arsenal",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/barcelona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/real-madrid",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/manchester-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/liverpool",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/bayern-munich",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/ac-milan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/ajax",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/boca-juniors",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/flamengo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/history/total-football",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/history/el-clasico",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/history/european-cup-to-champions-league",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/history/number-ten",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/history/womens-football",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/history/world-cup-heroes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/positions",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/formations",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/offside",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/transfer-windows",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/champions-league-format",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/xg-and-stats",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/choose-a-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/beginners/football-vocabulary",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    }
+  ]
+}

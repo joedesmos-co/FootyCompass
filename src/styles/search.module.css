@@ -1,0 +1,260 @@
+.hero {
+  padding: clamp(1.2rem, 3vw, 2rem) 0 clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.title {
+  margin-top: 0.9rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 5.6rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.9;
+}
+
+.lede {
+  max-width: 740px;
+  margin-top: 1rem;
+  color: var(--slate-light);
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  max-width: 820px;
+  min-height: 70px;
+  margin-top: 1.6rem;
+  padding: 0.4rem 0.5rem 0.4rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--forest);
+}
+
+.searchBox:focus-within {
+  border-color: var(--lime);
+}
+
+.searchIcon {
+  color: var(--lime);
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  height: 58px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--paper);
+  font-size: 1.06rem;
+}
+
+.searchInput::placeholder {
+  color: var(--slate);
+}
+
+.clear {
+  flex: 0 0 auto;
+  min-height: 34px;
+  padding: 0 0.6rem;
+  border: 1px solid var(--line);
+  color: var(--slate);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.clear:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.body {
+  padding: clamp(1.5rem, 3vw, 2.5rem) 0 clamp(3rem, 6vw, 6rem);
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.filter {
+  min-height: 34px;
+  padding: 0 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--slate-light);
+  font-size: 0.66rem;
+  font-weight: 550;
+  letter-spacing: 0.04em;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+
+.filter:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.filterActive {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
+}
+
+.filterActive:hover {
+  color: var(--ink);
+}
+
+.resultMeta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1.5rem;
+  padding: 1rem 0 0.5rem;
+  color: var(--slate);
+  font-size: 0.66rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.results {
+  border-top: 1px solid var(--line);
+}
+
+.filterReset {
+  color: var(--lime);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.startGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.75rem;
+  padding-top: 1.2rem;
+}
+
+.startPanel {
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  background: var(--forest-soft);
+}
+
+.startPanel h2 {
+  margin-top: 0.7rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.3vw, 1.9rem);
+  letter-spacing: -0.04em;
+}
+
+.quickList {
+  display: grid;
+  margin-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.quickItem {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.78rem;
+}
+
+.quickItem:hover {
+  color: var(--lime);
+}
+
+.quickItem span:last-child {
+  color: var(--slate);
+  font-size: 0.66rem;
+  text-align: right;
+}
+
+.popularChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.popularChip {
+  min-height: 31px;
+  padding: 0 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--slate-light);
+  font-size: 0.68rem;
+  transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.popularChip:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.startNote {
+  margin-top: 1rem;
+  color: var(--slate);
+  font-size: 0.7rem;
+  line-height: 1.55;
+}
+
+.destinationList {
+  display: grid;
+  margin-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.destinationList a {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.destinationList a span {
+  color: var(--slate);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.destinationList a:hover {
+  color: var(--lime);
+}
+
+@media (max-width: 960px) {
+  .startGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .title {
+    font-size: clamp(2.4rem, 12vw, 4rem);
+  }
+
+  .startGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .quickItem,
+  .resultMeta {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}

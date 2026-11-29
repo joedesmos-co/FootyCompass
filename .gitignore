@@ -1,38 +1,26 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# dependencies
+node_modules/
 
-node_modules
-dist
-dist-ssr
-*.local
+# build output
+dist/
+dist-ssr/
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# local cache and raw data
+.cache/
 raw-data/
 
-# Regenerated pipeline audit/report outputs (see npm run editorial:report, validate:*)
-generated-data/*-report.json
-generated-data/*-audit-report.json
-generated-data/*-inspection-summary.json
-generated-data/editorial-backlog-report.json
-generated-data/phase4-raw-probe-report.json
+# logs
+*.log
+npm-debug.log*
 
-# Playwright QA artifacts
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
+# test artifacts (curated screenshots in qa/screenshots are kept)
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.local

@@ -1,0 +1,202 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { spawn, execFileSync } from 'node:child_process';
+import { chromium } from 'playwright';
+
+const ROOT = process.cwd();
+const DIST = path.join(ROOT, 'dist');
+const BASE = 'http://127.0.0.1:4174';
+const SITE = 'https://footycompass.com';
+const TODAY = '2026-11-29';
+
+function wait(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function waitForServer(url, timeout = 20000) {
+  const start = Date.now();
+  while (Date.now() - start < timeout) {
+    try {
+      const response = await fetch(url);
+      if (response.ok) return;
+    } catch {
+      // retry
+    }
+    await wait(200);
+  }
+  throw new Error('Preview server did not start');
+}
+
+function routeToFile(routePath) {
+  if (routePath === '/') return path.join(DIST, 'index.html');
+  if (routePath === '/404') return path.join(DIST, '404.html');
+  return path.join(DIST, routePath.replace(/^\//, ''), 'index.html');
+}
+
+function escapeXml(value) {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+}
+
+async function main() {
+  await fs.access(DIST);
+  execFileSync(process.execPath, ['scripts/build-routes.mjs'], { stdio: 'inherit' });
+  const routeData = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/routes.json'), 'utf8'));
+  const routes = routeData.routes;
+
+  // Keep the downloadable dataset identical to the runtime snapshot.
+  await fs.mkdir(path.join(DIST, 'data'), { recursive: true });
+  await fs.copyFile(path.join(ROOT, 'src/data/football.json'), path.join(DIST, 'data/football.json'));
+
+  const server = spawn(process.execPath, ['scripts/serve.mjs', 'dist', '4174'], {
+    cwd: ROOT,
+    env: { ...process.env, SPA_FALLBACK: '1' },
+    stdio: 'ignore',
+  });
+  const browser = await chromium.launch();
+  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+  const report = { generatedAt: new Date().toISOString(), routes: routes.length, errors: [], missingH1: [], missingCanonical: [], files: [] };
+
+  try {
+    await waitForServer(BASE);
+    for (const route of routes) {
+      const routeErrors = [];
+      const onConsole = (message) => {
+        if (message.type() === 'error') routeErrors.push(message.text());
+      };
+      const onPageError = (error) => routeErrors.push(`PAGEERROR ${error.message}`);
+      page.on('console', onConsole);
+      page.on('pageerror', onPageError);
+      try {
+        const response = await page.goto(`${BASE}${route.path}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+        await page.waitForSelector('body[data-ready="true"]', { timeout: 20000 });
+        await page.waitForTimeout(160);
+        const html = await page.content();
+        const file = routeToFile(route.path);
+        await fs.mkdir(path.dirname(file), { recursive: true });
+        await fs.writeFile(file, html);
+        const status = response?.status() || 0;
+        if (status >= 400 && route.path !== '/404') routeErrors.push(`HTTP ${status}`);
+        if (!html.includes('<h1')) report.missingH1.push(route.path);
+        if (!html.includes('rel="canonical"')) report.missingCanonical.push(route.path);
+        report.files.push({ path: route.path, bytes: Buffer.byteLength(html) });
+      } catch (error) {
+        routeErrors.push(error.message);
+      } finally {
+        page.off('console', onConsole);
+        page.off('pageerror', onPageError);
+      }
+      if (routeErrors.length) report.errors.push({ path: route.path, errors: routeErrors });
+    }
+  } finally {
+    await page.close().catch(() => {});
+    await browser.close().catch(() => {});
+    server.kill('SIGTERM');
+    await wait(300);
+  }
+
+  // Sitemap: only indexable, generated routes.
+  const indexable = routes.filter((route) => route.indexable !== false);
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable
+    .map((route) => `  <url>\n    <loc>${escapeXml(`${SITE}${route.path === '/' ? '/' : route.path}`)}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>${route.changefreq || 'monthly'}</changefreq>\n    <priority>${route.priority ?? 0.5}</priority>\n  </url>`)
+    .join('\n')}\n</urlset>\n`;
+  await fs.writeFile(path.join(DIST, 'sitemap.xml'), sitemap);
+
+  await fs.writeFile(
+    path.join(DIST, 'robots.txt'),
+    `User-agent: *\nAllow: /\nDisallow: /search\nDisallow: /404\nDisallow: /*?*\n\nSitemap: ${SITE}/sitemap.xml\n`,
+  );
+
+  // Legacy redirects. Concrete redirects come first; wildcard fallbacks last.
+  const legacy = JSON.parse(await fs.readFile(path.join(ROOT, 'scripts/data/legacy-redirects.json'), 'utf8'));
+  const redirectLines = [];
+  const add = (from, to, code = 301) => redirectLines.push(`${from} ${to} ${code}`);
+  for (const item of legacy.players) add(`/player/${item.from}`, `/players/${item.to}`);
+  for (const item of legacy.clubs) add(`/team/${item.from}`, item.players >= 3 ? `/clubs/${item.to}` : '/explore/clubs');
+  for (const item of legacy.leagues) add(`/league/${item.from}`, `/leagues/${item.to}`);
+  add('/browse', '/explore');
+  add('/teams', '/explore/clubs');
+  add('/leagues', '/explore/leagues');
+  add('/league/international', '/explore/leagues');
+  add('/quiz', '/play');
+  add('/club-quiz', '/play/club-mastery');
+  add('/daily', '/play/daily');
+  add('/collections', '/learn');
+  add('/learning-paths', '/learn');
+  add('/national-teams', '/explore');
+  add('/world-cup', '/learn/history/world-cup-heroes');
+  add('/hubs', '/learn');
+  add('/compare', '/explore/players');
+  add('/compare-clubs', '/explore/clubs');
+  add('/saved', '/tools');
+  add('/profile', '/');
+  add('/onboarding', '/');
+  add('/editorial-policy', '/editorial');
+  add('/privacy-policy', '/privacy');
+  add('/terms-of-use', '/terms');
+  add('/data-sources', '/sources');
+  add('/about-us', '/about');
+  add('/contact-us', '/contact');
+  add('/starting-xi', '/tools/xi-builder');
+  add('/dream-team', '/tools/dream-team');
+  add('/player/*', '/explore/players');
+  add('/team/*', '/explore/clubs');
+  add('/league/*', '/explore/leagues');
+  add('/collections/*', '/learn');
+  add('/learning-paths/*', '/learn');
+  add('/national-teams/*', '/explore');
+  add('/world-cup/*', '/learn/history/world-cup-heroes');
+  add('/hubs/quizzes/*', '/play');
+  add('/hubs/learn/*', '/learn');
+  add('/hubs/*', '/explore');
+  add('/compare/*', '/explore/players');
+  add('/compare-clubs/*', '/explore/clubs');
+  await fs.writeFile(path.join(DIST, '_redirects'), `${[...new Set(redirectLines)].join('\n')}\n`);
+
+  await fs.writeFile(
+    path.join(DIST, '_headers'),
+    `/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/brand/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/data/*
+  Cache-Control: public, max-age=3600
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sitemap.xml
+  Cache-Control: public, max-age=0, must-revalidate
+
+/robots.txt
+  Cache-Control: public, max-age=0, must-revalidate
+`,
+  );
+
+  await fs.mkdir(path.join(ROOT, 'qa'), { recursive: true });
+  await fs.writeFile(path.join(ROOT, 'qa/prerender-report.json'), JSON.stringify(report, null, 2));
+
+  console.log(`Prerendered ${report.files.length}/${routes.length} routes.`);
+  if (report.errors.length) {
+    console.error('Route errors:', JSON.stringify(report.errors, null, 2));
+    process.exitCode = 1;
+  }
+  if (report.missingH1.length) console.warn('Missing h1:', report.missingH1.slice(0, 20));
+  if (report.missingCanonical.length) console.warn('Missing canonical:', report.missingCanonical.slice(0, 20));
+  console.log(`Sitemap: ${indexable.length} indexable URLs.`);
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

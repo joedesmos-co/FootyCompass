@@ -1,0 +1,118 @@
+import { useEffect, useState } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
+import Wordmark from '../brand/Wordmark.jsx';
+import SearchDialog from '../ui/SearchDialog.jsx';
+import styles from '../../styles/layout.module.css';
+
+const navItems = [
+  { label: 'Explore', to: '/explore' },
+  { label: 'Play', to: '/play' },
+  { label: 'Tools', to: '/tools' },
+  { label: 'Learn', to: '/learn' },
+];
+
+export default function SiteHeader() {
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    function onKeyDown(event) {
+      const target = event.target;
+      const typing = target instanceof HTMLElement && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable);
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        setSearchOpen(true);
+      } else if (event.key === '/' && !typing) {
+        event.preventDefault();
+        setSearchOpen(true);
+      }
+    }
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  useEffect(() => {
+    if (menuOpen) document.body.classList.add('no-scroll');
+    else document.body.classList.remove('no-scroll');
+    return () => document.body.classList.remove('no-scroll');
+  }, [menuOpen]);
+
+  const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform);
+
+  return (
+    <>
+      <header className={styles.header}>
+        <div className={`container ${styles.headerInner}`}>
+          <Wordmark size={28} onClick={() => setMenuOpen(false)} />
+          <nav className={styles.nav} aria-label="Primary">
+            {navItems.map((item) => (
+              <NavLink key={item.to} to={item.to} className={({ isActive }) => `${styles.navLink} ${isActive ? styles.navLinkActive : ''}`}>
+                {item.label}
+              </NavLink>
+            ))}
+          </nav>
+          <div className={styles.headerActions}>
+            <button type="button" className={styles.searchButton} onClick={() => setSearchOpen(true)} aria-label="Search FootyCompass">
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+                <circle cx="8.5" cy="8.5" r="5.5" />
+                <path d="m13 13 4 4" strokeLinecap="square" />
+              </svg>
+              <span className={styles.searchLabel}>Search</span>
+            </button>
+            <kbd className={styles.kbd} aria-hidden="true">{isMac ? '⌘' : 'Ctrl'} K</kbd>
+            <Link to="/play/daily" className={styles.dailyLink}>
+              <span className={styles.dailyDot} aria-hidden="true" />
+              Daily
+            </Link>
+            <button
+              type="button"
+              className={`${styles.menuButton} ${menuOpen ? styles.menuButtonOpen : ''}`}
+              aria-expanded={menuOpen}
+              aria-controls="mobile-menu"
+              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+              onClick={() => setMenuOpen((open) => !open)}
+            >
+              <span />
+              <span />
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {menuOpen ? (
+        <div id="mobile-menu" className={styles.mobileMenu}>
+          <nav className={styles.mobileNav} aria-label="Mobile primary">
+            {navItems.map((item, index) => (
+              <NavLink key={item.to} to={item.to} className={styles.mobileNavLink} onClick={() => setMenuOpen(false)}>
+                <span>{item.label}</span>
+                <span className={styles.mobileNavNumber}>{String(index + 1).padStart(2, '0')}</span>
+              </NavLink>
+            ))}
+          </nav>
+          <div className={styles.mobileMenuActions}>
+            <button type="button" className={styles.mobileSearch} onClick={() => { setMenuOpen(false); setSearchOpen(true); }}>
+              <span>Search the football world</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <Link to="/play/daily" className={styles.mobileDaily} onClick={() => setMenuOpen(false)}>
+              <span className={styles.dailyDot} aria-hidden="true" />
+              Today’s daily challenge
+            </Link>
+          </div>
+          <div className={styles.mobileMenuFoot}>
+            <Link to="/about" onClick={() => setMenuOpen(false)}>About</Link>
+            <Link to="/sources" onClick={() => setMenuOpen(false)}>Data sources</Link>
+            <Link to="/contact" onClick={() => setMenuOpen(false)}>Contact</Link>
+          </div>
+        </div>
+      ) : null}
+
+      <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} />
+    </>
+  );
+}

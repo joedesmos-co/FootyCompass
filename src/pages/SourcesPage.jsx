@@ -1,0 +1,147 @@
+import Seo from '../components/layout/Seo.jsx';
+import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
+import { getDatasetStats, META } from '../lib/football.js';
+import styles from '../styles/static.module.css';
+
+const SOURCES = [
+  {
+    name: 'Wikidata',
+    url: 'https://www.wikidata.org/',
+    licence: 'CC0 1.0',
+    use: 'Player identity, nationality, positions, dated club and national-team spells, club and league metadata, award records and competition winners.',
+  },
+  {
+    name: 'Wikipedia (English)',
+    url: 'https://en.wikipedia.org/',
+    licence: 'CC BY-SA 4.0',
+    use: 'Further-reading links on profiles and source links on editorial pages. No Wikipedia article text is copied into FootyCompass.',
+  },
+  {
+    name: 'Archivo, Instrument Sans, Newsreader',
+    url: 'https://fonts.google.com/',
+    licence: 'SIL Open Font License 1.1',
+    use: 'Self-hosted typefaces. Licence files are included with the font files in /fonts/.',
+  },
+  {
+    name: 'Original FootyCompass graphics',
+    url: '/',
+    licence: '© FootyCompass',
+    use: 'Typographic player and club marks, compass identity, layout and editorial illustrations. No club crests or player photographs are used.',
+  },
+];
+
+export default function SourcesPage() {
+  const stats = getDatasetStats();
+  return (
+    <>
+      <Seo
+        title="Data sources, licences and corrections"
+        description="The FootyCompass data provenance inventory: Wikidata CC0 career data, Wikipedia reading links, OFL fonts and original graphics, plus known limitations and correction policy."
+        path="/sources"
+      />
+      <section className={styles.hero}>
+        <div className="container">
+          <Breadcrumbs items={[{ label: 'Data sources' }]} />
+          <span className="eyebrow">Data provenance</span>
+          <h1>Show the source. Show the gaps.</h1>
+          <p className={styles.lede}>
+            FootyCompass is built from open data and original editorial. This page is the inventory: what we use, how it is licensed, when it was retrieved and what it cannot tell you.
+          </p>
+        </div>
+      </section>
+
+      <section className={styles.body}>
+        <div className="container">
+          <div className={styles.sourceStats}>
+            <div><strong>{stats.players}</strong><span>players</span></div>
+            <div><strong>{stats.clubs}</strong><span>club profiles</span></div>
+            <div><strong>{stats.leagues}</strong><span>leagues</span></div>
+            <div><strong>{stats.spells}</strong><span>dated spells</span></div>
+            <div><strong>{META.retrievedAt}</strong><span>retrieval date</span></div>
+          </div>
+
+          <div className={styles.contentBlock}>
+            <div className={styles.blockHeading}>
+              <span className="eyebrow">Source inventory</span>
+              <h2>What is in the build.</h2>
+            </div>
+            <div className={styles.sourceTable}>
+              <div className={`${styles.sourceRow} ${styles.sourceHead}`}>
+                <span>Source</span><span>Licence</span><span>What it supports</span>
+              </div>
+              {SOURCES.map((source) => (
+                <div key={source.name} className={styles.sourceRow}>
+                  <a href={source.url} target={source.url.startsWith('http') ? '_blank' : undefined} rel={source.url.startsWith('http') ? 'noreferrer' : undefined}>{source.name}{source.url.startsWith('http') ? ' ↗' : ''}</a>
+                  <span>{source.licence}</span>
+                  <span>{source.use}</span>
+                </div>
+              ))}
+            </div>
+            <p className={styles.smallNote}>Dataset snapshot: <a href="/data/football.json" download>download football.json</a> (the exact JSON used by the current build, including source QIDs and revision IDs).</p>
+          </div>
+
+          <div className={styles.contentBlock}>
+            <div className={styles.blockHeading}>
+              <span className="eyebrow">How the data is built</span>
+              <h2>From a curated seed to a profile.</h2>
+            </div>
+            <div className={styles.steps}>
+              {[
+                ['01', 'Curate', 'A hand-written seed list identifies the players, clubs and leagues we intend to cover. We do not auto-generate profiles from search results.'],
+                ['02', 'Resolve', 'Names are resolved to Wikidata QIDs. Ambiguous names are checked against the entity description, birth year and career record.'],
+                ['03', 'Extract', 'Dated club and national-team spells, positions, nationality, awards and club metadata are extracted. Youth, reserve and college spells are separated from senior careers.'],
+                ['04', 'Compute', 'Teammate overlaps are calculated from intersecting spells after both players turn 18. A shared club without an overlap is never labelled a teammate connection.'],
+                ['05', 'Publish', 'Profiles and games read the same snapshot. The source QID, revision ID and retrieval date travel with the record.'],
+              ].map(([number, title, copy]) => (
+                <div key={number} className={styles.step}>
+                  <span>{number}</span>
+                  <h3>{title}</h3>
+                  <p>{copy}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className={`${styles.contentBlock} ${styles.twoColumnBlock}`}>
+            <div>
+              <div className={styles.blockHeading}>
+                <span className="eyebrow">Known limitations</span>
+                <h2>What this dataset is not.</h2>
+              </div>
+              <ul className={styles.limitationList}>
+                <li><strong>Not live.</strong> No current registrations, fixtures, results, tables or transfer news. “Last recorded club” is a source snapshot.</li>
+                <li><strong>Not complete.</strong> Wikidata coverage varies by era, country and gender. If a fact is missing, we leave it missing.</li>
+                <li><strong>Not a full squad list.</strong> Club pages show players in our coverage, not every registered player.</li>
+                <li><strong>No transfer fees or appearance stats.</strong> A spell is a documented association, not a fee or a guarantee of minutes.</li>
+                <li><strong>Honours can lag.</strong> Club title counts are based on season winners recorded in Wikidata; player awards are individual records and may be incomplete.</li>
+                <li><strong>Limited league scope.</strong> Nine men’s top divisions are profiled. Other competitions appear through clubs and player careers.</li>
+                <li><strong>Women’s coverage is smaller.</strong> We include women players and clubs, but the current dataset is not a complete women’s football database. We say so rather than padding it.</li>
+                <li><strong>Overlaps are flagged, not guessed.</strong> {META.coverage?.overlappingSpells || 0} spells overlap another club spell in the source. These may be loans, dual registrations or source precision; the timeline labels them rather than asserting a transfer type.</li>
+                <li><strong>Conflicts are excluded and listed.</strong> {META.exclusions?.conflictingSpells?.length || 0} conflicting source statements are excluded from the public profiles (including Di Stéfano’s Boca Juniors record and two early magicJack records). The full list is in the dataset report.</li>
+                <li><strong>Grounds are curated for profile clubs.</strong> Wikidata’s first stadium or city value can be historical. For the {stats.clubs} profile clubs, the displayed ground and city are curated; the source still provides the club identity and honours.</li>
+              </ul>
+            </div>
+            <div>
+              <div className={styles.blockHeading}>
+                <span className="eyebrow">Corrections and freshness</span>
+                <h2>How to challenge a record.</h2>
+              </div>
+              <div className={styles.proseSmall}>
+                <p>
+                  Every entity links to its Wikidata QID and the revision used at retrieval. If a statement is wrong, the most useful correction includes the entity URL, the statement, and a reliable source. We review the source before changing the public record.
+                </p>
+                <p>
+                  The dataset is a static snapshot, not a live feed. Rebuilding is a deliberate act: we retrieve a new snapshot, check coverage and thin entities, and update the visible retrieval date. We do not silently overwrite a record without changing its provenance.
+                </p>
+                <p>
+                  Advertising is not currently enabled. If it is introduced, consent and privacy requirements will be addressed before any non-essential tracking is added.
+                </p>
+                <a href="https://github.com/joedesmos-co/FootyCompass/issues" target="_blank" rel="noreferrer" className={styles.sourceLink}>Report a data issue ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
