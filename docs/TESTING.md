@@ -76,6 +76,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 - Mobile: same plus mobile menu.
 - WebKit desktop/mobile: home, player, XI builder, learn.
 - Search dialog screenshot on desktop.
+- Interaction-state captures for Career Guess feedback, Club Mastery question, daily result and Dream Team.
 - Files in `qa/screenshots/`.
 
 ## Latest result

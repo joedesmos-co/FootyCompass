@@ -49,6 +49,7 @@ export default function DailyChallengePage() {
   const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.dailyStreak, { current: 0, best: 0, lastDate: null }));
   const [now, setNow] = useState(() => Date.now());
   const [feedback, setFeedback] = useState(null);
+  const completedToday = finished || hasSavedToday;
 
   useEffect(() => {
     const timer = window.setInterval(() => setNow(Date.now()), 1000);
@@ -131,7 +132,7 @@ export default function DailyChallengePage() {
               <div className={styles.dailySummary}>
                 <div className={styles.dailySummaryRow}><span>Current streak</span><span>{streak.current || 0} days</span></div>
                 <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0} days</span></div>
-                <div className={styles.dailySummaryRow}><span>Today</span><span>{hasSavedToday ? 'Completed' : 'Available'}</span></div>
+                <div className={styles.dailySummaryRow}><span>Today</span><span>{completedToday ? 'Completed' : 'Available'}</span></div>
               </div>
               <p className={styles.dailyResultNote}>No account. No server-side score. Clearing site data resets the streak.</p>
             </SideCard>
@@ -170,9 +171,12 @@ export default function DailyChallengePage() {
               </div>
               <div className={styles.dailySummary}>
                 {puzzle.questions.map((item, index) => (
-                  <div key={item.id} className={styles.dailySummaryRow}>
-                    <span>{index + 1}. {item.prompt}</span>
-                    <span>{answers[index]?.correct ? 'Correct' : 'Incorrect'} · {TYPE_LABEL[item.type] || 'Question'}</span>
+                  <div key={item.id} className={styles.dailySummaryItem}>
+                    <div className={styles.dailySummaryRow}>
+                      <span>{index + 1}. {item.prompt}</span>
+                      <span>{answers[index]?.correct ? 'Correct' : 'Incorrect'} · {TYPE_LABEL[item.type] || 'Question'}</span>
+                    </div>
+                    <p className={styles.dailyExplanation}>{item.explanation}</p>
                   </div>
                 ))}
               </div>

@@ -43,7 +43,7 @@ test.describe('lineup tools', () => {
     await page.getByRole('button', { name: 'Export PNG' }).click();
     const download = await downloadPromise;
     expect(download.suggestedFilename()).toMatch(/\.png$/);
-    await download.saveAs('qa/screenshots/e2e-exported-xi.png');
+    await download.saveAs('qa/screenshots/exported-xi.png');
   });
 
   test('dream team all-time preset loads eleven players', async ({ page }) => {

@@ -754,3 +754,18 @@
     grid-row: auto;
   }
 }
+
+.dailySummaryItem {
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.dailySummaryItem .dailySummaryRow {
+  border-bottom: 0;
+}
+
+.dailyExplanation {
+  padding: 0 0 0.65rem;
+  color: var(--slate-light);
+  font-size: 0.7rem;
+  line-height: 1.55;
+}

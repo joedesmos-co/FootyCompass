@@ -156,9 +156,12 @@ export default function ClubMasteryPage() {
           >
             <div className={styles.dailySummary}>
               {questions.map((item, index) => (
-                <div key={item.id} className={styles.dailySummaryRow}>
-                  <span>{index + 1}. {item.prompt}</span>
-                  <span>{answers[index]?.correct ? 'Correct' : 'Incorrect'}</span>
+                <div key={item.id} className={styles.dailySummaryItem}>
+                  <div className={styles.dailySummaryRow}>
+                    <span>{index + 1}. {item.prompt}</span>
+                    <span>{answers[index]?.correct ? 'Correct' : 'Incorrect'}</span>
+                  </div>
+                  <p className={styles.dailyExplanation}>{item.explanation}</p>
                 </div>
               ))}
             </div>

@@ -32,7 +32,7 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
   const [selectedSlotId, setSelectedSlotId] = useState(null);
   const [query, setQuery] = useState('');
   const [roleFilter, setRoleFilter] = useState('');
-  const [status, setStatus] = useState(starting ? 'Saved lineup loaded from this browser.' : '');
+  const [status, setStatus] = useState(initial ? 'Preset loaded. Click any position to edit it.' : saved ? 'Saved lineup loaded from this browser.' : '');
   const [exporting, setExporting] = useState(false);
   const searchRef = useRef(null);
   const pickerRef = useRef(null);

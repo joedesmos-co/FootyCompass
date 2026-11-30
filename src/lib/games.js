@@ -205,6 +205,37 @@ function toOptions(correct, distractors, rng, key = (item) => item.id || item.la
   };
 }
 
+
+function spellYears(spell) {
+  if (!spell?.start) return [];
+  const start = Number(spell.start.slice(0, 4));
+  const end = spell.end ? Number(spell.end.slice(0, 4)) : 2026;
+  const years = [];
+  for (let year = start; year <= Math.min(end, start + 12); year += 1) years.push(year);
+  return years;
+}
+
+function uniqueCoveringSpell(player, year) {
+  const covering = player.spells.filter((spell) => {
+    if (!spell.start) return false;
+    const start = Number(spell.start.slice(0, 4));
+    const end = spell.end ? Number(spell.end.slice(0, 4)) : 2026;
+    return year >= start && year <= end;
+  });
+  return covering.length === 1 ? covering[0] : null;
+}
+
+function pickUniqueClubYear(player, rng) {
+  const candidates = [];
+  for (const spell of player.spells.filter((item) => item.start)) {
+    for (const year of spellYears(spell)) {
+      const unique = uniqueCoveringSpell(player, year);
+      if (unique) candidates.push({ spell: unique, year });
+    }
+  }
+  return candidates.length ? pick(candidates, rng) : null;
+}
+
 export function getCareerGuessPool() {
   return players.filter((p) => p.spells.filter((s) => s.start).length >= 4);
 }
@@ -314,11 +345,11 @@ function buildClubQuestions(club, rng) {
   }
 
   for (const player of shuffle(squad.filter((p) => p.spells.filter((s) => s.start).length >= 2), rng).slice(0, 5)) {
-    const spell = pick(player.spells.filter((s) => s.start), rng);
-    if (!spell) continue;
+    const picked = pickUniqueClubYear(player, rng);
+    if (!picked) continue;
+    const { spell, year } = picked;
     const correctClub = getClub(spell.clubId);
     if (!correctClub) continue;
-    const year = spell.start.slice(0, 4);
     const otherClubs = uniqueBy(
       shuffle(
         players
@@ -362,7 +393,7 @@ function buildClubQuestions(club, rng) {
   for (const player of shuffle(squad.filter((p) => p.nationality), rng).slice(0, 4)) {
     const correct = { id: player.nationality, label: player.nationality };
     const others = uniqueBy(
-      shuffle(players.filter((p) => p.nationality && p.nationality !== player.nationality), rng).map((p) => ({ id: p.nationality, label: p.nationality })),
+      shuffle(players.filter((p) => p.nationality && p.nationality !== player.nationality && !(player.nationalities || []).includes(p.nationality)), rng).map((p) => ({ id: p.nationality, label: p.nationality })),
       (item) => item.id,
     ).slice(0, 3);
     const { options, correctIndex } = toOptions(correct, others, rng, (item) => item.id);
@@ -488,8 +519,10 @@ export function createDailyChallenge(dateKey = getUtcDateKey()) {
   // 2. Club in a year
   const yearCandidates = shuffle(pool.filter((p) => p.spells.filter((s) => s.start).length >= 3 && !usedPlayers.has(p.id)), rng);
   for (const player of yearCandidates) {
-    const spell = pick(player.spells.filter((s) => s.start), rng);
-    const correctClub = spell ? getClub(spell.clubId) : null;
+    const picked = pickUniqueClubYear(player, rng);
+    if (!picked) continue;
+    const { spell, year } = picked;
+    const correctClub = getClub(spell.clubId);
     if (!correctClub) continue;
     usedPlayers.add(player.id);
     usedClubs.add(correctClub.id);
@@ -498,7 +531,7 @@ export function createDailyChallenge(dateKey = getUtcDateKey()) {
     questions.push(
       makeChoiceQuestion({
         id: 'daily-club-year',
-        prompt: `Which club did ${player.name} play for in ${spell.start.slice(0, 4)}?`,
+        prompt: `Which club did ${player.name} play for in ${year}?`,
         detail: 'Based on the dated spells in the dataset.',
         correct: clubOption(correctClub),
         distractors,
@@ -516,7 +549,7 @@ export function createDailyChallenge(dateKey = getUtcDateKey()) {
   if (countryPlayer) {
     usedPlayers.add(countryPlayer.id);
     const distractors = uniqueBy(
-      shuffle(players.filter((p) => p.nationality && p.nationality !== countryPlayer.nationality), rng).map((p) => ({ id: p.nationality, label: p.nationality })),
+      shuffle(players.filter((p) => p.nationality && p.nationality !== countryPlayer.nationality && !(countryPlayer.nationalities || []).includes(p.nationality)), rng).map((p) => ({ id: p.nationality, label: p.nationality })),
       (item) => item.id,
     ).slice(0, 3);
     if (distractors.length === 3) {
