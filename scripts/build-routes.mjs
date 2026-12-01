@@ -33,6 +33,18 @@ const staticRoutes = [
   { path: '/sources', priority: 0.5, changefreq: 'monthly', type: 'trust' },
   { path: '/editorial', priority: 0.4, changefreq: 'monthly', type: 'trust' },
   { path: '/404', priority: 0.01, changefreq: 'yearly', type: 'error', indexable: false },
+  { path: '/design-lab', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/matchday', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/matchday/player', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/matchday/club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/heritage', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/heritage/player', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/heritage/club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/night', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/night/player', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/night/club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/credits', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+
 ];
 
 const routes = [...staticRoutes];

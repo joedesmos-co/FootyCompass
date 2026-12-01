@@ -70,6 +70,13 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 - axe-core WCAG 2.0/2.1 A/AA scan of home, player, club, XI builder, daily and club guide.
 - Runs in Chromium desktop only to avoid duplicate cost; the other browser projects still receive manual keyboard/accessibility checks through the functional tests.
 
+### `design-lab.spec.js`
+- Three directions × homepage/player/club load without console errors.
+- Player tabs (Overview, Statistics, Career, Honours, About) and club tabs (Overview, Squad, Statistics, History, Honours, Fan Guide) switch correctly.
+- Design-lab search submits into the real universal search.
+- axe-core scan of all 11 design-lab surfaces; 0 WCAG A/AA violations.
+- No horizontal overflow in desktop or mobile projects.
+
 ### `screenshots.spec.js`
 - Desktop: home, explore, player, club, play, XI builder, learn, club guide, sources.
 - Tablet: same.
@@ -81,7 +88,9 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **202 passed, 13 skipped, 0 failed** across 215 cases and five projects. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
+Latest full production run (before the design-lab test file was added): **202 passed, 13 skipped, 0 failed** across 215 cases and five projects.
+
+Latest combined run: **253 passed, 17 skipped, 0 failed** across 270 cases and five projects. Design-lab suite: **51 passed / 4 skipped**. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
 
 Expected skips:
 
@@ -98,7 +107,7 @@ node scripts/audit-site.mjs
 node scripts/audit-site.mjs   # writes qa/site-audit.json
 ```
 
-The audit checks 253 HTML files for missing titles/descriptions/canonicals, duplicate titles/descriptions, H1 counts, sitemap/indexability consistency, JSON-LD parse errors and internal link resolution.
+The audit checks 264 HTML files for missing titles/descriptions/canonicals, duplicate titles/descriptions, H1 counts, sitemap/indexability consistency, JSON-LD parse errors and internal link resolution.
 
 External links were checked separately with a concurrent status pass; the latest result is in `qa/external-link-audit.json`.
 

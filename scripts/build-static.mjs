@@ -68,9 +68,9 @@ async function main() {
       page.on('pageerror', onPageError);
       try {
         const response = await page.goto(`${BASE}${route.path}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-        await page.waitForSelector('body[data-ready="true"]', { timeout: 20000 });
+        await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true, { timeout: 20000 });
         await page.waitForTimeout(160);
-        const html = await page.content();
+        const html = (await page.content()).replaceAll(`${BASE}/`, '/').replaceAll(BASE, '');
         const file = routeToFile(route.path);
         await fs.mkdir(path.dirname(file), { recursive: true });
         await fs.writeFile(file, html);

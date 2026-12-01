@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import Layout from './components/layout/Layout.jsx';
 import HomePage from './pages/HomePage.jsx';
@@ -32,7 +33,25 @@ import TermsPage from './pages/TermsPage.jsx';
 import SourcesPage from './pages/SourcesPage.jsx';
 import EditorialPage from './pages/EditorialPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
+
 import { getClub, getLeague, getPlayer } from './lib/football.js';
+
+
+const DesignLabIndex = lazy(() => import('./design-lab/DesignLabIndex.jsx'));
+const MatchdayHome = lazy(() => import('./design-lab/matchday/Home.jsx'));
+const MatchdayPlayer = lazy(() => import('./design-lab/matchday/Player.jsx'));
+const MatchdayClub = lazy(() => import('./design-lab/matchday/Club.jsx'));
+const HeritageHome = lazy(() => import('./design-lab/heritage/Home.jsx'));
+const HeritagePlayer = lazy(() => import('./design-lab/heritage/Player.jsx'));
+const HeritageClub = lazy(() => import('./design-lab/heritage/Club.jsx'));
+const NightHome = lazy(() => import('./design-lab/night/Home.jsx'));
+const NightPlayer = lazy(() => import('./design-lab/night/Player.jsx'));
+const NightClub = lazy(() => import('./design-lab/night/Club.jsx'));
+const DesignLabCredits = lazy(() => import('./design-lab/DesignLabCredits.jsx'));
+
+function LabRoute({ children }) {
+  return <Suspense fallback={<div style={{ minHeight: '100vh', background: '#f6f7f8' }} />}>{children}</Suspense>;
+}
 
 function LegacyPlayer() {
   const { id } = useParams();
@@ -53,6 +72,17 @@ export default function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="design-lab" element={<LabRoute><DesignLabIndex /></LabRoute>} />
+        <Route path="design-lab/matchday" element={<LabRoute><MatchdayHome /></LabRoute>} />
+        <Route path="design-lab/matchday/player" element={<LabRoute><MatchdayPlayer /></LabRoute>} />
+        <Route path="design-lab/matchday/club" element={<LabRoute><MatchdayClub /></LabRoute>} />
+        <Route path="design-lab/heritage" element={<LabRoute><HeritageHome /></LabRoute>} />
+        <Route path="design-lab/heritage/player" element={<LabRoute><HeritagePlayer /></LabRoute>} />
+        <Route path="design-lab/heritage/club" element={<LabRoute><HeritageClub /></LabRoute>} />
+        <Route path="design-lab/night" element={<LabRoute><NightHome /></LabRoute>} />
+        <Route path="design-lab/night/player" element={<LabRoute><NightPlayer /></LabRoute>} />
+        <Route path="design-lab/night/club" element={<LabRoute><NightClub /></LabRoute>} />
+        <Route path="design-lab/credits" element={<LabRoute><DesignLabCredits /></LabRoute>} />
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
           <Route path="explore" element={<ExplorePage />} />

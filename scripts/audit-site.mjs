@@ -25,7 +25,7 @@ function cleanHref(href) {
 
 function targetExists(internalPath) {
   if (internalPath === '/') return fs.stat(path.join(DIST, 'index.html')).then(() => true).catch(() => false);
-  if (/^\/(assets|fonts|brand|data)\//.test(internalPath)) {
+  if (/^\/(assets|fonts|brand|data)\//.test(internalPath) || /\.[a-z0-9]+$/i.test(internalPath)) {
     return fs.stat(path.join(DIST, internalPath)).then((stat) => stat.isFile()).catch(() => false);
   }
   return fs.stat(fileFor(internalPath)).then(() => true).catch(() => false);

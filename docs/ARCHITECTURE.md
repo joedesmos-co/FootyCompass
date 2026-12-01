@@ -99,6 +99,7 @@ On a real visit React mounts over the static document with `createRoot`. The app
 | `/learn/beginners` | Beginner guide index |
 | `/learn/beginners/:slug` | Beginner guide |
 | `/about`, `/contact`, `/privacy`, `/terms`, `/sources`, `/editorial` | Trust, legal and provenance |
+| `/design-lab` and `/design-lab/:direction/...` | Noindex Phase 1 visual validation references (lazy-loaded, not part of production navigation) |
 | `*` | 404 page |
 
 Legacy routes (`/player/:id`, `/team/:id`, `/league/:id`, `/browse`, `/quiz`, `/club-quiz`, `/daily`, hubs, comparisons, etc.) are handled in React for client navigation and in `dist/_redirects` for production static hosting.
@@ -203,7 +204,7 @@ An automated axe-core scan of the home, player, club, XI builder, daily challeng
 ## SEO
 
 - Route manifest drives prerendering and sitemap generation.
-- Indexable routes: 240; total prerendered routes: 253 (including `/search`, `/404` and thin club pages marked noindex).
+- Indexable routes: 240; total prerendered routes: 264 (including `/search`, `/404`, 11 thin club pages and 11 design-lab routes marked noindex).
 - Sitemap excludes noindex routes.
 - Canonicals are absolute and query-free.
 - `robots.txt` disallows `/search`, `/404` and query-string variants, and points to the sitemap.

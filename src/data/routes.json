@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T00:01:07.782Z",
+  "generatedAt": "2026-12-01T04:11:18.241Z",
   "dataAsOf": "2026-11-29",
-  "total": 253,
+  "total": 264,
   "indexable": 240,
   "routes": [
     {
@@ -160,6 +160,83 @@
       "priority": 0.01,
       "changefreq": "yearly",
       "type": "error",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/matchday",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/matchday/player",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/matchday/club",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/heritage",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/heritage/player",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/heritage/club",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/night",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/night/player",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/night/club",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/credits",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
       "indexable": false
     },
     {

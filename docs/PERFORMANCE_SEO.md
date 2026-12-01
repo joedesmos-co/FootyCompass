@@ -20,7 +20,7 @@ Other assets:
 - No content images, no external font requests, no analytics, no ad scripts.
 - `dist/` is about 11 MB because it contains 253 prerendered HTML routes, assets and the downloadable dataset.
 
-The football-data chunk is the only chunk near the warning threshold. It is a single snapshot shared by every surface; gzip is ~70 KB. If the dataset grows substantially, split entity data behind route-level imports.
+Design-lab pages are lazy-loaded into separate JS/CSS chunks; the main Rebirth bundle is unchanged in type and size. The football-data chunk is the only chunk near the warning threshold. It is a single snapshot shared by every surface; gzip is ~70 KB. If the dataset grows substantially, split entity data behind route-level imports.
 
 ## Local timing
 
@@ -49,17 +49,17 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 253 |
+| Prerendered routes | 264 (253 Rebirth + 11 noindex design-lab) |
 | Indexable routes / sitemap URLs | 240 |
-| Noindex routes | 13 (`/search`, `/404`, 11 thin club pages) |
+| Noindex routes | 24 (`/search`, `/404`, 11 thin club pages, 11 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 13,612 |
+| Internal links checked | 13,955 |
 | Missing internal links | 0 |
-| Unique external links checked | 442 |
+| Unique external links checked | 449 |
 | Broken external links | 0 |
 | Redirects generated | concrete legacy player/team/league redirects + static/wildcard fallbacks |
 

@@ -2,7 +2,12 @@
 
 A premium, interactive football discovery site: sourced player careers, club profiles, league context, documented connections, four games, two lineup tools and an original editorial library.
 
-This is the `footycompass-rebirth` rebuild. It does **not** continue the previous interface, global stylesheet or compatibility layer. The old branches, commits and backup tags are preserved.
+This repository contains the working Rebirth build and a separate redesign exploration.
+
+- `footycompass-rebirth` — the current working product, tagged as `baseline/rebirth-2026-11-30`.
+- `footycompass-redesign` — isolated Phase 1 visual directions at `/design-lab`. The production surfaces have not been restyled.
+
+The rebuild does **not** continue the previous interface, global stylesheet or compatibility layer. The old branches, commits and backup tags are preserved.
 
 ## Quick start
 
@@ -14,6 +19,7 @@ npm run dev          # local development at http://localhost:5173
 npm run build        # production build + static prerender + sitemap + redirects
 npm run preview      # serve the built site at http://127.0.0.1:4173
 npm run test:e2e     # full Playwright suite across Chromium and WebKit
+# design lab: http://localhost:5173/design-lab or http://127.0.0.1:4173/design-lab
 ```
 
 For a clean local preview of the actual release build:
@@ -37,7 +43,18 @@ npx playwright test --project=webkit-desktop
 npx playwright test --project=chromium-mobile
 npx playwright test --project=webkit-mobile
 npx playwright test --project=chromium-tablet
+npx playwright test tests/design-lab.spec.js
 ```
+
+## Redesign checkpoint
+
+Phase 1 reference designs are in `/design-lab` on branch `footycompass-redesign`:
+
+- **Matchday** — light white/navy/blue sports product
+- **Heritage** — cream/claret editorial archive
+- **Night Match** — premium navy/cyan broadcast direction
+
+Each has a homepage, player profile and club profile, with desktop and mobile screenshots in `qa/design-lab/`. Design-lab suite: 51 passed / 4 skipped; combined suite: 253 passed / 17 skipped. The owner must approve a direction before it is applied site-wide. See `docs/REDESIGN_PHASE1.md`, `docs/REDESIGN_RESEARCH.md` and `docs/ASSET_MANIFEST.md`.
 
 ## What is in the build
 

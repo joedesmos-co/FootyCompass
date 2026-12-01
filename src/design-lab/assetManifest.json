@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-11-30",
+  "scope": "FootyCompass redesign design-lab assets",
+  "assets": [
+    {
+      "id": "messi-wc2022",
+      "file": "/design-lab/messi-wc2022.jpg",
+      "title": "Lionel Messi WC2022",
+      "author": "Hossein Zohrevand",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_WC2022.jpg",
+      "retrievedAt": "2026-11-30",
+      "modifications": "Resized and cropped for interface layout",
+      "creditText": "Lionel Messi by Hossein Zohrevand, CC BY 4.0, via Wikimedia Commons",
+      "usage": "design-lab",
+      "rightsNotes": "Editorial football profile use. No endorsement by the player, Argentina or adidas is implied. Personality rights are separate from copyright.",
+      "dimensions": "720 \u00d7 744 source"
+    },
+    {
+      "id": "camp-nou-aerial",
+      "file": "/design-lab/camp-nou-aerial.jpg",
+      "title": "Camp Nou aerial",
+      "author": "Oh-Barcelona.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg",
+      "retrievedAt": "2026-11-30",
+      "modifications": "Resized for interface layout",
+      "creditText": "Camp Nou aerial by Oh-Barcelona.com, CC BY 2.0, via Wikimedia Commons",
+      "usage": "design-lab",
+      "rightsNotes": "Editorial stadium context. No club endorsement implied.",
+      "dimensions": "2207 \u00d7 1659 source"
+    },
+    {
+      "id": "camp-nou-interior",
+      "file": "/design-lab/camp-nou-interior.jpg",
+      "title": "LFP - Barcelona vs Mallorca pre-match - Oct 3rd 2010",
+      "author": "Paolo Costa Baldi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg",
+      "retrievedAt": "2026-11-30",
+      "modifications": "Resized for interface layout; used with a dark overlay in some directions",
+      "creditText": "Camp Nou pre-match by Paolo Costa Baldi, CC BY-SA 3.0, via Wikimedia Commons",
+      "usage": "design-lab",
+      "rightsNotes": "Adapted image distributed under CC BY-SA 3.0; attribution required. No club endorsement implied.",
+      "dimensions": "3786 \u00d7 2180 source"
+    }
+  ],
+  "statisticsSources": [
+    {
+      "id": "wikipedia-messi-2026-11-30",
+      "name": "Wikipedia \u2014 Lionel Messi career statistics",
+      "url": "https://en.wikipedia.org/wiki/Lionel_Messi#Career_statistics",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "retrievedAt": "2026-11-30",
+      "coverageNote": "Club career table updated through the match played 27 November 2026.",
+      "usage": "design-lab fixture only",
+      "limitations": "Appearances and goals only; no assists, minutes, shot data or complete season-by-season life totals.",
+      "revisionId": 1388745754,
+      "revisionTimestamp": "2026-11-29T22:15:25Z"
+    }
+  ],
+  "fonts": [
+    {
+      "family": "Archivo",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "/fonts/LICENSE-Archivo.txt"
+    },
+    {
+      "family": "Instrument Sans",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "/fonts/LICENSE-InstrumentSans.txt"
+    },
+    {
+      "family": "Newsreader",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "/fonts/LICENSE-Newsreader.txt"
+    },
+    {
+      "family": "Barlow Condensed",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "/fonts/LICENSE-BarlowCondensed.txt"
+    }
+  ],
+  "excluded": [
+    "Official club crests and league logos (trademarks; no permission)",
+    "Official player portraits, club media and commercial photo feeds (no licence)",
+    "Transfermarkt, FBref, StatsBomb and other restricted data (not scraped or redistributed)",
+    "Generic AI-generated player faces or fake statistics"
+  ]
+}
