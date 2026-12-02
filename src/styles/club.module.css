@@ -257,18 +257,6 @@
   color: var(--accent);
 }
 
-.playerInitials {
-  display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--surface);
-  color: var(--ink);
-  font-size: 0.6rem;
-  font-weight: 700;
-}
-
 .playerRow strong {
   display: block;
   font-size: 0.8rem;

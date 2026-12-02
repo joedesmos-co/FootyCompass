@@ -36,6 +36,10 @@ npm run preview
 
 ```bash
 npm run data:build       # rebuild the Wikidata snapshot (network access required)
+npm run data:portraits   # licensed Commons portraits (rate-limited)
+npm run data:stadiums    # venue photography via Wikidata P115
+npm run data:stats       # Wikipedia career tables (rate-limited)
+npm run data:coverage    # coverage and validation report
 npm run routes:build     # regenerate the route manifest from the dataset and articles
 node scripts/audit-site.mjs   # audit titles, canonicals, H1s, sitemap and internal links
 npx playwright test --project=chromium-desktop
@@ -56,7 +60,7 @@ The owner approved the player-profile reference in `qa/approved-direction/player
 - Direct navigation: Players, Clubs, Leagues, Games, Tools, Learn.
 - Licensed Messi and Camp Nou photography is used with attribution; official club crests are not used.
 - Original club marks are circular monograms; the crest licensing gap is documented.
-- 269 routes, 240 indexable; 310 Playwright tests passed, 25 skipped.
+- 269 routes, 240 indexable; 335 Playwright tests passed, 25 skipped.
 - Screenshots: `qa/approved-direction/screens/` at 1440, 1280, 670 and 390 pixels.
 
 Previous Matchday, Heritage, Night Match and Football Culture experiments remain available under `/design-lab` as secondary references. The owner's approved direction is the production redesign; no merge, push or deployment has been performed. See `docs/APPROVED_DIRECTION.md`.
@@ -101,7 +105,7 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 - Player identity, dated career spells, club and league metadata, honours and competition winners come from **Wikidata (CC0)**.
 - Wikipedia links are used for further reading under **CC BY-SA**; no Wikipedia article text is copied.
 - Fonts are self-hosted under the **SIL Open Font License**.
-- The production build uses a licensed Messi portrait and Camp Nou photography with documented attribution. Official club crests are not used; club and league marks remain original FootyCompass graphics. The design lab also contains a six-image archive of openly licensed material.
+- The production build uses 125 licence-checked player portraits, 79 stadium/venue photographs and Camp Nou photography, with per-profile and club captions. Official club crests are not used; club and league marks remain original FootyCompass graphics. 26 players have validated Wikipedia career tables; the rest show an explicit unavailable state. See `docs/DATA_COVERAGE_AUDIT.md`.
 - The snapshot date is **29 November 2026**. It is not a live registration or results feed.
 - The exact runtime snapshot is downloadable at `/data/football.json`.
 
@@ -109,7 +113,7 @@ See [docs/DATA_PROVENANCE.md](docs/DATA_PROVENANCE.md) for the schema, source in
 
 ## Tests and screenshots
 
-The latest full run is **310 passed, 25 skipped, 0 failed** across 335 cases and five browser/viewport projects. The Football Culture suite is **57 passed / 8 skipped**; it is included in the combined total. `tests/` contains real end-to-end Playwright coverage for:
+The latest full run is **335 passed, 25 skipped, 0 failed** across 360 cases and five browser/viewport projects. The Football Culture suite is **57 passed / 8 skipped**; it is included in the combined total. `tests/` contains real end-to-end Playwright coverage for:
 
 - route health and console errors;
 - universal search, accents, typos and keyboard dialog;
@@ -119,6 +123,7 @@ The latest full run is **310 passed, 25 skipped, 0 failed** across 335 cases and
 - mobile menu and keyboard skip-link focus;
 - automated axe-core accessibility checks on key surfaces;
 - Football Culture tabs, filters, daily game loop, club switching, XI save/export and mobile navigation;
+- expanded portrait, stadium-photo and sourced-statistics coverage;
 - layout overflow at desktop, tablet and mobile sizes.
 
 Screenshots are generated in `qa/screenshots/` by `tests/screenshots.spec.js`. Automated tests are not a substitute for human visual approval; inspect the current screenshots before release.

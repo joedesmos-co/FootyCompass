@@ -1,0 +1,48 @@
+.portrait {
+  display: block;
+  flex: 0 0 auto;
+  object-fit: cover;
+  object-position: center 18%;
+  border-radius: 50%;
+  background: var(--surface);
+}
+
+.xs {
+  width: 32px;
+  height: 32px;
+}
+
+.sm {
+  width: 40px;
+  height: 40px;
+}
+
+.md {
+  width: 56px;
+  height: 56px;
+}
+
+.lg {
+  width: 88px;
+  height: 88px;
+}
+
+.profile {
+  width: 176px;
+  height: 208px;
+  border-radius: 8px;
+}
+
+@media (max-width: 820px) {
+  .profile {
+    width: 148px;
+    height: 176px;
+  }
+}
+
+@media (max-width: 640px) {
+  .profile {
+    width: 108px;
+    height: 132px;
+  }
+}

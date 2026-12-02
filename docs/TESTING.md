@@ -76,6 +76,14 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 - Design-lab search submits into the real universal search.
 - axe-core scan of all 11 design-lab surfaces; 0 WCAG A/AA violations.
 - No horizontal overflow in desktop or mobile projects.
+- Expanded data coverage: sourced portraits, stadium photography, career/international totals, “source total only” cases and club identity resolution.
+
+### `data-coverage` checks (in `profiles.spec.js`)
+- Haaland portrait/season/career/international totals.
+- Neymar incomplete source breakdown labelling.
+- Sam Kerr resolves to Chelsea F.C. Women rather than men’s Chelsea.
+- Player directory uses at least 120 documented local portraits.
+- Real Madrid club profile uses attributed stadium photography.
 
 ### `culture.spec.js`
 - Football Culture front page, player file, club file, daily game and XI builder load without console errors or overflow.
@@ -97,7 +105,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **310 passed, 25 skipped, 0 failed** across 335 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite (**51 passed / 4 skipped**) and the Football Culture suite (**57 passed / 8 skipped**). See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
+Latest full run: **335 passed, 25 skipped, 0 failed** across 360 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite (**51 passed / 4 skipped**) and the Football Culture suite (**57 passed / 8 skipped**). See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
 
 Expected skips:
 

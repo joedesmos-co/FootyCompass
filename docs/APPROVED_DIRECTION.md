@@ -91,17 +91,17 @@ Connections remain a secondary legacy route but are no longer part of primary na
 - Player identity, nationality, position, birth year, dated spells and national-team data.
 - Club/league identity, grounds, recorded honours and title seasons where present.
 - Messi season fixture and career totals.
-- Licensed Messi portrait, Camp Nou aerial and Camp Nou pre-match photography.
+- 125 licence-checked player portraits (88% of the collection), Camp Nou aerial and pre-match photography, and 79 stadium/venue photographs.
 - Original circular club marks for all clubs.
 
 ### Not supported / not claimed
 
-- Complete season statistics for every player. Only the Messi fixture is populated.
+- Complete season statistics for every player. 26 players have validated Wikipedia career tables; the other 116 show a compact unavailable state.
 - Current squads or live registrations.
 - Complete club all-time appearance/scoring leaders.
 - Live fixtures, results, tables or transfer data.
 - Official club crests. The reference shows crests; they are trademarks and no commercial permission has been recorded, so the implementation uses original circular monograms instead.
-- Player photographs for the full register. Only the approved Messi portrait is licensed; other profiles show an honest portrait fallback.
+- Player photographs for the full register. 125/142 have a licence-checked portrait; the remaining 17 show an honest type fallback.
 - Advanced metrics (xG, minutes, assists) where the source does not provide them.
 
 Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManifest.json`. Production photography is used under CC BY 4.0 / CC BY 2.0 with visible credits and documented source links. No official crests are used.
@@ -109,12 +109,14 @@ Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManif
 ## QA evidence
 
 - Production build: 269 routes, 240 indexable, 269/269 prerendered.
-- Full Playwright suite: 310 passed, 25 skipped, 0 failed across five projects.
+- Full Playwright suite: 335 passed, 25 skipped, 0 failed across five projects (360 cases).
 - axe-core checks: 0 WCAG A/AA violations on home, player, club, league, players directory, search, play, daily, XI builder, Learn and Sources.
 - Browser widths captured: 1440, 1280, 670 and 390 pixels.
-- Screenshots: `qa/approved-direction/screens/` contains 48 width captures (12 surfaces × 4 widths) and 8 interaction/export states, 56 files in total.
+- Screenshots: `qa/approved-direction/screens/` contains 48 width captures (12 surfaces × 4 widths), 5 expanded-data profiles and 8 interaction/export states, 61 files in total.
 - No horizontal overflow in the captured set.
 - Player tabs, search, navigation, daily game, lineup selection, save/reload and PNG export are covered by Playwright.
+
+Data coverage details: `docs/DATA_COVERAGE_AUDIT.md`.
 
 Automated checks are not a substitute for human visual approval. The owner should inspect the player reference against `qa/approved-direction/screens/player-1440.png` and the mobile/tablet variants before release.
 
@@ -127,6 +129,7 @@ Automated checks are not a substitute for human visual approval. The owner shoul
 5. **No live data.** Fixtures, results, tables and squads are not live. The site does not claim otherwise.
 6. **Manual assistive-technology review** and real-device performance testing remain outstanding.
 7. **Connections legacy route** remains reachable for compatibility but is not in the primary product flow.
+8. **Breadth remains below the long-range target.** The collection is still 142 players and 41 club profiles; this pass deliberately improved depth rather than publishing thin pages. See `docs/DATA_COVERAGE_AUDIT.md`.
 
 ## Commands
 

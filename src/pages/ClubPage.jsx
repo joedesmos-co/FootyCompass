@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
+import PlayerPortrait from '../components/ui/PlayerPortrait.jsx';
+import stadiumPhotos from '../data/stadiumPhotos.json';
 import NotFoundPage from './NotFoundPage.jsx';
 import {
   formatSpellRange,
@@ -71,7 +73,9 @@ export default function ClubPage() {
     counts[player.role] = (counts[player.role] || 0) + 1;
     return counts;
   }, {});
-  const stadiumPhoto = club.id === 'barcelona' ? '/images/stadiums/camp-nou-aerial.jpg' : null;
+  const stadiumPhoto = club.id === 'barcelona'
+    ? { file: '/images/stadiums/camp-nou-aerial.jpg', author: 'Oh-Barcelona.com', license: 'CC BY 2.0' }
+    : stadiumPhotos.clubs[club.id] || null;
 
   return (
     <>
@@ -106,7 +110,7 @@ export default function ClubPage() {
                     <ClubMark club={club} size={92} />
                     <div>
                       <h1>{club.name}</h1>
-                      <p>{[club.leagueName || 'League not recorded', club.stadium || 'Ground not recorded', club.country].filter(Boolean).join(' · ')}</p>
+                      <p>{[club.leagueName || 'League not recorded', club.stadium || 'Ground not recorded', club.country, club.foundedYear ? `Founded ${club.foundedYear}` : null].filter(Boolean).join(' · ')}</p>
                       <div className={styles.heroMeta}>
                         <span>{players.length} players in coverage</span>
                         <span className={styles.metaDot} aria-hidden="true" />
@@ -122,7 +126,7 @@ export default function ClubPage() {
                 </div>
                 <div className={styles.media}>
                   {stadiumPhoto ? (
-                    <><img src={stadiumPhoto} alt={`${club.stadium} aerial view`} /><span>Camp Nou · Oh-Barcelona.com / CC BY 2.0</span></>
+                    <><img src={stadiumPhoto.file} alt={`${club.stadium} photograph`} loading="lazy" /><span>{club.stadium || stadiumPhoto.venueLabel || 'Home venue'} · {stadiumPhoto.author} / {stadiumPhoto.license}</span></>
                   ) : (
                     <div className={styles.mediaFallback}><ClubMark club={club} size={104} /><span>{club.name}</span><small>Original FootyCompass club mark</small></div>
                   )}
@@ -158,7 +162,7 @@ export default function ClubPage() {
                         const spell = player.spells.find((item) => item.clubId === club.id);
                         return (
                           <Link key={player.id} to={`/players/${player.id}`} className={styles.playerRow}>
-                            <span className={styles.playerInitials}>{player.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}</span>
+                            <PlayerPortrait player={player} club={club} size="xs" />
                             <span><strong>{player.name}</strong><small>{roleLabel(player.role)} · {formatSpellRange(spell)}</small></span>
                             <span aria-hidden="true">→</span>
                           </Link>
@@ -176,6 +180,7 @@ export default function ClubPage() {
                         <div><dt>Stadium</dt><dd>{club.stadium || 'Not recorded'}</dd></div>
                         <div><dt>City</dt><dd>{club.city || 'Not recorded'}</dd></div>
                         <div><dt>Country</dt><dd>{club.country || 'Not recorded'}</dd></div>
+                        {club.foundedYear ? <div><dt>Founded</dt><dd>{club.foundedYear}</dd></div> : null}
                         <div><dt>Players in coverage</dt><dd>{players.length}</dd></div>
                       </dl>
                     </div>

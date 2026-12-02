@@ -1,0 +1,279 @@
+{
+  "generatedAt": "2026-12-02T22:05:07.351Z",
+  "before": {
+    "players": 142,
+    "clubProfiles": 41,
+    "leagues": 9,
+    "playerPortraits": 0,
+    "playerSeasonStatPlayers": 1,
+    "playerCareerTotalPlayers": 1,
+    "playerInternationalStats": 1,
+    "clubProfilesWithStadiumPhoto": 1,
+    "clubSeasonRecords": 0,
+    "clubAllTimeRecords": 0,
+    "fanGuides": 10,
+    "officialCrests": 0
+  },
+  "after": {
+    "players": 142,
+    "clubProfiles": 41,
+    "leagues": 9,
+    "playerPortraits": 125,
+    "portraitCoveragePct": 88,
+    "playerSeasonStatPlayers": 26,
+    "playerCareerTotalPlayers": 26,
+    "playerInternationalStats": 21,
+    "seasonRows": 457,
+    "clubProfilesWithStadiumPhoto": 29,
+    "stadiumPhotosAccepted": 79,
+    "clubSeasonRecords": 0,
+    "clubAllTimeRecords": 0,
+    "fanGuides": 10,
+    "officialCrests": 0
+  },
+  "identityAndCareer": {
+    "playersWithQid": 142,
+    "playersWithBirthDate": 142,
+    "playersWithBirthPlace": 141,
+    "playersWithHeight": 142,
+    "playersWithNationality": 142,
+    "playersWithDatedSpells": 142,
+    "documentedSpells": 715,
+    "playersWithHonours": 111,
+    "playersWithoutPortrait": [
+      {
+        "id": "kevin-de-bruyne",
+        "name": "Kevin De Bruyne"
+      },
+      {
+        "id": "carles-puyol",
+        "name": "Carles Puyol"
+      },
+      {
+        "id": "dani-alves",
+        "name": "Dani Alves"
+      },
+      {
+        "id": "virgil-van-dijk",
+        "name": "Virgil van Dijk"
+      },
+      {
+        "id": "trent-alexander-arnold",
+        "name": "Trent Alexander-Arnold"
+      },
+      {
+        "id": "cole-palmer",
+        "name": "Cole Palmer"
+      },
+      {
+        "id": "kaka",
+        "name": "Kaká"
+      },
+      {
+        "id": "dennis-bergkamp",
+        "name": "Dennis Bergkamp"
+      },
+      {
+        "id": "andrea-pirlo",
+        "name": "Andrea Pirlo"
+      },
+      {
+        "id": "francesco-totti",
+        "name": "Francesco Totti"
+      },
+      {
+        "id": "david-villa",
+        "name": "David Villa"
+      },
+      {
+        "id": "alan-shearer",
+        "name": "Alan Shearer"
+      },
+      {
+        "id": "ferenc-puskas",
+        "name": "Ferenc Puskás"
+      },
+      {
+        "id": "alfredo-di-stefano",
+        "name": "Alfredo Di Stéfano"
+      },
+      {
+        "id": "rui-costa",
+        "name": "Rui Costa"
+      },
+      {
+        "id": "henrik-larsson",
+        "name": "Henrik Larsson"
+      },
+      {
+        "id": "abby-wambach",
+        "name": "Abby Wambach"
+      }
+    ]
+  },
+  "clubs": {
+    "totalInGraph": 315,
+    "profiles": 41,
+    "withHonours": 80,
+    "withStadiumName": 54,
+    "withFoundingYear": 258,
+    "profilesWithFoundingYear": 29,
+    "profilesWithStadiumPhoto": 29,
+    "profilesWithGuide": 10,
+    "missingProfileCoverage": 274
+  },
+  "portraits": {
+    "accepted": 125,
+    "rejected": 17,
+    "licences": {
+      "CC BY 4.0": 10,
+      "CC BY-SA 4.0": 57,
+      "CC BY 3.0": 7,
+      "CC BY-SA 3.0": 14,
+      "CC BY 2.0": 14,
+      "CC BY-SA 2.0": 7,
+      "Public domain": 11,
+      "CC0": 3,
+      "CC BY 2.5": 2
+    },
+    "rejectedReasons": {
+      "Licence not accepted: CC BY-SA 2.5 es": 1,
+      "Source image too small": 11,
+      "Licence not accepted: CC BY-SA 3.0 at": 1,
+      "Licence not accepted: CC BY 3.0 br": 2,
+      "Unsupported MIME: image/tiff": 1,
+      "Manual quality rejection: visible watermark in portrait": 1
+    },
+    "manifest": "src/data/playerPortraits.json",
+    "files": "public/images/players/",
+    "review": "Six contact sheets inspected; one portrait rejected for a visible watermark; identity from Wikidata P18 with title sanity checks.",
+    "commercialNote": "Free licences do not automatically resolve personality/publicity rights or trademarks. Editorial use only; attribution is displayed on profiles."
+  },
+  "stadiums": {
+    "checked": 102,
+    "accepted": 79,
+    "rejected": 23,
+    "licences": {
+      "CC BY 3.0": 8,
+      "CC BY-SA 2.0": 7,
+      "CC BY 4.0": 7,
+      "CC BY 2.0": 11,
+      "CC BY-SA 4.0": 25,
+      "CC BY-SA 3.0": 11,
+      "CC0": 3,
+      "CC BY 2.5": 2,
+      "Public domain": 4,
+      "CC BY-SA 2.5": 1
+    },
+    "manifest": "src/data/stadiumPhotos.json",
+    "files": "public/images/stadiums/",
+    "commercialNote": "Venue photography is used for editorial club context. Free licences do not resolve stadium or club trademarks.",
+    "note": "Three accepted venue images were manually rejected because the Wikidata venue image was historical or not the current ground."
+  },
+  "statistics": {
+    "cohortRequested": 26,
+    "imported": 26,
+    "skipped": [],
+    "source": {
+      "name": "English Wikipedia career statistics tables",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "method": "Rate-limited Playwright parse of the standard club/season table; source total rows retained; no values estimated.",
+      "limitations": [
+        "Appearances and goals only. Assists, minutes and advanced metrics are not included unless the source table contains them.",
+        "Career totals follow the source total row and may include development or non-first-team rows; the row coverage is disclosed in the source note.",
+        "Wikipedia tables vary by player. Players without a standard table are not imported."
+      ]
+    },
+    "seasonRows": 457,
+    "incompleteComponentRows": 45,
+    "incompleteExamples": [
+      {
+        "id": "kevin-de-bruyne",
+        "season": "2021–22",
+        "club": "Manchester City"
+      },
+      {
+        "id": "neymar",
+        "season": "2026",
+        "club": "Santos"
+      },
+      {
+        "id": "neymar",
+        "season": "2025",
+        "club": "Santos"
+      },
+      {
+        "id": "neymar",
+        "season": "2013",
+        "club": "Santos"
+      },
+      {
+        "id": "neymar",
+        "season": "2012",
+        "club": "Santos"
+      },
+      {
+        "id": "neymar",
+        "season": "2011",
+        "club": "Santos"
+      },
+      {
+        "id": "neymar",
+        "season": "2010",
+        "club": "Santos"
+      },
+      {
+        "id": "neymar",
+        "season": "2009",
+        "club": "Santos"
+      },
+      {
+        "id": "marta",
+        "season": "2025",
+        "club": "Orlando Pride"
+      },
+      {
+        "id": "marta",
+        "season": "2022",
+        "club": "Orlando Pride"
+      },
+      {
+        "id": "marta",
+        "season": "2021",
+        "club": "Orlando Pride"
+      },
+      {
+        "id": "marta",
+        "season": "2016",
+        "club": "Rosengård"
+      }
+    ],
+    "duplicateSeasonClubKeys": [],
+    "careerVersusLatestSeasonValidation": {
+      "failures": [],
+      "checked": 26
+    },
+    "currentClubConflicts": [],
+    "missingSeasonStats": 116,
+    "manifest": "src/data/playerStats.generated.json",
+    "importScript": "scripts/import-player-stats.mjs",
+    "coverageNote": "Only players with a standard Wikipedia club/season table were imported. The profile uses the table total row; incomplete competition breakdowns are labelled “source total only”."
+  },
+  "excludedArchive": {
+    "branch": "footycompass-v2",
+    "observedPlayers": 4829,
+    "reason": "The archived player statistics and IDs are Transfermarkt-derived. Transfermarkt terms prohibit scraping/redistribution, so the archive was audited but not imported. Only original/CC0 identity data and the approved design work are retained.",
+    "decision": "Rebuild statistics from Wikipedia with attribution and source revisions; do not use the archived stats."
+  },
+  "contradictionsAndGaps": [
+    "0 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
+    "17 players have no accepted portrait; profiles use an original type fallback.",
+    "45 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
+    "12 profile clubs have no founded year in the dataset.",
+    "261 clubs in the full graph have no recorded stadium name.",
+    "No club season tables or all-time appearance leader tables are available from the current free sources. The club Statistics tab shows honours, title seasons and coverage, and explicitly states the gap.",
+    "No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.",
+    "No live squads, fixtures, results or transfer data are included."
+  ]
+}

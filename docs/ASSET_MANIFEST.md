@@ -35,6 +35,14 @@ The CC BY-SA 3.0 and CC BY-SA 2.0 images are adapted (resized/cropped/overlaid) 
 
 The reference pages explicitly label this as a design fixture, not the site-wide stats pipeline. The complete career-table handling and validation plan is in `docs/REDESIGN_RESEARCH.md`.
 
+## Expanded statistics source cohort
+
+| Source | Players | Licence | Retrieval | Scope |
+|---|---:|---|---|---|
+| English Wikipedia career statistics tables | 26 | CC BY-SA 4.0 | 2 December 2026, revision IDs stored | 457 season rows; appearances and goals; source totals; 21 international totals |
+
+The import script is `scripts/import-player-stats.mjs`; the machine-readable snapshot is `src/data/playerStats.generated.json`. 45 source rows contain extra competition columns outside the normalized schema and are labelled “source total only” in the profile. No assists, minutes or advanced metrics are inferred.
+
 ## Typography
 
 | Family | Licence | Licence file |
@@ -60,3 +68,31 @@ The reference pages explicitly label this as a design fixture, not the site-wide
 - Wikipedia career statistics were checked against the club table and career totals; the displayed values are labeled.
 - No paid assets or services were purchased.
 - No restricted source was scraped.
+
+
+## Expanded production imagery
+
+Two maintainable manifests extend the approved production imagery:
+
+| Manifest | Assets | Policy |
+|---|---|---|
+| `src/data/playerPortraits.json` + `public/images/players/` | 125 portraits for 142 players (88%) | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; 480px JPEG; contact-sheet review; one manual watermark rejection; per-profile credit |
+| `src/data/stadiumPhotos.json` + `public/images/stadiums/` | 79 stadium/venue photographs, covering 29 of 41 indexable club profiles | Wikidata P115 home venue then P18; same licence policy; manual rejection of historical/wrong venue images; club caption credit |
+
+### Acquisition scripts
+
+- `scripts/import-player-portraits.mjs`
+- `scripts/import-stadium-photos.mjs`
+- `scripts/import-player-stats.mjs`
+- `scripts/audit-data-coverage.mjs`
+
+The pipelines are rate-limited and store source URLs, Commons titles, authors, licences, dimensions, retrieval dates, identifiers and rejection reasons. They do not import restricted sources or paid assets.
+
+### Rights notes
+
+- Commons personality-rights restrictions are recorded where supplied by Commons.
+- A free copyright licence does not resolve publicity/personality rights or trademarks. Images are used for editorial football context; no endorsement is implied.
+- Stadium photographs are editorial venue imagery, not official club media.
+- Official crests remain excluded because trademark/Commercial permission is unresolved.
+
+Full before/after coverage, licence counts and rejected assets: `docs/DATA_COVERAGE_AUDIT.md` and `qa/data-coverage.json`.

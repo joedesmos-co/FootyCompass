@@ -794,3 +794,10 @@
     grid-template-columns: 1fr;
   }
 }
+
+.featureCredit {
+  display: block;
+  margin-top: 0.45rem;
+  color: var(--slate);
+  font-size: 0.55rem;
+}

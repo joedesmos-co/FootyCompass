@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
@@ -6,6 +6,8 @@ import CountryFlag from '../components/ui/CountryFlag.jsx';
 import PlayerMark from '../components/ui/PlayerMark.jsx';
 import NotFoundPage from './NotFoundPage.jsx';
 import { messiStats } from '../data/playerStats.js';
+import generatedStats from '../data/playerStats.generated.json';
+import playerPortraits from '../data/playerPortraits.json';
 import {
   formatSpellRange,
   getAge,
@@ -109,28 +111,55 @@ export default function PlayerPage() {
   const player = getPlayer(id);
   if (!player) return <NotFoundPage />;
 
+  const generated = player.id === 'lionel-messi' ? null : generatedStats.players[player.id];
+  const stats = player.id === 'lionel-messi' ? messiStats : generated ? {
+    source: generated.source,
+    profile: {},
+    honours: [],
+    latestClubId: generated.latestClubId,
+    seasons: generated.seasons.map((season, index) => ({ ...season, id: `${season.season}-${season.club}-${index}` })),
+    totals: {
+      career: generated.career,
+      international: generated.international || null,
+    },
+  } : null;
   const [tab, setTab] = useState('overview');
-  const [seasonId, setSeasonId] = useState(messiStats.seasons[0].id);
+  const [seasonId, setSeasonId] = useState(stats?.seasons?.[0]?.id || '');
   const [scope, setScope] = useState('all');
-  const stats = player.id === 'lionel-messi' ? messiStats : null;
-  const latestSeason = stats?.seasons[0] || null;
-  const club = player.lastClubId ? getClub(player.lastClubId) : null;
+  const latestSeason = stats?.seasons?.[0] || null;
+  const datasetClub = player.lastClubId ? getClub(player.lastClubId) : null;
+  const latestClub = stats?.latestClubId ? getClub(stats.latestClubId) : datasetClub;
+  const club = latestClub || datasetClub;
+  const clubName = club?.fullName || club?.name || stats?.latestSeason?.club || player.lastClubName;
+  const portrait = playerPortraits.players[player.id];
+  const competitionLabel = stats?.latestSeason?.competition || leagueLabel(club);
   const nationality = getPlayerNationality(player);
   const age = getAge(player);
-  const height = stats?.profile.heightCm || player.heightCm;
-  const preferredFoot = stats?.profile.preferredFoot || null;
+  const height = stats?.profile?.heightCm || player.heightCm;
+  const preferredFoot = stats?.profile?.preferredFoot || null;
   const careerStart = player.spells[0]?.start?.slice(0, 4);
   const careerEnd = player.spells.find((spell) => spell.ongoing) ? 'present' : player.spells[player.spells.length - 1]?.end?.slice(0, 4);
-  const selectedSeason = stats?.seasons.find((season) => String(season.id) === String(seasonId)) || latestSeason;
-  const seasonRows = selectedSeason ? [
+  const selectedSeason = stats?.seasons?.find((season) => String(season.id) === String(seasonId)) || latestSeason;
+  const componentApps = selectedSeason ? selectedSeason.league.apps + selectedSeason.cup.apps + (selectedSeason.leagueCup?.apps || 0) + selectedSeason.continental.apps + selectedSeason.other.apps : 0;
+  const componentGoals = selectedSeason ? selectedSeason.league.goals + selectedSeason.cup.goals + (selectedSeason.leagueCup?.goals || 0) + selectedSeason.continental.goals + selectedSeason.other.goals : 0;
+  const breakdownAvailable = selectedSeason?.componentsComplete ?? Boolean(selectedSeason && componentApps === selectedSeason.total.apps && componentGoals === selectedSeason.total.goals);
+  const honourItems = stats?.honours?.length ? stats.honours : (player.honours || []);
+  useEffect(() => {
+    setTab('overview');
+    setScope('all');
+    setSeasonId(stats?.seasons?.[0]?.id || '');
+  }, [player.id]);
+  const componentRows = selectedSeason ? [
     { id: 'league', label: 'League', metrics: selectedSeason.league, note: selectedSeason.competition },
     { id: 'cup', label: 'Cup', metrics: selectedSeason.cup, note: 'Domestic cup' },
     { id: 'continental', label: 'Continental', metrics: selectedSeason.continental, note: 'Continental competition' },
     { id: 'other', label: 'Other', metrics: selectedSeason.other, note: 'Other recorded competitions' },
     { id: 'total', label: 'Total', metrics: selectedSeason.total, note: 'Source total' },
   ] : [];
-  const visibleRows = scope === 'all' ? seasonRows : seasonRows.filter((row) => row.id === scope);
-  const selectedMetrics = scope === 'all' ? selectedSeason?.total : visibleRows[0]?.metrics;
+  const seasonRows = breakdownAvailable ? componentRows : componentRows.filter((row) => row.id === 'total');
+  const effectiveScope = breakdownAvailable ? scope : 'all';
+  const visibleRows = effectiveScope === 'all' ? seasonRows : seasonRows.filter((row) => row.id === effectiveScope);
+  const selectedMetrics = effectiveScope === 'all' ? selectedSeason?.total : visibleRows[0]?.metrics;
 
   const careerClubs = useMemo(() => {
     const seen = new Set();
@@ -140,8 +169,9 @@ export default function PlayerPage() {
       return true;
     });
   }, [player]);
+  const careerGlance = careerClubs.length > 5 ? careerClubs.slice(-4) : careerClubs;
 
-  const highlights = stats ? (() => {
+  const highlights = stats?.honours?.length ? (() => {
     const worldCup = stats.honours.find((item) => item.label.includes('World Cup'));
     const ballon = stats.honours.find((item) => item.label.includes('Ballon'));
     const champions = stats.honours.find((item) => item.label.includes('Champions League'));
@@ -150,7 +180,7 @@ export default function PlayerPage() {
       ballon ? { title: `${ballon.count} ${ballon.label} awards`, subtitle: 'Individual honours', icon: 'medal' } : null,
       champions ? { title: `${champions.count} ${champions.label} titles`, subtitle: champions.years, icon: 'trophy' } : null,
     ].filter(Boolean);
-  })() : (player.honours || []).slice(0, 3).map((honour) => ({
+  })() : honourItems.slice(0, 3).map((honour) => ({
     title: honour.count > 1 ? `${honour.count}× ${honour.name}` : honour.name,
     subtitle: 'Recorded honour',
     icon: 'medal',
@@ -173,7 +203,7 @@ export default function PlayerPage() {
     <>
       <Seo
         title={`${player.name} — profile, career and statistics`}
-        description={`${player.name}: ${[nationality, roleLabel(player.role), club?.name, leagueLabel(club)].filter(Boolean).join(', ')}. Sourced career record, season statistics where available, honours and club history.`}
+        description={`${player.name}: ${[nationality, roleLabel(player.role), clubName, competitionLabel].filter(Boolean).join(', ')}. Sourced career record, season statistics where available, honours and club history.`}
         path={`/players/${player.id}`}
         type="profile"
         jsonLd={personLd}
@@ -190,26 +220,26 @@ export default function PlayerPage() {
 
           <header className={styles.identity}>
             <div className={styles.portraitWrap}>
-              {player.id === 'lionel-messi' ? (
-                <img className={styles.portrait} src="/images/players/lionel-messi.jpg" alt="Lionel Messi in Argentina kit" />
+              {portrait ? (
+                <img className={styles.portrait} src={portrait.file} alt={`${player.name} portrait`} loading="lazy" decoding="async" width={portrait.thumbWidth || undefined} height={portrait.thumbHeight || undefined} />
               ) : (
                 <div className={styles.portraitFallback}><PlayerMark player={player} club={club} size="lg" /><span>Portrait not licensed</span></div>
               )}
-              {player.id === 'lionel-messi' ? <span className={styles.photoCredit}>Hossein Zohrevand / CC BY 4.0</span> : null}
+              {portrait ? <span className={styles.photoCredit}>{portrait.author} / {portrait.license}</span> : null}
             </div>
 
             <div className={styles.identityBody}>
               <h1>{player.name}</h1>
-              {club ? (
+              {clubName ? (
                 hasClubProfile(club) ? (
                   <Link to={`/clubs/${club.id}`} className={styles.clubLine}>
                     <ClubMark club={club} size={28} />
-                    <span><strong>{club.fullName || club.name}</strong><small>{leagueLabel(club)} · Last recorded club</small></span>
+                    <span><strong>{clubName}</strong><small>{competitionLabel} · {player.id === 'lionel-messi' ? 'Last recorded club' : stats ? 'Latest season club' : 'Last recorded club'}</small></span>
                   </Link>
                 ) : (
                   <div className={styles.clubLine}>
-                    <ClubMark club={club} size={28} />
-                    <span><strong>{club.fullName || club.name}</strong><small>{leagueLabel(club)} · Last recorded club</small></span>
+                    <ClubMark club={club || { name: clubName }} size={28} />
+                    <span><strong>{clubName}</strong><small>{competitionLabel} · {player.id === 'lionel-messi' ? 'Last recorded club' : stats ? 'Latest season club' : 'Last recorded club'}</small></span>
                   </div>
                 )
               ) : (
@@ -238,7 +268,7 @@ export default function PlayerPage() {
               <div className={styles.overview}>
                 <div className={styles.sectionHead}>
                   <h2>Season stats</h2>
-                  <span>{stats ? '2026 · source snapshot' : 'Season data unavailable'}</span>
+                  <span>{stats ? `${latestSeason.season} · source snapshot` : 'Season data unavailable'}</span>
                 </div>
                 {stats ? (
                   <>
@@ -248,7 +278,7 @@ export default function PlayerPage() {
                       <StatTile value="—" label="Assists" note="Assists are not in the available source." />
                       <StatTile value={(latestSeason.total.goals / latestSeason.total.apps).toFixed(2)} label="Goals / match" note="Calculated from the source total." />
                     </div>
-                    <p className={styles.sourceLine}>2026 Inter Miami · all competitions · Wikipedia career statistics, CC BY-SA 4.0. Assists are not recorded in this source.</p>
+                    <p className={styles.sourceLine}>{latestSeason.season} {latestSeason.club} · {latestSeason.competition || 'club season'} · {stats.source.label}, {stats.source.license}, retrieved {stats.source.retrievedAt}. Assists are not recorded in this source.</p>
                   </>
                 ) : (
                   <div className={styles.unavailable}>
@@ -263,7 +293,7 @@ export default function PlayerPage() {
                   <button type="button" className={styles.textButton} onClick={() => setTab('career')}>Full career →</button>
                 </div>
                 <div className={styles.careerPath}>
-                  {careerClubs.slice(0, 5).map((spell, index) => {
+                  {careerGlance.map((spell, index) => {
                     const itemClub = getClub(spell.clubId);
                     const content = (
                       <>
@@ -274,7 +304,7 @@ export default function PlayerPage() {
                     return (
                       <span key={`${spell.clubId}-${index}`} className={styles.pathItem}>
                         {hasClubProfile(itemClub) ? <Link to={`/clubs/${spell.clubId}`} className={styles.pathClub}>{content}</Link> : <span className={styles.pathClub}>{content}</span>}
-                        {index < Math.min(careerClubs.length, 5) - 1 ? <span className={styles.pathChevron} aria-hidden="true">›</span> : null}
+                        {index < careerGlance.length - 1 ? <span className={styles.pathChevron} aria-hidden="true">›</span> : null}
                       </span>
                     );
                   })}
@@ -307,11 +337,13 @@ export default function PlayerPage() {
                   <>
                     <div className={styles.controls}>
                       <label><span>Season</span><select value={seasonId} onChange={(event) => setSeasonId(event.target.value)}>{stats.seasons.map((season) => <option key={season.id} value={season.id}>{season.season} · {season.club}</option>)}</select></label>
-                      <div className={styles.scopeButtons} role="group" aria-label="Competition scope">
-                        {[['all', 'All'], ['league', 'League'], ['cup', 'Cup'], ['continental', 'Continental'], ['other', 'Other']].map(([value, label]) => (
-                          <button key={value} type="button" className={scope === value ? styles.scopeActive : ''} aria-pressed={scope === value} onClick={() => setScope(value)}>{label}</button>
-                        ))}
-                      </div>
+                      {breakdownAvailable ? (
+                        <div className={styles.scopeButtons} role="group" aria-label="Competition scope">
+                          {[['all', 'All'], ['league', 'League'], ['cup', 'Cup'], ['continental', 'Continental'], ['other', 'Other']].map(([value, label]) => (
+                            <button key={value} type="button" className={effectiveScope === value ? styles.scopeActive : ''} aria-pressed={effectiveScope === value} onClick={() => setScope(value)}>{label}</button>
+                          ))}
+                        </div>
+                      ) : <span className={styles.scopeNote}>Source total only · extra competition columns not normalized</span>}
                     </div>
                     <div className={styles.statGrid + ' ' + styles.statGridCompact}>
                       <StatTile value={selectedMetrics?.apps ?? '—'} label="Matches" />
@@ -319,21 +351,28 @@ export default function PlayerPage() {
                       <StatTile value="—" label="Assists" />
                       <StatTile value={selectedMetrics?.apps ? (selectedMetrics.goals / selectedMetrics.apps).toFixed(2) : '—'} label="Goals / match" />
                     </div>
+                    <div className={styles.careerSummary}>
+                      <div><strong>{stats.totals.career.apps.toLocaleString('en-GB')}</strong><span>career appearances</span></div>
+                      <div><strong>{stats.totals.career.goals.toLocaleString('en-GB')}</strong><span>career goals</span></div>
+                      {stats.totals.international ? <div><strong>{stats.totals.international.apps}</strong><span>international caps</span></div> : null}
+                      {stats.totals.international ? <div><strong>{stats.totals.international.goals}</strong><span>international goals</span></div> : null}
+                    </div>
+                    <p className={styles.sourceLine}>Career and international totals are the source table’s own total rows. They are not calculated by adding the season rows in this interface, and the source may include development or non-first-team appearances.</p>
                     <div className={styles.tableWrap}>
                       <table className={styles.table}>
                         <thead><tr><th>Competition</th><th>Scope</th><th>Apps</th><th>Goals</th></tr></thead>
                         <tbody>{visibleRows.map((row) => <tr key={row.id} className={row.id === 'total' ? styles.totalRow : ''}><td>{row.label}</td><td>{row.note}</td><td>{row.metrics.apps}</td><td>{row.metrics.goals}</td></tr>)}</tbody>
                       </table>
                     </div>
-                    <p className={styles.sourceLine}>{selectedSeason.season} · {selectedSeason.club}. Source: Wikipedia career statistics, CC BY-SA 4.0, retrieved 30 November 2026; updated through 27 November 2026. Only appearances and goals are available.</p>
+                    <p className={styles.sourceLine}>{selectedSeason.season} · {selectedSeason.club}. {stats.source.label}, {stats.source.license}, retrieved {stats.source.retrievedAt}. Only appearances and goals are available.{breakdownAvailable ? '' : ' The source contains additional competition columns that are not normalized here; only its total row is shown.'}</p>
                     <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Recorded seasons</h2><span>{stats.seasons.length} rows</span></div>
                     <div className={styles.tableWrap}>
                       <table className={styles.table}>
-                        <thead><tr><th>Season</th><th>Club</th><th>League</th><th>Continental</th><th>Other</th><th>Total</th></tr></thead>
-                        <tbody>{stats.seasons.map((season) => <tr key={season.id}><td>{season.season}</td><td>{season.club}</td><td>{season.league.apps} / {season.league.goals}</td><td>{season.continental.apps} / {season.continental.goals}</td><td>{season.other.apps} / {season.other.goals}</td><td>{season.total.apps} / {season.total.goals}</td></tr>)}</tbody>
+                        <thead><tr><th>Season</th><th>Club</th><th>Apps</th><th>Goals</th><th>Breakdown</th></tr></thead>
+                        <tbody>{stats.seasons.map((season) => <tr key={season.id}><td>{season.season}</td><td>{season.club}</td><td>{season.total.apps}</td><td>{season.total.goals}</td><td>{season.componentsComplete === false ? 'Source total only' : 'Source total'}</td></tr>)}</tbody>
                       </table>
                     </div>
-                    <p className={styles.sourceLine}>Apps / goals. Cup rows are available in the season scope above; this compact table omits the zero-cup rows.</p>
+                    <p className={styles.sourceLine}>Apps / goals from the source total row. When the source table contains extra competition columns outside the normalized schema, the breakdown is labelled “source total only” rather than silently mixed into the other rows.</p>
                   </>
                 ) : (
                   <div className={styles.unavailable}><strong>No season table in the current source.</strong><p>The player profile still shows verified identity and documented career spells. Season statistics will be added when a licensed, validated source covers this player.</p><Link to="/sources">Data coverage and sources →</Link></div>
@@ -367,7 +406,7 @@ export default function PlayerPage() {
               <div className={styles.detailPanel}>
                 <div className={styles.detailHead}><div><span className={styles.kicker}>Honours</span><h2>Recorded achievements</h2></div><p>Counts and years stay together so the record can be checked. This is a summary, not a deduplicated official roll.</p></div>
                 <div className={styles.honoursList}>
-                  {(stats ? stats.honours : (player.honours || [])).map((honour, index) => (
+                  {honourItems.map((honour, index) => (
                     <div key={honour.label || honour.name} className={styles.honourRow}>
                       <span className={styles.honourIndex}>{String(index + 1).padStart(2, '0')}</span>
                       <span><strong>{honour.label || honour.name}</strong><small>{honour.years || 'Recorded honour'}</small></span>
@@ -375,7 +414,7 @@ export default function PlayerPage() {
                     </div>
                   ))}
                 </div>
-                <p className={styles.sourceLine}>{stats ? 'Honours summary from the Wikipedia career table fixture, CC BY-SA 4.0, retrieved 30 November 2026.' : 'Award records from the FootyCompass dataset. They are not a definitive win count.'}</p>
+                <p className={styles.sourceLine}>{stats?.honours?.length ? `Honours summary from the Wikipedia career table fixture, ${stats.source.license}, retrieved ${stats.source.retrievedAt}.` : 'Award records from the FootyCompass dataset. They are not a definitive win count.'}</p>
               </div>
             ) : null}
 
@@ -396,6 +435,7 @@ export default function PlayerPage() {
                     <div><span>Position</span><strong>{roleLabel(player.role)}</strong></div>
                     <div><span>Last recorded club</span><strong>{player.lastClubName || 'Not recorded'}</strong></div>
                     <div><span>Career span</span><strong>{careerStart || '—'}–{careerEnd || '—'}</strong></div>
+                    {stats?.totals.international ? <div><span>International</span><strong>{stats.totals.international.apps} caps · {stats.totals.international.goals} goals</strong></div> : null}
                     <div className={styles.aboutLinks}><a href={player.source.wikidata} target="_blank" rel="noreferrer">Wikidata record ↗</a><a href={player.source.wikipedia} target="_blank" rel="noreferrer">Wikipedia ↗</a><Link to="/sources">Data sources →</Link><Link to="/contact">Corrections →</Link></div>
                   </aside>
                 </div>

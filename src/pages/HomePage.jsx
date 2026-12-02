@@ -89,6 +89,7 @@ export default function HomePage() {
               <div><strong>{goalsPerMatch}</strong><span>Goals / match</span></div>
             </div>
             <Link to="/players/lionel-messi" className={styles.featureLink}>Open the player profile →</Link>
+            <span className={styles.featureCredit}>Portrait: Hossein Zohrevand / CC BY 4.0</span>
           </aside>
         </div>
 

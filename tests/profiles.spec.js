@@ -62,3 +62,54 @@ test.describe('profile and connection pages', () => {
     await expect(page.getByText('Conflicts are excluded and listed.').first()).toBeVisible();
   });
 });
+
+test.describe('expanded data coverage', () => {
+  test('stats and portrait coverage render for a sourced player', async ({ page }) => {
+    await page.goto('/players/erling-haaland');
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Erling Haaland');
+    await expect(page.locator('img[src="/images/players/erling-haaland.jpg"]')).toBeVisible();
+    await expect(page.getByText('Manchester City F.C.').first()).toBeVisible();
+    await expect(page.getByText('17', { exact: true }).first()).toBeVisible();
+    await page.getByRole('tab', { name: 'Statistics' }).click();
+    await expect(page.locator('img[src="/images/players/erling-haaland.jpg"]')).toBeVisible();
+    await expect(page.getByText('419').first()).toBeVisible();
+    await expect(page.getByText('332').first()).toBeVisible();
+    await expect(page.getByText('61', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('68', { exact: true }).first()).toBeVisible();
+  });
+
+  test('incomplete source breakdowns are labelled rather than fabricated', async ({ page }) => {
+    await page.goto('/players/neymar');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'Statistics' }).click();
+    await expect(page.getByText(/Source total only/).first()).toBeVisible();
+    await expect(page.getByText('649').first()).toBeVisible();
+    await expect(page.getByText('383').first()).toBeVisible();
+  });
+
+  test('ambiguous women’s club names resolve to the correct club', async ({ page }) => {
+    await page.goto('/players/sam-kerr');
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Sam Kerr');
+    await expect(page.getByText('Chelsea F.C. Women').first()).toBeVisible();
+  });
+
+  test('player directory uses documented portraits', async ({ page }) => {
+    await page.goto('/explore/players');
+    await waitForApp(page);
+    const portraits = page.locator('img[src^="/images/players/"]');
+    await expect(portraits.first()).toBeVisible();
+    expect(await portraits.count()).toBeGreaterThanOrEqual(120);
+    const sources = await portraits.evaluateAll((nodes) => nodes.map((node) => node.getAttribute('src')));
+    expect(sources.every((src) => src?.startsWith('/images/players/'))).toBe(true);
+  });
+
+  test('club profiles use licensed stadium photography where accepted', async ({ page }) => {
+    await page.goto('/clubs/real-madrid');
+    await waitForApp(page);
+    const stadium = page.locator('img[src="/images/stadiums/real-madrid.jpg"]');
+    await expect(stadium).toBeVisible();
+    await expect(page.getByText(/Zoser \/ CC BY 4.0/).first()).toBeVisible();
+  });
+});

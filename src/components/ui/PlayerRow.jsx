@@ -1,5 +1,5 @@
 import EntityRow from './EntityRow.jsx';
-import PlayerMark from './PlayerMark.jsx';
+import PlayerPortrait from './PlayerPortrait.jsx';
 import { getClub, getPlayerNationality, roleLabel } from '../../lib/football.js';
 
 export default function PlayerRow({ player, showClub = true, aside, compact = false }) {
@@ -15,7 +15,7 @@ export default function PlayerRow({ player, showClub = true, aside, compact = fa
   return (
     <EntityRow
       to={`/players/${player.id}`}
-      mark={<PlayerMark player={player} club={club} size="sm" />}
+      mark={<PlayerPortrait player={player} club={club} size="sm" />}
       title={player.name}
       meta={meta}
       aside={aside}

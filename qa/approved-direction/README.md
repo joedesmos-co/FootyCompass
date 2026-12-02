@@ -13,8 +13,9 @@ The set covers the approved player profile and the main product surfaces. The re
 
 ## Validation
 
-- Full Playwright suite: 310 passed, 25 skipped, 0 failed.
+- Full Playwright suite: 335 passed, 25 skipped, 0 failed.
 - axe WCAG A/AA: 0 violations on the key surfaces checked in the suite.
 - No horizontal overflow in the captured width set.
 - Player tabs, search, navigation, games, XI save/reload and PNG export are covered by tests.
+- Additional data evidence: `haaland-1440.png`, `haaland-statistics-1440.png`, `sam-kerr-1440.png`, `real-madrid-1440.png`.
 - Automated checks are not visual approval; inspect the screenshots against the reference.

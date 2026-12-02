@@ -854,3 +854,46 @@
     padding: 0.85rem;
   }
 }
+
+
+.careerSummary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.careerSummary > div {
+  padding: 0.7rem;
+  border-radius: 7px;
+  background: var(--surface-soft);
+}
+
+.careerSummary strong {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.careerSummary span {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--slate);
+  font-size: 0.63rem;
+  line-height: 1.3;
+}
+
+@media (max-width: 640px) {
+  .careerSummary {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.scopeNote {
+  color: var(--slate);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.4;
+}

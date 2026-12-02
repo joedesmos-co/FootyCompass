@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "FootyCompass — a premium, interactive football discovery site.",
+  "description": "FootyCompass \u2014 a premium, interactive football discovery site.",
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/build-static.mjs",
@@ -15,7 +15,11 @@
     "test:e2e:chromium": "playwright test --project=chromium-desktop",
     "test:e2e:webkit": "playwright test --project=webkit-desktop",
     "test:qa": "playwright test tests/qa.spec.js",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "data:stats": "node scripts/import-player-stats.mjs",
+    "data:portraits": "node scripts/import-player-portraits.mjs",
+    "data:stadiums": "node scripts/import-stadium-photos.mjs",
+    "data:coverage": "node scripts/audit-data-coverage.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",
