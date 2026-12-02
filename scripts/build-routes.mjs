@@ -44,6 +44,11 @@ const staticRoutes = [
   { path: '/design-lab/night/player', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/night/club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/credits', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/culture', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/culture/player', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/culture/club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/culture/game', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/culture/xi', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
 
 ];
 

@@ -4,6 +4,7 @@ import CompassMark from '../components/brand/CompassMark.jsx';
 import useDesignLabReady from './useDesignLabReady.js';
 import styles from './DesignLabIndex.module.css';
 import './fonts.css';
+import './culture/fonts.css';
 
 const DIRECTIONS = [
   {
@@ -40,8 +41,8 @@ export default function DesignLabIndex() {
   return (
     <div className={styles.page}>
       <Seo
-        title="FootyCompass redesign — design validation lab"
-        description="Three visual directions for the FootyCompass redesign: Matchday, Heritage and Night Match. Reference pages only; no site-wide redesign has been applied."
+        title="FootyCompass redesign — Football Culture review"
+        description="The revised Football Culture direction for FootyCompass: programme-inspired editorial, collectible player cards, club files, a daily game and a working tactics board. Reference pages only; no site-wide redesign has been applied."
         noindex
       />
       <header className={styles.header}>
@@ -50,7 +51,7 @@ export default function DesignLabIndex() {
             <CompassMark size={30} title={null} />
             <span>FootyCompass <em>design lab</em></span>
           </Link>
-          <div className={styles.headerMeta}>Reference designs · 30 Nov 2026</div>
+          <div className={styles.headerMeta}>Football Culture review · 1 Dec 2026</div>
         </div>
       </header>
 
@@ -58,26 +59,62 @@ export default function DesignLabIndex() {
         <section className={styles.hero}>
           <div className={`${styles.container} ${styles.heroGrid}`}>
             <div>
-              <span className={styles.eyebrow}>Phase 1 · visual validation</span>
-              <h1>Three directions. One football product.</h1>
+              <span className={styles.eyebrow}>Phase 2 · one revised direction</span>
+              <h1>Football culture. Not a generic dashboard.</h1>
               <p>
-                The Rebirth build is preserved as a working baseline. This lab contains only three reference pages per direction: homepage, player profile and club profile. No navigation or production surface has been restyled.
+                Heritage was the starting point. This is a new system built from matchday programmes, collectible player cards, terrace photography, tactics boards and working football tools — one coherent direction, not three colour variations.
               </p>
               <div className={styles.heroActions}>
+                <Link to="/design-lab/culture" className={styles.primary}>Open Football Culture</Link>
                 <Link to="/" className={styles.secondary}>Open the current Rebirth site</Link>
-                <span>Owner approval required before any direction is applied site-wide.</span>
+                <span>Owner approval is still required before any site-wide application.</span>
               </div>
             </div>
             <aside className={styles.brief}>
-              <span className={styles.eyebrow}>Shared data</span>
+              <span className={styles.eyebrow}>What is in the reference</span>
               <ul>
-                <li>142 players · 715 dated spells · 41 club profiles</li>
-                <li>Messi career statistics from Wikipedia, CC BY-SA</li>
-                <li>Photos from Wikimedia Commons with attribution</li>
-                <li>No fabricated statistics, ratings or crests</li>
+                <li>Homepage, player file, club file, active daily game and working XI builder</li>
+                <li>142 players · 41 club profiles · 9 leagues · 715 dated spells</li>
+                <li>1948 programme and 1950s terrace archive, licensed and attributed</li>
+                <li>Messi career fixture from Wikipedia, CC BY-SA; no ratings or invented numbers</li>
               </ul>
-              <Link to="/design-lab/matchday" className={styles.briefLink}>Start with Matchday →</Link>
+              <Link to="/design-lab/culture" className={styles.briefLink}>Start with the front page →</Link>
             </aside>
+          </div>
+        </section>
+
+        <section className={styles.featured}>
+          <div className={styles.container}>
+            <div className={styles.featuredGrid}>
+              <div className={styles.featuredCopy}>
+                <span className={styles.featuredKicker}>Concept 04 / the revised direction</span>
+                <h2>Football Culture</h2>
+                <p className={styles.featuredDeck}>
+                  Programme paper, terrace photography, collectible cards and a scoreboard game. Built to feel like a football destination — dense with records, stories and things to do, not a software landing page.
+                </p>
+                <div className={styles.featuredRules}>
+                  <span>Paper, not plastic</span>
+                  <span>Football first</span>
+                  <span>Verified records</span>
+                  <span>Working tools</span>
+                </div>
+                <div className={styles.featuredLinks}>
+                  <Link to="/design-lab/culture" className={styles.featuredPrimary}>Front page →</Link>
+                  <Link to="/design-lab/culture/player">Player file →</Link>
+                  <Link to="/design-lab/culture/club">Club file →</Link>
+                  <Link to="/design-lab/culture/game">Daily game →</Link>
+                  <Link to="/design-lab/culture/xi">XI builder →</Link>
+                </div>
+              </div>
+              <div className={styles.featuredVisual}>
+                <img src="/design-lab/culture/programme-1948.jpg" alt="Cover of a 1948 Yiewsley versus Berkhamsted football programme" />
+                <div className={styles.featuredStamp}>Issue 01</div>
+                <div className={styles.featuredOverlay}>
+                  <span>The archive is the product</span>
+                  <strong>Football culture,<br />kept in print.</strong>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -85,10 +122,10 @@ export default function DesignLabIndex() {
           <div className={styles.container}>
             <div className={styles.sectionHead}>
               <div>
-                <span className={styles.eyebrow}>Choose a direction</span>
-                <h2>Same information. Different product character.</h2>
+                <span className={styles.eyebrow}>Phase 1 archive</span>
+                <h2>The three earlier directions.</h2>
               </div>
-              <p>Each card opens the homepage. Use the reference bar on every page to review the player and club profiles.</p>
+              <p>Kept for comparison and safety. Heritage is the starting point for Football Culture, but the new direction is a separate system, not a recolour.</p>
             </div>
             <div className={styles.directionGrid}>
               {DIRECTIONS.map((direction) => (
@@ -119,13 +156,14 @@ export default function DesignLabIndex() {
         <section className={styles.notes}>
           <div className={`${styles.container} ${styles.notesGrid}`}>
             <div>
-              <span className={styles.eyebrow}>What this is testing</span>
-              <h2>Density, hierarchy and football credibility.</h2>
+              <span className={styles.eyebrow}>The design argument</span>
+              <h2>One system. Five useful football surfaces.</h2>
             </div>
             <div className={styles.noteList}>
-              <p><strong>Not more features.</strong> The same verified data is presented with compact tabs, real tables and photography instead of oversized cards and long scrolls.</p>
-              <p><strong>One light direction is mandatory.</strong> Matchday uses white, navy and blue. Heritage is a warm editorial alternative. Night Match is a premium broadcast treatment, not a return to green/lime gaming UI.</p>
-              <p><strong>No proprietary assets.</strong> Photos are Wikimedia Commons assets with licence links in the asset manifest. Club marks remain original FootyCompass graphics; no crests or league logos are used.</p>
+              <p><strong>Not a retro novelty.</strong> Programme typography, archive paper and collectible cards are used to organise real records and stories. The interface remains scannable, responsive and practical.</p>
+              <p><strong>Football-specific tools.</strong> The daily game uses a scoreboard, locked answers and match notes. The XI builder is a working pitch with seven formations, local saves and a designed PNG export.</p>
+              <p><strong>Honest data.</strong> Only verified career totals and recorded club coverage are shown. Missing all-time leaders, current squads and advanced metrics are disclosed rather than estimated.</p>
+              <p><strong>Licensed culture.</strong> Photographs and the 1948 programme are recorded in the asset manifest. Club marks remain original FootyCompass graphics; no crests or league logos are used.</p>
             </div>
           </div>
         </section>
@@ -138,8 +176,7 @@ export default function DesignLabIndex() {
             <Link to="/">Current site</Link>
             <Link to="/sources">Data sources</Link>
             <Link to="/design-lab/credits">Credits</Link>
-            <Link to="/design-lab/heritage">Heritage</Link>
-            <Link to="/design-lab/night">Night Match</Link>
+            <Link to="/design-lab/culture">Football Culture</Link>
           </div>
         </div>
       </footer>

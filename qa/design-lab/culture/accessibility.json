@@ -1,0 +1,47 @@
+[
+  {
+    "name": "index",
+    "path": "/design-lab",
+    "violations": []
+  },
+  {
+    "name": "home",
+    "path": "/design-lab/culture",
+    "violations": []
+  },
+  {
+    "name": "player",
+    "path": "/design-lab/culture/player",
+    "violations": []
+  },
+  {
+    "name": "club",
+    "path": "/design-lab/culture/club",
+    "violations": []
+  },
+  {
+    "name": "club-liverpool",
+    "path": "/design-lab/culture/club?club=liverpool",
+    "violations": []
+  },
+  {
+    "name": "club-boca",
+    "path": "/design-lab/culture/club?club=boca-juniors",
+    "violations": []
+  },
+  {
+    "name": "game",
+    "path": "/design-lab/culture/game",
+    "violations": []
+  },
+  {
+    "name": "xi",
+    "path": "/design-lab/culture/xi",
+    "violations": []
+  },
+  {
+    "name": "credits",
+    "path": "/design-lab/credits",
+    "violations": []
+  }
+]

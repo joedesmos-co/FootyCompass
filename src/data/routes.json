@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T04:11:18.241Z",
+  "generatedAt": "2026-12-01T16:36:38.112Z",
   "dataAsOf": "2026-11-29",
-  "total": 264,
+  "total": 269,
   "indexable": 240,
   "routes": [
     {
@@ -234,6 +234,41 @@
     },
     {
       "path": "/design-lab/credits",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/culture",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/culture/player",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/culture/club",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/culture/game",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/culture/xi",
       "priority": 0.01,
       "changefreq": "yearly",
       "type": "design-lab",

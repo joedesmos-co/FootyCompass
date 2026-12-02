@@ -48,6 +48,11 @@ const NightHome = lazy(() => import('./design-lab/night/Home.jsx'));
 const NightPlayer = lazy(() => import('./design-lab/night/Player.jsx'));
 const NightClub = lazy(() => import('./design-lab/night/Club.jsx'));
 const DesignLabCredits = lazy(() => import('./design-lab/DesignLabCredits.jsx'));
+const CultureHome = lazy(() => import('./design-lab/culture/Home.jsx'));
+const CulturePlayer = lazy(() => import('./design-lab/culture/Player.jsx'));
+const CultureClub = lazy(() => import('./design-lab/culture/Club.jsx'));
+const CultureGame = lazy(() => import('./design-lab/culture/Game.jsx'));
+const CultureXi = lazy(() => import('./design-lab/culture/Xi.jsx'));
 
 function LabRoute({ children }) {
   return <Suspense fallback={<div style={{ minHeight: '100vh', background: '#f6f7f8' }} />}>{children}</Suspense>;
@@ -83,6 +88,11 @@ export default function App() {
         <Route path="design-lab/night/player" element={<LabRoute><NightPlayer /></LabRoute>} />
         <Route path="design-lab/night/club" element={<LabRoute><NightClub /></LabRoute>} />
         <Route path="design-lab/credits" element={<LabRoute><DesignLabCredits /></LabRoute>} />
+        <Route path="design-lab/culture" element={<LabRoute><CultureHome /></LabRoute>} />
+        <Route path="design-lab/culture/player" element={<LabRoute><CulturePlayer /></LabRoute>} />
+        <Route path="design-lab/culture/club" element={<LabRoute><CultureClub /></LabRoute>} />
+        <Route path="design-lab/culture/game" element={<LabRoute><CultureGame /></LabRoute>} />
+        <Route path="design-lab/culture/xi" element={<LabRoute><CultureXi /></LabRoute>} />
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
           <Route path="explore" element={<ExplorePage />} />

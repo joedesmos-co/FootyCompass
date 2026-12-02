@@ -99,7 +99,7 @@ On a real visit React mounts over the static document with `createRoot`. The app
 | `/learn/beginners` | Beginner guide index |
 | `/learn/beginners/:slug` | Beginner guide |
 | `/about`, `/contact`, `/privacy`, `/terms`, `/sources`, `/editorial` | Trust, legal and provenance |
-| `/design-lab` and `/design-lab/:direction/...` | Noindex Phase 1 visual validation references (lazy-loaded, not part of production navigation) |
+| `/design-lab` and `/design-lab/:direction/...` | Noindex visual validation references, including the revised `/design-lab/culture` system (lazy-loaded, not part of production navigation) |
 | `*` | 404 page |
 
 Legacy routes (`/player/:id`, `/team/:id`, `/league/:id`, `/browse`, `/quiz`, `/club-quiz`, `/daily`, hubs, comparisons, etc.) are handled in React for client navigation and in `dist/_redirects` for production static hosting.
@@ -204,7 +204,7 @@ An automated axe-core scan of the home, player, club, XI builder, daily challeng
 ## SEO
 
 - Route manifest drives prerendering and sitemap generation.
-- Indexable routes: 240; total prerendered routes: 264 (including `/search`, `/404`, 11 thin club pages and 11 design-lab routes marked noindex).
+- Indexable routes: 240; total prerendered routes: 269 (including `/search`, `/404`, 11 thin club pages and 16 design-lab routes marked noindex).
 - Sitemap excludes noindex routes.
 - Canonicals are absolute and query-free.
 - `robots.txt` disallows `/search`, `/404` and query-string variants, and points to the sitemap.
@@ -233,7 +233,7 @@ Specs:
 
 Static audits:
 
-- `scripts/audit-site.mjs` — titles, descriptions, canonicals, H1 counts, sitemap/noindex consistency, JSON-LD validity, 13k+ internal links.
+- `scripts/audit-site.mjs` — titles, descriptions, canonicals, H1 counts, sitemap/noindex consistency, JSON-LD validity, 14k+ internal links.
 - `qa/site-audit.json` — latest output.
 - `qa/external-link-audit.json` — external link status audit.
 - `qa/prerender-report.json` — route render report.

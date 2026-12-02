@@ -17,8 +17,8 @@ Other assets:
 
 - 640 KB of self-hosted font files across the three families and their Latin/Latin-ext subsets.
 - 132 KB of original brand assets (icons + OG image).
-- No content images, no external font requests, no analytics, no ad scripts.
-- `dist/` is about 11 MB because it contains 253 prerendered HTML routes, assets and the downloadable dataset.
+- The production surfaces remain image-light, with no external font requests, analytics or ad scripts. The noindex design lab adds six licensed archive images in separate lazy chunks.
+- `dist/` is about 12 MB because it contains 269 prerendered HTML routes, assets and the downloadable dataset.
 
 Design-lab pages are lazy-loaded into separate JS/CSS chunks; the main Rebirth bundle is unchanged in type and size. The football-data chunk is the only chunk near the warning threshold. It is a single snapshot shared by every surface; gzip is ~70 KB. If the dataset grows substantially, split entity data behind route-level imports.
 
@@ -49,17 +49,17 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 264 (253 Rebirth + 11 noindex design-lab) |
+| Prerendered routes | 269 (253 Rebirth + 16 noindex design-lab) |
 | Indexable routes / sitemap URLs | 240 |
-| Noindex routes | 24 (`/search`, `/404`, 11 thin club pages, 11 design-lab routes) |
+| Noindex routes | 29 (`/search`, `/404`, 11 thin club pages, 16 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 13,955 |
+| Internal links checked | 14,120 |
 | Missing internal links | 0 |
-| Unique external links checked | 449 |
+| Unique external links checked | 454 |
 | Broken external links | 0 |
 | Redirects generated | concrete legacy player/team/league redirects + static/wildcard fallbacks |
 

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T04:11:18.340Z",
-  "routes": 264,
+  "generatedAt": "2026-12-01T16:36:38.206Z",
+  "routes": 269,
   "errors": [],
   "missingH1": [],
   "missingCanonical": [],
@@ -43,11 +43,11 @@
     },
     {
       "path": "/play/career-guess",
-      "bytes": 18354
+      "bytes": 19154
     },
     {
       "path": "/play/mystery-player",
-      "bytes": 16334
+      "bytes": 16333
     },
     {
       "path": "/play/club-mastery",
@@ -111,47 +111,67 @@
     },
     {
       "path": "/design-lab",
-      "bytes": 10136
+      "bytes": 12345
     },
     {
       "path": "/design-lab/matchday",
-      "bytes": 20740
+      "bytes": 20752
     },
     {
       "path": "/design-lab/matchday/player",
-      "bytes": 14418
+      "bytes": 14430
     },
     {
       "path": "/design-lab/matchday/club",
-      "bytes": 15324
+      "bytes": 15336
     },
     {
       "path": "/design-lab/heritage",
-      "bytes": 18039
+      "bytes": 18051
     },
     {
       "path": "/design-lab/heritage/player",
-      "bytes": 13246
+      "bytes": 13258
     },
     {
       "path": "/design-lab/heritage/club",
-      "bytes": 14340
+      "bytes": 14352
     },
     {
       "path": "/design-lab/night",
-      "bytes": 15527
+      "bytes": 15539
     },
     {
       "path": "/design-lab/night/player",
-      "bytes": 12479
+      "bytes": 12491
     },
     {
       "path": "/design-lab/night/club",
-      "bytes": 13771
+      "bytes": 13783
     },
     {
       "path": "/design-lab/credits",
-      "bytes": 9356
+      "bytes": 12028
+    },
+    {
+      "path": "/design-lab/culture",
+      "bytes": 24266
+    },
+    {
+      "path": "/design-lab/culture/player",
+      "bytes": 16473
+    },
+    {
+      "path": "/design-lab/culture/club",
+      "bytes": 17055
+    },
+    {
+      "path": "/design-lab/culture/game",
+      "bytes": 13278
+    },
+    {
+      "path": "/design-lab/culture/xi",
+      "bytes": 16201
     },
     {
       "path": "/players/lionel-messi",

@@ -1,7 +1,8 @@
 # Design-lab asset manifest
 
-Date: 30 November 2026
+Date: 1 December 2026
 Machine-readable copy: `src/design-lab/assetManifest.json`
+Culture direction: `docs/REDESIGN_CULTURE.md`
 
 ## Photography
 
@@ -10,13 +11,18 @@ Machine-readable copy: `src/design-lab/assetManifest.json`
 | `public/design-lab/messi-wc2022.jpg` | *Lionel Messi WC2022* / Hossein Zohrevand | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lionel_Messi_WC2022.jpg) | Cropped/resized for layout | “Lionel Messi by Hossein Zohrevand, CC BY 4.0, via Wikimedia Commons” |
 | `public/design-lab/camp-nou-aerial.jpg` | *Camp Nou aerial* / Oh-Barcelona.com | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg) | Resized | “Camp Nou aerial by Oh-Barcelona.com, CC BY 2.0, via Wikimedia Commons” |
 | `public/design-lab/camp-nou-interior.jpg` | *LFP - Barcelona vs Mallorca pre-match - Oct 3rd 2010* / Paolo Costa Baldi | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg) | Resized; dark overlay in some directions | “Camp Nou pre-match by Paolo Costa Baldi, CC BY-SA 3.0, via Wikimedia Commons” |
+| `public/design-lab/culture/programme-1948.jpg` | *Yiewsley v Berkhamsted Football Programme, 3 April 1948* / Unknown | CC0 1.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yiewsley_v_Berkhamsted_Football_Programme_3_April_1948.jpg) | Resized | “Yiewsley v Berkhamsted programme, 3 April 1948, CC0, via Wikimedia Commons” |
+| `public/design-lab/culture/terrace-crowd.jpg` | *Terrace crowd at Helsinki Olympic Stadium, 1950s* / Väinö Kannisto | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Helsingin_Olympiastadion,_jalkapallo-ottelu,_yleis%C3%B6%C3%A4_-_N151441_-_hkm.HKMS000005-km0000lifn.jpg) | Resized; monochrome presentation | “Terrace crowd, Helsinki Olympic Stadium, 1950s. Väinö Kannisto / Helsinki City Museum / CC BY 4.0” |
+| `public/design-lab/culture/wembley-1956.jpg` | *Wembley Stadium interior, 1956* / Dr Neil Clifton | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wembley_Stadium_interior_1956.jpg) | Low-opacity background texture; small archive thumbnail | “Wembley Stadium interior, 1956. Dr Neil Clifton / CC BY-SA 2.0, via Wikimedia Commons” |
 
-The CC BY-SA 3.0 image is an adapted (resized/overlaid) work distributed under CC BY-SA 3.0. The page design itself is not a derivative of the photograph; the image remains separately licensed.
+The CC BY-SA 3.0 and CC BY-SA 2.0 images are adapted (resized/cropped/overlaid) works distributed under their respective share-alike licences. The page design itself is not a derivative of the photographs; each image remains separately licensed. The 1948 programme is a public-domain/CC0 historical artifact and its cover text is reproduced as part of the object, not as an endorsement.
 
 ### Rights notes
 
 - The Messi photograph is used for editorial football-profile context. It does not imply endorsement by Messi, Argentina, adidas, Inter Miami or any club.
 - The photographs may contain visible club or sponsor marks. Those marks are incidental to the photograph; they are not extracted as brand assets.
+- The 1948 programme is used as an archive object. The club names and local advertisers on its cover are historical content, not a current commercial endorsement.
+- The terrace photograph is a historical crowd scene from Helsinki Olympic Stadium. It is used for football-culture context, not as an illustration of a specific club’s current support.
 - No official club crests or league logos are used. Club and league marks in the interface are original FootyCompass typographic graphics.
 - Personality/publicity rights are separate from copyright. A production image policy should record the editorial context and avoid commercial endorsement use.
 
@@ -36,6 +42,8 @@ The reference pages explicitly label this as a design fixture, not the site-wide
 | Instrument Sans | SIL Open Font License 1.1 | `public/fonts/LICENSE-InstrumentSans.txt` |
 | Newsreader | SIL Open Font License 1.1 | `public/fonts/LICENSE-Newsreader.txt` |
 | Barlow Condensed | SIL Open Font License 1.1 | `public/fonts/LICENSE-BarlowCondensed.txt` |
+| Anton | SIL Open Font License 1.1 | `public/fonts/LICENSE-Anton.txt` |
+| Fraunces | SIL Open Font License 1.1 | `public/fonts/LICENSE-Fraunces.txt` |
 
 ## Excluded assets
 

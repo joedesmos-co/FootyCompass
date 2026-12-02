@@ -14,7 +14,7 @@ export default function DesignLabCredits() {
       <header className={styles.header}>
         <div className={styles.container}>
           <Link to="/design-lab" className={styles.brand}><CompassMark size={30} title={null} /><span>FootyCompass <em>design lab</em></span></Link>
-          <div className={styles.headerMeta}>Credits & licences · 30 Nov 2026</div>
+          <div className={styles.headerMeta}>Credits & licences · 1 Dec 2026</div>
         </div>
       </header>
       <main>
@@ -22,7 +22,7 @@ export default function DesignLabCredits() {
           <div className={styles.container}>
             <span className={styles.eyebrow}>Attribution</span>
             <h1>Credits, licences and sources.</h1>
-            <p>The design-lab reference pages use a small set of openly licensed photographs and one clearly labeled statistics fixture. This page records the author, licence, source and required credit.</p>
+            <p>The Football Culture reference pages use a small set of openly licensed photographs, a 1948 match programme and one clearly labeled statistics fixture. This page records the author, licence, source and required credit.</p>
           </div>
         </section>
         <section className={styles.directions}>
@@ -38,7 +38,7 @@ export default function DesignLabCredits() {
                 </article>
               ))}
             </div>
-            <p className={styles.noteSmall}>Machine-readable asset manifest: <a href="/design-lab/assets.json">/design-lab/assets.json</a>. Full research: <span>docs/REDESIGN_RESEARCH.md</span>.</p>
+            <p className={styles.noteSmall}>Machine-readable asset manifest: <a href="/design-lab/assets.json">/design-lab/assets.json</a>. Full research: <span>docs/REDESIGN_CULTURE.md</span> and <span>docs/REDESIGN_RESEARCH.md</span>.</p>
           </div>
         </section>
         <section className={styles.notes}>

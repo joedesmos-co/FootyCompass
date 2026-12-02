@@ -4,6 +4,8 @@ Date: 30 November 2026
 Branch: `footycompass-redesign`
 Baseline tag: `baseline/rebirth-2026-11-30`
 
+> **Update, 1 December 2026:** The owner reviewed all three directions. Heritage was the preferred starting point, but none was approved for site-wide implementation. Phase 1 remains here as the comparison record. The revised direction is **Football Culture**, documented in `docs/REDESIGN_CULTURE.md` and implemented at `/design-lab/culture`.
+
 ## Status
 
 Phase 1 is complete for review. The existing Rebirth implementation has **not** been restyled or replaced. The new work is isolated in a design lab at `/design-lab`, with three reference homepages, three player profiles and three club profiles.

@@ -5,7 +5,7 @@ A premium, interactive football discovery site: sourced player careers, club pro
 This repository contains the working Rebirth build and a separate redesign exploration.
 
 - `footycompass-rebirth` — the current working product, tagged as `baseline/rebirth-2026-11-30`.
-- `footycompass-redesign` — isolated Phase 1 visual directions at `/design-lab`. The production surfaces have not been restyled.
+- `footycompass-redesign` — the isolated redesign lab at `/design-lab`. The current revised direction is **Football Culture** at `/design-lab/culture`; the production surfaces have not been restyled.
 
 The rebuild does **not** continue the previous interface, global stylesheet or compatibility layer. The old branches, commits and backup tags are preserved.
 
@@ -19,7 +19,7 @@ npm run dev          # local development at http://localhost:5173
 npm run build        # production build + static prerender + sitemap + redirects
 npm run preview      # serve the built site at http://127.0.0.1:4173
 npm run test:e2e     # full Playwright suite across Chromium and WebKit
-# design lab: http://localhost:5173/design-lab or http://127.0.0.1:4173/design-lab
+# design lab: http://localhost:5173/design-lab/culture or http://127.0.0.1:4173/design-lab/culture
 ```
 
 For a clean local preview of the actual release build:
@@ -44,17 +44,20 @@ npx playwright test --project=chromium-mobile
 npx playwright test --project=webkit-mobile
 npx playwright test --project=chromium-tablet
 npx playwright test tests/design-lab.spec.js
+npx playwright test tests/culture.spec.js
 ```
 
 ## Redesign checkpoint
 
-Phase 1 reference designs are in `/design-lab` on branch `footycompass-redesign`:
+The owner reviewed the three Phase 1 directions. Heritage was the preferred starting point, but none was approved for site-wide implementation. The revised direction is **Football Culture** at `/design-lab/culture` on branch `footycompass-redesign`:
 
-- **Matchday** — light white/navy/blue sports product
-- **Heritage** — cream/claret editorial archive
-- **Night Match** — premium navy/cyan broadcast direction
+- Homepage, player file, club file, active daily game and working XI builder.
+- Programme-inspired typography, collectible player cards, terrace photography, scoreboard game and tactics board.
+- Three club covers (Barcelona, Liverpool, Boca Juniors) within one system.
+- Desktop and mobile screenshots in `qa/design-lab/culture/`.
+- Culture suite: 57 passed / 8 skipped, 0 failed. Automated axe checks: 0 WCAG A/AA violations.
 
-Each has a homepage, player profile and club profile, with desktop and mobile screenshots in `qa/design-lab/`. Design-lab suite: 51 passed / 4 skipped; combined suite: 253 passed / 17 skipped. The owner must approve a direction before it is applied site-wide. See `docs/REDESIGN_PHASE1.md`, `docs/REDESIGN_RESEARCH.md` and `docs/ASSET_MANIFEST.md`.
+The previous directions remain available for comparison at `/design-lab/matchday`, `/design-lab/heritage` and `/design-lab/night`. The owner must approve Football Culture before it is applied site-wide. See `docs/REDESIGN_CULTURE.md`, `docs/REDESIGN_PHASE1.md`, `docs/REDESIGN_RESEARCH.md` and `docs/ASSET_MANIFEST.md`.
 
 ## What is in the build
 
@@ -85,7 +88,8 @@ Each has a homepage, player profile and club profile, with desktop and mobile sc
 - Each article has a source list, related players/clubs and links into the product. No mass-generated template articles.
 
 ### Trust and SEO
-- 253 prerendered routes, 240 indexable URLs.
+- 269 prerendered routes, 240 indexable URLs; the 16 design-lab routes are noindex.
+- Design-lab routes are lazy-loaded and excluded from the sitemap and production navigation.
 - Unique titles/descriptions, canonicals, Open Graph/Twitter metadata, JSON-LD (`WebSite`, `Organization`, `Person`, `SportsTeam`, `SportsOrganization`, `Article`, `BreadcrumbList`).
 - XML sitemap, robots.txt, `_headers`, legacy `_redirects`.
 - About, Contact, Privacy, Terms, Data Sources and Editorial Standards.
@@ -96,7 +100,7 @@ Each has a homepage, player profile and club profile, with desktop and mobile sc
 - Player identity, dated career spells, club and league metadata, honours and competition winners come from **Wikidata (CC0)**.
 - Wikipedia links are used for further reading under **CC BY-SA**; no Wikipedia article text is copied.
 - Fonts are self-hosted under the **SIL Open Font License**.
-- No player photographs or club crests are used. Player and club marks are original FootyCompass graphics.
+- The production build does not use player photographs or club crests. The design lab uses six openly licensed editorial/archive images with documented attribution; club and league marks remain original FootyCompass graphics.
 - The snapshot date is **29 November 2026**. It is not a live registration or results feed.
 - The exact runtime snapshot is downloadable at `/data/football.json`.
 
@@ -104,7 +108,7 @@ See [docs/DATA_PROVENANCE.md](docs/DATA_PROVENANCE.md) for the schema, source in
 
 ## Tests and screenshots
 
-The latest full run is **202 passed, 13 skipped, 0 failed** (215 cases across five browser/viewport projects). `tests/` contains real end-to-end Playwright coverage for:
+The latest full run is **310 passed, 25 skipped, 0 failed** across 335 cases and five browser/viewport projects. The Football Culture suite is **57 passed / 8 skipped**; it is included in the combined total. `tests/` contains real end-to-end Playwright coverage for:
 
 - route health and console errors;
 - universal search, accents, typos and keyboard dialog;
@@ -113,6 +117,7 @@ The latest full run is **202 passed, 13 skipped, 0 failed** (215 cases across fi
 - formation changes, eleven-player lineups, local saves, PNG export and touch selection;
 - mobile menu and keyboard skip-link focus;
 - automated axe-core accessibility checks on key surfaces;
+- Football Culture tabs, filters, daily game loop, club switching, XI save/export and mobile navigation;
 - layout overflow at desktop, tablet and mobile sizes.
 
 Screenshots are generated in `qa/screenshots/` by `tests/screenshots.spec.js`. Automated tests are not a substitute for human visual approval; inspect the current screenshots before release.

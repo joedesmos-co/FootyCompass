@@ -77,6 +77,15 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 - axe-core scan of all 11 design-lab surfaces; 0 WCAG A/AA violations.
 - No horizontal overflow in desktop or mobile projects.
 
+### `culture.spec.js`
+- Football Culture front page, player file, club file, daily game and XI builder load without console errors or overflow.
+- Player statistics: season selector and competition scope; all five player tabs.
+- Club tabs and club switching across Barcelona, Liverpool and Boca Juniors.
+- Daily game: five answers, feedback, full-time result, answer review and replay.
+- XI builder: place a player, change formation, save, fill all eleven and export a PNG (Chromium desktop).
+- Universal search and mobile menu navigation.
+- axe-core scan of the design-lab index and all five culture surfaces; 0 WCAG A/AA violations.
+
 ### `screenshots.spec.js`
 - Desktop: home, explore, player, club, play, XI builder, learn, club guide, sources.
 - Tablet: same.
@@ -88,15 +97,14 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full production run (before the design-lab test file was added): **202 passed, 13 skipped, 0 failed** across 215 cases and five projects.
-
-Latest combined run: **253 passed, 17 skipped, 0 failed** across 270 cases and five projects. Design-lab suite: **51 passed / 4 skipped**. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
+Latest full run: **310 passed, 25 skipped, 0 failed** across 335 cases and five projects. This includes the Phase 1 design-lab suite (**51 passed / 4 skipped**) and the Football Culture suite (**57 passed / 8 skipped**). See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
 
 Expected skips:
 
 - mobile menu test is desktop/tablet-conditional;
 - touch test is skipped on non-touch desktop projects;
-- daily share test skips when the isolated browser context has no completed daily result.
+- daily share test skips when the isolated browser context has no completed daily result;
+- culture canvas export and axe scan run once on Chromium desktop, so the other projects skip those two tests.
 
 These are intentional, not failures.
 
@@ -107,7 +115,7 @@ node scripts/audit-site.mjs
 node scripts/audit-site.mjs   # writes qa/site-audit.json
 ```
 
-The audit checks 264 HTML files for missing titles/descriptions/canonicals, duplicate titles/descriptions, H1 counts, sitemap/indexability consistency, JSON-LD parse errors and internal link resolution.
+The audit checks 269 HTML files for missing titles/descriptions/canonicals, duplicate titles/descriptions, H1 counts, sitemap/indexability consistency, JSON-LD parse errors and internal link resolution.
 
 External links were checked separately with a concurrent status pass; the latest result is in `qa/external-link-audit.json`.
 
@@ -119,7 +127,8 @@ Automated screenshots are not visual approval. Before release, a human should re
 - tablet home, XI builder, player;
 - mobile home, menu, player, club, XI builder, daily;
 - WebKit home/player/XI;
-- one exported PNG.
+- one exported PNG;
+- the Football Culture desktop/mobile captures in `qa/design-lab/culture/`.
 
 The current screenshots are in `qa/screenshots/`. The build has been inspected during development, but final sign-off is still required.
 

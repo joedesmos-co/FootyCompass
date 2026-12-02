@@ -1,7 +1,7 @@
 # Release readiness assessment
 
 Status: **local release candidate — not deployed, not merged, not approved for production.**
-Assessment date: 29 November 2026.
+Assessment date: 29 November 2026. This assessment covers the Rebirth production baseline. The separate noindex design lab is documented in `docs/REDESIGN_CULTURE.md` and is not part of the production release.
 
 ## Verdict
 
