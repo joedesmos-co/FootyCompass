@@ -168,7 +168,7 @@ export default function SearchDialog({ open, onClose }) {
           )}
         </div>
         <div className={styles.searchPanelFoot}>
-          <span>Data from Wikidata · no photographs or club crests used</span>
+          <span>Sourced records · licensed editorial photography · no official crests</span>
           <button type="button" className={styles.searchBrowseAll} onClick={() => { navigate(query.trim() ? `/search?q=${encodeURIComponent(query.trim())}` : '/search'); onClose(); }}>
             All results
           </button>

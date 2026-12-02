@@ -162,7 +162,7 @@ export default function DailyChallengePage() {
                 <ButtonLink to="/play/career-guess" variant="ghost">Play Career Guess</ButtonLink>
                 <ButtonLink to="/play/mystery-player" variant="ghost">Play Mystery Player</ButtonLink>
               </>}
-              footer={<GameLinks links={[{ label: 'All games', to: '/play' }, { label: 'Today’s connection', to: '/connections' }]} />}
+              footer={<GameLinks links={[{ label: 'All games', to: '/play' }, { label: 'Player directory', to: '/explore/players' }]} />}
             >
               <div className={styles.resultGrid} aria-label="Daily result grid">
                 {answers.map((item, index) => (

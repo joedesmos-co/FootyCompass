@@ -1,0 +1,20 @@
+# Approved direction evidence
+
+Approved reference: owner-supplied player-profile screenshot (private workspace artifact; not committed)
+
+The page set in `screens/` was captured from the static build at 1440, 1280, 670 and 390 pixels:
+
+- `home-*`, `player-*`, `club-*`, `league-*`
+- `players-*`, `search-*`, `play-*`, `daily-*`
+- `xi-*`, `learn-*`, `sources-*`, `article-*`
+- Interaction states: `player-statistics-1440.png`, `club-fan-guide-1440.png`, `daily-result-*`, `xi-filled-*`, `search-dialog-1440.png`, `xi-export.png`
+
+The set covers the approved player profile and the main product surfaces. The reference is a visual standard, not a pixel-copy of illustrative prototype values. Production numbers are sourced (Messi fixture) or explicitly missing.
+
+## Validation
+
+- Full Playwright suite: 310 passed, 25 skipped, 0 failed.
+- axe WCAG A/AA: 0 violations on the key surfaces checked in the suite.
+- No horizontal overflow in the captured width set.
+- Player tabs, search, navigation, games, XI save/reload and PNG export are covered by tests.
+- Automated checks are not visual approval; inspect the screenshots against the reference.

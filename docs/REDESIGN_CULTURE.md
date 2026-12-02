@@ -7,6 +7,8 @@ Reference: `/design-lab/culture`
 
 ## Status
 
+> **Update, 2 December 2026:** The owner subsequently approved a separate player-profile reference. The production redesign now follows that approved direction; see `docs/APPROVED_DIRECTION.md`. Football Culture remains a secondary design-lab reference.
+
 This is the Phase 2 response to the owner review. Heritage was the preferred Phase 1 starting point, but none of the three directions was approved for site-wide implementation.
 
 **Football Culture is one new direction, not a recolour of Heritage.** It keeps the Rebirth product intact and places the revised system in the design lab. The owner must approve this direction before it is applied to the production site.

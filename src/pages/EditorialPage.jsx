@@ -46,7 +46,7 @@ export default function EditorialPage() {
               We do not publish mass-generated club pages, generic “top 10” lists, fake transfer news, invented statistics or articles that exist only to target a search phrase. We do not use AI-generated player profiles as a substitute for a source. If we cannot support a claim, we cut it or mark the limit.
             </p>
             <p>
-              We do not use official club crests or unlicensed player photographs. The visual language is original: typographic marks, pitch diagrams and editorial graphics.
+              We do not use official club crests. Licensed editorial photography is documented in the asset manifest. The visual language remains original: typographic marks, pitch diagrams and editorial graphics.
             </p>
 
             <h2>Corrections</h2>

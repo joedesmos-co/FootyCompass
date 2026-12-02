@@ -27,7 +27,7 @@
   max-width: 980px;
   margin-top: 1rem;
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 5.8vw, 5.4rem);
+  font-size: clamp(2.1rem, 3.4vw, 2.7rem);
   font-weight: 800;
   letter-spacing: -0.055em;
   line-height: 0.9;
@@ -80,7 +80,7 @@
 }
 
 .articleSection p {
-  color: #d7ddd0;
+  color: var(--ink);
   font-family: var(--font-serif);
   font-size: clamp(1.04rem, 1.35vw, 1.16rem);
   line-height: 1.75;
@@ -129,11 +129,11 @@
 }
 
 .articleSources a {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .articleSources a:hover {
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .sourceNote {
@@ -144,8 +144,8 @@
 }
 
 .sourceNote a {
-  border-bottom: 1px solid var(--lime);
-  color: var(--lime);
+  border-bottom: 1px solid var(--accent);
+  color: var(--accent);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -176,7 +176,7 @@
 }
 
 .toc a:hover {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .sideRows {
@@ -205,12 +205,12 @@
 }
 
 .sideLinks a {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.68rem;
 }
 
 .sideLinks a:hover {
-  color: var(--paper);
+  color: var(--ink);
 }
 
 /* Hubs */
@@ -223,7 +223,7 @@
   max-width: 980px;
   margin-top: 0.9rem;
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 6vw, 5.8rem);
+  font-size: clamp(2.3rem, 3.6vw, 2.9rem);
   font-weight: 800;
   letter-spacing: -0.055em;
   line-height: 0.9;
@@ -252,20 +252,20 @@
   display: flex;
   flex-direction: column;
   gap: 0.7rem;
-  min-height: 300px;
-  padding: clamp(1.2rem, 2.5vw, 1.8rem);
+  min-height: 240px;
+  padding: clamp(1.1rem, 2.2vw, 1.5rem);
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
   transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
 }
 
 .trackCard:hover {
-  border-color: var(--lime);
+  border-color: var(--accent);
   transform: translateY(-3px);
 }
 
 .trackNumber {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 0.64rem;
   font-weight: 700;
@@ -294,7 +294,7 @@
 }
 
 .trackLinks a {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.64rem;
   font-weight: 650;
   letter-spacing: 0.06em;
@@ -302,7 +302,7 @@
 }
 
 .trackLinks a:hover {
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .featuredSection {
@@ -319,27 +319,27 @@
 .articleCard {
   display: flex;
   flex-direction: column;
-  min-height: 300px;
-  padding: clamp(1.2rem, 2.5vw, 1.8rem);
+  min-height: 240px;
+  padding: clamp(1.1rem, 2.2vw, 1.5rem);
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
   transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), background 0.25s var(--ease);
 }
 
 .articleCard:hover {
-  border-color: var(--lime);
+  border-color: var(--accent);
   transform: translateY(-3px);
 }
 
 .articleCardFeature {
-  background: var(--lime);
-  border-color: var(--lime);
-  color: var(--ink);
+  background: var(--forest);
+  border-color: var(--forest);
+  color: var(--paper);
 }
 
 .articleCardFeature:hover {
-  background: var(--paper);
-  border-color: var(--paper);
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 .articleCardTop {
@@ -354,7 +354,7 @@
 }
 
 .articleCardFeature .articleCardTop {
-  color: rgba(16, 20, 16, 0.62);
+  color: rgba(252, 250, 245, 0.68);
 }
 
 .articleCard h3 {
@@ -373,13 +373,13 @@
 }
 
 .articleCardFeature p {
-  color: #3f4a2b;
+  color: #d5d9d2;
 }
 
 .articleCardCta {
   margin-top: auto;
   padding-top: 1.2rem;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.62rem;
   font-weight: 650;
   letter-spacing: 0.1em;
@@ -387,7 +387,7 @@
 }
 
 .articleCardFeature .articleCardCta {
-  color: var(--ink);
+  color: var(--paper);
 }
 
 .guideSection {
@@ -408,12 +408,12 @@
   min-height: 250px;
   padding: 1.1rem;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
   transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
 }
 
 .guideCard:hover {
-  border-color: var(--lime);
+  border-color: var(--accent);
   transform: translateY(-3px);
 }
 
@@ -448,7 +448,7 @@
   margin-top: auto;
   padding-top: 0.7rem;
   border-top: 1px solid var(--line);
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.6rem;
   font-weight: 650;
   letter-spacing: 0.08em;
@@ -489,7 +489,7 @@
 }
 
 .learnFootLinks a {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.66rem;
   font-weight: 650;
   letter-spacing: 0.08em;
@@ -497,7 +497,7 @@
 }
 
 .learnFootLinks a:hover {
-  color: var(--paper);
+  color: var(--ink);
 }
 
 @media (max-width: 1000px) {
@@ -563,7 +563,7 @@
   height: 170px;
   border: 1px solid var(--line);
   border-top: 3px solid var(--article-tone);
-  background: var(--forest-soft);
+  background: var(--surface);
   text-align: center;
 }
 
@@ -588,8 +588,8 @@
   margin-top: 2.6rem;
   padding: clamp(1.2rem, 3vw, 2rem);
   border: 1px solid var(--line);
-  border-left: 2px solid var(--lime);
-  background: var(--forest-soft);
+  border-left: 2px solid var(--accent);
+  background: var(--surface);
 }
 
 .articleCtaBlock h2 {
@@ -619,7 +619,7 @@
 }
 
 .ctaLinks a {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.66rem;
   font-weight: 650;
   letter-spacing: 0.06em;
@@ -627,7 +627,7 @@
 }
 
 .ctaLinks a:hover {
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .asideClub {
@@ -655,7 +655,7 @@
 .asideCta {
   display: inline-block;
   margin-top: 0.8rem;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.66rem;
   font-weight: 650;
   letter-spacing: 0.06em;
@@ -677,10 +677,10 @@
 }
 
 .asideLinks a {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.68rem;
 }
 
 .asideLinks a:hover {
-  color: var(--paper);
+  color: var(--ink);
 }

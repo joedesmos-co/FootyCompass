@@ -20,7 +20,7 @@ Other assets:
 - The production surfaces remain image-light, with no external font requests, analytics or ad scripts. The noindex design lab adds six licensed archive images in separate lazy chunks.
 - `dist/` is about 12 MB because it contains 269 prerendered HTML routes, assets and the downloadable dataset.
 
-Design-lab pages are lazy-loaded into separate JS/CSS chunks; the main Rebirth bundle is unchanged in type and size. The football-data chunk is the only chunk near the warning threshold. It is a single snapshot shared by every surface; gzip is ~70 KB. If the dataset grows substantially, split entity data behind route-level imports.
+Design-lab pages are lazy-loaded into separate JS/CSS chunks. The main application bundle is ~405 KB / 111 KB gzip; the shared football-data chunk is ~523 KB / 71 KB gzip and remains the only chunk near the warning threshold. It is a single snapshot shared by every surface. If the dataset grows substantially, split entity data behind route-level imports.
 
 ## Local timing
 
@@ -57,9 +57,9 @@ The site is static and CDN-friendly. No application server is required.
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 14,120 |
+| Internal links checked | 10,292 |
 | Missing internal links | 0 |
-| Unique external links checked | 454 |
+| Unique external links checked | 95 |
 | Broken external links | 0 |
 | Redirects generated | concrete legacy player/team/league redirects + static/wildcard fallbacks |
 

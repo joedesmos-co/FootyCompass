@@ -58,9 +58,12 @@ test.describe('route smoke tests', () => {
     await expect(page.locator('#main')).toBeFocused();
   });
 
-  test('no unlicensed image elements are rendered', async ({ page }) => {
+  test('image elements are limited to documented local assets', async ({ page }) => {
     await page.goto('/players/lionel-messi');
     await waitForApp(page);
-    expect(await page.locator('img').count()).toBe(0);
+    const images = await page.locator('img').evaluateAll((nodes) => nodes.map((node) => ({ src: node.getAttribute('src'), alt: node.getAttribute('alt') })));
+    expect(images.length).toBeGreaterThan(0);
+    expect(images.every((image) => image.src?.startsWith('/images/'))).toBe(true);
+    expect(images.every((image) => image.alt)).toBe(true);
   });
 });

@@ -66,38 +66,48 @@
 }
 
 :root {
-  --ink: #101410;
-  --ink-deep: #0a0d0a;
-  --forest: #202620;
-  --forest-soft: #171c17;
-  --forest-lift: #29312a;
-  --lime: #c4fa62;
-  --lime-deep: #9cd23f;
-  --paper: #f4f4ed;
-  --paper-dim: #e6e7dd;
-  --slate: #8d9990;
-  --slate-light: #b7c0b9;
-  --clay: #e77450;
-  --ice: #bfd7d0;
-  --line: rgba(244, 244, 237, 0.16);
-  --line-soft: rgba(244, 244, 237, 0.09);
-  --line-dark: rgba(16, 20, 16, 0.16);
-  --line-dark-soft: rgba(16, 20, 16, 0.08);
+  --bg: #fcfaf5;
+  --accent: #a82c28;
+  --surface: #f0ece3;
+  --surface-soft: #f7f4ed;
+  --ink: #202923;
+  --ink-deep: #151c18;
+  --forest: #202923;
+  --forest-soft: #f0ece3;
+  --forest-lift: #e7e1d6;
+  --lime: #a82c28;
+  --lime-deep: #8d231f;
+  --paper: #fcfaf5;
+  --paper-dim: #f0ece3;
+  --slate: #686b64;
+  --slate-light: #4f544e;
+  --clay: #a82c28;
+  --ice: #dce5de;
+  --line: #e3dfd6;
+  --line-soft: #eee9e0;
+  --line-dark: #d8d2c6;
+  --line-dark-soft: #eae5db;
   --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
-  --font-body: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif;
-  --font-serif: 'Newsreader', Georgia, serif;
-  --max: 1320px;
-  --gutter: clamp(1rem, 4vw, 3.5rem);
-  --section: clamp(4.5rem, 9vw, 9rem);
-  --radius: 3px;
-  --radius-lg: 6px;
+  --font-body: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --max: 1240px;
+  --gutter: clamp(1rem, 3vw, 2rem);
+  --section: clamp(3rem, 5vw, 4.5rem);
+  --radius: 8px;
+  --radius-lg: 12px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --header-h: 76px;
-  --shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+  --header-h: 64px;
+  --shadow: 0 8px 24px rgba(32, 41, 35, 0.06);
   --z-header: 50;
   --z-dialog: 100;
   --z-toast: 120;
-  color-scheme: dark;
+  color-scheme: light;
+}
+
+@media (min-width: 900px) {
+  :root {
+    --header-h: 68px;
+  }
 }
 
 @media (min-width: 900px) {

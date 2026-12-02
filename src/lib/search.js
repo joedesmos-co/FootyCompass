@@ -215,11 +215,10 @@ function stripClubSuffix(name = '') {
 }
 
 const STATIC_ENTRIES = [
-  { type: 'page', title: 'Explore', subtitle: 'Players, clubs, leagues and connections', href: '/explore', fields: ['Explore', 'players clubs leagues connections database'], boost: 3 },
+  { type: 'page', title: 'Explore', subtitle: 'Players, clubs and leagues', href: '/explore', fields: ['Explore', 'players clubs leagues database'], boost: 3 },
   { type: 'page', title: 'Play', subtitle: 'Four football games', href: '/play', fields: ['Play games quiz football'], boost: 3 },
   { type: 'page', title: 'Tools', subtitle: 'Starting XI and dream team builders', href: '/tools', fields: ['Tools formation builder team'], boost: 3 },
   { type: 'page', title: 'Learn', subtitle: 'Club guides, history and beginner explainers', href: '/learn', fields: ['Learn guides history beginners'], boost: 3 },
-  { type: 'page', title: 'Connections', subtitle: 'Explore the football network', href: '/connections', fields: ['Connections network teammates overlap'], boost: 4 },
   { type: 'game', title: 'Daily Challenge', subtitle: 'Five questions, one shared football date', href: '/play/daily', fields: ['Daily challenge quiz'], boost: 4 },
   { type: 'game', title: 'Career Guess', subtitle: 'Name the player from a club career', href: '/play/career-guess', fields: ['Career guess player clubs'], boost: 4 },
   { type: 'game', title: 'Mystery Player', subtitle: 'Progressive clues reveal a footballer', href: '/play/mystery-player', fields: ['Mystery player clues'], boost: 4 },

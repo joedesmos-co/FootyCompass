@@ -23,10 +23,16 @@ const SOURCES = [
     use: 'Self-hosted typefaces. Licence files are included with the font files in /fonts/.',
   },
   {
+    name: 'Wikimedia Commons photography',
+    url: 'https://commons.wikimedia.org/',
+    licence: 'CC0 / CC BY / CC BY-SA',
+    use: 'Licensed editorial and archive photography, with author, source and licence recorded in the asset manifest. No official club crests are used.',
+  },
+  {
     name: 'Original FootyCompass graphics',
     url: '/',
     licence: '© FootyCompass',
-    use: 'Typographic player and club marks, compass identity, layout and editorial illustrations. No club crests or player photographs are used.',
+    use: 'Typographic player and club marks, compass identity, layout and editorial illustrations. Official club crests are not used.',
   },
 ];
 
@@ -119,6 +125,8 @@ export default function SourcesPage() {
                 <li><strong>Overlaps are flagged, not guessed.</strong> {META.coverage?.overlappingSpells || 0} spells overlap another club spell in the source. These may be loans, dual registrations or source precision; the timeline labels them rather than asserting a transfer type.</li>
                 <li><strong>Conflicts are excluded and listed.</strong> {META.exclusions?.conflictingSpells?.length || 0} conflicting source statements are excluded from the public profiles (including Di Stéfano’s Boca Juniors record and two early magicJack records). The full list is in the dataset report.</li>
                 <li><strong>Grounds are curated for profile clubs.</strong> Wikidata’s first stadium or city value can be historical. For the {stats.clubs} profile clubs, the displayed ground and city are curated; the source still provides the club identity and honours.</li>
+                <li><strong>Photography is partial.</strong> Production currently has a licensed Messi portrait and licensed Camp Nou photography. Other player profiles use an original type fallback rather than an unlicensed photograph.</li>
+                <li><strong>Official crests are excluded.</strong> Club identity is represented with original circular monograms. The approved visual reference used official crests; commercial crest permissions are not currently recorded.</li>
               </ul>
             </div>
             <div>

@@ -97,7 +97,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **310 passed, 25 skipped, 0 failed** across 335 cases and five projects. This includes the Phase 1 design-lab suite (**51 passed / 4 skipped**) and the Football Culture suite (**57 passed / 8 skipped**). See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
+Latest full run: **310 passed, 25 skipped, 0 failed** across 335 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite (**51 passed / 4 skipped**) and the Football Culture suite (**57 passed / 8 skipped**). See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
 
 Expected skips:
 

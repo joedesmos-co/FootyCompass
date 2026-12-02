@@ -13,7 +13,7 @@
 }
 
 .notFoundCode {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: clamp(5rem, 16vw, 12rem);
   font-weight: 800;
@@ -39,7 +39,7 @@
   flex-wrap: wrap;
   gap: 1rem 1.4rem;
   margin-top: 0.8rem;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.7rem;
   font-weight: 650;
   letter-spacing: 0.08em;
@@ -62,7 +62,7 @@
   max-width: 1000px;
   margin-top: 0.9rem;
   font-family: var(--font-display);
-  font-size: clamp(2.7rem, 6vw, 5.8rem);
+  font-size: clamp(2.3rem, 3.6vw, 2.9rem);
   font-weight: 800;
   letter-spacing: -0.055em;
   line-height: 0.9;
@@ -135,12 +135,12 @@
   left: 0;
   width: 6px;
   height: 6px;
-  border: 1px solid var(--lime);
+  border: 1px solid var(--accent);
   transform: rotate(45deg);
 }
 
 .prose a {
-  color: var(--lime);
+  color: var(--accent);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
@@ -149,8 +149,8 @@
 .prose code {
   padding: 0.1em 0.3em;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
-  color: var(--lime);
+  background: var(--surface);
+  color: var(--accent);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.78em;
 }
@@ -184,7 +184,7 @@
 }
 
 .factList li strong {
-  color: var(--paper);
+  color: var(--ink);
   font-weight: 550;
   text-align: right;
 }
@@ -196,12 +196,12 @@
 }
 
 .asideLinks a {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.72rem;
 }
 
 .asideLinks a:hover {
-  color: var(--paper);
+  color: var(--ink);
 }
 
 .asideCopy {
@@ -224,12 +224,12 @@
   min-height: 270px;
   padding: 1.3rem;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
   transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
 }
 
 .contactCard:hover {
-  border-color: var(--lime);
+  border-color: var(--accent);
   transform: translateY(-3px);
 }
 
@@ -249,7 +249,7 @@
 .contactCta {
   margin-top: auto;
   padding-top: 1rem;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.64rem;
   font-weight: 650;
   letter-spacing: 0.08em;
@@ -290,7 +290,7 @@
 }
 
 .sourceStats strong {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 3vw, 2.6rem);
   font-weight: 700;
@@ -335,16 +335,16 @@
 }
 
 .sourceRow a {
-  color: var(--paper);
+  color: var(--ink);
   font-weight: 600;
 }
 
 .sourceRow a:hover {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .sourceRow span:nth-child(2) {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.7rem;
 }
 
@@ -363,7 +363,7 @@
 }
 
 .smallNote a {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .steps {
@@ -379,7 +379,7 @@
 }
 
 .step > span {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 0.64rem;
   font-weight: 700;
@@ -417,7 +417,7 @@
 }
 
 .limitationList strong {
-  color: var(--paper);
+  color: var(--ink);
   font-weight: 600;
 }
 
@@ -438,7 +438,7 @@
 .sourceLink {
   display: inline-block;
   margin-top: 1rem;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.68rem;
   font-weight: 650;
   letter-spacing: 0.06em;
@@ -502,4 +502,14 @@
   .steps {
     grid-template-columns: 1fr;
   }
+}
+
+.downloadLink {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.smallNote a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }

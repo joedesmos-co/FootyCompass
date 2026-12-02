@@ -15,10 +15,9 @@ export default function LeagueMark({ league, size = 48, className = '' }) {
       aria-label={`${name} mark`}
       focusable="false"
     >
-      <rect width="64" height="64" rx="2" fill={primary} />
-      <path d="M0 0h64v9H0Z" fill={secondary} />
-      <path d="M0 55h64v9H0Z" fill={secondary} opacity="0.7" />
-      <path d="M8 16h48M8 48h48" stroke={secondary} strokeWidth="1" opacity="0.55" />
+      <circle cx="32" cy="32" r="31" fill={primary} />
+      <circle cx="32" cy="32" r="26" fill="none" stroke={secondary} strokeWidth="3" />
+
       <text
         x="32"
         y="39"

@@ -7,8 +7,8 @@
   top: 0;
   z-index: var(--z-header);
   border-bottom: 1px solid var(--line);
-  background: rgba(16, 20, 16, 0.93);
-  backdrop-filter: blur(14px);
+  background: var(--forest);
+  border-bottom: 0;
 }
 
 .headerInner {
@@ -30,11 +30,11 @@
   position: relative;
   display: inline-flex;
   align-items: center;
-  color: var(--slate-light);
-  font-size: 0.72rem;
+  color: #cbd1cb;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   transition: color 0.2s var(--ease);
 }
 
@@ -45,7 +45,7 @@
   bottom: -1px;
   left: 0;
   height: 2px;
-  background: var(--lime);
+  background: var(--accent);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.25s var(--ease);
@@ -76,18 +76,18 @@
   gap: 0.5rem;
   min-height: 38px;
   padding: 0 0.65rem;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  color: var(--slate-light);
-  font-size: 0.68rem;
+  border: 1px solid rgba(252, 250, 245, 0.22);
+  border-radius: 8px;
+  color: #e9e6dd;
+  font-size: 0.7rem;
   font-weight: 550;
   letter-spacing: 0.04em;
   transition: border-color 0.2s var(--ease), color 0.2s var(--ease);
 }
 
 .searchButton:hover {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: rgba(252, 250, 245, 0.5);
+  color: var(--paper);
 }
 
 .searchLabel {
@@ -99,9 +99,9 @@
   align-items: center;
   height: 20px;
   padding: 0 0.3rem;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  color: var(--slate);
+  border: 1px solid rgba(252, 250, 245, 0.22);
+  border-radius: 6px;
+  color: #cbd1cb;
   font-family: var(--font-body);
   font-size: 0.56rem;
   letter-spacing: 0.04em;
@@ -114,10 +114,9 @@
   min-height: 38px;
   padding: 0 0.7rem;
   color: var(--paper);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   transition: color 0.2s var(--ease);
 }
 
@@ -129,8 +128,8 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--lime);
-  box-shadow: 0 0 0 3px rgba(196, 250, 98, 0.15);
+  background: var(--accent);
+  box-shadow: 0 0 0 3px rgba(168, 44, 40, 0.18);
 }
 
 .menuButton {
@@ -169,8 +168,8 @@
   flex-direction: column;
   gap: 1.6rem;
   padding: 1.4rem var(--gutter) 2rem;
-  background: var(--ink);
-  border-top: 1px solid var(--line);
+  background: var(--forest);
+  border-top: 1px solid rgba(252, 250, 245, 0.12);
   overflow-y: auto;
 }
 
@@ -184,11 +183,11 @@
   justify-content: space-between;
   padding: 0.7rem 0;
   border-bottom: 1px solid var(--line-soft);
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 10vw, 3.4rem);
-  font-weight: 700;
-  letter-spacing: -0.04em;
-  line-height: 1;
+  font-family: var(--font-body);
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 }
 
 .mobileNavLink:hover {
@@ -222,12 +221,12 @@
 }
 
 .mobileSearch {
-  background: var(--forest);
+  background: rgba(252, 250, 245, 0.08);
 }
 
 .mobileDaily {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: rgba(252, 250, 245, 0.5);
+  color: var(--paper);
 }
 
 .mobileMenuFoot {
@@ -249,8 +248,8 @@
 .footer {
   margin-top: var(--section);
   padding: clamp(3rem, 6vw, 5rem) 0 1.8rem;
-  border-top: 1px solid var(--line);
-  background: var(--forest-soft);
+  border-top: 1px solid rgba(252, 250, 245, 0.1);
+  background: var(--forest);
 }
 
 .footerTop {
@@ -258,7 +257,7 @@
   grid-template-columns: minmax(240px, 1fr) minmax(0, 1.9fr);
   gap: clamp(2rem, 5vw, 6rem);
   padding-bottom: clamp(2rem, 4vw, 3.5rem);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid rgba(252, 250, 245, 0.12);
 }
 
 .footerBrand {
@@ -270,7 +269,7 @@
 
 .footerTagline {
   max-width: 340px;
-  color: var(--slate-light);
+  color: #cbd1cb;
   font-size: 0.88rem;
   line-height: 1.6;
 }
@@ -280,7 +279,7 @@
   align-items: flex-start;
   gap: 0.55rem;
   max-width: 320px;
-  color: var(--slate);
+  color: #aeb7af;
   font-size: 0.68rem;
   line-height: 1.5;
 }
@@ -298,10 +297,10 @@
 
 .footerColTitle {
   margin-bottom: 1rem;
-  color: var(--slate);
+  color: #aeb7af;
   font-size: 0.62rem;
   font-weight: 650;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -311,13 +310,13 @@
 }
 
 .footerLinks a {
-  color: var(--paper-dim);
+  color: #e8e5dc;
   font-size: 0.8rem;
   transition: color 0.2s var(--ease);
 }
 
 .footerLinks a:hover {
-  color: var(--lime);
+  color: var(--paper);
 }
 
 .footerBottom {
@@ -327,7 +326,8 @@
   justify-content: space-between;
   gap: 0.8rem 1.5rem;
   padding-top: 1.4rem;
-  color: var(--slate);
+  border-top: 1px solid rgba(252, 250, 245, 0.12);
+  color: #aeb7af;
   font-size: 0.66rem;
 }
 
@@ -338,11 +338,11 @@
 }
 
 .footerLegal a:hover {
-  color: var(--lime);
+  color: var(--paper);
 }
 
 .footerNote {
-  color: #a7b1a8;
+  color: #aeb7af;
 }
 
 @media (max-width: 1080px) {
@@ -390,4 +390,8 @@
     flex-direction: column;
     align-items: flex-start;
   }
+}
+
+.mobileNavActive {
+  color: var(--paper);
 }

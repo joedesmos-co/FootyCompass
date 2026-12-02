@@ -5,10 +5,12 @@ import SearchDialog from '../ui/SearchDialog.jsx';
 import styles from '../../styles/layout.module.css';
 
 const navItems = [
-  { label: 'Explore', to: '/explore' },
-  { label: 'Play', to: '/play' },
-  { label: 'Tools', to: '/tools' },
-  { label: 'Learn', to: '/learn' },
+  { label: 'Players', to: '/explore/players', prefixes: ['/explore/players', '/players/'] },
+  { label: 'Clubs', to: '/explore/clubs', prefixes: ['/explore/clubs', '/clubs/'] },
+  { label: 'Leagues', to: '/explore/leagues', prefixes: ['/explore/leagues', '/leagues/'] },
+  { label: 'Games', to: '/play', prefixes: ['/play'] },
+  { label: 'Tools', to: '/tools', prefixes: ['/tools'] },
+  { label: 'Learn', to: '/learn', prefixes: ['/learn'] },
 ];
 
 export default function SiteHeader() {
@@ -43,6 +45,8 @@ export default function SiteHeader() {
   }, [menuOpen]);
 
   const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform);
+  const path = location.pathname;
+  const isActive = (item) => item.prefixes.some((prefix) => path === prefix || path.startsWith(`${prefix}/`) || (prefix.endsWith('/') && path.startsWith(prefix)));
 
   return (
     <>
@@ -51,7 +55,7 @@ export default function SiteHeader() {
           <Wordmark size={28} onClick={() => setMenuOpen(false)} />
           <nav className={styles.nav} aria-label="Primary">
             {navItems.map((item) => (
-              <NavLink key={item.to} to={item.to} className={({ isActive }) => `${styles.navLink} ${isActive ? styles.navLinkActive : ''}`}>
+              <NavLink key={item.to} to={item.to} className={`${styles.navLink} ${isActive(item) ? styles.navLinkActive : ''}`}>
                 {item.label}
               </NavLink>
             ))}
@@ -88,7 +92,7 @@ export default function SiteHeader() {
         <div id="mobile-menu" className={styles.mobileMenu}>
           <nav className={styles.mobileNav} aria-label="Mobile primary">
             {navItems.map((item, index) => (
-              <NavLink key={item.to} to={item.to} className={styles.mobileNavLink} onClick={() => setMenuOpen(false)}>
+              <NavLink key={item.to} to={item.to} className={`${styles.mobileNavLink} ${isActive(item) ? styles.mobileNavActive : ''}`} onClick={() => setMenuOpen(false)}>
                 <span>{item.label}</span>
                 <span className={styles.mobileNavNumber}>{String(index + 1).padStart(2, '0')}</span>
               </NavLink>

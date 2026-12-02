@@ -37,12 +37,12 @@ export default function AboutPage() {
               Most football sites are built around the next match: fixtures, tables, transfer rumours, reactions. Those things matter, but they are not the whole game. FootyCompass is built around the longer story: where a player came from, which clubs shaped them, who they shared a dressing room with, and what a club means to the people around it.
             </p>
             <p>
-              The site has four destinations. <strong>Explore</strong> is a sourced football database. <strong>Play</strong> is four games. <strong>Tools</strong> lets you build and export lineups. <strong>Learn</strong> publishes original club guides, history and beginner explainers. They share one data foundation, so a fact you see in a game is the same fact you can inspect in a profile.
+              The site has six direct destinations: <strong>Players</strong>, <strong>Clubs</strong>, <strong>Leagues</strong>, <strong>Games</strong>, <strong>Tools</strong> and <strong>Learn</strong>. They share one data foundation, so a fact you see in a game is the same fact you can inspect in a profile.
             </p>
 
             <h2>What we will not do</h2>
             <p>
-              We will not invent a squad, a transfer fee, a statistic or a current-club claim. We will not use a player photograph or a club crest unless we have a clear right to do so. We will not pad the site with mass-generated articles that say nothing. If the data is thin, the page says so, and the feature is reduced rather than faked.
+              We will not invent a squad, a transfer fee, a statistic or a current-club claim. We use only licensed editorial photography, with attribution recorded in the asset manifest. Official club crests are not used. We will not pad the site with mass-generated articles that say nothing. If the data is thin, the page says so, and the feature is reduced rather than faked.
             </p>
             <p>
               We will also not claim that a shared club makes two players teammates. A connection is computed from dated spells that overlap after both players turned 18. Everything else is labelled as shared history.

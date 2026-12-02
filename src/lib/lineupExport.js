@@ -1,16 +1,16 @@
 import { getClub } from './football.js';
-import { getClubColors, getContrastInk, getInitials } from '../data/brand.js';
+import { getClubColors, getInitials } from '../data/brand.js';
 
-function roundRect(ctx, x, y, w, h, r) {
-  const radius = Math.min(r, w / 2, h / 2);
-  ctx.beginPath();
-  ctx.moveTo(x + radius, y);
-  ctx.arcTo(x + w, y, x + w, y + h, radius);
-  ctx.arcTo(x + w, y + h, x, y + h, radius);
-  ctx.arcTo(x, y + h, x, y, radius);
-  ctx.arcTo(x, y, x + w, y, radius);
-  ctx.closePath();
-}
+const PALETTE = {
+  paper: '#fcfaf5',
+  surface: '#f0ece3',
+  ink: '#202923',
+  muted: '#686b64',
+  accent: '#a82c28',
+  pitch: '#274a37',
+  line: '#e3dfd6',
+  cream: '#fcfaf5',
+};
 
 function fitFont(ctx, text, maxWidth, startSize, family, weight = '600') {
   let size = startSize;
@@ -18,63 +18,49 @@ function fitFont(ctx, text, maxWidth, startSize, family, weight = '600') {
     ctx.font = `${weight} ${size}px ${family}`;
     if (ctx.measureText(text).width <= maxWidth) break;
     size -= 1;
-  } while (size > 10);
+  } while (size > 9);
   return size;
+}
+
+function drawPitch(ctx, x, y, width, height) {
+  ctx.save();
+  ctx.fillStyle = PALETTE.pitch;
+  ctx.fillRect(x, y, width, height);
+  ctx.fillStyle = 'rgba(252,250,245,0.04)';
+  for (let i = 0; i < 10; i += 2) ctx.fillRect(x + (i * width) / 10, y, width / 10, height);
+  ctx.strokeStyle = 'rgba(252,250,245,0.62)';
+  ctx.lineWidth = 1.5;
+  ctx.strokeRect(x + 8, y + 8, width - 16, height - 16);
+  ctx.beginPath(); ctx.moveTo(x + 8, y + height / 2); ctx.lineTo(x + width - 8, y + height / 2); ctx.stroke();
+  ctx.beginPath(); ctx.arc(x + width / 2, y + height / 2, width * 0.115, 0, Math.PI * 2); ctx.stroke();
+  ctx.beginPath(); ctx.arc(x + width / 2, y + height / 2, 3, 0, Math.PI * 2); ctx.fillStyle = 'rgba(252,250,245,0.7)'; ctx.fill();
+  const boxW = width * 0.58; const boxH = height * 0.155; const sixW = width * 0.3; const sixH = height * 0.055;
+  ctx.strokeRect(x + (width - boxW) / 2, y + 8, boxW, boxH);
+  ctx.strokeRect(x + (width - sixW) / 2, y + 8, sixW, sixH);
+  ctx.strokeRect(x + (width - boxW) / 2, y + height - boxH - 8, boxW, boxH);
+  ctx.strokeRect(x + (width - sixW) / 2, y + height - sixH - 8, sixW, sixH);
+  ctx.restore();
 }
 
 function drawCompass(ctx, x, y, size) {
   const r = size / 2;
   ctx.save();
   ctx.translate(x, y);
-  ctx.strokeStyle = 'rgba(244,244,237,0.55)';
-  ctx.lineWidth = 2;
+  ctx.strokeStyle = PALETTE.ink;
+  ctx.lineWidth = 1.8;
+  ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI * 2); ctx.stroke();
   ctx.beginPath();
-  ctx.arc(0, 0, r, 0, Math.PI * 2);
-  ctx.stroke();
-  ctx.fillStyle = '#C4FA62';
+  ctx.moveTo(0, -r * 0.75); ctx.lineTo(r * 0.2, -r * 0.16); ctx.lineTo(0, 0); ctx.lineTo(-r * 0.2, -r * 0.16); ctx.closePath();
+  ctx.fillStyle = PALETTE.accent; ctx.fill();
+  ctx.strokeStyle = 'rgba(32,41,35,0.3)';
   ctx.beginPath();
-  ctx.moveTo(0, -r);
-  ctx.lineTo(r * 0.22, -r * 0.2);
-  ctx.lineTo(0, 0);
-  ctx.lineTo(-r * 0.22, -r * 0.2);
-  ctx.closePath();
-  ctx.fill();
-  ctx.strokeStyle = 'rgba(244,244,237,0.6)';
-  ctx.beginPath();
-  ctx.moveTo(0, r); ctx.lineTo(r * 0.22, r * 0.2); ctx.lineTo(0, 0); ctx.lineTo(-r * 0.22, r * 0.2); ctx.closePath();
-  ctx.stroke();
-  ctx.fillStyle = '#F4F4ED';
-  ctx.beginPath(); ctx.arc(0, 0, 3, 0, Math.PI * 2); ctx.fill();
-  ctx.restore();
-}
-
-function drawPitch(ctx, x, y, w, h) {
-  ctx.save();
-  ctx.fillStyle = '#172417';
-  ctx.fillRect(x, y, w, h);
-  ctx.strokeStyle = 'rgba(244,244,237,0.28)';
-  ctx.lineWidth = 2;
-  ctx.strokeRect(x, y, w, h);
-  ctx.beginPath(); ctx.moveTo(x, y + h / 2); ctx.lineTo(x + w, y + h / 2); ctx.stroke();
-  ctx.beginPath(); ctx.arc(x + w / 2, y + h / 2, w * 0.0915 * 1.05, 0, Math.PI * 2); ctx.stroke();
-  ctx.beginPath(); ctx.arc(x + w / 2, y + h / 2, 3, 0, Math.PI * 2); ctx.fillStyle = 'rgba(244,244,237,0.5)'; ctx.fill();
-  const boxW = w * 0.6; const boxH = h * 0.165; const sixW = w * 0.3; const sixH = h * 0.055;
-  ctx.strokeRect(x + (w - boxW) / 2, y, boxW, boxH);
-  ctx.strokeRect(x + (w - sixW) / 2, y, sixW, sixH);
-  ctx.strokeRect(x + (w - boxW) / 2, y + h - boxH, boxW, boxH);
-  ctx.strokeRect(x + (w - sixW) / 2, y + h - sixH, sixW, sixH);
-  ctx.beginPath(); ctx.arc(x + w / 2, y + h * 0.115, 3, 0, Math.PI * 2); ctx.fill();
-  ctx.beginPath(); ctx.arc(x + w / 2, y + h * 0.885, 3, 0, Math.PI * 2); ctx.fill();
+  ctx.moveTo(0, r * 0.75); ctx.lineTo(r * 0.2, r * 0.16); ctx.lineTo(0, 0); ctx.lineTo(-r * 0.2, r * 0.16); ctx.closePath(); ctx.stroke();
   ctx.restore();
 }
 
 export async function exportLineupPng({ title, formation, slotDefs, playersBySlot }) {
   if (typeof document === 'undefined') return false;
-  try {
-    await document.fonts.ready;
-  } catch {
-    // continue with fallback fonts
-  }
+  try { await document.fonts.ready; } catch { /* fallback fonts */ }
 
   const width = 1200;
   const height = 1600;
@@ -84,121 +70,88 @@ export async function exportLineupPng({ title, formation, slotDefs, playersBySlo
   const ctx = canvas.getContext('2d');
   if (!ctx) return false;
 
-  // Background
-  ctx.fillStyle = '#101410';
+  ctx.fillStyle = PALETTE.paper;
   ctx.fillRect(0, 0, width, height);
+  ctx.fillStyle = PALETTE.accent;
+  ctx.fillRect(0, 0, width, 12);
 
-  // Header
-  drawCompass(ctx, 92, 95, 58);
+  drawCompass(ctx, 82, 82, 42);
   ctx.textAlign = 'left';
-  ctx.textBaseline = 'middle';
-  ctx.fillStyle = '#F4F4ED';
-  ctx.font = '800 28px Archivo, Helvetica Neue, Arial, sans-serif';
-  ctx.fillText('FOOTY', 136, 86);
-  const footyWidth = ctx.measureText('FOOTY').width;
-  ctx.font = '300 28px Archivo, Helvetica Neue, Arial, sans-serif';
-  ctx.fillText('COMPASS', 136 + footyWidth + 10, 86);
-  ctx.fillStyle = '#8D9990';
-  ctx.font = '400 17px "Instrument Sans", Helvetica Neue, Arial, sans-serif';
-  ctx.fillText('FOOTBALL DISCOVERY', 136, 116);
+  ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = PALETTE.ink;
+  ctx.font = '800 30px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText('FootyCompass', 118, 84);
+  ctx.fillStyle = PALETTE.accent;
+  ctx.font = '700 12px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText('THE TACTICS BOARD  /  STARTING XI', 118, 106);
 
-  ctx.textAlign = 'left';
-  const titleSize = fitFont(ctx, title || 'My FootyCompass XI', 1030, 64, 'Archivo, Helvetica Neue, Arial, sans-serif', '800');
-  ctx.fillStyle = '#F4F4ED';
+  const titleSize = fitFont(ctx, title || 'My FootyCompass XI', 1020, 56, 'Archivo, Helvetica Neue, Arial, sans-serif', '800');
+  ctx.fillStyle = PALETTE.ink;
   ctx.font = `800 ${titleSize}px Archivo, Helvetica Neue, Arial, sans-serif`;
-  ctx.fillText(title || 'My FootyCompass XI', 84, 208);
-  ctx.fillStyle = '#C4FA62';
-  ctx.font = '600 18px "Instrument Sans", Helvetica Neue, Arial, sans-serif';
-  ctx.fillText(`${formation} · ${Object.values(playersBySlot).filter(Boolean).length}/11 selected`, 84, 250);
+  ctx.fillText(title || 'My FootyCompass XI', 80, 190);
+  ctx.fillStyle = PALETTE.muted;
+  ctx.font = '600 15px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText(`${formation}  ·  ${Object.values(playersBySlot).filter(Boolean).length}/11 selected  ·  Built at footycompass.com`, 82, 220);
 
-  // Pitch
-  const px = 180;
-  const py = 286;
-  const pw = 840;
-  const ph = 1180;
+  const px = 130;
+  const py = 254;
+  const pw = 940;
+  const ph = 1120;
   drawPitch(ctx, px, py, pw, ph);
 
-  const slotW = 82;
+  ctx.fillStyle = PALETTE.cream;
+  ctx.font = '700 12px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText('FORMATION', px + 22, py + 34);
+  ctx.font = '800 30px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText(formation, px + 22, py + 68);
+  ctx.textAlign = 'right';
+  ctx.fillText(`${Object.values(playersBySlot).filter(Boolean).length}/11`, px + pw - 22, py + 42);
+  ctx.textAlign = 'left';
+
   for (const slot of slotDefs) {
     const player = playersBySlot[slot.id];
     const cx = px + (slot.x / 100) * pw;
     const cy = py + (slot.y / 100) * ph;
+    if (!player) continue;
+    const club = player.lastClubId ? getClub(player.lastClubId) : null;
+    const { primary } = getClubColors(club || player.id);
     ctx.save();
     ctx.translate(cx, cy);
-    if (player) {
-      const club = player.lastClubId ? getClub(player.lastClubId) : null;
-      const { primary, secondary } = getClubColors(club || player.id);
-      const ink = getContrastInk(primary);
-      roundRect(ctx, -slotW / 2, -slotW / 2, slotW, slotW, 4);
-      ctx.fillStyle = primary;
-      ctx.fill();
-      ctx.save();
-      ctx.beginPath();
-      ctx.moveTo(slotW / 2, -slotW / 2);
-      ctx.lineTo(slotW / 2, slotW / 2);
-      ctx.lineTo(-slotW / 2, slotW / 2);
-      ctx.closePath();
-      ctx.fillStyle = secondary;
-      ctx.globalAlpha = 0.95;
-      ctx.fill();
-      ctx.restore();
-      ctx.strokeStyle = 'rgba(244,244,237,0.38)';
-      ctx.lineWidth = 1.5;
-      roundRect(ctx, -slotW / 2, -slotW / 2, slotW, slotW, 4);
-      ctx.stroke();
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      const initials = getInitials(player.name);
-      const plateW = Math.min(slotW - 12, 14 + initials.length * 13);
-      ctx.fillStyle = ink;
-      roundRect(ctx, -plateW / 2, -13, plateW, 26, 2);
-      ctx.fill();
-      ctx.fillStyle = primary;
-      ctx.font = '800 16px Archivo, Helvetica Neue, Arial, sans-serif';
-      ctx.fillText(initials, 0, 0);
-      ctx.fillStyle = ink;
-      ctx.font = '700 9px "Instrument Sans", Helvetica Neue, Arial, sans-serif';
-      ctx.fillText(slot.label, 0, slotW / 2 - 10);
-      ctx.fillStyle = '#F4F4ED';
-      const nameSize = fitFont(ctx, player.name, 180, 17, '"Instrument Sans", Helvetica Neue, Arial, sans-serif', '600');
-      ctx.font = `600 ${nameSize}px "Instrument Sans", Helvetica Neue, Arial, sans-serif`;
-      ctx.fillText(player.name, 0, slotW / 2 + 20);
-    } else {
-      ctx.beginPath();
-      ctx.moveTo(0, -16); ctx.lineTo(16, 0); ctx.lineTo(0, 16); ctx.lineTo(-16, 0); ctx.closePath();
-      ctx.strokeStyle = 'rgba(244,244,237,0.42)';
-      ctx.lineWidth = 1.5;
-      ctx.setLineDash([4, 4]);
-      ctx.stroke();
-      ctx.setLineDash([]);
-      ctx.fillStyle = 'rgba(244,244,237,0.5)';
-      ctx.font = '700 11px "Instrument Sans", Helvetica Neue, Arial, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(slot.label, 0, 32);
-    }
+    ctx.beginPath(); ctx.arc(0, 0, 34, 0, Math.PI * 2);
+    ctx.fillStyle = PALETTE.cream; ctx.fill();
+    ctx.lineWidth = 4; ctx.strokeStyle = primary; ctx.stroke();
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillStyle = PALETTE.ink;
+    ctx.font = '800 18px Archivo, Helvetica Neue, Arial, sans-serif';
+    ctx.fillText(getInitials(player.name), 0, 0);
+    ctx.textBaseline = 'alphabetic';
+    const surname = player.name.split(' ').slice(-1)[0];
+    ctx.fillStyle = PALETTE.cream;
+    ctx.font = '700 12px Archivo, Helvetica Neue, Arial, sans-serif';
+    ctx.fillText(surname, 0, 54);
+    ctx.fillStyle = 'rgba(252,250,245,0.76)';
+    ctx.font = '600 9px Archivo, Helvetica Neue, Arial, sans-serif';
+    ctx.fillText(slot.label, 0, 68);
     ctx.restore();
   }
 
-  // Footer
-  ctx.strokeStyle = 'rgba(244,244,237,0.18)';
+  ctx.strokeStyle = PALETTE.line;
   ctx.lineWidth = 1;
-  ctx.beginPath(); ctx.moveTo(84, 1516); ctx.lineTo(1116, 1516); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(80, 1460); ctx.lineTo(1120, 1460); ctx.stroke();
   ctx.textAlign = 'left';
-  ctx.fillStyle = '#C4FA62';
-  ctx.font = '700 18px Archivo, Helvetica Neue, Arial, sans-serif';
-  ctx.fillText('FOOTYCOMPASS.COM', 84, 1554);
-  ctx.fillStyle = '#8D9990';
-  ctx.font = '400 16px "Instrument Sans", Helvetica Neue, Arial, sans-serif';
-  ctx.fillText('Built with sourced career data · original marks · no official crests or player photos', 84, 1580);
-  ctx.textAlign = 'right';
-  ctx.fillText('29 Nov 2026', 1116, 1554);
+  ctx.fillStyle = PALETTE.ink;
+  ctx.font = '700 13px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText('Sourced player records · original FootyCompass marks · no official crests', 80, 1498);
+  ctx.fillStyle = PALETTE.muted;
+  ctx.font = '500 12px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText('A design reference from FootyCompass. The exported XI is a user selection, not a sourced lineup.', 80, 1522);
+  ctx.fillStyle = PALETTE.accent;
+  ctx.font = '700 11px Archivo, Helvetica Neue, Arial, sans-serif';
+  ctx.fillText('FOOTBALL, PROPERLY RECORDED.', 80, 1554);
 
   return new Promise((resolve) => {
     canvas.toBlob((blob) => {
-      if (!blob) {
-        resolve(false);
-        return;
-      }
+      if (!blob) { resolve(false); return; }
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       const slug = (title || 'footycompass-xi').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'footycompass-xi';

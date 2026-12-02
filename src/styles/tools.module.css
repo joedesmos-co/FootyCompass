@@ -14,7 +14,7 @@
   max-width: 980px;
   margin-top: 0.9rem;
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 6vw, 5.8rem);
+  font-size: clamp(2.3rem, 3.6vw, 2.9rem);
   font-weight: 800;
   letter-spacing: -0.055em;
   line-height: 0.9;
@@ -62,12 +62,12 @@
   min-height: 340px;
   padding: clamp(1.2rem, 2.5vw, 1.8rem);
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
   transition: border-color 0.25s var(--ease), transform 0.25s var(--ease);
 }
 
 .toolCard:hover {
-  border-color: var(--lime);
+  border-color: var(--accent);
   transform: translateY(-3px);
 }
 
@@ -89,7 +89,7 @@
 .toolCardCta {
   display: inline-block;
   margin-top: 1rem;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.66rem;
   font-weight: 650;
   letter-spacing: 0.08em;
@@ -99,7 +99,7 @@
 .toolCardVisual {
   min-height: 240px;
   border: 1px solid var(--line);
-  background: var(--ink);
+  background: var(--surface);
   padding: 0.7rem;
   display: grid;
   place-items: center;
@@ -139,7 +139,7 @@
 }
 
 .feature span {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 0.64rem;
   font-weight: 700;
@@ -169,7 +169,7 @@
   gap: 0.7rem;
   padding: 1rem;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
 }
 
 .titleField {
@@ -192,13 +192,13 @@
   padding: 0 0.7rem;
   border: 1px solid var(--line);
   border-radius: 2px;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--surface);
+  color: var(--ink);
   font-size: 0.9rem;
 }
 
 .titleField input:focus {
-  border-color: var(--lime);
+  border-color: var(--accent);
   outline: 0;
 }
 
@@ -213,12 +213,12 @@
   padding: 0 1.8rem 0 0.6rem;
   border: 1px solid var(--line);
   border-radius: 2px;
-  background-color: var(--ink);
+  background-color: var(--paper);
   background-image: linear-gradient(45deg, transparent 50%, var(--slate) 50%), linear-gradient(135deg, var(--slate) 50%, transparent 50%);
   background-position: calc(100% - 13px) 19px, calc(100% - 8px) 19px;
   background-size: 5px 5px, 5px 5px;
   background-repeat: no-repeat;
-  color: var(--paper);
+  color: var(--ink);
   font-size: 0.84rem;
   appearance: none;
 }
@@ -250,7 +250,7 @@
 .pitchPanel {
   padding: 1rem;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
 }
 
 .pitchHead {
@@ -276,7 +276,7 @@
 }
 
 .pitchCount {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
@@ -296,7 +296,7 @@
   top: calc(var(--header-h) + 12px);
   padding: 1rem;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
   min-height: 300px;
 }
 
@@ -336,8 +336,8 @@
 }
 
 .closePicker:hover {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .currentPlayer {
@@ -383,13 +383,13 @@
   padding: 0 0.7rem;
   border: 1px solid var(--line);
   border-radius: 2px;
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--surface);
+  color: var(--ink);
   font-size: 0.84rem;
 }
 
 .pickerSearch input:focus {
-  border-color: var(--lime);
+  border-color: var(--accent);
   outline: 0;
 }
 
@@ -404,17 +404,17 @@
   min-height: 34px;
   padding: 0 1.6rem 0 0.5rem;
   border: 1px solid var(--line);
-  border-radius: 2px;
-  background-color: var(--ink);
-  color: var(--paper);
+  border-radius: 6px;
+  background-color: var(--paper);
+  color: var(--ink);
   font-size: 0.68rem;
 }
 
 .filterChip {
   min-height: 34px;
   padding: 0 0.5rem;
-  border: 1px solid var(--lime);
-  color: var(--lime);
+  border: 1px solid var(--accent);
+  color: var(--accent);
   font-size: 0.66rem;
 }
 
@@ -436,7 +436,7 @@
   padding: 0.55rem 0.25rem;
   border-bottom: 1px solid var(--line-soft);
   text-align: left;
-  color: var(--paper);
+  color: var(--ink);
   transition: background 0.15s var(--ease);
 }
 
@@ -445,7 +445,7 @@
 }
 
 .pickerRowRecommended {
-  border-left: 2px solid var(--lime);
+  border-left: 2px solid var(--accent);
   padding-left: 0.45rem;
 }
 
@@ -476,7 +476,7 @@
 }
 
 .recommended {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.54rem;
   font-weight: 650;
   letter-spacing: 0.06em;
@@ -493,7 +493,7 @@
 }
 
 .addPlayer {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .pickerEmpty {
@@ -548,7 +548,7 @@
 }
 
 .idleSteps strong {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 0.6rem;
 }
@@ -636,7 +636,7 @@
 .presetPanel {
   padding: clamp(1.2rem, 3vw, 2rem);
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  background: var(--surface);
   margin-top: 0.5rem;
 }
 
@@ -679,18 +679,18 @@
   min-height: 260px;
   padding: 0.9rem;
   border: 1px solid var(--line);
-  background: var(--ink);
+  background: var(--surface);
   transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
 }
 
 .presetCard:hover,
 .presetActive {
-  border-color: var(--lime);
-  background: var(--forest);
+  border-color: var(--accent);
+  background: var(--surface);
 }
 
 .presetNumber {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 0.62rem;
   font-weight: 700;
@@ -712,8 +712,8 @@
   margin-top: auto;
   min-height: 34px;
   padding: 0 0.6rem;
-  border: 1px solid var(--lime);
-  color: var(--lime);
+  border: 1px solid var(--accent);
+  color: var(--accent);
   font-size: 0.62rem;
   font-weight: 650;
   letter-spacing: 0.06em;
@@ -722,7 +722,7 @@
 }
 
 .presetButton:hover {
-  background: var(--lime);
+  background: var(--accent);
   color: var(--ink);
 }
 
@@ -742,8 +742,8 @@
   min-height: 34px;
   padding: 0 0.4rem;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
-  color: var(--paper);
+  background: var(--surface);
+  color: var(--ink);
   font-size: 0.68rem;
 }
 
@@ -756,7 +756,7 @@
 }
 
 .presetLoaded strong {
-  color: var(--paper);
+  color: var(--ink);
   font-weight: 600;
 }
 
@@ -800,7 +800,7 @@
 }
 
 .dreamFootStats strong {
-  color: var(--lime);
+  color: var(--accent);
   font-family: var(--font-display);
   font-size: 1.6rem;
   letter-spacing: -0.05em;

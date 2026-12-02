@@ -1,0 +1,143 @@
+# Approved visual direction — implementation record
+
+Date: 2 December 2026
+Branch: `footycompass-redesign`
+Approved reference: owner-supplied player-profile screenshot, 2 December 2026 (private workspace artifact; not committed)
+Baseline preserved: `baseline/rebirth-2026-11-30`
+
+## Status
+
+The owner approved the attached player-profile reference as the primary visual standard. The redesign branch now applies that standard to the product surfaces. The site has not been merged, pushed or deployed.
+
+The previous Matchday, Heritage, Night Match and Football Culture experiments remain in `/design-lab` as secondary references. They are not part of the production navigation.
+
+## Design system
+
+### Tokens
+
+| Token | Value | Use |
+|---|---|---|
+| Main background | `#FCFAF5` | page canvas |
+| Secondary surface | `#F0ECE3` | stat tiles, panels, side cards |
+| Primary text | `#202923` | body, headings |
+| Secondary text | `#686B64` | metadata, source notes |
+| Accent red | `#A82C28` | active tabs, links, emphasis |
+| Dark green navigation | `#202923` | masthead, footer, dark utility panels |
+| Subtle border | `#E3DFD6` | dividers, cards, tables |
+| Pitch green | `#274A37` | XI board and pitch previews |
+
+### Typography
+
+Archivo is used across the interface, with a restrained weight hierarchy:
+
+- 700 weight, tight tracking: page and player names.
+- 600 weight: section headings, controls and table labels.
+- 400/500: body, metadata and source notes.
+
+The approved reference's rounded portrait, compact identity block, red tab underline and four light stat tiles are established as reusable patterns. No condensed display type, archival stamps, dotted texture, decorative serial numbers or gradients from the earlier experiments are used on production surfaces.
+
+### Components
+
+- Dark-green masthead with direct navigation: Players, Clubs, Leagues, Games, Tools, Learn.
+- Persistent search dialog and shortcut.
+- Compact breadcrumb row.
+- Rounded entity portraits and original circular club marks.
+- Light secondary-surface stat tiles.
+- Red-underlined tabs.
+- Compact data tables and source notes.
+- Dark-green footer with direct product, games, tools and learn links.
+- Light game cards, result panels and lineup builder panels.
+
+## Player profile reproduction
+
+The Messi profile at `/players/lionel-messi` follows the approved reference:
+
+- Portrait left; name, current club, league, nation, position, age, height and preferred foot immediately visible.
+- `Career history` and `View statistics` actions.
+- Five tabs: Overview, Statistics, Career, Honours, About.
+- Overview: four season-stat tiles (Matches, Goals, Assists, Goals / match), Career at a glance with club marks and arrows, Career highlights with trophy/medal icons.
+- Statistics: season selector, competition scope, source table and full recorded-season table.
+- Career: dated club spells, development and national-team record.
+- Honours: recorded achievements with counts and years.
+- About: original editorial context, fact file, source links and correction route.
+
+The fixture data is sourced from Wikipedia's Lionel Messi career statistics table (CC BY-SA 4.0, retrieved 30 November 2026, updated through 27 November 2026). The fixture is labelled; assists are shown as unavailable because the source does not include them. Goals per match is calculated from the visible source totals.
+
+Other player profiles use the same shell and clearly state when season statistics are unavailable. No values are estimated.
+
+## Page coverage
+
+| Surface | Implementation |
+|---|---|
+| Homepage | Compact hero, universal search, featured player, six direct paths, club feature, daily game, XI preview, Learn and trust strip |
+| Player directory | Search, role/game/sort filters, documented player rows |
+| Club directory | Search, league/sort filters, club cards with original marks and coverage counts |
+| League directory | League cards and coverage/title table |
+| Club profile | Identity, stadium photography where licensed, six compact tabs (Overview, Squad, Statistics, History, Honours, Fan Guide) |
+| League profile | Context, clubs, recorded title history and players in coverage |
+| Universal search | Light search surface, result groups and keyboard dialog |
+| Games | Light game shell, question cards, feedback, results and local persistence |
+| Starting XI / Dream Team | Light builder chrome, dark pitch, searchable player picker, local save and approved-style PNG export |
+| Learn and fan guides | Light editorial layouts, article pages and linked club guides |
+| Trust pages | Light source, editorial, about, contact and legal surfaces |
+
+Connections remain a secondary legacy route but are no longer part of primary navigation, player-profile calls to action, homepage flow or search index.
+
+## Data and imagery
+
+### Supported
+
+- 142 curated players, 715 dated spells, 41 club profiles and 9 league profiles.
+- Player identity, nationality, position, birth year, dated spells and national-team data.
+- Club/league identity, grounds, recorded honours and title seasons where present.
+- Messi season fixture and career totals.
+- Licensed Messi portrait, Camp Nou aerial and Camp Nou pre-match photography.
+- Original circular club marks for all clubs.
+
+### Not supported / not claimed
+
+- Complete season statistics for every player. Only the Messi fixture is populated.
+- Current squads or live registrations.
+- Complete club all-time appearance/scoring leaders.
+- Live fixtures, results, tables or transfer data.
+- Official club crests. The reference shows crests; they are trademarks and no commercial permission has been recorded, so the implementation uses original circular monograms instead.
+- Player photographs for the full register. Only the approved Messi portrait is licensed; other profiles show an honest portrait fallback.
+- Advanced metrics (xG, minutes, assists) where the source does not provide them.
+
+Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManifest.json`. Production photography is used under CC BY 4.0 / CC BY 2.0 with visible credits and documented source links. No official crests are used.
+
+## QA evidence
+
+- Production build: 269 routes, 240 indexable, 269/269 prerendered.
+- Full Playwright suite: 310 passed, 25 skipped, 0 failed across five projects.
+- axe-core checks: 0 WCAG A/AA violations on home, player, club, league, players directory, search, play, daily, XI builder, Learn and Sources.
+- Browser widths captured: 1440, 1280, 670 and 390 pixels.
+- Screenshots: `qa/approved-direction/screens/` contains 48 width captures (12 surfaces × 4 widths) and 8 interaction/export states, 56 files in total.
+- No horizontal overflow in the captured set.
+- Player tabs, search, navigation, daily game, lineup selection, save/reload and PNG export are covered by Playwright.
+
+Automated checks are not a substitute for human visual approval. The owner should inspect the player reference against `qa/approved-direction/screens/player-1440.png` and the mobile/tablet variants before release.
+
+## Remaining limitations
+
+1. **Official crests are not implemented.** The legal position is unresolved. Original circular marks are the safe fallback. A licensed crest set is a production prerequisite if exact club branding is required.
+2. **Player photography is partial.** Only Messi has a licensed portrait. A broader editorial photo library, with personality-rights notes, is required for full visual consistency.
+3. **Statistics coverage is partial.** The Messi fixture is the only season table. A validated stats pipeline or a larger curated fixture cohort is required before claiming site-wide season statistics.
+4. **Club all-time records are partial.** Honour counts and title seasons are shown; complete all-time leaders and season-by-season club tables remain unavailable.
+5. **No live data.** Fixtures, results, tables and squads are not live. The site does not claim otherwise.
+6. **Manual assistive-technology review** and real-device performance testing remain outstanding.
+7. **Connections legacy route** remains reachable for compatibility but is not in the primary product flow.
+
+## Commands
+
+```bash
+npm run dev
+npm run build
+npm run preview
+npx playwright test
+npx playwright test tests/accessibility.spec.js --project=chromium-desktop
+```
+
+## Approval checkpoint
+
+The approved visual direction has been implemented on the redesign branch and is ready for owner review. No production merge, push or deployment has been performed.

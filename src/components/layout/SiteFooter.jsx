@@ -11,12 +11,11 @@ const columns = [
       { label: 'Players', to: '/explore/players' },
       { label: 'Clubs', to: '/explore/clubs' },
       { label: 'Leagues', to: '/explore/leagues' },
-      { label: 'Connections', to: '/connections' },
       { label: 'Universal search', to: '/search' },
     ],
   },
   {
-    title: 'Play',
+    title: 'Games',
     links: [
       { label: 'Games hub', to: '/play' },
       { label: 'Daily Challenge', to: '/play/daily' },
@@ -53,7 +52,7 @@ export default function SiteFooter() {
           <div className={styles.footerBrand}>
             <Wordmark size={34} footer />
             <p className={styles.footerTagline}>
-              Discover the players, understand the clubs, challenge your knowledge and explore the connections that make football the world’s game.
+              Discover the players, understand the clubs, challenge your knowledge and explore the game through sourced records and original guides.
             </p>
             <div className={styles.footerFreshness}>
               <CompassMark size={18} title={null} />

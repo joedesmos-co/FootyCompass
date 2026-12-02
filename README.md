@@ -47,18 +47,19 @@ npx playwright test tests/design-lab.spec.js
 npx playwright test tests/culture.spec.js
 ```
 
-## Redesign checkpoint
+## Approved redesign direction
 
-The owner reviewed the three Phase 1 directions. Heritage was the preferred starting point, but none was approved for site-wide implementation. The revised direction is **Football Culture** at `/design-lab/culture` on branch `footycompass-redesign`:
+The owner approved the player-profile reference in `qa/approved-direction/player-profile-reference.png`. The redesign branch now applies that light, modern system across the product.
 
-- Homepage, player file, club file, active daily game and working XI builder.
-- Programme-inspired typography, collectible player cards, terrace photography, scoreboard game and tactics board.
-- Three club covers (Barcelona, Liverpool, Boca Juniors) within one system.
-- Desktop and mobile screenshots in `qa/design-lab/culture/`.
-- Culture suite: 57 passed / 8 skipped, 0 failed. Automated axe checks: 0 WCAG A/AA violations.
+- Player profile: portrait-led identity, club/league/nationality/position, four compact season tiles, career-at-a-glance and red-underlined tabs.
+- Home, player/club/league directories, club/league profiles, search, games, tools, Learn and trust pages share the same tokens and compact shell.
+- Direct navigation: Players, Clubs, Leagues, Games, Tools, Learn.
+- Licensed Messi and Camp Nou photography is used with attribution; official club crests are not used.
+- Original club marks are circular monograms; the crest licensing gap is documented.
+- 269 routes, 240 indexable; 310 Playwright tests passed, 25 skipped.
+- Screenshots: `qa/approved-direction/screens/` at 1440, 1280, 670 and 390 pixels.
 
-The previous directions remain available for comparison at `/design-lab/matchday`, `/design-lab/heritage` and `/design-lab/night`. The owner must approve Football Culture before it is applied site-wide. See `docs/REDESIGN_CULTURE.md`, `docs/REDESIGN_PHASE1.md`, `docs/REDESIGN_RESEARCH.md` and `docs/ASSET_MANIFEST.md`.
-
+Previous Matchday, Heritage, Night Match and Football Culture experiments remain available under `/design-lab` as secondary references. The owner's approved direction is the production redesign; no merge, push or deployment has been performed. See `docs/APPROVED_DIRECTION.md`.
 ## What is in the build
 
 ### Explore
@@ -100,7 +101,7 @@ The previous directions remain available for comparison at `/design-lab/matchday
 - Player identity, dated career spells, club and league metadata, honours and competition winners come from **Wikidata (CC0)**.
 - Wikipedia links are used for further reading under **CC BY-SA**; no Wikipedia article text is copied.
 - Fonts are self-hosted under the **SIL Open Font License**.
-- The production build does not use player photographs or club crests. The design lab uses six openly licensed editorial/archive images with documented attribution; club and league marks remain original FootyCompass graphics.
+- The production build uses a licensed Messi portrait and Camp Nou photography with documented attribution. Official club crests are not used; club and league marks remain original FootyCompass graphics. The design lab also contains a six-image archive of openly licensed material.
 - The snapshot date is **29 November 2026**. It is not a live registration or results feed.
 - The exact runtime snapshot is downloadable at `/data/football.json`.
 

@@ -6,7 +6,7 @@
 .title {
   margin-top: 0.9rem;
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 6vw, 5.6rem);
+  font-size: clamp(2.3rem, 3.6vw, 2.9rem);
   font-weight: 800;
   letter-spacing: -0.055em;
   line-height: 0.9;
@@ -29,15 +29,16 @@
   margin-top: 1.6rem;
   padding: 0.4rem 0.5rem 0.4rem 1rem;
   border: 1px solid var(--line);
-  background: var(--forest);
+  border-radius: 10px;
+  background: var(--surface);
 }
 
 .searchBox:focus-within {
-  border-color: var(--lime);
+  border-color: var(--accent);
 }
 
 .searchIcon {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .searchInput {
@@ -47,7 +48,7 @@
   border: 0;
   outline: 0;
   background: transparent;
-  color: var(--paper);
+  color: var(--ink);
   font-size: 1.06rem;
 }
 
@@ -67,8 +68,8 @@
 }
 
 .clear:hover {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .body {
@@ -87,7 +88,7 @@
   min-height: 34px;
   padding: 0 0.7rem;
   border: 1px solid var(--line);
-  border-radius: 2px;
+  border-radius: 6px;
   color: var(--slate-light);
   font-size: 0.66rem;
   font-weight: 550;
@@ -96,18 +97,18 @@
 }
 
 .filter:hover {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .filterActive {
-  background: var(--lime);
-  border-color: var(--lime);
-  color: var(--ink);
+  background: var(--forest);
+  border-color: var(--forest);
+  color: var(--paper);
 }
 
 .filterActive:hover {
-  color: var(--ink);
+  color: var(--paper);
 }
 
 .resultMeta {
@@ -127,7 +128,7 @@
 }
 
 .filterReset {
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.7rem;
   font-weight: 650;
   letter-spacing: 0.06em;
@@ -144,7 +145,8 @@
 .startPanel {
   padding: 1.2rem;
   border: 1px solid var(--line);
-  background: var(--forest-soft);
+  border-radius: 10px;
+  background: var(--surface);
 }
 
 .startPanel h2 {
@@ -170,7 +172,7 @@
 }
 
 .quickItem:hover {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .quickItem span:last-child {
@@ -197,8 +199,8 @@
 }
 
 .popularChip:hover {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .startNote {
@@ -234,7 +236,7 @@
 }
 
 .destinationList a:hover {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 @media (max-width: 960px) {

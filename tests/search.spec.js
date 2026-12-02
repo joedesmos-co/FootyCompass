@@ -53,8 +53,8 @@ test.describe('search and navigation', () => {
     await page.getByRole('button', { name: 'Open menu' }).click();
     const mobileNav = page.getByRole('navigation', { name: 'Mobile primary' });
     await expect(mobileNav).toBeVisible();
-    await mobileNav.getByRole('link', { name: /Explore/ }).click();
-    await page.waitForURL(/\/explore$/);
-    await expect(page.locator('h1')).toContainText('football world');
+    await mobileNav.getByRole('link', { name: 'Players' }).click();
+    await page.waitForURL(/\/explore\/players/);
+    await expect(page.locator('h1')).toContainText('Every career leaves a trail');
   });
 });

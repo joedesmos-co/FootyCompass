@@ -62,7 +62,7 @@ export default function ClubGuidePage() {
                 <div className={styles.asideLinks}>
                   {mastery ? <Link to={`/play/club-mastery?club=${club.id}`}>Play Club Mastery →</Link> : null}
                   <Link to={`/tools/xi-builder?club=${club.id}`}>Build a {club.name} XI →</Link>
-                  <Link to={`/connections`}>Explore connections →</Link>
+                  <Link to="/explore/players">Browse players →</Link>
                 </div>
               </>
             ) : <p className={styles.sideCopy}>Club profile not available in the current dataset.</p>}
@@ -72,10 +72,10 @@ export default function ClubGuidePage() {
           <div className={styles.articleCtaBlock}>
             <span className="eyebrow">Follow the thread</span>
             <h2>From the story to the data.</h2>
-            <p>Use the club profile for the sourced record, the connection explorer for documented overlaps, and the games to test what you have learned.</p>
+            <p>Use the club profile for the sourced record, the player directory for careers, and the games to test what you have learned.</p>
             <div className={styles.ctaLinks}>
               {club ? <Link to={`/clubs/${club.id}`}>Club profile →</Link> : null}
-              <Link to="/connections">Connection explorer →</Link>
+              <Link to="/explore/players">Player directory →</Link>
               {mastery && club ? <Link to={`/play/club-mastery?club=${club.id}`}>Club Mastery →</Link> : null}
               <Link to="/learn/club-guides">All club guides →</Link>
             </div>

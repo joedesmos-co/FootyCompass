@@ -1,220 +1,273 @@
+import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
-import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
-import Badge from '../components/ui/Badge.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
-import PlayerRow from '../components/ui/PlayerRow.jsx';
-import ShareButton from '../components/ui/ShareButton.jsx';
-import HonourList from '../components/football/HonourList.jsx';
-import { CoverageNote, SourceNote } from '../components/football/CoverageNote.jsx';
 import NotFoundPage from './NotFoundPage.jsx';
 import {
   formatSpellRange,
   getClub,
   getClubPlayers,
-  getClubHonours,
   getLeague,
   hasClubProfile,
   roleLabel,
 } from '../lib/football.js';
-import { getClubGuide, rivalries } from '../content/articles.js';
-import { getClubMasteryClubs } from '../lib/games.js';
-import styles from '../styles/profile.module.css';
+import { getClubGuide } from '../content/articles.js';
+import styles from '../styles/club.module.css';
 
-const ROLE_ORDER = ['GK', 'DF', 'MF', 'FW'];
+const TABS = [
+  { id: 'overview', label: 'Overview' },
+  { id: 'squad', label: 'Squad' },
+  { id: 'statistics', label: 'Statistics' },
+  { id: 'history', label: 'History' },
+  { id: 'honours', label: 'Honours' },
+  { id: 'fan-guide', label: 'Fan Guide' },
+];
+
+const ROLE_FILTERS = [
+  { value: '', label: 'All roles' },
+  { value: 'GK', label: 'Goalkeepers' },
+  { value: 'DF', label: 'Defenders' },
+  { value: 'MF', label: 'Midfielders' },
+  { value: 'FW', label: 'Forwards' },
+];
+
+function uniqueSeasons(honours) {
+  const seen = new Set();
+  return honours.flatMap((honour) => (honour.seasons || []).map((season) => ({ ...season, competition: honour.competition })))
+    .filter((season) => {
+      if (seen.has(season.label)) return false;
+      seen.add(season.label);
+      return true;
+    })
+    .slice(0, 12);
+}
 
 export default function ClubPage() {
   const { id } = useParams();
   const club = getClub(id);
   if (!club) return <NotFoundPage />;
-  const supported = hasClubProfile(club);
+
+  const [tab, setTab] = useState('overview');
+  const [query, setQuery] = useState('');
+  const [role, setRole] = useState('');
   const league = getLeague(club.leagueId);
   const players = getClubPlayers(club);
   const guide = getClubGuide(club.id);
-  const clubRivalries = rivalries[club.id] || [];
-  const mastery = getClubMasteryClubs().some((item) => item.id === club.id);
-  const topHonour = club.honours?.[0];
-
-  const groupByRole = ROLE_ORDER.map((role) => ({
-    role,
-    players: players.filter((player) => player.role === role),
-  })).filter((group) => group.players.length);
-
-  const sportsLd = {
-    '@context': 'https://schema.org',
-    '@type': 'SportsTeam',
-    name: club.name,
-    sport: 'Association football',
-    url: `https://footycompass.com/clubs/${club.id}`,
-    foundingDate: club.foundedYear ? String(club.foundedYear) : undefined,
-    location: club.city ? { '@type': 'Place', name: club.city, address: { '@type': 'PostalAddress', addressCountry: club.country || undefined } } : undefined,
-    memberOf: league ? { '@type': 'SportsOrganization', name: league.name } : undefined,
-    sameAs: [club.source?.wikidata].filter(Boolean),
-  };
-  const breadcrumbLd = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://footycompass.com/' },
-      { '@type': 'ListItem', position: 2, name: 'Explore', item: 'https://footycompass.com/explore' },
-      { '@type': 'ListItem', position: 3, name: 'Clubs', item: 'https://footycompass.com/explore/clubs' },
-      { '@type': 'ListItem', position: 4, name: club.name, item: `https://footycompass.com/clubs/${club.id}` },
-    ],
-  };
+  const supported = hasClubProfile(club);
+  const honours = club.honours || [];
+  const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
+  const leagueHonour = honours.find((item) => item.type === 'league');
+  const continentalHonour = honours.find((item) => item.type === 'continental');
+  const titleSeasons = uniqueSeasons(honours);
+  const filteredPlayers = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return players.filter((player) => {
+      if (role && player.role !== role) return false;
+      if (!q) return true;
+      return `${player.name} ${player.nationality} ${player.positions?.join(' ')}`.toLowerCase().includes(q);
+    });
+  }, [players, query, role]);
+  const roleCounts = players.reduce((counts, player) => {
+    counts[player.role] = (counts[player.role] || 0) + 1;
+    return counts;
+  }, {});
+  const stadiumPhoto = club.id === 'barcelona' ? '/images/stadiums/camp-nou-aerial.jpg' : null;
 
   return (
     <>
       <Seo
-        title={`${club.name} — history, honours and players`}
-        description={`Explore ${club.name}: ${[club.leagueName, club.stadium, club.country].filter(Boolean).join(', ')}. Honours, rivalries, legends and ${club.playerCount} players in FootyCompass coverage.`}
+        title={`${club.name} — club profile, squad and honours`}
+        description={`${club.name}: ${[club.leagueName, club.stadium, club.country].filter(Boolean).join(', ')}. Players in coverage, recorded honours, club history and the integrated fan guide.`}
         path={`/clubs/${club.id}`}
         type="profile"
         noindex={!supported}
-        jsonLd={[sportsLd, breadcrumbLd]}
+        jsonLd={{
+          '@context': 'https://schema.org',
+          '@type': 'SportsTeam',
+          name: club.name,
+          sport: 'Association football',
+          url: `https://footycompass.com/clubs/${club.id}`,
+          location: club.city ? { '@type': 'Place', name: club.city } : undefined,
+          memberOf: league ? { '@type': 'SportsOrganization', name: league.name } : undefined,
+        }}
       />
 
-      <header className={styles.profileHero}>
+      <div className={styles.page}>
         <div className="container">
-          <Breadcrumbs items={[{ label: 'Explore', href: '/explore' }, { label: 'Clubs', href: '/explore/clubs' }, { label: club.name }]} />
-          <div className={styles.profileHeroGrid}>
-            <div className={styles.profileHeroCopy}>
-              <div className={styles.profileEyebrowRow}>
-                <span className="eyebrow">Club profile</span>
-                {club.leagueName ? <Badge tone="outline">{club.leagueName}</Badge> : <Badge tone="ghost">League not recorded</Badge>}
-              </div>
-              <h1 className={styles.profileTitle}>{club.name}</h1>
-              <div className={styles.profileMeta}>
-                {[club.city, club.country].filter(Boolean).length ? <span>{[club.city, club.country].filter(Boolean).join(', ')}</span> : null}
-                {club.stadium ? <><span className={styles.profileMetaDot} aria-hidden="true" /><span>{club.stadium}</span></> : null}
-                {club.foundedYear ? <><span className={styles.profileMetaDot} aria-hidden="true" /><span>Founded {club.foundedYear}</span></> : null}
-              </div>
-              <p className={styles.profileLede}>
-                {club.name} is a football club {club.country ? `from ${club.country}` : 'in our dataset'} with {club.playerCount} players in FootyCompass coverage. {topHonour ? `${topHonour.count} ${topHonour.competition} ${topHonour.count === 1 ? 'title is' : 'titles are'} recorded in our source, alongside the career links below.` : 'Our source does not currently record a major title for this club in the competitions we track.'}
-              </p>
-              <div className={styles.profileActions}>
-                {guide ? <Link to={guide.href} className={styles.primaryAction}>Read the fan guide</Link> : <Link to="/learn/club-guides" className={styles.primaryAction}>Browse club guides</Link>}
-                {mastery ? <Link to="/play/club-mastery" className={styles.secondaryAction}>Play Club Mastery →</Link> : null}
-                <ShareButton title={`${club.name} on FootyCompass`} path={`/clubs/${club.id}`} />
-              </div>
-            </div>
-            <div className={styles.profileHeroMark}>
-              <ClubMark club={club} size={168} />
-              <div className={styles.profileFacts}>
-                <div><span>League</span><strong>{league ? <Link to={`/leagues/${league.id}`}>{league.name}</Link> : club.leagueName || 'Not recorded'}</strong></div>
-                <div><span>Ground</span><strong>{club.stadium || 'Not recorded'}</strong></div>
-                <div><span>Players in coverage</span><strong>{club.playerCount}</strong></div>
-                <div><span>Recorded honours</span><strong>{club.honours?.length || 0} competitions</strong></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
+          <div className={styles.shell}>
+            <nav className={styles.crumbs} aria-label="Breadcrumb">
+              <Link to="/explore/clubs">Clubs</Link><span aria-hidden="true">/</span><span>{club.name}</span>
+            </nav>
 
-      <section className={styles.profileSection}>
-        <div className="container">
-          <CoverageNote count={club.playerCount} label="players in coverage">
-            {!supported ? 'This club does not meet our profile coverage threshold (four players, or a guide, rivalry or recorded honour), so the page is limited and excluded from search indexing.' : null}
-          </CoverageNote>
-        </div>
-      </section>
-
-      <section className={styles.profileSection}>
-        <div className={`container ${styles.profileColumns}`}>
-          <div className={styles.profileMain}>
-            <div className={styles.blockHead}>
-              <div>
-                <span className="eyebrow">Coverage snapshot</span>
-                <h2>The players whose careers pass through.</h2>
-              </div>
-              <span className={styles.blockCount}>{club.playerCount} players</span>
-            </div>
-            {groupByRole.length ? (
-              <div className={styles.roleGroups}>
-                {groupByRole.map((group) => (
-                  <div key={group.role} className={styles.roleGroup}>
-                    <h3 className={styles.roleGroupTitle}>{roleLabel(group.role)} <span>{group.players.length}</span></h3>
-                    <div className={styles.roleGroupList}>
-                      {group.players.map((player) => {
-                        const spell = player.spells.find((item) => item.clubId === club.id);
-                        return <PlayerRow key={player.id} player={player} showClub={false} aside={formatSpellRange(spell)} />;
-                      })}
+            <header className={styles.hero}>
+              <div className={styles.heroGrid}>
+                <div>
+                  <div className={styles.identity}>
+                    <ClubMark club={club} size={92} />
+                    <div>
+                      <h1>{club.name}</h1>
+                      <p>{[club.leagueName || 'League not recorded', club.stadium || 'Ground not recorded', club.country].filter(Boolean).join(' · ')}</p>
+                      <div className={styles.heroMeta}>
+                        <span>{players.length} players in coverage</span>
+                        <span className={styles.metaDot} aria-hidden="true" />
+                        <span>{honours.length} recorded competitions</span>
+                        {league ? <><span className={styles.metaDot} aria-hidden="true" /><Link to={`/leagues/${league.id}`}>{league.name}</Link></> : null}
+                      </div>
                     </div>
                   </div>
-                ))}
+                  <div className={styles.actions}>
+                    <button type="button" className={styles.action} onClick={() => setTab('squad')}>View squad</button>
+                    <button type="button" className={styles.action} onClick={() => setTab('fan-guide')}>Fan guide</button>
+                  </div>
+                </div>
+                <div className={styles.media}>
+                  {stadiumPhoto ? (
+                    <><img src={stadiumPhoto} alt={`${club.stadium} aerial view`} /><span>Camp Nou · Oh-Barcelona.com / CC BY 2.0</span></>
+                  ) : (
+                    <div className={styles.mediaFallback}><ClubMark club={club} size={104} /><span>{club.name}</span><small>Original FootyCompass club mark</small></div>
+                  )}
+                </div>
               </div>
-            ) : (
-              <p className={styles.blockNote}>No players in the current dataset are linked to this club.</p>
-            )}
-            <p className={styles.blockNote}>This is a snapshot of our source, not a live squad list. A player’s presence means a documented career spell, not necessarily a current registration.</p>
+            </header>
 
-            {guide ? (
-              <div className={styles.guideTeaser}>
-                <span className="eyebrow">Club fan guide</span>
-                <h2>{guide.title}</h2>
-                <p>{guide.dek}</p>
-                <Link to={guide.href} className={styles.textLink}>Read the guide →</Link>
-              </div>
-            ) : null}
-          </div>
-
-          <aside className={styles.profileSide}>
-            <div className={styles.sideBlock}>
-              <span className="eyebrow">Honours recorded</span>
-              <h2 className={styles.sideTitle}>Titles, not tall tales.</h2>
-              <HonourList honours={getClubHonours(club)} kind="club" limit={8} />
+            <div className={styles.tabs} role="tablist" aria-label="Club sections">
+              {TABS.map((item) => (
+                <button key={item.id} type="button" role="tab" id={`club-tab-${item.id}`} aria-selected={tab === item.id} aria-controls="club-panel" className={`${styles.tab} ${tab === item.id ? styles.tabActive : ''}`} onClick={() => setTab(item.id)}>{item.label}</button>
+              ))}
             </div>
 
-            {clubRivalries.length ? (
-              <div className={styles.sideBlock}>
-                <span className="eyebrow">Rivalries</span>
-                <ul className={styles.rivalryList}>
-                  {clubRivalries.map((rivalry) => {
-                    const opponent = getClub(rivalry.opponentId);
-                    return (
-                      <li key={rivalry.name}>
-                        <strong>{rivalry.name}</strong>
-                        <p>{rivalry.description}</p>
-                        <span>
-                          {opponent && hasClubProfile(opponent) ? <Link to={`/clubs/${opponent.id}`}>Opponent profile →</Link> : <span className={styles.muted}>Opponent not in coverage</span>}
-                          {' · '}
-                          <a href={rivalry.source} target="_blank" rel="noreferrer">Source</a>
-                        </span>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            ) : null}
+            <div id="club-panel" role="tabpanel" aria-labelledby={`club-tab-${tab}`} className={styles.panel}>
+              {tab === 'overview' ? (
+                <div className={styles.overviewGrid}>
+                  <div>
+                    <div className={styles.sectionHead}><h2>About the club</h2><span>{guide?.readingTime ? `${guide.readingTime} min read` : 'Sourced club file'}</span></div>
+                    <div className={styles.prose}>
+                      <p>{guide?.sections?.[0]?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass dataset with ${players.length} players in career coverage.`}</p>
+                      <p>{guide?.sections?.[0]?.paragraphs?.[1] || 'The club profile separates identity and recorded honours from the players whose documented careers pass through the club.'}</p>
+                    </div>
+                    <div className={styles.statStrip}>
+                      <div><strong>{players.length}</strong><span>players in coverage</span></div>
+                      <div><strong>{honours.length}</strong><span>recorded competitions</span></div>
+                      <div><strong>{leagueHonour?.count ?? '—'}</strong><span>{leagueHonour?.competition || 'league titles'}</span></div>
+                      <div><strong>{continentalHonour?.count ?? '—'}</strong><span>{continentalHonour?.competition || 'continental titles'}</span></div>
+                    </div>
 
-            <div className={styles.sideBlock}>
-              <span className="eyebrow">Build with this club</span>
-              <h2 className={styles.sideTitle}>A lineup starts here.</h2>
-              <p className={styles.sideCopy}>Use the club filter in the Starting XI builder, or start a dream team with this club’s legends.</p>
-              <div className={styles.sideActions}>
-                <Link to={`/tools/xi-builder?club=${club.id}`} className={styles.primaryAction}>Open XI Builder</Link>
-                <Link to={`/tools/dream-team?club=${club.id}`} className={styles.secondaryAction}>Dream Team →</Link>
-              </div>
+                    <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Players in coverage</h2><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>Full squad →</button></div>
+                    <div className={styles.playerPreview}>
+                      {players.slice(0, 6).map((player) => {
+                        const spell = player.spells.find((item) => item.clubId === club.id);
+                        return (
+                          <Link key={player.id} to={`/players/${player.id}`} className={styles.playerRow}>
+                            <span className={styles.playerInitials}>{player.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}</span>
+                            <span><strong>{player.name}</strong><small>{roleLabel(player.role)} · {formatSpellRange(spell)}</small></span>
+                            <span aria-hidden="true">→</span>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                    <p className={styles.note}>A documented spell is not a current registration. This is a coverage snapshot, not a live squad list.</p>
+                  </div>
+
+                  <aside className={styles.side}>
+                    <div className={styles.sideCard}>
+                      <span className={styles.kicker}>Club facts</span>
+                      <dl className={styles.factList}>
+                        <div><dt>League</dt><dd>{league ? <Link to={`/leagues/${league.id}`}>{league.name}</Link> : club.leagueName || 'Not recorded'}</dd></div>
+                        <div><dt>Stadium</dt><dd>{club.stadium || 'Not recorded'}</dd></div>
+                        <div><dt>City</dt><dd>{club.city || 'Not recorded'}</dd></div>
+                        <div><dt>Country</dt><dd>{club.country || 'Not recorded'}</dd></div>
+                        <div><dt>Players in coverage</dt><dd>{players.length}</dd></div>
+                      </dl>
+                    </div>
+
+                    <div className={styles.sideCard}>
+                      <span className={styles.kicker}>Recorded honours</span>
+                      {topHonours.map((honour) => (
+                        <div key={honour.competition} className={styles.honourRow}><strong>{honour.count}</strong><span>{honour.competition}<small>{honour.seasons?.[0]?.label || 'Recorded count'}</small></span></div>
+                      ))}
+                      <button type="button" className={styles.textButton} onClick={() => setTab('honours')}>All honours →</button>
+                    </div>
+
+                    <div className={styles.sideCard}>
+                      <span className={styles.kicker}>Build with this club</span>
+                      <p className={styles.sideCopy}>Use the club filter in the Starting XI builder or start a Dream Team.</p>
+                      <Link to={`/tools/xi-builder?club=${club.id}`} className={styles.sideLink}>Open XI builder →</Link>
+                      <Link to={`/tools/dream-team?club=${club.id}`} className={styles.sideLink}>Dream Team →</Link>
+                    </div>
+                  </aside>
+                </div>
+              ) : null}
+
+              {tab === 'squad' ? (
+                <div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>Squad</span><h2>The coverage squad</h2></div><p>Players with a documented spell at {club.name}. Not a current squad or transfer list.</p></div>
+                  <div className={styles.squadControls}>
+                    <label><span className="sr-only">Search players</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search by name, nation or position" /></label>
+                    <label><span className="sr-only">Filter by role</span><select value={role} onChange={(event) => setRole(event.target.value)}>{ROLE_FILTERS.map((item) => <option key={item.value} value={item.value}>{item.label}</option>)}</select></label>
+                    <span>{filteredPlayers.length} of {players.length}</span>
+                  </div>
+                  <div className={styles.squadList}>
+                    {filteredPlayers.map((player) => {
+                      const spell = player.spells.find((item) => item.clubId === club.id);
+                      return <Link key={player.id} to={`/players/${player.id}`} className={styles.squadRow}><span><strong>{player.name}</strong><small>{roleLabel(player.role)} · {player.nationality}</small></span><span>{formatSpellRange(spell)}</span><span aria-hidden="true">→</span></Link>;
+                    })}
+                  </div>
+                  <p className={styles.note}>Coverage snapshot. Birth years and spell dates come from the shared dataset; current registration is not claimed.</p>
+                </div>
+              ) : null}
+
+              {tab === 'statistics' ? (
+                <div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>Statistics</span><h2>Recorded records</h2></div><p>Honours, title seasons and coverage. No invented season table or all-time leaders.</p></div>
+                  <div className={styles.statsGrid}>
+                    <div>
+                      <table className={styles.table}><thead><tr><th>Competition</th><th>Titles</th><th>Most recent recorded</th></tr></thead><tbody>{honours.map((honour) => <tr key={honour.competition}><td>{honour.competition}</td><td className={styles.bigNumber}>{honour.count}</td><td>{honour.seasons?.[0]?.label || 'Recorded count'}</td></tr>)}</tbody></table>
+                      <p className={styles.note}>Counts and season lists are separate records. A count can be larger than the visible list.</p>
+                      <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Recorded title seasons</h2><span>{titleSeasons.length} labels</span></div>
+                      <div className={styles.chips}>{titleSeasons.length ? titleSeasons.map((season) => <span key={`${season.competition}-${season.label}`}>{season.label}</span>) : <span>No season list recorded</span>}</div>
+                    </div>
+                    <aside className={styles.side}>
+                      <div className={styles.sideCard}>
+                        <span className={styles.kicker}>Coverage by role</span>
+                        {['GK', 'DF', 'MF', 'FW'].map((item) => <div key={item} className={styles.roleBar}><span>{roleLabel(item)}</span><div><i style={{ width: `${players.length ? Math.max(8, ((roleCounts[item] || 0) / players.length) * 100) : 0}%` }} /></div><strong>{roleCounts[item] || 0}</strong></div>)}
+                      </div>
+                      <div className={styles.sideCard}><span className={styles.kicker}>Data gap</span><p className={styles.sideCopy}>Season-by-season club totals and all-time appearance leaders are not in the current source. We leave those tables out rather than estimate them.</p><Link to="/sources" className={styles.sideLink}>Data coverage →</Link></div>
+                    </aside>
+                  </div>
+                </div>
+              ) : null}
+
+              {tab === 'history' ? (
+                <div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>History</span><h2>How the club was made</h2></div><p>Original FootyCompass editorial with sources on the page.</p></div>
+                  <div className={styles.guideLayout}>
+                    <div className={styles.guideBody}>{guide?.sections?.slice(0, 3).map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
+                    <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Sources</span>{guide?.sources?.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noreferrer" className={styles.sourceLink}>{source.label} ↗</a>)}<Link to={guide?.href || '/learn'} className={styles.sideLink}>Open the full guide →</Link></div></aside>
+                  </div>
+                </div>
+              ) : null}
+
+              {tab === 'honours' ? (
+                <div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>Honours</span><h2>The recorded cabinet</h2></div><p>Counts and season labels stay together so the record can be checked.</p></div>
+                  <div className={styles.honoursList}>{honours.map((honour, index) => <div key={honour.competition} className={styles.honourDetail}><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{honour.competition}</h3><small>{honour.type}</small><div className={styles.chips}>{(honour.seasons || []).slice(0, 8).map((season) => <span key={season.label}>{season.label}</span>)}</div></div><strong>{honour.count}×</strong></div>)}</div>
+                  <p className={styles.note}>Recorded honours from the FootyCompass dataset. This is not an official complete honours history.</p>
+                </div>
+              ) : null}
+
+              {tab === 'fan-guide' ? (
+                <div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>Fan Guide</span><h2>The matchday guide</h2></div><p>Culture, rituals and a way in for a first visit.</p></div>
+                  <div className={styles.guideLayout}>
+                    <div className={styles.guideBody}>{guide?.sections?.slice(3).map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
+                    <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>The short version</span><p className={styles.sideCopy}>{guide?.dek || 'A club guide is still being expanded for this club.'}</p><Link to={guide?.href || '/learn'} className={styles.sideLink}>Open in Learn →</Link></div></aside>
+                  </div>
+                </div>
+              ) : null}
             </div>
-
-            <SourceNote entity={club} extra={<p>{club.fullName && club.fullName !== club.name ? `Source label: ${club.fullName}.` : ''}</p>} />
-          </aside>
-        </div>
-      </section>
-
-      <section className={styles.profileNext}>
-        <div className={`container ${styles.profileNextGrid}`}>
-          <div>
-            <span className="eyebrow">Keep exploring</span>
-            <h2>Follow the next thread.</h2>
-          </div>
-          <div className={styles.nextLinks}>
-            {league ? <Link to={`/leagues/${league.id}`}>{league.name} →</Link> : null}
-            <Link to="/explore/clubs">All clubs →</Link>
-            <Link to="/connections">Connection explorer →</Link>
-            <Link to="/play/club-mastery">Club Mastery →</Link>
           </div>
         </div>
-      </section>
+      </div>
     </>
   );
 }

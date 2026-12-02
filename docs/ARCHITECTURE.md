@@ -233,7 +233,7 @@ Specs:
 
 Static audits:
 
-- `scripts/audit-site.mjs` — titles, descriptions, canonicals, H1 counts, sitemap/noindex consistency, JSON-LD validity, 14k+ internal links.
+- `scripts/audit-site.mjs` — titles, descriptions, canonicals, H1 counts, sitemap/noindex consistency, JSON-LD validity, 10k+ internal links.
 - `qa/site-audit.json` — latest output.
 - `qa/external-link-audit.json` — external link status audit.
 - `qa/prerender-report.json` — route render report.

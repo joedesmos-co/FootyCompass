@@ -16,19 +16,19 @@ export default function ClubMark({ club, size = 48, className = '', quiet = fals
       aria-label={`${name} emblem`}
       focusable="false"
     >
-      <rect width="64" height="64" rx="2" fill={primary} />
-      <path d="M0 64 64 0v64Z" fill={secondary} opacity="0.92" />
-      <path d="M0 0h64v3H0Z" fill={ink} opacity="0.24" />
-      <path d="M5 5h54v54H5Z" fill="none" stroke={ink} strokeWidth="0.8" opacity="0.28" />
+      <circle cx="32" cy="32" r="31" fill={primary} />
+      <circle cx="32" cy="32" r="26.5" fill="none" stroke={secondary} strokeWidth="3.5" />
+      <circle cx="32" cy="32" r="21.5" fill={ink} opacity="0.1" />
+      <circle cx="32" cy="32" r="20" fill="none" stroke={ink} strokeWidth="0.9" opacity="0.38" />
       <text
         x="32"
-        y="39"
+        y="38"
         textAnchor="middle"
         fill={ink}
         fontFamily="Archivo, Helvetica Neue, Arial, sans-serif"
         fontWeight="800"
-        fontSize={initials.length > 3 ? 11 : initials.length === 3 ? 15 : 21}
-        letterSpacing="-0.8"
+        fontSize={initials.length > 3 ? 10 : initials.length === 3 ? 14 : 20}
+        letterSpacing="-0.7"
       >
         {initials}
       </text>

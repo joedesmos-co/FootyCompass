@@ -47,7 +47,7 @@ export default function HistoryArticlePage() {
             <h2 className={styles.asideTitle}>Ideas connect to careers.</h2>
             <p className={styles.sideCopy}>The players and clubs in this feature link back to the sourced dataset. Follow a name, or test the history in the daily challenge.</p>
             <div className={styles.asideLinks}>
-              <Link to="/connections">Connection explorer →</Link>
+              <Link to="/explore/players">Player directory →</Link>
               <Link to="/play/daily">Daily Challenge →</Link>
               <Link to="/learn/club-guides">Club guides →</Link>
             </div>
@@ -61,7 +61,7 @@ export default function HistoryArticlePage() {
             <div className={styles.ctaLinks}>
               <Link to="/learn/history">All history features →</Link>
               <Link to="/learn/club-guides">Club guides →</Link>
-              <Link to="/connections">Connections →</Link>
+              <Link to="/explore/clubs">Club profiles →</Link>
             </div>
           </div>
         )}
