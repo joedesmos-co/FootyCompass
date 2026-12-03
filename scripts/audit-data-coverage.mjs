@@ -4,6 +4,8 @@ const dataset = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
 const portraits = JSON.parse(fs.readFileSync('src/data/playerPortraits.json', 'utf8'));
 const stats = JSON.parse(fs.readFileSync('src/data/playerStats.generated.json', 'utf8'));
 const stadiums = JSON.parse(fs.readFileSync('src/data/stadiumPhotos.json', 'utf8'));
+const clubSeasons = JSON.parse(fs.readFileSync('src/data/clubSeasons.json', 'utf8'));
+const clubSeasonCoverage = JSON.parse(fs.readFileSync('src/data/clubSeasonCoverage.json', 'utf8'));
 const routes = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8')).routes;
 const articleSource = fs.readFileSync('src/content/articles.js', 'utf8');
 
@@ -52,6 +54,7 @@ const careerValidation = statsPlayers.map(([id, item]) => ({
 
 const playersWithoutPortrait = dataset.players.filter((player) => !portraits.players[player.id]).map((player) => ({ id: player.id, name: player.name }));
 const profileClubsWithStadium = [...profileClubIds].filter((id) => id === 'barcelona' || Boolean(stadiums.clubs[id]));
+const profileClubsWithSeasons = [...profileClubIds].filter((id) => Boolean(clubSeasons.clubs[id]));
 const clubProfilesWithGuide = [...profileClubIds].filter((id) => new RegExp(`clubId: '${id}'`).test(articleSource));
 const generatedAt = new Date().toISOString();
 
@@ -66,7 +69,10 @@ const report = {
     playerCareerTotalPlayers: 1,
     playerInternationalStats: 1,
     clubProfilesWithStadiumPhoto: 1,
-    clubSeasonRecords: 0,
+    clubSeasonRecords: Object.keys(clubSeasons.clubs).length,
+    clubSeasonClubs: Object.keys(clubSeasons.clubs).length,
+    clubSeasonMatches: Object.values(clubSeasons.clubs).reduce((total, club) => total + club.totals.matches, 0),
+    clubProfilesWithSeasonRecords: profileClubsWithSeasons.length,
     clubAllTimeRecords: 0,
     fanGuides: 10,
     officialCrests: 0,
@@ -83,7 +89,10 @@ const report = {
     seasonRows,
     clubProfilesWithStadiumPhoto: profileClubsWithStadium.length,
     stadiumPhotosAccepted: Object.keys(stadiums.clubs).length,
-    clubSeasonRecords: 0,
+    clubSeasonRecords: Object.keys(clubSeasons.clubs).length,
+    clubSeasonClubs: Object.keys(clubSeasons.clubs).length,
+    clubSeasonMatches: Object.values(clubSeasons.clubs).reduce((total, club) => total + club.totals.matches, 0),
+    clubProfilesWithSeasonRecords: profileClubsWithSeasons.length,
     clubAllTimeRecords: 0,
     fanGuides: fanGuideCount,
     officialCrests: 0,
@@ -105,8 +114,10 @@ const report = {
     withHonours: dataset.clubs.filter((club) => club.honours?.length).length,
     withStadiumName: dataset.clubs.filter((club) => club.stadium).length,
     withFoundingYear: dataset.clubs.filter((club) => club.foundedYear).length,
+    withSeasonRecords: clubSeasonCoverage.clubs ? Object.keys(clubSeasonCoverage.clubs).length : 0,
     profilesWithFoundingYear: [...profileClubIds].filter((id) => dataset.clubs.find((club) => club.id === id)?.foundedYear).length,
     profilesWithStadiumPhoto: profileClubsWithStadium.length,
+    profilesWithSeasonRecords: profileClubsWithSeasons.length,
     profilesWithGuide: clubProfilesWithGuide.length,
     missingProfileCoverage: dataset.clubs.length - profileClubIds.size,
   },
@@ -164,7 +175,7 @@ const report = {
     `${incompleteRows.length} season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.`,
     `${[...profileClubIds].filter((id) => !dataset.clubs.find((club) => club.id === id)?.foundedYear).length} profile clubs have no founded year in the dataset.`,
     `${dataset.clubs.filter((club) => !club.stadium).length} clubs in the full graph have no recorded stadium name.`,
-    'No club season tables or all-time appearance leader tables are available from the current free sources. The club Statistics tab shows honours, title seasons and coverage, and explicitly states the gap.',
+    `${Object.keys(clubSeasons.clubs).length} clubs have league records from OpenFootball 2021–2026 (${Object.values(clubSeasons.clubs).reduce((total, club) => total + club.totals.matches, 0)} matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.`,
     'No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.',
     'No live squads, fixtures, results or transfer data are included.',
   ],

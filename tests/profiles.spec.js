@@ -113,3 +113,24 @@ test.describe('expanded data coverage', () => {
     await expect(page.getByText(/Zoser \/ CC BY 4.0/).first()).toBeVisible();
   });
 });
+
+test.describe('club historical records', () => {
+  test('club statistics show documented league-season records', async ({ page }) => {
+    await page.goto('/clubs/barcelona');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'Statistics' }).click();
+    await expect(page.getByRole('heading', { name: 'League record' }).first()).toBeVisible();
+    await expect(page.getByText('OpenFootball · CC0 · 2021–2026')).toBeVisible();
+    await expect(page.getByText(/Imported coverage total/)).toBeVisible();
+    await expect(page.getByText(/2025–26|2024–25/).first()).toBeVisible();
+  });
+
+  test('newly eligible clubs have substantive league records', async ({ page }) => {
+    await page.goto('/clubs/valencia');
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Valencia');
+    await page.getByRole('tab', { name: 'Statistics' }).click();
+    await expect(page.getByRole('heading', { name: 'League record' }).first()).toBeVisible();
+    await expect(page.getByText(/Partial|Complete in source/).first()).toBeVisible();
+  });
+});

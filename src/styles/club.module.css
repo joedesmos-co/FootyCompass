@@ -705,3 +705,31 @@
     flex: 1 0 auto;
   }
 }
+
+
+.seasonBlock {
+  margin-bottom: 1.5rem;
+}
+
+.tableScroll {
+  overflow-x: auto;
+}
+
+.seasonTable {
+  min-width: 600px;
+  margin-top: 0.5rem;
+  font-size: 0.7rem;
+}
+
+.seasonTable td,
+.seasonTable th {
+  white-space: nowrap;
+}
+
+.seasonTable td:nth-child(4),
+.seasonTable td:nth-child(5),
+.seasonTable th:nth-child(4),
+.seasonTable th:nth-child(5) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

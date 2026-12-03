@@ -43,6 +43,13 @@ const COHORT = [
 const RETRIEVED_AT = new Date().toISOString().slice(0, 10);
 const SOURCE_LICENSE = 'CC BY-SA 4.0';
 const SOURCE_LICENSE_URL = 'https://creativecommons.org/licenses/by-sa/4.0/';
+const ALL_PLAYERS = process.argv.includes('--all');
+const REFRESH = process.argv.includes('--refresh');
+const TARGET_IDS = ALL_PLAYERS ? DATASET.players.map((player) => player.id) : COHORT;
+const EXISTING = (() => {
+  try { return JSON.parse(fs.readFileSync('src/data/playerStats.generated.json', 'utf8')); }
+  catch { return null; }
+})();
 
 function normalizeNumber(value) {
   if (!value) return null;
@@ -237,9 +244,10 @@ await page.route('**/*', (route) => {
   else route.continue();
 });
 
-const output = {};
+const output = EXISTING?.players ? { ...EXISTING.players } : {};
 const skipped = [];
-for (const id of COHORT) {
+for (const id of TARGET_IDS) {
+  if (output[id] && !REFRESH) continue;
   const player = DATASET.players.find((item) => item.id === id);
   if (!player) {
     skipped.push({ id, reason: 'Not in current dataset' });
@@ -258,7 +266,7 @@ for (const id of COHORT) {
     skipped.push({ id, reason: error.message.slice(0, 160) });
     console.log('ERR', id, error.message.slice(0, 120));
   }
-  await page.waitForTimeout(1200);
+  await page.waitForTimeout(1800);
 }
 
 await browser.close();
@@ -280,7 +288,7 @@ const payload = {
     ],
   },
   coverage: {
-    cohortRequested: COHORT.length,
+    cohortRequested: TARGET_IDS.length,
     imported: Object.keys(output).length,
     skipped,
   },
@@ -289,4 +297,4 @@ const payload = {
 
 fs.mkdirSync('src/data', { recursive: true });
 fs.writeFileSync('src/data/playerStats.generated.json', `${JSON.stringify(payload)}\n`);
-console.log(`Imported ${Object.keys(output).length}/${COHORT.length}; skipped ${skipped.length}.`);
+console.log(`Imported ${Object.keys(output).length}/${TARGET_IDS.length} target players; skipped ${skipped.length}.`);

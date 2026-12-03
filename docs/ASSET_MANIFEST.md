@@ -39,7 +39,7 @@ The reference pages explicitly label this as a design fixture, not the site-wide
 
 | Source | Players | Licence | Retrieval | Scope |
 |---|---:|---|---|---|
-| English Wikipedia career statistics tables | 26 | CC BY-SA 4.0 | 2 December 2026, revision IDs stored | 457 season rows; appearances and goals; source totals; 21 international totals |
+| English Wikipedia career statistics tables | 136 | CC BY-SA 4.0 | 2 December 2026, revision IDs stored | 2,576 season rows; appearances and goals; source totals; 119 international totals; 6 players skipped |
 
 The import script is `scripts/import-player-stats.mjs`; the machine-readable snapshot is `src/data/playerStats.generated.json`. 45 source rows contain extra competition columns outside the normalized schema and are labelled “source total only” in the profile. No assists, minutes or advanced metrics are inferred.
 
@@ -76,8 +76,8 @@ Two maintainable manifests extend the approved production imagery:
 
 | Manifest | Assets | Policy |
 |---|---|---|
-| `src/data/playerPortraits.json` + `public/images/players/` | 125 portraits for 142 players (88%) | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; 480px JPEG; contact-sheet review; one manual watermark rejection; per-profile credit |
-| `src/data/stadiumPhotos.json` + `public/images/stadiums/` | 79 stadium/venue photographs, covering 29 of 41 indexable club profiles | Wikidata P115 home venue then P18; same licence policy; manual rejection of historical/wrong venue images; club caption credit |
+| `src/data/playerPortraits.json` + `public/images/players/` | 129 portraits for 142 players (90.8%) | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; 480px JPEG; contact-sheet review; one manual watermark rejection; per-profile credit |
+| `src/data/stadiumPhotos.json` + `public/images/stadiums/` | 79 stadium/venue photographs, covering 39 of 68 indexable club profiles | Wikidata P115 home venue then P18; same licence policy; manual rejection of historical/wrong venue images; club caption credit |
 
 ### Acquisition scripts
 

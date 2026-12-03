@@ -5,6 +5,7 @@ import { clubGuides, historyFeatures, beginnerGuides, rivalries } from '../src/c
 const ROOT = process.cwd();
 const data = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/football.json'), 'utf8'));
 const DATA_AS_OF = data.meta.retrievedAt || '2026-11-29';
+const clubSeasonCoverage = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/clubSeasonCoverage.json'), 'utf8'));
 
 const staticRoutes = [
   { path: '/', priority: 1, changefreq: 'weekly', type: 'home' },
@@ -59,8 +60,9 @@ for (const player of data.players) {
 }
 const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
 const rivalryIds = new Set(Object.keys(rivalries || {}));
-for (const club of data.clubs.filter((item) => item.playerCount >= 3)) {
-  const eligible = club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0));
+const seasonClubIds = new Set(Object.entries(clubSeasonCoverage.clubs).filter(([, coverage]) => coverage.seasons >= 3).map(([id]) => id));
+for (const club of data.clubs.filter((item) => item.playerCount >= 3 || (item.playerCount >= 1 && seasonClubIds.has(item.id)))) {
+  const eligible = club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 1 && seasonClubIds.has(club.id));
   routes.push({ path: `/clubs/${club.id}`, priority: club.playerCount >= 10 ? 0.8 : 0.7, changefreq: 'monthly', type: 'club', indexable: eligible });
 }
 for (const league of data.leagues) {

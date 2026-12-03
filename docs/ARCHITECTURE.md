@@ -204,7 +204,7 @@ An automated axe-core scan of the home, player, club, XI builder, daily challeng
 ## SEO
 
 - Route manifest drives prerendering and sitemap generation.
-- Indexable routes: 240; total prerendered routes: 269 (including `/search`, `/404`, 11 thin club pages and 16 design-lab routes marked noindex).
+- Indexable routes: 267; total prerendered routes: 294 (including `/search`, `/404`, 9 thin club pages and 16 design-lab routes marked noindex).
 - Sitemap excludes noindex routes.
 - Canonicals are absolute and query-free.
 - `robots.txt` disallows `/search`, `/404` and query-string variants, and points to the sitemap.
@@ -233,7 +233,7 @@ Specs:
 
 Static audits:
 
-- `scripts/audit-site.mjs` — titles, descriptions, canonicals, H1 counts, sitemap/noindex consistency, JSON-LD validity, 10k+ internal links.
+- `scripts/audit-site.mjs` — titles, descriptions, canonicals, H1 counts, sitemap/noindex consistency, JSON-LD validity, 11k+ internal links.
 - `qa/site-audit.json` — latest output.
 - `qa/external-link-audit.json` — external link status audit.
 - `qa/prerender-report.json` — route render report.

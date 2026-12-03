@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T22:22:47.967Z",
+  "generatedAt": "2026-12-03T00:52:49.056Z",
   "dataAsOf": "2026-11-29",
-  "total": 269,
-  "indexable": 240,
+  "total": 294,
+  "indexable": 267,
   "routes": [
     {
       "path": "/",
@@ -1232,7 +1232,21 @@
       "indexable": true
     },
     {
+      "path": "/clubs/werder-bremen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/napoli",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/villarreal",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1247,6 +1261,13 @@
     },
     {
       "path": "/clubs/tottenham-hotspur",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/leicester-city",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1271,10 +1292,17 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sevilla",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/lyon",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1292,7 +1320,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/ajax",
@@ -1330,7 +1358,28 @@
       "indexable": true
     },
     {
+      "path": "/clubs/rb-leipzig",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/metz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/arsenal",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/heerenveen",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1344,7 +1393,21 @@
       "indexable": true
     },
     {
+      "path": "/clubs/west-ham-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/benfica",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/udinese",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1372,6 +1435,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/cagliari",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/galatasaray",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -1387,6 +1457,27 @@
     },
     {
       "path": "/clubs/hamburger-sv",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/aston-villa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/burnley",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/rio-ave",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1421,6 +1512,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/valencia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/palmeiras",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -1442,7 +1540,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/everton",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/feyenoord",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/borussia-monchengladbach",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1456,7 +1568,63 @@
       "indexable": true
     },
     {
+      "path": "/clubs/porto",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/espanyol-de-barcelona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/mallorca",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/marseille",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/newcastle-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/bournemouth",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/fulham",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/auxerre",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/leeds-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1485,6 +1653,13 @@
     },
     {
       "path": "/clubs/lyon-feminin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/wolfsburg-q285131",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",

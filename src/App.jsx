@@ -6,8 +6,6 @@ import ExplorePage from './pages/ExplorePage.jsx';
 import PlayersPage from './pages/PlayersPage.jsx';
 import ClubsPage from './pages/ClubsPage.jsx';
 import LeaguesPage from './pages/LeaguesPage.jsx';
-import PlayerPage from './pages/PlayerPage.jsx';
-import ClubPage from './pages/ClubPage.jsx';
 import LeaguePage from './pages/LeaguePage.jsx';
 import ConnectionsPage from './pages/ConnectionsPage.jsx';
 import SearchPage from './pages/SearchPage.jsx';
@@ -37,6 +35,8 @@ import NotFoundPage from './pages/NotFoundPage.jsx';
 import { getClub, getLeague, getPlayer } from './lib/football.js';
 
 
+const PlayerPage = lazy(() => import('./pages/PlayerPage.jsx'));
+const ClubPage = lazy(() => import('./pages/ClubPage.jsx'));
 const DesignLabIndex = lazy(() => import('./design-lab/DesignLabIndex.jsx'));
 const MatchdayHome = lazy(() => import('./design-lab/matchday/Home.jsx'));
 const MatchdayPlayer = lazy(() => import('./design-lab/matchday/Player.jsx'));
@@ -56,6 +56,10 @@ const CultureXi = lazy(() => import('./design-lab/culture/Xi.jsx'));
 
 function LabRoute({ children }) {
   return <Suspense fallback={<div style={{ minHeight: '100vh', background: '#f6f7f8' }} />}>{children}</Suspense>;
+}
+
+function PageRoute({ children }) {
+  return <Suspense fallback={<div style={{ minHeight: '60vh' }} />}>{children}</Suspense>;
 }
 
 function LegacyPlayer() {
@@ -99,8 +103,8 @@ export default function App() {
           <Route path="explore/players" element={<PlayersPage />} />
           <Route path="explore/clubs" element={<ClubsPage />} />
           <Route path="explore/leagues" element={<LeaguesPage />} />
-          <Route path="players/:id" element={<PlayerPage />} />
-          <Route path="clubs/:id" element={<ClubPage />} />
+          <Route path="players/:id" element={<PageRoute><PlayerPage /></PageRoute>} />
+          <Route path="clubs/:id" element={<PageRoute><ClubPage /></PageRoute>} />
           <Route path="leagues/:id" element={<LeaguePage />} />
           <Route path="connections" element={<ConnectionsPage />} />
           <Route path="search" element={<SearchPage />} />

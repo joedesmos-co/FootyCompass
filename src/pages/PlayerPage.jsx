@@ -435,6 +435,8 @@ export default function PlayerPage() {
                     <div><span>Position</span><strong>{roleLabel(player.role)}</strong></div>
                     <div><span>Last recorded club</span><strong>{player.lastClubName || 'Not recorded'}</strong></div>
                     <div><span>Career span</span><strong>{careerStart || '—'}–{careerEnd || '—'}</strong></div>
+                    <div><span>Career status</span><strong>{player.status === 'active' ? 'Active in source' : player.status === 'retired' ? 'Retired' : 'Status not recorded'}</strong></div>
+                    <div><span>Club evidence</span><strong>{stats ? `Latest season ${latestSeason.season}` : 'Last recorded club'}</strong></div>
                     {stats?.totals.international ? <div><span>International</span><strong>{stats.totals.international.apps} caps · {stats.totals.international.goals} goals</strong></div> : null}
                     <div className={styles.aboutLinks}><a href={player.source.wikidata} target="_blank" rel="noreferrer">Wikidata record ↗</a><a href={player.source.wikipedia} target="_blank" rel="noreferrer">Wikipedia ↗</a><Link to="/sources">Data sources →</Link><Link to="/contact">Corrections →</Link></div>
                   </aside>

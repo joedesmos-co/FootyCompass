@@ -4,6 +4,7 @@ import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import PlayerPortrait from '../components/ui/PlayerPortrait.jsx';
 import stadiumPhotos from '../data/stadiumPhotos.json';
+import clubSeasons from '../data/clubSeasons.json';
 import NotFoundPage from './NotFoundPage.jsx';
 import {
   formatSpellRange,
@@ -73,6 +74,8 @@ export default function ClubPage() {
     counts[player.role] = (counts[player.role] || 0) + 1;
     return counts;
   }, {});
+  const seasonRecords = clubSeasons.clubs[club.id]?.seasons || [];
+  const seasonTotals = clubSeasons.clubs[club.id]?.totals || null;
   const stadiumPhoto = club.id === 'barcelona'
     ? { file: '/images/stadiums/camp-nou-aerial.jpg', author: 'Oh-Barcelona.com', license: 'CC BY 2.0' }
     : stadiumPhotos.clubs[club.id] || null;
@@ -223,9 +226,22 @@ export default function ClubPage() {
 
               {tab === 'statistics' ? (
                 <div>
-                  <div className={styles.detailHead}><div><span className={styles.kicker}>Statistics</span><h2>Recorded records</h2></div><p>Honours, title seasons and coverage. No invented season table or all-time leaders.</p></div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>Statistics</span><h2>Recorded records</h2></div><p>Honours, title seasons, match-derived league records and coverage. No invented all-time leader table.</p></div>
                   <div className={styles.statsGrid}>
                     <div>
+                      {seasonRecords.length ? (
+                        <div className={styles.seasonBlock}>
+                          <div className={styles.sectionHead}><h2>League record</h2><span>OpenFootball · CC0 · 2021–2026</span></div>
+                          <div className={styles.tableScroll}>
+                            <table className={`${styles.table} ${styles.seasonTable}`}>
+                              <thead><tr><th>Season</th><th>League</th><th>Pos</th><th>W–D–L</th><th>GF–GA</th><th>Pts</th><th>Coverage</th></tr></thead>
+                              <tbody>{seasonRecords.map((season) => <tr key={`${season.season}-${season.leagueId}`}><td>{season.season}</td><td>{season.league}</td><td>{season.position}</td><td>{season.wins}–{season.draws}–{season.losses}</td><td>{season.goalsFor}–{season.goalsAgainst}</td><td>{season.points}</td><td>{season.seasonComplete ? 'Complete' : 'Partial'}</td></tr>)}</tbody>
+                            </table>
+                          </div>
+                          {seasonTotals ? <p className={styles.note}>Imported coverage total: {seasonTotals.matches} matches · {seasonTotals.wins}W {seasonTotals.draws}D {seasonTotals.losses}L · {seasonTotals.goalsFor} GF / {seasonTotals.goalsAgainst} GA · {seasonTotals.points} points. This is not a lifetime club record.</p> : null}
+                          <p className={styles.note}>Results from OpenFootball CC0 match files. Positions are calculated within the teams in each source file; a partial 2025–26 file is labelled as such.</p>
+                        </div>
+                      ) : null}
                       <table className={styles.table}><thead><tr><th>Competition</th><th>Titles</th><th>Most recent recorded</th></tr></thead><tbody>{honours.map((honour) => <tr key={honour.competition}><td>{honour.competition}</td><td className={styles.bigNumber}>{honour.count}</td><td>{honour.seasons?.[0]?.label || 'Recorded count'}</td></tr>)}</tbody></table>
                       <p className={styles.note}>Counts and season lists are separate records. A count can be larger than the visible list.</p>
                       <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Recorded title seasons</h2><span>{titleSeasons.length} labels</span></div>

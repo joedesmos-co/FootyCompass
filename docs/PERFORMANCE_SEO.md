@@ -18,9 +18,9 @@ Other assets:
 - 640 KB of self-hosted font files across the three families and their Latin/Latin-ext subsets.
 - 132 KB of original brand assets (icons + OG image).
 - The production surfaces remain image-light, with no external font requests, analytics or ad scripts. The noindex design lab adds six licensed archive images in separate lazy chunks.
-- `dist/` is about 12 MB because it contains 269 prerendered HTML routes, assets and the downloadable dataset.
+- `dist/` is about 16 MB because it contains 294 prerendered HTML routes, assets and the downloadable dataset.
 
-Design-lab pages are lazy-loaded into separate JS/CSS chunks. The main application bundle is ~716 KB / 148 KB gzip after the initial portrait/statistics import; the shared football-data chunk is ~523 KB / 71 KB gzip and remains the only chunk near the warning threshold. It is a single snapshot shared by every surface. If the dataset grows substantially, split entity data behind route-level imports.
+Design-lab pages are lazy-loaded into separate JS/CSS chunks. The main application bundle is ~475 KB / 117 KB gzip; data-heavy player and club profiles are lazy route chunks (~66 KB and ~23 KB gzip); the shared football-data chunk is ~523 KB / 71 KB gzip and remains the only chunk near the warning threshold. It is a single snapshot shared by every surface. If the dataset grows substantially, split entity data behind route-level imports.
 
 ## Local timing
 
@@ -49,15 +49,15 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 269 (253 Rebirth + 16 noindex design-lab) |
-| Indexable routes / sitemap URLs | 240 |
-| Noindex routes | 29 (`/search`, `/404`, 11 thin club pages, 16 design-lab routes) |
+| Prerendered routes | 294 (267 indexable + 27 noindex) |
+| Indexable routes / sitemap URLs | 267 |
+| Noindex routes | 27 (`/search`, `/404`, 9 thin club pages, 16 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 10,252 |
+| Internal links checked | 11,134 |
 | Missing internal links | 0 |
 | Unique external links checked | 95 |
 | Broken external links | 0 |
@@ -86,7 +86,7 @@ Latest output: `qa/site-audit.json`. External-link statuses: `qa/external-link-a
 
 - 24 original articles with source lists and related entities.
 - 142 player profiles with dated timelines, source QIDs/revision IDs and honest gaps.
-- 41 club profiles with depth gates; thin clubs are not indexed.
+- 68 club profiles with depth gates; thin clubs are not indexed.
 - Source/provenance and correction pages are public.
 - No placeholder pages, fake statistics, coming-soon buttons or unlicensed imagery.
 - No AdSense approval is claimed; no ad code is present.

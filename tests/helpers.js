@@ -9,6 +9,7 @@ export const roles = { Goalkeeper: 'GK', Defender: 'DF', Midfielder: 'MF', Forwa
 
 export async function waitForApp(page) {
   await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true);
+  await page.locator('h1').first().waitFor({ state: 'visible', timeout: 15000 });
 }
 
 export function stripOption(value) {

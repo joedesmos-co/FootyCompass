@@ -25,8 +25,8 @@
   "coverage": {
     "players": 142,
     "withP18": 142,
-    "accepted": 125,
-    "rejected": 17
+    "accepted": 129,
+    "rejected": 13
   },
   "players": {
     "lionel-messi": {
@@ -2778,28 +2778,93 @@
       "optimized": "480px max, JPEG quality 80",
       "modifications": "Resized to max 480px JPEG quality 80 where needed",
       "reviewStatus": "contact-sheet-reviewed"
+    },
+    "carles-puyol": {
+      "file": "/images/players/carles-puyol.jpg",
+      "commonsTitle": "File:Carles Puyol 18abr2007.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carles_Puyol_18abr2007.jpg",
+      "author": "Darz Mol",
+      "credit": "Own work",
+      "license": "CC BY-SA 2.5 es",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 641,
+      "thumbWidth": 374,
+      "thumbHeight": 480,
+      "retrievedAt": "2026-12-03",
+      "wikidataQid": null,
+      "status": "accepted",
+      "reviewStatus": "manual-review-ported-license",
+      "note": "Identity from the player Wikidata entity; manual review of ported licence string and image identity.",
+      "modifications": "Resized to max 480px JPEG quality 80"
+    },
+    "kaka": {
+      "file": "/images/players/kaka.jpg",
+      "commonsTitle": "File:Ricardo Izecson dos Santos Leite (Kak\u00e1) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ricardo_Izecson_dos_Santos_Leite_(Kak%C3%A1)_01.jpg",
+      "author": "Jos\u00e9 Cruz/ABr (cropped by tales.ebner )",
+      "credit": "Ag\u00eancia Brasil [1]",
+      "license": "CC BY 3.0 br",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 350,
+      "height": 467,
+      "thumbWidth": 350,
+      "thumbHeight": 467,
+      "retrievedAt": "2026-12-03",
+      "wikidataQid": null,
+      "status": "accepted",
+      "reviewStatus": "manual-review-ported-license",
+      "note": "Identity from the player Wikidata entity; manual review of ported licence string and image identity.",
+      "modifications": "Resized to max 480px JPEG quality 80"
+    },
+    "virgil-van-dijk": {
+      "file": "/images/players/virgil-van-dijk.jpg",
+      "commonsTitle": "File:20160604 AUT NED 8876 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8876_(cropped).jpg",
+      "author": "Ailura",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0 at",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 916,
+      "height": 1112,
+      "thumbWidth": 395,
+      "thumbHeight": 480,
+      "retrievedAt": "2026-12-03",
+      "wikidataQid": null,
+      "status": "accepted",
+      "reviewStatus": "manual-review-ported-license",
+      "note": "Identity from the player Wikidata entity; manual review of ported licence string and image identity.",
+      "modifications": "Resized to max 480px JPEG quality 80"
+    },
+    "dani-alves": {
+      "file": "/images/players/dani-alves.jpg",
+      "commonsTitle": "File:07 07 2019 Final da Copa Am\u00e9rica 2019 (48226649586) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:07_07_2019_Final_da_Copa_Am%C3%A9rica_2019_(48226649586)_(cropped).jpg",
+      "author": "Pal\u00e1cio do Planalto from Brasilia, Brasil",
+      "credit": "07/07/2019 Final da Copa Am\u00e9rica 2019",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 254,
+      "height": 372,
+      "thumbWidth": 254,
+      "thumbHeight": 372,
+      "retrievedAt": "2026-12-03",
+      "wikidataQid": null,
+      "status": "accepted",
+      "reviewStatus": "manual-review-ported-license",
+      "note": "Identity from the player Wikidata entity; manual review of ported licence string and image identity.",
+      "modifications": "Resized to max 480px JPEG quality 80"
     }
   },
   "rejected": [
-    {
-      "id": "carles-puyol",
-      "reason": "Licence not accepted: CC BY-SA 2.5 es",
-      "imageName": "Carles Puyol 18abr2007.jpg",
-      "license": "CC BY-SA 2.5 es"
-    },
-    {
-      "id": "dani-alves",
-      "reason": "Source image too small",
-      "imageName": "07 07 2019 Final da Copa Am\u00e9rica 2019 (48226649586) (cropped).jpg",
-      "width": 254,
-      "height": 372
-    },
-    {
-      "id": "virgil-van-dijk",
-      "reason": "Licence not accepted: CC BY-SA 3.0 at",
-      "imageName": "20160604 AUT NED 8876 (cropped).jpg",
-      "license": "CC BY-SA 3.0 at"
-    },
     {
       "id": "trent-alexander-arnold",
       "reason": "Source image too small",
@@ -2813,12 +2878,6 @@
       "imageName": "Cole Palmer 2025 FIFA Club World Cup Final.jpg",
       "width": 286,
       "height": 513
-    },
-    {
-      "id": "kaka",
-      "reason": "Licence not accepted: CC BY 3.0 br",
-      "imageName": "Ricardo Izecson dos Santos Leite (Kak\u00e1) 01.jpg",
-      "license": "CC BY 3.0 br"
     },
     {
       "id": "dennis-bergkamp",

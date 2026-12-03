@@ -60,7 +60,7 @@ The owner approved the player-profile reference in `qa/approved-direction/player
 - Direct navigation: Players, Clubs, Leagues, Games, Tools, Learn.
 - Licensed Messi and Camp Nou photography is used with attribution; official club crests are not used.
 - Original club marks are circular monograms; the crest licensing gap is documented.
-- 269 routes, 240 indexable; 335 Playwright tests passed, 25 skipped.
+- 294 routes, 267 indexable; 345 Playwright tests passed, 25 skipped.
 - Screenshots: `qa/approved-direction/screens/` at 1440, 1280, 670 and 390 pixels.
 
 Previous Matchday, Heritage, Night Match and Football Culture experiments remain available under `/design-lab` as secondary references. The owner's approved direction is the production redesign; no merge, push or deployment has been performed. See `docs/APPROVED_DIRECTION.md`.
@@ -68,7 +68,7 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 
 ### Explore
 - 142 curated player profiles with dated career spells, positions, nationality, honours, source links and interactive timelines.
-- 41 indexable club profiles; further clubs remain in the career graph and player timelines.
+- 68 indexable club profiles; further clubs remain in the career graph and player timelines.
 - 9 league profiles with clubs, players, editorial context and recorded title history.
 - Documented teammate overlaps computed from intersecting dated spells, with a conservative 18th-birthday floor so youth spells do not create false teammate claims.
 - Connection explorer with a direct-link finder and separate labels for direct overlap, shared club in different eras and two-step paths.
@@ -93,7 +93,7 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 - Each article has a source list, related players/clubs and links into the product. No mass-generated template articles.
 
 ### Trust and SEO
-- 269 prerendered routes, 240 indexable URLs; the 16 design-lab routes are noindex.
+- 294 prerendered routes, 267 indexable URLs; the 16 design-lab routes and thin club pages are noindex.
 - Design-lab routes are lazy-loaded and excluded from the sitemap and production navigation.
 - Unique titles/descriptions, canonicals, Open Graph/Twitter metadata, JSON-LD (`WebSite`, `Organization`, `Person`, `SportsTeam`, `SportsOrganization`, `Article`, `BreadcrumbList`).
 - XML sitemap, robots.txt, `_headers`, legacy `_redirects`.
@@ -105,7 +105,7 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 - Player identity, dated career spells, club and league metadata, honours and competition winners come from **Wikidata (CC0)**.
 - Wikipedia links are used for further reading under **CC BY-SA**; no Wikipedia article text is copied.
 - Fonts are self-hosted under the **SIL Open Font License**.
-- The production build uses 125 licence-checked player portraits, 79 stadium/venue photographs and Camp Nou photography, with per-profile and club captions. Official club crests are not used; club and league marks remain original FootyCompass graphics. 26 players have validated Wikipedia career tables; the rest show an explicit unavailable state. See `docs/DATA_COVERAGE_AUDIT.md`.
+- The production build uses 129 licence-checked player portraits, 79 stadium/venue photographs and Camp Nou photography, with per-profile and club captions. Official club crests are not used; club and league marks remain original FootyCompass graphics. 136 players have validated Wikipedia career tables; 6 show an explicit unavailable state. 68 club profiles include 66 clubs with 9,561 matches of OpenFootball league records. See `docs/DATA_COVERAGE_AUDIT.md`.
 - The snapshot date is **29 November 2026**. It is not a live registration or results feed.
 - The exact runtime snapshot is downloadable at `/data/football.json`.
 
@@ -113,7 +113,7 @@ See [docs/DATA_PROVENANCE.md](docs/DATA_PROVENANCE.md) for the schema, source in
 
 ## Tests and screenshots
 
-The latest full run is **335 passed, 25 skipped, 0 failed** across 360 cases and five browser/viewport projects. The Football Culture suite is **57 passed / 8 skipped**; it is included in the combined total. `tests/` contains real end-to-end Playwright coverage for:
+The latest full run is **345 passed, 25 skipped, 0 failed** across 370 cases and five browser/viewport projects. The Football Culture suite is **57 passed / 8 skipped**; it is included in the combined total. `tests/` contains real end-to-end Playwright coverage for:
 
 - route health and console errors;
 - universal search, accents, typos and keyboard dialog;
@@ -123,7 +123,7 @@ The latest full run is **335 passed, 25 skipped, 0 failed** across 360 cases and
 - mobile menu and keyboard skip-link focus;
 - automated axe-core accessibility checks on key surfaces;
 - Football Culture tabs, filters, daily game loop, club switching, XI save/export and mobile navigation;
-- expanded portrait, stadium-photo and sourced-statistics coverage;
+- expanded portrait, stadium-photo, sourced-statistics and club-season record coverage;
 - layout overflow at desktop, tablet and mobile sizes.
 
 Screenshots are generated in `qa/screenshots/` by `tests/screenshots.spec.js`. Automated tests are not a substitute for human visual approval; inspect the current screenshots before release.
