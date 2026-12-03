@@ -1,21 +1,34 @@
 {
   "stats": {
-    "players": 142,
-    "clubs": 315,
+    "players": 190,
+    "clubs": 398,
     "leagues": 9,
-    "supportedClubs": 52,
-    "playersWithDatedSpells": 142,
-    "playersWithFourPlusClubs": 91,
-    "totalClubSpells": 715,
-    "womenPlayers": 12,
-    "droppedPlayers": 0,
-    "overlappingSpells": 94,
+    "supportedClubs": 70,
+    "playersWithDatedSpells": 189,
+    "playersWithFourPlusClubs": 122,
+    "totalClubSpells": 941,
+    "womenPlayers": 21,
+    "droppedPlayers": 2,
+    "overlappingSpells": 134,
     "excludedSpells": 3,
-    "generatedAt": "2026-11-29T22:40:25.177Z",
+    "generatedAt": "2026-12-03T02:24:14.666Z",
     "retrievedAt": "2026-11-29"
   },
   "unresolved": [],
-  "droppedPlayers": [],
+  "droppedPlayers": [
+    {
+      "id": "james-maddison",
+      "name": "James Maddison",
+      "qid": "Q135734923",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "sophia-smith",
+      "name": "Sophia Smith",
+      "qid": "Q7562922",
+      "reason": "no senior club spells in source"
+    }
+  ],
   "excludedSpells": [
     {
       "player": "Alfredo Di Stéfano",
@@ -36,7 +49,7 @@
       "reason": "The early magicJack statement appears to be a franchise-history conflation. The 2011 spell is kept; the 2002–04 record is excluded."
     }
   ],
-  "overlappingSpellCount": 94,
+  "overlappingSpellCount": 134,
   "thinPlayers": [
     {
       "id": "carles-puyol",
@@ -112,6 +125,31 @@
       "id": "wendie-renard",
       "name": "Wendie Renard",
       "spells": 1
+    },
+    {
+      "id": "gavi",
+      "name": "Gavi",
+      "spells": 1
+    },
+    {
+      "id": "rodrygo",
+      "name": "Rodrygo",
+      "spells": 1
+    },
+    {
+      "id": "lena-oberdorf",
+      "name": "Lena Oberdorf",
+      "spells": 1
+    },
+    {
+      "id": "lauren-james",
+      "name": "Lauren James",
+      "spells": 1
+    },
+    {
+      "id": "trinity-rodman",
+      "name": "Trinity Rodman",
+      "spells": 1
     }
   ],
   "clubsWithOnePlayer": [
@@ -156,24 +194,12 @@
       "name": "Znicz Pruszków"
     },
     {
-      "id": "chicago-fire",
-      "name": "Chicago Fire"
-    },
-    {
       "id": "hsk-zrinjski-mostar",
       "name": "Zrinjski Mostar"
     },
     {
       "id": "nk-inter-zapresic",
       "name": "NK Inter Zaprešić"
-    },
-    {
-      "id": "gnk-dinamo-zagreb",
-      "name": "Dinamo Zagreb"
-    },
-    {
-      "id": "lyon",
-      "name": "Lyon"
     },
     {
       "id": "club-nacional-de-football",
@@ -224,10 +250,6 @@
       "name": "Racing Club"
     },
     {
-      "id": "como",
-      "name": "Como"
-    },
-    {
       "id": "cagliari",
       "name": "Cagliari"
     },
@@ -246,10 +268,6 @@
     {
       "id": "queens-park-rangers",
       "name": "Queens Park Rangers"
-    },
-    {
-      "id": "burnley",
-      "name": "Burnley"
     },
     {
       "id": "olhanense",
@@ -312,10 +330,6 @@
       "name": "AEK Athens"
     },
     {
-      "id": "deportivo-de-a-coruna",
-      "name": "Deportivo de A Coruña"
-    },
-    {
       "id": "bunyodkor",
       "name": "F.C. Bunyodkor"
     },
@@ -338,10 +352,6 @@
     {
       "id": "swansea-city-a",
       "name": "Swansea City"
-    },
-    {
-      "id": "dc-united",
-      "name": "D.C. United"
     },
     {
       "id": "derby-county",
@@ -426,10 +436,6 @@
     {
       "id": "konyaspor",
       "name": "Konyaspor"
-    },
-    {
-      "id": "qatar",
-      "name": "Qatar SC"
     },
     {
       "id": "en-avant-de-guingamp",
@@ -564,24 +570,12 @@
       "name": "Blackburn Rovers"
     },
     {
-      "id": "newcastle-united",
-      "name": "Newcastle United"
-    },
-    {
       "id": "kispest-honved",
       "name": "Kispest-Honvéd"
     },
     {
-      "id": "millonarios",
-      "name": "Millonarios"
-    },
-    {
       "id": "club-atletico-huracan",
       "name": "Club Atlético Huracán"
-    },
-    {
-      "id": "junior-de-barranquilla",
-      "name": "Junior de Barranquilla"
     },
     {
       "id": "associacao-atletica-portuguesa",
@@ -656,24 +650,12 @@
       "name": "San Jose Earthquakes"
     },
     {
-      "id": "san-jose-earthquakes-q575370",
-      "name": "San Jose Earthquakes"
-    },
-    {
       "id": "auxerre",
       "name": "Auxerre"
     },
     {
-      "id": "montpellier-herault-sport-club",
-      "name": "Montpellier Hérault Sport Club"
-    },
-    {
       "id": "nimes-olympique",
       "name": "Nîmes Olympique"
-    },
-    {
-      "id": "leeds-united",
-      "name": "Leeds United"
     },
     {
       "id": "martigues",
@@ -682,10 +664,6 @@
     {
       "id": "bologna-1909",
       "name": "Bologna F.C. 1909"
-    },
-    {
-      "id": "ascoli-1898",
-      "name": "Ascoli Calcio 1898"
     },
     {
       "id": "malaga",
@@ -740,10 +718,6 @@
       "name": "Umeå IK"
     },
     {
-      "id": "tyreso-ff",
-      "name": "Tyresö FF"
-    },
-    {
       "id": "orlando-pride",
       "name": "Orlando Pride"
     },
@@ -768,10 +742,6 @@
       "name": "1. FFC Turbine Potsdam"
     },
     {
-      "id": "stab-k-kvinner",
-      "name": "Stabæk Fotball Kvinner"
-    },
-    {
       "id": "levante-women",
       "name": "Levante UD Women"
     },
@@ -782,14 +752,6 @@
     {
       "id": "manchester-city-w",
       "name": "Manchester City W.F.C."
-    },
-    {
-      "id": "liverpool-women",
-      "name": "Liverpool F.C. Women"
-    },
-    {
-      "id": "sunderland-a-women",
-      "name": "Sunderland A.F.C. Women"
     },
     {
       "id": "everton-women",
@@ -828,12 +790,292 @@
       "name": "Reading"
     },
     {
-      "id": "wolfsburg-q285131",
-      "name": "Wolfsburg"
+      "id": "vitoria-guimaraes",
+      "name": "Vitória de Guimarães"
     },
     {
-      "id": "manchester-united-w",
-      "name": "Manchester United W.F.C."
+      "id": "c-a-rentistas",
+      "name": "C.A. Rentistas"
+    },
+    {
+      "id": "boston-river",
+      "name": "Boston River"
+    },
+    {
+      "id": "club-atletico-penarol",
+      "name": "Club Atlético Peñarol"
+    },
+    {
+      "id": "vfb-stuttgart",
+      "name": "VfB Stuttgart"
+    },
+    {
+      "id": "es-troyes",
+      "name": "ES Troyes AC"
+    },
+    {
+      "id": "saint-etienne",
+      "name": "Saint-Étienne"
+    },
+    {
+      "id": "nice",
+      "name": "Nice"
+    },
+    {
+      "id": "club-athletico-paranaense",
+      "name": "Club Athletico Paranaense"
+    },
+    {
+      "id": "audax-sao-paulo-esporte-clube",
+      "name": "Audax São Paulo Esporte Clube"
+    },
+    {
+      "id": "aik-fotboll",
+      "name": "AIK Fotboll"
+    },
+    {
+      "id": "exeter-city",
+      "name": "Exeter City"
+    },
+    {
+      "id": "weston-super-mare-a",
+      "name": "Weston-super-Mare"
+    },
+    {
+      "id": "brentford",
+      "name": "Brentford"
+    },
+    {
+      "id": "defensa-y-justicia",
+      "name": "Defensa y Justicia"
+    },
+    {
+      "id": "independiente-del-valle",
+      "name": "Independiente del Valle"
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton & Hove Albion"
+    },
+    {
+      "id": "beerschot",
+      "name": "Beerschot"
+    },
+    {
+      "id": "empoli",
+      "name": "Empoli"
+    },
+    {
+      "id": "sion",
+      "name": "FC Sion"
+    },
+    {
+      "id": "verona",
+      "name": "Verona"
+    },
+    {
+      "id": "besiktas",
+      "name": "Beşiktaş"
+    },
+    {
+      "id": "palermo",
+      "name": "Palermo"
+    },
+    {
+      "id": "instituto-atletico-central-cordoba",
+      "name": "Instituto Atlético Central Córdoba"
+    },
+    {
+      "id": "wolves",
+      "name": "Wolves"
+    },
+    {
+      "id": "west-bromwich-albion",
+      "name": "West Bromwich Albion"
+    },
+    {
+      "id": "celta-vigo",
+      "name": "Celta Vigo"
+    },
+    {
+      "id": "brest",
+      "name": "Brest"
+    },
+    {
+      "id": "nantes",
+      "name": "Nantes"
+    },
+    {
+      "id": "bastia",
+      "name": "SC Bastia"
+    },
+    {
+      "id": "persib-bandung",
+      "name": "Persib Bandung"
+    },
+    {
+      "id": "panathinaikos",
+      "name": "Panathinaikos"
+    },
+    {
+      "id": "s-bail",
+      "name": "Səbail FK"
+    },
+    {
+      "id": "bolton-wanderers",
+      "name": "Bolton Wanderers"
+    },
+    {
+      "id": "hull-city-a",
+      "name": "Hull City"
+    },
+    {
+      "id": "borussia-neunkirchen",
+      "name": "Borussia Neunkirchen"
+    },
+    {
+      "id": "eintracht-frankfurt",
+      "name": "Eintracht Frankfurt"
+    },
+    {
+      "id": "pfc-cska-sofia",
+      "name": "PFC CSKA Sofia"
+    },
+    {
+      "id": "kashiwa-reysol",
+      "name": "Kashiwa Reysol"
+    },
+    {
+      "id": "fcsb",
+      "name": "FCSB"
+    },
+    {
+      "id": "sportul-studentesc-bucuresti",
+      "name": "FC Sportul Studențesc București"
+    },
+    {
+      "id": "farul-constanta",
+      "name": "SSC Farul Constanța"
+    },
+    {
+      "id": "estudiantes-de-la-plata",
+      "name": "Estudiantes de La Plata"
+    },
+    {
+      "id": "brandsen",
+      "name": "Brandsen"
+    },
+    {
+      "id": "coronel-bolognesi",
+      "name": "Coronel Bolognesi"
+    },
+    {
+      "id": "genoa",
+      "name": "Genoa"
+    },
+    {
+      "id": "club-leon",
+      "name": "Club León"
+    },
+    {
+      "id": "tampa-bay-mutiny",
+      "name": "Tampa Bay Mutiny"
+    },
+    {
+      "id": "miami-fusion",
+      "name": "Miami Fusion"
+    },
+    {
+      "id": "deportivo-independiente-medellin",
+      "name": "Deportivo Independiente Medellín"
+    },
+    {
+      "id": "colorado-rapids",
+      "name": "Colorado Rapids"
+    },
+    {
+      "id": "real-valladolid",
+      "name": "Real Valladolid"
+    },
+    {
+      "id": "deportivo-cali",
+      "name": "Deportivo Cali"
+    },
+    {
+      "id": "deportivo-la-coruna-brasil-futebol-clube",
+      "name": "Deportivo La Coruña Brasil Futebol Clube"
+    },
+    {
+      "id": "sagan-tosu",
+      "name": "Sagan Tosu"
+    },
+    {
+      "id": "figueirense-futebol-clube",
+      "name": "Figueirense Futebol Clube"
+    },
+    {
+      "id": "le-havre",
+      "name": "Le Havre"
+    },
+    {
+      "id": "quimper-kerfeunteun",
+      "name": "Quimper Kerfeunteun"
+    },
+    {
+      "id": "al-shamal-sports-club",
+      "name": "Al-Shamal Sports Club"
+    },
+    {
+      "id": "stocksbridge-park-steels",
+      "name": "Stocksbridge Park Steels"
+    },
+    {
+      "id": "halifax-town",
+      "name": "FC Halifax Town"
+    },
+    {
+      "id": "fleetwood-town",
+      "name": "Fleetwood Town"
+    },
+    {
+      "id": "us-cremonese",
+      "name": "US Cremonese"
+    },
+    {
+      "id": "sgs-essen",
+      "name": "SGS Essen"
+    },
+    {
+      "id": "kkpk-medyk-konin",
+      "name": "KKPK Medyk Konin"
+    },
+    {
+      "id": "atletico-de-madrid-femenino",
+      "name": "Atlético de Madrid Femenino"
+    },
+    {
+      "id": "bayern-munich-women",
+      "name": "FC Bayern Munich Women"
+    },
+    {
+      "id": "washington-spirit",
+      "name": "Washington Spirit"
+    },
+    {
+      "id": "rivers-angels",
+      "name": "Rivers Angels"
+    },
+    {
+      "id": "robo",
+      "name": "FC Robo"
+    },
+    {
+      "id": "dalian-quanjian",
+      "name": "Dalian Quanjian"
+    },
+    {
+      "id": "bay",
+      "name": "Bay"
     }
   ],
   "players": [
@@ -1830,6 +2072,342 @@
       "name": "Mary Earps",
       "spells": 7,
       "role": "GK"
+    },
+    {
+      "id": "gavi",
+      "qid": "Q108111889",
+      "name": "Gavi",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "raphinha",
+      "qid": "Q28861547",
+      "name": "Raphinha",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "ronald-araujo",
+      "qid": "Q56332606",
+      "name": "Ronald Araújo",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "federico-valverde",
+      "qid": "Q19509544",
+      "name": "Federico Valverde",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "rodrygo",
+      "qid": "Q42728914",
+      "name": "Rodrygo",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "antonio-rudiger",
+      "qid": "Q96755",
+      "name": "Antonio Rüdiger",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "gabriel-magalhaes",
+      "qid": "Q25175970",
+      "name": "Gabriel Magalhães",
+      "spells": 5,
+      "role": "DF"
+    },
+    {
+      "id": "william-saliba",
+      "qid": "Q56868118",
+      "name": "William Saliba",
+      "spells": 5,
+      "role": "DF"
+    },
+    {
+      "id": "bruno-guimaraes",
+      "qid": "Q58323172",
+      "name": "Bruno Guimarães",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "alexander-isak",
+      "qid": "Q23759917",
+      "name": "Alexander Isak",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "ollie-watkins",
+      "qid": "Q16911979",
+      "name": "Ollie Watkins",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "marcus-rashford",
+      "qid": "Q22951255",
+      "name": "Marcus Rashford",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "enzo-fernandez",
+      "qid": "Q96105248",
+      "name": "Enzo Fernández",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "moises-caicedo",
+      "qid": "Q87715532",
+      "name": "Moisés Caicedo",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "federico-dimarco",
+      "qid": "Q20204829",
+      "name": "Federico Dimarco",
+      "spells": 7,
+      "role": "DF"
+    },
+    {
+      "id": "dusan-vlahovic",
+      "qid": "Q23762815",
+      "name": "Dušan Vlahović",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "paulo-dybala",
+      "qid": "Q166317",
+      "name": "Paulo Dybala",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "gianluigi-donnarumma",
+      "qid": "Q20830808",
+      "name": "Gianluigi Donnarumma",
+      "spells": 3,
+      "role": "GK"
+    },
+    {
+      "id": "vitinha",
+      "qid": "Q66818509",
+      "name": "Vitinha",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "ousmane-dembele",
+      "qid": "Q20851003",
+      "name": "Ousmane Dembélé",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "nuno-mendes",
+      "qid": "Q96396963",
+      "name": "Nuno Mendes",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "leroy-sane",
+      "qid": "Q16499882",
+      "name": "Leroy Sané",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "serge-gnabry",
+      "qid": "Q59490",
+      "name": "Serge Gnabry",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "claude-makelele",
+      "qid": "Q184362",
+      "name": "Claude Makélélé",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "michael-essien",
+      "qid": "Q969520",
+      "name": "Michael Essien",
+      "spells": 8,
+      "role": "MF"
+    },
+    {
+      "id": "jay-jay-okocha",
+      "qid": "Q605817",
+      "name": "Jay-Jay Okocha",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "hristo-stoichkov",
+      "qid": "Q187125",
+      "name": "Hristo Stoichkov",
+      "spells": 9,
+      "role": "FW"
+    },
+    {
+      "id": "gheorghe-hagi",
+      "qid": "Q189892",
+      "name": "Gheorghe Hagi",
+      "spells": 7,
+      "role": "MF"
+    },
+    {
+      "id": "juan-sebastian-veron",
+      "qid": "Q46502",
+      "name": "Juan Sebastián Verón",
+      "spells": 12,
+      "role": "MF"
+    },
+    {
+      "id": "hernan-crespo",
+      "qid": "Q160206",
+      "name": "Hernán Crespo",
+      "spells": 9,
+      "role": "FW"
+    },
+    {
+      "id": "landon-donovan",
+      "qid": "Q202237",
+      "name": "Landon Donovan",
+      "spells": 8,
+      "role": "FW"
+    },
+    {
+      "id": "carlos-valderrama",
+      "qid": "Q204089",
+      "name": "Carlos Valderrama",
+      "spells": 12,
+      "role": "MF"
+    },
+    {
+      "id": "cesc-fabregas",
+      "qid": "Q17499",
+      "name": "Cesc Fàbregas",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "fernando-torres",
+      "qid": "Q42731",
+      "name": "Fernando Torres",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "roberto-firmino",
+      "qid": "Q602525",
+      "name": "Roberto Firmino",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "riyad-mahrez",
+      "qid": "Q8338725",
+      "name": "Riyad Mahrez",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "jamie-vardy",
+      "qid": "Q6147586",
+      "name": "Jamie Vardy",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "lena-oberdorf",
+      "qid": "Q56928666",
+      "name": "Lena Oberdorf",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "caroline-graham-hansen",
+      "qid": "Q5045087",
+      "name": "Caroline Graham Hansen",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "ewa-pajor",
+      "qid": "Q14436798",
+      "name": "Ewa Pajor",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "mapi-leon",
+      "qid": "Q26838555",
+      "name": "Mapi León",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "vivianne-miedema",
+      "qid": "Q2754626",
+      "name": "Vivianne Miedema",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "beth-mead",
+      "qid": "Q20706960",
+      "name": "Beth Mead",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "lauren-james",
+      "qid": "Q42416276",
+      "name": "Lauren James",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "trinity-rodman",
+      "qid": "Q97760769",
+      "name": "Trinity Rodman",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "asisat-oshoala",
+      "qid": "Q17747951",
+      "name": "Asisat Oshoala",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "jules-kounde",
+      "qid": "Q47170176",
+      "name": "Jules Koundé",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "frenkie-de-jong",
+      "qid": "Q19898898",
+      "name": "Frenkie de Jong",
+      "spells": 2,
+      "role": "MF"
     }
   ]
 }

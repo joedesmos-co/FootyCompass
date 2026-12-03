@@ -78,9 +78,14 @@ for (const batch of chunk(imageNames, 45)) {
   await new Promise((resolve) => setTimeout(resolve, 250));
 }
 
-const accepted = {};
-const rejected = [];
+const EXISTING = (() => {
+  try { return JSON.parse(fs.readFileSync(MANIFEST, 'utf8')); }
+  catch { return null; }
+})();
+const accepted = EXISTING?.players ? { ...EXISTING.players } : {};
+const rejected = EXISTING?.rejected ? [...EXISTING.rejected] : [];
 for (const player of players) {
+  if (accepted[player.id]) continue;
   if (MANUAL_REJECT.has(player.id)) {
     rejected.push({ id: player.id, reason: 'Manual quality rejection: visible watermark in portrait' });
     continue;

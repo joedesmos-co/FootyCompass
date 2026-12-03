@@ -32,6 +32,7 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
   const [selectedSlotId, setSelectedSlotId] = useState(null);
   const [query, setQuery] = useState('');
   const [roleFilter, setRoleFilter] = useState('');
+  const [nationalityFilter, setNationalityFilter] = useState('');
   const [status, setStatus] = useState(initial ? 'Preset loaded. Click any position to edit it.' : saved ? 'Saved lineup loaded from this browser.' : '');
   const [exporting, setExporting] = useState(false);
   const searchRef = useRef(null);
@@ -42,6 +43,7 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
   const playersBySlot = Object.fromEntries(slotDefs.map((slot) => [slot.id, slotIds[slot.id] ? getPlayer(slotIds[slot.id]) : null]));
   const selectedCount = Object.values(playersBySlot).filter(Boolean).length;
   const allClubs = useMemo(() => getClubProfileClubs(), []);
+  const nationalities = useMemo(() => [...new Set(players.map((player) => player.nationality).filter(Boolean))].sort(), []);
   const club = clubFilter ? getClub(clubFilter) : null;
 
   const pool = useMemo(() => {
@@ -50,6 +52,7 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
       .filter((player) => {
         if (clubFilter && !player.spells.some((spell) => spell.clubId === clubFilter)) return false;
         if (roleFilter && player.role !== roleFilter) return false;
+        if (nationalityFilter && player.nationality !== nationalityFilter) return false;
         if (q) {
           const haystack = normalizeSearch([player.name, player.nationality, ...(player.positions || []), ...(player.spells || []).map((s) => s.clubName)].join(' '));
           if (!haystack.includes(q)) return false;
@@ -64,12 +67,13 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
         }
         return a.name.localeCompare(b.name);
       });
-  }, [query, roleFilter, clubFilter, selectedSlot]);
+  }, [query, roleFilter, nationalityFilter, clubFilter, selectedSlot]);
 
   function selectSlot(slotId) {
     setSelectedSlotId(slotId);
     setQuery('');
     setRoleFilter('');
+    setNationalityFilter('');
     setStatus('');
     window.setTimeout(() => {
       searchRef.current?.focus();
@@ -219,6 +223,13 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
                   <select value={clubFilter} onChange={(event) => setClubFilter(event.target.value)}>
                     <option value="">All clubs</option>
                     {allClubs.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+                  </select>
+                </label>
+                <label>
+                  <span className="sr-only">Filter by nationality</span>
+                  <select value={nationalityFilter} onChange={(event) => setNationalityFilter(event.target.value)}>
+                    <option value="">All nationalities</option>
+                    {nationalities.map((nation) => <option key={nation} value={nation}>{nation}</option>)}
                   </select>
                 </label>
                 {clubFilter ? (

@@ -86,3 +86,13 @@ test.describe('lineup tools', () => {
     await expect(page.getByText('1/11 selected')).toBeVisible();
   });
 });
+
+test('lineup picker supports nationality filtering', async ({ page }) => {
+  await page.goto('/tools/xi-builder');
+  await waitForApp(page);
+  await page.locator('[class*="pitchSlot"]').first().click();
+  const nationality = page.getByLabel('Filter by nationality');
+  await expect(nationality).toBeVisible();
+  await nationality.selectOption('Argentina');
+  await expect(page.locator('[class*="pickerRow"]').first()).toContainText('Argentina');
+});

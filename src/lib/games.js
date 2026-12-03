@@ -1,3 +1,4 @@
+import { clubGuides } from '../content/articles.js';
 import {
   formatSpellRange,
   getClub,
@@ -311,7 +312,8 @@ export function createRandomMysteryRound(seed = Date.now()) {
 }
 
 export function getClubMasteryClubs() {
-  return getClubProfileClubs().filter((club) => club.playerCount >= 6);
+  const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
+  return getClubProfileClubs().filter((club) => club.playerCount >= 6 || (club.playerCount >= 3 && guideIds.has(club.id)));
 }
 
 function clubOption(club) {

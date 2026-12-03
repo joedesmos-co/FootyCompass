@@ -280,7 +280,7 @@ export default function ClubPage() {
                 <div>
                   <div className={styles.detailHead}><div><span className={styles.kicker}>Fan Guide</span><h2>The matchday guide</h2></div><p>Culture, rituals and a way in for a first visit.</p></div>
                   <div className={styles.guideLayout}>
-                    <div className={styles.guideBody}>{guide?.sections?.slice(3).map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
+                    <div className={styles.guideBody}>{(guide?.sections?.length > 4 ? guide.sections.slice(3) : guide?.sections)?.map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
                     <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>The short version</span><p className={styles.sideCopy}>{guide?.dek || 'A club guide is still being expanded for this club.'}</p><Link to={guide?.href || '/learn'} className={styles.sideLink}>Open in Learn →</Link></div></aside>
                   </div>
                 </div>

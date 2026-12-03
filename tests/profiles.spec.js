@@ -134,3 +134,24 @@ test.describe('club historical records', () => {
     await expect(page.getByText(/Partial|Complete in source/).first()).toBeVisible();
   });
 });
+
+test.describe('expanded cohort and guides', () => {
+  test('new cohort player renders portrait and sourced record', async ({ page }) => {
+    await page.goto('/players/gavi');
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Gavi');
+    await expect(page.locator('img[src="/images/players/gavi.jpg"]')).toBeVisible();
+    await page.getByRole('tab', { name: 'Statistics' }).click();
+    await expect(page.getByText('Season by season')).toBeVisible();
+  });
+
+  test('new fan guides are integrated into club files', async ({ page }) => {
+    await page.goto('/clubs/manchester-city');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'Fan Guide' }).click();
+    await expect(page.getByText('Identity and origins').first()).toBeVisible();
+    await page.goto('/learn/club-guides/manchester-city');
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Manchester City');
+  });
+});

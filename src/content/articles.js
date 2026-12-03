@@ -1,3 +1,5 @@
+import { expansionClubGuides } from './expansionGuides.js';
+
 // Editorial content for FootyCompass.
 // All articles are original copy. Factual claims are checked against the
 // sources listed on each article; club and player links point into the
@@ -1445,6 +1447,8 @@ export const rivalries = {
     { name: 'Florida derby', opponentId: 'orlando-city', description: 'Inter Miami vs Orlando City, the state’s growing rivalry.', source: 'https://en.wikipedia.org/wiki/Inter_Miami_CF' },
   ],
 };
+
+clubGuides.push(...expansionClubGuides);
 
 export const allArticles = [...clubGuides, ...historyFeatures, ...beginnerGuides];
 

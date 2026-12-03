@@ -875,7 +875,7 @@ async function resolvePlayers() {
       continue;
     }
     const entity = entityCache.get(best.id);
-    const name = entity.labels.en.value;
+    const name = entity.labels?.en?.value || best.label || seedName;
     resolved.push({
       seedName,
       seedSlug,
