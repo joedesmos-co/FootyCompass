@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:43:56.662Z",
+  "generatedAt": "2026-12-03T18:42:48.208Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -9,43 +9,43 @@
     "playerCareerTotalPlayers": 1,
     "playerInternationalStats": 1,
     "clubProfilesWithStadiumPhoto": 1,
-    "clubSeasonRecords": 75,
-    "clubSeasonClubs": 75,
-    "clubSeasonMatches": 19666,
-    "clubProfilesWithSeasonRecords": 66,
+    "clubSeasonRecords": 130,
+    "clubSeasonClubs": 130,
+    "clubSeasonMatches": 30515,
+    "clubProfilesWithSeasonRecords": 96,
     "clubAllTimeRecords": 0,
     "fanGuides": 10,
     "officialCrests": 0
   },
   "after": {
-    "players": 190,
-    "clubProfiles": 80,
-    "leagues": 9,
-    "playerPortraits": 173,
-    "portraitCoveragePct": 91.1,
-    "playerSeasonStatPlayers": 180,
-    "playerCareerTotalPlayers": 180,
-    "playerInternationalStats": 161,
-    "seasonRows": 3233,
-    "clubProfilesWithStadiumPhoto": 46,
+    "players": 307,
+    "clubProfiles": 125,
+    "leagues": 12,
+    "playerPortraits": 281,
+    "portraitCoveragePct": 91.5,
+    "playerSeasonStatPlayers": 287,
+    "playerCareerTotalPlayers": 287,
+    "playerInternationalStats": 265,
+    "seasonRows": 5003,
+    "clubProfilesWithStadiumPhoto": 55,
     "stadiumPhotosAccepted": 79,
-    "clubSeasonRecords": 75,
-    "clubSeasonClubs": 75,
-    "clubSeasonMatches": 19666,
-    "clubProfilesWithSeasonRecords": 66,
+    "clubSeasonRecords": 130,
+    "clubSeasonClubs": 130,
+    "clubSeasonMatches": 30515,
+    "clubProfilesWithSeasonRecords": 96,
     "clubAllTimeRecords": 0,
-    "fanGuides": 25,
+    "fanGuides": 40,
     "officialCrests": 0
   },
   "identityAndCareer": {
-    "playersWithQid": 190,
-    "playersWithBirthDate": 190,
-    "playersWithBirthPlace": 187,
-    "playersWithHeight": 189,
-    "playersWithNationality": 190,
-    "playersWithDatedSpells": 189,
-    "documentedSpells": 941,
-    "playersWithHonours": 127,
+    "playersWithQid": 307,
+    "playersWithBirthDate": 307,
+    "playersWithBirthPlace": 303,
+    "playersWithHeight": 306,
+    "playersWithNationality": 307,
+    "playersWithDatedSpells": 306,
+    "documentedSpells": 1569,
+    "playersWithHonours": 186,
     "playersWithoutPortrait": [
       {
         "id": "kevin-de-bruyne",
@@ -114,45 +114,86 @@
       {
         "id": "frenkie-de-jong",
         "name": "Frenkie de Jong"
+      },
+      {
+        "id": "rasmus-hojlund",
+        "name": "Rasmus Højlund"
+      },
+      {
+        "id": "kenan-yildiz",
+        "name": "Kenan Yıldız"
+      },
+      {
+        "id": "kenny-dalglish",
+        "name": "Kenny Dalglish"
+      },
+      {
+        "id": "ashley-cole",
+        "name": "Ashley Cole"
+      },
+      {
+        "id": "ronald-koeman",
+        "name": "Ronald Koeman"
+      },
+      {
+        "id": "isco",
+        "name": "Isco"
+      },
+      {
+        "id": "michel-platini",
+        "name": "Michel Platini"
+      },
+      {
+        "id": "emmanuel-petit",
+        "name": "Emmanuel Petit"
+      },
+      {
+        "id": "juan-mata",
+        "name": "Juan Mata"
       }
     ]
   },
   "clubs": {
-    "totalInGraph": 398,
-    "profiles": 80,
-    "withHonours": 93,
+    "totalInGraph": 543,
+    "profiles": 125,
+    "withHonours": 116,
     "withStadiumName": 54,
-    "withFoundingYear": 330,
-    "withSeasonRecords": 75,
-    "profilesWithFoundingYear": 55,
-    "profilesWithStadiumPhoto": 46,
-    "profilesWithSeasonRecords": 66,
-    "profilesWithGuide": 25,
-    "missingProfileCoverage": 318
+    "withFoundingYear": 456,
+    "withSeasonRecords": 130,
+    "profilesWithFoundingYear": 93,
+    "profilesWithStadiumPhoto": 55,
+    "profilesWithSeasonRecords": 96,
+    "profilesWithGuide": 40,
+    "missingProfileCoverage": 418
   },
   "portraits": {
-    "accepted": 173,
-    "rejected": 30,
+    "accepted": 281,
+    "rejected": 64,
     "licences": {
-      "CC BY 4.0": 13,
-      "CC BY-SA 4.0": 80,
-      "CC BY 3.0": 11,
-      "CC BY-SA 3.0": 17,
-      "CC BY 2.0": 20,
-      "CC BY-SA 2.0": 11,
-      "Public domain": 12,
-      "CC0": 4,
-      "CC BY 2.5": 2,
+      "CC BY 4.0": 24,
+      "CC BY-SA 4.0": 135,
+      "CC BY 3.0": 16,
+      "CC BY-SA 3.0": 34,
+      "CC BY 2.0": 27,
+      "CC BY-SA 2.0": 13,
+      "Public domain": 16,
+      "CC0": 8,
+      "CC BY 2.5": 3,
       "CC BY-SA 2.5 es": 1,
       "CC BY 3.0 br": 1,
-      "CC BY-SA 3.0 at": 1
+      "CC BY-SA 3.0 at": 2,
+      "CC BY-SA 3.0 nl": 1
     },
     "rejectedReasons": {
-      "Source image too small": 25,
+      "Source image too small": 47,
       "Licence not accepted: CC BY 3.0 br": 1,
       "Unsupported MIME: image/tiff": 1,
-      "Manual quality rejection: visible watermark in portrait": 2,
-      "Licence not accepted: Attribution": 1
+      "Manual quality rejection: visible watermark in portrait": 3,
+      "Licence not accepted: Attribution": 3,
+      "Download failed: The operation was aborted due to timeout": 1,
+      "Download failed: fetch failed": 1,
+      "Licence not accepted: GFDL 1.2": 1,
+      "Download failed: 429": 6
     },
     "manifest": "src/data/playerPortraits.json",
     "files": "public/images/players/",
@@ -181,8 +222,8 @@
     "note": "Three accepted venue images were manually rejected because the Wikidata venue image was historical or not the current ground."
   },
   "statistics": {
-    "cohortRequested": 190,
-    "imported": 180,
+    "cohortRequested": 307,
+    "imported": 287,
     "skipped": [
       {
         "id": "pele",
@@ -223,6 +264,46 @@
       {
         "id": "asisat-oshoala",
         "reason": "No club career table"
+      },
+      {
+        "id": "gary-lineker",
+        "reason": "No career total or season rows"
+      },
+      {
+        "id": "michael-owen",
+        "reason": "No career total or season rows"
+      },
+      {
+        "id": "carli-lloyd",
+        "reason": "No club career table"
+      },
+      {
+        "id": "alex-morgan",
+        "reason": "Could not identify total columns"
+      },
+      {
+        "id": "birgit-prinz",
+        "reason": "No club career table"
+      },
+      {
+        "id": "nadine-angerer",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "alexandra-popp",
+        "reason": "No club career table"
+      },
+      {
+        "id": "amandine-henry",
+        "reason": "No club career table"
+      },
+      {
+        "id": "jenni-hermoso",
+        "reason": "No club career table"
+      },
+      {
+        "id": "lindsey-horan",
+        "reason": "No club career table"
       }
     ],
     "source": {
@@ -237,8 +318,8 @@
         "Tables can be updated after retrieval; the revision ID is stored where available."
       ]
     },
-    "seasonRows": 3233,
-    "incompleteComponentRows": 695,
+    "seasonRows": 5003,
+    "incompleteComponentRows": 983,
     "incompleteExamples": [
       {
         "id": "kevin-de-bruyne",
@@ -304,7 +385,7 @@
     "duplicateSeasonClubKeys": [],
     "careerVersusLatestSeasonValidation": {
       "failures": [],
-      "checked": 180
+      "checked": 287
     },
     "currentClubConflicts": [
       {
@@ -318,6 +399,12 @@
         "datasetLastClub": "Paris Saint-Germain",
         "latestSeasonClub": "LA Galaxy",
         "latestClubId": "la-galaxy"
+      },
+      {
+        "id": "gerd-muller",
+        "datasetLastClub": "Fort Lauderdale Strikers (1977–83)",
+        "latestSeasonClub": "Fort Lauderdale Strikers",
+        "latestClubId": "fort-lauderdale-strikers-q6502565"
       },
       {
         "id": "george-weah",
@@ -381,7 +468,7 @@
       },
       {
         "id": "serge-gnabry",
-        "datasetLastClub": "Hoffenheim",
+        "datasetLastClub": "TSG 1899 Hoffenheim",
         "latestSeasonClub": "Bayern Munich",
         "latestClubId": "bayern-munich"
       },
@@ -414,9 +501,63 @@
         "datasetLastClub": "Manchester United W.F.C.",
         "latestSeasonClub": "Chelsea",
         "latestClubId": "chelsea"
+      },
+      {
+        "id": "joao-felix",
+        "datasetLastClub": "FCSB",
+        "latestSeasonClub": "Al-Nassr",
+        "latestClubId": "al-nassr"
+      },
+      {
+        "id": "alessandro-bastoni",
+        "datasetLastClub": "Parma",
+        "latestSeasonClub": "Inter Milan",
+        "latestClubId": "inter-milan"
+      },
+      {
+        "id": "weston-mckennie",
+        "datasetLastClub": "Leeds United",
+        "latestSeasonClub": "Juventus",
+        "latestClubId": "juventus"
+      },
+      {
+        "id": "edson-alvarez",
+        "datasetLastClub": "Fenerbahçe Istanbul",
+        "latestSeasonClub": "West Ham United",
+        "latestClubId": "west-ham-united"
+      },
+      {
+        "id": "endrick",
+        "datasetLastClub": "Lyon",
+        "latestSeasonClub": "Real Madrid",
+        "latestClubId": "real-madrid"
+      },
+      {
+        "id": "bobby-moore",
+        "datasetLastClub": "Seattle Sounders FC",
+        "latestSeasonClub": "Fulham",
+        "latestClubId": "fulham"
+      },
+      {
+        "id": "ashley-cole",
+        "datasetLastClub": "Derby County",
+        "latestSeasonClub": "LA Galaxy",
+        "latestClubId": "la-galaxy"
+      },
+      {
+        "id": "philipp-lahm",
+        "datasetLastClub": "VfB Stuttgart",
+        "latestSeasonClub": "Bayern Munich",
+        "latestClubId": "bayern-munich"
+      },
+      {
+        "id": "ronald-koeman",
+        "datasetLastClub": "GRC Groningen",
+        "latestSeasonClub": "Feyenoord",
+        "latestClubId": "feyenoord"
       }
     ],
-    "missingSeasonStats": 10,
+    "missingSeasonStats": 20,
     "manifest": "src/data/playerStats.generated.json",
     "importScript": "scripts/import-player-stats.mjs",
     "coverageNote": "Only players with a standard Wikipedia club/season table were imported. The profile uses the table total row; incomplete competition breakdowns are labelled “source total only”."
@@ -428,12 +569,12 @@
     "decision": "Rebuild statistics from Wikipedia with attribution and source revisions; do not use the archived stats."
   },
   "contradictionsAndGaps": [
-    "18 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
-    "17 players have no accepted portrait; profiles use an original type fallback.",
-    "695 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
-    "25 profile clubs have no founded year in the dataset.",
-    "344 clubs in the full graph have no recorded stadium name.",
-    "75 clubs have league records from OpenFootball 2021–2026 (19666 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
+    "28 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
+    "26 players have no accepted portrait; profiles use an original type fallback.",
+    "983 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
+    "32 profile clubs have no founded year in the dataset.",
+    "489 clubs in the full graph have no recorded stadium name.",
+    "130 clubs have league records from OpenFootball 2021–2026 (30515 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
     "No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.",
     "No live squads, fixtures, results or transfer data are included."
   ]

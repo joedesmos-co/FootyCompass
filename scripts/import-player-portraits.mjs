@@ -37,11 +37,20 @@ function chunk(list, size) {
 }
 
 async function api(url) {
-  const response = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
-  const text = await response.text();
-  if (!text.startsWith('{')) throw new Error(text.slice(0, 120));
-  return JSON.parse(text);
+  for (let attempt = 0; attempt < 7; attempt += 1) {
+    const response = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) });
+    if (response.ok) {
+      const text = await response.text();
+      if (!text.startsWith('{')) throw new Error(text.slice(0, 120));
+      return JSON.parse(text);
+    }
+    if (response.status === 429 || response.status >= 500) {
+      await new Promise((resolve) => setTimeout(resolve, 2500 * (attempt + 1)));
+      continue;
+    }
+    throw new Error(`${response.status} ${response.statusText}`);
+  }
+  throw new Error('Wikimedia API retry limit reached');
 }
 
 const players = DATASET.players.filter((player) => player.qid);
@@ -52,12 +61,13 @@ for (const batch of chunk(players.map((player) => player.qid), 50)) {
   url.searchParams.set('ids', batch.join('|'));
   url.searchParams.set('props', 'claims');
   url.searchParams.set('format', 'json');
-  const data = await api(url);
+  let data;
+  try { data = await api(url); } catch (error) { console.log('WARN Wikidata batch failed:', error.message); await new Promise((resolve) => setTimeout(resolve, 5000)); continue; }
   for (const [qid, entity] of Object.entries(data.entities || {})) {
     const image = entity.claims?.P18?.[0]?.mainsnak?.datavalue?.value;
     if (image) wikidata.set(qid, String(image).replace(/^File:/i, ''));
   }
-  await new Promise((resolve) => setTimeout(resolve, 250));
+  await new Promise((resolve) => setTimeout(resolve, 900));
 }
 
 const imageNames = [...new Set(wikidata.values())];
@@ -70,12 +80,13 @@ for (const batch of chunk(imageNames, 45)) {
   url.searchParams.set('iiprop', 'url|size|mime|extmetadata');
   url.searchParams.set('iiurlwidth', '640');
   url.searchParams.set('format', 'json');
-  const data = await api(url);
+  let data;
+  try { data = await api(url); } catch (error) { console.log('WARN Commons batch failed:', error.message); await new Promise((resolve) => setTimeout(resolve, 5000)); continue; }
   for (const page of Object.values(data.query?.pages || {})) {
     const info = page.imageinfo?.[0];
     if (info) commons.set(page.title.replace(/^File:/i, ''), { ...info, title: page.title });
   }
-  await new Promise((resolve) => setTimeout(resolve, 250));
+  await new Promise((resolve) => setTimeout(resolve, 900));
 }
 
 const EXISTING = (() => {
@@ -126,7 +137,13 @@ for (const player of players) {
   }
   const extension = info.mime === 'image/png' ? 'png' : 'jpg';
   const file = `/images/players/${player.id}.${extension}`;
-  const response = await fetch(thumbUrl, { headers: { 'User-Agent': UA } });
+  let response;
+  try {
+    response = await fetch(thumbUrl, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) });
+  } catch (error) {
+    rejected.push({ id: player.id, reason: `Download failed: ${error.message}`, imageName });
+    continue;
+  }
   if (!response.ok) {
     rejected.push({ id: player.id, reason: `Download failed: ${response.status}`, imageName });
     continue;

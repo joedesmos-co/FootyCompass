@@ -10,6 +10,16 @@ import { readJson, writeJson } from '../../lib/storage.js';
 import { normalizeSearch } from '../../lib/search.js';
 import styles from '../../styles/tools.module.css';
 
+function fitsSlot(player, slot) {
+  if (!player || !slot) return false;
+  if (player.role === slot.role) return true;
+  const target = normalizeSearch(roleLabel(slot.role));
+  return (player.positions || []).some((position) => {
+    const value = normalizeSearch(position);
+    return value === target || value.includes(target) || target.includes(value);
+  });
+}
+
 const ROLE_FILTERS = [
   { value: '', label: 'All roles' },
   { value: 'GK', label: 'GK' },
@@ -43,8 +53,13 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
   const playersBySlot = Object.fromEntries(slotDefs.map((slot) => [slot.id, slotIds[slot.id] ? getPlayer(slotIds[slot.id]) : null]));
   const selectedCount = Object.values(playersBySlot).filter(Boolean).length;
   const allClubs = useMemo(() => getClubProfileClubs(), []);
-  const nationalities = useMemo(() => [...new Set(players.map((player) => player.nationality).filter(Boolean))].sort(), []);
-  const club = clubFilter ? getClub(clubFilter) : null;
+  const nationalityCounts = useMemo(() => {
+    const counts = new Map();
+    for (const player of players) {
+      if (player.nationality) counts.set(player.nationality, (counts.get(player.nationality) || 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+  }, []);
 
   const pool = useMemo(() => {
     const q = normalizeSearch(query);
@@ -61,9 +76,13 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
       })
       .sort((a, b) => {
         if (selectedSlot) {
-          const aMatch = a.role === selectedSlot.role ? 0 : 1;
-          const bMatch = b.role === selectedSlot.role ? 0 : 1;
+          const aMatch = fitsSlot(a, selectedSlot) ? 0 : 1;
+          const bMatch = fitsSlot(b, selectedSlot) ? 0 : 1;
           if (aMatch !== bMatch) return aMatch - bMatch;
+          if (aMatch === 0) {
+            const honours = (b.honours?.length || 0) - (a.honours?.length || 0);
+            if (honours) return honours;
+          }
         }
         return a.name.localeCompare(b.name);
       });
@@ -83,9 +102,10 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
 
   function assign(playerId) {
     if (!selectedSlotId) return;
+    const existing = Object.keys(slotIds).find((key) => slotIds[key] === playerId && key !== selectedSlotId);
+    const displaced = existing ? getPlayer(slotIds[existing]) : null;
     setSlotIds((current) => {
       const next = { ...current };
-      const existing = Object.keys(next).find((key) => next[key] === playerId && key !== selectedSlotId);
       if (existing) {
         const currentPlayer = next[selectedSlotId];
         if (currentPlayer) next[existing] = currentPlayer;
@@ -94,7 +114,7 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
       next[selectedSlotId] = playerId;
       return next;
     });
-    setStatus(`${getPlayer(playerId)?.name || 'Player'} placed at ${selectedSlot?.label || 'the selected position'}.`);
+    setStatus(`${getPlayer(playerId)?.name || 'Player'} placed at ${selectedSlot?.label || 'the selected position'}.${displaced ? ` ${displaced.name} moved to the vacated slot.` : ''}`);
   }
 
   function removeSelected() {
@@ -222,26 +242,26 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
                   <span className="sr-only">Filter by club</span>
                   <select value={clubFilter} onChange={(event) => setClubFilter(event.target.value)}>
                     <option value="">All clubs</option>
-                    {allClubs.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
+                    {allClubs.map((item) => <option key={item.id} value={item.id}>{item.name} · {item.playerCount}</option>)}
                   </select>
                 </label>
                 <label>
                   <span className="sr-only">Filter by nationality</span>
                   <select value={nationalityFilter} onChange={(event) => setNationalityFilter(event.target.value)}>
                     <option value="">All nationalities</option>
-                    {nationalities.map((nation) => <option key={nation} value={nation}>{nation}</option>)}
+                    {nationalityCounts.map(([nation, count]) => <option key={nation} value={nation}>{nation} · {count}</option>)}
                   </select>
                 </label>
-                {clubFilter ? (
-                  <button type="button" className={styles.filterChip} onClick={() => setClubFilter('')}>
-                    {club?.name || 'Club filter'} ×
+                {clubFilter || roleFilter || nationalityFilter ? (
+                  <button type="button" className={styles.filterChip} onClick={() => { setClubFilter(''); setRoleFilter(''); setNationalityFilter(''); }}>
+                    Clear filters ×
                   </button>
                 ) : null}
               </div>
               <div className={styles.pickerList} aria-label="Available players">
                 {pool.slice(0, 90).map((player) => {
                   const currentSlotForPlayer = Object.keys(slotIds).find((key) => slotIds[key] === player.id && key !== selectedSlotId);
-                  const recommended = player.role === selectedSlot.role;
+                  const recommended = fitsSlot(player, selectedSlot);
                   return (
                     <button key={player.id} type="button" className={`${styles.pickerRow} ${currentSlotForPlayer ? styles.pickerRowInXi : ''} ${recommended ? styles.pickerRowRecommended : ''}`} onClick={() => assign(player.id)}>
                       <PlayerMark player={player} club={player.lastClubId ? getClub(player.lastClubId) : null} size="sm" />
@@ -256,7 +276,7 @@ export default function LineupBuilder({ mode = 'xi', initial = null, storageKey 
                 })}
                 {!pool.length ? <p className={styles.pickerEmpty}>No players match that search and filter combination.</p> : null}
               </div>
-              <p className={styles.pickerNote}>Showing {Math.min(pool.length, 90)} of {pool.length} matching players. Recommendations are based on the broad role recorded in the dataset.</p>
+              <p className={styles.pickerNote}>Showing {Math.min(pool.length, 90)} of {pool.length} matching players. Recommendations use the broad role and listed positions; honours break ties. Any player can still fill any slot.</p>
             </>
           ) : (
             <div className={styles.pickerIdle}>

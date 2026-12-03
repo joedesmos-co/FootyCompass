@@ -57,7 +57,7 @@ The import script is `scripts/import-player-stats.mjs`; the machine-readable sna
 ## Excluded assets
 
 - Official club crests and league logos — trademarks; no permission.
-- Official player portraits and club media — no licence.
+- Unlicensed official player portraits and club media — not used; licensed Commons portraits are listed below.
 - Transfermarkt, FBref, StatsBomb and other restricted databases — not scraped or redistributed.
 - AI-generated player faces and invented statistics — excluded by product policy.
 - Generic stock imagery — not needed for Phase 1; any future use must enter this manifest first.
@@ -76,14 +76,15 @@ Two maintainable manifests extend the approved production imagery:
 
 | Manifest | Assets | Policy |
 |---|---|---|
-| `src/data/playerPortraits.json` + `public/images/players/` | 129 portraits for 142 players (90.8%) | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; 480px JPEG; contact-sheet review; one manual watermark rejection; per-profile credit |
-| `src/data/stadiumPhotos.json` + `public/images/stadiums/` | 79 stadium/venue photographs, covering 39 of 68 indexable club profiles | Wikidata P115 home venue then P18; same licence policy; manual rejection of historical/wrong venue images; club caption credit |
+| `src/data/playerPortraits.json` + `public/images/players/` | 281 portraits for 307 players (91.5%); 96px directory thumbnails in `public/images/players/thumbs/` | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; 480px JPEG; 96px thumbnails for lists; per-profile credit |
+| `src/data/stadiumPhotos.json` + `public/images/stadiums/` | 79 stadium/venue photographs, covering 55 of 125 indexable club profiles | Wikidata P115 home venue then P18; same licence policy; manual rejection of historical/wrong venue images; club caption credit |
 
 ### Acquisition scripts
 
 - `scripts/import-player-portraits.mjs`
 - `scripts/import-stadium-photos.mjs`
 - `scripts/import-player-stats.mjs`
+- `scripts/normalize-club-identities.mjs`
 - `scripts/audit-data-coverage.mjs`
 
 The pipelines are rate-limited and store source URLs, Commons titles, authors, licences, dimensions, retrieval dates, identifiers and rejection reasons. They do not import restricted sources or paid assets.

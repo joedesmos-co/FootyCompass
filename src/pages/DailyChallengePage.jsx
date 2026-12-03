@@ -15,6 +15,8 @@ const TYPE_LABEL = {
   league: 'League knowledge',
   birth: 'Birth year',
   'club-player': 'Club identity',
+  'club-honour': 'Honours',
+  'club-stadium': 'Home ground',
 };
 
 function formatUtcDate(dateKey) {
@@ -46,7 +48,7 @@ export default function DailyChallengePage() {
   const [current, setCurrent] = useState(0);
   const [answers, setAnswers] = useState(() => (hasSavedToday ? saved.answers : []));
   const [finished, setFinished] = useState(() => hasSavedToday);
-  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.dailyStreak, { current: 0, best: 0, lastDate: null }));
+  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.dailyStreak, { current: 0, best: 0, bestScore: 0, lastDate: null }));
   const [now, setNow] = useState(() => Date.now());
   const [feedback, setFeedback] = useState(null);
   const completedToday = finished || hasSavedToday;
@@ -79,13 +81,17 @@ export default function DailyChallengePage() {
       total,
       completedAt: new Date().toISOString(),
     });
-    const previous = readJson(STORAGE_KEYS.dailyStreak, { current: 0, best: 0, lastDate: null });
-    let nextCurrent = 1;
-    if (previous.lastDate === today) nextCurrent = previous.current || 1;
-    else if (previous.lastDate === yesterdayKey(today)) nextCurrent = (previous.current || 0) + 1;
+    const previous = readJson(STORAGE_KEYS.dailyStreak, { current: 0, best: 0, bestScore: 0, lastDate: null });
+    let nextCurrent = 0;
+    if (finalScore >= 3) {
+      if (previous.lastDate === today) nextCurrent = previous.current || 1;
+      else if (previous.lastDate === yesterdayKey(today)) nextCurrent = (previous.current || 0) + 1;
+      else nextCurrent = 1;
+    }
     const nextStreak = {
       current: nextCurrent,
       best: Math.max(previous.best || 0, nextCurrent),
+      bestScore: Math.max(previous.bestScore || 0, finalScore),
       lastDate: today,
     };
     setStreak(nextStreak);
@@ -102,7 +108,7 @@ export default function DailyChallengePage() {
     setFeedback(null);
   }
 
-  const shareText = `FootyCompass Daily · ${formatUtcDate(today)}\n${getShareGrid(answers.map((item) => Boolean(item?.correct)))} ${score}/${total}\nA shared football challenge · footycompass.com/play/daily`;
+  const shareText = `FootyCompass Daily · ${formatUtcDate(today)}\n${getShareGrid(answers.map((item) => Boolean(item?.correct)))} ${score}/${total}\nStreak ${streak.current || 0} · footycompass.com/play/daily`;
 
   return (
     <>
@@ -124,7 +130,8 @@ export default function DailyChallengePage() {
               <ul>
                 <li>{total} questions, mixed formats.</li>
                 <li>Immediate feedback and explanations.</li>
-                <li>Streak and completion stored locally.</li>
+                <li>A score of 3/5 or better extends the streak.</li>
+                <li>Streak, best score and completion stay in this browser.</li>
                 <li>Share a spoiler-free grid.</li>
               </ul>
             </SideCard>
@@ -132,6 +139,7 @@ export default function DailyChallengePage() {
               <div className={styles.dailySummary}>
                 <div className={styles.dailySummaryRow}><span>Current streak</span><span>{streak.current || 0} days</span></div>
                 <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0} days</span></div>
+                <div className={styles.dailySummaryRow}><span>Best score</span><span>{streak.bestScore || 0}/{total}</span></div>
                 <div className={styles.dailySummaryRow}><span>Today</span><span>{completedToday ? 'Completed' : 'Available'}</span></div>
               </div>
               <p className={styles.dailyResultNote}>No account. No server-side score. Clearing site data resets the streak.</p>
@@ -180,7 +188,7 @@ export default function DailyChallengePage() {
                   </div>
                 ))}
               </div>
-              <p className={styles.dailyResultNote}>Streak: {streak.current || 1} day{streak.current === 1 ? '' : 's'} · Best: {streak.best || 1}. The grid is spoiler-free; the explanations stay on this page.</p>
+              <p className={styles.dailyResultNote}>Streak: {streak.current || 0} day{streak.current === 1 ? '' : 's'} · Best: {streak.best || 0} · Best score: {streak.bestScore || score}/{total}. A 3/5 or better keeps the streak alive. The grid is spoiler-free; the explanations stay on this page.</p>
             </GameResult>
           </div>
         ) : question ? (

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import Seo from '../components/layout/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
 import LineupBuilder from '../components/tools/LineupBuilder.jsx';
-import { getClub, getClubProfileClubs, getNationalityCounts } from '../lib/football.js';
+import { getClub, getClubProfileClubs, getNationalityCounts, players } from '../lib/football.js';
 import { allTimePreset, blankPreset, clubPreset, nationalityPreset } from '../lib/presets.js';
 import { STORAGE_KEYS } from '../lib/storage.js';
 import styles from '../styles/tools.module.css';
@@ -94,7 +94,7 @@ export default function DreamTeamPage() {
             <div className={`${styles.presetCard} ${mode === 'blank' ? styles.presetActive : ''}`}>
               <span className={styles.presetNumber}>04</span>
               <h3>Blank canvas</h3>
-              <p>No preset, no filter, no assumptions. Pick a formation and build from all 142 players in coverage.</p>
+              <p>No preset, no filter, no assumptions. Pick a formation and build from all {players.length} players in coverage.</p>
               <button type="button" className={styles.presetButton} onClick={() => { setMode('blank'); apply(blankPreset(), 'Blank dream team'); }}>Start blank →</button>
             </div>
           </div>
@@ -118,7 +118,7 @@ export default function DreamTeamPage() {
           <div className={styles.dreamFootStats}>
             <div><strong>{clubs.length}</strong><span>club presets</span></div>
             <div><strong>{nationalities.length}</strong><span>nationality presets</span></div>
-            <div><strong>142</strong><span>players in pool</span></div>
+            <div><strong>{players.length}</strong><span>players in pool</span></div>
           </div>
         </div>
       </div>

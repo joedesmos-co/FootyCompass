@@ -100,6 +100,12 @@ test.describe('expanded data coverage', () => {
     await waitForApp(page);
     const portraits = page.locator('img[src^="/images/players/"]');
     await expect(portraits.first()).toBeVisible();
+    for (let i = 0; i < 8 && (await portraits.count()) < 120; i += 1) {
+      const more = page.getByRole('button', { name: /Show \d+ more players/ });
+      if (!(await more.count())) break;
+      await more.first().click({ force: true });
+      await page.waitForTimeout(350);
+    }
     expect(await portraits.count()).toBeGreaterThanOrEqual(120);
     const sources = await portraits.evaluateAll((nodes) => nodes.map((node) => node.getAttribute('src')));
     expect(sources.every((src) => src?.startsWith('/images/players/'))).toBe(true);
@@ -143,6 +149,25 @@ test.describe('expanded cohort and guides', () => {
     await expect(page.locator('img[src="/images/players/gavi.jpg"]')).toBeVisible();
     await page.getByRole('tab', { name: 'Statistics' }).click();
     await expect(page.getByText('Season by season')).toBeVisible();
+  });
+
+  test('a club without a guide shows a useful fallback', async ({ page }) => {
+    await page.goto('/clubs/atletico-madrid');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'History' }).click();
+    await expect(page.getByText('Recorded identity').first()).toBeVisible();
+    await page.getByRole('tab', { name: 'Fan Guide' }).click();
+    await expect(page.getByText('No dedicated guide yet').first()).toBeVisible();
+    await expect(page.getByText('Browse all 40 club guides').first()).toBeVisible();
+  });
+
+  test('new three-section guides render in full in the club tab', async ({ page }) => {
+    await page.goto('/clubs/everton');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'Fan Guide' }).click();
+    await expect(page.getByText('Identity and origins').first()).toBeVisible();
+    await expect(page.getByText('The eras that made the club').first()).toBeVisible();
+    await expect(page.getByText('Rivalries and matchday').first()).toBeVisible();
   });
 
   test('new fan guides are integrated into club files', async ({ page }) => {

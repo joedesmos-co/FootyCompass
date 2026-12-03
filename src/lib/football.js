@@ -74,7 +74,7 @@ export function hasClubProfile(club) {
     count >= CLUB_PROFILE_MIN_PLAYERS ||
     GUIDE_CLUB_IDS.has(club.id) ||
     (count >= 3 && (Boolean(rivalries[club.id]?.length) || Boolean(club.honours?.length))) ||
-    (count >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3)
+    (count >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5)
   );
 }
 

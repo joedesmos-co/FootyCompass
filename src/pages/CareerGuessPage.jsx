@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import GameShell, { SideCard, GameProgress, GameFeedback, GameResult, GameLinks } from '../components/games/GameShell.jsx';
@@ -9,16 +9,19 @@ import ClubMark from '../components/ui/ClubMark.jsx';
 import { Button } from '../components/ui/Button.jsx';
 import {
   checkTypedAnswer,
+  compareCareerGuess,
   createRandomCareerRound,
+  findPlayerByAnswer,
   getAnswerSuggestions,
   getCareerGuessPool,
 } from '../lib/games.js';
+import { readJson, writeJson, STORAGE_KEYS } from '../lib/storage.js';
 import { getClub, getPlayer } from '../lib/football.js';
 import styles from '../styles/games.module.css';
 
 const DIFFICULTIES = {
-  easy: { label: 'Easy', clues: 6, attempts: 4, hints: 3, base: 50 },
-  normal: { label: 'Normal', clues: 5, attempts: 3, hints: 2, base: 75 },
+  easy: { label: 'Easy', clues: 6, attempts: 4, hints: 4, base: 50 },
+  normal: { label: 'Normal', clues: 5, attempts: 3, hints: 3, base: 75 },
   hard: { label: 'Hard', clues: 3, attempts: 2, hints: 0, base: 100 },
 };
 
@@ -30,7 +33,9 @@ function scoreFor(difficulty, wrongAttempts, hintsUsed) {
 export default function CareerGuessPage() {
   const [difficulty, setDifficulty] = useState('normal');
   const [seed, setSeed] = useState(() => Date.now());
-  const round = useMemo(() => createRandomCareerRound(seed), [seed]);
+  const recentRef = useRef(readJson(STORAGE_KEYS.careerRecent, []));
+  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.careerStreak, { current: 0, best: 0 }));
+  const round = useMemo(() => createRandomCareerRound(seed, difficulty, recentRef.current), [seed, difficulty]);
   const player = getPlayer(round.playerId);
   const config = DIFFICULTIES[difficulty];
   const [guess, setGuess] = useState('');
@@ -54,6 +59,18 @@ export default function CareerGuessPage() {
     setRevealedHints([]);
   }
 
+  function finishRound(won) {
+    const ids = [player.id, ...recentRef.current.filter((id) => id !== player.id)].slice(0, 12);
+    recentRef.current = ids;
+    writeJson(STORAGE_KEYS.careerRecent, ids);
+    setStreak((previous) => {
+      const current = won ? (previous.current || 0) + 1 : 0;
+      const next = { current, best: Math.max(previous.best || 0, current) };
+      writeJson(STORAGE_KEYS.careerStreak, next);
+      return next;
+    });
+  }
+
   function submit(event, explicitValue) {
     event?.preventDefault();
     if (status !== 'playing') return;
@@ -62,6 +79,7 @@ export default function CareerGuessPage() {
     const result = checkTypedAnswer(value, player, getCareerGuessPool());
     if (result.correct) {
       setStatus('won');
+      finishRound(true);
       setFeedback({ correct: true, title: 'That is the player', body: `${player.name} — ${player.spells.map((s) => s.clubName).join(' → ')}.` });
       setGuess('');
       return;
@@ -77,14 +95,17 @@ export default function CareerGuessPage() {
     const nextWrong = wrongAttempts + 1;
     setWrongAttempts(nextWrong);
     setGuess('');
+    const guessedPlayer = findPlayerByAnswer(value, getCareerGuessPool());
+    const comparison = guessedPlayer ? compareCareerGuess(guessedPlayer, player) : [];
     if (nextWrong >= config.attempts) {
       setStatus('lost');
-      setFeedback({ correct: false, title: 'Out of attempts', body: `The answer was ${player.name}.` });
+      finishRound(false);
+      setFeedback({ correct: false, title: 'Out of attempts', body: `The answer was ${player.name}. ${comparison.join(' ')}`.trim() });
     } else {
       setFeedback({
         correct: false,
         title: 'Not quite',
-        body: `${config.attempts - nextWrong} ${config.attempts - nextWrong === 1 ? 'attempt' : 'attempts'} left. Check the order of the clubs and the eras.`,
+        body: `${config.attempts - nextWrong} ${config.attempts - nextWrong === 1 ? 'attempt' : 'attempts'} left. ${comparison.length ? comparison.join(' ') : 'Check the order of the clubs and the eras.'}`,
       });
     }
   }
@@ -139,6 +160,13 @@ export default function CareerGuessPage() {
               </div>
               <p style={{ marginTop: '0.7rem' }}>{config.clues} clubs · {config.attempts} attempts · {config.hints} hints. Easy starts with the full path; hard trims it to three clues.</p>
             </SideCard>
+            <SideCard eyebrow="Your run" title="Keep the streak alive.">
+              <div className={styles.dailySummary}>
+                <div className={styles.dailySummaryRow}><span>Current streak</span><span>{streak.current || 0}</span></div>
+                <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0}</span></div>
+              </div>
+              <p className={styles.dailyResultNote}>A win extends the streak; a lost round resets it. Stored only in this browser.</p>
+            </SideCard>
             <SideCard eyebrow="Data note" title="A spell is not a rumour.">
               <p>Clubs are ordered by the start date recorded in Wikidata. Loans, youth spells and reserve teams are handled separately or excluded. <Link to="/sources">Read the data policy →</Link></p>
             </SideCard>
@@ -147,7 +175,7 @@ export default function CareerGuessPage() {
       >
         <div className={styles.progress}>
           <span>Round in progress</span>
-          <span>{config.label} · {wrongAttempts}/{config.attempts} attempts used</span>
+          <span>{config.label} · {wrongAttempts}/{config.attempts} attempts used · streak {streak.current} (best {streak.best})</span>
         </div>
 
         <div className={styles.cluePanel}>
@@ -164,7 +192,7 @@ export default function CareerGuessPage() {
                   <ClubMark club={club || { name: clue.clubName }} size={34} />
                   <span>
                     <span className={styles.clueClub}>{clue.clubName}</span>
-                    <span className={styles.clueRange}> · {clue.range}</span>
+                    <span className={styles.clueRange}> · {clue.range}{clue.clubCountry ? ` · ${clue.clubCountry}` : ''}</span>
                   </span>
                 </div>
               );
@@ -194,6 +222,9 @@ export default function CareerGuessPage() {
                 </button>
                 <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || revealedHints.includes('birth')} onClick={() => revealHint('birth')}>
                   {revealedHints.includes('birth') ? `Born ${round.hints.birthYear}` : 'Reveal birth year'}
+                </button>
+                <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || revealedHints.includes('shape')} onClick={() => revealHint('shape')}>
+                  {revealedHints.includes('shape') ? round.hints.careerShape : 'Reveal career shape'}
                 </button>
               </div>
             ) : <p className={styles.answerHint}>Hard mode has no hints.</p>}

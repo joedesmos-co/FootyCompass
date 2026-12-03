@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { rivalries } from '../src/content/articles.js';
 
 const file = fileURLToPath(new URL('../src/data/football.json', import.meta.url));
 export const data = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -57,6 +58,28 @@ export function correctOptionIndex(prompt, optionTexts) {
   }
   if ((match = prompt.match(/^Which of these clubs plays in the (.+)\?/))) {
     return options.findIndex((option) => clubsByName.get(option)?.leagueName === match[1]);
+  }
+  if ((match = prompt.match(/^Which of these competitions has (.+) won\?/))) {
+    const club = clubsByName.get(match[1]);
+    return options.findIndex((option) => (club?.honours || []).some((honour) => honour.competition === option));
+  }
+  if ((match = prompt.match(/^Which club is a documented rival of (.+)\?/))) {
+    const club = clubsByName.get(match[1]);
+    const rivalIds = new Set((rivalries[club?.id] || []).map((rival) => rival.opponentId));
+    return options.findIndex((option) => rivalIds.has(clubsByName.get(option)?.id));
+  }
+  if ((match = prompt.match(/^Which season is recorded as a (.+) title for (.+)\?/))) {
+    const club = clubsByName.get(match[2]);
+    const competition = match[1];
+    return options.findIndex((option) => (club?.honours || []).some((honour) => honour.competition === competition && (honour.seasons || []).some((season) => season.label === option)));
+  }
+  if ((match = prompt.match(/^Which stadium is (.+)’s recorded home\?/))) {
+    const club = clubsByName.get(match[1]);
+    return options.findIndex((option) => option === club?.stadium);
+  }
+  if ((match = prompt.match(/^In which year was (.+) founded\?/))) {
+    const club = clubsByName.get(match[1]);
+    return options.findIndex((option) => option === String(club?.foundedYear));
   }
   return -1;
 }

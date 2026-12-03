@@ -221,7 +221,7 @@ export default function PlayerPage() {
           <header className={styles.identity}>
             <div className={styles.portraitWrap}>
               {portrait ? (
-                <img className={styles.portrait} src={portrait.file} alt={`${player.name} portrait`} loading="lazy" decoding="async" width={portrait.thumbWidth || undefined} height={portrait.thumbHeight || undefined} />
+                <img className={styles.portrait} src={portrait.file} alt={`${player.name} portrait`} loading="eager" fetchpriority="high" decoding="async" width={portrait.thumbWidth || undefined} height={portrait.thumbHeight || undefined} />
               ) : (
                 <div className={styles.portraitFallback}><PlayerMark player={player} club={club} size="lg" /><span>Portrait not licensed</span></div>
               )}

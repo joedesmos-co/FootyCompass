@@ -1,157 +1,160 @@
 # Release readiness assessment
 
-Status: **local release candidate — not deployed, not merged, not approved for production.**
-Assessment date: 29 November 2026. This assessment covers the Rebirth production baseline. The separate noindex design lab is documented in `docs/REDESIGN_CULTURE.md` and is not part of the production release.
+Status: **private-beta candidate — not merged, not pushed, not deployed.**
+Assessment date: 3 December 2026.
 
 ## Verdict
 
-The rebuild is a coherent, working football product with a sourced data foundation, four functional games, a real lineup builder with PNG export, an original editorial library, static prerendering, redirects, sitemaps and a broad Playwright suite.
+FootyCompass is ready for a controlled private beta with real football fans. It is not ready for an unqualified public launch.
 
-It is **not** a finished commercial launch:
+The product now has:
 
-- the previous production site has not been replaced;
-- no deployment, merge or force-push has been performed;
-- visual approval by a human is still required;
-- AdSense approval is not claimed and no advertising is enabled;
-- a manual WCAG/screen-reader review and field performance test are still outstanding;
-- the dataset is intentionally curated, not a complete football database.
+- 307 curated players with dated career spells and source links;
+- 125 indexable club profiles and 12 league profiles;
+- 40 original club guides integrated into club pages and Club Mastery;
+- 281 licence-checked portraits (91.5%) and 287 sourced career tables (93.5%);
+- 130 clubs with 30,515 match-derived league-season records;
+- four games with new validated question variants and local streaks;
+- a working XI builder with club/nationality filters, swaps, saves and PNG export;
+- a full browser test matrix, static audit, accessibility scan and private-beta checklist.
 
-## Completed feature inventory
+The remaining blockers are listed at the end. They are honest gaps, not hidden failures.
 
-### Explore
-- [x] Universal search with accents, partial names and typo tolerance
-- [x] Keyboard search dialog with focus trap
-- [x] Player directory with role, game, nation and sort filters
-- [x] Club directory with league/sort filters
-- [x] League directory with title leaders
-- [x] Player profiles with identity, positions, nationality, last recorded club, honours and source
-- [x] Interactive career timelines
-- [x] Documented teammate overlaps with 18th-birthday floor
-- [x] Same club, different era separated from teammate claims
-- [x] Club profiles with coverage snapshot, honours, rivalries, legends and guide links
-- [x] League profiles with context, clubs, players and title history
-- [x] Connection explorer and direct-link finder
-- [x] Two-step connection paths
-- [x] Honest empty states and source notes
+## Coverage against the pre-beta targets
 
-### Play
-- [x] Career Guess with three difficulties, hints, fair matching, feedback and replay
-- [x] Mystery Player with progressive clues, reveal costs, hints, matching and replay
-- [x] Club Mastery with 17 supported clubs, 5/10 questions, generated options and explanations
-- [x] Daily Challenge with deterministic UTC date key, immediate play, scoring, local completion, local streaks and spoiler-free share grid
-- [x] Instructions, progress, incorrect/correct feedback, results and mobile controls on all four
+| Target | Target | Actual | Status |
+|---|---:|---:|---|
+| Players | 300 | **307** | Met |
+| Useful club profiles | 100 | **125 indexable** | Met |
+| League profiles | 12 | **12** | Met |
+| Original club guides | 40 | **40** | Met |
+| Portrait coverage | >90% | **91.5%** | Met |
+| Statistics coverage | >90% | **93.5%** | Met |
 
-### Tools
-- [x] Seven formations
-- [x] Eleven selectable positions
-- [x] Searchable player pool with role/club filters
-- [x] Position-aware recommendations without restrictions
-- [x] Replace, remove, clear and swap behavior
-- [x] Custom team title
-- [x] Local save and reload
-- [x] 1200×1600 PNG export with title, formation, marks, names and branding
-- [x] Dream Team all-time, club legends, nationality and blank presets
-- [x] Touch selection tested
-- [x] No official crests or photographs in exports
+The full graph contains 543 clubs and 1,556 dated spells. Thin clubs remain visible through player timelines but are not given standalone indexable pages.
 
-### Learn
-- [x] 10 original club guides
-- [x] 6 original history/legends features
-- [x] 8 original beginner guides
-- [x] Source lists, related players/clubs and internal discovery links
-- [x] Editorial standards and corrections route
+## Player and data quality
 
-### Trust, SEO and operations
-- [x] About, Contact, Privacy, Terms, Data Sources, Editorial Standards
-- [x] Data freshness and conflict exclusions documented
-- [x] Downloadable JSON snapshot
-- [x] 253 prerendered routes; 240 indexable
-- [x] Unique titles/descriptions, canonical URLs, OG/Twitter, JSON-LD
-- [x] XML sitemap, robots, headers, redirects, 404
-- [x] 47 legacy player redirects, 85 club redirects, 8 league redirects
-- [x] No ad code, no analytics, no accounts
-- [x] npm audit production: 0 vulnerabilities
+- 25-player independent verification sample in `docs/INDEPENDENT_VERIFICATION.md`.
+- 17 club-season rows checked against official tables/RSSSF, including three points-deduction cases.
+- Corrections applied: Alexia Putellas international total, Sam Kerr federation cap count, Everton/Nottingham Forest/Juventus deduction-aware positions.
+- Duplicate men’s/women’s and different-era club entities now have distinct names and slugs; no duplicate titles remain.
+- 983 season rows with source-only competition columns are labelled “Source total only.”
+- 20 players have no compatible career table and show an explicit unavailable state.
+- 26 players have no accepted portrait and use the original type fallback.
+
+## Games
+
+| Game | What changed | Pool / variants |
+|---|---|---|
+| Career Guess | Difficulty-specific player pools, career-shape hint, richer club-country clues, comparison feedback, recent-player memory, local streak | 208 eligible careers; 126 Easy / 154 Normal / 70 Hard |
+| Mystery Player | Progressive clues now include birthplace, club countries and sourced career totals; career-shape hint; difficulty pools; recent-player memory; local streak | 281 eligible players; 187 Easy / 168 Normal / 84 Hard |
+| Club Mastery | New honours, rivalry, title-season, stadium and founding-year questions; guide-supported clubs; mixed 5/10-question sets; explanations | 53 supported clubs, subject to depth |
+| Daily Challenge | Date-deterministic set now includes club honours or home-ground variants; 3/5 streak threshold; best score; spoiler-free share text | 5 questions/day, mixed types |
+
+All four remain local-first. No account, server-side leaderboard or paid API is used.
+
+## XI builder
+
+- Club, nationality and role filters.
+- Search across names, nations, positions and clubs.
+- Recommendations use broad role and listed positions; honours break ties.
+- Swapping a player already in the XI is explained and preserves the count.
+- Seven formations; players preserved in order when the formation changes.
+- Local save/reload and 1200×1600 PNG export.
+- Club legends, nationality, all-time and blank Dream Team presets.
+- Export uses original typographic marks, not official crests or player photographs.
+
+## Imagery and identity
+
+- 281 player portraits under CC0/PD/CC BY/CC BY-SA, with attribution.
+- 79 accepted stadium/venue photographs; 55 indexable profiles use one.
+- 96px directory thumbnails generated to avoid serving 480px portraits in lists.
+- Official crests remain excluded. `docs/CREST_LICENSING.md` records the licensing options, limitations and the decision not to purchase or import unverified assets.
+- Original circular monograms remain in the UI and exports.
+
+## UX audit — confirmed fixes
+
+1. **Player directory pagination.** 307 rows and 281 portraits were slow and created excessive scrolling. The directory now shows 60 players at a time with “Show more”.
+2. **Club directory pagination.** 125 profile cards now load 48 at a time.
+3. **Empty club History/Fan Guide panels.** Clubs without a guide now show a factual recorded-identity fallback and links to squad/statistics instead of blank copy.
+4. **XI picker swap feedback.** Moving a player already in the XI now explains the swap.
+5. **XI filter counts.** Club and nationality options show coverage counts, so testers know how deep a filter is.
+6. **Stale Dream Team counts.** The preset copy no longer says “142 players”; it reads from the current dataset.
+7. **Portrait weight.** Directory rows use 96px thumbnails instead of 480px source portraits.
+8. **Game repetition.** Career Guess and Mystery Player remember recent answers; Club Mastery mixes question types.
+9. **Daily streak meaning.** A 3/5 score or better is required to extend the streak; best score is stored.
+10. **Partial/deduction labels.** Club records distinguish calculated positions, partial seasons and published deductions.
 
 ## QA evidence
 
 | Check | Result |
-|---|---|
-| Full Playwright suite | **202 passed, 13 skipped, 0 failed** (215 cases, five projects) |
-| Chromium desktop | Pass |
-| WebKit desktop | Pass |
-| Chromium tablet | Pass |
-| Chromium mobile | Pass |
-| WebKit mobile | Pass |
-| Prerender | 253/253 routes, 0 errors |
-| Static audit | 0 errors, 0 warnings; 13,612 internal links; 0 missing |
-| External links | 442 unique; 0 broken |
+|---|---|---|
+| Lint | Pass |
+| Production build | **561 routes, 522 indexable, 561/561 prerendered** |
+| Full Playwright suite | **380 passed, 25 skipped, 0 failed** across 405 cases and five projects |
+| Static site audit | **0 errors**; 21,116 internal links checked, 0 missing; 154 external links checked |
+| Duplicate titles/descriptions | 0 / 0 after club-identity normalisation |
 | JSON-LD | 0 parse errors |
-| Duplicate titles/descriptions | 0 / 0 |
-| Sitemap/noindex consistency | Pass |
 | axe-core key surfaces | 0 WCAG 2.0/2.1 A/AA violations |
 | Production dependency audit | 0 vulnerabilities |
-| Screenshots | Desktop, tablet, mobile, WebKit, search dialog, mobile menu, export |
+| Data coverage report | `qa/data-coverage.json` |
+| Prerender report | `qa/prerender-report.json` |
+| Beta checklist | `docs/PRIVATE_BETA_CHECKLIST.md` |
 
-The full suite contains 43 tests per project (215 cases); the accessibility spec runs once and skips on the other projects. The latest run is recorded in `docs/TESTING.md` and the `qa/` artifacts.
+The full suite includes desktop Chromium, desktop WebKit, tablet Chromium, mobile Chromium and mobile WebKit. The 25 skips are intentional device/feature conditionals (touch-only, browser-specific export, and isolated-context daily share).
 
-## Data and licensing
+## Performance snapshot
 
-- 142 players; 41 indexable club profiles; 315 clubs in the graph; 9 leagues; 715 dated spells; 12 women players; 24 articles.
-- Wikidata CC0; Wikipedia links under CC BY-SA; fonts under OFL.
-- No player photographs or club crests.
-- 3 conflicting source statements excluded and documented.
-- 94 overlapping spells flagged, not guessed.
-- Curated ground/city metadata for profile clubs where Wikidata’s first value was historical.
-- Dataset snapshot is downloadable and carries QIDs/revision IDs.
+Local lab measurements after pagination and thumbnail work:
 
-## Performance and SEO
+| Page | DCL | Load | FCP | Requests | Transfer |
+|---|---:|---:|---:|---:|---:|
+| Home | ~65 ms | ~66 ms | ~92 ms | 12 | ~2.6 MB |
+| Player directory (first page) | ~27 ms | ~35 ms | ~48 ms | 61 | ~225 KB after 96px thumbnails |
+| Player profile | ~46 ms | ~47 ms | ~64 ms | 13 | ~1.7 MB |
+| Club profile | ~11 ms | ~12 ms | ~32 ms | 17 | ~1.2 MB |
+| XI builder | ~11 ms | ~20 ms | ~36 ms | 10 | data cached |
 
-- JS + CSS gzip: ~275 KB.
-- Data chunk: ~70 KB gzip; app ~104 KB; vendor ~79 KB.
-- No images, external fonts, analytics or ad scripts.
-- Local first paint: ~76–100 ms; DCL ~74–97 ms (local lab only).
-- 253 prerendered routes; 240 indexable.
-- Sitemap, robots, canonical metadata, structured data and redirects verified.
-- See `docs/PERFORMANCE_SEO.md`.
+The player-directory transfer dropped from ~6.3 MB to ~225 KB after pagination and 96px thumbnails. The figures are local lab numbers, not field data; production gzip/brotli reduces them further. The main remaining weight is the shared football-data chunk (~1.03 MB raw / 140 KB gzip) and the lazy PlayerPage statistics chunk (~1.72 MB raw / 121 KB gzip). Both are cached and route-scoped where possible.
 
-## Known limitations and unfinished work
+## Known limitations
 
-1. **No live football data.** No current squads, fixtures, tables, results or transfer news.
-2. **Curated dataset.** Not every notable player, club or league is covered. National-team profiles are not standalone pages.
-3. **Sparse women’s coverage.** 12 women players; not a complete women’s football database.
-4. **No appearance/goal/fee data.** Spells are documented associations, not performance records.
-5. **Honours can lag or be incomplete.** Club counts are source season winners; player awards are shown as records, not definitive win counts.
-6. **Thin clubs exist for direct visits.** 11 club pages are prerendered but noindex because they lack profile depth.
-7. **No accounts, leaderboards or server-side progress.** Local-only daily/XI state.
-8. **No advertising, analytics or consent manager.** AdSense is not enabled; approval is not claimed.
-9. **Accessibility:** automated axe passes on key surfaces; manual screen-reader, keyboard and zoom review remains.
-10. **Performance:** no Lighthouse/CrUX field report yet.
-11. **Visual QA:** screenshots are current but human visual sign-off is outstanding.
-12. **No automated visual regression baseline.**
-13. **Legacy redirects only cover 47 mapped players.** Unmapped old player URLs go to the directory.
+1. **No live data.** No current squads, fixtures, tables, results or transfer feed.
+2. **Curated coverage.** 307 players is a strong beta collection, not a complete football database.
+3. **26 portrait gaps.** Mostly older players and source-quality rejections.
+4. **20 statistics gaps.** No compatible Wikipedia table; no estimates.
+5. **85 club profiles without a dedicated guide.** The Fan Guide tab now explains this instead of showing an empty panel.
+6. **29 club profiles without a mapped season record.**
+7. **Club positions are calculated.** They are not official standings where head-to-head, playoffs or competition-specific tiebreakers apply.
+8. **No accounts, leaderboards or server-side progress.** Saves and streaks are local to the browser.
+9. **No advertising or analytics.** AdSense approval is not claimed.
+10. **Manual accessibility review remains.** Automated axe coverage is not a full WCAG audit.
+11. **No field performance data.** Lighthouse/CrUX should run against the preview URL.
+12. **No visual regression baseline.** Screenshots exist, but there is no pixel-diff gate.
+13. **No crest licence.** Original monograms are used; see `docs/CREST_LICENSING.md`.
 
-## Release gates
+## Private-beta gates
 
-Do not deploy until all of these are true:
+- [x] Coverage targets met or exceeded.
+- [x] Build, test matrix, static audit and data report pass.
+- [x] Independent verification sample documented.
+- [x] Games and XI builder exercised in the browser.
+- [x] Private-beta checklist written.
+- [ ] Product owner approves the beta build and preview URL.
+- [ ] Manual screen-reader and 200% zoom review.
+- [ ] Lighthouse/preview performance check.
+- [ ] Tester feedback triaged after the first cohort.
 
-- [ ] Explicit product-owner approval to replace the production site
-- [ ] Human visual review of desktop/tablet/mobile/WebKit screenshots
-- [ ] Manual accessibility review (screen reader, keyboard, 200% zoom)
-- [ ] Lighthouse/preview performance check
-- [ ] Review of the final dataset exclusions and corrections
-- [ ] Privacy/consent review if advertising or analytics is added
-- [ ] Confirmation that the old production site remains recoverable
-- [ ] Final link and redirect check on the deployed preview domain
+## Public-launch gates (not yet met)
 
-## Deployment outline (when approved)
-
-1. Build `dist/` with `npm run build`.
-2. Verify `sitemap.xml`, `robots.txt`, `_headers`, `_redirects`, `404.html` and `/data/football.json`.
-3. Deploy `dist/` to the approved static host (Cloudflare Pages or Netlify are suitable).
-4. Smoke-test the production URL and a sample of legacy redirects.
-5. Monitor 404s, console errors and external link health.
-6. Keep the existing production deployment recoverable until sign-off.
+- [ ] Explicit approval to replace the production site.
+- [ ] Human visual review on desktop/tablet/mobile/WebKit.
+- [ ] Legal review of data, image licences and crest policy.
+- [ ] Privacy/consent review if analytics or advertising is added.
+- [ ] Deployed-preview link and redirect check.
+- [ ] Rollback plan for the old production site.
 
 ## Honest bottom line
 
-This is a real, maintainable rebuild with a defensible data provenance and a much better product surface than the previous generated-data SPA. It is ready for a controlled preview and human review, not for an unqualified public launch or an AdSense approval claim.
+This is a substantive private-beta build: broad enough to explore, sourced enough to trust, and functional enough to test with real fans. It is not a finished commercial product, and it should not be presented as one. No merge, push or deployment has been performed.

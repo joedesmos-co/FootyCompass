@@ -17,7 +17,31 @@ const LEAGUES = [
   { code: 'fr.1', id: 'ligue-1', name: 'Ligue 1' },
   { code: 'nl.1', id: 'eredivisie', name: 'Eredivisie' },
   { code: 'pt.1', id: 'primeira-liga', name: 'Primeira Liga' },
+  { code: 'mx.1', id: 'liga-mx', name: 'Liga MX' },
+  { code: 'sco.1', id: 'scottish-premiership', name: 'Scottish Premiership' },
+  { code: 'tr.1', id: 'super-lig', name: 'Süper Lig' },
 ];
+
+// Published points deductions that are not present in the match files. The
+// source table remains the match record; these adjust the displayed total and
+// calculated position to the official outcome.
+const DEDUCTIONS = {
+  'everton|2023-24': {
+    points: 8,
+    reason: 'Premier League profitability and sustainability rules (6 points plus a further 2 points)',
+    source: 'https://www.premierleague.com/en/tables/premier-league/2023-24',
+  },
+  'nottingham-forest|2023-24': {
+    points: 4,
+    reason: 'Premier League profitability and sustainability rules',
+    source: 'https://www.premierleague.com/en/tables/premier-league/2023-24',
+  },
+  'juventus|2022-23': {
+    points: 10,
+    reason: 'Serie A capital-gains violation (reduced from 15 points)',
+    source: 'https://www.rsssf.org/tablesi/ital2023.html',
+  },
+};
 const RETRIEVED_AT = new Date().toISOString().slice(0, 10);
 const BASE = 'https://raw.githubusercontent.com/openfootball/football.json/master';
 const UA = 'FootyCompassDataPipeline/1.0 (CC0 OpenFootball import)';
@@ -50,7 +74,7 @@ const ALIASES = {
   'borussia monchengladbach': 'borussia-monchengladbach',
   'atletico madrid': 'atletico-madrid',
   'athletic bilbao': 'athletic-bilbao',
-  'real betis': 'real-betis',
+  'real betis': 'real-betis-balompie',
   'real sociedad': 'real-sociedad',
   'rc celta vigo': 'celta-vigo',
   'celta vigo': 'celta-vigo',
@@ -63,6 +87,13 @@ const ALIASES = {
   'psv eindhoven': 'psv',
   'afc ajax': 'ajax',
   'internazionale': 'inter-milan',
+  'internazionale milano': 'inter-milan',
+  'fc internazionale milano': 'inter-milan',
+  'lazio roma': 'lazio',
+  'sport lisboa e benfica': 'benfica',
+  'sporting clube de portugal': 'sporting-cp',
+  'sporting clube de braga': 'braga',
+  'sporting braga': 'braga',
   'inter': 'inter-milan',
   'ac milan': 'ac-milan',
   'as roma': 'roma',
@@ -117,12 +148,23 @@ for (const season of SEASONS) {
       else if (homeGoals < awayGoals) { away.wins += 1; home.losses += 1; away.points += 3; }
       else { home.draws += 1; away.draws += 1; home.points += 1; away.points += 1; }
     }
+    const seasonComplete = teams.length >= 2 && [...table.values()].every((row) => row.played === expected);
+    for (const row of table.values()) {
+      row.club = resolveClub(row.team);
+      row.rawPoints = row.points;
+      const deduction = row.club ? DEDUCTIONS[`${row.club.id}|${season}`] : null;
+      if (deduction) {
+        row.points -= deduction.points;
+        row.pointsDeducted = deduction.points;
+        row.deductionReason = deduction.reason;
+        row.deductionSource = deduction.source;
+      }
+    }
     const ranking = [...table.values()].sort((a, b) => b.points - a.points || (b.gf - b.ga) - (a.gf - a.ga) || b.gf - a.gf || a.team.localeCompare(b.team));
     ranking.forEach((row, index) => { row.position = index + 1; });
-    const seasonComplete = teams.length >= 2 && [...table.values()].every((row) => row.played === expected);
-    sourceFiles.push({ season, league: league.name, url, status: 200, matches: matches.length, teams: teams.length, expectedPerTeam: expected, seasonComplete });
-    for (const row of table.values()) {
-      const club = resolveClub(row.team);
+    sourceFiles.push({ season, league: league.name, url, status: 200, matches: matches.length, teams: teams.length, expectedPerTeam: expected, seasonComplete, deductions: ranking.filter((row) => row.pointsDeducted).map((row) => ({ club: row.club?.name || row.team, points: row.pointsDeducted })) });
+    for (const row of ranking) {
+      const club = row.club;
       if (!club) { unmappedTeams.add(row.team); continue; }
       if (!result[club.id]) result[club.id] = { clubId: club.id, clubName: club.name, seasons: [] };
       result[club.id].seasons.push({
@@ -136,7 +178,12 @@ for (const season of SEASONS) {
         goalsFor: row.gf,
         goalsAgainst: row.ga,
         points: row.points,
+        rawPoints: row.rawPoints,
+        pointsDeducted: row.pointsDeducted || 0,
+        deductionReason: row.deductionReason || null,
+        deductionSource: row.deductionSource || null,
         position: row.position,
+        positionBasis: seasonComplete ? 'calculated-final' : 'calculated-partial',
         teamsInSource: teams.length,
         seasonComplete,
         sourceUrl: url,

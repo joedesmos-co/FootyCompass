@@ -15,7 +15,7 @@ export default function TermsPage() {
           <Breadcrumbs items={[{ label: 'Terms' }]} />
           <span className="eyebrow">Terms</span>
           <h1>Use the site. Check the source. Do not misrepresent it.</h1>
-          <p className={styles.lede}>Effective 29 November 2026. These terms cover the FootyCompass website and its original content. They are written to be readable, not to hide behind legal fog.</p>
+          <p className={styles.lede}>Effective 3 December 2026. These terms cover the FootyCompass website and its original content. They are written to be readable, not to hide behind legal fog.</p>
         </div>
       </section>
       <section className={styles.body}>
@@ -36,7 +36,7 @@ export default function TermsPage() {
 
             <h2>Trademarks and third-party rights</h2>
             <p>
-              Club names, competition names, nicknames and associated trademarks belong to their respective owners. FootyCompass is not affiliated with, endorsed by or sponsored by any club, league, federation or player. The visual marks on this site are original typographic graphics, not official crests. No player photographs are used in the current build.
+              Club names, competition names, nicknames and associated trademarks belong to their respective owners. FootyCompass is not affiliated with, endorsed by or sponsored by any club, league, federation or player. The visual marks on this site are original typographic graphics, not official crests. Player portraits are licence-checked Wikimedia Commons images credited on the profile; personality rights remain with the subjects. No official club crests are used.
             </p>
 
             <h2>Our content</h2>

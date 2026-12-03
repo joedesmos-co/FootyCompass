@@ -47,4 +47,8 @@ export const STORAGE_KEYS = {
   xi: 'xi.v1',
   dreamTeam: 'dream-team.v1',
   dailyStreak: 'daily-streak.v1',
+  careerRecent: 'career-recent.v1',
+  careerStreak: 'career-streak.v1',
+  mysteryRecent: 'mystery-recent.v1',
+  mysteryStreak: 'mystery-streak.v1',
 };

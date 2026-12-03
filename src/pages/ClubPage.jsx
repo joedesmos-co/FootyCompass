@@ -129,7 +129,7 @@ export default function ClubPage() {
                 </div>
                 <div className={styles.media}>
                   {stadiumPhoto ? (
-                    <><img src={stadiumPhoto.file} alt={`${club.stadium} photograph`} loading="lazy" /><span>{club.stadium || stadiumPhoto.venueLabel || 'Home venue'} · {stadiumPhoto.author} / {stadiumPhoto.license}</span></>
+                    <><img src={stadiumPhoto.file} alt={`${club.stadium} photograph`} loading="eager" decoding="async" /><span>{club.stadium || stadiumPhoto.venueLabel || 'Home venue'} · {stadiumPhoto.author} / {stadiumPhoto.license}</span></>
                   ) : (
                     <div className={styles.mediaFallback}><ClubMark club={club} size={104} /><span>{club.name}</span><small>Original FootyCompass club mark</small></div>
                   )}
@@ -260,11 +260,21 @@ export default function ClubPage() {
 
               {tab === 'history' ? (
                 <div>
-                  <div className={styles.detailHead}><div><span className={styles.kicker}>History</span><h2>How the club was made</h2></div><p>Original FootyCompass editorial with sources on the page.</p></div>
-                  <div className={styles.guideLayout}>
-                    <div className={styles.guideBody}>{guide?.sections?.slice(0, 3).map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
-                    <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Sources</span>{guide?.sources?.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noreferrer" className={styles.sourceLink}>{source.label} ↗</a>)}<Link to={guide?.href || '/learn'} className={styles.sideLink}>Open the full guide →</Link></div></aside>
-                  </div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>History</span><h2>How the club was made</h2></div><p>{guide?.sections?.length ? 'Original FootyCompass editorial with sources on the page.' : 'The dedicated history guide is still being written. These are the recorded identity facts in the dataset.'}</p></div>
+                  {guide?.sections?.length ? (
+                    <div className={styles.guideLayout}>
+                      <div className={styles.guideBody}>{guide.sections.slice(0, 3).map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
+                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Sources</span>{guide.sources?.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noreferrer" className={styles.sourceLink}>{source.label} ↗</a>)}<Link to={guide.href} className={styles.sideLink}>Open the full guide →</Link></div></aside>
+                    </div>
+                  ) : (
+                    <div className={styles.guideLayout}>
+                      <div className={styles.guideBody}>
+                        <section><h3>Recorded identity</h3><p>{club.name}{club.foundedYear ? ` was founded in ${club.foundedYear}` : ' has no recorded founding year'}{club.country ? ` and is recorded in ${club.country}` : ''}. {club.stadium ? `The recorded home venue is ${club.stadium}.` : 'No home venue is recorded in the current source.'}</p><p>{club.leagueName ? `The club is recorded in the ${club.leagueName}.` : 'The club is not mapped to one of the supported leagues.'} This profile includes {players.length} player{players.length === 1 ? '' : 's'} with a documented spell and {honours.length} recorded honour competition{honours.length === 1 ? '' : 's'}.</p></section>
+                        <section><h3>What is still missing</h3><p>A full narrative history is not written for this club yet. We do not fill that gap with generic copy; the squad, statistics and honours tabs contain the sourced record we do hold.</p></section>
+                      </div>
+                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Use the record</span><p className={styles.sideCopy}>See the players, the match-derived league record or the title list.</p><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all club guides →</Link></div></aside>
+                    </div>
+                  )}
                 </div>
               ) : null}
 
@@ -278,11 +288,18 @@ export default function ClubPage() {
 
               {tab === 'fan-guide' ? (
                 <div>
-                  <div className={styles.detailHead}><div><span className={styles.kicker}>Fan Guide</span><h2>The matchday guide</h2></div><p>Culture, rituals and a way in for a first visit.</p></div>
-                  <div className={styles.guideLayout}>
-                    <div className={styles.guideBody}>{(guide?.sections?.length > 4 ? guide.sections.slice(3) : guide?.sections)?.map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
-                    <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>The short version</span><p className={styles.sideCopy}>{guide?.dek || 'A club guide is still being expanded for this club.'}</p><Link to={guide?.href || '/learn'} className={styles.sideLink}>Open in Learn →</Link></div></aside>
-                  </div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>Fan Guide</span><h2>The matchday guide</h2></div><p>{guide?.sections?.length ? 'Culture, rituals and a way in for a first visit.' : 'A dedicated fan guide is not written for this club yet. The sourced club record is still available.'}</p></div>
+                  {guide?.sections?.length ? (
+                    <div className={styles.guideLayout}>
+                      <div className={styles.guideBody}>{(guide.sections.length > 4 ? guide.sections.slice(3) : guide.sections)?.map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
+                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>The short version</span><p className={styles.sideCopy}>{guide.dek}</p><Link to={guide.href} className={styles.sideLink}>Open in Learn →</Link></div></aside>
+                    </div>
+                  ) : (
+                    <div className={styles.guideLayout}>
+                      <div className={styles.guideBody}><section><h3>No dedicated guide yet</h3><p>We have not written a club-specific fan guide for {club.name}. We would rather leave the space honest than publish generic stadium-and-pub copy.</p><p>Start with the squad and the honours list, then use the statistics tab for the match-derived league record.</p></section></div>
+                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Start here</span><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all 40 club guides →</Link></div></aside>
+                    </div>
+                  )}
                 </div>
               ) : null}
             </div>

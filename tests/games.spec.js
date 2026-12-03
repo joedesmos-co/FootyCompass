@@ -9,6 +9,8 @@ test.describe('games', () => {
     const clubs = clubTexts.map((text) => text.split(' · ')[0].trim());
     const player = findCareerPlayer(clubs);
     expect(player).toBeTruthy();
+    const shape = page.getByRole('button', { name: 'Reveal career shape' });
+    if (await shape.count()) await shape.click();
     await page.locator('#answer-input').fill('zzzz not a player');
     await page.getByRole('button', { name: 'Submit answer' }).click();
     await expect(page.locator('[class*="feedbackTitle"]')).toContainText(/not quite/i);
@@ -16,6 +18,8 @@ test.describe('games', () => {
     await page.getByRole('button', { name: 'Submit answer' }).click();
     await expect(page.locator('[class*="resultTitle"]')).toContainText('Career identified');
     await expect(page.getByText(player.name).first()).toBeVisible();
+    const streak = await page.evaluate(() => JSON.parse(localStorage.getItem('footycompass.career-streak.v1') || 'null'));
+    expect(streak?.current).toBe(1);
     await page.getByRole('button', { name: 'Play another player' }).click();
     await expect(page.locator('#answer-input')).toBeVisible();
   });
@@ -43,6 +47,26 @@ test.describe('games', () => {
     } else {
       await expect(page.locator('[class*="feedbackTitle"]')).toBeVisible();
     }
+  });
+
+  test('club mastery full round includes honours and rivalry variants', async ({ page }) => {
+    await page.goto('/play/club-mastery');
+    await waitForApp(page);
+    await page.getByRole('button', { name: /Full · 10 questions/ }).click();
+    await page.locator('[class*="setupCard"]').filter({ hasText: 'Arsenal' }).first().click();
+    const types = new Set();
+    for (let i = 0; i < 10; i += 1) {
+      types.add(await page.locator('[class*="questionMeta"] span').first().innerText());
+      const prompt = await page.locator('[class*="questionPrompt"]').innerText();
+      const options = await page.locator('button[class*="option"]').allInnerTexts();
+      const correct = correctOptionIndex(prompt, options);
+      expect(correct).toBeGreaterThanOrEqual(0);
+      await page.locator('button[class*="option"]').nth(correct).click();
+      await expect(page.locator('[class*="feedbackTitle"]')).toContainText(/correct/i);
+      await page.getByRole('button', { name: /Next question|See result/ }).click();
+    }
+    expect([...types].some((type) => /Honours|Rivalry|Title season|Home ground|Club history/i.test(type))).toBe(true);
+    await expect(page.locator('[class*="resultTitle"]')).toContainText('Full marks');
   });
 
   test('club mastery answers a full short round', async ({ page }) => {

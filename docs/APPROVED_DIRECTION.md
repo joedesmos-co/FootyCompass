@@ -87,29 +87,29 @@ Connections remain a secondary legacy route but are no longer part of primary na
 
 ### Supported
 
-- 190 curated players, 941 dated spells, 80 club profiles and 9 league profiles.
+- 307 curated players, 1,556 dated spells, 125 indexable club profiles and 12 league profiles.
 - Player identity, nationality, position, birth year, dated spells and national-team data.
 - Club/league identity, grounds, recorded honours and title seasons where present.
-- Messi fixture plus 180 sourced player career tables, with 3,233 season rows.
-- 173 licence-checked player portraits (91.1% of the collection), Camp Nou aerial and pre-match photography, and 79 stadium/venue photographs.
+- Messi fixture plus 287 sourced player career tables, with 5,003 season rows.
+- 281 licence-checked player portraits (91.5% of the collection), Camp Nou aerial and pre-match photography, and 79 stadium/venue photographs.
 - Original circular club marks for all clubs.
 
 ### Not supported / not claimed
 
-- Complete season statistics for every player. 180 players have validated Wikipedia career tables; 10 show a compact unavailable state.
+- Complete season statistics for every player. 287 players have validated Wikipedia career tables; 20 show a compact unavailable state.
 - Current squads or live registrations.
 - Complete club all-time appearance/scoring leaders.
 - Live fixtures, results, tables or transfer data.
 - Official club crests. The reference shows crests; they are trademarks and no commercial permission has been recorded, so the implementation uses original circular monograms instead.
-- Player photographs for the full register. 173/190 have a licence-checked portrait; the remaining 17 show an honest type fallback.
+- Player photographs for the full register. 281/307 have a licence-checked portrait; the remaining 26 show an honest type fallback.
 - Advanced metrics (xG, minutes, assists) where the source does not provide them.
 
 Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManifest.json`. Production photography is used under CC BY 4.0 / CC BY 2.0 with visible credits and documented source links. No official crests are used.
 
 ## QA evidence
 
-- Production build: 371 routes, 342 indexable, 371/371 prerendered.
-- Full Playwright suite: 360 passed, 25 skipped, 0 failed across five projects (385 cases).
+- Production build: 561 routes, 522 indexable, 561/561 prerendered.
+- Full Playwright suite: 380 passed, 25 skipped, 0 failed across five projects (405 cases).
 - axe-core checks: 0 WCAG A/AA violations on home, player, club, league, players directory, search, play, daily, XI builder, Learn and Sources.
 - Browser widths captured: 1440, 1280, 670 and 390 pixels.
 - Screenshots: `qa/approved-direction/screens/` contains 48 width captures (12 surfaces × 4 widths), 7 expanded-data/club-record states and 8 interaction/export states, 63 files in total.
@@ -123,13 +123,13 @@ Automated checks are not a substitute for human visual approval. The owner shoul
 ## Remaining limitations
 
 1. **Official crests are not implemented.** The legal position is unresolved. Original circular marks are the safe fallback. A licensed crest set is a production prerequisite if exact club branding is required.
-2. **Player photography is partial.** 129/142 players have a licence-checked portrait; 13 use a type fallback. A final editorial pass is still required for full consistency.
-3. **Statistics coverage is partial.** 180 players have validated Wikipedia season/career tables; 10 do not. The remaining gaps are explicitly unavailable rather than estimated.
-4. **Club all-time records are partial.** Honour counts, title seasons, 75 clubs with 2016–2026 OpenFootball league records and 46 stadium photographs are shown; complete all-time leaders remain unavailable.
+2. **Player photography is partial.** 281/307 players have a licence-checked portrait; 26 use a type fallback. A final editorial pass is still required for full consistency.
+3. **Statistics coverage is partial.** 287 players have validated Wikipedia season/career tables; 20 do not. The remaining gaps are explicitly unavailable rather than estimated.
+4. **Club all-time records are partial.** Honour counts, title seasons, 130 clubs with 2016–2026 OpenFootball league records and 55 stadium photographs are shown; complete all-time leaders remain unavailable.
 5. **No live data.** Fixtures, results, tables and squads are not live. The site does not claim otherwise.
 6. **Manual assistive-technology review** and real-device performance testing remain outstanding.
 7. **Connections legacy route** remains reachable for compatibility but is not in the primary product flow.
-8. **Player breadth remains below the long-range target.** The collection is 190 players and 80 club profiles; further breadth is still possible. This pass deliberately improved depth rather than publishing thin player pages. See `docs/DATA_COVERAGE_AUDIT.md`.
+8. **Breadth is now above the private-beta target.** The collection is 307 players, 125 indexable club profiles, 12 leagues and 40 guides. Further breadth remains possible, but the next pass should prioritise portrait gaps and the remaining source-table gaps. See `docs/DATA_COVERAGE_AUDIT.md`.
 
 ## Commands
 

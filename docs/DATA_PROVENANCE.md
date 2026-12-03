@@ -17,17 +17,18 @@ No Transfermarkt, Getty, Shutterstock, FotMob, EA/FC, club-site or search-engine
 
 | Measure | Value |
 |---|---|
-| Players | 142 |
-| Club profiles (indexable) | 41 |
-| Clubs in the full career graph | 315 |
-| Leagues profiled | 9 |
-| Dated club spells | 715 |
-| Women players | 12 |
-| Original articles | 24 (10 club guides, 6 history, 8 beginner) |
-| Indexable routes | 240 |
-| Total prerendered routes | 253 |
-| Overlapping spells flagged | 94 |
+| Players | 307 |
+| Club profiles (indexable) | 125 |
+| Clubs in the full career graph | 543 |
+| Leagues profiled | 12 |
+| Dated club spells | 1,556 |
+| Women players | 35 |
+| Original articles | 54 (40 club guides, 6 history, 8 beginner) |
+| Indexable routes | 522 |
+| Total prerendered routes | 561 |
+| Overlapping spells flagged | 264 |
 | Conflicting source statements excluded | 3 |
+| Club-season records | 130 clubs / 30,515 matches |
 
 The scope is deliberately curated. The old repository contained thousands of auto-generated squad rows with missing birth dates, unreliable current clubs and Transfermarkt-derived images. Those were not reused.
 
@@ -42,9 +43,11 @@ The scope is deliberately curated. The old repository contained thousands of aut
 7. **Infer** — if a spell has no end date but a later club follows, the later start is used as an inferred end for connection maths. The UI labels this.
 8. **Flag** — spells that overlap another club spell are flagged. This can mean a loan, dual registration or source precision; we do not assert which.
 9. **Apply exclusions** — three conflicting statements are excluded (see below).
-10. **Compute** — club honours are counted from distinct season winners in Wikidata for league and continental competitions. Non-league tournaments and cross-country records are filtered out.
-11. **Apply curated ground metadata** — for the 41 profile clubs, city/country/stadium are curated where Wikidata’s first value is historical or incomplete.
-12. **Write** — `src/data/football.json` and `public/data/football.json`.
+10. **Normalise identities** — separate men’s/women’s and different-era Wikidata club entities receive distinct display names and stable slugs (`scripts/normalize-club-identities.mjs`).
+11. **Import records** — CC0 OpenFootball match files are aggregated into club-season records with complete/partial flags and published deduction adjustments.
+12. **Compute** — club honours are counted from distinct season winners in Wikidata for league and continental competitions. Non-league tournaments and cross-country records are filtered out.
+13. **Apply curated ground metadata** — for profile clubs, city/country/stadium are curated where Wikidata’s first value is historical or incomplete.
+14. **Write** — `src/data/football.json` and `public/data/football.json`.
 
 The downloadable snapshot is at `/data/football.json` in the built site.
 

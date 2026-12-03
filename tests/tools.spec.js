@@ -87,6 +87,22 @@ test.describe('lineup tools', () => {
   });
 });
 
+test('lineup picker swaps a player already in the XI', async ({ page }) => {
+  await page.goto('/tools/xi-builder');
+  await waitForApp(page);
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await waitForApp(page);
+  await pickPlayer(page, 0, 'Manuel Neuer');
+  await expect(page.getByText('1/11 selected')).toBeVisible();
+  await page.locator('[class*="pitchSlot"]').nth(1).click();
+  const search = page.locator('[class*="pickerSearch"] input');
+  await search.fill('Manuel Neuer');
+  await page.locator('[class*="pickerRow"]').filter({ hasText: 'Manuel Neuer' }).first().click();
+  await expect(page.getByText(/Manuel Neuer moved to the vacated slot/)).toBeVisible();
+  await expect(page.getByText('1/11 selected')).toBeVisible();
+});
+
 test('lineup picker supports nationality filtering', async ({ page }) => {
   await page.goto('/tools/xi-builder');
   await waitForApp(page);

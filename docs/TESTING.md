@@ -48,22 +48,23 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 ### `profiles.spec.js`
 - Player timeline tabs and selected-spell detail.
 - Documented overlapping teammates and same-club-different-era separation.
-- Club honours/guide navigation.
+- Club honours/guide navigation, including a no-guide History/Fan Guide fallback and a three-section guide rendering in full.
 - League title history.
 - Connection finder direct-link result.
 - Data Sources provenance and limitations.
 
 ### `games.spec.js`
-- Career Guess: wrong answer feedback, correct answer, result, replay.
-- Mystery Player: reveal clues, answer matching, result/feedback.
-- Club Mastery: 5-question Arsenal round, correct answer for every generated question, 5/5 result.
-- Daily Challenge: complete 5 questions, local save, reload persistence, streak display.
+- Career Guess: wrong answer feedback, career-shape hint, correct answer, result, replay and local streak.
+- Mystery Player: progressive clues, career-shape hint, fair answer matching, result/feedback.
+- Club Mastery: a 10-question Arsenal round covering player, career, honours, rivalry, title-season, stadium and founded-year variants; 5-question short round; correct answer for every generated question.
+- Daily Challenge: complete 5 questions, local save, reload persistence, meaningful streak threshold (3/5), best-score display and share grid.
 - Share control presence when a daily result exists.
 
 ### `tools.spec.js`
 - Formation change preserves selected players.
-- Fill all 11 positions, save to local storage, export PNG download.
+- Fill all 11 positions, save to local storage, export PNG download with readable surname labels.
 - Dream Team all-time, club, nationality and blank presets.
+- Nationality filtering and player swapping when a player is already in the XI.
 - Mobile touch slot selection and player selection.
 
 ### `accessibility.spec.js`
@@ -82,10 +83,10 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 - Haaland portrait/season/career/international totals.
 - Neymar incomplete source breakdown labelling.
 - Sam Kerr resolves to Chelsea F.C. Women rather than men’s Chelsea.
-- Player directory uses at least 120 documented local portraits.
+- Player directory paginates, then loads at least 120 documented local portraits.
 - Real Madrid club profile uses attributed stadium photography.
 - Club Statistics tabs show OpenFootball league records and partial/complete source coverage.
-- Newly eligible clubs with at least three seasons of records render substantive profiles.
+- Newly eligible clubs meet the depth gate with substantive profiles.
 
 ### `culture.spec.js`
 - Football Culture front page, player file, club file, daily game and XI builder load without console errors or overflow.
@@ -107,7 +108,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **360 passed, 25 skipped, 0 failed** across 385 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite (**51 passed / 4 skipped**) and the Football Culture suite (**57 passed / 8 skipped**). See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
+Latest full run: **380 passed, 25 skipped, 0 failed** across 405 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite and the Football Culture suite, both included in the combined total. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
 
 Expected skips:
 

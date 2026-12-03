@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
@@ -17,6 +17,8 @@ const ROLE_FILTERS = [
   { value: 'FW', label: 'Forwards' },
 ];
 
+const PAGE_SIZE = 60;
+
 const SORTS = [
   { value: 'name', label: 'Name A–Z' },
   { value: 'birth', label: 'Birth year' },
@@ -26,6 +28,7 @@ const SORTS = [
 export default function PlayersPage() {
   const [params, setParams] = useSearchParams();
   const [query, setQuery] = useState(params.get('q') || '');
+  const [visible, setVisible] = useState(PAGE_SIZE);
   const role = params.get('role') || '';
   const gender = params.get('gender') || '';
   const sort = params.get('sort') || 'name';
@@ -34,6 +37,8 @@ export default function PlayersPage() {
   const club = params.get('club') || '';
 
   const nationalities = useMemo(() => getNationalityCounts().slice(0, 14), []);
+
+  useEffect(() => { setVisible(PAGE_SIZE); }, [query, role, gender, collection, nation, club, sort]);
 
   function update(key, value) {
     const next = new URLSearchParams(params);
@@ -78,6 +83,7 @@ export default function PlayersPage() {
   }, [query, role, gender, collection, nation, club, sort]);
 
   const activeFilters = [role, gender, collection, nation, club, query].filter(Boolean).length;
+  const shown = filtered.slice(0, visible);
 
   return (
     <>
@@ -161,11 +167,19 @@ export default function PlayersPage() {
           </div>
 
           {filtered.length ? (
-            <div className={styles.playerList}>
-              {filtered.map((player) => (
-                <PlayerRow key={player.id} player={player} aside={sort === 'spells' ? `${player.spells.length} spells` : player.birthYear ? `b. ${player.birthYear}` : ''} />
-              ))}
-            </div>
+            <>
+              <div className={styles.playerList}>
+                {shown.map((player) => (
+                  <PlayerRow key={player.id} player={player} aside={sort === 'spells' ? `${player.spells.length} spells` : player.birthYear ? `b. ${player.birthYear}` : ''} />
+                ))}
+              </div>
+              {visible < filtered.length ? (
+                <div className={styles.loadMore}>
+                  <Button variant="ghost" onClick={() => setVisible((count) => count + PAGE_SIZE)}>Show {Math.min(PAGE_SIZE, filtered.length - visible)} more players</Button>
+                  <span>{visible} of {filtered.length} shown</span>
+                </div>
+              ) : null}
+            </>
           ) : (
             <EmptyState
               title="No players match that combination."

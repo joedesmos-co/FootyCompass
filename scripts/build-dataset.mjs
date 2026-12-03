@@ -615,11 +615,11 @@ async function api(params) {
   for (const [k, v] of Object.entries({ format: 'json', origin: '*', ...params })) {
     url.searchParams.set(k, v);
   }
-  for (let attempt = 0; attempt < 5; attempt += 1) {
+  for (let attempt = 0; attempt < 7; attempt += 1) {
     const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } });
     if (res.ok) return res.json();
     if (res.status === 429 || res.status >= 500) {
-      await sleep(1000 * (attempt + 1));
+      await sleep(2500 * (attempt + 1));
       continue;
     }
     throw new Error(`Wikidata API ${res.status}: ${await res.text()}`);
@@ -747,11 +747,28 @@ function personSlug(name, fallback) {
 
 function countryFromNationalTeam(label) {
   if (!label) return null;
-  return label
+  const cleaned = label
     .replace(/\s+(?:men's|women's)?\s*national\s+(?:association\s+)?(?:football|soccer)\s+team$/i, '')
     .replace(/\s+(?:national\s+)?(?:football|soccer)\s+team$/i, '')
     .trim();
+  return NATIONAL_TEAM_COUNTRY_FIXES[cleaned] || cleaned;
 }
+
+// Non-FIFA representative teams and label variants that should not become the
+// displayed nationality. The national team a player actually represents takes
+// precedence over the first Wikidata citizenship statement.
+const NATIONAL_TEAM_COUNTRY_FIXES = {
+  'Canadian': 'Canada',
+  'Catalonia': 'Spain',
+  'Basque Country': 'Spain',
+  'Asturias': 'Spain',
+  'Andalusia': 'Spain',
+  'Galicia': 'Spain',
+  'France national amateur': 'France',
+  'Spain national amateur': 'Spain',
+  'Czechia': 'Czech Republic',
+  'Ivory Coast': 'Côte d’Ivoire',
+};
 
 const NATIONALITY_FIXES = {
   'United Kingdom': null,
@@ -767,6 +784,7 @@ function normalizeNationalities(raw, nationalTeamCountry) {
   const cleaned = raw
     .map((n) => (n === 'United Kingdom' && homeNations.has(nationalTeamCountry) ? nationalTeamCountry : NATIONALITY_FIXES[n] || n))
     .filter(Boolean);
+  if (nationalTeamCountry) return uniq([nationalTeamCountry, ...cleaned]);
   if (!cleaned.length && nationalTeamCountry) return [nationalTeamCountry];
   return uniq(cleaned);
 }
@@ -802,6 +820,7 @@ async function resolvePlayers() {
   const resolved = [];
   const unresolved = [];
   for (const [seedName, seedSlug] of playerSeeds) {
+    await sleep(350);
     if (qidOverrides[seedName] || resolvedCache[seedSlug]) {
       const qid = qidOverrides[seedName] || resolvedCache[seedSlug];
       await fetchEntities([qid]);
@@ -1095,7 +1114,7 @@ async function main() {
     const seniorNational = nationalSpells
       .filter((s) => s.name && !/under-|olympic|\bB team\b/i.test(s.name))
       .sort((a, b) => (a.start || '9999').localeCompare(b.start || '9999'));
-    const nationalTeamCountry = seniorNational.map((s) => countryFromNationalTeam(s.name)).find(Boolean) || null;
+    const nationalTeamCountry = [...seniorNational].reverse().map((s) => countryFromNationalTeam(s.name)).find(Boolean) || null;
     const nationalities = normalizeNationalities(rawNationalities, nationalTeamCountry);
 
     const aliases = uniq([
@@ -1116,7 +1135,7 @@ async function main() {
       birthYear: birth?.year || null,
       birthPlace,
       nationalities,
-      nationality: nationalities[0] || nationalTeamCountry || null,
+      nationality: nationalTeamCountry || nationalities[0] || null,
       nationalTeamCountry,
       positions,
       role: roleForPositions(positions),

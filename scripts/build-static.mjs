@@ -53,43 +53,72 @@ async function main() {
     stdio: 'ignore',
   });
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
   const report = { generatedAt: new Date().toISOString(), routes: routes.length, errors: [], missingH1: [], missingCanonical: [], files: [] };
+  const concurrency = 3;
+  const pages = await Promise.all(
+    Array.from({ length: concurrency }, () => browser.newPage({ viewport: { width: 1440, height: 1000 } })),
+  );
+
+  async function writeRoute(page, route) {
+    const routeErrors = [];
+    const onConsole = (message) => {
+      if (message.type() === 'error') routeErrors.push(message.text());
+    };
+    const onPageError = (error) => routeErrors.push(`PAGEERROR ${error.message}`);
+    page.on('console', onConsole);
+    page.on('pageerror', onPageError);
+    try {
+      const response = await page.goto(`${BASE}${route.path}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+      await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true, { timeout: 45000 });
+      await page.waitForFunction(() => Boolean(document.querySelector('h1')), { timeout: 20000 }).catch(() => {});
+      await page.waitForTimeout(30);
+      const html = (await page.content()).replaceAll(`${BASE}/`, '/').replaceAll(BASE, '');
+      const file = routeToFile(route.path);
+      await fs.mkdir(path.dirname(file), { recursive: true });
+      await fs.writeFile(file, html);
+      const status = response?.status() || 0;
+      if (status >= 400 && route.path !== '/404') routeErrors.push(`HTTP ${status}`);
+      report.missingH1 = report.missingH1.filter((item) => item !== route.path);
+      report.missingCanonical = report.missingCanonical.filter((item) => item !== route.path);
+      report.files = report.files.filter((item) => item.path !== route.path);
+      if (!html.includes('<h1')) report.missingH1.push(route.path);
+      if (!html.includes('rel="canonical"')) report.missingCanonical.push(route.path);
+      report.files.push({ path: route.path, bytes: Buffer.byteLength(html) });
+    } catch (error) {
+      routeErrors.push(error.message);
+    } finally {
+      page.off('console', onConsole);
+      page.off('pageerror', onPageError);
+    }
+    return { path: route.path, errors: routeErrors };
+  }
+
+  async function prerenderPage(page, work) {
+    for (const route of work) {
+      const result = await writeRoute(page, route);
+      if (result.errors.length) report.errors.push(result);
+    }
+  }
 
   try {
     await waitForServer(BASE);
-    for (const route of routes) {
-      const routeErrors = [];
-      const onConsole = (message) => {
-        if (message.type() === 'error') routeErrors.push(message.text());
-      };
-      const onPageError = (error) => routeErrors.push(`PAGEERROR ${error.message}`);
-      page.on('console', onConsole);
-      page.on('pageerror', onPageError);
-      try {
-        const response = await page.goto(`${BASE}${route.path}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-        await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true, { timeout: 20000 });
-        await page.waitForFunction(() => Boolean(document.querySelector('h1')), { timeout: 15000 }).catch(() => {});
-        await page.waitForTimeout(120);
-        const html = (await page.content()).replaceAll(`${BASE}/`, '/').replaceAll(BASE, '');
-        const file = routeToFile(route.path);
-        await fs.mkdir(path.dirname(file), { recursive: true });
-        await fs.writeFile(file, html);
-        const status = response?.status() || 0;
-        if (status >= 400 && route.path !== '/404') routeErrors.push(`HTTP ${status}`);
-        if (!html.includes('<h1')) report.missingH1.push(route.path);
-        if (!html.includes('rel="canonical"')) report.missingCanonical.push(route.path);
-        report.files.push({ path: route.path, bytes: Buffer.byteLength(html) });
-      } catch (error) {
-        routeErrors.push(error.message);
-      } finally {
-        page.off('console', onConsole);
-        page.off('pageerror', onPageError);
+    await Promise.all(
+      pages.map((page, index) => prerenderPage(page, routes.filter((_, routeIndex) => routeIndex % concurrency === index))),
+    );
+    const failedPaths = [...new Set(report.errors.map((entry) => entry.path))];
+    if (failedPaths.length) {
+      report.errors = report.errors.filter((entry) => !failedPaths.includes(entry.path));
+      const retryPage = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+      for (const routePath of failedPaths) {
+        const route = routes.find((item) => item.path === routePath);
+        if (!route) continue;
+        const result = await writeRoute(retryPage, route);
+        if (result.errors.length) report.errors.push(result);
       }
-      if (routeErrors.length) report.errors.push({ path: route.path, errors: routeErrors });
+      await retryPage.close().catch(() => {});
     }
   } finally {
-    await page.close().catch(() => {});
+    await Promise.all(pages.map((page) => page.close().catch(() => {})));
     await browser.close().catch(() => {});
     server.kill('SIGTERM');
     await wait(300);

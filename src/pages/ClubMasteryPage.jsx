@@ -12,6 +12,11 @@ import styles from '../styles/games.module.css';
 const TYPE_LABEL = {
   'club-player': 'Club identity',
   'club-year': 'Career path',
+  'club-honour': 'Honours',
+  'club-rival': 'Rivalry',
+  'club-title': 'Title season',
+  'club-stadium': 'Home ground',
+  'club-founded': 'Club history',
   position: 'Position',
   country: 'Nationality',
   birth: 'Birth year',
@@ -97,7 +102,7 @@ export default function ClubMasteryPage() {
         side={(
           <>
             <SideCard eyebrow="How it works" title="A club-specific quiz.">
-              <p>Questions are generated from the players linked to the club, their documented spells, positions, nationalities and birth years.</p>
+              <p>Questions are generated from the players linked to the club, their documented spells, positions, nationalities and birth years, plus the club’s recorded honours, rivalries, home ground and founding year.</p>
               <ul>
                 <li>Choose a club to start.</li>
                 <li>Pick 5 or 10 questions.</li>
@@ -106,13 +111,13 @@ export default function ClubMasteryPage() {
               </ul>
             </SideCard>
             <SideCard eyebrow="Supported clubs" title="Deep enough to be fair.">
-              <p>Club Mastery only offers clubs with at least six players in coverage. That keeps the question pool honest instead of padding a quiz with guesses.</p>
+              <p>Club Mastery offers clubs with a deep player pool or a supported fan guide. The guide clubs bring honours, rivalries and club-history questions, so the quiz stays specific rather than padded.</p>
               <div className={styles.gameLinks} style={{ marginTop: '0.7rem' }}>
                 <Link to="/explore/clubs">Browse all club profiles →</Link>
               </div>
             </SideCard>
             <SideCard eyebrow="Data note" title="Options are not random filler.">
-              <p>Distractors are other real players and clubs from the dataset. If a fact is missing in the source, the question type is not used. <Link to="/sources">Data policy →</Link></p>
+              <p>Distractors are other real players, clubs, competitions and seasons from the dataset. If a fact is missing in the source, that question type is not used. <Link to="/sources">Data policy →</Link></p>
             </SideCard>
           </>
         )}

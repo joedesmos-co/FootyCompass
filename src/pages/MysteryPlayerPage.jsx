@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import Seo from '../components/layout/Seo.jsx';
 import GameShell, { SideCard, GameProgress, GameFeedback, GameResult, GameLinks } from '../components/games/GameShell.jsx';
 import AnswerForm from '../components/games/AnswerForm.jsx';
@@ -8,15 +8,18 @@ import { Button } from '../components/ui/Button.jsx';
 import { ButtonLink } from '../components/ui/Button.jsx';
 import {
   checkTypedAnswer,
+  compareCareerGuess,
   createRandomMysteryRound,
+  findPlayerByAnswer,
   getAnswerSuggestions,
   getMysteryPool,
 } from '../lib/games.js';
+import { readJson, writeJson, STORAGE_KEYS } from '../lib/storage.js';
 import { getPlayer } from '../lib/football.js';
 import styles from '../styles/games.module.css';
 
 const DIFFICULTIES = {
-  easy: { label: 'Easy', initial: 3, attempts: 4, hints: 2, base: 50 },
+  easy: { label: 'Easy', initial: 3, attempts: 4, hints: 3, base: 50 },
   normal: { label: 'Normal', initial: 2, attempts: 3, hints: 2, base: 75 },
   hard: { label: 'Hard', initial: 1, attempts: 2, hints: 0, base: 100 },
 };
@@ -29,7 +32,9 @@ function scoreFor(difficulty, wrong, hints, extraClues) {
 export default function MysteryPlayerPage() {
   const [difficulty, setDifficulty] = useState('normal');
   const [seed, setSeed] = useState(() => Date.now());
-  const round = useMemo(() => createRandomMysteryRound(seed), [seed]);
+  const recentRef = useRef(readJson(STORAGE_KEYS.mysteryRecent, []));
+  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.mysteryStreak, { current: 0, best: 0 }));
+  const round = useMemo(() => createRandomMysteryRound(seed, difficulty, recentRef.current), [seed, difficulty]);
   const player = getPlayer(round.playerId);
   const config = DIFFICULTIES[difficulty];
   const [revealed, setRevealed] = useState(config.initial);
@@ -56,6 +61,18 @@ export default function MysteryPlayerPage() {
     setFeedback(null);
   }
 
+  function finishRound(won) {
+    const ids = [player.id, ...recentRef.current.filter((id) => id !== player.id)].slice(0, 12);
+    recentRef.current = ids;
+    writeJson(STORAGE_KEYS.mysteryRecent, ids);
+    setStreak((previous) => {
+      const current = won ? (previous.current || 0) + 1 : 0;
+      const next = { current, best: Math.max(previous.best || 0, current) };
+      writeJson(STORAGE_KEYS.mysteryStreak, next);
+      return next;
+    });
+  }
+
   function submit(event, explicitValue) {
     event?.preventDefault();
     if (status !== 'playing') return;
@@ -64,6 +81,7 @@ export default function MysteryPlayerPage() {
     const result = checkTypedAnswer(value, player, getMysteryPool());
     if (result.correct) {
       setStatus('won');
+      finishRound(true);
       setFeedback({ correct: true, title: 'Player identified', body: `It is ${player.name}. You used ${revealed} clue${revealed === 1 ? '' : 's'}.` });
       setGuess('');
       return;
@@ -75,11 +93,14 @@ export default function MysteryPlayerPage() {
     const next = wrong + 1;
     setWrong(next);
     setGuess('');
+    const guessedPlayer = findPlayerByAnswer(value, getMysteryPool());
+    const comparison = guessedPlayer ? compareCareerGuess(guessedPlayer, player) : [];
     if (next >= config.attempts) {
       setStatus('lost');
-      setFeedback({ correct: false, title: 'Out of attempts', body: `The answer was ${player.name}.` });
+      finishRound(false);
+      setFeedback({ correct: false, title: 'Out of attempts', body: `The answer was ${player.name}. ${comparison.join(' ')}`.trim() });
     } else {
-      setFeedback({ correct: false, title: 'Not quite', body: `${config.attempts - next} ${config.attempts - next === 1 ? 'attempt' : 'attempts'} left. Reveal another clue if you want a wider view.` });
+      setFeedback({ correct: false, title: 'Not quite', body: `${config.attempts - next} ${config.attempts - next === 1 ? 'attempt' : 'attempts'} left. ${comparison.length ? comparison.join(' ') : 'Reveal another clue if you want a wider view.'}` });
     }
   }
 
@@ -134,6 +155,13 @@ export default function MysteryPlayerPage() {
               </div>
               <p style={{ marginTop: '0.7rem' }}>{config.initial} starting clue{config.initial === 1 ? '' : 's'} · {config.attempts} attempts · {config.hints} hints.</p>
             </SideCard>
+            <SideCard eyebrow="Your run" title="Keep the streak alive.">
+              <div className={styles.dailySummary}>
+                <div className={styles.dailySummaryRow}><span>Current streak</span><span>{streak.current || 0}</span></div>
+                <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0}</span></div>
+              </div>
+              <p className={styles.dailyResultNote}>A win extends the streak; a lost round resets it. Stored only in this browser.</p>
+            </SideCard>
             <SideCard eyebrow="Data note" title="No invented clues.">
               <p>Clues come from the player’s identity record and dated career spells. If a field is missing in the source, the clue is not invented. <a href="/sources">Data sources →</a></p>
             </SideCard>
@@ -142,7 +170,7 @@ export default function MysteryPlayerPage() {
       >
         <div className={styles.progress}>
           <span>Clues revealed: {revealed} of {round.clues.length}</span>
-          <span>{config.label} · {wrong}/{config.attempts} attempts used</span>
+          <span>{config.label} · {wrong}/{config.attempts} attempts used · streak {streak.current} (best {streak.best})</span>
         </div>
 
         <div className={styles.cluePanel}>
@@ -184,6 +212,9 @@ export default function MysteryPlayerPage() {
                 </button>
                 <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('clubs')} onClick={() => revealHint('clubs')}>
                   {hintText.includes('clubs') ? `${player.spells.length} documented clubs` : 'Reveal club count'}
+                </button>
+                <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('shape')} onClick={() => revealHint('shape')}>
+                  {hintText.includes('shape') ? round.hints.careerShape : 'Reveal career shape'}
                 </button>
               </div>
             ) : null}

@@ -1,38 +1,45 @@
 # Performance and SEO report
 
-Build date: 29 November 2026. These are lab measurements from the static production build, not field data from real users.
+Build date: 3 December 2026. These are lab measurements from the static production build, not field data from real users.
 
 ## Build output
 
 | Asset | Raw | Gzip |
 |---|---:|---:|
-| `index-*.js` (app) | 384.0 KB | 103.9 KB |
-| `vendor-*.js` (React/router) | 251.9 KB | 79.2 KB |
-| `football-data-*.js` (JSON snapshot) | 510.3 KB | 70.2 KB |
-| `index-*.css` | 132.4 KB | 21.5 KB |
-| `rolldown-runtime-*.js` | 0.6 KB | 0.3 KB |
-| **JS + CSS total** | **~1.28 MB** | **~275 KB** |
+| `index-*.js` (app) | 695.6 KB | 160.5 KB |
+| `vendor-*.js` (React/router) | 258.0 KB | 82.0 KB |
+| `football-data-*.js` (shared snapshot) | 1,032.6 KB | 139.5 KB |
+| `index-*.css` | 127.4 KB | 21.1 KB |
+| `PlayerPage-*.js` (lazy route chunk) | 1,721.8 KB | 121.4 KB |
+| `ClubPage-*.js` (lazy route chunk) | 485.8 KB | 40.8 KB |
+
+The shared football-data chunk is the largest request on most pages. The PlayerPage chunk contains the generated statistical tables and is loaded only on player profiles. The app and vendor chunks are shared across the site.
 
 Other assets:
 
 - 640 KB of self-hosted font files across the three families and their Latin/Latin-ext subsets.
+- 281 player portraits at 480px in `public/images/players/` plus 96px directory thumbnails in `public/images/players/thumbs/`.
+- 79 stadium/venue photographs.
 - 132 KB of original brand assets (icons + OG image).
-- The production surfaces remain image-light, with no external font requests, analytics or ad scripts. The noindex design lab adds six licensed archive images in separate lazy chunks.
-- `dist/` is about 16 MB because it contains 294 prerendered HTML routes, assets and the downloadable dataset.
+- `dist/` is about 78 MB because it contains 561 prerendered HTML routes, the image library and the downloadable dataset.
+- No external font requests, analytics or ad scripts.
 
-Design-lab pages are lazy-loaded into separate JS/CSS chunks. The main application bundle is ~475 KB / 117 KB gzip; data-heavy player and club profiles are lazy route chunks (~66 KB and ~23 KB gzip); the shared football-data chunk is ~523 KB / 71 KB gzip and remains the only chunk near the warning threshold. It is a single snapshot shared by every surface. If the dataset grows substantially, split entity data behind route-level imports.
+The player directory now paginates at 60 rows and uses 96px thumbnails. Before that change, a first page loaded ~6.3 MB of portraits; after it, the same first page transferred ~225 KB of images and assets in the local test (raw, not gzip). This is the single largest performance improvement in the beta pass.
 
 ## Local timing
 
-Measured with Playwright against the local static preview (1440×1000, warm local filesystem):
+Measured with Playwright against the local static preview (Chromium, 1440×1000, warm local filesystem, raw transfer sizes):
 
-| Page | DOMContentLoaded | Load | First contentful paint |
-|---|---:|---:|---:|
-| Home | ~97 ms | ~99 ms | ~100 ms |
-| Player profile | ~84 ms | ~85 ms | ~100 ms |
-| XI builder | ~74 ms | ~75 ms | ~76 ms |
+| Page | DCL | Load | FCP | Requests | Transfer |
+|---|---:|---:|---:|---:|---:|
+| Home | ~70 ms | ~71 ms | ~64 ms | 12 | ~2.6 MB |
+| Player directory (first page) | ~27 ms | ~35 ms | ~48 ms | 61 | ~225 KB |
+| Player profile | ~11 ms | ~25 ms | ~28 ms | 13 | ~1.73 MB |
+| Club profile | ~12 ms | ~13 ms | ~32 ms | 17 | ~509 KB |
+| XI builder | ~25 ms | ~25 ms | ~32 ms | 11 | data cached |
+| Club guide | ~24 ms | ~28 ms | ~48 ms | 16 | ~19 KB |
 
-These numbers are local and optimistic. They do not include real-world network latency or device variance. A Lighthouse/CrUX pass should be run against the approved preview URL before launch.
+Mobile Chromium (Pixel 7 emulation) produced no horizontal overflow on the home, player directory, player profile or XI builder. The same caveats apply: these are local lab measurements, not field data. The preview server does not gzip every response; production gzip/brotli will be materially smaller.
 
 ## Caching and delivery
 
@@ -49,17 +56,17 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 371 (342 indexable + 29 noindex) |
-| Indexable routes / sitemap URLs | 342 |
-| Noindex routes | 27 (`/search`, `/404`, 9 thin club pages, 16 design-lab routes) |
+| Prerendered routes | 561 (522 indexable + 39 noindex) |
+| Indexable routes / sitemap URLs | 522 |
+| Noindex routes | 39 (`/search`, `/404`, 21 thin club pages, 16 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 14,136 |
+| Internal links checked | 21,116 |
 | Missing internal links | 0 |
-| Unique external links checked | 124 |
+| Unique external links checked | 154 |
 | Broken external links | 0 |
 | Redirects generated | concrete legacy player/team/league redirects + static/wildcard fallbacks |
 
@@ -84,9 +91,9 @@ Latest output: `qa/site-audit.json`. External-link statuses: `qa/external-link-a
 
 ### Content quality signals
 
-- 24 original articles with source lists and related entities.
-- 142 player profiles with dated timelines, source QIDs/revision IDs and honest gaps.
-- 80 club profiles with depth gates; thin clubs are not indexed.
+- 54 original articles with source lists and related entities (40 club guides, 6 history features, 8 beginner guides).
+- 307 player profiles with dated timelines, source QIDs/revision IDs and honest gaps.
+- 125 indexable club profiles with depth gates; 21 thin club routes are noindex.
 - Source/provenance and correction pages are public.
 - No placeholder pages, fake statistics, coming-soon buttons or unlicensed imagery.
 - No AdSense approval is claimed; no ad code is present.

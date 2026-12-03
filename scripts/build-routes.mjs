@@ -60,7 +60,7 @@ for (const player of data.players) {
 }
 const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
 const rivalryIds = new Set(Object.keys(rivalries || {}));
-const seasonClubIds = new Set(Object.entries(clubSeasonCoverage.clubs).filter(([, coverage]) => coverage.seasons >= 3).map(([id]) => id));
+const seasonClubIds = new Set(Object.entries(clubSeasonCoverage.clubs).filter(([, coverage]) => coverage.seasons >= 5).map(([id]) => id));
 for (const club of data.clubs.filter((item) => item.playerCount >= 3 || (item.playerCount >= 1 && seasonClubIds.has(item.id)))) {
   const eligible = club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 1 && seasonClubIds.has(club.id));
   routes.push({ path: `/clubs/${club.id}`, priority: club.playerCount >= 10 ? 0.8 : 0.7, changefreq: 'monthly', type: 'club', indexable: eligible });

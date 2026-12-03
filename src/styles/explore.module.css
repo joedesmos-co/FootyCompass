@@ -642,3 +642,18 @@
     gap: 0.8rem;
   }
 }
+
+.loadMore {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem 0 0.5rem;
+  color: var(--slate);
+  font-size: 0.85rem;
+}
+
+.playerList > * {
+  content-visibility: auto;
+  contain-intrinsic-size: 88px;
+}

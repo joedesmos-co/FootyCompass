@@ -1,15 +1,18 @@
-import { clubGuides } from '../content/articles.js';
+import { clubGuides, rivalries } from '../content/articles.js';
+import playerCareerIndex from '../data/playerCareerIndex.json';
 import {
   formatSpellRange,
   getClub,
   getClubPlayers,
   getClubProfileClubs,
   getPlayerNationality,
+  clubs,
   players,
   roleLabel,
 } from './football.js';
 
 const ROLE_LABELS = { GK: 'Goalkeeper', DF: 'Defender', MF: 'Midfielder', FW: 'Forward' };
+const PLAYER_STATS = playerCareerIndex || {};
 const ALL_ROLES = Object.keys(ROLE_LABELS);
 
 const NICKNAMES = {
@@ -237,25 +240,80 @@ function pickUniqueClubYear(player, rng) {
   return candidates.length ? pick(candidates, rng) : null;
 }
 
-export function getCareerGuessPool() {
-  return players.filter((p) => p.spells.filter((s) => s.start).length >= 4);
+function datedSpells(player) {
+  return player?.spells?.filter((spell) => spell.start) || [];
+}
+
+function careerShape(player) {
+  const dated = datedSpells(player);
+  if (!dated.length) return 'Career dates are not recorded.';
+  const first = dated[0]?.start?.slice(0, 4);
+  const lastSpell = dated[dated.length - 1];
+  const last = lastSpell?.end?.slice(0, 4) || (lastSpell?.ongoing ? 'present' : lastSpell?.start?.slice(0, 4));
+  const countries = uniqueBy(dated.map((spell) => getClub(spell.clubId)?.country).filter(Boolean), (country) => country);
+  return `${first}–${last} · ${dated.length} club spells${countries.length ? ` · ${countries.length} countries` : ''}`;
+}
+
+function distanceLabel(player, target) {
+  if (!player?.birthYear || !target?.birthYear) return null;
+  const diff = Math.abs(player.birthYear - target.birthYear);
+  if (diff === 0) return 'born in the same year';
+  return `born ${diff} year${diff === 1 ? '' : 's'} ${player.birthYear < target.birthYear ? 'earlier' : 'later'}`;
+}
+
+export function findPlayerByAnswer(input, pool = players) {
+  const value = normalize(input);
+  if (!value) return null;
+  return pool.find((player) => getPlayerAnswerKeys(player, pool).includes(value)) || null;
+}
+
+export function compareCareerGuess(guess, target) {
+  if (!guess || !target) return [];
+  const notes = [];
+  if (guess.nationality && guess.nationality === target.nationality) notes.push(`Same nationality: ${target.nationality}.`);
+  if (guess.role && guess.role === target.role) notes.push(`Same broad position: ${roleLabel(target.role)}.`);
+  const guessClubs = new Set((guess.spells || []).map((spell) => spell.clubId));
+  const shared = uniqueBy((target.spells || []).filter((spell) => guessClubs.has(spell.clubId)), (spell) => spell.clubId);
+  if (shared.length) notes.push(`You were right about ${shared.map((spell) => spell.clubName).join(', ')} — but the player is someone else.`);
+  const era = distanceLabel(guess, target);
+  if (era) notes.push(`Different era: your guess was ${era}.`);
+  return notes;
+}
+
+function careerDifficultyPool(difficulty) {
+  const base = players.filter((player) => datedSpells(player).length >= 4);
+  if (difficulty === 'easy') return base.filter((player) => datedSpells(player).length >= 6 || (player.honours?.length || 0) >= 6);
+  if (difficulty === 'hard') return base.filter((player) => datedSpells(player).length <= 5 && (player.honours?.length || 0) <= 3);
+  return base.filter((player) => datedSpells(player).length >= 4 && datedSpells(player).length <= 7);
+}
+
+export function getCareerGuessPool(difficulty = null) {
+  if (!difficulty) return players.filter((player) => datedSpells(player).length >= 4);
+  const pool = careerDifficultyPool(difficulty);
+  return pool.length >= 12 ? pool : getCareerGuessPool();
 }
 
 export function createCareerRound(player, _seed = 1) {
-  const dated = player.spells.filter((s) => s.start);
+  const dated = datedSpells(player);
   const n = dated.length;
   const indices = n <= 6
     ? [...Array(n).keys()]
     : [...new Set([0, 1, n - 4, n - 3, n - 2, n - 1])].filter((index) => index >= 0).sort((a, b) => a - b);
   const chosen = indices.map((index) => dated[index]);
-  const clues = uniqueBy(chosen, (s) => `${s.clubId}-${s.start}`).map((spell) => ({
-    clubId: spell.clubId,
-    clubName: spell.clubName,
-    start: spell.start,
-    end: spell.end,
-    ongoing: spell.ongoing,
-    range: formatSpellRange(spell),
-  }));
+  const clues = uniqueBy(chosen, (s) => `${s.clubId}-${s.start}`).map((spell) => {
+    const club = getClub(spell.clubId);
+    return {
+      clubId: spell.clubId,
+      clubName: spell.clubName,
+      clubCountry: club?.country || null,
+      start: spell.start,
+      end: spell.end,
+      ongoing: spell.ongoing,
+      overlapsOtherSpell: Boolean(spell.overlapsOtherSpell),
+      range: formatSpellRange(spell),
+    };
+  });
+  const countries = uniqueBy(dated.map((spell) => getClub(spell.clubId)?.country).filter(Boolean), (country) => country);
   return {
     playerId: player.id,
     answer: player.name,
@@ -264,35 +322,56 @@ export function createCareerRound(player, _seed = 1) {
       nationality: getPlayerNationality(player),
       position: roleLabel(player.role),
       birthYear: player.birthYear,
+      birthPlace: player.birthPlace,
+      careerShape: careerShape(player),
+      countries: countries.length ? countries.join(', ') : null,
+      honoursCount: (player.honours || []).reduce((total, honour) => total + (honour.count || 0), 0),
     },
   };
 }
 
-export function createRandomCareerRound(seed = Date.now()) {
-  const pool = getCareerGuessPool();
+export function createRandomCareerRound(seed = Date.now(), difficulty = null, excludeIds = []) {
   const rng = mulberry32(seed >>> 0);
-  const player = pick(pool, rng);
+  const excluded = new Set(excludeIds);
+  const pool = getCareerGuessPool(difficulty);
+  const fresh = pool.filter((player) => !excluded.has(player.id));
+  const player = pick(fresh.length ? fresh : pool, rng);
   return createCareerRound(player, seed);
 }
 
-export function getMysteryPool() {
-  return players.filter((p) => p.birthYear && p.spells.length >= 2 && p.nationality);
+function mysteryDifficultyPool(difficulty) {
+  const base = players.filter((player) => player.birthYear && player.spells.length >= 2 && player.nationality);
+  if (difficulty === 'easy') return base.filter((player) => player.spells.length >= 5 || (player.honours?.length || 0) >= 5);
+  if (difficulty === 'hard') return base.filter((player) => player.spells.length <= 4 && (player.honours?.length || 0) <= 2);
+  return base.filter((player) => player.spells.length >= 3 && player.spells.length <= 6);
+}
+
+export function getMysteryPool(difficulty = null) {
+  if (!difficulty) return players.filter((player) => player.birthYear && player.spells.length >= 2 && player.nationality);
+  const pool = mysteryDifficultyPool(difficulty);
+  return pool.length >= 12 ? pool : getMysteryPool();
 }
 
 export function createMysteryRound(player, seed = 1) {
   const rng = mulberry32(seed >>> 0);
-  const clubs = uniqueBy(player.spells.filter((s) => s.clubName), (s) => s.clubId);
+  const clubs = uniqueBy(player.spells.filter((spell) => spell.clubName), (spell) => spell.clubId);
   const first = clubs[0];
   const last = clubs[clubs.length - 1];
   const middle = shuffle(clubs.slice(1, -1), rng).slice(0, 2);
+  const stats = PLAYER_STATS[player.id];
+  const career = stats?.career;
+  const countries = uniqueBy(clubs.map((spell) => getClub(spell.clubId)?.country).filter(Boolean), (country) => country);
   const clues = [
     `I represented ${getPlayerNationality(player)}.`,
     `I played as a ${roleLabel(player.role).toLowerCase()}.`,
     player.birthYear ? `I was born in ${player.birthYear}.` : 'My birth year is not recorded in our source.',
+    player.birthPlace ? `I was born in ${player.birthPlace}.` : null,
     first ? `One of my first recorded clubs was ${first.clubName}.` : 'My first club is not recorded.',
-    middle.length ? `I also had documented spells at ${middle.map((s) => s.clubName).join(' and ')}.` : 'My career includes several clubs.',
+    middle.length ? `I also had documented spells at ${middle.map((spell) => spell.clubName).join(' and ')}.` : 'My career includes several clubs.',
+    countries.length >= 2 ? `I played club football in ${countries.slice(0, 3).join(', ')}.` : null,
+    career?.apps ? `My sourced career record is ${career.apps.toLocaleString('en-GB')} appearances and ${career.goals.toLocaleString('en-GB')} goals.` : null,
     last ? `The last club recorded in my career is ${last.clubName}.` : 'My last club is not recorded.',
-  ];
+  ].filter(Boolean);
   return {
     playerId: player.id,
     answer: player.name,
@@ -301,13 +380,17 @@ export function createMysteryRound(player, seed = 1) {
       nationality: getPlayerNationality(player),
       position: roleLabel(player.role),
       birthYear: player.birthYear,
+      careerShape: careerShape(player),
     },
   };
 }
 
-export function createRandomMysteryRound(seed = Date.now()) {
+export function createRandomMysteryRound(seed = Date.now(), difficulty = null, excludeIds = []) {
   const rng = mulberry32(seed >>> 0);
-  const player = pick(getMysteryPool(), rng);
+  const excluded = new Set(excludeIds);
+  const pool = getMysteryPool(difficulty);
+  const fresh = pool.filter((player) => !excluded.has(player.id));
+  const player = pick(fresh.length ? fresh : pool, rng);
   return createMysteryRound(player, seed);
 }
 
@@ -435,6 +518,115 @@ function buildClubQuestions(club, rng) {
     });
   }
 
+  // Competition honours recorded for the club.
+  const allCompetitions = uniqueBy(
+    clubs.flatMap((item) => (item.honours || []).map((honour) => honour.competition)).filter(Boolean),
+    (competition) => competition,
+  );
+  const honourPool = (club.honours || []).filter((honour) => honour.competition && honour.count > 0);
+  for (const honour of shuffle(honourPool, rng).slice(0, 3)) {
+    const correct = { id: honour.competition, label: honour.competition };
+    const distractors = shuffle(allCompetitions.filter((competition) => competition !== honour.competition), rng)
+      .slice(0, 3)
+      .map((competition) => ({ id: competition, label: competition }));
+    if (distractors.length < 3) continue;
+    const { options, correctIndex } = toOptions(correct, distractors, rng, (item) => item.id);
+    questions.push({
+      id: `honour-${club.id}-${honour.competition}`,
+      type: 'club-honour',
+      prompt: `Which of these competitions has ${club.name} won?`,
+      detail: 'Honours are the recorded competition wins in the club’s source record.',
+      options,
+      correctIndex,
+      explanation: `${club.name} has ${honour.count} recorded ${honour.competition} title${honour.count === 1 ? '' : 's'} in the source.`,
+      entity: { type: 'club', id: club.id },
+    });
+  }
+
+  // Documented rivalries from the editorial records.
+  const rivalList = (rivalries[club.id] || []).filter((rival) => getClub(rival.opponentId));
+  for (const rival of shuffle(rivalList, rng).slice(0, 2)) {
+    const correctClub = getClub(rival.opponentId);
+    const distractors = shuffle(clubs.filter((item) => item.id !== correctClub.id && !rivalList.some((entry) => entry.opponentId === item.id)), rng)
+      .slice(0, 3)
+      .map(clubOption);
+    if (distractors.length < 3) continue;
+    const { options, correctIndex } = toOptions(clubOption(correctClub), distractors, rng, (item) => item.id);
+    questions.push({
+      id: `rival-${club.id}-${correctClub.id}`,
+      type: 'club-rival',
+      prompt: `Which club is a documented rival of ${club.name}?`,
+      detail: 'Rivalries are editorial records linked to the club guide.',
+      options,
+      correctIndex,
+      explanation: `${rival.name}: ${rival.description}`,
+      entity: { type: 'club', id: correctClub.id },
+    });
+  }
+
+  // A recorded title-winning season, drawn from the honour list.
+  const honoursWithSeasons = (club.honours || []).filter((honour) => honour.competition && honour.seasons?.length);
+  for (const honour of shuffle(honoursWithSeasons, rng).slice(0, 2)) {
+    const season = pick(honour.seasons, rng);
+    if (!season?.label) continue;
+    const otherSeasons = uniqueBy(
+      clubs.flatMap((item) => (item.honours || []).flatMap((entry) => entry.seasons || [])).filter((entry) => entry.label !== season.label),
+      (entry) => entry.label,
+    );
+    const distractors = shuffle(otherSeasons, rng).slice(0, 3).map((entry) => ({ id: entry.label, label: entry.label }));
+    if (distractors.length < 3) continue;
+    const { options, correctIndex } = toOptions({ id: season.label, label: season.label }, distractors, rng, (item) => item.id);
+    questions.push({
+      id: `title-${club.id}-${season.label}`,
+      type: 'club-title',
+      prompt: `Which season is recorded as a ${honour.competition} title for ${club.name}?`,
+      detail: 'Season labels come from the club’s recorded honour list.',
+      options,
+      correctIndex,
+      explanation: `${season.label} is listed among ${club.name}’s recorded ${honour.competition} titles.`,
+      entity: { type: 'club', id: club.id },
+    });
+  }
+
+  // Stadium and founding-year identity questions.
+  if (club.stadium) {
+    const others = shuffle(clubs.filter((item) => item.stadium && item.stadium !== club.stadium), rng)
+      .slice(0, 3)
+      .map((item) => ({ id: item.stadium, label: item.stadium }));
+    if (others.length === 3) {
+      const { options, correctIndex } = toOptions({ id: club.stadium, label: club.stadium }, others, rng, (item) => item.id);
+      questions.push({
+        id: `stadium-${club.id}`,
+        type: 'club-stadium',
+        prompt: `Which stadium is ${club.name}’s recorded home?`,
+        detail: 'Home venue from the club identity record.',
+        options,
+        correctIndex,
+        explanation: `${club.stadium} is the home venue recorded for ${club.name}.`,
+        entity: { type: 'club', id: club.id },
+      });
+    }
+  }
+
+  if (club.foundedYear) {
+    const years = [club.foundedYear - 2, club.foundedYear - 1, club.foundedYear + 1, club.foundedYear + 2]
+      .filter((year) => year > 1850 && year < 2010);
+    const others = uniqueBy(shuffle(years, rng).map((year) => ({ id: String(year), label: String(year) })), (item) => item.id).slice(0, 3);
+    if (others.length === 3) {
+      const { options, correctIndex } = toOptions({ id: String(club.foundedYear), label: String(club.foundedYear) }, others, rng, (item) => item.id);
+      questions.push({
+        id: `founded-${club.id}`,
+        type: 'club-founded',
+        prompt: `In which year was ${club.name} founded?`,
+        detail: 'Founding year from the club identity record.',
+        options,
+        correctIndex,
+        explanation: `${club.name} was founded in ${club.foundedYear}.`,
+        entity: { type: 'club', id: club.id },
+      });
+    }
+  }
+
   return questions;
 }
 
@@ -453,7 +645,7 @@ export function createClubMasteryRound(clubId, seed = 1) {
     list.length = 0;
     list.push(...shuffled);
   }
-  const order = ['club-player', 'club-year', 'position', 'country', 'birth', 'club-player', 'club-year', 'country', 'position', 'club-year'];
+  const order = ['club-player', 'club-honour', 'club-year', 'club-rival', 'position', 'club-title', 'country', 'club-stadium', 'birth', 'club-founded'];
   const questions = [];
   const used = new Set();
   for (const type of order) {
@@ -597,9 +789,67 @@ export function createDailyChallenge(dateKey = getUtcDateKey()) {
     }
   }
 
-  // 5. Birth year
+  // 5. Club identity variant: honours or home ground, deterministically
+  // chosen from the date seed so the daily set is not always the same shape.
+  if (questions.length < 5) {
+    const identityClubs = shuffle(clubPool.filter((c) => !usedClubs.has(c.id)), rng);
+    for (const identityClub of identityClubs) {
+      const honours = (identityClub.honours || []).filter((honour) => honour.competition && honour.count > 0);
+      if (honours.length && rng() < 0.55) {
+        const honour = pick(honours, rng);
+        const allCompetitions = uniqueBy(
+          clubPool.flatMap((c) => (c.honours || []).map((entry) => entry.competition)).filter(Boolean),
+          (competition) => competition,
+        );
+        const distractors = shuffle(allCompetitions.filter((competition) => competition !== honour.competition), rng)
+          .slice(0, 3)
+          .map((competition) => ({ id: competition, label: competition }));
+        if (distractors.length === 3) {
+          usedClubs.add(identityClub.id);
+          questions.push(
+            makeChoiceQuestion({
+              id: 'daily-club-honour',
+              prompt: `Which of these competitions has ${identityClub.name} won?`,
+              detail: 'Honours are the recorded competition wins in the club’s source record.',
+              correct: { id: honour.competition, label: honour.competition },
+              distractors,
+              rng,
+              explanation: `${identityClub.name} has ${honour.count} recorded ${honour.competition} title${honour.count === 1 ? '' : 's'} in the source.`,
+              type: 'club-honour',
+              entity: { type: 'club', id: identityClub.id },
+            }),
+          );
+          break;
+        }
+      }
+      if (identityClub.stadium) {
+        const otherStadiums = shuffle(clubPool.filter((c) => c.stadium && c.stadium !== identityClub.stadium), rng)
+          .slice(0, 3)
+          .map((c) => ({ id: c.stadium, label: c.stadium }));
+        if (otherStadiums.length === 3) {
+          usedClubs.add(identityClub.id);
+          questions.push(
+            makeChoiceQuestion({
+              id: 'daily-stadium',
+              prompt: `Which stadium is ${identityClub.name}’s recorded home?`,
+              detail: 'Home venue from the club identity record.',
+              correct: { id: identityClub.stadium, label: identityClub.stadium },
+              distractors: otherStadiums,
+              rng,
+              explanation: `${identityClub.stadium} is the home venue recorded for ${identityClub.name}.`,
+              type: 'club-stadium',
+              entity: { type: 'club', id: identityClub.id },
+            }),
+          );
+          break;
+        }
+      }
+    }
+  }
+
+  // 6. Birth year, used when the identity variant did not fill the set.
   const birthPlayer = shuffle(pool.filter((p) => p.birthYear && !usedPlayers.has(p.id)), rng)[0];
-  if (birthPlayer) {
+  if (questions.length < 5 && birthPlayer) {
     usedPlayers.add(birthPlayer.id);
     const years = [birthPlayer.birthYear - 1, birthPlayer.birthYear + 1, birthPlayer.birthYear - 3, birthPlayer.birthYear + 3].filter((y) => y > 1930 && y < 2015);
     const distractors = uniqueBy(years.map((y) => ({ id: String(y), label: String(y) })), (item) => item.id).slice(0, 3);

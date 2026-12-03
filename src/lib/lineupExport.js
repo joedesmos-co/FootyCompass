@@ -1,6 +1,27 @@
 import { getClub } from './football.js';
 import { getClubColors, getInitials } from '../data/brand.js';
 
+const NAME_PARTICLES = new Set(['van', 'von', 'de', 'der', 'den', 'di', 'da', 'dos', 'del', 'la', 'le', 'bin', 'al', 'el']);
+const EXPORT_NAME_OVERRIDES = {
+  'ronaldo-nazario': 'Ronaldo',
+  'vinicius-junior': 'Vinícius Jr',
+  'son-heung-min': 'Son',
+  'mohamed-salah': 'Salah',
+  'kevin-de-bruyne': 'De Bruyne',
+  'virgil-van-dijk': 'Van Dijk',
+  'ruud-van-nistelrooy': 'Van Nistelrooy',
+  'raphael-varane': 'Varane',
+};
+
+function exportName(player) {
+  if (EXPORT_NAME_OVERRIDES[player.id]) return EXPORT_NAME_OVERRIDES[player.id];
+  const tokens = player.name.split(' ').filter(Boolean);
+  if (tokens.length >= 2 && NAME_PARTICLES.has(tokens[tokens.length - 2].toLowerCase())) {
+    return tokens.slice(-2).join(' ');
+  }
+  return tokens[tokens.length - 1] || player.name;
+}
+
 const PALETTE = {
   paper: '#fcfaf5',
   surface: '#f0ece3',
@@ -125,9 +146,10 @@ export async function exportLineupPng({ title, formation, slotDefs, playersBySlo
     ctx.font = '800 18px Archivo, Helvetica Neue, Arial, sans-serif';
     ctx.fillText(getInitials(player.name), 0, 0);
     ctx.textBaseline = 'alphabetic';
-    const surname = player.name.split(' ').slice(-1)[0];
+    const surname = exportName(player);
     ctx.fillStyle = PALETTE.cream;
-    ctx.font = '700 12px Archivo, Helvetica Neue, Arial, sans-serif';
+    const surnameSize = fitFont(ctx, surname, 96, 12, 'Archivo, Helvetica Neue, Arial, sans-serif', '700');
+    ctx.font = `700 ${surnameSize}px Archivo, Helvetica Neue, Arial, sans-serif`;
     ctx.fillText(surname, 0, 54);
     ctx.fillStyle = 'rgba(252,250,245,0.76)';
     ctx.font = '600 9px Archivo, Helvetica Neue, Arial, sans-serif';

@@ -15,7 +15,7 @@ export default function PrivacyPage() {
           <Breadcrumbs items={[{ label: 'Privacy' }]} />
           <span className="eyebrow">Privacy</span>
           <h1>A short policy for a simple site.</h1>
-          <p className={styles.lede}>Effective 29 November 2026. FootyCompass does not require an account, does not run advertising trackers, and keeps game and tool state in your browser.</p>
+          <p className={styles.lede}>Effective 3 December 2026. FootyCompass does not require an account, does not run advertising trackers, and keeps game and tool state in your browser.</p>
         </div>
       </section>
       <section className={styles.body}>
@@ -23,7 +23,7 @@ export default function PrivacyPage() {
           <article className={`${styles.prose} ${styles.article}`}>
             <h2>What we store</h2>
             <p>
-              FootyCompass uses your browser’s local storage for a small number of product features: daily challenge completion and streaks, saved starting XIs and saved dream teams. This information stays on your device. It is not sent to a FootyCompass server, and we do not have an account system that could associate it with you.
+              FootyCompass uses your browser’s local storage for a small number of product features: daily challenge completion and streaks, recent-game memory, saved starting XIs and saved dream teams. This information stays on your device. It is not sent to a FootyCompass server, and we do not have an account system that could associate it with you.
             </p>
             <p>
               The keys used by the current build begin with <code>footycompass.</code>. You can clear them at any time through your browser’s site-data settings. Clearing them removes local progress and saved lineups.
@@ -69,6 +69,10 @@ export default function PrivacyPage() {
               <ul className={styles.factList}>
                 <li><span>Daily challenge</span><strong>footycompass.daily.v1</strong></li>
                 <li><span>Daily streak</span><strong>footycompass.daily-streak.v1</strong></li>
+                <li><span>Career Guess memory</span><strong>footycompass.career-recent.v1</strong></li>
+                <li><span>Career Guess streak</span><strong>footycompass.career-streak.v1</strong></li>
+                <li><span>Mystery memory</span><strong>footycompass.mystery-recent.v1</strong></li>
+                <li><span>Mystery streak</span><strong>footycompass.mystery-streak.v1</strong></li>
                 <li><span>Starting XI</span><strong>footycompass.xi.v1</strong></li>
                 <li><span>Dream team</span><strong>footycompass.dream-team.v1</strong></li>
               </ul>

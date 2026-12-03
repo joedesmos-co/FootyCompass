@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
@@ -9,12 +9,17 @@ import { getClubProfileClubs, leagues } from '../lib/football.js';
 import { normalizeSearch } from '../lib/search.js';
 import styles from '../styles/explore.module.css';
 
+const PAGE_SIZE = 48;
+
 export default function ClubsPage() {
   const [params, setParams] = useSearchParams();
   const [query, setQuery] = useState(params.get('q') || '');
+  const [visible, setVisible] = useState(PAGE_SIZE);
   const league = params.get('league') || '';
   const sort = params.get('sort') || 'players';
   const allClubs = useMemo(() => getClubProfileClubs(), []);
+
+  useEffect(() => { setVisible(PAGE_SIZE); }, [query, league, sort]);
 
   function update(key, value) {
     const next = new URLSearchParams(params);
@@ -43,6 +48,8 @@ export default function ClubsPage() {
         return (b.playerCount || 0) - (a.playerCount || 0);
       });
   }, [allClubs, query, league, sort]);
+
+  const shown = filtered.slice(0, visible);
 
   return (
     <>
@@ -116,9 +123,17 @@ export default function ClubsPage() {
           </div>
 
           {filtered.length ? (
-            <div className={styles.clubGrid}>
-              {filtered.map((club) => <ClubCard key={club.id} club={club} />)}
-            </div>
+            <>
+              <div className={styles.clubGrid}>
+                {shown.map((club) => <ClubCard key={club.id} club={club} />)}
+              </div>
+              {visible < filtered.length ? (
+                <div className={styles.loadMore}>
+                  <Button variant="ghost" onClick={() => setVisible((count) => count + PAGE_SIZE)}>Show {Math.min(PAGE_SIZE, filtered.length - visible)} more clubs</Button>
+                  <span>{visible} of {filtered.length} shown</span>
+                </div>
+              ) : null}
+            </>
           ) : (
             <EmptyState title="No clubs match that filter." description="Try another league or clear the search." action={<Button variant="ghost" onClick={() => { setQuery(''); setParams(new URLSearchParams(), { replace: true }); }}>Clear filters</Button>} />
           )}
