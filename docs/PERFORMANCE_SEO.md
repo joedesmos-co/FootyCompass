@@ -49,15 +49,15 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 294 (267 indexable + 27 noindex) |
-| Indexable routes / sitemap URLs | 267 |
+| Prerendered routes | 301 (274 indexable + 27 noindex) |
+| Indexable routes / sitemap URLs | 274 |
 | Noindex routes | 27 (`/search`, `/404`, 9 thin club pages, 16 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 11,134 |
+| Internal links checked | 11,405 |
 | Missing internal links | 0 |
 | Unique external links checked | 95 |
 | Broken external links | 0 |
@@ -86,7 +86,7 @@ Latest output: `qa/site-audit.json`. External-link statuses: `qa/external-link-a
 
 - 24 original articles with source lists and related entities.
 - 142 player profiles with dated timelines, source QIDs/revision IDs and honest gaps.
-- 68 club profiles with depth gates; thin clubs are not indexed.
+- 75 club profiles with depth gates; thin clubs are not indexed.
 - Source/provenance and correction pages are public.
 - No placeholder pages, fake statistics, coming-soon buttons or unlicensed imagery.
 - No AdSense approval is claimed; no ad code is present.

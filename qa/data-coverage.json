@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:44:16.629Z",
+  "generatedAt": "2026-12-03T02:10:41.486Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -9,17 +9,17 @@
     "playerCareerTotalPlayers": 1,
     "playerInternationalStats": 1,
     "clubProfilesWithStadiumPhoto": 1,
-    "clubSeasonRecords": 66,
-    "clubSeasonClubs": 66,
-    "clubSeasonMatches": 9561,
-    "clubProfilesWithSeasonRecords": 56,
+    "clubSeasonRecords": 75,
+    "clubSeasonClubs": 75,
+    "clubSeasonMatches": 19666,
+    "clubProfilesWithSeasonRecords": 66,
     "clubAllTimeRecords": 0,
     "fanGuides": 10,
     "officialCrests": 0
   },
   "after": {
     "players": 142,
-    "clubProfiles": 68,
+    "clubProfiles": 75,
     "leagues": 9,
     "playerPortraits": 129,
     "portraitCoveragePct": 90.8,
@@ -27,12 +27,12 @@
     "playerCareerTotalPlayers": 136,
     "playerInternationalStats": 119,
     "seasonRows": 2576,
-    "clubProfilesWithStadiumPhoto": 39,
+    "clubProfilesWithStadiumPhoto": 42,
     "stadiumPhotosAccepted": 79,
-    "clubSeasonRecords": 66,
-    "clubSeasonClubs": 66,
-    "clubSeasonMatches": 9561,
-    "clubProfilesWithSeasonRecords": 56,
+    "clubSeasonRecords": 75,
+    "clubSeasonClubs": 75,
+    "clubSeasonMatches": 19666,
+    "clubProfilesWithSeasonRecords": 66,
     "clubAllTimeRecords": 0,
     "fanGuides": 10,
     "officialCrests": 0
@@ -103,16 +103,16 @@
   },
   "clubs": {
     "totalInGraph": 315,
-    "profiles": 68,
+    "profiles": 75,
     "withHonours": 80,
     "withStadiumName": 54,
     "withFoundingYear": 258,
-    "withSeasonRecords": 66,
-    "profilesWithFoundingYear": 45,
-    "profilesWithStadiumPhoto": 39,
-    "profilesWithSeasonRecords": 56,
+    "withSeasonRecords": 75,
+    "profilesWithFoundingYear": 50,
+    "profilesWithStadiumPhoto": 42,
+    "profilesWithSeasonRecords": 66,
     "profilesWithGuide": 10,
-    "missingProfileCoverage": 247
+    "missingProfileCoverage": 240
   },
   "portraits": {
     "accepted": 129,
@@ -344,9 +344,9 @@
     "9 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
     "13 players have no accepted portrait; profiles use an original type fallback.",
     "575 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
-    "23 profile clubs have no founded year in the dataset.",
+    "25 profile clubs have no founded year in the dataset.",
     "261 clubs in the full graph have no recorded stadium name.",
-    "66 clubs have league records from OpenFootball 2021–2026 (9561 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
+    "75 clubs have league records from OpenFootball 2021–2026 (19666 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
     "No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.",
     "No live squads, fixtures, results or transfer data are included."
   ]

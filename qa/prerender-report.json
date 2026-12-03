@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:52:49.345Z",
-  "routes": 294,
+  "generatedAt": "2026-12-03T02:11:18.733Z",
+  "routes": 301,
   "errors": [],
   "missingH1": [],
   "missingCanonical": [],
@@ -19,7 +19,7 @@
     },
     {
       "path": "/explore/clubs",
-      "bytes": 92961
+      "bytes": 100972
     },
     {
       "path": "/explore/leagues",
@@ -43,11 +43,11 @@
     },
     {
       "path": "/play/career-guess",
-      "bytes": 19768
+      "bytes": 19747
     },
     {
       "path": "/play/mystery-player",
-      "bytes": 16690
+      "bytes": 16686
     },
     {
       "path": "/play/club-mastery",
@@ -271,7 +271,7 @@
     },
     {
       "path": "/players/manuel-neuer",
-      "bytes": 18446
+      "bytes": 18486
     },
     {
       "path": "/players/thomas-muller",
@@ -443,7 +443,7 @@
     },
     {
       "path": "/players/zinedine-zidane",
-      "bytes": 20236
+      "bytes": 20287
     },
     {
       "path": "/players/thierry-henry",
@@ -491,7 +491,7 @@
     },
     {
       "path": "/players/johan-cruyff",
-      "bytes": 20127
+      "bytes": 20164
     },
     {
       "path": "/players/franz-beckenbauer",
@@ -515,7 +515,7 @@
     },
     {
       "path": "/players/gianluigi-buffon",
-      "bytes": 19313
+      "bytes": 19385
     },
     {
       "path": "/players/paolo-maldini",
@@ -591,7 +591,7 @@
     },
     {
       "path": "/players/raul-gonzalez",
-      "bytes": 19715
+      "bytes": 19755
     },
     {
       "path": "/players/david-villa",
@@ -599,7 +599,7 @@
     },
     {
       "path": "/players/xabi-alonso",
-      "bytes": 20620
+      "bytes": 20658
     },
     {
       "path": "/players/ngolo-kante",
@@ -659,7 +659,7 @@
     },
     {
       "path": "/players/eric-cantona",
-      "bytes": 20253
+      "bytes": 20298
     },
     {
       "path": "/players/roberto-baggio",
@@ -874,6 +874,10 @@
       "bytes": 18276
     },
     {
+      "path": "/clubs/schalke-04",
+      "bytes": 16534
+    },
+    {
       "path": "/clubs/rb-leipzig",
       "bytes": 16518
     },
@@ -934,6 +938,10 @@
       "bytes": 17446
     },
     {
+      "path": "/clubs/sheffield-united",
+      "bytes": 16636
+    },
+    {
       "path": "/clubs/aston-villa",
       "bytes": 17438
     },
@@ -970,6 +978,10 @@
       "bytes": 17359
     },
     {
+      "path": "/clubs/girondins-de-bordeaux",
+      "bytes": 16770
+    },
+    {
       "path": "/clubs/la-galaxy",
       "bytes": 17316
     },
@@ -986,6 +998,10 @@
       "bytes": 17427
     },
     {
+      "path": "/clubs/levante",
+      "bytes": 16665
+    },
+    {
       "path": "/clubs/borussia-monchengladbach",
       "bytes": 17164
     },
@@ -998,6 +1014,10 @@
       "bytes": 16834
     },
     {
+      "path": "/clubs/parma",
+      "bytes": 16422
+    },
+    {
       "path": "/clubs/espanyol-de-barcelona",
       "bytes": 16917
     },
@@ -1008,6 +1028,10 @@
     {
       "path": "/clubs/marseille",
       "bytes": 17170
+    },
+    {
+      "path": "/clubs/sd-eibar",
+      "bytes": 16465
     },
     {
       "path": "/clubs/newcastle-united",
@@ -1024,6 +1048,10 @@
     {
       "path": "/clubs/auxerre",
       "bytes": 16560
+    },
+    {
+      "path": "/clubs/nimes-olympique",
+      "bytes": 16824
     },
     {
       "path": "/clubs/leeds-united",
@@ -1055,19 +1083,19 @@
     },
     {
       "path": "/leagues/la-liga",
-      "bytes": 30787
+      "bytes": 31625
     },
     {
       "path": "/leagues/bundesliga",
-      "bytes": 26100
+      "bytes": 26943
     },
     {
       "path": "/leagues/serie-a",
-      "bytes": 33762
+      "bytes": 34589
     },
     {
       "path": "/leagues/ligue-1",
-      "bytes": 26489
+      "bytes": 29096
     },
     {
       "path": "/leagues/eredivisie",

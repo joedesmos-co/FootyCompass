@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 
 const DATASET = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
-const SEASONS = ['2025-26', '2024-25', '2023-24', '2022-23', '2021-22'];
+const SEASONS = ['2025-26', '2024-25', '2023-24', '2022-23', '2021-22', '2020-21', '2019-20', '2018-19', '2017-18', '2016-17'];
 const LEAGUES = [
   { code: 'en.1', id: 'premier-league', name: 'Premier League' },
   { code: 'es.1', id: 'la-liga', name: 'La Liga' },

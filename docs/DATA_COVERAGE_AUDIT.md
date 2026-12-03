@@ -7,7 +7,7 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/ASSET_MANIFEST.md`
 ## Scope
 
 - 142 curated players
-- 68 indexable club profiles (9 thin club routes remain noindex)
+- 75 indexable club profiles (9 thin club routes remain noindex)
 - 315 clubs in the career graph
 - 9 league profiles
 - 715 dated club spells
@@ -19,14 +19,14 @@ The existing identity/career dataset is retained. The archived `footycompass-v2`
 | Coverage area | Before | After | Notes |
 |---|---:|---:|---|
 | Players | 142 | 142 | Existing collection prioritised; no thin pages added |
-| Indexable club profiles | 41 | **68** | 27 additional clubs with at least 3 seasons of source records |
+| Indexable club profiles | 41 | **75** | 34 additional clubs with at least 3 seasons of source records |
 | League profiles | 9 | 9 | — |
 | Player portraits | 0 | **129 / 142 (90.8%)** | Licence-checked Commons files; 13 missing |
 | Players with season tables | 1 (Messi fixture) | **136** | 2,576 season rows |
 | Players with career totals | 1 | **136** | Source total rows |
 | Players with international totals | 1 | **119** | Total row where source table provided it |
-| Club profiles with stadium photography | 1 (Camp Nou) | **39 / 68** | 79 stadium photos acquired overall |
-| Club season records | 0 | **66 clubs / 9,561 matches** | OpenFootball 2021–2026, complete/partial labelled |
+| Club profiles with stadium photography | 1 (Camp Nou) | **42 / 75** | 79 stadium photos acquired overall |
+| Club season records | 0 | **75 clubs / 19,666 matches** | OpenFootball 2016–2026, complete/partial labelled |
 | Club all-time appearance/scoring leaders | 0 | 0 | Not in current free source; not fabricated |
 | Fan guides | 10 | 10 | 15% of indexable club profiles |
 | Official club crests | 0 | 0 | Trademark/permission unresolved; original monograms used |
@@ -100,7 +100,7 @@ The 136-player cohort spans the existing men’s, women’s, current and retired
 - 102 clubs checked via Wikidata P115 home venue.
 - 79 accepted stadium/venue photographs.
 - 23 rejected, including licence, MIME, size and manual identity/quality failures.
-- 39 of the 68 indexable club profiles now have a stadium photograph.
+- 42 of the 75 indexable club profiles now have a stadium photograph.
 - Barcelona uses the approved Camp Nou aerial image rather than the historical venue image returned by Wikidata.
 - Three accepted images were manually rejected after review: Barcelona (historical venue), Bayern Munich (training ground) and Atlético Madrid (historical stadium).
 - Licences: CC BY-SA 4.0 (25), CC BY 2.0 (11), CC BY-SA 3.0 (11), CC BY 3.0 (8), CC BY 4.0 (7), CC BY-SA 2.0 (7), public domain (4), CC0 (3), CC BY 2.5 (2), CC BY-SA 2.5 (1).
@@ -109,10 +109,10 @@ The 136-player cohort spans the existing men’s, women’s, current and retired
 
 ## Club and league coverage
 
-- **68 indexable club profiles**; 9 additional club routes are thin/noindex.
-- OpenFootball: **66 clubs**, five seasons (2021–22 to 2025–26), **9,561 matches**, W/D/L, goals and points. 56 of the 68 profiles have season records.
-- 45/68 profiles have founding years; 39/68 have stadium photos.
-- 10 club guides exist; 58 club profiles have no dedicated fan guide.
+- **75 indexable club profiles**; 9 additional club routes are thin/noindex.
+- OpenFootball: **75 clubs**, ten seasons (2016–17 to 2025–26), **19,666 matches**, W/D/L, goals and points. 66 of the 75 profiles have season records.
+- 50/75 profiles have founding years; 42/75 have stadium photos.
+- 10 club guides exist; 65 club profiles have no dedicated fan guide.
 - 9 league profiles. No live league tables, fixtures or results.
 - Club league records are calculated from CC0 OpenFootball match files; 2025–26 is partial and labelled. All-time appearance/goal leader tables remain **unavailable** and are not fabricated.
 - Official crests are not used. The approved reference shows crests; no commercial permission has been recorded. Original circular monograms remain.
@@ -137,10 +137,10 @@ The 136-player cohort spans the existing men’s, women’s, current and retired
 
 ## Expansion status
 
-The long-range target is 500 well-documented players and 100 useful club profiles. This pass reached **68 substantive club profiles** (above the 60 target) and **136 statistical profiles**, while preserving the 142-player collection rather than adding thin player pages.
+The long-range target is 500 well-documented players and 100 useful club profiles. This pass reached **75 substantive club profiles** and **136 statistical profiles**, while preserving the 142-player collection rather than adding thin player pages.
 
 - Player breadth remains 142. Adding 358 players requires validated identity, dated spells, portrait rights and source coverage, not just a count.
-- Club breadth expanded from 41 to 68 using five seasons of OpenFootball records (at least three seasons each), which gives the new profiles substantive historical data.
+- Club breadth expanded from 41 to 75 using ten seasons of OpenFootball records (at least three seasons each), which gives the new profiles substantive historical data.
 - The next safe expansion is a reviewed cohort of 25–50 players with portraits and source tables, plus further fan guides and stadium photography.
 
 ## QA

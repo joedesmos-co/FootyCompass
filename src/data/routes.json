@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T00:52:49.056Z",
+  "generatedAt": "2026-12-03T02:11:18.603Z",
   "dataAsOf": "2026-11-29",
-  "total": 294,
-  "indexable": 267,
+  "total": 301,
+  "indexable": 274,
   "routes": [
     {
       "path": "/",
@@ -1358,6 +1358,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/schalke-04",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/rb-leipzig",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -1463,6 +1470,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/sheffield-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/aston-villa",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -1526,6 +1540,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/girondins-de-bordeaux",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/la-galaxy",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -1554,6 +1575,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/levante",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/borussia-monchengladbach",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -1575,6 +1603,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/parma",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
       "path": "/clubs/espanyol-de-barcelona",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -1590,6 +1625,13 @@
     },
     {
       "path": "/clubs/marseille",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/sd-eibar",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -1618,6 +1660,13 @@
     },
     {
       "path": "/clubs/auxerre",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": true
+    },
+    {
+      "path": "/clubs/nimes-olympique",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",

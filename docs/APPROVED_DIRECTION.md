@@ -87,7 +87,7 @@ Connections remain a secondary legacy route but are no longer part of primary na
 
 ### Supported
 
-- 142 curated players, 715 dated spells, 68 club profiles and 9 league profiles.
+- 142 curated players, 715 dated spells, 75 club profiles and 9 league profiles.
 - Player identity, nationality, position, birth year, dated spells and national-team data.
 - Club/league identity, grounds, recorded honours and title seasons where present.
 - Messi fixture plus 136 sourced player career tables, with 2,576 season rows.
@@ -108,7 +108,7 @@ Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManif
 
 ## QA evidence
 
-- Production build: 294 routes, 267 indexable, 294/294 prerendered.
+- Production build: 301 routes, 274 indexable, 301/301 prerendered.
 - Full Playwright suite: 345 passed, 25 skipped, 0 failed across five projects (370 cases).
 - axe-core checks: 0 WCAG A/AA violations on home, player, club, league, players directory, search, play, daily, XI builder, Learn and Sources.
 - Browser widths captured: 1440, 1280, 670 and 390 pixels.
@@ -125,11 +125,11 @@ Automated checks are not a substitute for human visual approval. The owner shoul
 1. **Official crests are not implemented.** The legal position is unresolved. Original circular marks are the safe fallback. A licensed crest set is a production prerequisite if exact club branding is required.
 2. **Player photography is partial.** 129/142 players have a licence-checked portrait; 13 use a type fallback. A final editorial pass is still required for full consistency.
 3. **Statistics coverage is partial.** 136 players have validated Wikipedia season/career tables; 6 do not. The remaining gaps are explicitly unavailable rather than estimated.
-4. **Club all-time records are partial.** Honour counts, title seasons, 66 clubs with 2021–2026 OpenFootball league records and 39 stadium photographs are shown; complete all-time leaders remain unavailable.
+4. **Club all-time records are partial.** Honour counts, title seasons, 75 clubs with 2016–2026 OpenFootball league records and 42 stadium photographs are shown; complete all-time leaders remain unavailable.
 5. **No live data.** Fixtures, results, tables and squads are not live. The site does not claim otherwise.
 6. **Manual assistive-technology review** and real-device performance testing remain outstanding.
 7. **Connections legacy route** remains reachable for compatibility but is not in the primary product flow.
-8. **Player breadth remains below the long-range target.** The collection is still 142 players; club profiles have expanded to 68. This pass deliberately improved depth rather than publishing thin player pages. See `docs/DATA_COVERAGE_AUDIT.md`.
+8. **Player breadth remains below the long-range target.** The collection is still 142 players; club profiles have expanded to 75. This pass deliberately improved depth rather than publishing thin player pages. See `docs/DATA_COVERAGE_AUDIT.md`.
 
 ## Commands
 
