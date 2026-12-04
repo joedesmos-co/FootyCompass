@@ -246,6 +246,29 @@ await page.route('**/*', (route) => {
 
 const output = EXISTING?.players ? { ...EXISTING.players } : {};
 const skipped = [];
+
+function writeSnapshot() {
+  const payload = {
+    schemaVersion: 1,
+    generatedAt: new Date().toISOString(),
+    retrievedAt: RETRIEVED_AT,
+    source: {
+      name: 'English Wikipedia career statistics tables',
+      license: SOURCE_LICENSE,
+      licenseUrl: SOURCE_LICENSE_URL,
+      method: 'Rate-limited Playwright parse of the standard club/season table; source total rows retained; no values estimated.',
+      limitations: [
+        'Appearances and goals only. Assists, minutes and advanced metrics are not included unless the source table contains them.',
+        'Career totals follow the source total row and may include development or non-first-team rows; the row coverage is disclosed in the source note.',
+        'Wikipedia tables vary by player. Players without a standard table are not imported.',
+        'Tables can be updated after retrieval; the revision ID is stored where available.',
+      ],
+    },
+    coverage: { cohortRequested: TARGET_IDS.length, imported: Object.keys(output).length, skipped },
+    players: output,
+  };
+  fs.writeFileSync('src/data/playerStats.generated.json', `${JSON.stringify(payload)}\n`);
+}
 for (const id of TARGET_IDS) {
   if (output[id] && !REFRESH) continue;
   const player = DATASET.players.find((item) => item.id === id);
@@ -260,41 +283,17 @@ for (const id of TARGET_IDS) {
       console.log('SKIP', id, result.error);
     } else {
       output[id] = result;
+      if (Object.keys(output).length % 20 === 0) writeSnapshot();
       console.log('OK', id, result.seasons.length, result.career.apps, result.career.goals, result.latestSeason.season);
     }
   } catch (error) {
     skipped.push({ id, reason: error.message.slice(0, 160) });
     console.log('ERR', id, error.message.slice(0, 120));
   }
-  await page.waitForTimeout(1800);
+  await page.waitForTimeout(650);
 }
 
 await browser.close();
 
-const payload = {
-  schemaVersion: 1,
-  generatedAt: new Date().toISOString(),
-  retrievedAt: RETRIEVED_AT,
-  source: {
-    name: 'English Wikipedia career statistics tables',
-    license: SOURCE_LICENSE,
-    licenseUrl: SOURCE_LICENSE_URL,
-    method: 'Rate-limited Playwright parse of the standard club/season table; source total rows retained; no values estimated.',
-    limitations: [
-      'Appearances and goals only. Assists, minutes and advanced metrics are not included unless the source table contains them.',
-      'Career totals follow the source total row and may include development or non-first-team rows; the row coverage is disclosed in the source note.',
-      'Wikipedia tables vary by player. Players without a standard table are not imported.',
-      'Tables can be updated after retrieval; the revision ID is stored where available.',
-    ],
-  },
-  coverage: {
-    cohortRequested: TARGET_IDS.length,
-    imported: Object.keys(output).length,
-    skipped,
-  },
-  players: output,
-};
-
-fs.mkdirSync('src/data', { recursive: true });
-fs.writeFileSync('src/data/playerStats.generated.json', `${JSON.stringify(payload)}\n`);
+writeSnapshot();
 console.log(`Imported ${Object.keys(output).length}/${TARGET_IDS.length} target players; skipped ${skipped.length}.`);

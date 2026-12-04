@@ -6,7 +6,7 @@ The site treated a player’s latest recorded season club as if it were a curren
 
 ## Current model
 
-- `src/data/currentSquads.json` contains **dated, official current squads** for **60 clubs**.
+- `src/data/currentSquads.json` contains **dated, official current squads** for **60 clubs**. The career register now holds **956 player profiles**; **740 squad entries (39.3%)** link directly to one.
 - Every club entry stores a source id, retrieval date, coverage label and the official source URL.
 - A player is shown as current only when the official squad page lists them.
 - `src/lib/squads.js` exposes the current-squad lookup, the player’s verified current club, former players and curated legends.
@@ -28,7 +28,7 @@ Each entry is labelled **verified-official-partial**. Coverage can lag transfers
 
 - **60 clubs** with official, dated squads.
 - **1,884 squad entries** imported.
-- **82 entries** match a FootyCompass player profile and link to it.
+- **740 entries** match a FootyCompass player profile and link to it.
 - The remaining official squad entries are displayed without a profile link rather than being forced onto a mismatched player.
 
 ## Legends
@@ -61,7 +61,7 @@ No current squad is inferred from a historical spell. No restricted source is us
 
 ## Limitations
 
-- Coverage is partial: 60 of 125 indexable clubs.
+- Coverage is partial: 60 of 401 routable club profiles (227 indexable).
 - A club with no entry is labelled unverified, not empty.
 - The pages are snapshots, not live feeds.
 - Some official squad pages do not expose nationality; it is left blank rather than guessed.

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import Wordmark from '../brand/Wordmark.jsx';
 import CompassMark from '../brand/CompassMark.jsx';
-import { META, getDatasetStats } from '../../lib/football.js';
+import { LAYOUT_META as META, LAYOUT_STATS } from '../../lib/layoutIndex.js';
 import styles from '../../styles/layout.module.css';
 
 const columns = [
@@ -45,7 +45,7 @@ const columns = [
 ];
 
 export default function SiteFooter() {
-  const stats = getDatasetStats();
+  const stats = LAYOUT_STATS;
   return (
     <footer className={styles.footer}>
       <div className="container">

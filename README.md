@@ -74,9 +74,9 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 ## What is in the build
 
 ### Explore
-- 307 curated player profiles with dated career spells, positions, nationality, honours, source links and interactive timelines.
-- 287 sourced career tables with explicit league, cup, continental, all-club and international scopes; assists and minutes only where verified.
-- 60 clubs with dated, official current squads, separated from documented former players and 47 curated legends lists.
+- 956 curated player records, including 581 complete profiles, with dated career spells, positions, nationality, honours, source links and interactive timelines.
+- 780 sourced career tables with explicit league, cup, continental, all-club and international scopes; assists and minutes only where verified.
+- 956 player records (581 complete profiles), 952 clubs in the graph, 401 club profiles (227 indexable), 60 dated official current squads, 47 curated legends lists and 46 club guides.
 - 141 indexable club profiles; further clubs remain in the career graph and player timelines.
 - 12 league profiles with clubs, players, editorial context and recorded title history.
 - Documented teammate overlaps computed from intersecting dated spells, with a conservative 18th-birthday floor so youth spells do not create false teammate claims.
@@ -115,7 +115,7 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 - Player identity, dated career spells, club and league metadata, honours and competition winners come from **Wikidata (CC0)**.
 - Wikipedia links are used for further reading under **CC BY-SA**; no Wikipedia article text is copied.
 - Fonts are self-hosted under the **SIL Open Font License**.
-- The production build uses 302 licence-checked player portraits, 79 stadium/venue photographs and Camp Nou photography, with per-profile and club captions. Official club crests are not used; club and league marks remain original FootyCompass graphics. 287 players have validated Wikipedia career tables; 20 show an explicit unavailable state. 121 players have an official statistical overlay; 115 have verified assists and 120 verified minutes. 60 clubs have dated official current squads, and 47 clubs have curated legends. 125 club profiles include 130 clubs with 30,515 matches of OpenFootball league records. 40 club fan guides are integrated. See `docs/DATA_COVERAGE_AUDIT.md`, `docs/CURRENT_SQUADS.md` and `docs/STATISTICS_AUDIT.md`.
+- The production build uses 750 licence-checked player portraits, 79 stadium/venue photographs and Camp Nou photography, with per-profile and club captions. Official club crests are not used; club and league marks remain original FootyCompass graphics. 780 players have validated Wikipedia career tables; 176 show an explicit unavailable state. 510 players have an official statistical overlay; 346 have verified assists and 422 verified minutes. 60 clubs have dated official current squads, and 47 clubs have curated legends. 401 club profiles include 130 clubs with 30,515 matches of OpenFootball league records. 46 club fan guides and 47 curated legends lists are integrated. See `docs/DATA_COVERAGE_AUDIT.md`, `docs/CURRENT_SQUADS.md` and `docs/STATISTICS_AUDIT.md`.
 - The snapshot date is **29 November 2026**. It is not a live registration or results feed.
 - The exact runtime snapshot is downloadable at `/data/football.json`.
 

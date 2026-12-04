@@ -3,14 +3,14 @@ import Seo from '../components/layout/Seo.jsx';
 import ArticleLayout from '../components/learn/ArticleLayout.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import NotFoundPage from './NotFoundPage.jsx';
-import { getClubGuide } from '../content/articles.js';
+import { getClubGuide, clubGuides } from '../content/articles.js';
 import { getClub, hasClubProfile } from '../lib/football.js';
 import { getClubMasteryClubs } from '../lib/games.js';
 import styles from '../styles/learn.module.css';
 
 export default function ClubGuidePage() {
   const { slug } = useParams();
-  const guide = getClubGuide(slug);
+  const guide = clubGuides.find((item) => item.slug === slug) || getClubGuide(slug);
   if (!guide) return <NotFoundPage />;
   const club = getClub(guide.clubId);
   const mastery = getClubMasteryClubs().some((item) => item.id === guide.clubId);

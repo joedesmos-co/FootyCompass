@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-04",
+  "note": "Commercial-safe export. Official league/club overlays with review status have been removed.",
+  "sources": {
+    "wikipedia": {
+      "name": "English Wikipedia career statistics",
+      "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+      "publisher": "Wikipedia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "coverage": "Career and season tables; appearances and goals only in the normalized source."
+    }
+  },
+  "players": {
+    "lionel-messi": {
+      "seasons": {
+        "2026": {
+          "scopes": {
+            "allClub": {
+              "apps": 38,
+              "goals": 30,
+              "assists": null,
+              "minutes": null,
+              "sourceRef": "wikipedia",
+              "verified": false,
+              "coverage": "All club competitions in the Wikipedia table; assists are not recorded in that table"
+            }
+          }
+        }
+      },
+      "career": {
+        "international": {
+          "apps": 208,
+          "goals": 126,
+          "assists": null,
+          "minutes": null,
+          "sourceRef": "wikipedia",
+          "verified": false,
+          "coverage": "Senior Argentina record in the Wikipedia table"
+        }
+      }
+    }
+  }
+}

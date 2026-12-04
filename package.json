@@ -24,7 +24,16 @@
     "data:normalize": "node scripts/normalize-club-identities.mjs",
     "data:audit-stats": "node scripts/audit-player-stats.mjs",
     "data:map-pl": "node scripts/map-pl-players.mjs",
-    "data:import-pl": "node scripts/import-pl-stats.mjs"
+    "data:import-pl": "node scripts/import-pl-stats.mjs",
+    "data:resolve-squads": "node scripts/resolve-squad-players-club.mjs",
+    "data:generate-squad-seeds": "node scripts/generate-squad-seeds.mjs",
+    "data:import-laliga": "node scripts/import-laliga-stats.mjs",
+    "data:audit-profiles": "node scripts/audit-profile-completeness.mjs",
+    "data:audit-sources": "node scripts/audit-source-eligibility.mjs",
+    "data:commercial-safe": "node scripts/export-commercial-safe-data.mjs",
+    "build:commercial-safe": "node scripts/build-commercial-safe.mjs",
+    "data:layout-index": "node scripts/build-layout-index.mjs",
+    "data:stats:all": "node scripts/import-player-stats.mjs --all"
   },
   "dependencies": {
     "react": "^19.2.6",

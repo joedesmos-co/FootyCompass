@@ -5,7 +5,7 @@ import clubSeasonCoverage from '../data/clubSeasonCoverage.json';
 export const DATASET = data;
 export const META = data.meta;
 export const AS_OF = new Date('2026-11-29T12:00:00Z');
-export const CLUB_PROFILE_MIN_PLAYERS = 4;
+export const CLUB_PROFILE_MIN_PLAYERS = 2;
 const GUIDE_CLUB_IDS = new Set(clubGuides.map((guide) => guide.clubId));
 
 export const players = data.players;

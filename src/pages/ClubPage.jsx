@@ -4,18 +4,18 @@ import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import PlayerPortrait from '../components/ui/PlayerPortrait.jsx';
 import stadiumPhotos from '../data/stadiumPhotos.json';
-import { getClubColors } from '../data/brand.js';
+import { getClubColors, getClubCode } from '../data/brand.js';
 import clubSeasons from '../data/clubSeasons.json';
+import clubSeasonCoverage from '../data/clubSeasonCoverage.json';
 import NotFoundPage from './NotFoundPage.jsx';
 import {
   formatSpellRange,
   getClub,
   getClubPlayers,
   getLeague,
-  hasClubProfile,
   roleLabel,
 } from '../lib/football.js';
-import { getClubGuide } from '../content/articles.js';
+import { getClubGuide, clubGuides, rivalries } from '../content/articles.js';
 import { getFormerPlayers, getLegendsForClub, getSquadSource, getVerifiedSquad, squadCoverageLabel } from '../lib/squads.js';
 import { getMyClubId, setMyClubId } from '../lib/myClub.js';
 import styles from '../styles/club.module.css';
@@ -72,7 +72,7 @@ export default function ClubPage() {
   const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
   const eras = [...new Set(formerPlayers.map((player) => player.spells.find((spell) => spell.clubId === club.id)?.start?.slice(0, 3) + '0').filter(Boolean))].sort().reverse();
   const guide = getClubGuide(club.id);
-  const supported = hasClubProfile(club);
+  const indexable = club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5);
   const honours = club.honours || [];
   const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
   const leagueHonour = honours.find((item) => item.type === 'league');
@@ -106,6 +106,7 @@ export default function ClubPage() {
   const seasonRecords = clubSeasons.clubs[club.id]?.seasons || [];
   const seasonTotals = clubSeasons.clubs[club.id]?.totals || null;
   const clubColors = getClubColors(club);
+  const clubCode = getClubCode(club);
   const stadiumPhoto = club.id === 'barcelona'
     ? { file: '/images/stadiums/camp-nou-aerial.jpg', author: 'Oh-Barcelona.com', license: 'CC BY 2.0' }
     : stadiumPhotos.clubs[club.id] || null;
@@ -126,7 +127,7 @@ export default function ClubPage() {
         description={`${club.name}: ${[club.leagueName, club.stadium, club.country].filter(Boolean).join(', ')}. Verified current squad where available, documented former players, curated legends, honours, history and the integrated fan guide.`}
         path={`/clubs/${club.id}`}
         type="profile"
-        noindex={!supported}
+        noindex={!indexable}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'SportsTeam',
@@ -146,7 +147,8 @@ export default function ClubPage() {
             </nav>
 
             <header className={styles.hero}>
-              <div className={styles.heroGrid}>
+              <span className={styles.heroGhost} aria-hidden="true">{clubCode}</span>
+              <div className={`${styles.heroGrid} ${stadiumPhoto ? '' : styles.heroGridSingle}`}>
                 <div>
                   <div className={styles.identity}>
                     <ClubMark club={club} size={92} />
@@ -172,13 +174,11 @@ export default function ClubPage() {
                     <button type="button" className={styles.action} onClick={() => setTab('fan-guide')}>Fan guide</button>
                   </div>
                 </div>
-                <div className={styles.media}>
-                  {stadiumPhoto ? (
-                    <><img src={stadiumPhoto.file} alt={`${club.stadium} photograph`} loading="eager" decoding="async" /><span>{club.stadium || stadiumPhoto.venueLabel || 'Home venue'} · {stadiumPhoto.author} / {stadiumPhoto.license}</span></>
-                  ) : (
-                    <div className={styles.mediaFallback}><ClubMark club={club} size={104} /><span>{club.name}</span><small>Original FootyCompass club mark</small></div>
-                  )}
-                </div>
+                {stadiumPhoto ? (
+                  <div className={styles.media}>
+                    <img src={stadiumPhoto.file} alt={`${club.stadium} photograph`} loading="eager" decoding="async" /><span>{club.stadium || stadiumPhoto.venueLabel || 'Home venue'} · {stadiumPhoto.author} / {stadiumPhoto.license}</span>
+                  </div>
+                ) : null}
               </div>
             </header>
 
@@ -196,6 +196,7 @@ export default function ClubPage() {
                     <div className={styles.prose}>
                       <p>{guide?.sections?.[0]?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass dataset with ${players.length} players in career coverage.`}</p>
                       <p>{guide?.sections?.[0]?.paragraphs?.[1] || 'The club profile separates identity and recorded honours from the players whose documented careers pass through the club.'}</p>
+                      {club.metaSource === 'wikidata' ? <p className={styles.note}>Ground and city are Wikidata source values. Curated overrides replace them for clubs where the historical first value would be misleading.</p> : null}
                     </div>
                     <div className={styles.statStrip}>
                       <div><strong>{players.length}</strong><span>players in coverage</span></div>
@@ -203,6 +204,17 @@ export default function ClubPage() {
                       <div><strong>{leagueHonour?.count ?? '—'}</strong><span>{leagueHonour?.competition || 'league titles'}</span></div>
                       <div><strong>{continentalHonour?.count ?? '—'}</strong><span>{continentalHonour?.competition || 'continental titles'}</span></div>
                     </div>
+                    {topHonours.length ? (
+                      <div className={styles.trophyShelf} aria-label="Recorded trophy cabinet">
+                        {topHonours.map((honour) => (
+                          <button key={honour.competition} type="button" onClick={() => setTab('honours')} className={styles.trophyItem}>
+                            <span className={styles.trophyIcon} aria-hidden="true">★</span>
+                            <strong>{honour.count}×</strong>
+                            <span>{honour.competition}</span>
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
 
                     <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Recorded players</h2><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>Current, former and legends →</button></div>
                     <div className={styles.playerPreview}>
@@ -397,7 +409,7 @@ export default function ClubPage() {
                   ) : (
                     <div className={styles.guideLayout}>
                       <div className={styles.guideBody}><section><h3>No dedicated guide yet</h3><p>We have not written a club-specific fan guide for {club.name}. We would rather leave the space honest than publish generic stadium-and-pub copy.</p><p>Start with the squad and the honours list, then use the statistics tab for the match-derived league record.</p></section></div>
-                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Start here</span><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all 40 club guides →</Link></div></aside>
+                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Start here</span><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all {clubGuides.length} club guides →</Link></div></aside>
                     </div>
                   )}
                 </div>

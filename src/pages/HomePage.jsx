@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import SearchBar from '../components/ui/SearchBar.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
-import CountryFlag from '../components/ui/CountryFlag.jsx';
 import { getClub, getClubPlayers, getClubProfileClubs, getDatasetStats, getPlayer, players } from '../lib/football.js';
 import homeSpotlight from '../data/homeSpotlight.json';
+import coverage from '../data/coverageSummary.json';
 import MyClubCard from '../components/football/MyClubCard.jsx';
 import { getFormation } from '../lib/formations.js';
 import { clubGuides, historyFeatures, beginnerGuides } from '../content/articles.js';
@@ -24,8 +24,9 @@ export default function HomePage() {
   const stats = getDatasetStats();
   const messi = getPlayer('lionel-messi');
   const messiLeague = homeSpotlight['lionel-messi'];
+  const haalandLeague = homeSpotlight['erling-haaland'];
+  const kdbSeason = homeSpotlight['kevin-de-bruyne'];
   const barcelona = getClub('barcelona');
-  const interMiami = getClub('inter-miami');
   const barcelonaPlayers = barcelona ? getClubPlayers(barcelona).length : 0;
   const guide = clubGuides.find((item) => item.clubId === 'barcelona') || clubGuides[0];
   const history = historyFeatures[0];
@@ -53,7 +54,7 @@ export default function HomePage() {
     { label: 'Leagues', to: '/explore/leagues', meta: `${stats.leagues} competitions`, copy: 'Clubs, players and recorded title history.' },
     { label: 'Games', to: '/play', meta: '4 games', copy: 'Daily questions, career guessing and club mastery.' },
     { label: 'Tools', to: '/tools', meta: '2 builders', copy: 'Build a starting XI or a dream team on a real pitch.' },
-    { label: 'Learn', to: '/learn', meta: '54 guides', copy: 'Club stories, football history and beginner explainers.' },
+    { label: 'Learn', to: '/learn', meta: `${clubGuides.length + historyFeatures.length + beginnerGuides.length} guides`, copy: 'Club stories, football history and beginner explainers.' },
   ];
 
   return (
@@ -71,50 +72,52 @@ export default function HomePage() {
         }}
       />
 
-      <section className={styles.hero}>
-        <div className={`container ${styles.heroGrid}`}>
-          <div className={styles.heroCopy}>
-            <span className="eyebrow">Independent football archive</span>
-            <h1>Football, properly recorded.</h1>
-            <p>Careers, clubs, competitions and the stories around them — built from sourced records and made useful for supporters.</p>
-            <SearchBar large placeholder="Search a player, club, league or guide" />
-            <div className={styles.quickLinks}>
-              <span>Start with</span>
-              <Link to="/players/lionel-messi">Lionel Messi</Link>
-              <Link to="/clubs/barcelona">Barcelona</Link>
-              <Link to="/leagues/premier-league">Premier League</Link>
-              <Link to="/play/daily">Today’s game</Link>
+      <section className={styles.cover}>
+        <div className={styles.coverBackdrop} aria-hidden="true">
+          <img src="/images/stadiums/inter-miami.jpg" alt="" />
+        </div>
+        <div className={`container ${styles.coverGrid}`}>
+          <div className={styles.coverCopy}>
+            <div className={styles.coverKicker}><span>Cover story</span><span>2026 MLS regular season</span></div>
+            <h1>{messi?.name?.split(' ').slice(-1)[0] || 'Messi'},<br /><em>{messiLeague?.apps ?? '—'} and {messiLeague?.goals ?? '—'}.</em></h1>
+            <p className={styles.coverDeck}>The regular season on its own scope. The career file keeps league, cup, continental and international records separate — no blended totals, no missing values turned into zero.</p>
+            <SearchBar large placeholder="Search players, clubs or guides" />
+            <div className={styles.coverActions}>
+              <Link to="/players/lionel-messi" className={styles.coverPrimary}>Read the Messi file →</Link>
+              <Link to="/play/daily" className={styles.coverSecondary}>Play today’s challenge →</Link>
+            </div>
+            <div className={styles.coverLines}>
+              <div><strong>{coverage.players}</strong><span>player files</span></div>
+              <div><strong>{coverage.officialOverlays}</strong><span>official stat overlays</span></div>
+              <div><strong>{coverage.clubsWithSquads}</strong><span>verified squads</span></div>
             </div>
           </div>
 
-          <aside className={styles.playerFeature} aria-label="Featured player">
-            <div className={styles.featureTop}><span>Featured profile</span><span>2026 snapshot</span></div>
-            <div className={styles.featureIdentity}>
-              <img src="/images/players/lionel-messi.jpg" alt="Lionel Messi in Argentina kit" />
-              <div>
-                <h2>{messi?.name || 'Lionel Messi'}</h2>
-                <p className={styles.featureClub}><ClubMark club={interMiami} size={24} /> Inter Miami CF</p>
-                <p className={styles.featureMeta}><CountryFlag nationality="Argentina" /> Argentina · Forward</p>
-              </div>
+          <aside className={styles.coverCard} aria-label="Featured player">
+            <div className={styles.coverCardTop}><span>Inter Miami CF</span><span>2026</span></div>
+            <div className={styles.coverPortrait}>
+              <img src="/images/players/lionel-messi.jpg" alt="Lionel Messi" />
+              <div className={styles.coverPortraitShade} />
+              <span className={styles.coverRank} aria-hidden="true">10</span>
+              <div className={styles.coverPortraitName}><strong>{messi?.name || 'Lionel Messi'}</strong><span>Forward · Argentina</span></div>
             </div>
-            <div className={styles.featureStats}>
-              <div><strong>{messiLeague?.apps ?? '—'}</strong><span>League apps</span></div>
-              <div><strong>{messiLeague?.goals ?? '—'}</strong><span>League goals</span></div>
-              <div><strong>{messiLeague?.assists ?? '—'}</strong><span>League assists</span></div>
+            <div className={styles.coverStatRow}>
+              <div><strong>{messiLeague?.apps ?? '—'}</strong><span>Apps</span></div>
+              <div><strong>{messiLeague?.goals ?? '—'}</strong><span>Goals</span></div>
+              <div><strong>{messiLeague?.assists ?? '—'}</strong><span>Assists</span></div>
               <div><strong>{goalsPerMatch}</strong><span>Goals / match</span></div>
             </div>
-            <p className={styles.featureScope}>{messiLeague.competition} · {messiLeague.club} official figures. The profile keeps league, all-competition and international scopes separate.</p>
-            <Link to="/players/lionel-messi" className={styles.featureLink}>Open the player profile →</Link>
-            <span className={styles.featureCredit}>Portrait: Hossein Zohrevand / CC BY 4.0 · Argentina duty</span>
+            <div className={styles.coverScope}><span>Verified scope</span><strong>MLS regular season</strong><span>Official Inter Miami figures · retrieved 3 Dec 2026</span></div>
+            <span className={styles.coverCredit}>Portrait from Argentina duty · Hossein Zohrevand / CC BY 4.0</span>
           </aside>
         </div>
-
-        <div className={`container ${styles.ledger}`}>
-          <div><strong>{stats.players}</strong><span>players in the register</span></div>
-          <div><strong>{stats.clubs}</strong><span>club profiles</span></div>
-          <div><strong>{stats.leagues}</strong><span>leagues</span></div>
-          <div><strong>{stats.spells}</strong><span>dated career spells</span></div>
-          <div className={styles.ledgerNote}><span>Snapshot</span><strong>{stats.sourcedAt}</strong></div>
+        <div className={`container ${styles.coverTicker}`} aria-label="Football records">
+          <span className={styles.tickerLabel}>On the record</span>
+          <p><b>Messi</b> {messiLeague?.apps} / {messiLeague?.goals} / {messiLeague?.assists} <small>2026 MLS</small></p>
+          <p><b>Haaland</b> {haalandLeague?.apps} / {haalandLeague?.goals} / {haalandLeague?.assists} <small>2026–27 PL</small></p>
+          <p><b>De Bruyne</b> {kdbSeason?.goals} goals · {kdbSeason?.assists} assists <small>2019–20 PL</small></p>
+          <Link to="/explore/players">Open the register →</Link>
+          <span className={styles.tickerCredit}>Stadium: Chase Stadium · elisfkc2 / CC BY-SA 2.0</span>
         </div>
       </section>
 

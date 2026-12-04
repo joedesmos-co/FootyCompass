@@ -1,28 +1,28 @@
 # Player statistics audit
 
-Generated: 2026-12-04T03:44:50.261Z
+Generated: 2026-12-04T18:18:37.752Z
 
 ## Totals
 
-- Players: **307**
-- With statistics: **287**
-- Without statistics: **20**
-- With official verification overlay: **121**
-- With international totals: **265**
-- Season rows: **5003**
-- Players with verified assists in an overlay: **115**
-- Players with verified minutes in an overlay: **120**
-- Verified current players in imported squads: **82**
+- Players: **956**
+- With statistics: **780**
+- Without statistics: **176**
+- With official verification overlay: **510**
+- With international totals: **531**
+- Season rows: **10505**
+- Players with verified assists in an overlay: **346**
+- Players with verified minutes in an overlay: **422**
+- Verified current players in imported squads: **740**
 
 ## Findings
 
-- Missing statistics: 20
+- Missing statistics: 176
 - Scope mismatches (sum of components vs source total): 0
-- Latest-season club vs dataset last-club differences: 27
-- Verified current club vs latest-season club differences: 1
-- Duplicate season+club keys: 0
-- Suspicious rows (goals with zero appearances): 0
-- Verified league overlays that no longer sum to the source all-club total: 131
+- Latest-season club vs dataset last-club differences: 102
+- Verified current club vs latest-season club differences: 25
+- Duplicate season+club keys: 3
+- Suspicious rows (goals with zero appearances): 6
+- Verified league overlays that no longer sum to the source all-club total: 276
 
 The scope mismatches are expected where the source table has extra competition columns and is labelled “source total only”. They are not silently combined. An overlay mismatch means the official league row is newer than the source’s all-club row; the profile labels that all-club row as an unreconciled source total. The latest-club differences can reflect a later move, a source ordering difference or an incomplete career row. The profile labels the latest-season club separately and never calls it current.
 
@@ -30,7 +30,10 @@ The scope mismatches are expected where the source table has extra competition c
 
 - Lionel Messi: seasons 2026; career scopes international
 - Cristiano Ronaldo: seasons 2022–23, 2021–22, 2008–09; career scopes none
+- Kylian Mbappé: seasons 2026–27, 2025–26; career scopes none
 - Erling Haaland: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23; career scopes none
+- Jude Bellingham: seasons 2026–27, 2025–26; career scopes none
+- Vinícius Júnior: seasons 2026–27, 2025–26; career scopes none
 - Mohamed Salah: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2014–15, 2013–14; career scopes none
 - Kevin De Bruyne: seasons 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2013–14; career scopes none
 - Rodri: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20; career scopes none
@@ -41,7 +44,7 @@ The scope mismatches are expected where the source table has extra competition c
 - Virgil van Dijk: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16; career scopes none
 - Sadio Mané: seasons 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2014–15; career scopes none
 - Alisson Becker: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19; career scopes none
-- Trent Alexander-Arnold: seasons 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17; career scopes none
+- Trent Alexander-Arnold: seasons 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2026–27, 2025–26; career scopes none
 - Bukayo Saka: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19; career scopes none
 - Martin Ødegaard: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21; career scopes none
 - Declan Rice: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17; career scopes none
@@ -50,13 +53,16 @@ The scope mismatches are expected where the source table has extra competition c
 - Bruno Fernandes: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20; career scopes none
 - Paul Pogba: seasons 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2011–12; career scopes none
 - Eden Hazard: seasons 2018–19, 2017–18, 2016–17, 2015–16, 2014–15, 2013–14, 2012–13; career scopes none
-- Thibaut Courtois: seasons 2017–18, 2016–17, 2015–16, 2014–15; career scopes none
+- Thibaut Courtois: seasons 2017–18, 2016–17, 2015–16, 2014–15, 2026–27, 2025–26; career scopes none
+- Pedri: seasons 2026–27, 2025–26; career scopes none
+- Lamine Yamal: seasons 2026–27, 2025–26; career scopes none
 - Son Heung-min: seasons 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16; career scopes none
 - Christian Pulisic: seasons 2022–23, 2021–22, 2020–21, 2019–20; career scopes none
 - Florian Wirtz: seasons 2026–27, 2025–26; career scopes none
 - Cole Palmer: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22; career scopes none
 - Rúben Dias: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21; career scopes none
 - Kyle Walker: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10; career scopes none
+- Jan Oblak: seasons 2026–27, 2025–26; career scopes none
 - Steven Gerrard: seasons 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
 - Frank Lampard: seasons 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
 - Wayne Rooney: seasons 2017–18, 2016–17, 2015–16, 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
@@ -73,14 +79,17 @@ The scope mismatches are expected where the source table has extra competition c
 - N'Golo Kanté: seasons 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16; career scopes none
 - Vincent Kompany: seasons 2018–19, 2017–18, 2016–17, 2015–16, 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
 - Thiago Silva: seasons 2023–24, 2022–23, 2021–22, 2020–21; career scopes none
-- Raphinha: seasons 2021–22, 2020–21; career scopes none
+- Gavi: seasons 2026–27, 2025–26; career scopes none
+- Raphinha: seasons 2021–22, 2020–21, 2026–27, 2025–26; career scopes none
 - Ronald Araújo: seasons 2026–27; career scopes none
-- Antonio Rüdiger: seasons 2021–22, 2020–21, 2019–20, 2018–19, 2017–18; career scopes none
+- Federico Valverde: seasons 2026–27, 2025–26; career scopes none
+- Antonio Rüdiger: seasons 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2026–27, 2025–26; career scopes none
 - Gabriel Magalhães: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21; career scopes none
-- William Saliba: seasons 2025–26, 2024–25, 2023–24, 2022–23; career scopes none
+- William Saliba: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2026–27; career scopes none
 - Bruno Guimarães: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22; career scopes none
 - Alexander Isak: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23; career scopes none
 - Ollie Watkins: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21; career scopes none
+- James Maddison: seasons 2026–27; career scopes none
 - Marcus Rashford: seasons 2026–27, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16; career scopes none
 - Enzo Fernández: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23; career scopes none
 - Moisés Caicedo: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22; career scopes none
@@ -94,28 +103,33 @@ The scope mismatches are expected where the source table has extra competition c
 - Roberto Firmino: seasons 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16; career scopes none
 - Riyad Mahrez: seasons 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2014–15; career scopes none
 - Jamie Vardy: seasons 2024–25, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2014–15; career scopes none
+- Jules Koundé: seasons 2026–27, 2025–26; career scopes none
+- Frenkie de Jong: seasons 2026–27, 2025–26; career scopes none
 - Viktor Gyökeres: seasons 2026–27, 2025–26; career scopes none
-- Julián Álvarez: seasons 2023–24, 2022–23; career scopes none
+- Julián Álvarez: seasons 2023–24, 2022–23, 2026–27, 2025–26; career scopes none
 - Alexis Mac Allister: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20; career scopes none
 - Emiliano Martínez: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2016–17, 2014–15; career scopes none
-- Cristian Romero: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22; career scopes none
+- Cristian Romero: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2026–27; career scopes none
 - Darwin Núñez: seasons 2024–25, 2023–24, 2022–23; career scopes none
 - Luis Díaz: seasons 2024–25, 2023–24, 2022–23, 2021–22; career scopes none
-- Ademola Lookman: seasons 2021–22, 2020–21, 2018–19, 2017–18, 2016–17; career scopes none
-- João Cancelo: seasons 2022–23, 2021–22, 2020–21, 2019–20; career scopes none
+- Ademola Lookman: seasons 2021–22, 2020–21, 2018–19, 2017–18, 2016–17, 2026–27, 2025–26; career scopes none
+- João Cancelo: seasons 2022–23, 2021–22, 2020–21, 2019–20, 2026–27, 2025–26; career scopes none
 - Diogo Jota: seasons 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19; career scopes none
 - João Félix: seasons 2024–25, 2022–23; career scopes none
 - Kai Havertz: seasons 2026–27, 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21; career scopes none
 - Michael Olise: seasons 2023–24, 2022–23, 2021–22; career scopes none
 - Gabriel Martinelli: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20; career scopes none
-- Gabriel Jesus: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17; career scopes none
+- Gabriel Jesus: seasons 2025–26, 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2026–27; career scopes none
 - Rasmus Højlund: seasons 2024–25, 2023–24; career scopes none
 - Scott McTominay: seasons 2024–25, 2023–24, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17; career scopes none
 - Sandro Tonali: seasons 2026–27, 2025–26, 2024–25, 2023–24; career scopes none
 - Federico Chiesa: seasons 2026–27, 2025–26, 2024–25; career scopes none
 - Weston McKennie: seasons 2022–23; career scopes none
+- Jonathan David: seasons 2026–27; career scopes none
 - Edson Álvarez: seasons 2024–25, 2023–24; career scopes none
 - James Rodríguez: seasons 2020–21; career scopes none
+- Endrick: seasons 2026–27, 2025–26; career scopes none
+- Arda Güler: seasons 2026–27, 2025–26; career scopes none
 - Rio Ferdinand: seasons 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
 - John Terry: seasons 2016–17, 2015–16, 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
 - Ashley Cole: seasons 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
@@ -124,6 +138,9 @@ The scope mismatches are expected where the source table has extra competition c
 - Mesut Özil: seasons 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2014–15, 2013–14; career scopes none
 - Edwin van der Sar: seasons 2010–11, 2009–10, 2008–09; career scopes none
 - Robin van Persie: seasons 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
+- Pau Cubarsí: seasons 2026–27, 2025–26; career scopes none
+- Dani Carvajal: seasons 2026–27, 2025–26; career scopes none
+- Isco: seasons 2026–27, 2025–26; career scopes none
 - İlkay Gündoğan: seasons 2024–25, 2022–23, 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17; career scopes none
 - Hakim Ziyech: seasons 2022–23, 2021–22, 2020–21; career scopes none
 - Mohammed Kudus: seasons 2026–27, 2025–26, 2024–25, 2023–24; career scopes none
@@ -144,11 +161,296 @@ The scope mismatches are expected where the source table has extra competition c
 - Juan Mata: seasons 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2014–15, 2013–14, 2012–13, 2011–12; career scopes none
 - Santi Cazorla: seasons 2016–17, 2015–16, 2014–15, 2013–14, 2012–13; career scopes none
 - Nani: seasons 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
+- Pepe: seasons 2026–27; career scopes none
 - Alexis Sánchez: seasons 2018–19, 2017–18, 2016–17, 2015–16, 2014–15; career scopes none
 - Radamel Falcao: seasons 2015–16, 2014–15; career scopes none
 - Edinson Cavani: seasons 2021–22, 2020–21; career scopes none
 - Javier Hernández: seasons 2019–20, 2018–19, 2017–18, 2015–16, 2014–15, 2013–14, 2012–13, 2011–12, 2010–11; career scopes none
 - Nwankwo Kanu: seasons 2009–10, 2008–09; career scopes none
+- Aarón Escandell: seasons 2026–27; career scopes none
+- Aaron Wan-Bissaka: seasons 2026–27; career scopes none
+- Abde Ezzalzouli: seasons 2026–27; career scopes none
+- Abdón Prats: seasons 2026–27; career scopes none
+- Abdukodir Khusanov: seasons 2026–27; career scopes none
+- Abdul Mumin: seasons 2026–27; career scopes none
+- Adam Buksa: seasons 2026–27; career scopes none
+- Adam Smith: seasons 2026–27; career scopes none
+- Adam Wharton: seasons 2026–27; career scopes none
+- Adrien Truffert: seasons 2026–27; career scopes none
+- Aihen Muñoz: seasons 2026–27; career scopes none
+- Ainsley Maitland-Niles: seasons 2026–27; career scopes none
+- Aïssa Mandi: seasons 2026–27; career scopes none
+- Aladji Bamba: seasons 2026–27; career scopes none
+- Alberto Moreno: seasons 2026–27; career scopes none
+- Alejandro Garnacho: seasons 2026–27; career scopes none
+- Álex Baena: seasons 2026–27; career scopes none
+- Alex Freeman: seasons 2026–27; career scopes none
+- Alex Iwobi: seasons 2026–27; career scopes none
+- Alex Marchal: seasons 2026–27; career scopes none
+- Alexander Sørloth: seasons 2026–27; career scopes none
+- Allan: seasons 2026–27; career scopes none
+- Álvaro Fidalgo: seasons 2026–27; career scopes none
+- Álvaro Morata: seasons 2026–27; career scopes none
+- Álvaro Núñez: seasons 2026–27; career scopes none
+- Álvaro Rodríguez: seasons 2026–27; career scopes none
+- Álvaro Tejero: seasons 2026–27; career scopes none
+- Amad Diallo: seasons 2026–27; career scopes none
+- Amadou Diawara: seasons 2026–27; career scopes none
+- Andreas Christensen: seasons 2026–27; career scopes none
+- Anthony Elanga: seasons 2026–27; career scopes none
+- Anthony Gordon: seasons 2026–27; career scopes none
+- Antoine Semenyo: seasons 2026–27; career scopes none
+- Anton Stach: seasons 2026–27; career scopes none
+- Antonee Robinson: seasons 2026–27; career scopes none
+- Antonio Latorre Grueso: seasons 2026–27; career scopes none
+- Antony dos Santos: seasons 2026–27; career scopes none
+- Ao Tanaka: seasons 2026–27; career scopes none
+- Archie Gray: seasons 2026–27; career scopes none
+- Arnaud Kalimuendo: seasons 2026–27; career scopes none
+- Arnaut Danjuma: seasons 2026–27; career scopes none
+- Aurélien Tchouaméni: seasons 2026–27; career scopes none
+- Axel Disasi: seasons 2026–27; career scopes none
+- Axel Tape: seasons 2026–27; career scopes none
+- Ayden Heaven: seasons 2026–27; career scopes none
+- Ayoze Pérez: seasons 2026–27; career scopes none
+- Ayyoub Bouaddi: seasons 2026–27; career scopes none
+- Bart Verbruggen: seasons 2026–27; career scopes none
+- Bazoumana Touré: seasons 2026–27; career scopes none
+- Ben Chilwell: seasons 2026–27; career scopes none
+- Ben Davies: seasons 2026–27; career scopes none
+- Ben Gannon-Doak: seasons 2026–27; career scopes none
+- Ben White: seasons 2026–27; career scopes none
+- Beñat Turrientes: seasons 2026–27; career scopes none
+- Bernd Leno: seasons 2026–27; career scopes none
+- Borja Iglesias: seasons 2026–27; career scopes none
+- Borja Mayoral: seasons 2026–27; career scopes none
+- Brahim Díaz: seasons 2026–27; career scopes none
+- Bryan Gil: seasons 2026–27; career scopes none
+- Bryan Mbeumo: seasons 2026–27; career scopes none
+- Bryan Zaragoza: seasons 2026–27; career scopes none
+- Caleb Yirenkyi: seasons 2026–27; career scopes none
+- Callum Hudson-Odoi: seasons 2026–27; career scopes none
+- Callum Wilson: seasons 2026–27; career scopes none
+- Calvin Bassey: seasons 2026–27; career scopes none
+- Caoimhín Kelleher: seasons 2026–27; career scopes none
+- Carles Pérez: seasons 2026–27; career scopes none
+- Carlos Baleba: seasons 2026–27; career scopes none
+- Carlos Romero: seasons 2026–27; career scopes none
+- Carlos Soler: seasons 2026–27; career scopes none
+- César Palacios: seasons 2026–27; career scopes none
+- Chema Andrés: seasons 2026–27; career scopes none
+- Chris Richards: seasons 2026–27; career scopes none
+- Chris Wood: seasons 2026–27; career scopes none
+- Christos Tzolis: seasons 2026–27; career scopes none
+- Clemens Riedel: seasons 2026–27; career scopes none
+- Conor Gallagher: seasons 2026–27; career scopes none
+- Cristhian Mosquera: seasons 2026–27; career scopes none
+- Cristhian Stuani: seasons 2026–27; career scopes none
+- Cucho Hernández: seasons 2026–27; career scopes none
+- Daichi Kamada: seasons 2026–27; career scopes none
+- Dan Burn: seasons 2026–27; career scopes none
+- Dan Ndoye: seasons 2026–27; career scopes none
+- Dani Calvo: seasons 2026–27; career scopes none
+- Dani Ceballos: seasons 2026–27; career scopes none
+- Dani Díaz: seasons 2026–27; career scopes none
+- Dani Olmo: seasons 2026–27; career scopes none
+- Daniel James: seasons 2026–27; career scopes none
+- Daniel Muñoz: seasons 2026–27; career scopes none
+- Danny Welbeck: seasons 2026–27; career scopes none
+- David Affengruber: seasons 2026–27; career scopes none
+- David Brooks: seasons 2026–27; career scopes none
+- David Costas: seasons 2026–27; career scopes none
+- David Raya: seasons 2026–27; career scopes none
+- David Soria: seasons 2026–27; career scopes none
+- Dean Henderson: seasons 2026–27; career scopes none
+- Dean Huijsen: seasons 2026–27; career scopes none
+- Dejan Kulusevski: seasons 2026–27; career scopes none
+- Denzel Dumfries: seasons 2026–27; career scopes none
+- Destiny Udogie: seasons 2026–27; career scopes none
+- Diego Gómez: seasons 2026–27; career scopes none
+- Diogo Dalot: seasons 2026–27; career scopes none
+- Dominic Calvert-Lewin: seasons 2026–27; career scopes none
+- Dominic Solanke: seasons 2026–27; career scopes none
+- Donny van de Beek: seasons 2026–27; career scopes none
+- Eberechi Eze: seasons 2026–27; career scopes none
+- Eddie Nketiah: seasons 2026–27; career scopes none
+- Éder Militão: seasons 2026–27; career scopes none
+- Edu Expósito: seasons 2026–27; career scopes none
+- Eduardo Camavinga: seasons 2026–27; career scopes none
+- El Hadji Malick Diouf: seasons 2026–27; career scopes none
+- Elliot Anderson: seasons 2026–27; career scopes none
+- Emile Smith Rowe: seasons 2026–27; career scopes none
+- Emiliano Buendía: seasons 2026–27; career scopes none
+- Enes Ünal: seasons 2026–27; career scopes none
+- Eric García: seasons 2026–27; career scopes none
+- Ethan Ampadu: seasons 2026–27; career scopes none
+- Ezri Konsa: seasons 2026–27; career scopes none
+- Fabian Schär: seasons 2026–27; career scopes none
+- Ferdi Kadıoğlu: seasons 2026–27; career scopes none
+- Fermín López: seasons 2026–27; career scopes none
+- Fran García: seasons 2026–27; career scopes none
+- George Hemmings: seasons 2026–27; career scopes none
+- Georges Mikautadze: seasons 2026–27; career scopes none
+- Georginio Rutter: seasons 2026–27; career scopes none
+- Geovany Quenda: seasons 2026–27; career scopes none
+- Gerard Martín: seasons 2026–27; career scopes none
+- Gerard Moreno: seasons 2026–27; career scopes none
+- Giorgi Kochorashvili: seasons 2026–27; career scopes none
+- Giovani Lo Celso: seasons 2026–27; career scopes none
+- Giuliano Simeone: seasons 2026–27; career scopes none
+- Gorka Carrera: seasons 2026–27; career scopes none
+- Guido Rodríguez: seasons 2026–27; career scopes none
+- Harry Wilson: seasons 2026–27; career scopes none
+- Harvey Barnes: seasons 2026–27; career scopes none
+- Harvey Elliott: seasons 2026–27; career scopes none
+- Héctor Bellerín: seasons 2026–27; career scopes none
+- Héctor Fort: seasons 2026–27; career scopes none
+- Honest Ahanor: seasons 2026–27; career scopes none
+- Iago Aspas: seasons 2026–27; career scopes none
+- Ian Maatsen: seasons 2026–27; career scopes none
+- Ibrahim Mbaye: seasons 2026–27; career scopes none
+- Ibrahima Konaté: seasons 2026–27; career scopes none
+- Igor Jesus: seasons 2026–27; career scopes none
+- Igor Thiago: seasons 2026–27; career scopes none
+- Igor Zubeldia: seasons 2026–27; career scopes none
+- Ilias Akhomach: seasons 2026–27; career scopes none
+- Iliman Ndiaye: seasons 2026–27; career scopes none
+- Ionuț Radu: seasons 2026–27; career scopes none
+- Ismaïla Sarr: seasons 2026–27; career scopes none
+- Jack Grealish: seasons 2026–27; career scopes none
+- Jack Rudoni: seasons 2026–27; career scopes none
+- Jacob Murphy: seasons 2026–27; career scopes none
+- Jacob Ramsey: seasons 2026–27; career scopes none
+- Jair Cunha: seasons 2026–27; career scopes none
+- James Garner: seasons 2026–27; career scopes none
+- James Justin: seasons 2026–27; career scopes none
+- James Tarkowski: seasons 2026–27; career scopes none
+- Jarrad Branthwaite: seasons 2026–27; career scopes none
+- Javi Galán: seasons 2026–27; career scopes none
+- Jean-Mattéo Bahoya: seasons 2026–27; career scopes none
+- Jean-Philippe Mateta: seasons 2026–27; career scopes none
+- Jefferson Lerma: seasons 2026–27; career scopes none
+- Jeremie Frimpong: seasons 2026–27; career scopes none
+- Jérémy Doku: seasons 2026–27; career scopes none
+- Jérémy Jacquet: seasons 2026–27; career scopes none
+- Jeremy Toljan: seasons 2026–27; career scopes none
+- Jesé Rodríguez: seasons 2026–27; career scopes none
+- Joan Garcia: seasons 2026–27; career scopes none
+- João Pedro: seasons 2026–27; career scopes none
+- Joe Gomez: seasons 2026–27; career scopes none
+- Joe Rodon: seasons 2026–27; career scopes none
+- Joe Willock: seasons 2026–27; career scopes none
+- Joelinton: seasons 2026–27; career scopes none
+- Jofre Carreras: seasons 2026–27; career scopes none
+- Johan Manzambi: seasons 2026–27; career scopes none
+- Johan Mojica: seasons 2026–27; career scopes none
+- John McGinn: seasons 2026–27; career scopes none
+- Johnny Cardoso: seasons 2026–27; career scopes none
+- Jon Ander Olasagasti: seasons 2026–27; career scopes none
+- Jon Gorrotxategi: seasons 2026–27; career scopes none
+- Jon Guridi: seasons 2026–27; career scopes none
+- Jordan Henderson: seasons 2026–27; career scopes none
+- Jordan Pickford: seasons 2026–27; career scopes none
+- Jorge Cuenca: seasons 2026–27; career scopes none
+- Jorrel Hato: seasons 2026–27; career scopes none
+- Josh Acheampong: seasons 2026–27; career scopes none
+- Joshua Zirkzee: seasons 2026–27; career scopes none
+- Joško Gvardiol: seasons 2026–27; career scopes none
+- Juan Foyth: seasons 2026–27; career scopes none
+- Juanlu Sánchez: seasons 2026–27; career scopes none
+- Julio Soler: seasons 2026–27; career scopes none
+- Jurriën Timber: seasons 2026–27; career scopes none
+- Kaden Braithwaite: seasons 2026–27; career scopes none
+- Karim Adeyemi: seasons 2026–27; career scopes none
+- Keane Lewis-Potter: seasons 2026–27; career scopes none
+- Kepa Arrizabalaga: seasons 2026–27; career scopes none
+- Kiernan Dewsbury-Hall: seasons 2026–27; career scopes none
+- Kiko Femenía: seasons 2026–27; career scopes none
+- Kobbie Mainoo: seasons 2026–27; career scopes none
+- Koke: seasons 2026–27; career scopes none
+- Kostas Tsimikas: seasons 2026–27; career scopes none
+- Lamare Bogarde: seasons 2026–27; career scopes none
+- Leandro Cabrera: seasons 2026–27; career scopes none
+- Lee Kang-in: seasons 2026–27; career scopes none
+- Leny Yoro: seasons 2026–27; career scopes none
+- Leon Goretzka: seasons 2026–27; career scopes none
+- Levi Colwill: seasons 2026–27; career scopes none
+- Lewis Cook: seasons 2026–27; career scopes none
+- Lewis Dunk: seasons 2026–27; career scopes none
+- Lewis Hall: seasons 2026–27; career scopes none
+- Lewis Miley: seasons 2026–27; career scopes none
+- Liam Delap: seasons 2026–27; career scopes none
+- Lisandro Martínez: seasons 2026–27; career scopes none
+- Luca Zidane: seasons 2026–27; career scopes none
+- Lucas Bergvall: seasons 2026–27; career scopes none
+- Luke Shaw: seasons 2026–27; career scopes none
+- Luken Beitia Aguirregomezcorta: seasons 2026–27; career scopes none
+- Malick Thiaw: seasons 2026–27; career scopes none
+- Malo Gusto: seasons 2026–27; career scopes none
+- Mamadou Sarr: seasons 2026–27; career scopes none
+- Manu Morlanes: seasons 2026–27; career scopes none
+- Marc Bartra: seasons 2026–27; career scopes none
+- Marc Bernal: seasons 2026–27; career scopes none
+- Marc Guéhi: seasons 2026–27; career scopes none
+- Marc Pubill: seasons 2026–27; career scopes none
+- Marco Bizot: seasons 2026–27; career scopes none
+- Marco Palestra: seasons 2026–27; career scopes none
+- Marcos Llorente: seasons 2026–27; career scopes none
+- Marcos Senesi: seasons 2026–27; career scopes none
+- Martin Valjent: seasons 2026–27; career scopes none
+- Martín Zubimendi: seasons 2026–27; career scopes none
+- Mason Mount: seasons 2026–27; career scopes none
+- Mateo Kovačić: seasons 2026–27; career scopes none
+- Mateus Fernandes: seasons 2026–27; career scopes none
+- Matheus Cunha: seasons 2026–27; career scopes none
+- Matheus Nunes: seasons 2026–27; career scopes none
+- Mathew Ryan: seasons 2026–27; career scopes none
+- Mathias Jensen: seasons 2026–27; career scopes none
+- Mathys Tel: seasons 2026–27; career scopes none
+- Matias Fernandez-Pardo: seasons 2026–27; career scopes none
+- Mats Wieffer: seasons 2026–27; career scopes none
+- Matt O'Riley: seasons 2026–27; career scopes none
+- Matteo Ruggeri: seasons 2026–27; career scopes none
+- Matthijs de Ligt: seasons 2026–27; career scopes none
+- Matty Cash: seasons 2026–27; career scopes none
+- Matz Sels: seasons 2026–27; career scopes none
+- Max Dowman: seasons 2026–27; career scopes none
+- Maxence Lacroix: seasons 2026–27; career scopes none
+- Maxim De Cuyper: seasons 2026–27; career scopes none
+- Michael Keane: seasons 2026–27; career scopes none
+- Mike Penders: seasons 2026–27; career scopes none
+- Mikel Goti: seasons 2026–27; career scopes none
+- Mikel Merino: seasons 2026–27; career scopes none
+- Mikel Oyarzabal: seasons 2026–27; career scopes none
+- Mikkel Damsgaard: seasons 2026–27; career scopes none
+- Milos Kerkez: seasons 2026–27; career scopes none
+- Morgan Gibbs-White: seasons 2026–27; career scopes none
+- Morgan Rogers: seasons 2026–27; career scopes none
+- Morten Hjulmand: seasons 2026–27; career scopes none
+- Mykhailo Mudryk: seasons 2026–27; career scopes none
+- Myles Lewis-Skelly: seasons 2026–27; career scopes none
+- Natan Bernardo de Souza: seasons 2026–27; career scopes none
+- Nathan Saliba: seasons 2026–27; career scopes none
+- Neco Williams: seasons 2026–27; career scopes none
+- Nemanja Gudelj: seasons 2026–27; career scopes none
+- Nico Elvedi: seasons 2026–27; career scopes none
+- Nico O'Reilly: seasons 2026–27; career scopes none
+- Nicolas Jackson: seasons 2026–27; career scopes none
+- Nikola Milenković: seasons 2026–27; career scopes none
+- Noni Madueke: seasons 2026–27; career scopes none
+- Noussair Mazraoui: seasons 2026–27; career scopes none
+- Odysseas Vlachodimos: seasons 2026–27; career scopes none
+- Ola Aina: seasons 2026–27; career scopes none
+- Omar El Hilali: seasons 2026–27; career scopes none
+- Omar Marmoush: seasons 2026–27; career scopes none
+- Óscar Mingueza: seasons 2026–27; career scopes none
+- Ousmane Diomande: seasons 2026–27; career scopes none
+- Pablo Barrios: seasons 2026–27; career scopes none
+- Pablo Marín: seasons 2026–27; career scopes none
+- Pablo Torre: seasons 2026–27; career scopes none
+- Pape Gueye: seasons 2026–27; career scopes none
+- Pascal Struijk: seasons 2026–27; career scopes none
+- Patrick Dorgu: seasons 2026–27; career scopes none
 
 ## Limitations
 

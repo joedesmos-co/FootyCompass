@@ -426,3 +426,9 @@
     display: none;
   }
 }
+
+@media (max-width: 1080px) {
+  .myClubLink .myClubGlyph {
+    display: inline;
+  }
+}

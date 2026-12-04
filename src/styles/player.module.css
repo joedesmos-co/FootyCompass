@@ -1228,3 +1228,108 @@
   height: 8px;
   background: #9a7b3f;
 }
+
+/* Touchline profile board */
+.identity {
+  position: relative;
+  overflow: hidden;
+  padding: 1.05rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--player-club, var(--accent));
+  border-radius: 10px;
+  background: linear-gradient(115deg, var(--surface-soft) 0%, var(--paper) 72%);
+}
+
+.identityGhost {
+  position: absolute;
+  right: 1.1rem;
+  bottom: -1.3rem;
+  color: var(--player-club, var(--accent));
+  font-family: var(--font-condensed);
+  font-size: 8.5rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.identityBody,
+.portraitWrap {
+  position: relative;
+  z-index: 1;
+}
+
+.identityBody h1 {
+  text-shadow: 0 1px 0 rgba(252, 250, 245, 0.5);
+}
+
+@media (max-width: 720px) {
+  .identity {
+    padding: 0.8rem;
+  }
+
+  .identityGhost {
+    font-size: 6rem;
+    right: 0.6rem;
+  }
+}
+
+.relatedBlock {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.relatedPlayer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.relatedPlayer:hover {
+  border-color: var(--accent);
+  background: var(--surface-soft);
+}
+
+.relatedPlayer strong {
+  display: block;
+  overflow: hidden;
+  font-size: 0.76rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.relatedPlayer small {
+  display: block;
+  color: var(--slate);
+  font-size: 0.61rem;
+}
+
+@media (max-width: 560px) {
+  .relatedGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@keyframes playerPanelIn {
+  from { transform: translateY(4px); }
+  to { transform: none; }
+}
+
+.panel {
+  animation: playerPanelIn 0.2s var(--ease, ease-out) both;
+}

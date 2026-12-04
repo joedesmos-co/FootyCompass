@@ -34,7 +34,7 @@ const PL_CLUBS = [
   ['crystal-palace', 'Crystal Palace', 31, 'crystal-palace'],
   ['everton', 'Everton', 11, 'everton'],
   ['fulham', 'Fulham', 54, 'fulham'],
-  ['hull-city', 'Hull City', 88, 'hull-city'],
+  ['hull-city-a', 'Hull City', 88, 'hull-city'],
   ['ipswich-town', 'Ipswich Town', 40, 'ipswich-town'],
   ['leeds-united', 'Leeds United', 2, 'leeds-united'],
   ['liverpool', 'Liverpool', 14, 'liverpool'],

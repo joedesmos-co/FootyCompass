@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-04T03:44:50.261Z",
-  "datasetRetrievedAt": "2026-12-03",
+  "generatedAt": "2026-12-04T18:18:37.752Z",
+  "datasetRetrievedAt": "2026-12-04",
   "totals": {
-    "players": 307,
-    "withStatistics": 287,
-    "withoutStatistics": 20,
-    "withOfficialOverlay": 121,
-    "withInternational": 265,
-    "seasonRows": 5003,
-    "withAssists": 115,
-    "withMinutes": 120,
-    "verifiedCurrentPlayers": 82
+    "players": 956,
+    "withStatistics": 780,
+    "withoutStatistics": 176,
+    "withOfficialOverlay": 510,
+    "withInternational": 531,
+    "seasonRows": 10505,
+    "withAssists": 346,
+    "withMinutes": 422,
+    "verifiedCurrentPlayers": 740
   },
   "missing": [
     {
@@ -112,6 +112,786 @@
       "id": "lindsey-horan",
       "name": "Lindsey Horan",
       "reason": "No compatible career table"
+    },
+    {
+      "id": "aitor-fraga",
+      "name": "Aitor Fraga",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "alberto-risco",
+      "name": "Alberto Risco",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "alex-cairns",
+      "name": "Alex Cairns",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "alexander-shaw",
+      "name": "Alexander Shaw",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "amine-sbai",
+      "name": "Amine Sbaï",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "anan-khalaili",
+      "name": "Anan Khalaili",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "aritz-aldasoro",
+      "name": "Aritz Aldasoro",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "christ-tape",
+      "name": "Christ Tape",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "daniel-pinter",
+      "name": "Daniel Pinter",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "david-ayala",
+      "name": "David Ayala",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "david-hamansenya",
+      "name": "David Hamansenya",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "diego-llorente",
+      "name": "Diego Llorente",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "fricio-caicedo",
+      "name": "Fricio Caicedo",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "german-berterame",
+      "name": "Germán Berterame",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "gonzalo-lujan",
+      "name": "Gonzalo Luján",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ilyas-chaira",
+      "name": "Ilyas Chaira",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "israel-boatwright",
+      "name": "Israel Boatwright",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "javi-puado",
+      "name": "Javi Puado",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "juanma-herzog",
+      "name": "Juanma Herzog",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "julian-ryerson",
+      "name": "Julian Ryerson",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "mael-gernigon",
+      "name": "Maël Gernigon",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "marcos-fernandez",
+      "name": "Marcos Fernández",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "mateo-silvetti",
+      "name": "Mateo Silvetti",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "orlando-gill",
+      "name": "Orlando Gill",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "orri-oskarsson",
+      "name": "Orri Óskarsson",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pascal-gro",
+      "name": "Pascal Groß",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "patrik-schick",
+      "name": "Patrik Schick",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pau-torres",
+      "name": "Pau Torres",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "paul-erevbenagie",
+      "name": "Paul Erevbenagie",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pavel-sulc",
+      "name": "Pavel Sulc",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pedro-neto",
+      "name": "Pedro Neto",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pep-chavarria",
+      "name": "Pep Chavarría",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "petar-ratkov",
+      "name": "Petar Ratkov",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "peter-gulacsi",
+      "name": "Péter Gulácsi",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "piero-hincapie",
+      "name": "Piero Hincapié",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pierre-emile-hojbjerg",
+      "name": "Pierre-Emile Højbjerg",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pierre-kalulu",
+      "name": "Pierre Kalulu",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "piotr-zielinski",
+      "name": "Piotr Zieliński",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "pol-lozano",
+      "name": "Pol Lozano",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "preston-plambeck",
+      "name": "Preston Plambeck",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "quentin-ndjantou",
+      "name": "Quentin Ndjantou",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "quilindschy-hartman",
+      "name": "Quilindschy Hartman",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "quinten-timber",
+      "name": "Quinten Timber",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rafel-bauza",
+      "name": "Rafel Bauzà",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "raffaele-di-gennaro",
+      "name": "Raffaele Di Gennaro",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ramon-terrats",
+      "name": "Ramón Terrats",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ramy-bensebaini",
+      "name": "Ramy Bensebaini",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "raul-asencio",
+      "name": "Raúl Asencio",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "raul-de-tomas",
+      "name": "Raúl de Tomás",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rayan-cherki",
+      "name": "Rayan Cherki",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rayane-belaid",
+      "name": "Rayane Belaid",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "reece-james",
+      "name": "Reece James",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "riccardo-calafiori",
+      "name": "Riccardo Calafiori",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "richarlison",
+      "name": "Richarlison",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rico-henry",
+      "name": "Rico Henry",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rico-lewis",
+      "name": "Rico Lewis",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rio-ngumoha",
+      "name": "Rio Ngumoha",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ritsu-doan",
+      "name": "Ritsu Dōan",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "robert-andrich",
+      "name": "Robert Andrich",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "robin-gosens",
+      "name": "Robin Gosens",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "robin-koch",
+      "name": "Robin Koch",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "robin-le-normand",
+      "name": "Robin Le Normand",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rocco-rios-novo",
+      "name": "Rocco Ríos Novo",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rodrigo-bentancur",
+      "name": "Rodrigo Bentancur",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "rodrigo-de-paul",
+      "name": "Rodrigo De Paul",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "roger-hinojo",
+      "name": "Roger Hinojo",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "romeo-lavia",
+      "name": "Roméo Lavia",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "roony-bardghji",
+      "name": "Roony Bardghji",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ross-barkley",
+      "name": "Ross Barkley",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ruben-loftus-cheek",
+      "name": "Ruben Loftus-Cheek",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ryan-gravenberch",
+      "name": "Ryan Gravenberch",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ryunosuke-sato",
+      "name": "Ryunosuke Sato",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sacha-boey",
+      "name": "Sacha Boey",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sadiq-umar",
+      "name": "Sadiq Umar",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "safouane-benzahra",
+      "name": "Safouane Benzahra",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "samuel-chukwueze",
+      "name": "Samuel Chukwueze",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sander-berge",
+      "name": "Sander Berge",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "santiago-morales",
+      "name": "Santiago Morales",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "savinho",
+      "name": "Savinho",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sean-dulic",
+      "name": "Sean Dulic",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sean-longstaff",
+      "name": "Sean Longstaff",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sean-steur",
+      "name": "Sean Steur",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "senne-lammens",
+      "name": "Senne Lammens",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "senne-lynen",
+      "name": "Senne Lynen",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "senny-mayulu",
+      "name": "Senny Mayulu",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sergi-canos",
+      "name": "Sergi Canós",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sergi-cardona",
+      "name": "Sergi Cardona",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sergi-darder",
+      "name": "Sergi Darder",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sergio-gomez",
+      "name": "Sergio Gómez",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sergio-reguilon",
+      "name": "Sergio Reguilón",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "serhou-guirassy",
+      "name": "Serhou Guirassy",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sidiki-cherif",
+      "name": "Sidiki Cherif",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "silas-ostrzinski",
+      "name": "Silas Ostrzinski",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "stole-dimitrievski",
+      "name": "Stole Dimitrievski",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "strahinja-pavlovic",
+      "name": "Strahinja Pavlović",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "sven-ulreich",
+      "name": "Sven Ulreich",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tadeo-allende",
+      "name": "Tadeo Allende",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tajon-buchanan",
+      "name": "Tajon Buchanan",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "takefusa-kubo",
+      "name": "Takefusa Kubo",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "takehiro-tomiyasu",
+      "name": "Takehiro Tomiyasu",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "takumi-minamino",
+      "name": "Takumi Minamino",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tammy-abraham",
+      "name": "Tammy Abraham",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tani-oluwaseyi",
+      "name": "Tani Oluwaseyi",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tanner-tessmann",
+      "name": "Tanner Tessmann",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "teddy-boulhendi",
+      "name": "Teddy Boulhendi",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "telasco-segovia",
+      "name": "Telasco Segovia",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "teun-koopmeiners",
+      "name": "Teun Koopmeiners",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "thiago-pitarch",
+      "name": "Thiago Pitarch",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "thierno-barry",
+      "name": "Thierno Barry",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tim-kleindienst",
+      "name": "Tim Kleindienst",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "timothy-castagne",
+      "name": "Timothy Castagne",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "timothy-chandler",
+      "name": "Timothy Chandler",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tino-livramento",
+      "name": "Tino Livramento",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tobias-sippel",
+      "name": "Tobias Sippel",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tom-bischof",
+      "name": "Tom Bischof",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tom-cairney",
+      "name": "Tom Cairney",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tom-heaton",
+      "name": "Tom Heaton",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tom-mcgill",
+      "name": "Tom McGill",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tosin-adarabioyo",
+      "name": "Tosin Adarabioyo",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "trey-nyoni",
+      "name": "Trey Nyoni",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "troy-parrott",
+      "name": "Troy Parrott",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tyler-adams",
+      "name": "Tyler Adams",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tyler-hall",
+      "name": "Tyler Hall",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tyrhys-dolan",
+      "name": "Tyrhys Dolan",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tyrick-mitchell",
+      "name": "Tyrick Mitchell",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "tyrone-mings",
+      "name": "Tyrone Mings",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "unai-hernandez",
+      "name": "Unai Hernández",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "unai-lopez",
+      "name": "Unai López",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "unai-marrero",
+      "name": "Unai Marrero",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "unai-nunez",
+      "name": "Unai Núñez",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "unax-del-cura",
+      "name": "Unax del Cura",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "valentin-rongier",
+      "name": "Valentin Rongier",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "victor-lindelof",
+      "name": "Victor Lindelöf",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "victor-munoz",
+      "name": "Víctor Muñoz",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "vitaly-janelt",
+      "name": "Vitaly Janelt",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "vladimir-coufal",
+      "name": "Vladimír Coufal",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "vladyslav-vanat",
+      "name": "Vladyslav Vanat",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "wataru-endo",
+      "name": "Wataru Endō",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "wesley-fofana",
+      "name": "Wesley Fofana",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "william-osula",
+      "name": "William Osula",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "willian-pacho",
+      "name": "Willian Pacho",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "wilson-odobert",
+      "name": "Wilson Odobert",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "xaver-schlager",
+      "name": "Xaver Schlager",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "xavi-espart",
+      "name": "Xavi Espart",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yangel-herrera",
+      "name": "Yangel Herrera",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yankuba-minteh",
+      "name": "Yankuba Minteh",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yannick-bright",
+      "name": "Yannick Bright",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yasin-ayari",
+      "name": "Yasin Ayari",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yeremy-pino",
+      "name": "Yéremy Pino",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yoane-wissa",
+      "name": "Yoane Wissa",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "youri-tielemans",
+      "name": "Youri Tielemans",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "youssouf-fofana",
+      "name": "Youssouf Fofana",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yukhym-konoplia",
+      "name": "Yukhym Konoplia",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "yunus-musah",
+      "name": "Yunus Musah",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "zeki-celik",
+      "name": "Zeki Çelik",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "zion-suzuki",
+      "name": "Zion Suzuki",
+      "reason": "No compatible career table"
     }
   ],
   "scopeIssues": [],
@@ -129,6 +909,13 @@
       "latestSeason": "2012–13",
       "latestSeasonClub": "la-galaxy",
       "datasetLastClub": "paris-saint-germain"
+    },
+    {
+      "id": "gerd-muller",
+      "name": "Gerd Müller",
+      "latestSeason": "1981",
+      "latestSeasonClub": "fort-lauderdale-strikers-1977",
+      "datasetLastClub": "fort-lauderdale-strikers-q6502565"
     },
     {
       "id": "george-weah",
@@ -282,7 +1069,7 @@
       "name": "Bobby Moore",
       "latestSeason": "1976–77",
       "latestSeasonClub": "fulham",
-      "datasetLastClub": "seattle-sounders"
+      "datasetLastClub": "seattle-sounders-q632511"
     },
     {
       "id": "ashley-cole",
@@ -304,6 +1091,524 @@
       "latestSeason": "1996–97",
       "latestSeasonClub": "feyenoord",
       "datasetLastClub": "grc-groningen"
+    },
+    {
+      "id": "abdon-prats",
+      "name": "Abdón Prats",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "mallorca",
+      "datasetLastClub": "c-d-tenerife"
+    },
+    {
+      "id": "aihen-munoz",
+      "name": "Aihen Muñoz",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "ardoi-fe"
+    },
+    {
+      "id": "aissa-mandi",
+      "name": "Aïssa Mandi",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "lille",
+      "datasetLastClub": "levante"
+    },
+    {
+      "id": "alberto-moreno",
+      "name": "Alberto Moreno",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "como",
+      "datasetLastClub": "mallorca"
+    },
+    {
+      "id": "alex-marchal",
+      "name": "Alex Marchal",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "udc-chantrea"
+    },
+    {
+      "id": "alexis-saelemaekers",
+      "name": "Alexis Saelemaekers",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "ac-milan",
+      "datasetLastClub": "roma"
+    },
+    {
+      "id": "ali-abdi",
+      "name": "Ali Abdi",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "nice",
+      "datasetLastClub": "sfax-railways-sports"
+    },
+    {
+      "id": "allan",
+      "name": "Allan",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "palmeiras",
+      "datasetLastClub": "manchester-city"
+    },
+    {
+      "id": "alvaro-nunez",
+      "name": "Álvaro Núñez",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "elche",
+      "datasetLastClub": "celta-vigo"
+    },
+    {
+      "id": "amad-diallo",
+      "name": "Amad Diallo",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "manchester-united",
+      "datasetLastClub": "sunderland"
+    },
+    {
+      "id": "amine-harit",
+      "name": "Amine Harit",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "marseille",
+      "datasetLastClub": "schalke-04"
+    },
+    {
+      "id": "axel-tape",
+      "name": "Axel Tape",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "bayer-leverkusen",
+      "datasetLastClub": "levante"
+    },
+    {
+      "id": "benat-turrientes",
+      "name": "Beñat Turrientes",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "sd-beasain"
+    },
+    {
+      "id": "benjamin-pavard",
+      "name": "Benjamin Pavard",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "inter-milan",
+      "datasetLastClub": "marseille"
+    },
+    {
+      "id": "boulaye-dia",
+      "name": "Boulaye Dia",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "lazio",
+      "datasetLastClub": "rennes"
+    },
+    {
+      "id": "brahim-diaz",
+      "name": "Brahim Díaz",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "real-madrid",
+      "datasetLastClub": "ac-milan"
+    },
+    {
+      "id": "carlo-pinsoglio",
+      "name": "Carlo Pinsoglio",
+      "latestSeason": "2023–24",
+      "latestSeasonClub": "juventus",
+      "datasetLastClub": "us-livorno-1915"
+    },
+    {
+      "id": "carlos-romero",
+      "name": "Carlos Romero",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "villarreal",
+      "datasetLastClub": "espanyol-de-barcelona"
+    },
+    {
+      "id": "conor-bradley",
+      "name": "Conor Bradley",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "liverpool",
+      "datasetLastClub": "bolton-wanderers"
+    },
+    {
+      "id": "dani-diaz",
+      "name": "Dani Díaz",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "racing-de-santander"
+    },
+    {
+      "id": "daniel-svensson",
+      "name": "Daniel Svensson",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "borussia-dortmund",
+      "datasetLastClub": "brommapojkarna"
+    },
+    {
+      "id": "daniele-rugani",
+      "name": "Daniele Rugani",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "juventus",
+      "datasetLastClub": "fiorentina"
+    },
+    {
+      "id": "david-soria",
+      "name": "David Soria",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "getafe",
+      "datasetLastClub": "real-madrid"
+    },
+    {
+      "id": "dejan-kulusevski",
+      "name": "Dejan Kulusevski",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "tottenham-hotspur",
+      "datasetLastClub": "brommapojkarna"
+    },
+    {
+      "id": "derek-cornelius",
+      "name": "Derek Cornelius",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "marseille",
+      "datasetLastClub": "rangers"
+    },
+    {
+      "id": "destiny-udogie",
+      "name": "Destiny Udogie",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "tottenham-hotspur",
+      "datasetLastClub": "udinese"
+    },
+    {
+      "id": "diogo-dalot",
+      "name": "Diogo Dalot",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "manchester-united",
+      "datasetLastClub": "ac-milan"
+    },
+    {
+      "id": "douglas-luiz",
+      "name": "Douglas Luiz",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "juventus",
+      "datasetLastClub": "aston-villa"
+    },
+    {
+      "id": "el-hadji-malick-diouf",
+      "name": "El Hadji Malick Diouf",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "west-ham-united",
+      "datasetLastClub": "brentford"
+    },
+    {
+      "id": "enes-unal",
+      "name": "Enes Ünal",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "bournemouth",
+      "datasetLastClub": "getafe"
+    },
+    {
+      "id": "eric-garcia",
+      "name": "Eric García",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "barcelona",
+      "datasetLastClub": "girona"
+    },
+    {
+      "id": "ermedin-demirovic",
+      "name": "Ermedin Demirović",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "vfb-stuttgart",
+      "datasetLastClub": "hamburger-sv"
+    },
+    {
+      "id": "fabian-bredlow",
+      "name": "Fabian Bredlow",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "vfb-stuttgart",
+      "datasetLastClub": "lichtenrader-bc-25"
+    },
+    {
+      "id": "federico-gatti",
+      "name": "Federico Gatti",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "juventus",
+      "datasetLastClub": "frosinone"
+    },
+    {
+      "id": "florian-neuhaus",
+      "name": "Florian Neuhaus",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "borussia-monchengladbach",
+      "datasetLastClub": "fortuna-dusseldorf"
+    },
+    {
+      "id": "fraser-forster",
+      "name": "Fraser Forster",
+      "latestSeason": "2024–25",
+      "latestSeasonClub": "tottenham-hotspur",
+      "datasetLastClub": "bournemouth"
+    },
+    {
+      "id": "giannis-konstantelias",
+      "name": "Giannis Konstantelias",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "paok",
+      "datasetLastClub": "borussia-dortmund"
+    },
+    {
+      "id": "giorgi-mamardashvili",
+      "name": "Giorgi Mamardashvili",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "liverpool",
+      "datasetLastClub": "valencia"
+    },
+    {
+      "id": "giuliano-simeone",
+      "name": "Giuliano Simeone",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "atletico-madrid",
+      "datasetLastClub": "alaves"
+    },
+    {
+      "id": "gorka-carrera",
+      "name": "Gorka Carrera",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "q8347095"
+    },
+    {
+      "id": "jack-rudoni",
+      "name": "Jack Rudoni",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "coventry-city",
+      "datasetLastClub": "wimbledon"
+    },
+    {
+      "id": "jair-cunha",
+      "name": "Jair Cunha",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "nottingham-forest",
+      "datasetLastClub": "botafogo-f-r"
+    },
+    {
+      "id": "jarrad-branthwaite",
+      "name": "Jarrad Branthwaite",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "everton",
+      "datasetLastClub": "psv"
+    },
+    {
+      "id": "javi-galan",
+      "name": "Javi Galán",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "atletico-madrid",
+      "datasetLastClub": "celta-vigo"
+    },
+    {
+      "id": "jeremy-toljan",
+      "name": "Jeremy Toljan",
+      "latestSeason": "2023–24",
+      "latestSeasonClub": "sassuolo",
+      "datasetLastClub": "levante"
+    },
+    {
+      "id": "johan-manzambi",
+      "name": "Johan Manzambi",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "aston-villa",
+      "datasetLastClub": "servette"
+    },
+    {
+      "id": "johan-mojica",
+      "name": "Johan Mojica",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "mallorca",
+      "datasetLastClub": "getafe"
+    },
+    {
+      "id": "johnny-cardoso",
+      "name": "Johnny Cardoso",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "atletico-madrid",
+      "datasetLastClub": "real-betis-balompie"
+    },
+    {
+      "id": "jon-ander-olasagasti",
+      "name": "Jon Ander Olasagasti",
+      "latestSeason": "2024–25",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "antiguoko"
+    },
+    {
+      "id": "jon-gorrotxategi",
+      "name": "Jon Gorrotxategi",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "sd-eibar"
+    },
+    {
+      "id": "jon-guridi",
+      "name": "Jon Guridi",
+      "latestSeason": "2021–22",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "sevilla"
+    },
+    {
+      "id": "kamil-grabara",
+      "name": "Kamil Grabara",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "wolfsburg",
+      "datasetLastClub": "juventus"
+    },
+    {
+      "id": "kaoru-mitoma",
+      "name": "Kaoru Mitoma",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "brighton",
+      "datasetLastClub": "royale-union-saint-gilloise"
+    },
+    {
+      "id": "kennet-eichhorn",
+      "name": "Kennet Eichhorn",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "hertha-bsc",
+      "datasetLastClub": "bayer-leverkusen"
+    },
+    {
+      "id": "kiko-femenia",
+      "name": "Kiko Femenía",
+      "latestSeason": "2024–25",
+      "latestSeasonClub": "villarreal",
+      "datasetLastClub": "getafe"
+    },
+    {
+      "id": "kostas-tsimikas",
+      "name": "Kostas Tsimikas",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "liverpool",
+      "datasetLastClub": "roma"
+    },
+    {
+      "id": "lamare-bogarde",
+      "name": "Lamare Bogarde",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "aston-villa",
+      "datasetLastClub": "barcelona"
+    },
+    {
+      "id": "levi-colwill",
+      "name": "Levi Colwill",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "chelsea",
+      "datasetLastClub": "brighton"
+    },
+    {
+      "id": "lewis-dunk",
+      "name": "Lewis Dunk",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "brighton",
+      "datasetLastClub": "bristol-city"
+    },
+    {
+      "id": "luca-zidane",
+      "name": "Luca Zidane",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "granada",
+      "datasetLastClub": "leganes"
+    },
+    {
+      "id": "luis-barraza",
+      "name": "Luis Barraza",
+      "latestSeason": "2025",
+      "latestSeasonClub": "dc-united",
+      "datasetLastClub": "inter-miami"
+    },
+    {
+      "id": "luken-beitia-aguirregomezcorta",
+      "name": "Luken Beitia Aguirregomezcorta",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "real-sociedad",
+      "datasetLastClub": "elgoibar"
+    },
+    {
+      "id": "marc-pubill",
+      "name": "Marc Pubill",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "atletico-madrid",
+      "datasetLastClub": "ce-manresa"
+    },
+    {
+      "id": "marcos-senesi",
+      "name": "Marcos Senesi",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "tottenham-hotspur",
+      "datasetLastClub": "san-lorenzo-de-almagro"
+    },
+    {
+      "id": "mathys-tel",
+      "name": "Mathys Tel",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "tottenham-hotspur",
+      "datasetLastClub": "bayern-munich"
+    },
+    {
+      "id": "micael-dos-santos-silva",
+      "name": "Micael dos Santos Silva",
+      "latestSeason": "2024",
+      "latestSeasonClub": "houston-dynamo",
+      "datasetLastClub": "inter-miami"
+    },
+    {
+      "id": "mike-penders",
+      "name": "Mike Penders",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "chelsea",
+      "datasetLastClub": "strasbourg"
+    },
+    {
+      "id": "mikel-merino",
+      "name": "Mikel Merino",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "arsenal",
+      "datasetLastClub": "amigo"
+    },
+    {
+      "id": "moise-bombito",
+      "name": "Moïse Bombito",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "nice",
+      "datasetLastClub": "cs-st-hubert"
+    },
+    {
+      "id": "nicolas-gonzalez",
+      "name": "Nicolás González",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "juventus",
+      "datasetLastClub": "atletico-madrid"
+    },
+    {
+      "id": "niklas-lomb",
+      "name": "Niklas Lomb",
+      "latestSeason": "2023–24",
+      "latestSeasonClub": "bayer-leverkusen",
+      "datasetLastClub": "hallescher"
+    },
+    {
+      "id": "noussair-mazraoui",
+      "name": "Noussair Mazraoui",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "manchester-united",
+      "datasetLastClub": "ajax"
+    },
+    {
+      "id": "ola-aina",
+      "name": "Ola Aina",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "nottingham-forest",
+      "datasetLastClub": "hull-city-a"
+    },
+    {
+      "id": "patrick-drewes",
+      "name": "Patrick Drewes",
+      "latestSeason": "2024–25",
+      "latestSeasonClub": "vfl-bochum",
+      "datasetLastClub": "borussia-dortmund"
     }
   ],
   "currentClubMismatches": [
@@ -312,10 +1617,225 @@
       "name": "Pepe",
       "verifiedCurrentClub": "villarreal",
       "latestSeasonClub": "porto"
+    },
+    {
+      "id": "aissa-mandi",
+      "name": "Aïssa Mandi",
+      "verifiedCurrentClub": "levante",
+      "latestSeasonClub": "lille"
+    },
+    {
+      "id": "aladji-bamba",
+      "name": "Aladji Bamba",
+      "verifiedCurrentClub": "newcastle-united",
+      "latestSeasonClub": "monaco"
+    },
+    {
+      "id": "alberto-moreno",
+      "name": "Alberto Moreno",
+      "verifiedCurrentClub": "mallorca",
+      "latestSeasonClub": "como"
+    },
+    {
+      "id": "allan",
+      "name": "Allan",
+      "verifiedCurrentClub": "manchester-city",
+      "latestSeasonClub": "palmeiras"
+    },
+    {
+      "id": "alvaro-nunez",
+      "name": "Álvaro Núñez",
+      "verifiedCurrentClub": "celta-vigo",
+      "latestSeasonClub": "elche"
+    },
+    {
+      "id": "axel-tape",
+      "name": "Axel Tape",
+      "verifiedCurrentClub": "levante",
+      "latestSeasonClub": "bayer-leverkusen"
+    },
+    {
+      "id": "boulaye-dia",
+      "name": "Boulaye Dia",
+      "verifiedCurrentClub": "rennes",
+      "latestSeasonClub": "lazio"
+    },
+    {
+      "id": "el-hadji-malick-diouf",
+      "name": "El Hadji Malick Diouf",
+      "verifiedCurrentClub": "brentford",
+      "latestSeasonClub": "west-ham-united"
+    },
+    {
+      "id": "enes-unal",
+      "name": "Enes Ünal",
+      "verifiedCurrentClub": "getafe",
+      "latestSeasonClub": "bournemouth"
+    },
+    {
+      "id": "facundo-mura",
+      "name": "Facundo Mura",
+      "verifiedCurrentClub": "inter-miami",
+      "latestSeasonClub": "estudiantes-de-la-plata"
+    },
+    {
+      "id": "fraser-forster",
+      "name": "Fraser Forster",
+      "verifiedCurrentClub": "bournemouth",
+      "latestSeasonClub": "tottenham-hotspur"
+    },
+    {
+      "id": "giannis-konstantelias",
+      "name": "Giannis Konstantelias",
+      "verifiedCurrentClub": "borussia-dortmund",
+      "latestSeasonClub": "paok"
+    },
+    {
+      "id": "javi-galan",
+      "name": "Javi Galán",
+      "verifiedCurrentClub": "celta-vigo",
+      "latestSeasonClub": "atletico-madrid"
+    },
+    {
+      "id": "jeremy-toljan",
+      "name": "Jeremy Toljan",
+      "verifiedCurrentClub": "levante",
+      "latestSeasonClub": "sassuolo"
+    },
+    {
+      "id": "johan-mojica",
+      "name": "Johan Mojica",
+      "verifiedCurrentClub": "getafe",
+      "latestSeasonClub": "mallorca"
+    },
+    {
+      "id": "jon-ander-olasagasti",
+      "name": "Jon Ander Olasagasti",
+      "verifiedCurrentClub": "levante",
+      "latestSeasonClub": "real-sociedad"
+    },
+    {
+      "id": "jon-guridi",
+      "name": "Jon Guridi",
+      "verifiedCurrentClub": "sevilla",
+      "latestSeasonClub": "real-sociedad"
+    },
+    {
+      "id": "kamil-grabara",
+      "name": "Kamil Grabara",
+      "verifiedCurrentClub": "juventus",
+      "latestSeasonClub": "wolfsburg"
+    },
+    {
+      "id": "kennet-eichhorn",
+      "name": "Kennet Eichhorn",
+      "verifiedCurrentClub": "bayer-leverkusen",
+      "latestSeasonClub": "hertha-bsc"
+    },
+    {
+      "id": "kiko-femenia",
+      "name": "Kiko Femenía",
+      "verifiedCurrentClub": "getafe",
+      "latestSeasonClub": "villarreal"
+    },
+    {
+      "id": "luca-zidane",
+      "name": "Luca Zidane",
+      "verifiedCurrentClub": "leganes",
+      "latestSeasonClub": "granada"
+    },
+    {
+      "id": "luis-barraza",
+      "name": "Luis Barraza",
+      "verifiedCurrentClub": "inter-miami",
+      "latestSeasonClub": "dc-united"
+    },
+    {
+      "id": "micael-dos-santos-silva",
+      "name": "Micael dos Santos Silva",
+      "verifiedCurrentClub": "inter-miami",
+      "latestSeasonClub": "houston-dynamo"
+    },
+    {
+      "id": "patrick-drewes",
+      "name": "Patrick Drewes",
+      "verifiedCurrentClub": "borussia-dortmund",
+      "latestSeasonClub": "vfl-bochum"
     }
   ],
-  "duplicateRows": [],
-  "suspiciousRows": [],
+  "duplicateRows": [
+    "jonathan-clauss|2013–14|SV Linx",
+    "nico-o-reilly|2024–25|Manchester City",
+    "niklas-stark|2021–22|Hertha BSC"
+  ],
+  "suspiciousRows": [
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "season": "2026–27",
+      "club": "Bournemouth",
+      "reason": "Goals recorded with zero appearances",
+      "total": {
+        "apps": 0,
+        "goals": 1
+      }
+    },
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "season": "2025–26",
+      "club": "Bournemouth",
+      "reason": "Goals recorded with zero appearances",
+      "total": {
+        "apps": 0,
+        "goals": 5
+      }
+    },
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "season": "2024",
+      "club": "Lanús",
+      "reason": "Goals recorded with zero appearances",
+      "total": {
+        "apps": 0,
+        "goals": 43
+      }
+    },
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "season": "2024–25",
+      "club": "Bournemouth",
+      "reason": "Goals recorded with zero appearances",
+      "total": {
+        "apps": 0,
+        "goals": 5
+      }
+    },
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "season": "2023",
+      "club": "Lanús",
+      "reason": "Goals recorded with zero appearances",
+      "total": {
+        "apps": 0,
+        "goals": 15
+      }
+    },
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "season": "2022",
+      "club": "Lanús",
+      "reason": "Goals recorded with zero appearances",
+      "total": {
+        "apps": 0,
+        "goals": 14
+      }
+    }
+  ],
   "overlayMismatches": [
     {
       "id": "cristiano-ronaldo",
@@ -328,6 +1848,16 @@
       "source": "pl-cristiano-ronaldo"
     },
     {
+      "id": "kylian-mbappe",
+      "name": "Kylian Mbappé",
+      "season": "2025–26",
+      "componentApps": 28,
+      "componentGoals": 31,
+      "totalApps": 44,
+      "totalGoals": 42,
+      "source": "laliga-kylian-mbappe"
+    },
+    {
       "id": "erling-haaland",
       "name": "Erling Haaland",
       "season": "2026–27",
@@ -336,6 +1866,26 @@
       "totalApps": 17,
       "totalGoals": 15,
       "source": "pl-erling-haaland"
+    },
+    {
+      "id": "jude-bellingham",
+      "name": "Jude Bellingham",
+      "season": "2025–26",
+      "componentApps": 26,
+      "componentGoals": 7,
+      "totalApps": 40,
+      "totalGoals": 8,
+      "source": "laliga-jude-bellingham"
+    },
+    {
+      "id": "vinicius-junior",
+      "name": "Vinícius Júnior",
+      "season": "2025–26",
+      "componentApps": 28,
+      "componentGoals": 8,
+      "totalApps": 53,
+      "totalGoals": 22,
+      "source": "laliga-vinicius-junior"
     },
     {
       "id": "mohamed-salah",
@@ -426,6 +1976,16 @@
       "totalApps": 17,
       "totalGoals": 0,
       "source": "pl-alisson-becker"
+    },
+    {
+      "id": "trent-alexander-arnold",
+      "name": "Trent Alexander-Arnold",
+      "season": "2025–26",
+      "componentApps": 17,
+      "componentGoals": 0,
+      "totalApps": 30,
+      "totalGoals": 0,
+      "source": "laliga-trent-alexander-arnold"
     },
     {
       "id": "bukayo-saka",
@@ -738,6 +2298,56 @@
       "source": "pl-bruno-fernandes"
     },
     {
+      "id": "thibaut-courtois",
+      "name": "Thibaut Courtois",
+      "season": "2025–26",
+      "componentApps": 27,
+      "componentGoals": 0,
+      "totalApps": 45,
+      "totalGoals": 0,
+      "source": "laliga-thibaut-courtois"
+    },
+    {
+      "id": "pedri",
+      "name": "Pedri",
+      "season": "2026–27",
+      "componentApps": 20,
+      "componentGoals": 1,
+      "totalApps": 19,
+      "totalGoals": 1,
+      "source": "laliga-pedri"
+    },
+    {
+      "id": "pedri",
+      "name": "Pedri",
+      "season": "2025–26",
+      "componentApps": 26,
+      "componentGoals": 1,
+      "totalApps": 43,
+      "totalGoals": 2,
+      "source": "laliga-pedri"
+    },
+    {
+      "id": "lamine-yamal",
+      "name": "Lamine Yamal",
+      "season": "2026–27",
+      "componentApps": 19,
+      "componentGoals": 15,
+      "totalApps": 18,
+      "totalGoals": 14,
+      "source": "laliga-lamine-yamal"
+    },
+    {
+      "id": "lamine-yamal",
+      "name": "Lamine Yamal",
+      "season": "2025–26",
+      "componentApps": 27,
+      "componentGoals": 18,
+      "totalApps": 45,
+      "totalGoals": 24,
+      "source": "laliga-lamine-yamal"
+    },
+    {
       "id": "cole-palmer",
       "name": "Cole Palmer",
       "season": "2026–27",
@@ -826,6 +2436,16 @@
       "totalApps": 28,
       "totalGoals": 0,
       "source": "pl-kyle-walker"
+    },
+    {
+      "id": "jan-oblak",
+      "name": "Jan Oblak",
+      "season": "2025–26",
+      "componentApps": 28,
+      "componentGoals": 0,
+      "totalApps": 43,
+      "totalGoals": 0,
+      "source": "laliga-jan-oblak"
     },
     {
       "id": "paul-scholes",
@@ -1018,6 +2638,46 @@
       "source": "pl-xabi-alonso"
     },
     {
+      "id": "gavi",
+      "name": "Gavi",
+      "season": "2025–26",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 13,
+      "totalGoals": 0,
+      "source": "laliga-gavi"
+    },
+    {
+      "id": "raphinha",
+      "name": "Raphinha",
+      "season": "2025–26",
+      "componentApps": 25,
+      "componentGoals": 27,
+      "totalApps": 33,
+      "totalGoals": 21,
+      "source": "laliga-raphinha"
+    },
+    {
+      "id": "federico-valverde",
+      "name": "Federico Valverde",
+      "season": "2025–26",
+      "componentApps": 30,
+      "componentGoals": 5,
+      "totalApps": 49,
+      "totalGoals": 9,
+      "source": "laliga-federico-valverde"
+    },
+    {
+      "id": "antonio-rudiger",
+      "name": "Antonio Rüdiger",
+      "season": "2025–26",
+      "componentApps": 13,
+      "componentGoals": 2,
+      "totalApps": 26,
+      "totalGoals": 1,
+      "source": "laliga-antonio-rudiger"
+    },
+    {
       "id": "gabriel-magalhaes",
       "name": "Gabriel Magalhães",
       "season": "2026–27",
@@ -1208,6 +2868,36 @@
       "source": "pl-jamie-vardy"
     },
     {
+      "id": "jules-kounde",
+      "name": "Jules Koundé",
+      "season": "2025–26",
+      "componentApps": 26,
+      "componentGoals": 3,
+      "totalApps": 47,
+      "totalGoals": 3,
+      "source": "laliga-jules-kounde"
+    },
+    {
+      "id": "frenkie-de-jong",
+      "name": "Frenkie de Jong",
+      "season": "2025–26",
+      "componentApps": 18,
+      "componentGoals": 0,
+      "totalApps": 38,
+      "totalGoals": 1,
+      "source": "laliga-frenkie-de-jong"
+    },
+    {
+      "id": "julian-alvarez",
+      "name": "Julián Álvarez",
+      "season": "2025–26",
+      "componentApps": 31,
+      "componentGoals": 14,
+      "totalApps": 49,
+      "totalGoals": 20,
+      "source": "laliga-julian-alvarez"
+    },
+    {
       "id": "alexis-mac-allister",
       "name": "Alexis Mac Allister",
       "season": "2019–20",
@@ -1246,6 +2936,26 @@
       "totalApps": 25,
       "totalGoals": 7,
       "source": "pl-ademola-lookman"
+    },
+    {
+      "id": "ademola-lookman",
+      "name": "Ademola Lookman",
+      "season": "2025–26",
+      "componentApps": 23,
+      "componentGoals": 6,
+      "totalApps": 24,
+      "totalGoals": 9,
+      "source": "laliga-ademola-lookman"
+    },
+    {
+      "id": "joao-cancelo",
+      "name": "João Cancelo",
+      "season": "2025–26",
+      "componentApps": 19,
+      "componentGoals": 1,
+      "totalApps": 23,
+      "totalGoals": 2,
+      "source": "laliga-joao-cancelo"
     },
     {
       "id": "joao-felix",
@@ -1296,6 +3006,26 @@
       "totalApps": 21,
       "totalGoals": 3,
       "source": "pl-weston-mckennie"
+    },
+    {
+      "id": "endrick",
+      "name": "Endrick",
+      "season": "2025–26",
+      "componentApps": 10,
+      "componentGoals": 3,
+      "totalApps": 21,
+      "totalGoals": 8,
+      "source": "laliga-endrick"
+    },
+    {
+      "id": "arda-guler",
+      "name": "Arda Güler",
+      "season": "2025–26",
+      "componentApps": 33,
+      "componentGoals": 6,
+      "totalApps": 51,
+      "totalGoals": 6,
+      "source": "laliga-arda-guler"
     },
     {
       "id": "rio-ferdinand",
@@ -1456,6 +3186,46 @@
       "totalApps": 51,
       "totalGoals": 3,
       "source": "pl-john-terry"
+    },
+    {
+      "id": "pau-cubarsi",
+      "name": "Pau Cubarsí",
+      "season": "2025–26",
+      "componentApps": 23,
+      "componentGoals": 0,
+      "totalApps": 48,
+      "totalGoals": 1,
+      "source": "laliga-pau-cubarsi"
+    },
+    {
+      "id": "dani-carvajal",
+      "name": "Dani Carvajal",
+      "season": "2025–26",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 23,
+      "totalGoals": 0,
+      "source": "laliga-dani-carvajal"
+    },
+    {
+      "id": "isco",
+      "name": "Isco",
+      "season": "2026–27",
+      "componentApps": 18,
+      "componentGoals": 4,
+      "totalApps": 19,
+      "totalGoals": 4,
+      "source": "laliga-isco"
+    },
+    {
+      "id": "isco",
+      "name": "Isco",
+      "season": "2025–26",
+      "componentApps": 14,
+      "componentGoals": 2,
+      "totalApps": 9,
+      "totalGoals": 1,
+      "source": "laliga-isco"
     },
     {
       "id": "mohammed-kudus",
@@ -1626,6 +3396,1206 @@
       "totalApps": 25,
       "totalGoals": 2,
       "source": "pl-nwankwo-kanu"
+    },
+    {
+      "id": "aaron-wan-bissaka",
+      "name": "Aaron Wan-Bissaka",
+      "season": "2026–27",
+      "componentApps": 9,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "pl-aaron-wan-bissaka"
+    },
+    {
+      "id": "abdul-mumin",
+      "name": "Abdul Mumin",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 6,
+      "totalGoals": 0,
+      "source": "laliga-abdul-mumin"
+    },
+    {
+      "id": "adam-smith",
+      "name": "Adam Smith",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 6,
+      "totalGoals": 0,
+      "source": "pl-adam-smith"
+    },
+    {
+      "id": "adam-wharton",
+      "name": "Adam Wharton",
+      "season": "2026–27",
+      "componentApps": 17,
+      "componentGoals": 1,
+      "totalApps": 19,
+      "totalGoals": 1,
+      "source": "pl-adam-wharton"
+    },
+    {
+      "id": "adrien-truffert",
+      "name": "Adrien Truffert",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 0,
+      "totalApps": 13,
+      "totalGoals": 0,
+      "source": "pl-adrien-truffert"
+    },
+    {
+      "id": "aihen-munoz",
+      "name": "Aihen Muñoz",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 3,
+      "totalGoals": 0,
+      "source": "laliga-aihen-munoz"
+    },
+    {
+      "id": "ainsley-maitland-niles",
+      "name": "Ainsley Maitland-Niles",
+      "season": "2026–27",
+      "componentApps": 7,
+      "componentGoals": 1,
+      "totalApps": 5,
+      "totalGoals": 1,
+      "source": "pl-ainsley-maitland-niles"
+    },
+    {
+      "id": "alejandro-garnacho",
+      "name": "Alejandro Garnacho",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 7,
+      "totalGoals": 0,
+      "source": "pl-alejandro-garnacho"
+    },
+    {
+      "id": "alex-iwobi",
+      "name": "Alex Iwobi",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 14,
+      "totalGoals": 1,
+      "source": "pl-alex-iwobi"
+    },
+    {
+      "id": "alex-marchal",
+      "name": "Alex Marchal",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 5,
+      "totalGoals": 0,
+      "source": "laliga-alex-marchal"
+    },
+    {
+      "id": "allan",
+      "name": "Allan",
+      "season": "2026–27",
+      "componentApps": 7,
+      "componentGoals": 1,
+      "totalApps": 6,
+      "totalGoals": 1,
+      "source": "pl-allan"
+    },
+    {
+      "id": "alvaro-morata",
+      "name": "Álvaro Morata",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 4,
+      "totalApps": 12,
+      "totalGoals": 4,
+      "source": "laliga-alvaro-morata"
+    },
+    {
+      "id": "alvaro-rodriguez",
+      "name": "Álvaro Rodríguez",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 3,
+      "totalApps": 13,
+      "totalGoals": 3,
+      "source": "pl-alvaro-rodriguez"
+    },
+    {
+      "id": "anthony-elanga",
+      "name": "Anthony Elanga",
+      "season": "2026–27",
+      "componentApps": 9,
+      "componentGoals": 2,
+      "totalApps": 8,
+      "totalGoals": 2,
+      "source": "pl-anthony-elanga"
+    },
+    {
+      "id": "antoine-semenyo",
+      "name": "Antoine Semenyo",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 2,
+      "totalApps": 10,
+      "totalGoals": 2,
+      "source": "pl-antoine-semenyo"
+    },
+    {
+      "id": "antonee-robinson",
+      "name": "Antonee Robinson",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "pl-antonee-robinson"
+    },
+    {
+      "id": "antonio-latorre-grueso",
+      "name": "Antonio Latorre Grueso",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 8,
+      "totalGoals": 0,
+      "source": "laliga-antonio-latorre-grueso"
+    },
+    {
+      "id": "archie-gray",
+      "name": "Archie Gray",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 1,
+      "totalApps": 14,
+      "totalGoals": 1,
+      "source": "pl-archie-gray"
+    },
+    {
+      "id": "arnaut-danjuma",
+      "name": "Arnaut Danjuma",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 13,
+      "totalGoals": 0,
+      "source": "laliga-arnaut-danjuma"
+    },
+    {
+      "id": "ayden-heaven",
+      "name": "Ayden Heaven",
+      "season": "2026–27",
+      "componentApps": 8,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "pl-ayden-heaven"
+    },
+    {
+      "id": "ayyoub-bouaddi",
+      "name": "Ayyoub Bouaddi",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 1,
+      "totalApps": 12,
+      "totalGoals": 1,
+      "source": "pl-ayyoub-bouaddi"
+    },
+    {
+      "id": "bazoumana-toure",
+      "name": "Bazoumana Touré",
+      "season": "2026–27",
+      "componentApps": 7,
+      "componentGoals": 2,
+      "totalApps": 4,
+      "totalGoals": 2,
+      "source": "pl-bazoumana-toure"
+    },
+    {
+      "id": "ben-davies",
+      "name": "Ben Davies",
+      "season": "2026–27",
+      "componentApps": 2,
+      "componentGoals": 1,
+      "totalApps": 3,
+      "totalGoals": 2,
+      "source": "pl-ben-davies"
+    },
+    {
+      "id": "ben-white",
+      "name": "Ben White",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 14,
+      "totalGoals": 0,
+      "source": "pl-ben-white"
+    },
+    {
+      "id": "callum-wilson",
+      "name": "Callum Wilson",
+      "season": "2026–27",
+      "componentApps": 9,
+      "componentGoals": 2,
+      "totalApps": 12,
+      "totalGoals": 5,
+      "source": "pl-callum-wilson"
+    },
+    {
+      "id": "caoimhin-kelleher",
+      "name": "Caoimhín Kelleher",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 12,
+      "totalGoals": 0,
+      "source": "pl-caoimhin-kelleher"
+    },
+    {
+      "id": "carles-perez",
+      "name": "Carles Pérez",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 3,
+      "totalApps": 9,
+      "totalGoals": 3,
+      "source": "laliga-carles-perez"
+    },
+    {
+      "id": "carlos-romero",
+      "name": "Carlos Romero",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 1,
+      "totalApps": 1,
+      "totalGoals": 0,
+      "source": "laliga-carlos-romero"
+    },
+    {
+      "id": "chris-wood",
+      "name": "Chris Wood",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "pl-chris-wood"
+    },
+    {
+      "id": "christos-tzolis",
+      "name": "Christos Tzolis",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 0,
+      "totalApps": 14,
+      "totalGoals": 0,
+      "source": "pl-christos-tzolis"
+    },
+    {
+      "id": "cristhian-stuani",
+      "name": "Cristhian Stuani",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 4,
+      "totalGoals": 0,
+      "source": "laliga-cristhian-stuani"
+    },
+    {
+      "id": "dan-burn",
+      "name": "Dan Burn",
+      "season": "2026–27",
+      "componentApps": 8,
+      "componentGoals": 0,
+      "totalApps": 4,
+      "totalGoals": 1,
+      "source": "pl-dan-burn"
+    },
+    {
+      "id": "dan-ndoye",
+      "name": "Dan Ndoye",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 2,
+      "totalApps": 10,
+      "totalGoals": 2,
+      "source": "pl-dan-ndoye"
+    },
+    {
+      "id": "daniel-james",
+      "name": "Daniel James",
+      "season": "2026–27",
+      "componentApps": 5,
+      "componentGoals": 0,
+      "totalApps": 2,
+      "totalGoals": 1,
+      "source": "pl-daniel-james"
+    },
+    {
+      "id": "daniel-munoz",
+      "name": "Daniel Muñoz",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 7,
+      "totalGoals": 0,
+      "source": "pl-daniel-munoz"
+    },
+    {
+      "id": "danny-welbeck",
+      "name": "Danny Welbeck",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 14,
+      "totalGoals": 3,
+      "source": "pl-danny-welbeck"
+    },
+    {
+      "id": "david-affengruber",
+      "name": "David Affengruber",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 6,
+      "totalGoals": 0,
+      "source": "pl-david-affengruber"
+    },
+    {
+      "id": "david-soria",
+      "name": "David Soria",
+      "season": "2026–27",
+      "componentApps": 18,
+      "componentGoals": 0,
+      "totalApps": 15,
+      "totalGoals": 0,
+      "source": "laliga-david-soria"
+    },
+    {
+      "id": "dean-henderson",
+      "name": "Dean Henderson",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 11,
+      "totalGoals": 0,
+      "source": "pl-dean-henderson"
+    },
+    {
+      "id": "dejan-kulusevski",
+      "name": "Dejan Kulusevski",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 4,
+      "totalGoals": 0,
+      "source": "pl-dejan-kulusevski"
+    },
+    {
+      "id": "destiny-udogie",
+      "name": "Destiny Udogie",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 5,
+      "totalGoals": 0,
+      "source": "pl-destiny-udogie"
+    },
+    {
+      "id": "dominic-calvert-lewin",
+      "name": "Dominic Calvert-Lewin",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 6,
+      "totalApps": 14,
+      "totalGoals": 7,
+      "source": "pl-dominic-calvert-lewin"
+    },
+    {
+      "id": "dominic-solanke",
+      "name": "Dominic Solanke",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 3,
+      "totalApps": 13,
+      "totalGoals": 3,
+      "source": "pl-dominic-solanke"
+    },
+    {
+      "id": "donny-van-de-beek",
+      "name": "Donny van de Beek",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 1,
+      "totalApps": 8,
+      "totalGoals": 1,
+      "source": "laliga-donny-van-de-beek"
+    },
+    {
+      "id": "eberechi-eze",
+      "name": "Eberechi Eze",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 4,
+      "totalApps": 18,
+      "totalGoals": 4,
+      "source": "pl-eberechi-eze"
+    },
+    {
+      "id": "eddie-nketiah",
+      "name": "Eddie Nketiah",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 2,
+      "totalApps": 17,
+      "totalGoals": 3,
+      "source": "pl-eddie-nketiah"
+    },
+    {
+      "id": "el-hadji-malick-diouf",
+      "name": "El Hadji Malick Diouf",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 2,
+      "totalGoals": 0,
+      "source": "pl-el-hadji-malick-diouf"
+    },
+    {
+      "id": "elliot-anderson",
+      "name": "Elliot Anderson",
+      "season": "2026–27",
+      "componentApps": 18,
+      "componentGoals": 2,
+      "totalApps": 16,
+      "totalGoals": 2,
+      "source": "pl-elliot-anderson"
+    },
+    {
+      "id": "ethan-ampadu",
+      "name": "Ethan Ampadu",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "pl-ethan-ampadu"
+    },
+    {
+      "id": "ezri-konsa",
+      "name": "Ezri Konsa",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 1,
+      "totalApps": 19,
+      "totalGoals": 1,
+      "source": "pl-ezri-konsa"
+    },
+    {
+      "id": "fran-garcia",
+      "name": "Fran García",
+      "season": "2026–27",
+      "componentApps": 17,
+      "componentGoals": 0,
+      "totalApps": 18,
+      "totalGoals": 0,
+      "source": "laliga-fran-garcia"
+    },
+    {
+      "id": "georges-mikautadze",
+      "name": "Georges Mikautadze",
+      "season": "2026–27",
+      "componentApps": 19,
+      "componentGoals": 7,
+      "totalApps": 19,
+      "totalGoals": 5,
+      "source": "laliga-georges-mikautadze"
+    },
+    {
+      "id": "giorgi-kochorashvili",
+      "name": "Giorgi Kochorashvili",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "laliga-giorgi-kochorashvili"
+    },
+    {
+      "id": "harry-wilson",
+      "name": "Harry Wilson",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 4,
+      "totalGoals": 0,
+      "source": "pl-harry-wilson"
+    },
+    {
+      "id": "harvey-barnes",
+      "name": "Harvey Barnes",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 6,
+      "totalApps": 16,
+      "totalGoals": 8,
+      "source": "pl-harvey-barnes"
+    },
+    {
+      "id": "ibrahima-konate",
+      "name": "Ibrahima Konaté",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 0,
+      "totalApps": 15,
+      "totalGoals": 0,
+      "source": "laliga-ibrahima-konate"
+    },
+    {
+      "id": "igor-jesus",
+      "name": "Igor Jesus",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 2,
+      "totalApps": 9,
+      "totalGoals": 2,
+      "source": "pl-igor-jesus"
+    },
+    {
+      "id": "igor-thiago",
+      "name": "Igor Thiago",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 4,
+      "totalApps": 12,
+      "totalGoals": 4,
+      "source": "pl-igor-thiago"
+    },
+    {
+      "id": "igor-zubeldia",
+      "name": "Igor Zubeldia",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "laliga-igor-zubeldia"
+    },
+    {
+      "id": "ilias-akhomach",
+      "name": "Ilias Akhomach",
+      "season": "2026–27",
+      "componentApps": 9,
+      "componentGoals": 0,
+      "totalApps": 8,
+      "totalGoals": 0,
+      "source": "laliga-ilias-akhomach"
+    },
+    {
+      "id": "iliman-ndiaye",
+      "name": "Iliman Ndiaye",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 0,
+      "totalApps": 11,
+      "totalGoals": 0,
+      "source": "pl-iliman-ndiaye"
+    },
+    {
+      "id": "ionut-radu",
+      "name": "Ionuț Radu",
+      "season": "2026–27",
+      "componentApps": 19,
+      "componentGoals": 0,
+      "totalApps": 18,
+      "totalGoals": 0,
+      "source": "laliga-ionut-radu"
+    },
+    {
+      "id": "jack-grealish",
+      "name": "Jack Grealish",
+      "season": "2026–27",
+      "componentApps": 9,
+      "componentGoals": 0,
+      "totalApps": 5,
+      "totalGoals": 0,
+      "source": "pl-jack-grealish"
+    },
+    {
+      "id": "jack-rudoni",
+      "name": "Jack Rudoni",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 3,
+      "totalApps": 13,
+      "totalGoals": 4,
+      "source": "pl-jack-rudoni"
+    },
+    {
+      "id": "jacob-ramsey",
+      "name": "Jacob Ramsey",
+      "season": "2026–27",
+      "componentApps": 8,
+      "componentGoals": 1,
+      "totalApps": 4,
+      "totalGoals": 1,
+      "source": "pl-jacob-ramsey"
+    },
+    {
+      "id": "jair-cunha",
+      "name": "Jair Cunha",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 1,
+      "totalApps": 9,
+      "totalGoals": 1,
+      "source": "pl-jair-cunha"
+    },
+    {
+      "id": "james-garner",
+      "name": "James Garner",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 11,
+      "totalGoals": 1,
+      "source": "pl-james-garner"
+    },
+    {
+      "id": "james-justin",
+      "name": "James Justin",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 8,
+      "totalGoals": 2,
+      "source": "pl-james-justin"
+    },
+    {
+      "id": "jarrad-branthwaite",
+      "name": "Jarrad Branthwaite",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 6,
+      "totalGoals": 0,
+      "source": "pl-jarrad-branthwaite"
+    },
+    {
+      "id": "jeremy-doku",
+      "name": "Jérémy Doku",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 10,
+      "totalGoals": 1,
+      "source": "pl-jeremy-doku"
+    },
+    {
+      "id": "joe-gomez",
+      "name": "Joe Gomez",
+      "season": "2026–27",
+      "componentApps": 7,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "pl-joe-gomez"
+    },
+    {
+      "id": "joe-rodon",
+      "name": "Joe Rodon",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 3,
+      "totalGoals": 0,
+      "source": "pl-joe-rodon"
+    },
+    {
+      "id": "joe-willock",
+      "name": "Joe Willock",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 2,
+      "totalApps": 7,
+      "totalGoals": 3,
+      "source": "pl-joe-willock"
+    },
+    {
+      "id": "jon-gorrotxategi",
+      "name": "Jon Gorrotxategi",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "laliga-jon-gorrotxategi"
+    },
+    {
+      "id": "josh-acheampong",
+      "name": "Josh Acheampong",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 14,
+      "totalGoals": 0,
+      "source": "pl-josh-acheampong"
+    },
+    {
+      "id": "josko-gvardiol",
+      "name": "Joško Gvardiol",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 1,
+      "totalApps": 7,
+      "totalGoals": 1,
+      "source": "pl-josko-gvardiol"
+    },
+    {
+      "id": "juan-foyth",
+      "name": "Juan Foyth",
+      "season": "2026–27",
+      "componentApps": 7,
+      "componentGoals": 0,
+      "totalApps": 6,
+      "totalGoals": 0,
+      "source": "laliga-juan-foyth"
+    },
+    {
+      "id": "juanlu-sanchez",
+      "name": "Juanlu Sánchez",
+      "season": "2026–27",
+      "componentApps": 2,
+      "componentGoals": 0,
+      "totalApps": 1,
+      "totalGoals": 0,
+      "source": "pl-juanlu-sanchez"
+    },
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "season": "2026–27",
+      "componentApps": 2,
+      "componentGoals": 0,
+      "totalApps": 0,
+      "totalGoals": 1,
+      "source": "pl-julio-soler"
+    },
+    {
+      "id": "kaden-braithwaite",
+      "name": "Kaden Braithwaite",
+      "season": "2026–27",
+      "componentApps": 1,
+      "componentGoals": 0,
+      "totalApps": 3,
+      "totalGoals": 0,
+      "source": "pl-kaden-braithwaite"
+    },
+    {
+      "id": "keane-lewis-potter",
+      "name": "Keane Lewis-Potter",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 4,
+      "totalApps": 9,
+      "totalGoals": 2,
+      "source": "pl-keane-lewis-potter"
+    },
+    {
+      "id": "kobbie-mainoo",
+      "name": "Kobbie Mainoo",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 15,
+      "totalGoals": 0,
+      "source": "pl-kobbie-mainoo"
+    },
+    {
+      "id": "lamare-bogarde",
+      "name": "Lamare Bogarde",
+      "season": "2026–27",
+      "componentApps": 3,
+      "componentGoals": 0,
+      "totalApps": 5,
+      "totalGoals": 0,
+      "source": "pl-lamare-bogarde"
+    },
+    {
+      "id": "levi-colwill",
+      "name": "Levi Colwill",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 1,
+      "totalApps": 14,
+      "totalGoals": 1,
+      "source": "pl-levi-colwill"
+    },
+    {
+      "id": "lewis-cook",
+      "name": "Lewis Cook",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 15,
+      "totalGoals": 1,
+      "source": "pl-lewis-cook"
+    },
+    {
+      "id": "lewis-dunk",
+      "name": "Lewis Dunk",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 14,
+      "totalGoals": 1,
+      "source": "pl-lewis-dunk"
+    },
+    {
+      "id": "lewis-hall",
+      "name": "Lewis Hall",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 14,
+      "totalGoals": 1,
+      "source": "pl-lewis-hall"
+    },
+    {
+      "id": "lewis-miley",
+      "name": "Lewis Miley",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 13,
+      "totalGoals": 0,
+      "source": "pl-lewis-miley"
+    },
+    {
+      "id": "liam-delap",
+      "name": "Liam Delap",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 3,
+      "totalApps": 9,
+      "totalGoals": 3,
+      "source": "pl-liam-delap"
+    },
+    {
+      "id": "luken-beitia-aguirregomezcorta",
+      "name": "Luken Beitia Aguirregomezcorta",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 4,
+      "totalGoals": 0,
+      "source": "laliga-luken-beitia-aguirregomezcorta"
+    },
+    {
+      "id": "malick-thiaw",
+      "name": "Malick Thiaw",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 11,
+      "totalGoals": 1,
+      "source": "pl-malick-thiaw"
+    },
+    {
+      "id": "marc-bartra",
+      "name": "Marc Bartra",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 5,
+      "totalApps": 11,
+      "totalGoals": 5,
+      "source": "laliga-marc-bartra"
+    },
+    {
+      "id": "marc-guehi",
+      "name": "Marc Guéhi",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 1,
+      "totalApps": 7,
+      "totalGoals": 1,
+      "source": "pl-marc-guehi"
+    },
+    {
+      "id": "martin-valjent",
+      "name": "Martin Valjent",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "laliga-martin-valjent"
+    },
+    {
+      "id": "mateo-kovacic",
+      "name": "Mateo Kovačić",
+      "season": "2026–27",
+      "componentApps": 9,
+      "componentGoals": 1,
+      "totalApps": 7,
+      "totalGoals": 1,
+      "source": "pl-mateo-kovacic"
+    },
+    {
+      "id": "mateus-fernandes",
+      "name": "Mateus Fernandes",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 0,
+      "totalApps": 14,
+      "totalGoals": 0,
+      "source": "pl-mateus-fernandes"
+    },
+    {
+      "id": "matheus-nunes",
+      "name": "Matheus Nunes",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 4,
+      "totalGoals": 0,
+      "source": "pl-matheus-nunes"
+    },
+    {
+      "id": "mathew-ryan",
+      "name": "Mathew Ryan",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 7,
+      "totalGoals": 0,
+      "source": "laliga-mathew-ryan"
+    },
+    {
+      "id": "mathias-jensen",
+      "name": "Mathias Jensen",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "pl-mathias-jensen"
+    },
+    {
+      "id": "mathys-tel",
+      "name": "Mathys Tel",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 1,
+      "totalApps": 8,
+      "totalGoals": 1,
+      "source": "pl-mathys-tel"
+    },
+    {
+      "id": "matias-fernandez-pardo",
+      "name": "Matias Fernandez-Pardo",
+      "season": "2026–27",
+      "componentApps": 7,
+      "componentGoals": 0,
+      "totalApps": 5,
+      "totalGoals": 0,
+      "source": "pl-matias-fernandez-pardo"
+    },
+    {
+      "id": "matz-sels",
+      "name": "Matz Sels",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "pl-matz-sels"
+    },
+    {
+      "id": "max-dowman",
+      "name": "Max Dowman",
+      "season": "2026–27",
+      "componentApps": 5,
+      "componentGoals": 0,
+      "totalApps": 7,
+      "totalGoals": 2,
+      "source": "pl-max-dowman"
+    },
+    {
+      "id": "michael-keane",
+      "name": "Michael Keane",
+      "season": "2026–27",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 3,
+      "totalGoals": 0,
+      "source": "pl-michael-keane"
+    },
+    {
+      "id": "mikkel-damsgaard",
+      "name": "Mikkel Damsgaard",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 1,
+      "totalApps": 11,
+      "totalGoals": 1,
+      "source": "pl-mikkel-damsgaard"
+    },
+    {
+      "id": "morgan-gibbs-white",
+      "name": "Morgan Gibbs-White",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 3,
+      "totalApps": 11,
+      "totalGoals": 3,
+      "source": "pl-morgan-gibbs-white"
+    },
+    {
+      "id": "morgan-rogers",
+      "name": "Morgan Rogers",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 5,
+      "totalApps": 16,
+      "totalGoals": 6,
+      "source": "pl-morgan-rogers"
+    },
+    {
+      "id": "myles-lewis-skelly",
+      "name": "Myles Lewis-Skelly",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 16,
+      "totalGoals": 0,
+      "source": "pl-myles-lewis-skelly"
+    },
+    {
+      "id": "natan-bernardo-de-souza",
+      "name": "Natan Bernardo de Souza",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 1,
+      "totalApps": 12,
+      "totalGoals": 1,
+      "source": "laliga-natan-bernardo-de-souza"
+    },
+    {
+      "id": "neco-williams",
+      "name": "Neco Williams",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 9,
+      "totalGoals": 1,
+      "source": "pl-neco-williams"
+    },
+    {
+      "id": "nemanja-gudelj",
+      "name": "Nemanja Gudelj",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "laliga-nemanja-gudelj"
+    },
+    {
+      "id": "nico-elvedi",
+      "name": "Nico Elvedi",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 11,
+      "totalGoals": 0,
+      "source": "pl-nico-elvedi"
+    },
+    {
+      "id": "nico-o-reilly",
+      "name": "Nico O'Reilly",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 6,
+      "totalGoals": 0,
+      "source": "pl-nico-o-reilly"
+    },
+    {
+      "id": "ola-aina",
+      "name": "Ola Aina",
+      "season": "2026–27",
+      "componentApps": 8,
+      "componentGoals": 0,
+      "totalApps": 7,
+      "totalGoals": 0,
+      "source": "pl-ola-aina"
+    },
+    {
+      "id": "omar-el-hilali",
+      "name": "Omar El Hilali",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 11,
+      "totalGoals": 0,
+      "source": "laliga-omar-el-hilali"
+    },
+    {
+      "id": "omar-marmoush",
+      "name": "Omar Marmoush",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 10,
+      "totalGoals": 1,
+      "source": "pl-omar-marmoush"
+    },
+    {
+      "id": "ousmane-diomande",
+      "name": "Ousmane Diomande",
+      "season": "2026–27",
+      "componentApps": 7,
+      "componentGoals": 0,
+      "totalApps": 6,
+      "totalGoals": 0,
+      "source": "pl-ousmane-diomande"
+    },
+    {
+      "id": "pablo-marin",
+      "name": "Pablo Marín",
+      "season": "2026–27",
+      "componentApps": 4,
+      "componentGoals": 0,
+      "totalApps": 3,
+      "totalGoals": 0,
+      "source": "laliga-pablo-marin"
+    },
+    {
+      "id": "pablo-torre",
+      "name": "Pablo Torre",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 3,
+      "totalApps": 11,
+      "totalGoals": 2,
+      "source": "laliga-pablo-torre"
+    },
+    {
+      "id": "pascal-struijk",
+      "name": "Pascal Struijk",
+      "season": "2026–27",
+      "componentApps": 8,
+      "componentGoals": 0,
+      "totalApps": 9,
+      "totalGoals": 0,
+      "source": "pl-pascal-struijk"
     }
   ],
   "officialOverlays": [
@@ -1650,6 +4620,15 @@
       "career": []
     },
     {
+      "id": "kylian-mbappe",
+      "name": "Kylian Mbappé",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
       "id": "erling-haaland",
       "name": "Erling Haaland",
       "seasons": [
@@ -1658,6 +4637,24 @@
         "2024–25",
         "2023–24",
         "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "jude-bellingham",
+      "name": "Jude Bellingham",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "vinicius-junior",
+      "name": "Vinícius Júnior",
+      "seasons": [
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -1826,7 +4823,9 @@
         "2019–20",
         "2018–19",
         "2017–18",
-        "2016–17"
+        "2016–17",
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -1961,7 +4960,27 @@
         "2017–18",
         "2016–17",
         "2015–16",
-        "2014–15"
+        "2014–15",
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "pedri",
+      "name": "Pedri",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "lamine-yamal",
+      "name": "Lamine Yamal",
+      "seasons": [
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2050,6 +5069,15 @@
         "2011–12",
         "2010–11",
         "2009–10"
+      ],
+      "career": []
+    },
+    {
+      "id": "jan-oblak",
+      "name": "Jan Oblak",
+      "seasons": [
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2250,11 +5278,22 @@
       "career": []
     },
     {
+      "id": "gavi",
+      "name": "Gavi",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
       "id": "raphinha",
       "name": "Raphinha",
       "seasons": [
         "2021–22",
-        "2020–21"
+        "2020–21",
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2267,6 +5306,15 @@
       "career": []
     },
     {
+      "id": "federico-valverde",
+      "name": "Federico Valverde",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
       "id": "antonio-rudiger",
       "name": "Antonio Rüdiger",
       "seasons": [
@@ -2274,7 +5322,9 @@
         "2020–21",
         "2019–20",
         "2018–19",
-        "2017–18"
+        "2017–18",
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2299,7 +5349,8 @@
         "2025–26",
         "2024–25",
         "2023–24",
-        "2022–23"
+        "2022–23",
+        "2026–27"
       ],
       "career": []
     },
@@ -2338,6 +5389,14 @@
         "2022–23",
         "2021–22",
         "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "james-maddison",
+      "name": "James Maddison",
+      "seasons": [
+        "2026–27"
       ],
       "career": []
     },
@@ -2511,6 +5570,24 @@
       "career": []
     },
     {
+      "id": "jules-kounde",
+      "name": "Jules Koundé",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "frenkie-de-jong",
+      "name": "Frenkie de Jong",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
       "id": "viktor-gyokeres",
       "name": "Viktor Gyökeres",
       "seasons": [
@@ -2524,7 +5601,9 @@
       "name": "Julián Álvarez",
       "seasons": [
         "2023–24",
-        "2022–23"
+        "2022–23",
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2568,7 +5647,8 @@
         "2024–25",
         "2023–24",
         "2022–23",
-        "2021–22"
+        "2021–22",
+        "2026–27"
       ],
       "career": []
     },
@@ -2601,7 +5681,9 @@
         "2020–21",
         "2018–19",
         "2017–18",
-        "2016–17"
+        "2016–17",
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2612,7 +5694,9 @@
         "2022–23",
         "2021–22",
         "2020–21",
-        "2019–20"
+        "2019–20",
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2690,7 +5774,8 @@
         "2019–20",
         "2018–19",
         "2017–18",
-        "2016–17"
+        "2016–17",
+        "2026–27"
       ],
       "career": []
     },
@@ -2749,6 +5834,14 @@
       "career": []
     },
     {
+      "id": "jonathan-david",
+      "name": "Jonathan David",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
       "id": "edson-alvarez",
       "name": "Edson Álvarez",
       "seasons": [
@@ -2762,6 +5855,24 @@
       "name": "James Rodríguez",
       "seasons": [
         "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "endrick",
+      "name": "Endrick",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "arda-guler",
+      "name": "Arda Güler",
+      "seasons": [
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -2860,6 +5971,33 @@
         "2010–11",
         "2009–10",
         "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "pau-cubarsi",
+      "name": "Pau Cubarsí",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "dani-carvajal",
+      "name": "Dani Carvajal",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "isco",
+      "name": "Isco",
+      "seasons": [
+        "2026–27",
+        "2025–26"
       ],
       "career": []
     },
@@ -3101,6 +6239,14 @@
       "career": []
     },
     {
+      "id": "pepe",
+      "name": "Pepe",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
       "id": "alexis-sanchez",
       "name": "Alexis Sánchez",
       "seasons": [
@@ -3152,6 +6298,2278 @@
       "seasons": [
         "2009–10",
         "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "aaron-escandell",
+      "name": "Aarón Escandell",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "aaron-wan-bissaka",
+      "name": "Aaron Wan-Bissaka",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "abde-ezzalzouli",
+      "name": "Abde Ezzalzouli",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "abdon-prats",
+      "name": "Abdón Prats",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "abdukodir-khusanov",
+      "name": "Abdukodir Khusanov",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "abdul-mumin",
+      "name": "Abdul Mumin",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "adam-buksa",
+      "name": "Adam Buksa",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "adam-smith",
+      "name": "Adam Smith",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "adam-wharton",
+      "name": "Adam Wharton",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "adrien-truffert",
+      "name": "Adrien Truffert",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "aihen-munoz",
+      "name": "Aihen Muñoz",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ainsley-maitland-niles",
+      "name": "Ainsley Maitland-Niles",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "aissa-mandi",
+      "name": "Aïssa Mandi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "aladji-bamba",
+      "name": "Aladji Bamba",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alberto-moreno",
+      "name": "Alberto Moreno",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alejandro-garnacho",
+      "name": "Alejandro Garnacho",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alex-baena",
+      "name": "Álex Baena",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alex-freeman",
+      "name": "Alex Freeman",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alex-iwobi",
+      "name": "Alex Iwobi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alex-marchal",
+      "name": "Alex Marchal",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alexander-sorloth",
+      "name": "Alexander Sørloth",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "allan",
+      "name": "Allan",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alvaro-fidalgo",
+      "name": "Álvaro Fidalgo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alvaro-morata",
+      "name": "Álvaro Morata",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alvaro-nunez",
+      "name": "Álvaro Núñez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alvaro-rodriguez",
+      "name": "Álvaro Rodríguez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "alvaro-tejero",
+      "name": "Álvaro Tejero",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "amad-diallo",
+      "name": "Amad Diallo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "amadou-diawara",
+      "name": "Amadou Diawara",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "andreas-christensen",
+      "name": "Andreas Christensen",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "anthony-elanga",
+      "name": "Anthony Elanga",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "anthony-gordon",
+      "name": "Anthony Gordon",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "antoine-semenyo",
+      "name": "Antoine Semenyo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "anton-stach",
+      "name": "Anton Stach",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "antonee-robinson",
+      "name": "Antonee Robinson",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "antonio-latorre-grueso",
+      "name": "Antonio Latorre Grueso",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "antony-dos-santos",
+      "name": "Antony dos Santos",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ao-tanaka",
+      "name": "Ao Tanaka",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "archie-gray",
+      "name": "Archie Gray",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "arnaud-kalimuendo",
+      "name": "Arnaud Kalimuendo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "arnaut-danjuma",
+      "name": "Arnaut Danjuma",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "aurelien-tchouameni",
+      "name": "Aurélien Tchouaméni",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "axel-disasi",
+      "name": "Axel Disasi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "axel-tape",
+      "name": "Axel Tape",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ayden-heaven",
+      "name": "Ayden Heaven",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ayoze-perez",
+      "name": "Ayoze Pérez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ayyoub-bouaddi",
+      "name": "Ayyoub Bouaddi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "bart-verbruggen",
+      "name": "Bart Verbruggen",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "bazoumana-toure",
+      "name": "Bazoumana Touré",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ben-chilwell",
+      "name": "Ben Chilwell",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ben-davies",
+      "name": "Ben Davies",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ben-gannon-doak",
+      "name": "Ben Gannon-Doak",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ben-white",
+      "name": "Ben White",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "benat-turrientes",
+      "name": "Beñat Turrientes",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "bernd-leno",
+      "name": "Bernd Leno",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "borja-iglesias",
+      "name": "Borja Iglesias",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "borja-mayoral",
+      "name": "Borja Mayoral",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "brahim-diaz",
+      "name": "Brahim Díaz",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "bryan-gil",
+      "name": "Bryan Gil",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "bryan-mbeumo",
+      "name": "Bryan Mbeumo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "bryan-zaragoza",
+      "name": "Bryan Zaragoza",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "caleb-yirenkyi",
+      "name": "Caleb Yirenkyi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "callum-hudson-odoi",
+      "name": "Callum Hudson-Odoi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "callum-wilson",
+      "name": "Callum Wilson",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "calvin-bassey",
+      "name": "Calvin Bassey",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "caoimhin-kelleher",
+      "name": "Caoimhín Kelleher",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "carles-perez",
+      "name": "Carles Pérez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "carlos-baleba",
+      "name": "Carlos Baleba",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "carlos-romero",
+      "name": "Carlos Romero",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "carlos-soler",
+      "name": "Carlos Soler",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "cesar-palacios",
+      "name": "César Palacios",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "chema-andres",
+      "name": "Chema Andrés",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "chris-richards",
+      "name": "Chris Richards",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "chris-wood",
+      "name": "Chris Wood",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "christos-tzolis",
+      "name": "Christos Tzolis",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "clemens-riedel",
+      "name": "Clemens Riedel",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "conor-gallagher",
+      "name": "Conor Gallagher",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "cristhian-mosquera",
+      "name": "Cristhian Mosquera",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "cristhian-stuani",
+      "name": "Cristhian Stuani",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "cucho-hernandez",
+      "name": "Cucho Hernández",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "daichi-kamada",
+      "name": "Daichi Kamada",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dan-burn",
+      "name": "Dan Burn",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dan-ndoye",
+      "name": "Dan Ndoye",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dani-calvo",
+      "name": "Dani Calvo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dani-ceballos",
+      "name": "Dani Ceballos",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dani-diaz",
+      "name": "Dani Díaz",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dani-olmo",
+      "name": "Dani Olmo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "daniel-james",
+      "name": "Daniel James",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "daniel-munoz",
+      "name": "Daniel Muñoz",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "danny-welbeck",
+      "name": "Danny Welbeck",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "david-affengruber",
+      "name": "David Affengruber",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "david-brooks",
+      "name": "David Brooks",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "david-costas",
+      "name": "David Costas",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "david-raya",
+      "name": "David Raya",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "david-soria",
+      "name": "David Soria",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dean-henderson",
+      "name": "Dean Henderson",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dean-huijsen",
+      "name": "Dean Huijsen",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dejan-kulusevski",
+      "name": "Dejan Kulusevski",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "denzel-dumfries",
+      "name": "Denzel Dumfries",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "destiny-udogie",
+      "name": "Destiny Udogie",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "diego-gomez",
+      "name": "Diego Gómez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "diogo-dalot",
+      "name": "Diogo Dalot",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dominic-calvert-lewin",
+      "name": "Dominic Calvert-Lewin",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "dominic-solanke",
+      "name": "Dominic Solanke",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "donny-van-de-beek",
+      "name": "Donny van de Beek",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "eberechi-eze",
+      "name": "Eberechi Eze",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "eddie-nketiah",
+      "name": "Eddie Nketiah",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "eder-militao",
+      "name": "Éder Militão",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "edu-exposito",
+      "name": "Edu Expósito",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "eduardo-camavinga",
+      "name": "Eduardo Camavinga",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "el-hadji-malick-diouf",
+      "name": "El Hadji Malick Diouf",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "elliot-anderson",
+      "name": "Elliot Anderson",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "emile-smith-rowe",
+      "name": "Emile Smith Rowe",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "emiliano-buendia",
+      "name": "Emiliano Buendía",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "enes-unal",
+      "name": "Enes Ünal",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "eric-garcia",
+      "name": "Eric García",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ethan-ampadu",
+      "name": "Ethan Ampadu",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ezri-konsa",
+      "name": "Ezri Konsa",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "fabian-schar",
+      "name": "Fabian Schär",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ferdi-kad-oglu",
+      "name": "Ferdi Kadıoğlu",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "fermin-lopez",
+      "name": "Fermín López",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "fran-garcia",
+      "name": "Fran García",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "george-hemmings",
+      "name": "George Hemmings",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "georges-mikautadze",
+      "name": "Georges Mikautadze",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "georginio-rutter",
+      "name": "Georginio Rutter",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "geovany-quenda",
+      "name": "Geovany Quenda",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "gerard-martin",
+      "name": "Gerard Martín",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "gerard-moreno",
+      "name": "Gerard Moreno",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "giorgi-kochorashvili",
+      "name": "Giorgi Kochorashvili",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "giovani-lo-celso",
+      "name": "Giovani Lo Celso",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "giuliano-simeone",
+      "name": "Giuliano Simeone",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "gorka-carrera",
+      "name": "Gorka Carrera",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "guido-rodriguez",
+      "name": "Guido Rodríguez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "harry-wilson",
+      "name": "Harry Wilson",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "harvey-barnes",
+      "name": "Harvey Barnes",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "harvey-elliott",
+      "name": "Harvey Elliott",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "hector-bellerin",
+      "name": "Héctor Bellerín",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "hector-fort",
+      "name": "Héctor Fort",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "honest-ahanor",
+      "name": "Honest Ahanor",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "iago-aspas",
+      "name": "Iago Aspas",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ian-maatsen",
+      "name": "Ian Maatsen",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ibrahim-mbaye",
+      "name": "Ibrahim Mbaye",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ibrahima-konate",
+      "name": "Ibrahima Konaté",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "igor-jesus",
+      "name": "Igor Jesus",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "igor-thiago",
+      "name": "Igor Thiago",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "igor-zubeldia",
+      "name": "Igor Zubeldia",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ilias-akhomach",
+      "name": "Ilias Akhomach",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "iliman-ndiaye",
+      "name": "Iliman Ndiaye",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ionut-radu",
+      "name": "Ionuț Radu",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ismaila-sarr",
+      "name": "Ismaïla Sarr",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jack-grealish",
+      "name": "Jack Grealish",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jack-rudoni",
+      "name": "Jack Rudoni",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jacob-murphy",
+      "name": "Jacob Murphy",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jacob-ramsey",
+      "name": "Jacob Ramsey",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jair-cunha",
+      "name": "Jair Cunha",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "james-garner",
+      "name": "James Garner",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "james-justin",
+      "name": "James Justin",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "james-tarkowski",
+      "name": "James Tarkowski",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jarrad-branthwaite",
+      "name": "Jarrad Branthwaite",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "javi-galan",
+      "name": "Javi Galán",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jean-matteo-bahoya",
+      "name": "Jean-Mattéo Bahoya",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jean-philippe-mateta",
+      "name": "Jean-Philippe Mateta",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jefferson-lerma",
+      "name": "Jefferson Lerma",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jeremie-frimpong",
+      "name": "Jeremie Frimpong",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jeremy-doku",
+      "name": "Jérémy Doku",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jeremy-jacquet",
+      "name": "Jérémy Jacquet",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jeremy-toljan",
+      "name": "Jeremy Toljan",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jese-rodriguez",
+      "name": "Jesé Rodríguez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "joan-garcia",
+      "name": "Joan Garcia",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "joao-pedro",
+      "name": "João Pedro",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "joe-gomez",
+      "name": "Joe Gomez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "joe-rodon",
+      "name": "Joe Rodon",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "joe-willock",
+      "name": "Joe Willock",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "joelinton",
+      "name": "Joelinton",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jofre-carreras",
+      "name": "Jofre Carreras",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "johan-manzambi",
+      "name": "Johan Manzambi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "johan-mojica",
+      "name": "Johan Mojica",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "john-mcginn",
+      "name": "John McGinn",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "johnny-cardoso",
+      "name": "Johnny Cardoso",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jon-ander-olasagasti",
+      "name": "Jon Ander Olasagasti",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jon-gorrotxategi",
+      "name": "Jon Gorrotxategi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jon-guridi",
+      "name": "Jon Guridi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jordan-henderson",
+      "name": "Jordan Henderson",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jordan-pickford",
+      "name": "Jordan Pickford",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jorge-cuenca",
+      "name": "Jorge Cuenca",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jorrel-hato",
+      "name": "Jorrel Hato",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "josh-acheampong",
+      "name": "Josh Acheampong",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "joshua-zirkzee",
+      "name": "Joshua Zirkzee",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "josko-gvardiol",
+      "name": "Joško Gvardiol",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "juan-foyth",
+      "name": "Juan Foyth",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "juanlu-sanchez",
+      "name": "Juanlu Sánchez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "julio-soler",
+      "name": "Julio Soler",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jurrien-timber",
+      "name": "Jurriën Timber",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "kaden-braithwaite",
+      "name": "Kaden Braithwaite",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "karim-adeyemi",
+      "name": "Karim Adeyemi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "keane-lewis-potter",
+      "name": "Keane Lewis-Potter",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "kepa-arrizabalaga",
+      "name": "Kepa Arrizabalaga",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "kiernan-dewsbury-hall",
+      "name": "Kiernan Dewsbury-Hall",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "kiko-femenia",
+      "name": "Kiko Femenía",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "kobbie-mainoo",
+      "name": "Kobbie Mainoo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "koke",
+      "name": "Koke",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "kostas-tsimikas",
+      "name": "Kostas Tsimikas",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lamare-bogarde",
+      "name": "Lamare Bogarde",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "leandro-cabrera",
+      "name": "Leandro Cabrera",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lee-kang-in",
+      "name": "Lee Kang-in",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "leny-yoro",
+      "name": "Leny Yoro",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "leon-goretzka",
+      "name": "Leon Goretzka",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "levi-colwill",
+      "name": "Levi Colwill",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lewis-cook",
+      "name": "Lewis Cook",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lewis-dunk",
+      "name": "Lewis Dunk",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lewis-hall",
+      "name": "Lewis Hall",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lewis-miley",
+      "name": "Lewis Miley",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "liam-delap",
+      "name": "Liam Delap",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lisandro-martinez",
+      "name": "Lisandro Martínez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "luca-zidane",
+      "name": "Luca Zidane",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lucas-bergvall",
+      "name": "Lucas Bergvall",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "luke-shaw",
+      "name": "Luke Shaw",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "luken-beitia-aguirregomezcorta",
+      "name": "Luken Beitia Aguirregomezcorta",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "malick-thiaw",
+      "name": "Malick Thiaw",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "malo-gusto",
+      "name": "Malo Gusto",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mamadou-sarr",
+      "name": "Mamadou Sarr",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "manu-morlanes",
+      "name": "Manu Morlanes",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marc-bartra",
+      "name": "Marc Bartra",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marc-bernal",
+      "name": "Marc Bernal",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marc-guehi",
+      "name": "Marc Guéhi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marc-pubill",
+      "name": "Marc Pubill",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marco-bizot",
+      "name": "Marco Bizot",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marco-palestra",
+      "name": "Marco Palestra",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marcos-llorente",
+      "name": "Marcos Llorente",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "marcos-senesi",
+      "name": "Marcos Senesi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "martin-valjent",
+      "name": "Martin Valjent",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "martin-zubimendi",
+      "name": "Martín Zubimendi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mason-mount",
+      "name": "Mason Mount",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mateo-kovacic",
+      "name": "Mateo Kovačić",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mateus-fernandes",
+      "name": "Mateus Fernandes",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matheus-cunha",
+      "name": "Matheus Cunha",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matheus-nunes",
+      "name": "Matheus Nunes",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mathew-ryan",
+      "name": "Mathew Ryan",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mathias-jensen",
+      "name": "Mathias Jensen",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mathys-tel",
+      "name": "Mathys Tel",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matias-fernandez-pardo",
+      "name": "Matias Fernandez-Pardo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mats-wieffer",
+      "name": "Mats Wieffer",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matt-o-riley",
+      "name": "Matt O'Riley",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matteo-ruggeri",
+      "name": "Matteo Ruggeri",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matthijs-de-ligt",
+      "name": "Matthijs de Ligt",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matty-cash",
+      "name": "Matty Cash",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "matz-sels",
+      "name": "Matz Sels",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "max-dowman",
+      "name": "Max Dowman",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "maxence-lacroix",
+      "name": "Maxence Lacroix",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "maxim-de-cuyper",
+      "name": "Maxim De Cuyper",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "michael-keane",
+      "name": "Michael Keane",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mike-penders",
+      "name": "Mike Penders",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mikel-goti",
+      "name": "Mikel Goti",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mikel-merino",
+      "name": "Mikel Merino",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mikel-oyarzabal",
+      "name": "Mikel Oyarzabal",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mikkel-damsgaard",
+      "name": "Mikkel Damsgaard",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "milos-kerkez",
+      "name": "Milos Kerkez",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "morgan-gibbs-white",
+      "name": "Morgan Gibbs-White",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "morgan-rogers",
+      "name": "Morgan Rogers",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "morten-hjulmand",
+      "name": "Morten Hjulmand",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "mykhailo-mudryk",
+      "name": "Mykhailo Mudryk",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "myles-lewis-skelly",
+      "name": "Myles Lewis-Skelly",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "natan-bernardo-de-souza",
+      "name": "Natan Bernardo de Souza",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "nathan-saliba",
+      "name": "Nathan Saliba",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "neco-williams",
+      "name": "Neco Williams",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "nemanja-gudelj",
+      "name": "Nemanja Gudelj",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "nico-elvedi",
+      "name": "Nico Elvedi",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "nico-o-reilly",
+      "name": "Nico O'Reilly",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "nicolas-jackson",
+      "name": "Nicolas Jackson",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "nikola-milenkovic",
+      "name": "Nikola Milenković",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "noni-madueke",
+      "name": "Noni Madueke",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "noussair-mazraoui",
+      "name": "Noussair Mazraoui",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "odysseas-vlachodimos",
+      "name": "Odysseas Vlachodimos",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ola-aina",
+      "name": "Ola Aina",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "omar-el-hilali",
+      "name": "Omar El Hilali",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "omar-marmoush",
+      "name": "Omar Marmoush",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "oscar-mingueza",
+      "name": "Óscar Mingueza",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "ousmane-diomande",
+      "name": "Ousmane Diomande",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "pablo-barrios",
+      "name": "Pablo Barrios",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "pablo-marin",
+      "name": "Pablo Marín",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "pablo-torre",
+      "name": "Pablo Torre",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "pape-gueye",
+      "name": "Pape Gueye",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "pascal-struijk",
+      "name": "Pascal Struijk",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "patrick-dorgu",
+      "name": "Patrick Dorgu",
+      "seasons": [
+        "2026–27"
       ],
       "career": []
     }

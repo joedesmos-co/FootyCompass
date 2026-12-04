@@ -27,20 +27,20 @@ No Transfermarkt-derived dataset is used. No statistic is estimated, interpolate
 
 | Measure | Count |
 |---|---:|
-| Player records | 307 |
-| Players with a statistics table | 287 |
-| Players without a compatible table | 20 |
-| Players with at least one official overlay | 121 |
-| Players with verified assists in an overlay | 115 |
-| Players with verified minutes in an overlay | 120 |
-| Players with verified current clubs | 82 |
-| Season rows audited | 5,003 |
+| Player records | 956 |
+| Players with a statistics table | 780 |
+| Players without a compatible table | 176 |
+| Players with at least one official overlay | 510 |
+| Players with verified assists in an overlay | 346 |
+| Players with verified minutes in an overlay | 422 |
+| Players with verified current clubs | 740 |
+| Season rows audited | 10,505 |
 | Duplicate season+club keys | 0 |
 | Scope mismatches silently combined | 0 |
 
 ## What changed from six overlays
 
-The previous build had six hand-written overlays. The new adapter imports 120 validated Premier League players, covering 974 player-season lookups, with 141 seasons unavailable in the league service (largely pre-2008 or missing roster rows). Every accepted season is recorded with the league source and a retrieval date.
+The previous build had six hand-written overlays. The historical adapter imports 120 validated Premier League players; the current-season companion adds 258 current Premier League squad players. A La Liga adapter adds 173 players / 195 player-seasons., covering 974 player-season lookups, with 141 seasons unavailable in the league service (largely pre-2008 or missing roster rows). Every accepted season is recorded with the league source and a retrieval date.
 
 ## Licence position
 

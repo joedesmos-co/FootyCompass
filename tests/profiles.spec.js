@@ -197,7 +197,7 @@ test.describe('expanded cohort and guides', () => {
     await expect(page.getByText('Recorded identity').first()).toBeVisible();
     await page.getByRole('tab', { name: 'Fan Guide' }).click();
     await expect(page.getByText('No dedicated guide yet').first()).toBeVisible();
-    await expect(page.getByText('Browse all 40 club guides').first()).toBeVisible();
+    await expect(page.getByText(/Browse all \d+ club guides/).first()).toBeVisible();
   });
 
   test('new three-section guides render in full in the club tab', async ({ page }) => {

@@ -1,5 +1,6 @@
 import { expansionClubGuides } from './expansionGuides.js';
 import { betaClubGuides } from './betaGuides.js';
+import { touchlineClubGuides } from './touchlineGuides.js';
 
 // Editorial content for FootyCompass.
 // All articles are original copy. Factual claims are checked against the
@@ -1451,6 +1452,7 @@ export const rivalries = {
 
 clubGuides.push(...expansionClubGuides);
 clubGuides.push(...betaClubGuides);
+clubGuides.push(...touchlineClubGuides);
 
 export const allArticles = [...clubGuides, ...historyFeatures, ...beginnerGuides];
 

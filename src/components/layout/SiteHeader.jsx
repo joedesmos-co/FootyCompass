@@ -1,11 +1,13 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import Wordmark from '../brand/Wordmark.jsx';
-import SearchDialog from '../ui/SearchDialog.jsx';
+import { lazy, Suspense } from 'react';
 import ClubMark from '../ui/ClubMark.jsx';
-import { getClub } from '../../lib/football.js';
+import { getLayoutClub } from '../../lib/layoutIndex.js';
 import { getMyClubId } from '../../lib/myClub.js';
 import styles from '../../styles/layout.module.css';
+
+const SearchDialog = lazy(() => import('../ui/SearchDialog.jsx'));
 
 const navItems = [
   { label: 'Players', to: '/explore/players', prefixes: ['/explore/players', '/players/'] },
@@ -21,7 +23,7 @@ export default function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [myClubId, setMyClubId] = useState(() => getMyClubId());
   const location = useLocation();
-  const myClub = myClubId ? getClub(myClubId) : null;
+  const myClub = myClubId ? getLayoutClub(myClubId) : null;
 
   useEffect(() => {
     setMenuOpen(false);
@@ -75,7 +77,7 @@ export default function SiteHeader() {
               <span className={styles.searchLabel}>Search</span>
             </button>
             <kbd className={styles.kbd} aria-hidden="true">{isMac ? '⌘' : 'Ctrl'} K</kbd>
-            {myClub ? <Link to="/my-club" className={styles.myClubLink}><ClubMark club={myClub} size={22} /><span>{myClub.shortName || myClub.name}</span></Link> : <Link to="/my-club" className={styles.myClubLink} aria-label="Choose My Club"><span aria-hidden="true">＋</span><span>My Club</span></Link>}
+            {myClub ? <Link to="/my-club" className={styles.myClubLink}><ClubMark club={myClub} size={22} /><span>{myClub.shortName || myClub.name}</span></Link> : <Link to="/my-club" className={styles.myClubLink} aria-label="Choose My Club"><span aria-hidden="true" className={styles.myClubGlyph}>＋</span><span>My Club</span></Link>}
             <Link to="/play/daily" className={styles.dailyLink}>
               <span className={styles.dailyDot} aria-hidden="true" />
               Daily
@@ -127,7 +129,7 @@ export default function SiteHeader() {
         </div>
       ) : null}
 
-      <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} />
+      {searchOpen ? <Suspense fallback={null}><SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} /></Suspense> : null}
     </>
   );
 }

@@ -1,8 +1,17 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { playerSeeds, leagueSeeds, competitionSeeds, qidOverrides } from './data/seeds.mjs';
+import { squadPlayerSeeds, squadPlayerQidOverrides } from './data/squad-player-seeds.mjs';
 
 const ROOT = process.cwd();
+const seenSeedSlugs = new Set();
+const allPlayerSeeds = [...playerSeeds, ...squadPlayerSeeds].filter(([_name, slug]) => {
+  if (seenSeedSlugs.has(slug)) return false;
+  seenSeedSlugs.add(slug);
+  return true;
+});
+const allQidOverrides = { ...qidOverrides, ...squadPlayerQidOverrides };
+
 const CACHE_DIR = path.join(ROOT, '.cache', 'wikidata');
 const OUT_FILE = path.join(ROOT, 'src', 'data', 'football.json');
 const REPORT_FILE = path.join(ROOT, 'scripts', 'data', 'dataset-report.json');
@@ -316,13 +325,15 @@ const CLUB_META_OVERRIDES = {
 function applyClubMeta(club) {
   const meta = CLUB_META_OVERRIDES[club.id];
   if (!meta) {
-    club.stadium = null;
-    club.city = null;
+    // Keep the Wikidata values for clubs without a curated override. They are
+    // labelled as source values in the UI and are better than a blank profile.
+    club.metaSource = club.stadium || club.city ? 'wikidata' : null;
     return;
   }
   club.city = meta.city;
   club.country = meta.country;
   club.stadium = meta.stadium;
+  club.metaSource = 'curated';
 }
 
 const CLUB_NAME_OVERRIDES = {
@@ -819,10 +830,9 @@ function teamType(entity) {
 async function resolvePlayers() {
   const resolved = [];
   const unresolved = [];
-  for (const [seedName, seedSlug] of playerSeeds) {
-    await sleep(350);
-    if (qidOverrides[seedName] || resolvedCache[seedSlug]) {
-      const qid = qidOverrides[seedName] || resolvedCache[seedSlug];
+  for (const [seedName, seedSlug, displayName] of allPlayerSeeds) {
+    if (allQidOverrides[seedName] || resolvedCache[seedSlug]) {
+      const qid = allQidOverrides[seedName] || resolvedCache[seedSlug];
       await fetchEntities([qid]);
       const entity = entityCache.get(qid);
       if (!entity) {
@@ -832,6 +842,7 @@ async function resolvePlayers() {
       resolved.push({
         seedName,
         seedSlug,
+        displayName,
         qid,
         name: entity.labels?.en?.value || seedName,
         slug: seedSlug || personSlug(seedName, qid.toLowerCase()),
@@ -839,8 +850,8 @@ async function resolvePlayers() {
       });
       continue;
     }
-    if (qidOverrides[seedName]) {
-      const qid = qidOverrides[seedName];
+    if (allQidOverrides[seedName]) {
+      const qid = allQidOverrides[seedName];
       await fetchEntities([qid]);
       const entity = entityCache.get(qid);
       if (!entity) {
@@ -850,6 +861,7 @@ async function resolvePlayers() {
       resolved.push({
         seedName,
         seedSlug,
+        displayName,
         qid,
         name: entity.labels?.en?.value || seedName,
         slug: seedSlug || personSlug(seedName, qid.toLowerCase()),
@@ -857,6 +869,7 @@ async function resolvePlayers() {
       });
       continue;
     }
+    await sleep(350);
     const search = await api({
       action: 'wbsearchentities',
       search: seedName,
@@ -898,20 +911,27 @@ async function resolvePlayers() {
     resolved.push({
       seedName,
       seedSlug,
+      displayName,
       qid: best.id,
       name,
       slug: seedSlug || personSlug(name, best.id.toLowerCase()),
       description: entity.descriptions?.en?.value || '',
     });
   }
-  return { resolved, unresolved };
+  const seenQids = new Set();
+  const uniqueResolved = resolved.filter((player) => {
+    if (seenQids.has(player.qid)) return false;
+    seenQids.add(player.qid);
+    return true;
+  });
+  return { resolved: uniqueResolved, unresolved };
 }
 
 async function main() {
   await loadCache();
   console.log('Resolving players...');
   const { resolved, unresolved } = await resolvePlayers();
-  console.log(`Resolved ${resolved.length}/${playerSeeds.length}; unresolved ${unresolved.length}`);
+  console.log(`Resolved ${resolved.length}/${allPlayerSeeds.length}; unresolved ${unresolved.length}`);
   if (unresolved.length) console.log(JSON.stringify(unresolved, null, 2));
 
   const playerEntities = await fetchEntities(resolved.map((p) => p.qid));
@@ -1008,6 +1028,13 @@ async function main() {
       const leagueQid = firstClaimId(team, 'P118');
       if (leagueQid && leagueQidToSeed.has(leagueQid) && !clubQidToLeagueQid.has(teamQid)) {
         clubQidToLeagueQid.set(teamQid, leagueQid);
+      }
+    }
+
+    // Source-date corrections that cannot be inferred safely.
+    if (seed.slug === 'marcel-desailly') {
+      for (const spell of clubSpells) {
+        if (spell.clubQid === 'Q192071' && spell.start === '1958-01-01') spell.start = '1986-01-01';
       }
     }
 
@@ -1128,7 +1155,7 @@ async function main() {
     players.push({
       id: seed.slug,
       qid: seed.qid,
-      name: seed.seedName || seed.name,
+      name: seed.displayName || seed.seedName || seed.name,
       aliases,
       description: entity.descriptions?.en?.value || '',
       birthDate: birth?.date || null,

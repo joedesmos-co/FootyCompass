@@ -7,10 +7,12 @@ import PlayerMark from '../components/ui/PlayerMark.jsx';
 import CareerChart from '../components/football/CareerChart.jsx';
 import NotFoundPage from './NotFoundPage.jsx';
 import playerPortraits from '../data/playerPortraits.json';
+import { getClubColors } from '../data/brand.js';
 import {
   formatSpellRange,
   getAge,
   getClub,
+  getClubPlayers,
   getPlayer,
   getPlayerNationality,
   hasClubProfile,
@@ -146,10 +148,11 @@ export default function PlayerPage() {
   const [scope, setScope] = useState(stats?.defaultScope || 'league');
   const latestSeason = stats?.seasons?.[0] || null;
   const datasetClub = player.lastClubId ? getClub(player.lastClubId) : null;
-  const latestClub = stats?.latestClubId ? getClub(stats.latestClubId) : datasetClub;
+  const latestClub = stats?.latestClubId ? getClub(stats.latestClubId) : null;
   const currentClub = getPlayerCurrentClub(player.id);
-  const club = currentClub?.club || latestClub || datasetClub;
+  const club = currentClub?.club || (hasClubProfile(latestClub) ? latestClub : null) || datasetClub || latestClub;
   const clubGuide = club ? getClubGuide(club.id) : null;
+  const clubColors = getClubColors(club || player.id);
   const clubName = currentClub?.club?.fullName || currentClub?.club?.name || club?.fullName || club?.name || stats?.latestSeason?.club || player.lastClubName;
   const clubStatusLabel = currentClub ? `Current club · verified squad, ${currentClub.asOf}` : stats ? 'Latest season club · not verified current' : 'Last recorded club · not verified current';
   const portrait = playerPortraits.players[player.id];
@@ -191,6 +194,13 @@ export default function PlayerPage() {
     });
   }, [player]);
   const careerGlance = careerClubs.length > 5 ? careerClubs.slice(-4) : careerClubs;
+  const relatedPlayers = useMemo(() => {
+    if (!club) return [];
+    return getClubPlayers(club)
+      .filter((item) => item.id !== player.id)
+      .sort((a, b) => (b.honours?.length || 0) - (a.honours?.length || 0) || a.name.localeCompare(b.name))
+      .slice(0, 4);
+  }, [club, player.id]);
 
   const honourPriority = (honour) => {
     const name = honour.label || honour.name || '';
@@ -239,16 +249,17 @@ export default function PlayerPage() {
             <span>{player.name}</span>
           </nav>
 
-          <header className={styles.identity}>
+          <header className={styles.identity} style={{ '--player-club': clubColors.primary }}>
             <div className={styles.portraitWrap}>
               {portrait ? (
                 <img className={styles.portrait} src={portrait.file} alt={`${player.name} portrait`} loading="eager" fetchPriority="high" decoding="async" width={portrait.thumbWidth || undefined} height={portrait.thumbHeight || undefined} />
               ) : (
-                <div className={styles.portraitFallback}><PlayerMark player={player} club={club} size="lg" /><span>Portrait not licensed</span></div>
+                <div className={styles.portraitFallback}><PlayerMark player={player} club={club} size="lg" /><span>No accepted portrait</span></div>
               )}
               {portrait ? <span className={styles.photoCredit}>{portrait.author} / {portrait.license}</span> : null}
             </div>
 
+            <span className={styles.identityGhost} aria-hidden="true">{player.role}</span>
             <div className={styles.identityBody}>
               <h1>{player.name}</h1>
               {clubName ? (
@@ -343,6 +354,20 @@ export default function PlayerPage() {
                     <Link to="/sources">Read the data coverage notes →</Link>
                   </div>
                 )}
+
+                {relatedPlayers.length && hasClubProfile(club) ? (
+                  <div className={styles.relatedBlock}>
+                    <div className={styles.sectionHead}><h2>More from {club.name}</h2><Link to={`/clubs/${club.id}`} className={styles.textButton}>Club profile →</Link></div>
+                    <div className={styles.relatedGrid}>
+                      {relatedPlayers.map((item) => (
+                        <Link key={item.id} to={`/players/${item.id}`} className={styles.relatedPlayer}>
+                          <PlayerMark player={item} club={club} size="sm" />
+                          <span><strong>{item.name}</strong><small>{roleLabel(item.role)} · {item.nationality || 'Nationality not recorded'}</small></span>
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                ) : null}
 
                 <div className={styles.sectionHead + ' ' + styles.sectionSpaced}>
                   <h2>Career at a glance</h2>

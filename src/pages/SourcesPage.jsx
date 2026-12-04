@@ -14,19 +14,19 @@ const SOURCES = [
     name: 'Wikipedia (English)',
     url: 'https://en.wikipedia.org/',
     licence: 'CC BY-SA 4.0',
-    use: 'Career-statistics tables for 287 players, used for appearances and goals with the source revision recorded. No Wikipedia article text is copied into FootyCompass.',
+    use: 'Career-statistics tables for 780 players, used for appearances and goals with the source revision recorded. No Wikipedia article text is copied into FootyCompass.',
   },
   {
     name: 'Premier League official statistics and squads',
     url: 'https://www.premierleague.com/',
     licence: 'Official league source; factual attribution. Commercial redistribution permission not confirmed.',
-    use: 'League-only season statistics for 120 validated players: appearances, goals, assists, minutes, starts, cards and goalkeeper clean sheets/goals conceded. Also the 20 current Premier League squads.',
+    use: 'Historical league-only statistics for 120 validated players, plus current 2026–27 league statistics for 258 linked squad players: appearances, goals, assists, minutes, starts, cards and goalkeeper clean sheets/goals conceded. Also the 20 current Premier League squads.',
   },
   {
     name: 'La Liga official squad service',
     url: 'https://www.laliga.com/',
     licence: 'Official league source; factual attribution. Commercial redistribution permission not confirmed.',
-    use: '18 dated current squads with names, positions, shirt numbers and nationalities.',
+    use: '18 dated current squads plus La Liga season statistics for 173 players in 2025–26/2026–27, with names, positions, shirt numbers and nationalities.',
   },
   {
     name: 'Bundesliga, Ligue 1 and Serie A official pages',
@@ -44,7 +44,7 @@ const SOURCES = [
     name: 'Wikimedia Commons photography',
     url: 'https://commons.wikimedia.org/',
     licence: 'CC0 / CC BY / CC BY-SA',
-    use: '302 licence-checked player portraits and 79 stadium/venue photographs, with author, source and licence recorded in the asset manifest. No official club crests are used.',
+    use: '750 licence-checked player portraits and 79 stadium/venue photographs, with author, source and licence recorded in the asset manifest. No official club crests are used.',
   },
   {
     name: 'Archivo, Instrument Sans, Newsreader, Barlow Condensed',
@@ -141,7 +141,7 @@ export default function SourcesPage() {
               <ul className={styles.limitationList}>
                 <li><strong>Not live.</strong> 60 clubs have a dated official squad snapshot, but there is no live registration feed, fixture feed or transfer news. “Latest season club” is not a current-employment claim.</li>
                 <li><strong>Not complete.</strong> Wikidata coverage varies by era, country and gender. If a fact is missing, we leave it missing.</li>
-                <li><strong>Current squads are partial.</strong> 60 of 125 club profiles have a dated official squad. A club without one is labelled unverified, not empty.</li>
+                <li><strong>Current squads are partial.</strong> 60 of 401 club profiles have a dated official squad. A club without one is labelled unverified, not empty.</li>
                 <li><strong>No transfer fees.</strong> A spell is a documented association, not a fee. Season appearances and goals come from Wikipedia tables; official Premier League overlays add assists, minutes, starts and cards for 120 players. Other leagues still show unavailable fields as a dash.</li>
                 <li><strong>Honours can lag.</strong> Club title counts are based on season winners recorded in Wikidata; player awards are individual records and may be incomplete.</li>
                 <li><strong>Limited league scope.</strong> Twelve leagues are profiled. Other competitions appear through clubs and player careers.</li>
@@ -149,7 +149,7 @@ export default function SourcesPage() {
                 <li><strong>Overlaps are flagged, not guessed.</strong> {META.coverage?.overlappingSpells || 0} spells overlap another club spell in the source. These may be loans, dual registrations or source precision; the timeline labels them rather than asserting a transfer type.</li>
                 <li><strong>Conflicts are excluded and listed.</strong> {META.exclusions?.conflictingSpells?.length || 0} conflicting source statements are excluded from the public profiles (including Di Stéfano’s Boca Juniors record and two early magicJack records). The full list is in the dataset report.</li>
                 <li><strong>Grounds are curated for profile clubs.</strong> Wikidata’s first stadium or city value can be historical. For the {stats.clubs} profile clubs, the displayed ground and city are curated; the source still provides the club identity and honours.</li>
-                <li><strong>Photography is broad but not complete.</strong> 302 of 307 players have a licence-checked portrait; five use an original type fallback. Stadium photography covers 55 of 125 club profiles.</li>
+                <li><strong>Photography is broad but not complete.</strong> 750 of 956 players have a licence-checked portrait; 206 use an original type fallback. Stadium photography covers 55 club profiles.</li>
                 <li><strong>Official crests are excluded.</strong> Club identity is represented with original colour monograms. The approved visual reference used official crests; commercial crest permissions are not currently recorded.</li>
               </ul>
             </div>

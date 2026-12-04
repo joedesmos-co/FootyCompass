@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04",
+  "commercialReleaseBlocked": true,
+  "note": "Private-beta data is not cleared for unrestricted commercial redistribution. This file is the source-level gate used by scripts/audit-source-eligibility.mjs.",
+  "sources": [
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "status": "cleared",
+      "commercialUse": true,
+      "obligations": "CC0 1.0; no attribution required, but provenance is retained.",
+      "usedFor": "Identity, dates, club and national-team spells, club and league metadata, honours."
+    },
+    {
+      "id": "wikipedia",
+      "name": "English Wikipedia career tables",
+      "status": "cleared-attribution-sharealike",
+      "commercialUse": true,
+      "obligations": "CC BY-SA 4.0; attribute the source and keep derivative table data under the same licence.",
+      "usedFor": "Appearances and goals by season, career and international totals."
+    },
+    {
+      "id": "openfootball",
+      "name": "OpenFootball club-season files",
+      "status": "cleared",
+      "commercialUse": true,
+      "obligations": "CC0 1.0; provenance retained.",
+      "usedFor": "Historical league match records and calculated season tables."
+    },
+    {
+      "id": "wikimedia-commons",
+      "name": "Wikimedia Commons photography",
+      "status": "cleared-per-file",
+      "commercialUse": true,
+      "obligations": "Per-file CC0/PD/CC BY/CC BY-SA; author, licence and source recorded. Personality and trademark rights remain separate.",
+      "usedFor": "Player portraits, stadium and venue photography."
+    },
+    {
+      "id": "premier-league",
+      "name": "Premier League official statistics and squads",
+      "status": "review",
+      "commercialUse": false,
+      "obligations": "Official league source; factual attribution. Commercial redistribution permission not confirmed.",
+      "usedFor": "120 Premier League statistical overlays and 20 current squads."
+    },
+    {
+      "id": "laliga",
+      "name": "La Liga official statistics and squads",
+      "status": "review",
+      "commercialUse": false,
+      "obligations": "Official league source; factual attribution. Commercial redistribution permission not confirmed.",
+      "usedFor": "18 current squads and official La Liga season overlays."
+    },
+    {
+      "id": "bundesliga",
+      "name": "Bundesliga official club pages",
+      "status": "review",
+      "commercialUse": false,
+      "obligations": "Official league/club pages; factual attribution. Commercial reuse needs written confirmation.",
+      "usedFor": "9 current squads."
+    },
+    {
+      "id": "ligue1",
+      "name": "Ligue 1 official squad pages",
+      "status": "review",
+      "commercialUse": false,
+      "obligations": "Official league pages; factual attribution. Commercial reuse needs written confirmation.",
+      "usedFor": "9 current squads."
+    },
+    {
+      "id": "seriea",
+      "name": "Serie A club official pages",
+      "status": "review",
+      "commercialUse": false,
+      "obligations": "Official club pages; factual attribution. Commercial reuse needs written confirmation.",
+      "usedFor": "3 current squads."
+    },
+    {
+      "id": "official-club-pages",
+      "name": "Official club pages (Inter Miami and others)",
+      "status": "review",
+      "commercialUse": false,
+      "obligations": "Official club pages; factual attribution. Commercial reuse needs written confirmation.",
+      "usedFor": "Selected current squads and the Messi 2026 MLS overlay."
+    },
+    {
+      "id": "editorial",
+      "name": "Original FootyCompass editorial and graphics",
+      "status": "cleared",
+      "commercialUse": true,
+      "obligations": "© FootyCompass. Third-party facts remain attributed.",
+      "usedFor": "Club guides, history features, beginner guides, marks and interface."
+    }
+  ]
+}

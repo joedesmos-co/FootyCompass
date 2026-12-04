@@ -1,43 +1,43 @@
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import Layout from './components/layout/Layout.jsx';
-import HomePage from './pages/HomePage.jsx';
-import ExplorePage from './pages/ExplorePage.jsx';
-import PlayersPage from './pages/PlayersPage.jsx';
-import ClubsPage from './pages/ClubsPage.jsx';
-import LeaguesPage from './pages/LeaguesPage.jsx';
-import LeaguePage from './pages/LeaguePage.jsx';
-import ConnectionsPage from './pages/ConnectionsPage.jsx';
-import SearchPage from './pages/SearchPage.jsx';
-import PlayPage from './pages/PlayPage.jsx';
-import CareerGuessPage from './pages/CareerGuessPage.jsx';
-import MysteryPlayerPage from './pages/MysteryPlayerPage.jsx';
-import ClubMasteryPage from './pages/ClubMasteryPage.jsx';
-import DailyChallengePage from './pages/DailyChallengePage.jsx';
-import ToolsPage from './pages/ToolsPage.jsx';
-import XiBuilderPage from './pages/XiBuilderPage.jsx';
-import DreamTeamPage from './pages/DreamTeamPage.jsx';
-import LearnPage from './pages/LearnPage.jsx';
-import ClubGuidesPage from './pages/ClubGuidesPage.jsx';
-import ClubGuidePage from './pages/ClubGuidePage.jsx';
-import HistoryPage from './pages/HistoryPage.jsx';
-import HistoryArticlePage from './pages/HistoryArticlePage.jsx';
-import BeginnerGuidesPage from './pages/BeginnerGuidesPage.jsx';
-import BeginnerGuidePage from './pages/BeginnerGuidePage.jsx';
-import AboutPage from './pages/AboutPage.jsx';
-import ContactPage from './pages/ContactPage.jsx';
-import PrivacyPage from './pages/PrivacyPage.jsx';
-import TermsPage from './pages/TermsPage.jsx';
-import SourcesPage from './pages/SourcesPage.jsx';
-import EditorialPage from './pages/EditorialPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 
-import { getClub, getLeague, getPlayer } from './lib/football.js';
+import { getLayoutClub, getLayoutLeague, hasLayoutPlayer } from './lib/layoutIndex.js';
 
 
 const PlayerPage = lazy(() => import('./pages/PlayerPage.jsx'));
 const ClubPage = lazy(() => import('./pages/ClubPage.jsx'));
 const MyClubPage = lazy(() => import('./pages/MyClubPage.jsx'));
+const HomePage = lazy(() => import('./pages/HomePage.jsx'));
+const ExplorePage = lazy(() => import('./pages/ExplorePage.jsx'));
+const PlayersPage = lazy(() => import('./pages/PlayersPage.jsx'));
+const ClubsPage = lazy(() => import('./pages/ClubsPage.jsx'));
+const LeaguesPage = lazy(() => import('./pages/LeaguesPage.jsx'));
+const LeaguePage = lazy(() => import('./pages/LeaguePage.jsx'));
+const ConnectionsPage = lazy(() => import('./pages/ConnectionsPage.jsx'));
+const SearchPage = lazy(() => import('./pages/SearchPage.jsx'));
+const PlayPage = lazy(() => import('./pages/PlayPage.jsx'));
+const CareerGuessPage = lazy(() => import('./pages/CareerGuessPage.jsx'));
+const MysteryPlayerPage = lazy(() => import('./pages/MysteryPlayerPage.jsx'));
+const ClubMasteryPage = lazy(() => import('./pages/ClubMasteryPage.jsx'));
+const DailyChallengePage = lazy(() => import('./pages/DailyChallengePage.jsx'));
+const ToolsPage = lazy(() => import('./pages/ToolsPage.jsx'));
+const XiBuilderPage = lazy(() => import('./pages/XiBuilderPage.jsx'));
+const DreamTeamPage = lazy(() => import('./pages/DreamTeamPage.jsx'));
+const LearnPage = lazy(() => import('./pages/LearnPage.jsx'));
+const ClubGuidesPage = lazy(() => import('./pages/ClubGuidesPage.jsx'));
+const ClubGuidePage = lazy(() => import('./pages/ClubGuidePage.jsx'));
+const HistoryPage = lazy(() => import('./pages/HistoryPage.jsx'));
+const HistoryArticlePage = lazy(() => import('./pages/HistoryArticlePage.jsx'));
+const BeginnerGuidesPage = lazy(() => import('./pages/BeginnerGuidesPage.jsx'));
+const BeginnerGuidePage = lazy(() => import('./pages/BeginnerGuidePage.jsx'));
+const AboutPage = lazy(() => import('./pages/AboutPage.jsx'));
+const ContactPage = lazy(() => import('./pages/ContactPage.jsx'));
+const PrivacyPage = lazy(() => import('./pages/PrivacyPage.jsx'));
+const TermsPage = lazy(() => import('./pages/TermsPage.jsx'));
+const SourcesPage = lazy(() => import('./pages/SourcesPage.jsx'));
+const EditorialPage = lazy(() => import('./pages/EditorialPage.jsx'));
 const DesignLabIndex = lazy(() => import('./design-lab/DesignLabIndex.jsx'));
 const MatchdayHome = lazy(() => import('./design-lab/matchday/Home.jsx'));
 const MatchdayPlayer = lazy(() => import('./design-lab/matchday/Player.jsx'));
@@ -65,17 +65,17 @@ function PageRoute({ children }) {
 
 function LegacyPlayer() {
   const { id } = useParams();
-  return <Navigate to={getPlayer(id) ? `/players/${id}` : '/explore/players'} replace />;
+  return <Navigate to={hasLayoutPlayer(id) ? `/players/${id}` : '/explore/players'} replace />;
 }
 
 function LegacyClub() {
   const { id } = useParams();
-  return <Navigate to={getClub(id) ? `/clubs/${id}` : '/explore/clubs'} replace />;
+  return <Navigate to={getLayoutClub(id) ? `/clubs/${id}` : '/explore/clubs'} replace />;
 }
 
 function LegacyLeague() {
   const { id } = useParams();
-  return <Navigate to={getLeague(id) ? `/leagues/${id}` : '/explore/leagues'} replace />;
+  return <Navigate to={getLayoutLeague(id) ? `/leagues/${id}` : '/explore/leagues'} replace />;
 }
 
 export default function App() {
@@ -99,38 +99,38 @@ export default function App() {
         <Route path="design-lab/culture/game" element={<LabRoute><CultureGame /></LabRoute>} />
         <Route path="design-lab/culture/xi" element={<LabRoute><CultureXi /></LabRoute>} />
         <Route element={<Layout />}>
-          <Route index element={<HomePage />} />
+          <Route index element={<PageRoute><HomePage /></PageRoute>} />
           <Route path="my-club" element={<PageRoute><MyClubPage /></PageRoute>} />
-          <Route path="explore" element={<ExplorePage />} />
-          <Route path="explore/players" element={<PlayersPage />} />
-          <Route path="explore/clubs" element={<ClubsPage />} />
-          <Route path="explore/leagues" element={<LeaguesPage />} />
+          <Route path="explore" element={<PageRoute><ExplorePage /></PageRoute>} />
+          <Route path="explore/players" element={<PageRoute><PlayersPage /></PageRoute>} />
+          <Route path="explore/clubs" element={<PageRoute><ClubsPage /></PageRoute>} />
+          <Route path="explore/leagues" element={<PageRoute><LeaguesPage /></PageRoute>} />
           <Route path="players/:id" element={<PageRoute><PlayerPage /></PageRoute>} />
           <Route path="clubs/:id" element={<PageRoute><ClubPage /></PageRoute>} />
-          <Route path="leagues/:id" element={<LeaguePage />} />
-          <Route path="connections" element={<ConnectionsPage />} />
-          <Route path="search" element={<SearchPage />} />
-          <Route path="play" element={<PlayPage />} />
-          <Route path="play/career-guess" element={<CareerGuessPage />} />
-          <Route path="play/mystery-player" element={<MysteryPlayerPage />} />
-          <Route path="play/club-mastery" element={<ClubMasteryPage />} />
-          <Route path="play/daily" element={<DailyChallengePage />} />
-          <Route path="tools" element={<ToolsPage />} />
-          <Route path="tools/xi-builder" element={<XiBuilderPage />} />
-          <Route path="tools/dream-team" element={<DreamTeamPage />} />
-          <Route path="learn" element={<LearnPage />} />
-          <Route path="learn/club-guides" element={<ClubGuidesPage />} />
-          <Route path="learn/club-guides/:slug" element={<ClubGuidePage />} />
-          <Route path="learn/history" element={<HistoryPage />} />
-          <Route path="learn/history/:slug" element={<HistoryArticlePage />} />
-          <Route path="learn/beginners" element={<BeginnerGuidesPage />} />
-          <Route path="learn/beginners/:slug" element={<BeginnerGuidePage />} />
-          <Route path="about" element={<AboutPage />} />
-          <Route path="contact" element={<ContactPage />} />
-          <Route path="privacy" element={<PrivacyPage />} />
-          <Route path="terms" element={<TermsPage />} />
-          <Route path="sources" element={<SourcesPage />} />
-          <Route path="editorial" element={<EditorialPage />} />
+          <Route path="leagues/:id" element={<PageRoute><LeaguePage /></PageRoute>} />
+          <Route path="connections" element={<PageRoute><ConnectionsPage /></PageRoute>} />
+          <Route path="search" element={<PageRoute><SearchPage /></PageRoute>} />
+          <Route path="play" element={<PageRoute><PlayPage /></PageRoute>} />
+          <Route path="play/career-guess" element={<PageRoute><CareerGuessPage /></PageRoute>} />
+          <Route path="play/mystery-player" element={<PageRoute><MysteryPlayerPage /></PageRoute>} />
+          <Route path="play/club-mastery" element={<PageRoute><ClubMasteryPage /></PageRoute>} />
+          <Route path="play/daily" element={<PageRoute><DailyChallengePage /></PageRoute>} />
+          <Route path="tools" element={<PageRoute><ToolsPage /></PageRoute>} />
+          <Route path="tools/xi-builder" element={<PageRoute><XiBuilderPage /></PageRoute>} />
+          <Route path="tools/dream-team" element={<PageRoute><DreamTeamPage /></PageRoute>} />
+          <Route path="learn" element={<PageRoute><LearnPage /></PageRoute>} />
+          <Route path="learn/club-guides" element={<PageRoute><ClubGuidesPage /></PageRoute>} />
+          <Route path="learn/club-guides/:slug" element={<PageRoute><ClubGuidePage /></PageRoute>} />
+          <Route path="learn/history" element={<PageRoute><HistoryPage /></PageRoute>} />
+          <Route path="learn/history/:slug" element={<PageRoute><HistoryArticlePage /></PageRoute>} />
+          <Route path="learn/beginners" element={<PageRoute><BeginnerGuidesPage /></PageRoute>} />
+          <Route path="learn/beginners/:slug" element={<PageRoute><BeginnerGuidePage /></PageRoute>} />
+          <Route path="about" element={<PageRoute><AboutPage /></PageRoute>} />
+          <Route path="contact" element={<PageRoute><ContactPage /></PageRoute>} />
+          <Route path="privacy" element={<PageRoute><PrivacyPage /></PageRoute>} />
+          <Route path="terms" element={<PageRoute><TermsPage /></PageRoute>} />
+          <Route path="sources" element={<PageRoute><SourcesPage /></PageRoute>} />
+          <Route path="editorial" element={<PageRoute><EditorialPage /></PageRoute>} />
 
           {/* Legacy route compatibility for the previous SPA. */}
           <Route path="browse" element={<Navigate to="/explore" replace />} />

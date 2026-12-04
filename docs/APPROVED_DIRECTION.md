@@ -87,11 +87,11 @@ Connections remain a secondary legacy route but are no longer part of primary na
 
 ### Supported
 
-- 307 curated players, 1,556 dated spells, 125 indexable club profiles and 12 league profiles.
+- 956 curated players, 4,252 dated spells, 401 routable club profiles (227 indexable) and 12 league profiles.
 - Player identity, nationality, position, birth year, dated spells and national-team data.
 - Club/league identity, grounds, recorded honours and title seasons where present.
-- Messi fixture plus 287 sourced player career tables, with 5,003 season rows.
-- 302 licence-checked player portraits (98.4% of the collection), Camp Nou aerial and pre-match photography, and 79 stadium/venue photographs.
+- Messi fixture plus 780 sourced player career tables, with 10,505 season rows.
+- 750 licence-checked player portraits (78.5% of the collection), Camp Nou aerial and pre-match photography, and 79 stadium/venue photographs.
 - Original colour-field club marks for all clubs.
 
 ### Not supported / not claimed
@@ -101,14 +101,14 @@ Connections remain a secondary legacy route but are no longer part of primary na
 - Complete club all-time appearance/scoring leaders.
 - Live fixtures, results, tables or transfer data.
 - Official club crests. The reference shows crests; they are trademarks and no commercial permission has been recorded, so the implementation uses original circular monograms instead.
-- Player photographs for the full register. 302/307 have a licence-checked portrait; the remaining 5 show an honest type fallback.
+- Player photographs for the full register. 750/956 have a licence-checked portrait; the remaining 206 show an honest type fallback.
 - xG and advanced metrics, plus assists/minutes outside the official Premier League overlay.
 
 Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManifest.json`. Production photography is used under CC0/PD/CC BY/CC BY-SA with visible credits and documented source links. No official crests are used.
 
 ## QA evidence
 
-- Production build: 562 routes, 523 indexable, 562/562 prerendered.
+- Production build: 1,472 routes, 1,280 indexable, 1,472/1,472 prerendered.
 - Full Playwright suite: 405 passed, 25 skipped, 0 failed across five projects (430 cases).
 - Static audit: 0 errors, 0 warnings, 23,449 internal links, 0 missing.
 - axe-core: 0 WCAG A/AA violations across 8 surfaces.
@@ -124,13 +124,13 @@ Automated checks are not a substitute for human visual approval. The owner shoul
 ## Remaining limitations
 
 1. **Official crests are not implemented.** The legal position is unresolved. Original circular marks are the safe fallback. A licensed crest set is a production prerequisite if exact club branding is required.
-2. **Player photography is partial.** 302/307 players have a licence-checked portrait; 5 use a type fallback. A final editorial pass is still required for full consistency.
+2. **Player photography is partial.** 750/956 players have a licence-checked portrait; 206 use a type fallback. A final editorial pass is still required for full consistency.
 3. **Statistics coverage is partial.** 287 players have validated Wikipedia season/career tables; 20 do not. The remaining gaps are explicitly unavailable rather than estimated.
 4. **Club all-time records are partial.** Honour counts, title seasons, 130 clubs with 2016–2026 OpenFootball league records and 55 stadium photographs are shown; complete all-time leaders remain unavailable.
 5. **No live data.** Fixtures, results, tables and squads are not live. The site does not claim otherwise.
 6. **Manual assistive-technology review** and real-device performance testing remain outstanding.
 7. **Connections legacy route** remains reachable for compatibility but is not in the primary product flow.
-8. **Breadth is now above the private-beta target.** The collection is 307 players, 125 indexable club profiles, 12 leagues and 40 guides. Further breadth remains possible, but the next pass should prioritise portrait gaps and the remaining source-table gaps. See `docs/DATA_COVERAGE_AUDIT.md`.
+8. **Breadth is now above the private-beta target.** The collection is 956 players, 401 routable club profiles (227 indexable), 12 leagues and 46 club guides. Further breadth remains possible, but the next pass should prioritise portrait gaps and the remaining source-table gaps. See `docs/DATA_COVERAGE_AUDIT.md`.
 
 ## Commands
 

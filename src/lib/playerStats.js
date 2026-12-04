@@ -166,7 +166,7 @@ export function getPlayerStats(playerId) {
     .sort((a, b) => seasonEndYear(b.season) - seasonEndYear(a.season) || b.season.localeCompare(a.season));
   if (!seasons.length && overlay?.seasons) {
     for (const [seasonKey, seasonOverlay] of Object.entries(overlay.seasons)) {
-      seasons.push(normalizeSeason({ season: seasonKey, club: 'Club not recorded', competition: null, league: null, cup: null, continental: null, other: null, total: null }, sources, seasonOverlay, seasons.length));
+      seasons.push(normalizeSeason({ season: seasonKey, club: seasonOverlay.club || 'Club not recorded', competition: seasonOverlay.competition || null, league: null, cup: null, continental: null, other: null, total: null }, sources, seasonOverlay, seasons.length));
     }
   }
 

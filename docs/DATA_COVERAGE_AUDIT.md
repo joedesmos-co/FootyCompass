@@ -8,18 +8,18 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs
 
 | Area | Current | Target | Status |
 |---|---:|---:|---|
-| Curated players | **307** | 300 | Met |
-| Indexable club profiles | **125** | 100 | Met |
+| Curated players | **956** | 300 | Met |
+| Indexable club profiles | **227** | 100 | Met |
 | League profiles | **12** | 12 | Met |
-| Original club fan guides | **40** | 40 | Met |
-| Player portraits | **302 / 307 (98.4%)** | >90% | Met |
-| Players with sourced career tables | **287 / 307 (93.5%)** | >90% | Met |
-| International totals | **265** | — | 22 without a compatible total row |
-| Season rows | **5,003** | — | 983 rows carry source-only competition columns |
+| Original club fan guides | **46** | 40 | Met |
+| Player portraits | **750 / 956 (78.5%)** | >90% | Below target |
+| Players with sourced career tables | **780 / 956 (81.6%)** | >90% | Below target |
+| International totals | **531** | — | 425 without a compatible total row |
+| Season rows | **10,505** | — | 2,242 rows carry source-only competition columns |
 | Club-season records | **130 clubs / 30,515 matches** | — | 2016–17 to 2025–26, complete/partial labelled |
 | Club profiles with season records | **96 / 125** | — | 29 profiles have no mapped match file |
 | Club profiles with stadium photo | **55 / 125** | — | 79 accepted venue photographs overall |
-| Official club crests | **0** | 0 | Permission unresolved; original monograms used |
+| Official club crests | **0** | 0 | Permission unresolved; original colour marks used |
 
 The career graph contains **543 clubs**, **12 leagues** and **1,556 dated club spells**. The full graph is larger than the indexable club set; thin clubs remain available through player timelines but are not given standalone indexable profiles.
 

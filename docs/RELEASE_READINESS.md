@@ -71,10 +71,10 @@ Full method: `docs/CURRENT_SQUADS.md`.
 
 | Target | Target | Actual |
 |---|---:|---:|
-| Players | 300 | **307** |
-| Useful club profiles | 100 | **125 indexable** |
+| Players | 300 | **956** |
+| Useful club profiles | 100 | **401 routable / 227 indexable** |
 | Leagues | 12 | **12** |
-| Original club guides | 40 | **40** |
+| Original club guides | 40 | **46** |
 | Portraits | >90% | **98.4% (302/307)** |
 | Sourced career tables | >90% | **93.5% (287/307)** |
 | Current squads | 60 | **60 clubs / 1,884 entries** |
@@ -86,13 +86,13 @@ Full method: `docs/CURRENT_SQUADS.md`.
 | Check | Result |
 |---|---|
 | Production build | **562 routes, 523 indexable, 562/562 prerendered** |
-| Full Playwright matrix | **405 passed, 25 skipped, 0 failed** across 430 cases and five projects |
+| Full Playwright matrix | **425 passed, 25 skipped, 0 failed across 450 cases and five projects** |
 | Static site audit | **0 errors, 0 warnings**, 23,449 internal links, 0 missing, 158 external links |
 | Duplicate titles / descriptions | 0 / 0 |
 | JSON-LD errors | 0 |
 | axe-core | 0 WCAG A/AA violations across 8 surfaces |
 | Production dependency audit | 0 vulnerabilities |
-| Sitemap | 523 indexable URLs |
+| Sitemap | 1,280 indexable URLs |
 
 The 25 skips are intentional device/feature conditionals (touch-only, browser-specific export and isolated-context daily share).
 
