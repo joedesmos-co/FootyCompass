@@ -1,7 +1,7 @@
 # Project Floodlight — task ledger
 
 Starting commit: **02aeedf**  
-Ending commit: **bedd744**  
+Ending checkpoint: final commit on `footycompass-redesign`  
 Campaign: autonomous overnight development, private-beta quality.  
 Rules: remain on `footycompass-redesign`; no merge, push, deployment, purchases or restricted scraping.
 
