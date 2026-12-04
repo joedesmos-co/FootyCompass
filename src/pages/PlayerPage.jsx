@@ -116,6 +116,24 @@ function StatTile({ value, label, note }) {
   );
 }
 
+function extraStatItems(metrics, role) {
+  if (!metrics) return [];
+  const items = [];
+  const add = (label, value, note) => {
+    if (value != null && Number.isFinite(Number(value))) items.push({ label, value, note });
+  };
+  add('Starts', metrics.starts, 'Official starts in this competition scope.');
+  if (role === 'GK') {
+    add('Clean sheets', metrics.cleanSheets, 'Official clean sheets in this competition scope.');
+    add('Saves', metrics.saves, 'Official saves in this competition scope.');
+    add('Conceded', metrics.goalsConceded, 'Official goals conceded in this competition scope.');
+  } else {
+    add('Yellow cards', metrics.yellowCards, 'Official yellow cards in this competition scope.');
+    add('Red cards', metrics.redCards, 'Official red cards in this competition scope.');
+  }
+  return items;
+}
+
 export default function PlayerPage() {
   const { id } = useParams();
   const player = getPlayer(id);
@@ -145,6 +163,7 @@ export default function PlayerPage() {
   const selectedSeason = stats?.seasons?.find((season) => String(season.id) === String(seasonId)) || latestSeason;
   const effectiveScope = getSeasonScope(selectedSeason, scope) ? scope : selectedSeason ? stats.defaultScope : 'league';
   const selectedMetrics = getSeasonScope(selectedSeason, effectiveScope);
+  const selectedExtraStats = extraStatItems(selectedMetrics, player.role);
   const scopeMeta = getScope(effectiveScope);
   const scopeOptions = getScopeOptions(selectedSeason);
   const leagueComparison = selectedSeason?.scopes?.league;
@@ -287,6 +306,7 @@ export default function PlayerPage() {
                       <span>{selectedMetrics?.coverage || scopeMeta.description}</span>
                     </div>
                     {!selectedSeason.componentsComplete ? <p className={styles.scopeWarning}>This season’s source table has extra competition columns outside the normalized schema. The view uses the source total only; it does not invent a league/cup split.</p> : null}
+                    {selectedSeason.allClubConsistent === false && effectiveScope === 'allClub' ? <p className={styles.scopeWarning}>The verified league row is newer than the source’s all-club total. The all-club row is the source total at its retrieval date, not a sum of the competition rows below. The league row is kept separate rather than forcing the totals to agree.</p> : null}
                     <div className={styles.statGrid}>
                       <StatTile value={formatMetric(selectedMetrics?.apps)} label="Matches" />
                       <StatTile value={formatMetric(selectedMetrics?.goals)} label="Goals" />
@@ -298,6 +318,12 @@ export default function PlayerPage() {
                       <StatTile value={per90(selectedMetrics?.goals, selectedMetrics?.minutes)?.toFixed(2) ?? '—'} label="Goals / 90" note="Requires minutes for this scope." />
                       <StatTile value={per90(selectedMetrics?.assists, selectedMetrics?.minutes)?.toFixed(2) ?? '—'} label="Assists / 90" note="Requires minutes and assists for this scope." />
                     </div>
+                    {selectedExtraStats.length ? (
+                      <div className={styles.metricStrip} aria-label="Additional verified metrics">
+                        {selectedExtraStats.map((item) => <div key={item.label} title={item.note}><strong>{formatMetric(item.value)}</strong><span>{item.label}</span></div>)}
+                        <small>Additional official metrics. A blank field is not recorded, not zero.</small>
+                      </div>
+                    ) : null}
                     {selectedMetrics?.assists == null && selectedSeason?.scopes?.league?.assists != null && effectiveScope !== 'league' ? (
                       <p className={styles.scopeWarning}>Assists are not available for {scopeMeta.label.toLowerCase()}. The verified domestic-league total is {selectedSeason.scopes.league.assists}; it is not being added to this scope.</p>
                     ) : null}
@@ -386,6 +412,7 @@ export default function PlayerPage() {
                       <span>{selectedMetrics?.coverage || scopeMeta.description}</span>
                     </div>
                     {!selectedSeason.componentsComplete ? <p className={styles.scopeWarning}>This season’s source table has extra competition columns outside the normalized schema. The view uses the source total only; it does not invent a league/cup split.</p> : null}
+                    {selectedSeason.allClubConsistent === false && effectiveScope === 'allClub' ? <p className={styles.scopeWarning}>The verified league row is newer than the source’s all-club total. The all-club row is the source total at its retrieval date, not a sum of the competition rows below. The league row is kept separate rather than forcing the totals to agree.</p> : null}
                     <div className={styles.statGrid + ' ' + styles.statGridCompact}>
                       <StatTile value={formatMetric(selectedMetrics?.apps)} label="Matches" />
                       <StatTile value={formatMetric(selectedMetrics?.goals)} label="Goals" />
@@ -397,6 +424,12 @@ export default function PlayerPage() {
                       <StatTile value={per90(selectedMetrics?.goals, selectedMetrics?.minutes)?.toFixed(2) ?? '—'} label="Goals / 90" />
                       <StatTile value={per90(selectedMetrics?.assists, selectedMetrics?.minutes)?.toFixed(2) ?? '—'} label="Assists / 90" />
                     </div>
+                    {selectedExtraStats.length ? (
+                      <div className={styles.metricStrip} aria-label="Additional verified metrics">
+                        {selectedExtraStats.map((item) => <div key={item.label} title={item.note}><strong>{formatMetric(item.value)}</strong><span>{item.label}</span></div>)}
+                        <small>Additional official metrics. A blank field is not recorded, not zero.</small>
+                      </div>
+                    ) : null}
                     <div className={styles.careerSummary}>
                       <div><strong>{formatMetric(stats.career.allClub?.apps)}</strong><span>career appearances</span></div>
                       <div><strong>{formatMetric(stats.career.allClub?.goals)}</strong><span>career goals</span></div>
@@ -407,7 +440,7 @@ export default function PlayerPage() {
                     <p className={styles.sourceLine}>Career totals are the source table’s own total rows, not a sum of the season rows. A dash means the field is not recorded for that scope; it is not zero.</p>
                     <div className={styles.tableWrap}>
                       <table className={styles.table}>
-                        <thead><tr><th>Competition</th><th>Scope</th><th>Apps</th><th>Goals</th><th>Assists</th><th>Minutes</th><th>Status</th></tr></thead>
+                        <thead><tr><th>Competition</th><th>Scope</th><th>Apps</th><th>Starts</th><th>Goals</th><th>Assists</th><th>Minutes</th><th>Cards</th><th>Status</th></tr></thead>
                         <tbody>
                           {getScopeOptions(selectedSeason, { includeEmpty: true }).map((option) => {
                             const metrics = getSeasonScope(selectedSeason, option.id);
@@ -417,16 +450,19 @@ export default function PlayerPage() {
                                 <td>{option.label}</td>
                                 <td>{metrics.coverage || option.description}</td>
                                 <td>{formatMetric(metrics.apps)}</td>
+                                <td>{formatMetric(metrics.starts)}</td>
                                 <td>{formatMetric(metrics.goals)}</td>
                                 <td>{formatMetric(metrics.assists)}</td>
                                 <td>{formatMetric(metrics.minutes)}</td>
-                                <td>{metrics.verified ? 'Verified official' : 'Source table'}</td>
+                                <td>{metrics.yellowCards == null && metrics.redCards == null ? '—' : `${formatMetric(metrics.yellowCards)} / ${formatMetric(metrics.redCards)}`}</td>
+                                <td>{metrics.verified ? 'Verified official' : option.id === 'allClub' && selectedSeason.allClubConsistent === false ? 'Source total · not reconciled' : 'Source table'}</td>
                               </tr>
                             );
                           })}
                         </tbody>
                       </table>
                     </div>
+                    <p className={styles.sourceLine}>Cards are shown as yellow / red. Starts, cards and goalkeeping metrics appear only where the official source records them; a dash is not zero.</p>
                     <div className={styles.sourcePanel}>
                       <div className={styles.sectionHead}><h2>Sources for this season</h2><span>{selectedSeason.sourceList.length} source{selectedSeason.sourceList.length === 1 ? '' : 's'}</span></div>
                       {selectedSeason.sourceList.map((source) => (

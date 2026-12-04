@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import Breadcrumbs from '../ui/Breadcrumbs.jsx';
 import Badge from '../ui/Badge.jsx';
 import CompassMark from '../brand/CompassMark.jsx';
+import { getClub, getPlayer } from '../../lib/football.js';
 import styles from '../../styles/games.module.css';
 
 export default function GameShell({ eyebrow, title, intro, crumbs = [], meta = [], children, side, footer, audio = null }) {
@@ -45,7 +46,7 @@ export function SideCard({ eyebrow, title, children, action }) {
   );
 }
 
-export function GameProgress({ current, total, score, label = 'Question' }) {
+export function GameProgress({ current, total, score, caption, label = 'Question' }) {
   const percent = total ? Math.round(((current + 1) / total) * 100) : 0;
   return (
     <div className={styles.progress}>
@@ -53,8 +54,20 @@ export function GameProgress({ current, total, score, label = 'Question' }) {
       <div className={styles.progressTrack} aria-hidden="true">
         <span style={{ width: `${percent}%` }} />
       </div>
-      <span>{score} correct</span>
+      <span>{caption || `${score} correct`}</span>
     </div>
+  );
+}
+
+export function GameEntityLink({ entity }) {
+  if (!entity) return null;
+  const player = entity.type === 'player' ? getPlayer(entity.id) : null;
+  const club = entity.type === 'club' ? getClub(entity.id) : null;
+  if (!player && !club) return null;
+  return (
+    <Link className={styles.entityLink} to={player ? `/players/${player.id}` : `/clubs/${club.id}`}>
+      {player ? `Open ${player.name}’s profile` : `Open the ${club.name} profile`} →
+    </Link>
   );
 }
 

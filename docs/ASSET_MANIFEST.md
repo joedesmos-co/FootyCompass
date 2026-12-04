@@ -39,9 +39,9 @@ The reference pages explicitly label this as a design fixture, not the site-wide
 
 | Source | Players | Licence | Retrieval | Scope |
 |---|---:|---|---|---|
-| English Wikipedia career statistics tables | 136 | CC BY-SA 4.0 | 2 December 2026, revision IDs stored | 2,576 season rows; appearances and goals; source totals; 119 international totals; 6 players skipped |
+| English Wikipedia career statistics tables | 287 players | CC BY-SA 4.0 | 2 December 2026, revision IDs stored | 5,003 season rows; appearances and goals; source totals; 265 international totals; 20 players without a compatible table |
 
-The import script is `scripts/import-player-stats.mjs`; the machine-readable snapshot is `src/data/playerStats.generated.json`. 45 source rows contain extra competition columns outside the normalized schema and are labelled “source total only” in the profile. No assists, minutes or advanced metrics are inferred.
+The import script is `scripts/import-player-stats.mjs`; the machine-readable snapshot is `src/data/playerStats.generated.json`. 45 source rows contain extra competition columns outside the normalized schema and are labelled “source total only” in the profile. No assists, minutes or advanced metrics are inferred. Official Premier League overlays add league-only assists, minutes, starts and cards for 120 validated players; scope rules are in `docs/STATISTICS_SOURCES.md`.
 
 ## Typography
 
@@ -76,7 +76,7 @@ Two maintainable manifests extend the approved production imagery:
 
 | Manifest | Assets | Policy |
 |---|---|---|
-| `src/data/playerPortraits.json` + `public/images/players/` | 281 portraits for 307 players (91.5%); 96px directory thumbnails in `public/images/players/thumbs/` | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; 480px JPEG; 96px thumbnails for lists; per-profile credit |
+| `src/data/playerPortraits.json` + `public/images/players/` | 302 portraits for 307 players (98.4%); 96px directory thumbnails in `public/images/players/thumbs/` | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; 640px Wikimedia thumbnail; 96px thumbnails for lists; 240px minimum source dimension; per-profile credit |
 | `src/data/stadiumPhotos.json` + `public/images/stadiums/` | 79 stadium/venue photographs, covering 55 of 125 indexable club profiles | Wikidata P115 home venue then P18; same licence policy; manual rejection of historical/wrong venue images; club caption credit |
 
 ### Acquisition scripts

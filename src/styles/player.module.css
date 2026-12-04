@@ -1180,3 +1180,51 @@
 .journey a:hover {
   color: var(--accent);
 }
+
+.metricStrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.65rem;
+}
+
+.metricStrip > div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.38rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+}
+
+.metricStrip strong {
+  font-family: var(--font-display, 'Barlow Condensed', sans-serif);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.metricStrip span {
+  color: var(--slate);
+  font-size: 0.62rem;
+  font-weight: 600;
+}
+
+.metricStrip small {
+  flex-basis: 100%;
+  color: var(--slate);
+  font-size: 0.61rem;
+  line-height: 1.35;
+}
+
+.chartAssists {
+  fill: #9a7b3f;
+}
+
+.chartAssistsDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #9a7b3f;
+}

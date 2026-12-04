@@ -402,17 +402,17 @@
   gap: 0.35rem;
   min-height: 30px;
   padding: 0 0.5rem;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(252, 250, 245, 0.22);
   border-radius: 999px;
-  color: var(--ink);
+  color: #e9e6dd;
   font-size: 0.66rem;
   font-weight: 650;
   white-space: nowrap;
 }
 
 .myClubLink:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: rgba(252, 250, 245, 0.5);
+  color: var(--paper);
 }
 
 .myClubLink span {

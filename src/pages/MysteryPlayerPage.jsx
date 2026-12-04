@@ -34,7 +34,7 @@ export default function MysteryPlayerPage() {
   const [difficulty, setDifficulty] = useState('normal');
   const [seed, setSeed] = useState(() => Date.now());
   const recentRef = useRef(readJson(STORAGE_KEYS.mysteryRecent, []));
-  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.mysteryStreak, { current: 0, best: 0 }));
+  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.mysteryStreak, { current: 0, best: 0, bestScore: 0 }));
   const round = useMemo(() => createRandomMysteryRound(seed, difficulty, recentRef.current), [seed, difficulty]);
   const player = getPlayer(round.playerId);
   const config = DIFFICULTIES[difficulty];
@@ -68,7 +68,7 @@ export default function MysteryPlayerPage() {
     writeJson(STORAGE_KEYS.mysteryRecent, ids);
     setStreak((previous) => {
       const current = won ? (previous.current || 0) + 1 : 0;
-      const next = { current, best: Math.max(previous.best || 0, current) };
+      const next = { current, best: Math.max(previous.best || 0, current), bestScore: won ? Math.max(previous.bestScore || 0, score) : (previous.bestScore || 0) };
       writeJson(STORAGE_KEYS.mysteryStreak, next);
       return next;
     });
@@ -167,6 +167,7 @@ export default function MysteryPlayerPage() {
               <div className={styles.dailySummary}>
                 <div className={styles.dailySummaryRow}><span>Current streak</span><span>{streak.current || 0}</span></div>
                 <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0}</span></div>
+                <div className={styles.dailySummaryRow}><span>Best score</span><span>{streak.bestScore || 0}/100</span></div>
                 <div className={styles.dailySummaryRow}><span>Score potential</span><span>{score}/100</span></div>
               </div>
               <p className={styles.dailyResultNote}>A win extends the streak; a lost round resets it. Stored only in this browser.</p>
@@ -207,7 +208,7 @@ export default function MysteryPlayerPage() {
 
         {status === 'playing' ? (
           <>
-            <GameProgress current={wrong} total={config.attempts} score={wrong} label="Guess" />
+            <GameProgress current={wrong} total={config.attempts} score={score} caption={`${config.attempts - wrong} guess${config.attempts - wrong === 1 ? '' : 'es'} left · ${score} pts potential`} label="Guess" />
             <AnswerForm value={guess} onChange={setGuess} onSubmit={submit} suggestions={suggestions} disabled={status !== 'playing'} label="Who is the mystery player?" hint="Full name or unique surname. Accents are optional." />
             <div className={styles.hintRow}>
               <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('initial')} onClick={() => revealHint('initial')}>

@@ -8,6 +8,7 @@ const columns = [
   {
     title: 'Explore',
     links: [
+      { label: 'My Club', to: '/my-club' },
       { label: 'Players', to: '/explore/players' },
       { label: 'Clubs', to: '/explore/clubs' },
       { label: 'Leagues', to: '/explore/leagues' },

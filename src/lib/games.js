@@ -139,9 +139,16 @@ export function checkTypedAnswer(input, player, pool = players) {
   if (!value) return { correct: false, ambiguous: false, matches: [] };
   const keys = getPlayerAnswerKeys(player, pool);
   if (keys.includes(value)) return { correct: true, ambiguous: false, matches: [player] };
-  const matches = pool.filter((p) => getPlayerAnswerKeys(p, pool).includes(value));
+  const looseMatch = (candidate) => {
+    const tokens = nameTokens(candidate.name);
+    const last = lastMeaningfulToken(candidate.name);
+    const nicknames = (NICKNAMES[candidate.id] || []).map((nickname) => normalize(nickname));
+    return normalize(candidate.name) === value || tokens.includes(value) || last === value || nicknames.includes(value);
+  };
+  const matches = pool.filter(looseMatch);
   if (matches.length > 1) return { correct: false, ambiguous: true, matches };
-  return { correct: false, ambiguous: false, matches: [] };
+  if (matches.length === 1 && matches[0].id === player.id) return { correct: true, ambiguous: false, matches };
+  return { correct: false, ambiguous: false, matches };
 }
 
 export function getAnswerSuggestions(input, pool = players, limit = 5) {
@@ -151,7 +158,8 @@ export function getAnswerSuggestions(input, pool = players, limit = 5) {
   const contains = [];
   for (const player of pool) {
     const name = normalize(player.name);
-    if (name.startsWith(value)) starts.push(player);
+    const tokens = name.split(' ');
+    if (name.startsWith(value) || tokens.some((token) => token.startsWith(value))) starts.push(player);
     else if (name.includes(value)) contains.push(player);
   }
   return [...starts, ...contains].slice(0, limit);
@@ -527,7 +535,8 @@ function buildClubQuestions(club, rng) {
   const honourPool = (club.honours || []).filter((honour) => honour.competition && honour.count > 0);
   for (const honour of shuffle(honourPool, rng).slice(0, 3)) {
     const correct = { id: honour.competition, label: honour.competition };
-    const distractors = shuffle(allCompetitions.filter((competition) => competition !== honour.competition), rng)
+    const wonCompetitions = new Set((club.honours || []).filter((entry) => (entry.count || 1) > 0).map((entry) => entry.competition));
+    const distractors = shuffle(allCompetitions.filter((competition) => !wonCompetitions.has(competition)), rng)
       .slice(0, 3)
       .map((competition) => ({ id: competition, label: competition }));
     if (distractors.length < 3) continue;
@@ -570,8 +579,9 @@ function buildClubQuestions(club, rng) {
   for (const honour of shuffle(honoursWithSeasons, rng).slice(0, 2)) {
     const season = pick(honour.seasons, rng);
     if (!season?.label) continue;
+    const validSeasons = new Set((honour.seasons || []).map((entry) => entry.label));
     const otherSeasons = uniqueBy(
-      clubs.flatMap((item) => (item.honours || []).flatMap((entry) => entry.seasons || [])).filter((entry) => entry.label !== season.label),
+      clubs.flatMap((item) => (item.honours || []).flatMap((entry) => entry.seasons || [])).filter((entry) => entry.label !== season.label && !validSeasons.has(entry.label)),
       (entry) => entry.label,
     );
     const distractors = shuffle(otherSeasons, rng).slice(0, 3).map((entry) => ({ id: entry.label, label: entry.label }));

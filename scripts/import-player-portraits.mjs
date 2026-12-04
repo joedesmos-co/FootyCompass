@@ -126,7 +126,7 @@ for (const player of players) {
     rejected.push({ id: player.id, reason: `Unsupported MIME: ${info.mime}`, imageName });
     continue;
   }
-  if ((info.width || 0) < 350 || (info.height || 0) < 350) {
+  if ((info.width || 0) < 240 || (info.height || 0) < 240) {
     rejected.push({ id: player.id, reason: 'Source image too small', imageName, width: info.width, height: info.height });
     continue;
   }
@@ -181,7 +181,7 @@ const payload = {
   policy: {
     identity: 'Wikidata P18 on the player entity; image title sanity check; manual contact-sheet review where available.',
     licencesAccepted: ['CC0', 'Public domain', 'CC BY 2.0/2.5/3.0/4.0', 'CC BY-SA 2.0/2.5/3.0/4.0'],
-    rejected: ['non-free/fair use', 'NC', 'ND', 'GFDL-only', 'unlicensed', 'SVG/non-raster', 'images under 350px'],
+    rejected: ['non-free/fair use', 'NC', 'ND', 'GFDL-only', 'unlicensed', 'SVG/non-raster', 'images under 240px'],
     commercialNote: 'A free licence does not automatically resolve trademark, personality or publicity rights. Images are used for editorial profile context; no endorsement is implied.',
     performance: '640px Wikimedia thumbnails stored locally; lazy-loaded in the interface.',
   },

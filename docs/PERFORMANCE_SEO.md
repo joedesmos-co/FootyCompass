@@ -6,22 +6,22 @@ Build date: 3 December 2026. These are lab measurements from the static producti
 
 | Asset | Raw | Gzip |
 |---|---:|---:|
-| `index-*.js` (app) | 626.6 KB | 131.2 KB |
+| `index-*.js` (app) | 984.4 KB | 211.9 KB |
 | `vendor-*.js` (React/router) | 258.0 KB | 82.0 KB |
 | `football-data-*.js` (shared snapshot) | 1,033.4 KB | 139.7 KB |
-| `index-*.css` | 136.1 KB | 22.4 KB |
-| `PlayerPage-*.js` (lazy route chunk) | 1,738.0 KB | 126.0 KB |
-| `ClubPage-*.js` (lazy route chunk) | 494.8 KB | 42.8 KB |
+| `index-*.css` | 138.2 KB | 22.8 KB |
+| `PlayerPage-*.js` (lazy route chunk) | 1,999.9 KB | 144.7 KB |
+| `ClubPage-*.js` (lazy route chunk) | 495.1 KB | 42.9 KB |
 
 The shared football-data chunk is the largest request on most pages. The PlayerPage chunk contains the generated statistical tables and is loaded only on player profiles. The app and vendor chunks are shared across the site.
 
 Other assets:
 
 - 640 KB of self-hosted font files across the three families and their Latin/Latin-ext subsets.
-- 281 player portraits at 480px in `public/images/players/` plus 96px directory thumbnails in `public/images/players/thumbs/`.
+- 302 player portraits at up to 640px in `public/images/players/` plus 96px directory thumbnails in `public/images/players/thumbs/`.
 - 79 stadium/venue photographs.
 - 132 KB of original brand assets (icons + OG image).
-- `dist/` is about 82 MB because it contains 561 prerendered HTML routes, the image library, official squad data and the downloadable dataset.
+- `dist/` is about 87 MB because it contains 562 prerendered HTML routes, the image library, official squad data and the downloadable dataset.
 - No external font requests, analytics or ad scripts.
 
 The player directory now paginates at 60 rows and uses 96px thumbnails. Before that change, a first page loaded ~6.3 MB of portraits; after it, the same first page transferred ~225 KB of images and assets in the local test (raw, not gzip). This is the single largest performance improvement in the beta pass.
@@ -32,12 +32,14 @@ Measured with Playwright against the local static preview (Chromium, 1440×1000,
 
 | Page | DCL | Load | FCP | Requests | Transfer |
 |---|---:|---:|---:|---:|---:|
-| Home | ~50 ms | ~51 ms | ~48 ms | 16 | ~2.7 MB |
-| Player directory (first page) | ~27 ms | ~34 ms | ~48 ms | 65 | ~225 KB |
-| Player profile | ~11 ms | ~21 ms | ~32 ms | 17 | ~1.75 MB |
-| Club profile | ~7 ms | ~8 ms | ~24 ms | 21 | ~517 KB |
-| XI builder | ~12 ms | ~19 ms | ~32 ms | 14 | data cached |
-| Club guide | ~24 ms | ~28 ms | ~48 ms | 16 | ~19 KB |
+| Home | ~56 ms | ~57 ms | ~52 ms | 15 | ~2.9 MB |
+| Player directory (first page) | ~13 ms | ~20 ms | ~32 ms | 71 | ~273 KB |
+| Player profile | ~12 ms | ~24 ms | ~36 ms | 16 | ~2.0 MB |
+| Club profile | ~31 ms | ~32 ms | ~48 ms | 21 | ~522 KB |
+| My Club | ~14 ms | ~16 ms | ~32 ms | 15 | ~24 KB |
+| XI builder | ~13 ms | ~20 ms | ~32 ms | 13 | data cached |
+| Club Mastery | ~12 ms | ~15 ms | ~32 ms | 13 | data cached |
+| Sources | ~19 ms | ~20 ms | ~40 ms | 13 | data cached |
 
 Mobile Chromium (Pixel 7 emulation) produced no horizontal overflow on the home, player directory, player profile or XI builder. The same caveats apply: these are local lab measurements, not field data. The preview server does not gzip every response; production gzip/brotli will be materially smaller.
 
@@ -56,15 +58,15 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 561 (522 indexable + 39 noindex) |
-| Indexable routes / sitemap URLs | 522 |
+| Prerendered routes | 562 (523 indexable + 39 noindex) |
+| Indexable routes / sitemap URLs | 523 |
 | Noindex routes | 39 (`/search`, `/404`, 21 thin club pages, 16 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 22,325 |
+| Internal links checked | 23,449 |
 | Missing internal links | 0 |
 | Unique external links checked | 154 |
 | Broken external links | 0 |

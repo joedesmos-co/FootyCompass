@@ -37,6 +37,7 @@ import { getClub, getLeague, getPlayer } from './lib/football.js';
 
 const PlayerPage = lazy(() => import('./pages/PlayerPage.jsx'));
 const ClubPage = lazy(() => import('./pages/ClubPage.jsx'));
+const MyClubPage = lazy(() => import('./pages/MyClubPage.jsx'));
 const DesignLabIndex = lazy(() => import('./design-lab/DesignLabIndex.jsx'));
 const MatchdayHome = lazy(() => import('./design-lab/matchday/Home.jsx'));
 const MatchdayPlayer = lazy(() => import('./design-lab/matchday/Player.jsx'));
@@ -99,6 +100,7 @@ export default function App() {
         <Route path="design-lab/culture/xi" element={<LabRoute><CultureXi /></LabRoute>} />
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
+          <Route path="my-club" element={<PageRoute><MyClubPage /></PageRoute>} />
           <Route path="explore" element={<ExplorePage />} />
           <Route path="explore/players" element={<PlayersPage />} />
           <Route path="explore/clubs" element={<ClubsPage />} />

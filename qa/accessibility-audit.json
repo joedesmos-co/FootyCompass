@@ -5,27 +5,37 @@
     "violations": []
   },
   {
-    "name": "player",
+    "name": "my-club",
+    "path": "/my-club",
+    "violations": []
+  },
+  {
+    "name": "sources",
+    "path": "/sources",
+    "violations": []
+  },
+  {
+    "name": "players-lionel-messi",
     "path": "/players/lionel-messi",
     "violations": []
   },
   {
-    "name": "club",
+    "name": "clubs-barcelona",
     "path": "/clubs/barcelona",
     "violations": []
   },
   {
-    "name": "xi",
+    "name": "tools-xi-builder",
     "path": "/tools/xi-builder",
     "violations": []
   },
   {
-    "name": "daily",
+    "name": "play-daily",
     "path": "/play/daily",
     "violations": []
   },
   {
-    "name": "article",
+    "name": "learn-club-guides-arsenal",
     "path": "/learn/club-guides/arsenal",
     "violations": []
   }

@@ -29,8 +29,21 @@ function seasonEndYear(value = '') {
 }
 
 function emptyMetrics() {
-  return { apps: null, goals: null, assists: null, minutes: null };
+  return {
+    apps: null,
+    goals: null,
+    assists: null,
+    minutes: null,
+    starts: null,
+    yellowCards: null,
+    redCards: null,
+    cleanSheets: null,
+    saves: null,
+    goalsConceded: null,
+  };
 }
+
+const EXTRA_METRICS = ['starts', 'yellowCards', 'redCards', 'cleanSheets', 'saves', 'goalsConceded'];
 
 function metric(value, fallback = null) {
   if (value === null || value === undefined || value === '') return fallback;
@@ -91,11 +104,17 @@ function normalizeSeason(row, sources, overlay, index) {
       goals: metric(metrics.goals, previous.goals),
       assists: metric(metrics.assists, previous.assists),
       minutes: metric(metrics.minutes, previous.minutes),
+      ...Object.fromEntries(EXTRA_METRICS.map((key) => [key, metric(metrics[key], previous[key])])),
       verified: Boolean(metrics.verified),
       sourceRef: metrics.sourceRef || previous.sourceRef || 'wikipedia',
     };
   }
   const sourceIds = [...new Set(Object.values(scopes).map((scope) => scope.sourceRef).filter(Boolean))];
+  const componentIds = ['league', 'leaguePlayoffs', 'cup', 'leagueCup', 'continental', 'other'];
+  const allClubConsistent = row.componentsComplete !== false && scopes.allClub
+    ? componentIds.reduce((total, id) => total + (scopes[id]?.apps || 0), 0) === (scopes.allClub.apps || 0)
+      && componentIds.reduce((total, id) => total + (scopes[id]?.goals || 0), 0) === (scopes.allClub.goals || 0)
+    : null;
   return {
     id: `${row.season}-${row.club}-${index}`,
     season: row.season,
@@ -103,6 +122,7 @@ function normalizeSeason(row, sources, overlay, index) {
     clubId: clubByName.get(String(row.club || '').toLowerCase()) || null,
     competition: row.competition,
     componentsComplete: row.componentsComplete !== false,
+    allClubConsistent,
     scopes,
     sourceIds,
     sourceList: sourceIds.map((sourceId) => sourceForScope({ sourceRef: sourceId }, sources, 'wikipedia')).filter(Boolean),
@@ -169,7 +189,7 @@ export function getPlayerStats(playerId) {
     } : null,
   };
   for (const [scopeId, metrics] of Object.entries(overlay?.career || {})) {
-    career[scopeId] = { ...(career[scopeId] || emptyMetrics()), ...metrics, apps: metric(metrics.apps, career[scopeId]?.apps), goals: metric(metrics.goals, career[scopeId]?.goals), assists: metric(metrics.assists, career[scopeId]?.assists), minutes: metric(metrics.minutes, career[scopeId]?.minutes) };
+    career[scopeId] = { ...(career[scopeId] || emptyMetrics()), ...metrics, apps: metric(metrics.apps, career[scopeId]?.apps), goals: metric(metrics.goals, career[scopeId]?.goals), assists: metric(metrics.assists, career[scopeId]?.assists), minutes: metric(metrics.minutes, career[scopeId]?.minutes), ...Object.fromEntries(EXTRA_METRICS.map((key) => [key, metric(metrics[key], career[scopeId]?.[key])])) };
   }
 
   const latest = seasons[0] || null;

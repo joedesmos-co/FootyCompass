@@ -22,7 +22,9 @@
     "data:coverage": "node scripts/audit-data-coverage.mjs",
     "data:index": "node scripts/build-player-career-index.mjs",
     "data:normalize": "node scripts/normalize-club-identities.mjs",
-    "data:audit-stats": "node scripts/audit-player-stats.mjs"
+    "data:audit-stats": "node scripts/audit-player-stats.mjs",
+    "data:map-pl": "node scripts/map-pl-players.mjs",
+    "data:import-pl": "node scripts/import-pl-stats.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",

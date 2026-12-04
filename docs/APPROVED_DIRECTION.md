@@ -61,7 +61,7 @@ The Messi profile at `/players/lionel-messi` follows the approved reference:
 - Honours: recorded achievements with counts and years.
 - About: original editorial context, fact file, source links and correction route.
 
-The fixture data is sourced from Wikipedia's Lionel Messi career statistics table (CC BY-SA 4.0, retrieved 30 November 2026, updated through 27 November 2026). The fixture is labelled; assists are shown as unavailable because the source does not include them. Goals per match is calculated from the visible source totals.
+The original fixture used Wikipedia’s Messi career table. It was superseded by the official Inter Miami 2026 MLS regular-season scope (31 appearances, 26 goals, 17 assists), shown with its own source and retrieval date. League, all-club and international scopes remain separate. Goals per match is calculated only from the visible scope.
 
 Other player profiles use the same shell and clearly state when season statistics are unavailable. No values are estimated.
 
@@ -69,7 +69,7 @@ Other player profiles use the same shell and clearly state when season statistic
 
 | Surface | Implementation |
 |---|---|
-| Homepage | Compact hero, universal search, featured player, six direct paths, club feature, daily game, XI preview, Learn and trust strip |
+| Homepage | Compact hero, universal search, scoped featured player, My Club, record book, six compact path cards, club feature, daily game, XI preview, Learn and trust strip |
 | Player directory | Search, role/game/sort filters, documented player rows |
 | Club directory | Search, league/sort filters, club cards with original marks and coverage counts |
 | League directory | League cards and coverage/title table |
@@ -91,26 +91,27 @@ Connections remain a secondary legacy route but are no longer part of primary na
 - Player identity, nationality, position, birth year, dated spells and national-team data.
 - Club/league identity, grounds, recorded honours and title seasons where present.
 - Messi fixture plus 287 sourced player career tables, with 5,003 season rows.
-- 281 licence-checked player portraits (91.5% of the collection), Camp Nou aerial and pre-match photography, and 79 stadium/venue photographs.
-- Original circular club marks for all clubs.
+- 302 licence-checked player portraits (98.4% of the collection), Camp Nou aerial and pre-match photography, and 79 stadium/venue photographs.
+- Original colour-field club marks for all clubs.
 
 ### Not supported / not claimed
 
 - Complete season statistics for every player. 287 players have validated Wikipedia career tables; 20 show a compact unavailable state.
-- Current squads or live registrations.
+- Live registrations. 60 clubs have a dated official squad snapshot; the rest are labelled unverified.
 - Complete club all-time appearance/scoring leaders.
 - Live fixtures, results, tables or transfer data.
 - Official club crests. The reference shows crests; they are trademarks and no commercial permission has been recorded, so the implementation uses original circular monograms instead.
-- Player photographs for the full register. 281/307 have a licence-checked portrait; the remaining 26 show an honest type fallback.
-- Advanced metrics (xG, minutes, assists) where the source does not provide them.
+- Player photographs for the full register. 302/307 have a licence-checked portrait; the remaining 5 show an honest type fallback.
+- xG and advanced metrics, plus assists/minutes outside the official Premier League overlay.
 
-Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManifest.json`. Production photography is used under CC BY 4.0 / CC BY 2.0 with visible credits and documented source links. No official crests are used.
+Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManifest.json`. Production photography is used under CC0/PD/CC BY/CC BY-SA with visible credits and documented source links. No official crests are used.
 
 ## QA evidence
 
-- Production build: 561 routes, 522 indexable, 561/561 prerendered.
+- Production build: 562 routes, 523 indexable, 562/562 prerendered.
 - Full Playwright suite: 405 passed, 25 skipped, 0 failed across five projects (430 cases).
-- axe-core checks: 0 WCAG A/AA violations on home, player, club, league, players directory, search, play, daily, XI builder, Learn and Sources.
+- Static audit: 0 errors, 0 warnings, 23,449 internal links, 0 missing.
+- axe-core: 0 WCAG A/AA violations across 8 surfaces.
 - Browser widths captured: 1440, 1280, 670 and 390 pixels.
 - Screenshots: `qa/approved-direction/screens/` contains 48 width captures (12 surfaces × 4 widths), 7 expanded-data/club-record states and 8 interaction/export states, 63 files in total.
 - No horizontal overflow in the captured set.
@@ -123,7 +124,7 @@ Automated checks are not a substitute for human visual approval. The owner shoul
 ## Remaining limitations
 
 1. **Official crests are not implemented.** The legal position is unresolved. Original circular marks are the safe fallback. A licensed crest set is a production prerequisite if exact club branding is required.
-2. **Player photography is partial.** 281/307 players have a licence-checked portrait; 26 use a type fallback. A final editorial pass is still required for full consistency.
+2. **Player photography is partial.** 302/307 players have a licence-checked portrait; 5 use a type fallback. A final editorial pass is still required for full consistency.
 3. **Statistics coverage is partial.** 287 players have validated Wikipedia season/career tables; 20 do not. The remaining gaps are explicitly unavailable rather than estimated.
 4. **Club all-time records are partial.** Honour counts, title seasons, 130 clubs with 2016–2026 OpenFootball league records and 55 stadium photographs are shown; complete all-time leaders remain unavailable.
 5. **No live data.** Fixtures, results, tables and squads are not live. The site does not claim otherwise.

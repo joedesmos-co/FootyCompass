@@ -38,7 +38,10 @@ const report = {
   currentClubMismatches: [],
   duplicateRows: [],
   suspiciousRows: [],
+  overlayMismatches: [],
   officialOverlays: [],
+  assistPlayers: new Set(),
+  minutePlayers: new Set(),
 };
 
 function seasonEndYear(value = '') {
@@ -100,11 +103,25 @@ for (const player of dataset.players) {
 
   for (const season of Object.keys(overlay?.seasons || {})) {
     const scope = overlay.seasons[season]?.scopes || {};
-    if (Object.values(scope).some((item) => item.assists != null)) report.totals.withAssists += 1;
-    if (Object.values(scope).some((item) => item.minutes != null)) report.totals.withMinutes += 1;
+    if (Object.values(scope).some((item) => item.assists != null)) report.assistPlayers.add(player.id);
+    if (Object.values(scope).some((item) => item.minutes != null)) report.minutePlayers.add(player.id);
+    const row = (stats.seasons || []).find((item) => item.season === season);
+    const leagueOverlay = scope.league;
+    if (row?.total && leagueOverlay?.apps != null) {
+      const componentIds = ['league', 'leaguePlayoffs', 'cup', 'leagueCup', 'continental', 'other'];
+      const componentApps = componentIds.reduce((total, id) => total + (id === 'league' ? (leagueOverlay.apps || 0) : (row[id]?.apps || 0)), 0);
+      const componentGoals = componentIds.reduce((total, id) => total + (id === 'league' ? (leagueOverlay.goals || 0) : (row[id]?.goals || 0)), 0);
+      if (componentApps !== (row.total.apps || 0) || componentGoals !== (row.total.goals || 0)) {
+        report.overlayMismatches.push({ id: player.id, name: player.name, season, componentApps, componentGoals, totalApps: row.total.apps, totalGoals: row.total.goals, source: leagueOverlay.sourceRef });
+      }
+    }
   }
 }
 
+report.totals.withAssists = report.assistPlayers.size;
+report.totals.withMinutes = report.minutePlayers.size;
+delete report.assistPlayers;
+delete report.minutePlayers;
 const output = report;
 fs.mkdirSync('qa', { recursive: true });
 fs.writeFileSync('qa/player-stats-audit.json', JSON.stringify(output, null, 2));
@@ -133,9 +150,10 @@ const lines = [
   `- Latest-season club vs dataset last-club differences: ${output.latestClubMismatches.length}`,
   `- Verified current club vs latest-season club differences: ${output.currentClubMismatches.length}`,
   `- Duplicate season+club keys: ${output.duplicateRows.length}`,
-  `- Suspicious rows (goals with zero appearances): ${output.suspiciousRows.length}`,
+  `- Suspicious rows (goals with zero appearances): ${output.suspiciousRows.length}
+- Verified league overlays that no longer sum to the source all-club total: ${output.overlayMismatches.length}`,
   '',
-  'The scope mismatches are expected where the source table has extra competition columns and is labelled “source total only”. They are not silently combined. The latest-club differences are also expected when a player has moved after the last recorded career row.',
+  'The scope mismatches are expected where the source table has extra competition columns and is labelled “source total only”. They are not silently combined. An overlay mismatch means the official league row is newer than the source’s all-club row; the profile labels that all-club row as an unreconciled source total. The latest-club differences can reflect a later move, a source ordering difference or an incomplete career row. The profile labels the latest-season club separately and never calls it current.',
   '',
   '## Official overlays',
   '',
@@ -143,7 +161,7 @@ const lines = [
   '',
   '## Limitations',
   '',
-  '- Assists and minutes are only populated where an official source was manually verified. A dash means unavailable, not zero.',
+  '- Assists and minutes are populated from official Premier League season statistics where a validated player-id mapping exists. A dash means unavailable, not zero. Premier League totals remain league-only and are never merged into all-competition totals.',
   '- The Wikipedia career table remains the broad appearances/goals source; it is not a live feed.',
   '- Current squads are partial and dated. A missing current-squad entry means “not verified”, not “no players”.',
   '- A latest-season club is not evidence of current employment.',

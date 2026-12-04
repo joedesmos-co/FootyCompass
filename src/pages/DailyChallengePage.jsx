@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import Seo from '../components/layout/Seo.jsx';
-import GameShell, { SideCard, GameProgress, GameFeedback, GameResult, GameLinks } from '../components/games/GameShell.jsx';
+import GameShell, { SideCard, GameProgress, GameFeedback, GameResult, GameLinks, GameEntityLink } from '../components/games/GameShell.jsx';
 import ShareResult from '../components/games/ShareResult.jsx';
 import Badge from '../components/ui/Badge.jsx';
 import { Button, ButtonLink } from '../components/ui/Button.jsx';
@@ -190,6 +190,7 @@ export default function DailyChallengePage() {
                       <span>{answers[index]?.correct ? 'Correct' : 'Incorrect'} · {TYPE_LABEL[item.type] || 'Question'}</span>
                     </div>
                     <p className={styles.dailyExplanation}>{item.explanation}</p>
+                    <GameEntityLink entity={item.entity} />
                   </div>
                 ))}
               </div>
@@ -228,6 +229,7 @@ export default function DailyChallengePage() {
               {feedback ? (
                 <GameFeedback correct={feedback.correct} title={feedback.correct ? 'Correct' : 'Not quite'}>
                   <p>{question.explanation}</p>
+                  <GameEntityLink entity={question.entity} />
                 </GameFeedback>
               ) : null}
               <div className={styles.questionActions}>

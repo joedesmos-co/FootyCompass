@@ -12,7 +12,7 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs
 | Indexable club profiles | **125** | 100 | Met |
 | League profiles | **12** | 12 | Met |
 | Original club fan guides | **40** | 40 | Met |
-| Player portraits | **281 / 307 (91.5%)** | >90% | Met |
+| Player portraits | **302 / 307 (98.4%)** | >90% | Met |
 | Players with sourced career tables | **287 / 307 (93.5%)** | >90% | Met |
 | International totals | **265** | — | 22 without a compatible total row |
 | Season rows | **5,003** | — | 983 rows carry source-only competition columns |
@@ -34,15 +34,12 @@ The career graph contains **543 clubs**, **12 leagues** and **1,556 dated club s
 
 ### Player portraits
 
-- **281 accepted portraits**, each linked to the player’s Wikidata QID.
-- **26 missing**, shown with the original type fallback:
-  - source images below the 350px quality floor;
-  - licence or MIME rejections;
-  - a small number of manual quality rejections.
-- Portraits are resized to a 480px maximum and re-encoded as JPEG.
+- **302 accepted portraits**, each linked to the player’s Wikidata QID.
+- **5 missing**, shown with the original type fallback: Kevin De Bruyne, Hernán Crespo, Mapi León, Kenan Yıldız and Michel Platini. The main causes are licence/MIME rejection, unsuitable source images and one manual watermark rejection.
+- Portraits use Wikimedia thumbnails up to 640px, with a 240px minimum source dimension. 96px thumbnails are generated for directory lists.
 - Author and licence appear under the portrait; the manifest stores the Commons title, source URL, dimensions, licence and review status.
 - Personality rights remain separate from copyright. No endorsement is implied.
-- The latest additions include Alexis Mac Allister, Emiliano Martínez, Jordi Alba, David Silva, Pepe, Edinson Cavani, Hugo Sánchez and Ellie Carpenter.
+- The latest pass recovered 21 portraits, including Trent Alexander-Arnold, Cole Palmer, Dennis Bergkamp, Andrea Pirlo, Francesco Totti, Alan Shearer, David Villa, Henrik Larsson, Fernando Torres, Ashley Cole and Kenny Dalglish.
 
 ### Statistics
 
@@ -51,12 +48,12 @@ The source is English Wikipedia career tables (CC BY-SA 4.0), imported by `scrip
 - **287 imported**, 20 skipped because no compatible table was found.
 - 5,003 season rows, no duplicate season + club keys.
 - 265 players have a validated international total.
-- 6 players have an official verification overlay; 6 have verified assists and 5 have verified minutes for at least one scope.
+- 121 players have an official verification overlay; 115 have verified assists and 120 have verified minutes for at least one scope.
 - The profile supports separate domestic-league, league-playoff, domestic-cup, league-cup, continental, all-club, senior-international and development scopes.
 - Every imported player has a career total and 5–28 season rows.
 - The parser reads the table’s own total row. It does not add season rows to invent a career total.
 - 983 rows contain competition columns outside the normalized schema. They are labelled **“Source total only”** rather than presented as a false breakdown.
-- No assists, minutes, xG or ratings are fabricated. Assists show `—`.
+- No assists, minutes, xG or ratings are fabricated. A dash means unavailable. Official Premier League overlays add league-only assists, minutes, starts and cards where the league source records them.
 
 The full audit is in `docs/STATISTICS_AUDIT.md` and `qa/player-stats-audit.json`. The main gaps are cited there rather than hidden in the UI.
 
@@ -77,10 +74,10 @@ Skipped tables: Pelé, Ryan Giggs, Ferenc Puskás, Zico, Mia Hamm, Hope Solo, Hr
 
 ## Current squads and former players
 
-- **23 clubs** have dated, official current squads in `src/data/currentSquads.json`.
-- **691 squad entries** are imported; **51** match a FootyCompass player profile and link to it.
+- **60 clubs** have dated, official current squads in `src/data/currentSquads.json`.
+- **1,884 squad entries** are imported; **82** match a FootyCompass player profile and link to it.
 - Current, former and legends are separate views. A missing current-squad entry means “not verified”, not “no players”.
-- **34 clubs** have a curated legends list with a reason for each selection.
+- **47 clubs** have a curated legends list with a reason for each selection.
 - Player profiles only say “Current club” when the official roster confirms it.
 - Full method and limitations: `docs/CURRENT_SQUADS.md`.
 
@@ -91,7 +88,7 @@ Skipped tables: Pelé, Ryan Giggs, Ferenc Puskás, Zico, Mia Hamm, Hope Solo, Hr
 - **40 original club guides** are integrated into the Fan Guide tab and into Club Mastery.
 - Guides cover identity, history, rivalries and matchday culture. They are not mass-generated templates.
 - Club Mastery draws on guides, honours, rivalries, title seasons, home grounds and founding years as well as player facts.
-- Official crests are not used. Club marks are original circular monograms; the commercial permission gap is documented in `docs/CREST_LICENSING.md`.
+- Official crests are not used. Club marks are original colour-field monograms; the commercial permission gap is documented in `docs/CREST_LICENSING.md`.
 
 ## Stadium photography
 
@@ -104,14 +101,14 @@ Skipped tables: Pelé, Ryan Giggs, Ferenc Puskás, Zico, Mia Hamm, Hope Solo, Hr
 
 - No duplicate season + club rows.
 - All imported career totals are at least their latest season total.
-- Current-club display prefers the latest season club and labels it **Latest season club**; it does not claim live employment.
+- Current-club display uses the verified official roster where one exists and otherwise labels the latest recorded club **Latest season club · not verified current**.
 - Overlapping spells are flagged rather than silently resolved.
 - The independent verification sample of 25 players and 17 club-season rows is in `docs/INDEPENDENT_VERIFICATION.md`.
 - Corrections applied: Alexia Putellas international total, Sam Kerr federation cap count, Everton/Nottingham Forest/Juventus deduction-aware positions.
 
 ## Remaining gaps
 
-- 26 players lack a portrait.
+- 5 players lack a portrait.
 - 20 players lack a compatible career table.
 - 418 clubs in the graph have no standalone indexable page; they remain visible through player timelines.
 - 29 indexable club profiles have no mapped OpenFootball season record.

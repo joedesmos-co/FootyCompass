@@ -9,6 +9,7 @@ const clubSeasonCoverage = JSON.parse(await fs.readFile(path.join(ROOT, 'src/dat
 
 const staticRoutes = [
   { path: '/', priority: 1, changefreq: 'weekly', type: 'home' },
+  { path: '/my-club', priority: 0.7, changefreq: 'monthly', type: 'personal' },
   { path: '/explore', priority: 0.9, changefreq: 'weekly', type: 'hub' },
   { path: '/explore/players', priority: 0.8, changefreq: 'weekly', type: 'directory' },
   { path: '/explore/clubs', priority: 0.8, changefreq: 'weekly', type: 'directory' },

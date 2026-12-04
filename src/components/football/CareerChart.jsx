@@ -5,7 +5,7 @@ export default function CareerChart({ seasons = [], scope = 'allClub', title = '
     .map((season) => {
       const metrics = season.scopes?.[scope] || season.scopes?.allClub || season.scopes?.league;
       if (!metrics?.apps) return null;
-      return { season: season.season, club: season.club, apps: metrics.apps, goals: metrics.goals || 0, assists: metrics.assists };
+      return { season: season.season, club: season.club, apps: metrics.apps, goals: metrics.goals || 0, assists: metrics.assists || 0 };
     })
     .filter(Boolean)
     .slice(0, 12)
@@ -21,11 +21,11 @@ export default function CareerChart({ seasons = [], scope = 'allClub', title = '
   const plotW = width - left - 12;
   const plotH = height - bottom - top;
   const slot = plotW / rows.length;
-  const barW = Math.max(8, slot * 0.28);
+  const barW = Math.max(6, slot * 0.21);
 
   return (
     <figure className={styles.chart}>
-      <div className={styles.chartHead}><figcaption>{title}</figcaption><span>Apps / goals · selected scope</span></div>
+      <div className={styles.chartHead}><figcaption>{title}</figcaption><span>Apps / goals / assists · selected scope</span></div>
       <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={title} className={styles.chartSvg}>
         {[0, 0.25, 0.5, 0.75, 1].map((tick) => {
           const y = top + plotH - plotH * tick;
@@ -35,17 +35,19 @@ export default function CareerChart({ seasons = [], scope = 'allClub', title = '
           const x = left + index * slot + slot / 2;
           const appsH = (row.apps / max) * plotH;
           const goalsH = (row.goals / max) * plotH;
+          const assistsH = (row.assists / max) * plotH;
           return (
             <g key={`${row.season}-${row.club}`}>
-              <title>{`${row.season} ${row.club}: ${row.apps} apps, ${row.goals} goals`}</title>
-              <rect x={x - barW - 1} y={top + plotH - appsH} width={barW} height={appsH} rx="1" className={styles.chartApps} />
+              <title>{`${row.season} ${row.club}: ${row.apps} apps, ${row.goals} goals, ${row.assists} assists`}</title>
+              <rect x={x - barW - 2} y={top + plotH - appsH} width={barW} height={appsH} rx="1" className={styles.chartApps} />
               <rect x={x + 1} y={top + plotH - goalsH} width={barW} height={goalsH} rx="1" className={styles.chartGoals} />
+              <rect x={x + barW + 4} y={top + plotH - assistsH} width={barW} height={assistsH} rx="1" className={styles.chartAssists} />
               {index % 2 === 0 || rows.length <= 8 ? <text x={x} y={height - 12} textAnchor="middle" className={styles.chartLabel}>{row.season.replace('–', '–')}</text> : null}
             </g>
           );
         })}
       </svg>
-      <div className={styles.chartLegend}><span><i className={styles.chartAppsDot} /> Appearances</span><span><i className={styles.chartGoalsDot} /> Goals</span></div>
+      <div className={styles.chartLegend}><span><i className={styles.chartAppsDot} /> Appearances</span><span><i className={styles.chartGoalsDot} /> Goals</span><span><i className={styles.chartAssistsDot} /> Assists</span></div>
     </figure>
   );
 }

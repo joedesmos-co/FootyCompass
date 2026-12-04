@@ -3,196 +3,826 @@
   "note": "Editorial legends selections. A player is included for a documented reason, not a computed rating. Clubs without a curated list show an honest 'not yet curated' state.",
   "clubs": {
     "arsenal": [
-      { "playerId": "thierry-henry", "reason": "Record goalscorer and the defining forward of the Invincibles era." },
-      { "playerId": "dennis-bergkamp", "reason": "The imagination behind Wenger’s best teams and a scorer of iconic goals." },
-      { "playerId": "patrick-vieira", "reason": "Captained the 2003–04 unbeaten side and gave the midfield its physical authority." },
-      { "playerId": "bukayo-saka", "reason": "Academy graduate and the creative constant of the current side." }
+      {
+        "playerId": "thierry-henry",
+        "reason": "Record goalscorer and the defining forward of the Invincibles era."
+      },
+      {
+        "playerId": "dennis-bergkamp",
+        "reason": "The imagination behind Wenger’s best teams and a scorer of iconic goals."
+      },
+      {
+        "playerId": "patrick-vieira",
+        "reason": "Captained the 2003–04 unbeaten side and gave the midfield its physical authority."
+      },
+      {
+        "playerId": "bukayo-saka",
+        "reason": "Academy graduate and the creative constant of the current side."
+      }
     ],
     "barcelona": [
-      { "playerId": "lionel-messi", "reason": "The club’s record scorer and the centre of its greatest modern era." },
-      { "playerId": "xavi", "reason": "The metronome of the possession era and a defining La Masia graduate." },
-      { "playerId": "andres-iniesta", "reason": "The big-game midfielder of the 2009 and 2011 Champions League wins." },
-      { "playerId": "johan-cruyff", "reason": "Player and coach who gave the club its possession-based identity." },
-      { "playerId": "ronaldinho", "reason": "The bridge between the club’s lean years and the Messi era." },
-      { "playerId": "carles-puyol", "reason": "The homegrown captain who set the competitive standard for the modern side." }
+      {
+        "playerId": "lionel-messi",
+        "reason": "The club’s record scorer and the centre of its greatest modern era."
+      },
+      {
+        "playerId": "xavi",
+        "reason": "The metronome of the possession era and a defining La Masia graduate."
+      },
+      {
+        "playerId": "andres-iniesta",
+        "reason": "The big-game midfielder of the 2009 and 2011 Champions League wins."
+      },
+      {
+        "playerId": "johan-cruyff",
+        "reason": "Player and coach who gave the club its possession-based identity."
+      },
+      {
+        "playerId": "ronaldinho",
+        "reason": "The bridge between the club’s lean years and the Messi era."
+      },
+      {
+        "playerId": "carles-puyol",
+        "reason": "The homegrown captain who set the competitive standard for the modern side."
+      }
     ],
     "real-madrid": [
-      { "playerId": "alfredo-di-stefano", "reason": "The forward who defined the club’s first European dynasty." },
-      { "playerId": "raul-gonzalez", "reason": "Long-time captain and the bridge between the Galácticos and the next generation." },
-      { "playerId": "cristiano-ronaldo", "reason": "The club’s record scorer and the spearhead of four Champions League wins." },
-      { "playerId": "sergio-ramos", "reason": "Captain of the three-in-a-row Champions League era." },
-      { "playerId": "zinedine-zidane", "reason": "Scored the 2002 final winner and later coached the club to three straight European Cups." },
-      { "playerId": "luka-modric", "reason": "The midfield conductor of the 2014–18 European run." }
+      {
+        "playerId": "alfredo-di-stefano",
+        "reason": "The forward who defined the club’s first European dynasty."
+      },
+      {
+        "playerId": "raul-gonzalez",
+        "reason": "Long-time captain and the bridge between the Galácticos and the next generation."
+      },
+      {
+        "playerId": "cristiano-ronaldo",
+        "reason": "The club’s record scorer and the spearhead of four Champions League wins."
+      },
+      {
+        "playerId": "sergio-ramos",
+        "reason": "Captain of the three-in-a-row Champions League era."
+      },
+      {
+        "playerId": "zinedine-zidane",
+        "reason": "Scored the 2002 final winner and later coached the club to three straight European Cups."
+      },
+      {
+        "playerId": "luka-modric",
+        "reason": "The midfield conductor of the 2014–18 European run."
+      }
     ],
     "manchester-united": [
-      { "playerId": "george-best", "reason": "The club’s first true superstar and a European Cup winner in 1968." },
-      { "playerId": "eric-cantona", "reason": "The catalyst for the 1990s title run and a cultural turning point." },
-      { "playerId": "ryan-giggs", "reason": "The club’s most decorated player and a constant across two decades." },
-      { "playerId": "paul-scholes", "reason": "The midfield brain of the Ferguson era." },
-      { "playerId": "wayne-rooney", "reason": "Record goalscorer and a five-time league champion." },
-      { "playerId": "bobby-charlton", "reason": "Survivor of Munich, 1968 European Cup winner and the club’s long-standing record scorer." }
+      {
+        "playerId": "george-best",
+        "reason": "The club’s first true superstar and a European Cup winner in 1968."
+      },
+      {
+        "playerId": "eric-cantona",
+        "reason": "The catalyst for the 1990s title run and a cultural turning point."
+      },
+      {
+        "playerId": "ryan-giggs",
+        "reason": "The club’s most decorated player and a constant across two decades."
+      },
+      {
+        "playerId": "paul-scholes",
+        "reason": "The midfield brain of the Ferguson era."
+      },
+      {
+        "playerId": "wayne-rooney",
+        "reason": "Record goalscorer and a five-time league champion."
+      },
+      {
+        "playerId": "bobby-charlton",
+        "reason": "Survivor of Munich, 1968 European Cup winner and the club’s long-standing record scorer."
+      }
     ],
     "liverpool": [
-      { "playerId": "steven-gerrard", "reason": "The captain of Istanbul and the modern club’s defining midfielder." },
-      { "playerId": "kenny-dalglish", "reason": "Player-manager and the symbol of Liverpool’s late-1970s and 1980s dominance." },
-      { "playerId": "mohamed-salah", "reason": "Record Premier League scorer and the focal point of the Klopp-era title and European wins." },
-      { "playerId": "virgil-van-dijk", "reason": "The defensive leader who transformed the side after 2018." },
-      { "playerId": "xabi-alonso", "reason": "The passing midfielder of the 2005 Champions League final comeback." }
+      {
+        "playerId": "steven-gerrard",
+        "reason": "The captain of Istanbul and the modern club’s defining midfielder."
+      },
+      {
+        "playerId": "kenny-dalglish",
+        "reason": "Player-manager and the symbol of Liverpool’s late-1970s and 1980s dominance."
+      },
+      {
+        "playerId": "mohamed-salah",
+        "reason": "Record Premier League scorer and the focal point of the Klopp-era title and European wins."
+      },
+      {
+        "playerId": "virgil-van-dijk",
+        "reason": "The defensive leader who transformed the side after 2018."
+      },
+      {
+        "playerId": "xabi-alonso",
+        "reason": "The passing midfielder of the 2005 Champions League final comeback."
+      }
     ],
     "bayern-munich": [
-      { "playerId": "franz-beckenbauer", "reason": "The libero who defined Bayern’s first European Cup era." },
-      { "playerId": "gerd-muller", "reason": "The club’s record scorer and the penalty-box finisher of the 1970s." },
-      { "playerId": "oliver-kahn", "reason": "The commanding goalkeeper of the 2001 Champions League win." },
-      { "playerId": "philipp-lahm", "reason": "Captain of the 2013 treble and the modern club’s most consistent defender." },
-      { "playerId": "robert-lewandowski", "reason": "The centre-forward of the 2020 treble and a record-breaking scorer." },
-      { "playerId": "jamal-musiala", "reason": "The academy-era creative symbol of the current side." }
+      {
+        "playerId": "franz-beckenbauer",
+        "reason": "The libero who defined Bayern’s first European Cup era."
+      },
+      {
+        "playerId": "gerd-muller",
+        "reason": "The club’s record scorer and the penalty-box finisher of the 1970s."
+      },
+      {
+        "playerId": "oliver-kahn",
+        "reason": "The commanding goalkeeper of the 2001 Champions League win."
+      },
+      {
+        "playerId": "philipp-lahm",
+        "reason": "Captain of the 2013 treble and the modern club’s most consistent defender."
+      },
+      {
+        "playerId": "robert-lewandowski",
+        "reason": "The centre-forward of the 2020 treble and a record-breaking scorer."
+      },
+      {
+        "playerId": "jamal-musiala",
+        "reason": "The academy-era creative symbol of the current side."
+      }
     ],
     "juventus": [
-      { "playerId": "alessandro-del-piero", "reason": "The club’s record scorer and the face of the 1990s and 2000s." },
-      { "playerId": "gianluigi-buffon", "reason": "The long-serving goalkeeper and captain of the modern winning cycle." },
-      { "playerId": "roberto-baggio", "reason": "The creative forward whose sale funded the mid-1990s rebuild." },
-      { "playerId": "michel-platini", "reason": "The playmaker of the 1980s and a three-time Serie A top scorer." },
-      { "playerId": "pavel-nedved", "reason": "The driving midfielder of the 2003 Champions League final run." }
+      {
+        "playerId": "alessandro-del-piero",
+        "reason": "The club’s record scorer and the face of the 1990s and 2000s."
+      },
+      {
+        "playerId": "gianluigi-buffon",
+        "reason": "The long-serving goalkeeper and captain of the modern winning cycle."
+      },
+      {
+        "playerId": "roberto-baggio",
+        "reason": "The creative forward whose sale funded the mid-1990s rebuild."
+      },
+      {
+        "playerId": "michel-platini",
+        "reason": "The playmaker of the 1980s and a three-time Serie A top scorer."
+      },
+      {
+        "playerId": "pavel-nedved",
+        "reason": "The driving midfielder of the 2003 Champions League final run."
+      }
     ],
     "ac-milan": [
-      { "playerId": "paolo-maldini", "reason": "The club’s record appearance-maker and the symbol of its European pedigree." },
-      { "playerId": "franco-baresi", "reason": "The libero and captain of the 1980s and 1990s." },
-      { "playerId": "marco-van-basten", "reason": "The striker of the Sacchi era and a three-time Ballon d’Or winner." },
-      { "playerId": "kaka", "reason": "The 2007 Champions League winner and the last Milan player to win the Ballon d’Or." },
-      { "playerId": "andrea-pirlo", "reason": "The deep playmaker of the 2003 and 2007 European wins." },
-      { "playerId": "andriy-shevchenko", "reason": "The 2003 final matchwinner and a prolific modern striker." }
+      {
+        "playerId": "paolo-maldini",
+        "reason": "The club’s record appearance-maker and the symbol of its European pedigree."
+      },
+      {
+        "playerId": "franco-baresi",
+        "reason": "The libero and captain of the 1980s and 1990s."
+      },
+      {
+        "playerId": "marco-van-basten",
+        "reason": "The striker of the Sacchi era and a three-time Ballon d’Or winner."
+      },
+      {
+        "playerId": "kaka",
+        "reason": "The 2007 Champions League winner and the last Milan player to win the Ballon d’Or."
+      },
+      {
+        "playerId": "andrea-pirlo",
+        "reason": "The deep playmaker of the 2003 and 2007 European wins."
+      },
+      {
+        "playerId": "andriy-shevchenko",
+        "reason": "The 2003 final matchwinner and a prolific modern striker."
+      }
     ],
     "inter-milan": [
-      { "playerId": "javier-zanetti", "reason": "The captain and record appearance-maker of the modern club." },
-      { "playerId": "ronaldo-nazario", "reason": "The 1998 UEFA Cup star and the most electric forward of the Moratti era." },
-      { "playerId": "lothar-matthaus", "reason": "The German midfielder who bridged the 1980s and 1990s." },
-      { "playerId": "lautaro-martinez", "reason": "The captain and centre-forward of the 2024 Serie A title and 2025 European run." }
+      {
+        "playerId": "javier-zanetti",
+        "reason": "The captain and record appearance-maker of the modern club."
+      },
+      {
+        "playerId": "ronaldo-nazario",
+        "reason": "The 1998 UEFA Cup star and the most electric forward of the Moratti era."
+      },
+      {
+        "playerId": "lothar-matthaus",
+        "reason": "The German midfielder who bridged the 1980s and 1990s."
+      },
+      {
+        "playerId": "lautaro-martinez",
+        "reason": "The captain and centre-forward of the 2024 Serie A title and 2025 European run."
+      }
     ],
     "napoli": [
-      { "playerId": "diego-maradona", "reason": "Led the club to its first two league titles and remains the city’s football saint." },
-      { "playerId": "edinson-cavani", "reason": "The striker who carried the club back into the Champions League in the 2010s." },
-      { "playerId": "khvicha-kvaratskhelia", "reason": "The creative spark of the 2022–23 Scudetto." }
+      {
+        "playerId": "diego-maradona",
+        "reason": "Led the club to its first two league titles and remains the city’s football saint."
+      },
+      {
+        "playerId": "edinson-cavani",
+        "reason": "The striker who carried the club back into the Champions League in the 2010s."
+      },
+      {
+        "playerId": "khvicha-kvaratskhelia",
+        "reason": "The creative spark of the 2022–23 Scudetto."
+      }
     ],
     "chelsea": [
-      { "playerId": "frank-lampard", "reason": "Record goalscorer from midfield and the heart of the 2004–10 title wins." },
-      { "playerId": "didier-drogba", "reason": "The 2012 Champions League final matchwinner and the club’s big-game forward." },
-      { "playerId": "john-terry", "reason": "The captain of the first Premier League title era and the 2012 European win." },
-      { "playerId": "eden-hazard", "reason": "The league’s best dribbler in the 2014–15 and 2016–17 title sides." },
-      { "playerId": "ashley-cole", "reason": "The left-back of the 2000s and a defining modern full-back." }
+      {
+        "playerId": "frank-lampard",
+        "reason": "Record goalscorer from midfield and the heart of the 2004–10 title wins."
+      },
+      {
+        "playerId": "didier-drogba",
+        "reason": "The 2012 Champions League final matchwinner and the club’s big-game forward."
+      },
+      {
+        "playerId": "john-terry",
+        "reason": "The captain of the first Premier League title era and the 2012 European win."
+      },
+      {
+        "playerId": "eden-hazard",
+        "reason": "The league’s best dribbler in the 2014–15 and 2016–17 title sides."
+      },
+      {
+        "playerId": "ashley-cole",
+        "reason": "The left-back of the 2000s and a defining modern full-back."
+      }
     ],
     "tottenham-hotspur": [
-      { "playerId": "harry-kane", "reason": "Record goalscorer and the centre of the 2015–19 Champions League run." },
-      { "playerId": "paul-gascoigne", "reason": "The maverick midfielder of the 1991 FA Cup-winning side." },
-      { "playerId": "gary-lineker", "reason": "The 1986 and 1990 World Cup Golden Boot winner in his Spurs prime." },
-      { "playerId": "son-heung-min", "reason": "The modern forward and captain who carried the post-Kane side." }
+      {
+        "playerId": "harry-kane",
+        "reason": "Record goalscorer and the centre of the 2015–19 Champions League run."
+      },
+      {
+        "playerId": "paul-gascoigne",
+        "reason": "The maverick midfielder of the 1991 FA Cup-winning side."
+      },
+      {
+        "playerId": "gary-lineker",
+        "reason": "The 1986 and 1990 World Cup Golden Boot winner in his Spurs prime."
+      },
+      {
+        "playerId": "son-heung-min",
+        "reason": "The modern forward and captain who carried the post-Kane side."
+      }
     ],
     "borussia-dortmund": [
-      { "playerId": "robert-lewandowski", "reason": "The striker of the 2012 double and the 2013 Champions League final run." },
-      { "playerId": "erling-haaland", "reason": "The goalscoring phenomenon of the 2020–22 side." },
-      { "playerId": "marco-reus", "reason": "The long-serving captain and the emotional link to the club’s modern identity." }
+      {
+        "playerId": "robert-lewandowski",
+        "reason": "The striker of the 2012 double and the 2013 Champions League final run."
+      },
+      {
+        "playerId": "erling-haaland",
+        "reason": "The goalscoring phenomenon of the 2020–22 side."
+      },
+      {
+        "playerId": "marco-reus",
+        "reason": "The long-serving captain and the emotional link to the club’s modern identity."
+      }
     ],
     "paris-saint-germain": [
-      { "playerId": "ronaldinho", "reason": "The creative forward whose Paris spell preceded his Barcelona fame." },
-      { "playerId": "kylian-mbappe", "reason": "The club’s record scorer and the centre of the QSI-era title run." },
-      { "playerId": "zlatan-ibrahimovic", "reason": "The league’s dominant forward in the first post-2011 title cycle." },
-      { "playerId": "thiago-silva", "reason": "The defensive captain of the 2010s Champions League campaigns." },
-      { "playerId": "neymar", "reason": "The creative partner in the 2020 Champions League final run." },
-      { "playerId": "lionel-messi", "reason": "The 2021–23 forward and the club’s most decorated individual signing." }
+      {
+        "playerId": "ronaldinho",
+        "reason": "The creative forward whose Paris spell preceded his Barcelona fame."
+      },
+      {
+        "playerId": "kylian-mbappe",
+        "reason": "The club’s record scorer and the centre of the QSI-era title run."
+      },
+      {
+        "playerId": "zlatan-ibrahimovic",
+        "reason": "The league’s dominant forward in the first post-2011 title cycle."
+      },
+      {
+        "playerId": "thiago-silva",
+        "reason": "The defensive captain of the 2010s Champions League campaigns."
+      },
+      {
+        "playerId": "neymar",
+        "reason": "The creative partner in the 2020 Champions League final run."
+      },
+      {
+        "playerId": "lionel-messi",
+        "reason": "The 2021–23 forward and the club’s most decorated individual signing."
+      }
     ],
     "ajax": [
-      { "playerId": "johan-cruyff", "reason": "The player and coach who created the Ajax school." },
-      { "playerId": "marco-van-basten", "reason": "The 1987 Cup Winners’ Cup star and a later Ballon d’Or winner." },
-      { "playerId": "frank-rijkaard", "reason": "The midfielder of the 1995 Champions League-winning side." },
-      { "playerId": "dennis-bergkamp", "reason": "The creative forward of the early 1990s and a founder of the modern Ajax style." }
+      {
+        "playerId": "johan-cruyff",
+        "reason": "The player and coach who created the Ajax school."
+      },
+      {
+        "playerId": "marco-van-basten",
+        "reason": "The 1987 Cup Winners’ Cup star and a later Ballon d’Or winner."
+      },
+      {
+        "playerId": "frank-rijkaard",
+        "reason": "The midfielder of the 1995 Champions League-winning side."
+      },
+      {
+        "playerId": "dennis-bergkamp",
+        "reason": "The creative forward of the early 1990s and a founder of the modern Ajax style."
+      }
     ],
     "benfica": [
-      { "playerId": "eusebio", "reason": "The club’s greatest player and the 1962 European Cup winner." },
-      { "playerId": "rui-costa", "reason": "The playmaker of the 1990s and a symbol of Benfica’s academy." }
+      {
+        "playerId": "eusebio",
+        "reason": "The club’s greatest player and the 1962 European Cup winner."
+      },
+      {
+        "playerId": "rui-costa",
+        "reason": "The playmaker of the 1990s and a symbol of Benfica’s academy."
+      }
     ],
     "porto": [
-      { "playerId": "pepe", "reason": "The defender and captain of Porto’s modern European campaigns." },
-      { "playerId": "radamel-falcao", "reason": "The striker of the 2011 Europa League-winning side." },
-      { "playerId": "james-rodriguez", "reason": "The creative breakout of the 2011–13 title run." }
+      {
+        "playerId": "pepe",
+        "reason": "The defender and captain of Porto’s modern European campaigns."
+      },
+      {
+        "playerId": "radamel-falcao",
+        "reason": "The striker of the 2011 Europa League-winning side."
+      },
+      {
+        "playerId": "james-rodriguez",
+        "reason": "The creative breakout of the 2011–13 title run."
+      }
     ],
     "sporting-cp": [
-      { "playerId": "cristiano-ronaldo", "reason": "The academy’s most famous graduate and a global standard for the club’s development model." },
-      { "playerId": "luis-figo", "reason": "The 1990s academy star and Ballon d’Or winner." },
-      { "playerId": "nani", "reason": "The 2000s academy winger and a Champions League winner." },
-      { "playerId": "bruno-fernandes", "reason": "The creative captain of the late-2010s revival." }
+      {
+        "playerId": "cristiano-ronaldo",
+        "reason": "The academy’s most famous graduate and a global standard for the club’s development model."
+      },
+      {
+        "playerId": "luis-figo",
+        "reason": "The 1990s academy star and Ballon d’Or winner."
+      },
+      {
+        "playerId": "nani",
+        "reason": "The 2000s academy winger and a Champions League winner."
+      },
+      {
+        "playerId": "bruno-fernandes",
+        "reason": "The creative captain of the late-2010s revival."
+      }
     ],
     "celtic": [
-      { "playerId": "kenny-dalglish", "reason": "The forward of the Lisbon Lions era and a later Liverpool legend." },
-      { "playerId": "henrik-larsson", "reason": "The Swedish striker who defined Celtic’s 2000s title run." },
-      { "playerId": "virgil-van-dijk", "reason": "The defender developed at Celtic before his Liverpool peak." }
+      {
+        "playerId": "kenny-dalglish",
+        "reason": "The forward of the Lisbon Lions era and a later Liverpool legend."
+      },
+      {
+        "playerId": "henrik-larsson",
+        "reason": "The Swedish striker who defined Celtic’s 2000s title run."
+      },
+      {
+        "playerId": "virgil-van-dijk",
+        "reason": "The defender developed at Celtic before his Liverpool peak."
+      }
     ],
     "galatasaray": [
-      { "playerId": "didier-drogba", "reason": "The forward of the 2012–14 title sides and a Champions League quarter-final run." },
-      { "playerId": "wesley-sneijder", "reason": "The playmaker of the 2013–15 title cycle." },
-      { "playerId": "gheorghe-hagi", "reason": "The Romanian playmaker of the 1990s and the club’s European breakthrough." }
+      {
+        "playerId": "didier-drogba",
+        "reason": "The forward of the 2012–14 title sides and a Champions League quarter-final run."
+      },
+      {
+        "playerId": "wesley-sneijder",
+        "reason": "The playmaker of the 2013–15 title cycle."
+      },
+      {
+        "playerId": "gheorghe-hagi",
+        "reason": "The Romanian playmaker of the 1990s and the club’s European breakthrough."
+      }
     ],
     "fenerbahce-istanbul": [
-      { "playerId": "robin-van-persie", "reason": "The Dutch forward of the 2015–18 title-chasing side." },
-      { "playerId": "mesut-ozil", "reason": "The creative midfielder of the 2021–23 revival." }
+      {
+        "playerId": "robin-van-persie",
+        "reason": "The Dutch forward of the 2015–18 title-chasing side."
+      },
+      {
+        "playerId": "mesut-ozil",
+        "reason": "The creative midfielder of the 2021–23 revival."
+      }
     ],
     "monaco": [
-      { "playerId": "thierry-henry", "reason": "The academy graduate and 1997 title winner." },
-      { "playerId": "kylian-mbappe", "reason": "The 2016–17 title star and the club’s record sale." },
-      { "playerId": "radamel-falcao", "reason": "The striker of the 2016–17 title and Champions League semi-final run." },
-      { "playerId": "james-rodriguez", "reason": "The creative breakout of the 2013–14 Champions League run." }
+      {
+        "playerId": "thierry-henry",
+        "reason": "The academy graduate and 1997 title winner."
+      },
+      {
+        "playerId": "kylian-mbappe",
+        "reason": "The 2016–17 title star and the club’s record sale."
+      },
+      {
+        "playerId": "radamel-falcao",
+        "reason": "The striker of the 2016–17 title and Champions League semi-final run."
+      },
+      {
+        "playerId": "james-rodriguez",
+        "reason": "The creative breakout of the 2013–14 Champions League run."
+      }
     ],
     "psv": [
-      { "playerId": "ronaldo-nazario", "reason": "The 1994–96 striker whose PSV spell preceded Barcelona and Inter." },
-      { "playerId": "romario", "reason": "The 1988–93 forward and a defining Eredivisie scorer." },
-      { "playerId": "ruud-van-nistelrooy", "reason": "The 1998–2001 striker and a modern PSV great." },
-      { "playerId": "ronald-koeman", "reason": "The 1988 European Cup-winning defender." }
+      {
+        "playerId": "ronaldo-nazario",
+        "reason": "The 1994–96 striker whose PSV spell preceded Barcelona and Inter."
+      },
+      {
+        "playerId": "romario",
+        "reason": "The 1988–93 forward and a defining Eredivisie scorer."
+      },
+      {
+        "playerId": "ruud-van-nistelrooy",
+        "reason": "The 1998–2001 striker and a modern PSV great."
+      },
+      {
+        "playerId": "ronald-koeman",
+        "reason": "The 1988 European Cup-winning defender."
+      }
     ],
     "feyenoord": [
-      { "playerId": "robin-van-persie", "reason": "The academy graduate and 2002 UEFA Cup winner." },
-      { "playerId": "ronald-koeman", "reason": "The defender of the 1970 European Cup-winning side." }
+      {
+        "playerId": "robin-van-persie",
+        "reason": "The academy graduate and 2002 UEFA Cup winner."
+      },
+      {
+        "playerId": "ronald-koeman",
+        "reason": "The defender of the 1970 European Cup-winning side."
+      }
     ],
     "boca-juniors": [
-      { "playerId": "diego-maradona", "reason": "The 1981–82 forward and the club’s most mythologised signing." },
-      { "playerId": "juan-roman-riquelme", "reason": "The playmaker of the 2000 and 2007 Libertadores wins." }
+      {
+        "playerId": "diego-maradona",
+        "reason": "The 1981–82 forward and the club’s most mythologised signing."
+      },
+      {
+        "playerId": "juan-roman-riquelme",
+        "reason": "The playmaker of the 2000 and 2007 Libertadores wins."
+      }
     ],
     "club-atletico-river-plate": [
-      { "playerId": "alfredo-di-stefano", "reason": "The River forward whose 1947 side became the La Máquina legend." },
-      { "playerId": "hernan-crespo", "reason": "The academy striker and 1996 Libertadores winner." }
+      {
+        "playerId": "alfredo-di-stefano",
+        "reason": "The River forward whose 1947 side became the La Máquina legend."
+      },
+      {
+        "playerId": "hernan-crespo",
+        "reason": "The academy striker and 1996 Libertadores winner."
+      }
     ],
     "everton": [
-      { "playerId": "gary-lineker", "reason": "The 1985–86 top scorer and a symbol of the club’s 1980s title side." },
-      { "playerId": "wayne-rooney", "reason": "The academy graduate and the club’s most famous modern export." }
+      {
+        "playerId": "gary-lineker",
+        "reason": "The 1985–86 top scorer and a symbol of the club’s 1980s title side."
+      },
+      {
+        "playerId": "wayne-rooney",
+        "reason": "The academy graduate and the club’s most famous modern export."
+      }
     ],
     "west-ham-united": [
-      { "playerId": "frank-lampard", "reason": "The academy midfielder and a defining graduate of the club’s youth system." },
-      { "playerId": "rio-ferdinand", "reason": "The academy defender and a model for the club’s development identity." },
-      { "playerId": "declan-rice", "reason": "The academy captain of the 2023 Conference League-winning side." }
+      {
+        "playerId": "frank-lampard",
+        "reason": "The academy midfielder and a defining graduate of the club’s youth system."
+      },
+      {
+        "playerId": "rio-ferdinand",
+        "reason": "The academy defender and a model for the club’s development identity."
+      },
+      {
+        "playerId": "declan-rice",
+        "reason": "The academy captain of the 2023 Conference League-winning side."
+      }
     ],
     "lazio": [
-      { "playerId": "pavel-nedved", "reason": "The driving midfielder of the 1999 Cup Winners’ Cup and 2000 title side." },
-      { "playerId": "hernan-crespo", "reason": "The striker of the 2000 Serie A title." },
-      { "playerId": "juan-sebastian-veron", "reason": "The playmaker of the late-1990s title challenge." }
+      {
+        "playerId": "pavel-nedved",
+        "reason": "The driving midfielder of the 1999 Cup Winners’ Cup and 2000 title side."
+      },
+      {
+        "playerId": "hernan-crespo",
+        "reason": "The striker of the 2000 Serie A title."
+      },
+      {
+        "playerId": "juan-sebastian-veron",
+        "reason": "The playmaker of the late-1990s title challenge."
+      }
     ],
     "fiorentina": [
-      { "playerId": "gabriel-batistuta", "reason": "The club’s record scorer and the symbol of the 1990s." },
-      { "playerId": "rui-costa", "reason": "The playmaker of the Batistuta era." },
-      { "playerId": "roberto-baggio", "reason": "The creative forward whose 1990s spell remains part of the club’s romantic image." }
+      {
+        "playerId": "gabriel-batistuta",
+        "reason": "The club’s record scorer and the symbol of the 1990s."
+      },
+      {
+        "playerId": "rui-costa",
+        "reason": "The playmaker of the Batistuta era."
+      },
+      {
+        "playerId": "roberto-baggio",
+        "reason": "The creative forward whose 1990s spell remains part of the club’s romantic image."
+      }
     ],
     "atalanta": [
-      { "playerId": "ademola-lookman", "reason": "The 2024 Europa League final hat-trick hero." },
-      { "playerId": "cristian-romero", "reason": "The defender of the 2020 Champions League quarter-final side." }
+      {
+        "playerId": "ademola-lookman",
+        "reason": "The 2024 Europa League final hat-trick hero."
+      },
+      {
+        "playerId": "cristian-romero",
+        "reason": "The defender of the 2020 Champions League quarter-final side."
+      }
     ],
     "sevilla": [
-      { "playerId": "sergio-ramos", "reason": "The academy graduate and captain who returned to the club in 2023." },
-      { "playerId": "dani-alves", "reason": "The right-back of the 2006 and 2007 UEFA Cup-winning sides." }
+      {
+        "playerId": "sergio-ramos",
+        "reason": "The academy graduate and captain who returned to the club in 2023."
+      },
+      {
+        "playerId": "dani-alves",
+        "reason": "The right-back of the 2006 and 2007 UEFA Cup-winning sides."
+      }
     ],
     "valencia": [
-      { "playerId": "david-villa", "reason": "The striker of the 2004 UEFA Cup and 2001–04 title era." },
-      { "playerId": "david-silva", "reason": "The playmaker of the same golden era." },
-      { "playerId": "juan-mata", "reason": "The academy graduate and 2008 Copa del Rey winner." },
-      { "playerId": "santi-cazorla", "reason": "The creative midfielder of the 2000s." }
+      {
+        "playerId": "david-villa",
+        "reason": "The striker of the 2004 UEFA Cup and 2001–04 title era."
+      },
+      {
+        "playerId": "david-silva",
+        "reason": "The playmaker of the same golden era."
+      },
+      {
+        "playerId": "juan-mata",
+        "reason": "The academy graduate and 2008 Copa del Rey winner."
+      },
+      {
+        "playerId": "santi-cazorla",
+        "reason": "The creative midfielder of the 2000s."
+      }
     ],
     "marseille": [
-      { "playerId": "didier-drogba", "reason": "The 2003–04 forward whose form took the club to the UEFA Cup final and him to Chelsea." }
+      {
+        "playerId": "didier-drogba",
+        "reason": "The 2003–04 forward whose form took the club to the UEFA Cup final and him to Chelsea."
+      }
+    ],
+    "manchester-city": [
+      {
+        "playerId": "sergio-aguero",
+        "reason": "City’s record Premier League scorer and the scorer of the 93:20 title-winning goal in 2012."
+      },
+      {
+        "playerId": "david-silva",
+        "reason": "The creative constant across four title-winning seasons and one of the defining players of the modern era."
+      },
+      {
+        "playerId": "vincent-kompany",
+        "reason": "Captain of the 2011–12 and 2018–19 title wins; his 2019 winner against Leicester is part of club folklore."
+      },
+      {
+        "playerId": "kevin-de-bruyne",
+        "reason": "The engine of the Guardiola era and joint holder of the Premier League single-season assist record."
+      },
+      {
+        "playerId": "yaya-toure",
+        "reason": "Scored 20 league goals in 2013–14 and drove the midfield through the 2011–12 and 2013–14 title wins."
+      }
+    ],
+    "atletico-madrid": [
+      {
+        "playerId": "fernando-torres",
+        "reason": "Homegrown striker, captain and scorer in the 2018 Europa League final after returning to the club."
+      },
+      {
+        "playerId": "antoine-griezmann",
+        "reason": "A central figure in the 2018 Europa League and 2021 La Liga wins and the club’s record scorer."
+      },
+      {
+        "playerId": "diego-godin",
+        "reason": "The defensive leader of Diego Simeone’s best sides and a symbol of the 2014 La Liga title."
+      },
+      {
+        "playerId": "radamel-falcao",
+        "reason": "Scored 34 goals in 2011–12 and powered the 2012 Europa League win."
+      },
+      {
+        "playerId": "diego-forlan",
+        "reason": "Won the 2010 Europa League and 2011 Copa del Rey while forming one of Europe’s best strike partnerships."
+      }
+    ],
+    "roma": [
+      {
+        "playerId": "francesco-totti",
+        "reason": "One-club symbol, the club’s record scorer and the face of Roma’s 2001 Serie A title."
+      },
+      {
+        "playerId": "cafu",
+        "reason": "The attacking right-back of the 2001 title side and a defining figure of Roma’s modern era."
+      },
+      {
+        "playerId": "gabriel-batistuta",
+        "reason": "Joined for the 2000–01 title run and gave Roma a ruthless focal point in attack."
+      },
+      {
+        "playerId": "mohamed-salah",
+        "reason": "His two seasons in Rome turned him into a Champions League-level forward before the Liverpool move."
+      },
+      {
+        "playerId": "alisson-becker",
+        "reason": "The goalkeeper whose 2017–18 season helped Roma reach the Champions League semi-final."
+      }
+    ],
+    "bayer-leverkusen": [
+      {
+        "playerId": "michael-ballack",
+        "reason": "The midfield leader of the 2001–02 Champions League final run and a defining Leverkusen captain."
+      },
+      {
+        "playerId": "florian-wirtz",
+        "reason": "The creative centre of the 2023–24 unbeaten Bundesliga title season."
+      },
+      {
+        "playerId": "kai-havertz",
+        "reason": "A academy graduate who became the team’s attacking focal point before the Chelsea move."
+      },
+      {
+        "playerId": "son-heung-min",
+        "reason": "Developed into a Champions League forward during his Leverkusen years before joining Tottenham."
+      },
+      {
+        "playerId": "hakan-calhanoglu",
+        "reason": "The set-piece and midfield anchor of the 2023–24 title side."
+      }
+    ],
+    "lyon": [
+      {
+        "playerId": "karim-benzema",
+        "reason": "A Lyon academy graduate and the attacking spearhead of the 2000s title run before Real Madrid."
+      },
+      {
+        "playerId": "michael-essien",
+        "reason": "The all-action midfielder of the 2003–04 and 2004–05 title-winning sides."
+      },
+      {
+        "playerId": "bruno-guimaraes",
+        "reason": "The midfield hub of Lyon’s 2019–20 Champions League run before the Newcastle move."
+      },
+      {
+        "playerId": "bradley-barcola",
+        "reason": "A Lyon academy graduate whose 2022–23 breakthrough led to the Paris Saint-Germain move."
+      }
+    ],
+    "lille": [
+      {
+        "playerId": "eden-hazard",
+        "reason": "The league’s outstanding attacker during Lille’s 2010–11 title season before joining Chelsea."
+      },
+      {
+        "playerId": "victor-osimhen",
+        "reason": "Scored 18 goals in 2019–20 before the Napoli move and became one of Europe’s leading strikers."
+      },
+      {
+        "playerId": "mike-maignan",
+        "reason": "The goalkeeper of the 2020–21 title side and a key part of Lille’s defensive record."
+      },
+      {
+        "playerId": "jonathan-david",
+        "reason": "Lille’s leading scorer across the 2020s and a central figure in the 2020–21 title win."
+      },
+      {
+        "playerId": "pierre-emerick-aubameyang",
+        "reason": "An academy graduate who broke through at Lille before his European scoring career."
+      }
+    ],
+    "newcastle-united": [
+      {
+        "playerId": "alan-shearer",
+        "reason": "The club’s record scorer and the defining centre-forward of the Premier League era at St James’ Park."
+      },
+      {
+        "playerId": "paul-gascoigne",
+        "reason": "A homegrown midfielder whose talent made him one of the most gifted players of his generation."
+      },
+      {
+        "playerId": "alexander-isak",
+        "reason": "The focal point of Newcastle’s return to the Champions League and the 2025 League Cup win."
+      },
+      {
+        "playerId": "bruno-guimaraes",
+        "reason": "The midfield captain and tone-setter of the post-2022 rebuild."
+      }
+    ],
+    "leicester-city": [
+      {
+        "playerId": "jamie-vardy",
+        "reason": "The striker at the heart of the 2015–16 title win and the club’s Premier League record scorer."
+      },
+      {
+        "playerId": "riyad-mahrez",
+        "reason": "The 2015–16 PFA Players’ Player of the Year and the creative edge of the title side."
+      },
+      {
+        "playerId": "ngolo-kante",
+        "reason": "The midfield destroyer of the 2015–16 title season and one of the great Premier League signings."
+      },
+      {
+        "playerId": "gary-lineker",
+        "reason": "A homegrown England striker who scored 103 goals for Leicester before the move to Everton."
+      }
+    ],
+    "flamengo": [
+      {
+        "playerId": "zico",
+        "reason": "The club’s greatest modern symbol and the creative centre of the 1981 Copa Libertadores and Intercontinental Cup wins."
+      },
+      {
+        "playerId": "romario",
+        "reason": "A prolific scorer across his spells at Flamengo and a defining Brazilian forward of his era."
+      },
+      {
+        "playerId": "ronaldinho",
+        "reason": "Returned to Brazil with Flamengo in 2011 and brought a global spotlight back to the club."
+      },
+      {
+        "playerId": "vinicius-junior",
+        "reason": "A Flamengo academy graduate whose 2017 breakthrough led to Real Madrid."
+      },
+      {
+        "playerId": "garrincha",
+        "reason": "The legendary winger who closed his career at Flamengo in 1968–69."
+      }
+    ],
+    "schalke-04": [
+      {
+        "playerId": "manuel-neuer",
+        "reason": "A Schalke academy graduate and the goalkeeper of the 2010–11 Champions League semi-final run."
+      },
+      {
+        "playerId": "raul-gonzalez",
+        "reason": "The Spanish forward who became a fan favourite during Schalke’s 2010–11 Champions League run."
+      },
+      {
+        "playerId": "mesut-ozil",
+        "reason": "A Schalke academy graduate who broke into the first team before his move to Werder Bremen."
+      },
+      {
+        "playerId": "leroy-sane",
+        "reason": "A Schalke academy graduate whose breakthrough earned the move to Manchester City."
+      }
+    ],
+    "real-sociedad": [
+      {
+        "playerId": "xabi-alonso",
+        "reason": "A Real Sociedad academy graduate and the deep-lying midfielder of the early 2000s before Liverpool."
+      },
+      {
+        "playerId": "antoine-griezmann",
+        "reason": "Developed at Real Sociedad before becoming one of Europe’s leading forwards."
+      },
+      {
+        "playerId": "david-silva",
+        "reason": "Returned to La Liga with Real Sociedad and became a leader of the 2020s side."
+      },
+      {
+        "playerId": "martin-odegaard",
+        "reason": "His loan spell in San Sebastián relaunched his senior career before the Arsenal move."
+      },
+      {
+        "playerId": "alexander-isak",
+        "reason": "The Swedish striker whose Real Sociedad goals earned the Newcastle move."
+      }
+    ],
+    "southampton": [
+      {
+        "playerId": "alan-shearer",
+        "reason": "Broke through at Southampton before becoming the Premier League’s record scorer."
+      },
+      {
+        "playerId": "gareth-bale",
+        "reason": "A Southampton academy graduate whose move to Tottenham launched a Champions League career."
+      },
+      {
+        "playerId": "virgil-van-dijk",
+        "reason": "The defensive leader of Southampton’s mid-2010s rise before the Liverpool move."
+      },
+      {
+        "playerId": "sadio-mane",
+        "reason": "His Southampton form earned the Liverpool move and a Champions League-winning career."
+      }
+    ],
+    "leeds-united": [
+      {
+        "playerId": "eric-cantona",
+        "reason": "The French forward whose brief Leeds spell preceded the move to Manchester United."
+      },
+      {
+        "playerId": "rio-ferdinand",
+        "reason": "The defender whose Leeds years made him a Champions League and England regular."
+      },
+      {
+        "playerId": "raphinha",
+        "reason": "The Brazilian winger whose Leeds form earned the Barcelona move."
+      }
     ]
   }
 }

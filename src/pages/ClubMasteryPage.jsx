@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
-import GameShell, { SideCard, GameProgress, GameFeedback, GameResult, GameLinks } from '../components/games/GameShell.jsx';
+import GameShell, { SideCard, GameProgress, GameFeedback, GameResult, GameLinks, GameEntityLink } from '../components/games/GameShell.jsx';
 import ShareResult from '../components/games/ShareResult.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import { Button } from '../components/ui/Button.jsx';
@@ -229,6 +229,7 @@ export default function ClubMasteryPage() {
                 <div key={item.id} className={styles.dailySummaryItem}>
                   <div className={styles.dailySummaryRow}><span>{index + 1}. {item.prompt}</span><span>{answers[index]?.correct ? 'Correct' : 'Incorrect'} · {TYPE_LABEL[item.type] || 'Question'}</span></div>
                   <p className={styles.dailyExplanation}>{item.explanation}</p>
+                  <GameEntityLink entity={item.entity} />
                 </div>
               ))}
             </div>
@@ -253,7 +254,7 @@ export default function ClubMasteryPage() {
                   );
                 })}
               </div>
-              {answer ? <GameFeedback correct={answer.correct} title={answer.correct ? 'Correct' : 'Not quite'}><p>{question.explanation}</p></GameFeedback> : null}
+              {answer ? <GameFeedback correct={answer.correct} title={answer.correct ? 'Correct' : 'Not quite'}><p>{question.explanation}</p><GameEntityLink entity={question.entity} /></GameFeedback> : null}
               <div className={styles.questionActions}>
                 <button type="button" className={styles.hintButton} onClick={changeClub}>Change club</button>
                 {answer ? <Button variant="primary" onClick={advance}>{current + 1 >= questions.length ? 'See result' : 'Next question'}</Button> : <span className={styles.dailyCountdown}>Select an option to continue</span>}

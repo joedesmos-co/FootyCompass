@@ -6,7 +6,7 @@ The site treated a player’s latest recorded season club as if it were a curren
 
 ## Current model
 
-- `src/data/currentSquads.json` contains **dated, official current squads** for 23 clubs.
+- `src/data/currentSquads.json` contains **dated, official current squads** for **60 clubs**.
 - Every club entry stores a source id, retrieval date, coverage label and the official source URL.
 - A player is shown as current only when the official squad page lists them.
 - `src/lib/squads.js` exposes the current-squad lookup, the player’s verified current club, former players and curated legends.
@@ -15,22 +15,25 @@ The site treated a player’s latest recorded season club as if it were a curren
 
 ## Imported clubs (as of 3 December 2026)
 
-Premier League official squad pages: Arsenal, Aston Villa, Bournemouth, Brentford, Brighton, Chelsea, Coventry City, Crystal Palace, Everton, Fulham, Hull City, Ipswich Town, Leeds United, Liverpool, Manchester City, Manchester United, Newcastle United, Nottingham Forest, Sunderland, Tottenham Hotspur.
-
-Official club pages: Inter Miami CF, FC Barcelona, Real Madrid.
+- **Premier League (20):** Arsenal, Aston Villa, AFC Bournemouth, Brentford, Brighton & Hove Albion, Chelsea, Coventry City, Crystal Palace, Everton, Fulham, Hull City, Ipswich Town, Leeds United, Liverpool, Manchester City, Manchester United, Newcastle United, Nottingham Forest, Sunderland, Tottenham Hotspur.
+- **La Liga (18):** FC Barcelona, Real Madrid, Villarreal, Atlético de Madrid, Sevilla, Real Sociedad, UD Las Palmas, Valencia, Levante, CD Leganés, RCD Espanyol, RCD Mallorca, Celta, Getafe, Rayo Vallecano, Girona, Real Betis, Real Oviedo.
+- **Bundesliga (9):** FC Bayern München, Borussia Dortmund, VfB Stuttgart, TSG Hoffenheim, Bayer Leverkusen, Eintracht Frankfurt, Borussia Mönchengladbach, SV Werder Bremen, FC Schalke 04.
+- **Ligue 1 (9):** Olympique de Marseille, Paris Saint-Germain, Stade Rennais, LOSC Lille, Olympique Lyonnais, Toulouse, OGC Nice, Angers SCO, AS Monaco.
+- **Serie A (3):** AC Milan, Inter Milan, Juventus.
+- **Other (1):** Inter Miami CF.
 
 Each entry is labelled **verified-official-partial**. Coverage can lag transfers and does not claim to be a live registration feed.
 
 ## Coverage
 
-- **23 clubs** with official, dated squads.
-- **691 squad entries** imported.
-- **51 entries** match a FootyCompass player profile and link to it.
+- **60 clubs** with official, dated squads.
+- **1,884 squad entries** imported.
+- **82 entries** match a FootyCompass player profile and link to it.
 - The remaining official squad entries are displayed without a profile link rather than being forced onto a mismatched player.
 
 ## Legends
 
-`src/data/clubLegends.json` contains **34 clubs** with editorially justified selections. Every entry has a reason. A club without a curated list shows a clear “not yet curated” state; it is not filled with an arbitrary rating.
+`src/data/clubLegends.json` contains **47 clubs** and **182 curated entries**. Every entry has a written reason. A club without a curated list shows a clear “not yet curated” state; it is not filled with an arbitrary rating.
 
 ## Refresh process
 
@@ -40,7 +43,7 @@ node scripts/import-current-squads.mjs
 
 The importer:
 
-1. reads official Premier League / club squad pages with a rate-limited headless browser;
+1. reads official league and club squad pages with a rate-limited headless browser or documented public endpoint;
 2. parses positions, shirt numbers and nationalities where the page provides them;
 3. matches only exact player names or a small explicit alias list;
 4. preserves a previous successful squad when a page fails;
@@ -48,10 +51,19 @@ The importer:
 
 No current squad is inferred from a historical spell. No restricted source is used.
 
+## Source notes
+
+- Premier League squad pages and the league’s public player service are used for official squad and season data. The factual totals are attributed. Commercial redistribution permission has not been confirmed and should be reviewed before launch.
+- La Liga’s public team service is used for current squads. It exposes a public subscription key in the league site’s own requests. Only factual squad fields are stored.
+- Bundesliga and Ligue 1 pages are read as public official league pages. Only name, position, shirt number and nationality fields that the page displays are stored.
+- AC Milan, Inter and Juventus squads come from the clubs’ own official team pages.
+- No images, article text or badge artwork are copied from these sources.
+
 ## Limitations
 
-- Coverage is partial: 23 of 125 indexable clubs.
+- Coverage is partial: 60 of 125 indexable clubs.
 - A club with no entry is labelled unverified, not empty.
 - The pages are snapshots, not live feeds.
 - Some official squad pages do not expose nationality; it is left blank rather than guessed.
 - Player matching is deliberately conservative. An unmatched official player is still listed.
+- A squad presence is not a claim about contract length, loan status or future availability.

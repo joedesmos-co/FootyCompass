@@ -19,8 +19,8 @@ export function stripOption(value) {
   return value.replace(/^[A-D]\s*/, '').replace(/\s+/g, ' ').trim();
 }
 
-export function findCareerPlayer(clubNames) {
-  return data.players.find((player) => {
+export function findCareerPlayer(clubNames, pool = data.players) {
+  return pool.find((player) => {
     const names = player.spells.map((spell) => spell.clubName);
     let index = 0;
     for (const club of clubNames) {

@@ -17,9 +17,11 @@ The site is now a stronger private-beta candidate, but it is **not** ready for a
 - The default scope is the domestic league where a league row exists; the scope is named above the numbers.
 - League-only assists are never added to all-competition appearances or goals.
 - A dash means “not recorded for this scope”, not zero.
-- Official overlays now cover **6 players**:
+- Official overlays now cover **121 players**:
   - Lionel Messi — 2026 MLS regular season: 31 apps, 26 goals, 17 assists (Inter Miami official).
-  - Erling Haaland, Mohamed Salah, Bukayo Saka, Declan Rice, Virgil van Dijk — 2025–26 Premier League apps, goals, assists and minutes (Premier League official).
+  - **120 Premier League players** with validated league-only season stats: appearances, goals, assists, minutes, starts, cards and goalkeeper clean sheets/goals conceded. **115** have verified assists and **120** verified minutes.
+  - The Premier League adapter reads the league’s own public player service and validates every id against birth year and nationality. Archived Wikidata ids were rejected after they produced mismatched players.
+- When a verified league row is newer than the source’s all-club total, the profile labels the all-club row **Source total · not reconciled** instead of forcing the totals to agree.
 - Every season source stores its URL, publisher, licence note, coverage and retrieval date.
 - A scope comparison card shows league vs all-competition totals when they differ.
 - The full 307-player audit is in `docs/STATISTICS_AUDIT.md` and `qa/player-stats-audit.json`.
@@ -28,12 +30,12 @@ The Messi example is documented in `docs/INDEPENDENT_VERIFICATION.md`. The old 3
 
 ### 2. Current squads are separate from former players
 
-- **23 clubs** have dated, official current squads from Premier League club pages or official club pages (Inter Miami, Barcelona, Real Madrid).
-- **691 squad entries** imported; **51** match a FootyCompass profile and link to it.
+- **60 clubs** have dated, official current squads from official league or club pages: 20 Premier League, 18 La Liga, 9 Bundesliga, 9 Ligue 1, 3 Serie A and Inter Miami.
+- **1,884 squad entries** imported; **82** match a FootyCompass profile and link to it.
 - Club profiles separate **Current Squad**, **Former Players** and **Legends**.
 - Current squad lists show the source, retrieval date and partial-coverage warning.
 - Former-player views support search, position, era and nationality filters.
-- **34 clubs** have curated legends with a written reason for each selection.
+- **47 clubs** have curated legends with a written reason for each selection.
 - Player profiles say **Current club · verified squad, date** only when the official roster confirms it; otherwise they say **Latest season club · not verified current** or **Last recorded club · not verified current**.
 
 Full method: `docs/CURRENT_SQUADS.md`.
@@ -43,9 +45,9 @@ Full method: `docs/CURRENT_SQUADS.md`.
 - Added a production **Barlow Condensed** display face for headlines, game prompts, numbers and club names.
 - Club pages use club-specific primary colours for the hero rule and title underline.
 - Homepage hero now leads with a real, scoped Messi statistical card instead of an unscoped fixture.
-- Added a career appearance/goal chart to player profiles.
+- Added a career appearance/goal/assist chart to player profiles and extra official metric chips for starts, cards and goalkeeping.
 - Career spells are now an interactive selector with overlap/inferred-date notes.
-- Added My Club, a personal return path, to the homepage and header.
+- Added a dedicated **My Club** destination that connects the verified squad, legends, guide, history, Club Mastery progress and saved XI. It appears on the homepage and in the header before and after a club is chosen.
 - Added restrained game sound (off by default), answer/reveal transitions, and reduced-motion support.
 
 ### 4. Games have real loops
@@ -54,7 +56,7 @@ Full method: `docs/CURRENT_SQUADS.md`.
 |---|---|---:|
 | Career Guess | Start with 2–4 clubs, reveal more at a score cost, guess with 2–4 attempts, comparison feedback, local streak | 208 careers; 126 Easy / 154 Normal / 70 Hard |
 | Mystery Player | Start with 1–3 clues, pay for more, limited guesses, comparison feedback, hint costs, local streak | 281 players; 187 Easy / 168 Normal / 84 Hard |
-| Club Mastery | Beginner / Intermediate / Expert levels, local best scores, honours, managers, rivalries, title seasons, stadium, founding year and supporter culture | 53 supported clubs |
+| Club Mastery | Beginner / Intermediate / Expert levels, local best scores, honours, managers, rivalries, title seasons, stadium, founding year and supporter culture; answer links to player/club profiles | 53 supported clubs |
 | Daily Challenge | Deterministic five-question set, club-honour/home-ground variants, 3/5 streak threshold, personal best, spoiler-free share | 5/day |
 
 ### 5. My Club and differentiation
@@ -73,43 +75,43 @@ Full method: `docs/CURRENT_SQUADS.md`.
 | Useful club profiles | 100 | **125 indexable** |
 | Leagues | 12 | **12** |
 | Original club guides | 40 | **40** |
-| Portraits | >90% | **91.5%** |
-| Sourced career tables | >90% | **93.5%** |
-| Current squads | — | **23 clubs / 691 entries** |
-| Curated legends lists | — | **34 clubs** |
-| Official stat overlays | — | **6 players** |
+| Portraits | >90% | **98.4% (302/307)** |
+| Sourced career tables | >90% | **93.5% (287/307)** |
+| Current squads | 60 | **60 clubs / 1,884 entries** |
+| Curated legends lists | >34 | **47 clubs / 182 entries** |
+| Official stat overlays | 100 assists / 75 minutes | **115 assists / 120 minutes (121 players)** |
 
 ## QA evidence
 
 | Check | Result |
 |---|---|
-| Production build | **561 routes, 522 indexable, 561/561 prerendered** |
+| Production build | **562 routes, 523 indexable, 562/562 prerendered** |
 | Full Playwright matrix | **405 passed, 25 skipped, 0 failed** across 430 cases and five projects |
-| Static site audit | **0 errors, 0 warnings**, 22,325 internal links, 0 missing, 154 external links |
+| Static site audit | **0 errors, 0 warnings**, 23,449 internal links, 0 missing, 158 external links |
 | Duplicate titles / descriptions | 0 / 0 |
 | JSON-LD errors | 0 |
-| axe-core | 0 WCAG A/AA violations across 6 surfaces |
+| axe-core | 0 WCAG A/AA violations across 8 surfaces |
 | Production dependency audit | 0 vulnerabilities |
-| Sitemap | 522 indexable URLs |
+| Sitemap | 523 indexable URLs |
 
 The 25 skips are intentional device/feature conditionals (touch-only, browser-specific export and isolated-context daily share).
 
 ## Performance snapshot
 
-- Player directory first page: ~225 KB after 96px thumbnails and pagination.
-- Home: ~2.6 MB raw / data-heavy snapshot; main app chunk is route-split.
-- Player profile: statistics route chunk is lazy-loaded; gzip ~125 KB.
+- Player directory first page: ~273 KB after 96px thumbnails and pagination.
+- Home: ~2.9 MB raw / image- and data-heavy snapshot; main app chunk is route-split.
+- Player profile: statistics route chunk is lazy-loaded; gzip ~145 KB after the larger official overlay snapshot.
 - Club profile: lazy route chunk; gzip ~43 KB.
 - No horizontal overflow at Pixel 7 width on home, player directory, player profile, club profile or XI builder.
 - Local lab numbers only; no field Lighthouse/CrUX run yet.
 
 ## Remaining limitations
 
-1. **Only 6 players have official assists/minutes overlays.** Most profiles still show a dash for assists/minutes. This is honest, not complete.
+1. **120 players have official Premier League overlays; other leagues remain thinner.** Most non-PL profiles still show a dash for assists/minutes. This is honest, not complete.
 2. **20 players have no compatible career table.**
-3. **26 players have no accepted portrait.**
-4. **Current squads cover 23 of 125 clubs.** The rest are labelled unverified.
-5. **Legends lists cover 34 clubs.** Other clubs show a clear “not yet curated” state.
+3. **5 players have no accepted portrait** (Kevin De Bruyne, Hernán Crespo, Mapi León, Kenan Yıldız, Michel Platini).
+4. **Current squads cover 60 of 125 clubs.** The rest are labelled unverified.
+5. **Legends lists cover 47 clubs.** Other clubs show a clear “not yet curated” state.
 6. **29 club profiles have no mapped OpenFootball season record.**
 7. **70 club profiles have no stadium photograph.**
 8. **No official crest licence.** Original monograms remain; `docs/CREST_LICENSING.md` records the investigation.

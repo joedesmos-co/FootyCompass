@@ -161,6 +161,7 @@ export default function ClubPage() {
                       </div>
                       <div className={styles.heroActions}>
                         <button type="button" className={isMyClub ? styles.myClubActive : styles.myClubButton} onClick={() => { const next = !isMyClub; setIsMyClub(next); setMyClubId(next ? club.id : null); }} aria-pressed={isMyClub}>{isMyClub ? 'Your club ✓' : 'Set as my club'}</button>
+                        {isMyClub ? <Link to="/my-club" className={styles.heroActionLink}>My Club home →</Link> : null}
                         <Link to={`/play/club-mastery?club=${club.id}`} className={styles.heroActionLink}>Test your knowledge</Link>
                         <Link to={`/tools/xi-builder?club=${club.id}`} className={styles.heroActionLink}>Build a club XI</Link>
                       </div>

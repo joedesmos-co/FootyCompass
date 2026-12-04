@@ -74,6 +74,7 @@ test.describe('expanded data coverage', () => {
     await expect(page.getByText('35', { exact: true }).first()).toBeVisible();
     await expect(page.getByText('27', { exact: true }).first()).toBeVisible();
     await expect(page.getByText('8', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('2,958', { exact: true }).first()).toBeVisible();
     await page.getByRole('tab', { name: 'Statistics' }).click();
     await expect(page.locator('img[src="/images/players/erling-haaland.jpg"]')).toBeVisible();
     await expect(page.getByText('419').first()).toBeVisible();
@@ -140,7 +141,7 @@ test.describe('expanded data coverage', () => {
   });
 
   test('a club without a verified squad says so', async ({ page }) => {
-    await page.goto('/clubs/atletico-madrid');
+    await page.goto('/clubs/al-nassr');
     await waitForApp(page);
     await page.getByRole('tab', { name: 'Players' }).click();
     await page.getByRole('tab', { name: /Current squad/ }).click();
@@ -190,7 +191,7 @@ test.describe('expanded cohort and guides', () => {
   });
 
   test('a club without a guide shows a useful fallback', async ({ page }) => {
-    await page.goto('/clubs/atletico-madrid');
+    await page.goto('/clubs/al-nassr');
     await waitForApp(page);
     await page.getByRole('tab', { name: 'History' }).click();
     await expect(page.getByText('Recorded identity').first()).toBeVisible();

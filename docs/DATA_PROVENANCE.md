@@ -24,8 +24,8 @@ No Transfermarkt, Getty, Shutterstock, FotMob, EA/FC, club-site or search-engine
 | Dated club spells | 1,556 |
 | Women players | 35 |
 | Original articles | 54 (40 club guides, 6 history, 8 beginner) |
-| Indexable routes | 522 |
-| Total prerendered routes | 561 |
+| Indexable routes | 523 |
+| Total prerendered routes | 562 |
 | Overlapping spells flagged | 264 |
 | Conflicting source statements excluded | 3 |
 | Club-season records | 130 clubs / 30,515 matches |

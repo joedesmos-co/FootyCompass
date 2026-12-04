@@ -12,10 +12,19 @@ test.describe('games', () => {
     }
     const clubTexts = await page.locator('[class*="clueClub"]').allInnerTexts();
     const clubs = clubTexts.map((text) => text.split(' · ')[0].trim());
-    const player = findCareerPlayer(clubs);
+    const nationButton = page.getByRole('button', { name: 'Reveal nationality' });
+    if (await nationButton.count() && await nationButton.isEnabled()) await nationButton.click();
+    const birthButton = page.getByRole('button', { name: 'Reveal birth year' });
+    if (await birthButton.count() && await birthButton.isEnabled()) await birthButton.click();
+    const hintButtons = await page.locator('[class*="hintRow"] button').allInnerTexts();
+    const hintNation = hintButtons[0]?.trim();
+    const hintBirth = Number((hintButtons[2]?.match(/\d{4}/) || [])[0]) || null;
+    const { data } = await import('./helpers.js');
+    const hintedPool = data.players.filter((candidate) => (!hintNation || candidate.nationality === hintNation) && (!hintBirth || candidate.birthYear === hintBirth));
+    const player = findCareerPlayer(clubs, hintedPool) || findCareerPlayer(clubs);
     expect(player).toBeTruthy();
     const shape = page.getByRole('button', { name: 'Reveal career shape' });
-    if (await shape.count()) await shape.click();
+    if (await shape.count() && await shape.isEnabled()) await shape.click();
     await page.locator('#answer-input').fill('zzzz not a player');
     await page.getByRole('button', { name: 'Submit answer' }).click();
     await expect(page.locator('[class*="feedbackTitle"]')).toContainText(/not quite/i);

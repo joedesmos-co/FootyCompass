@@ -5,7 +5,7 @@ Use this checklist for the first controlled tester group. Record the device, bro
 ## Before inviting testers
 
 - [ ] `npm run lint` passes.
-- [ ] `npm run build` completes and reports `Prerendered 561/561 routes` (or the current route total).
+- [ ] `npm run build` completes and reports `Prerendered 562/562 routes` (or the current route total).
 - [ ] `npx playwright test` completes with 0 failures.
 - [ ] `node scripts/audit-site.mjs` reports 0 errors.
 - [ ] `npm run data:coverage` writes `qa/data-coverage.json` with the expected counts.
@@ -140,7 +140,7 @@ For each issue, include:
 
 ## Known limitations to tell testers
 
-- 26 players still use the original type fallback instead of a portrait.
+- 5 players still use the original type fallback instead of a portrait.
 - 20 players have no compatible club-season table.
 - 85 club profiles have no dedicated fan guide; the tab now explains that rather than showing an empty panel.
 - Club positions are calculated from match files; they are not official standings where head-to-head or playoffs apply.

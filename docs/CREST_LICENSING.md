@@ -5,7 +5,7 @@ Status: **not licensed; no official crests used**
 
 ## Current position
 
-FootyCompass uses original circular monograms for clubs. No official club crest, badge, wordmark or league logo is stored, served, exported or used in social images.
+FootyCompass uses original colour marks and monograms for clubs. No official club crest, badge, wordmark or league logo is stored, served, exported or used in social images.
 
 This is deliberate. A crest is usually protected by more than one right:
 

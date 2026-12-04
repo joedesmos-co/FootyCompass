@@ -100,7 +100,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 - Daily game: five answers, feedback, full-time result, answer review and replay.
 - XI builder: place a player, change formation, save, fill all eleven and export a PNG (Chromium desktop).
 - Universal search and mobile menu navigation.
-- axe-core scan of the design-lab index and all five culture surfaces; 0 WCAG A/AA violations.
+- axe-core scan of home, My Club, sources, player, club, XI builder, daily and a club guide; 0 WCAG A/AA violations across eight surfaces.
 
 ### `screenshots.spec.js`
 - Desktop: home, explore, player, club, play, XI builder, learn, club guide, sources.
@@ -113,7 +113,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **405 passed, 25 skipped, 0 failed** across 430 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite and the Football Culture suite, both included in the combined total. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
+Latest full run: **405 passed, 25 skipped, 0 failed** across 430 cases and five projects. Production build: **562/562 routes prerendered, 523 indexable**. Static audit: **0 errors, 0 warnings, 23,449 internal links, 0 missing**. axe-core: **0 violations across 8 surfaces**. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite and the Football Culture suite, both included in the combined total. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
 
 Expected skips:
 

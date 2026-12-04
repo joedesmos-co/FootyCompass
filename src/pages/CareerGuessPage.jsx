@@ -36,7 +36,7 @@ export default function CareerGuessPage() {
   const [difficulty, setDifficulty] = useState('normal');
   const [seed, setSeed] = useState(() => Date.now());
   const recentRef = useRef(readJson(STORAGE_KEYS.careerRecent, []));
-  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.careerStreak, { current: 0, best: 0 }));
+  const [streak, setStreak] = useState(() => readJson(STORAGE_KEYS.careerStreak, { current: 0, best: 0, bestScore: 0 }));
   const round = useMemo(() => createRandomCareerRound(seed, difficulty, recentRef.current), [seed, difficulty]);
   const player = getPlayer(round.playerId);
   const config = DIFFICULTIES[difficulty];
@@ -71,7 +71,7 @@ export default function CareerGuessPage() {
     writeJson(STORAGE_KEYS.careerRecent, ids);
     setStreak((previous) => {
       const current = won ? (previous.current || 0) + 1 : 0;
-      const next = { current, best: Math.max(previous.best || 0, current) };
+      const next = { current, best: Math.max(previous.best || 0, current), bestScore: won ? Math.max(previous.bestScore || 0, score) : (previous.bestScore || 0) };
       writeJson(STORAGE_KEYS.careerStreak, next);
       return next;
     });
@@ -173,6 +173,7 @@ export default function CareerGuessPage() {
               <div className={styles.dailySummary}>
                 <div className={styles.dailySummaryRow}><span>Current streak</span><span>{streak.current || 0}</span></div>
                 <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0}</span></div>
+                <div className={styles.dailySummaryRow}><span>Best score</span><span>{streak.bestScore || 0}/100</span></div>
                 <div className={styles.dailySummaryRow}><span>Score potential</span><span>{score}/100</span></div>
               </div>
               <p className={styles.dailyResultNote}>A win extends the streak; a lost round resets it. Stored only in this browser.</p>
@@ -216,7 +217,7 @@ export default function CareerGuessPage() {
 
         {status === 'playing' ? (
           <>
-            <GameProgress current={wrongAttempts} total={config.attempts} score={wrongAttempts} label="Attempt" />
+            <GameProgress current={wrongAttempts} total={config.attempts} score={score} caption={`${config.attempts - wrongAttempts} attempt${config.attempts - wrongAttempts === 1 ? '' : 's'} left · ${score} pts potential`} label="Attempt" />
             <AnswerForm
               value={guess}
               onChange={setGuess}

@@ -75,7 +75,7 @@ export default function SiteHeader() {
               <span className={styles.searchLabel}>Search</span>
             </button>
             <kbd className={styles.kbd} aria-hidden="true">{isMac ? '⌘' : 'Ctrl'} K</kbd>
-            {myClub ? <Link to={`/clubs/${myClub.id}`} className={styles.myClubLink}><ClubMark club={myClub} size={22} /><span>{myClub.shortName || myClub.name}</span></Link> : null}
+            {myClub ? <Link to="/my-club" className={styles.myClubLink}><ClubMark club={myClub} size={22} /><span>{myClub.shortName || myClub.name}</span></Link> : <Link to="/my-club" className={styles.myClubLink} aria-label="Choose My Club"><span aria-hidden="true">＋</span><span>My Club</span></Link>}
             <Link to="/play/daily" className={styles.dailyLink}>
               <span className={styles.dailyDot} aria-hidden="true" />
               Daily
@@ -110,7 +110,10 @@ export default function SiteHeader() {
               <span>Search the football world</span>
               <span aria-hidden="true">↗</span>
             </button>
-            {myClub ? <Link to={`/clubs/${myClub.id}`} className={styles.mobileDaily} onClick={() => setMenuOpen(false)}><ClubMark club={myClub} size={24} /><span>My club · {myClub.shortName || myClub.name}</span></Link> : null}
+            <Link to="/my-club" className={styles.mobileDaily} onClick={() => setMenuOpen(false)}>
+              {myClub ? <ClubMark club={myClub} size={24} /> : <span aria-hidden="true">＋</span>}
+              <span>{myClub ? `My club · ${myClub.shortName || myClub.name}` : 'Choose My Club'}</span>
+            </Link>
             <Link to="/play/daily" className={styles.mobileDaily} onClick={() => setMenuOpen(false)}>
               <span className={styles.dailyDot} aria-hidden="true" />
               Today’s daily challenge

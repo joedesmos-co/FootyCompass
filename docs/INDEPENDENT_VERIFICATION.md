@@ -139,3 +139,34 @@ The profile no longer presents the all-competition figure as the default without
 - stores the official source URL, retrieval date and coverage in the statistics overlay.
 
 The same model now carries official 2025–26 Premier League assists and minutes for Haaland, Salah, Saka, Rice and Van Dijk. All 307 players were audited in `docs/STATISTICS_AUDIT.md`; 26 still have no portrait, 20 have no compatible career table, and most players still lack verified assists/minutes. Those gaps are labelled rather than estimated.
+
+## Floodlight addendum — official Premier League overlay
+
+The December 2026 pass replaced hand-written Premier League examples with a reproducible import from the league’s own public player-statistics service.
+
+### Mapping checks
+
+- The archived Wikidata property `P12539` was rejected after spot checks showed it points to old league ids (for example, its id for Harry Kane resolved to a different retired player).
+- The replacement map is built from the league’s own season rosters for 2008–2026.
+- A candidate id is accepted only when the player’s birth year is within one year and/or nationality agrees. Twenty ambiguous short names were resolved with a reviewed alias file (`scripts/pl-player-aliases.json`).
+- 120 of 122 players with Premier League rows were mapped. Thierry Henry and Landon Donovan remain unmapped because the league’s roster service does not list their short loan spells; their league assists remain unavailable rather than guessed.
+
+### Spot checks against the league source
+
+| Player | Season | Apps | Goals | Assists | Minutes | Result |
+|---|---|---:|---:|---:|---:|---|
+| Erling Haaland | 2025–26 | 35 | 27 | 8 | 2,958 | Match |
+| Mohamed Salah | 2024–25 | 38 | 29 | 18 | 3,377 | Match |
+| Harry Kane | 2022–23 | 38 | 30 | 3 | 3,406 | Match |
+| Kevin De Bruyne | 2019–20 | 35 | 13 | 20 | 2,798 | Match; equals the 20-assist record |
+| Son Heung-min | 2021–22 | 35 | 23 | 7 | 3,019 | Match |
+| Frank Lampard | 2009–10 | 36 | 22 | 14 | 3,220 | Match |
+| Virgil van Dijk | 2018–19 | 38 | 4 | 2 | 3,385 | Match |
+
+### Data correction
+
+- **Marcel Desailly:** a Wikidata-derived youth spell carried `1958-01-01`, his birth year, rather than a football date. It was corrected to **1986-01-01** (Nantes). The homepage “longest senior career” calculation now excludes youth spells and any start before birth year + 15, so a malformed youth row cannot become a false record.
+
+### Licence caveat
+
+The Premier League overlay is factual data attributed to the league. Its terms do not clearly permit commercial redistribution. This is acceptable for the private beta but must be reviewed before a public commercial launch.

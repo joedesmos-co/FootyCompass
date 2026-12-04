@@ -3,7 +3,7 @@ import Seo from '../components/layout/Seo.jsx';
 import SearchBar from '../components/ui/SearchBar.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import CountryFlag from '../components/ui/CountryFlag.jsx';
-import { getClub, getClubPlayers, getDatasetStats, getPlayer } from '../lib/football.js';
+import { getClub, getClubPlayers, getClubProfileClubs, getDatasetStats, getPlayer, players } from '../lib/football.js';
 import homeSpotlight from '../data/homeSpotlight.json';
 import MyClubCard from '../components/football/MyClubCard.jsx';
 import { getFormation } from '../lib/formations.js';
@@ -32,6 +32,21 @@ export default function HomePage() {
   const beginner = beginnerGuides[0];
   const highlights = [guide, history, beginner].filter(Boolean);
   const goalsPerMatch = messiLeague?.apps ? (messiLeague.goals / messiLeague.apps).toFixed(2) : '—';
+  const decorated = [...players]
+    .map((player) => ({ player, total: (player.honours || []).reduce((sum, honour) => sum + (honour.count || 1), 0) }))
+    .sort((a, b) => b.total - a.total || a.player.name.localeCompare(b.player.name))[0];
+  const longest = [...players]
+    .map((player) => {
+      const senior = (player.spells || []).filter((spell) => spell.start && !spell.likelyYouth && (!player.birthYear || Number(spell.start.slice(0, 4)) >= player.birthYear + 15));
+      if (!senior.length) return null;
+      const first = Number(senior[0].start.slice(0, 4));
+      const open = senior.some((spell) => spell.ongoing);
+      const last = open ? new Date().getFullYear() : Math.max(...senior.map((spell) => Number((spell.end || spell.start || '').slice(0, 4)) || first));
+      return { player, first, last, span: last - first, firstClub: senior[0].clubName, open };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.span - a.span || a.player.name.localeCompare(b.player.name))[0];
+  const deepestClub = [...getClubProfileClubs()].sort((a, b) => (b.playerCount || 0) - (a.playerCount || 0) || a.name.localeCompare(b.name))[0];
   const paths = [
     { label: 'Players', to: '/explore/players', meta: `${stats.players} careers`, copy: 'Browse sourced careers, clubs and positions.' },
     { label: 'Clubs', to: '/explore/clubs', meta: `${stats.clubs} profiles`, copy: 'Identity, grounds, honours and the players in coverage.' },
@@ -106,6 +121,44 @@ export default function HomePage() {
       <section className={styles.myClubSection}>
         <div className="container">
           <MyClubCard />
+        </div>
+      </section>
+
+      <section className={styles.recordSection}>
+        <div className="container">
+          <div className={styles.sectionIntro}>
+            <div><span className="eyebrow">Record book</span><h2>The record book.</h2></div>
+            <p>Three placed to begin: the most decorated record in coverage, the longest documented career and the deepest club register.</p>
+          </div>
+          <div className={styles.recordGrid}>
+            {decorated ? (
+              <Link to={`/players/${decorated.player.id}`} className={styles.recordCard}>
+                <span className={styles.recordNumber}>01</span>
+                <span className={styles.recordLabel}>Most decorated in coverage</span>
+                <strong>{decorated.player.name}</strong>
+                <p>{decorated.total} recorded honour{decorated.total === 1 ? '' : 's'} in the dataset. Counts are the source’s own rows, not a claim to a complete medal cabinet.</p>
+                <span className={styles.recordLink}>Open profile →</span>
+              </Link>
+            ) : null}
+            {longest ? (
+              <Link to={`/players/${longest.player.id}`} className={styles.recordCard}>
+                <span className={styles.recordNumber}>02</span>
+                <span className={styles.recordLabel}>Longest dated career</span>
+                <strong>{longest.player.name}</strong>
+                <p>{longest.first}–{longest.open ? 'present' : longest.last}. {longest.span} recorded years across a senior career that starts with {longest.firstClub}.</p>
+                <span className={styles.recordLink}>Read the career →</span>
+              </Link>
+            ) : null}
+            {deepestClub ? (
+              <Link to={`/clubs/${deepestClub.id}`} className={styles.recordCard}>
+                <span className={styles.recordNumber}>03</span>
+                <span className={styles.recordLabel}>Deepest club register</span>
+                <strong>{deepestClub.name}</strong>
+                <p>{deepestClub.playerCount} players in FootyCompass coverage. A deep register is not the same as a complete squad history.</p>
+                <span className={styles.recordLink}>Explore the club →</span>
+              </Link>
+            ) : null}
+          </div>
         </div>
       </section>
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:22:41.607Z",
+  "generatedAt": "2026-12-04T03:57:49.129Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -21,8 +21,8 @@
     "players": 307,
     "clubProfiles": 125,
     "leagues": 12,
-    "playerPortraits": 281,
-    "portraitCoveragePct": 91.5,
+    "playerPortraits": 302,
+    "portraitCoveragePct": 98.4,
     "playerSeasonStatPlayers": 287,
     "playerCareerTotalPlayers": 287,
     "playerInternationalStats": 265,
@@ -52,104 +52,20 @@
         "name": "Kevin De Bruyne"
       },
       {
-        "id": "trent-alexander-arnold",
-        "name": "Trent Alexander-Arnold"
-      },
-      {
-        "id": "cole-palmer",
-        "name": "Cole Palmer"
-      },
-      {
-        "id": "dennis-bergkamp",
-        "name": "Dennis Bergkamp"
-      },
-      {
-        "id": "andrea-pirlo",
-        "name": "Andrea Pirlo"
-      },
-      {
-        "id": "francesco-totti",
-        "name": "Francesco Totti"
-      },
-      {
-        "id": "david-villa",
-        "name": "David Villa"
-      },
-      {
-        "id": "alan-shearer",
-        "name": "Alan Shearer"
-      },
-      {
-        "id": "alfredo-di-stefano",
-        "name": "Alfredo Di Stéfano"
-      },
-      {
-        "id": "rui-costa",
-        "name": "Rui Costa"
-      },
-      {
-        "id": "henrik-larsson",
-        "name": "Henrik Larsson"
-      },
-      {
-        "id": "abby-wambach",
-        "name": "Abby Wambach"
-      },
-      {
         "id": "hernan-crespo",
         "name": "Hernán Crespo"
-      },
-      {
-        "id": "fernando-torres",
-        "name": "Fernando Torres"
       },
       {
         "id": "mapi-leon",
         "name": "Mapi León"
       },
       {
-        "id": "asisat-oshoala",
-        "name": "Asisat Oshoala"
-      },
-      {
-        "id": "frenkie-de-jong",
-        "name": "Frenkie de Jong"
-      },
-      {
-        "id": "rasmus-hojlund",
-        "name": "Rasmus Højlund"
-      },
-      {
         "id": "kenan-yildiz",
         "name": "Kenan Yıldız"
       },
       {
-        "id": "kenny-dalglish",
-        "name": "Kenny Dalglish"
-      },
-      {
-        "id": "ashley-cole",
-        "name": "Ashley Cole"
-      },
-      {
-        "id": "ronald-koeman",
-        "name": "Ronald Koeman"
-      },
-      {
-        "id": "isco",
-        "name": "Isco"
-      },
-      {
         "id": "michel-platini",
         "name": "Michel Platini"
-      },
-      {
-        "id": "emmanuel-petit",
-        "name": "Emmanuel Petit"
-      },
-      {
-        "id": "juan-mata",
-        "name": "Juan Mata"
       }
     ]
   },
@@ -167,32 +83,32 @@
     "missingProfileCoverage": 418
   },
   "portraits": {
-    "accepted": 281,
-    "rejected": 64,
+    "accepted": 302,
+    "rejected": 69,
     "licences": {
-      "CC BY 4.0": 24,
-      "CC BY-SA 4.0": 135,
-      "CC BY 3.0": 16,
-      "CC BY-SA 3.0": 34,
-      "CC BY 2.0": 27,
-      "CC BY-SA 2.0": 13,
-      "Public domain": 16,
-      "CC0": 8,
+      "CC BY 4.0": 25,
+      "CC BY-SA 4.0": 136,
+      "CC BY 3.0": 17,
+      "CC BY-SA 3.0": 42,
+      "CC BY 2.0": 30,
+      "CC BY-SA 2.0": 15,
+      "Public domain": 19,
+      "CC0": 9,
       "CC BY 2.5": 3,
       "CC BY-SA 2.5 es": 1,
-      "CC BY 3.0 br": 1,
+      "CC BY 3.0 br": 2,
       "CC BY-SA 3.0 at": 2,
       "CC BY-SA 3.0 nl": 1
     },
     "rejectedReasons": {
-      "Source image too small": 47,
+      "Source image too small": 48,
       "Licence not accepted: CC BY 3.0 br": 1,
       "Unsupported MIME: image/tiff": 1,
-      "Manual quality rejection: visible watermark in portrait": 3,
-      "Licence not accepted: Attribution": 3,
+      "Manual quality rejection: visible watermark in portrait": 4,
+      "Licence not accepted: Attribution": 5,
       "Download failed: The operation was aborted due to timeout": 1,
       "Download failed: fetch failed": 1,
-      "Licence not accepted: GFDL 1.2": 1,
+      "Licence not accepted: GFDL 1.2": 2,
       "Download failed: 429": 6
     },
     "manifest": "src/data/playerPortraits.json",
@@ -564,7 +480,7 @@
   },
   "contradictionsAndGaps": [
     "27 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
-    "26 players have no accepted portrait; profiles use an original type fallback.",
+    "5 players have no accepted portrait; profiles use an original type fallback.",
     "983 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
     "32 profile clubs have no founded year in the dataset.",
     "489 clubs in the full graph have no recorded stadium name.",

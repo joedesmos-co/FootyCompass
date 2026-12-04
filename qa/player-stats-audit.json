@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-04T02:01:21.251Z",
+  "generatedAt": "2026-12-04T03:44:50.261Z",
   "datasetRetrievedAt": "2026-12-03",
   "totals": {
     "players": 307,
     "withStatistics": 287,
     "withoutStatistics": 20,
-    "withOfficialOverlay": 6,
+    "withOfficialOverlay": 121,
     "withInternational": 265,
     "seasonRows": 5003,
-    "withAssists": 6,
-    "withMinutes": 5,
-    "verifiedCurrentPlayers": 51
+    "withAssists": 115,
+    "withMinutes": 120,
+    "verifiedCurrentPlayers": 82
   },
   "missing": [
     {
@@ -306,9 +306,1328 @@
       "datasetLastClub": "grc-groningen"
     }
   ],
-  "currentClubMismatches": [],
+  "currentClubMismatches": [
+    {
+      "id": "pepe",
+      "name": "Pepe",
+      "verifiedCurrentClub": "villarreal",
+      "latestSeasonClub": "porto"
+    }
+  ],
   "duplicateRows": [],
   "suspiciousRows": [],
+  "overlayMismatches": [
+    {
+      "id": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "season": "2022–23",
+      "componentApps": 13,
+      "componentGoals": 1,
+      "totalApps": 19,
+      "totalGoals": 14,
+      "source": "pl-cristiano-ronaldo"
+    },
+    {
+      "id": "erling-haaland",
+      "name": "Erling Haaland",
+      "season": "2026–27",
+      "componentApps": 18,
+      "componentGoals": 16,
+      "totalApps": 17,
+      "totalGoals": 15,
+      "source": "pl-erling-haaland"
+    },
+    {
+      "id": "mohamed-salah",
+      "name": "Mohamed Salah",
+      "season": "2014–15",
+      "componentApps": 13,
+      "componentGoals": 3,
+      "totalApps": 26,
+      "totalGoals": 9,
+      "source": "pl-mohamed-salah"
+    },
+    {
+      "id": "mohamed-salah",
+      "name": "Mohamed Salah",
+      "season": "2013–14",
+      "componentApps": 21,
+      "componentGoals": 8,
+      "totalApps": 29,
+      "totalGoals": 10,
+      "source": "pl-mohamed-salah"
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "name": "Kevin De Bruyne",
+      "season": "2021–22",
+      "componentApps": 45,
+      "componentGoals": 19,
+      "totalApps": 44,
+      "totalGoals": 19,
+      "source": "pl-kevin-de-bruyne"
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "name": "Kevin De Bruyne",
+      "season": "2013–14",
+      "componentApps": 5,
+      "componentGoals": 0,
+      "totalApps": 18,
+      "totalGoals": 3,
+      "source": "pl-kevin-de-bruyne"
+    },
+    {
+      "id": "harry-kane",
+      "name": "Harry Kane",
+      "season": "2012–13",
+      "componentApps": 6,
+      "componentGoals": 0,
+      "totalApps": 15,
+      "totalGoals": 2,
+      "source": "pl-harry-kane"
+    },
+    {
+      "id": "luis-suarez",
+      "name": "Luis Suárez",
+      "season": "2010–11",
+      "componentApps": 24,
+      "componentGoals": 9,
+      "totalApps": 24,
+      "totalGoals": 12,
+      "source": "pl-luis-suarez"
+    },
+    {
+      "id": "virgil-van-dijk",
+      "name": "Virgil van Dijk",
+      "season": "2026–27",
+      "componentApps": 19,
+      "componentGoals": 0,
+      "totalApps": 18,
+      "totalGoals": 0,
+      "source": "pl-virgil-van-dijk"
+    },
+    {
+      "id": "virgil-van-dijk",
+      "name": "Virgil van Dijk",
+      "season": "2017–18",
+      "componentApps": 34,
+      "componentGoals": 1,
+      "totalApps": 22,
+      "totalGoals": 1,
+      "source": "pl-virgil-van-dijk"
+    },
+    {
+      "id": "alisson-becker",
+      "name": "Alisson Becker",
+      "season": "2026–27",
+      "componentApps": 18,
+      "componentGoals": 0,
+      "totalApps": 17,
+      "totalGoals": 0,
+      "source": "pl-alisson-becker"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2025–26",
+      "componentApps": 42,
+      "componentGoals": 10,
+      "totalApps": 49,
+      "totalGoals": 11,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2024–25",
+      "componentApps": 34,
+      "componentGoals": 12,
+      "totalApps": 37,
+      "totalGoals": 12,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2023–24",
+      "componentApps": 45,
+      "componentGoals": 20,
+      "totalApps": 47,
+      "totalGoals": 20,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2022–23",
+      "componentApps": 46,
+      "componentGoals": 15,
+      "totalApps": 48,
+      "totalGoals": 15,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2021–22",
+      "componentApps": 38,
+      "componentGoals": 11,
+      "totalApps": 43,
+      "totalGoals": 12,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2020–21",
+      "componentApps": 42,
+      "componentGoals": 7,
+      "totalApps": 46,
+      "totalGoals": 7,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2019–20",
+      "componentApps": 32,
+      "componentGoals": 3,
+      "totalApps": 38,
+      "totalGoals": 4,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "season": "2018–19",
+      "componentApps": 3,
+      "componentGoals": 0,
+      "totalApps": 4,
+      "totalGoals": 0,
+      "source": "pl-bukayo-saka"
+    },
+    {
+      "id": "martin-odegaard",
+      "name": "Martin Ødegaard",
+      "season": "2026–27",
+      "componentApps": 20,
+      "componentGoals": 5,
+      "totalApps": 17,
+      "totalGoals": 5,
+      "source": "pl-martin-odegaard"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2026–27",
+      "componentApps": 17,
+      "componentGoals": 1,
+      "totalApps": 15,
+      "totalGoals": 1,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2025–26",
+      "componentApps": 49,
+      "componentGoals": 5,
+      "totalApps": 55,
+      "totalGoals": 5,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2024–25",
+      "componentApps": 48,
+      "componentGoals": 8,
+      "totalApps": 52,
+      "totalGoals": 9,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2023–24",
+      "componentApps": 49,
+      "componentGoals": 7,
+      "totalApps": 51,
+      "totalGoals": 7,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2022–23",
+      "componentApps": 48,
+      "componentGoals": 5,
+      "totalApps": 50,
+      "totalGoals": 5,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2021–22",
+      "componentApps": 46,
+      "componentGoals": 4,
+      "totalApps": 50,
+      "totalGoals": 5,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2020–21",
+      "componentApps": 32,
+      "componentGoals": 2,
+      "totalApps": 35,
+      "totalGoals": 2,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2019–20",
+      "componentApps": 38,
+      "componentGoals": 1,
+      "totalApps": 40,
+      "totalGoals": 1,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2018–19",
+      "componentApps": 34,
+      "componentGoals": 2,
+      "totalApps": 38,
+      "totalGoals": 2,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2017–18",
+      "componentApps": 26,
+      "componentGoals": 0,
+      "totalApps": 31,
+      "totalGoals": 0,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "season": "2016–17",
+      "componentApps": 3,
+      "componentGoals": 0,
+      "totalApps": 2,
+      "totalGoals": 0,
+      "source": "pl-declan-rice"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 4,
+      "totalApps": 9,
+      "totalGoals": 4,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2025–26",
+      "componentApps": 40,
+      "componentGoals": 9,
+      "totalApps": 50,
+      "totalGoals": 10,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2024–25",
+      "componentApps": 41,
+      "componentGoals": 13,
+      "totalApps": 49,
+      "totalGoals": 13,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2023–24",
+      "componentApps": 47,
+      "componentGoals": 25,
+      "totalApps": 53,
+      "totalGoals": 27,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2022–23",
+      "componentApps": 41,
+      "componentGoals": 12,
+      "totalApps": 48,
+      "totalGoals": 15,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2021–22",
+      "componentApps": 39,
+      "componentGoals": 12,
+      "totalApps": 45,
+      "totalGoals": 14,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2020–21",
+      "componentApps": 41,
+      "componentGoals": 12,
+      "totalApps": 50,
+      "totalGoals": 16,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2019–20",
+      "componentApps": 29,
+      "componentGoals": 7,
+      "totalApps": 38,
+      "totalGoals": 8,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2018–19",
+      "componentApps": 18,
+      "componentGoals": 2,
+      "totalApps": 26,
+      "totalGoals": 7,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "season": "2017–18",
+      "componentApps": 8,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "pl-phil-foden"
+    },
+    {
+      "id": "bruno-fernandes",
+      "name": "Bruno Fernandes",
+      "season": "2019–20",
+      "componentApps": 25,
+      "componentGoals": 15,
+      "totalApps": 28,
+      "totalGoals": 15,
+      "source": "pl-bruno-fernandes"
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 3,
+      "totalApps": 14,
+      "totalGoals": 5,
+      "source": "pl-cole-palmer"
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "season": "2025–26",
+      "componentApps": 30,
+      "componentGoals": 11,
+      "totalApps": 34,
+      "totalGoals": 11,
+      "source": "pl-cole-palmer"
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "season": "2024–25",
+      "componentApps": 51,
+      "componentGoals": 18,
+      "totalApps": 52,
+      "totalGoals": 18,
+      "source": "pl-cole-palmer"
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "season": "2023–24",
+      "componentApps": 34,
+      "componentGoals": 22,
+      "totalApps": 45,
+      "totalGoals": 25,
+      "source": "pl-cole-palmer"
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "season": "2022–23",
+      "componentApps": 18,
+      "componentGoals": 0,
+      "totalApps": 25,
+      "totalGoals": 1,
+      "source": "pl-cole-palmer"
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "season": "2021–22",
+      "componentApps": 8,
+      "componentGoals": 1,
+      "totalApps": 11,
+      "totalGoals": 3,
+      "source": "pl-cole-palmer"
+    },
+    {
+      "id": "ruben-dias",
+      "name": "Rúben Dias",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 7,
+      "totalGoals": 0,
+      "source": "pl-ruben-dias"
+    },
+    {
+      "id": "kyle-walker",
+      "name": "Kyle Walker",
+      "season": "2010–11",
+      "componentApps": 16,
+      "componentGoals": 1,
+      "totalApps": 20,
+      "totalGoals": 0,
+      "source": "pl-kyle-walker"
+    },
+    {
+      "id": "kyle-walker",
+      "name": "Kyle Walker",
+      "season": "2009–10",
+      "componentApps": 4,
+      "componentGoals": 0,
+      "totalApps": 28,
+      "totalGoals": 0,
+      "source": "pl-kyle-walker"
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "season": "2012–13",
+      "componentApps": 18,
+      "componentGoals": 1,
+      "totalApps": 21,
+      "totalGoals": 1,
+      "source": "pl-paul-scholes"
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "season": "2011–12",
+      "componentApps": 19,
+      "componentGoals": 4,
+      "totalApps": 21,
+      "totalGoals": 4,
+      "source": "pl-paul-scholes"
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "season": "2010–11",
+      "componentApps": 30,
+      "componentGoals": 1,
+      "totalApps": 33,
+      "totalGoals": 1,
+      "source": "pl-paul-scholes"
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "season": "2009–10",
+      "componentApps": 36,
+      "componentGoals": 6,
+      "totalApps": 38,
+      "totalGoals": 7,
+      "source": "pl-paul-scholes"
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "season": "2008–09",
+      "componentApps": 30,
+      "componentGoals": 2,
+      "totalApps": 35,
+      "totalGoals": 3,
+      "source": "pl-paul-scholes"
+    },
+    {
+      "id": "patrick-vieira",
+      "name": "Patrick Vieira",
+      "season": "2010–11",
+      "componentApps": 23,
+      "componentGoals": 2,
+      "totalApps": 32,
+      "totalGoals": 5,
+      "source": "pl-patrick-vieira"
+    },
+    {
+      "id": "patrick-vieira",
+      "name": "Patrick Vieira",
+      "season": "2009–10",
+      "componentApps": 15,
+      "componentGoals": 1,
+      "totalApps": 16,
+      "totalGoals": 1,
+      "source": "pl-patrick-vieira"
+    },
+    {
+      "id": "andriy-shevchenko",
+      "name": "Andriy Shevchenko",
+      "season": "2009–10",
+      "componentApps": 9,
+      "componentGoals": 1,
+      "totalApps": 29,
+      "totalGoals": 8,
+      "source": "pl-andriy-shevchenko"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2020–21",
+      "componentApps": 19,
+      "componentGoals": 6,
+      "totalApps": 20,
+      "totalGoals": 6,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2019–20",
+      "componentApps": 27,
+      "componentGoals": 18,
+      "totalApps": 32,
+      "totalGoals": 23,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2018–19",
+      "componentApps": 41,
+      "componentGoals": 29,
+      "totalApps": 46,
+      "totalGoals": 32,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2017–18",
+      "componentApps": 32,
+      "componentGoals": 25,
+      "totalApps": 39,
+      "totalGoals": 30,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2016–17",
+      "componentApps": 39,
+      "componentGoals": 28,
+      "totalApps": 45,
+      "totalGoals": 33,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2015–16",
+      "componentApps": 39,
+      "componentGoals": 26,
+      "totalApps": 44,
+      "totalGoals": 29,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2014–15",
+      "componentApps": 40,
+      "componentGoals": 32,
+      "totalApps": 42,
+      "totalGoals": 32,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2013–14",
+      "componentApps": 29,
+      "componentGoals": 23,
+      "totalApps": 34,
+      "totalGoals": 28,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2012–13",
+      "componentApps": 36,
+      "componentGoals": 14,
+      "totalApps": 40,
+      "totalGoals": 17,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "season": "2011–12",
+      "componentApps": 44,
+      "componentGoals": 28,
+      "totalApps": 48,
+      "totalGoals": 30,
+      "source": "pl-sergio-aguero"
+    },
+    {
+      "id": "xabi-alonso",
+      "name": "Xabi Alonso",
+      "season": "2008–09",
+      "componentApps": 47,
+      "componentGoals": 4,
+      "totalApps": 47,
+      "totalGoals": 5,
+      "source": "pl-xabi-alonso"
+    },
+    {
+      "id": "gabriel-magalhaes",
+      "name": "Gabriel Magalhães",
+      "season": "2026–27",
+      "componentApps": 20,
+      "componentGoals": 1,
+      "totalApps": 19,
+      "totalGoals": 1,
+      "source": "pl-gabriel-magalhaes"
+    },
+    {
+      "id": "bruno-guimaraes",
+      "name": "Bruno Guimarães",
+      "season": "2026–27",
+      "componentApps": 18,
+      "componentGoals": 2,
+      "totalApps": 17,
+      "totalGoals": 2,
+      "source": "pl-bruno-guimaraes"
+    },
+    {
+      "id": "bruno-guimaraes",
+      "name": "Bruno Guimarães",
+      "season": "2021–22",
+      "componentApps": 22,
+      "componentGoals": 5,
+      "totalApps": 25,
+      "totalGoals": 0,
+      "source": "pl-bruno-guimaraes"
+    },
+    {
+      "id": "marcus-rashford",
+      "name": "Marcus Rashford",
+      "season": "2024–25",
+      "componentApps": 34,
+      "componentGoals": 9,
+      "totalApps": 24,
+      "totalGoals": 7,
+      "source": "pl-marcus-rashford"
+    },
+    {
+      "id": "enzo-fernandez",
+      "name": "Enzo Fernández",
+      "season": "2026–27",
+      "componentApps": 18,
+      "componentGoals": 4,
+      "totalApps": 17,
+      "totalGoals": 4,
+      "source": "pl-enzo-fernandez"
+    },
+    {
+      "id": "enzo-fernandez",
+      "name": "Enzo Fernández",
+      "season": "2022–23",
+      "componentApps": 30,
+      "componentGoals": 3,
+      "totalApps": 29,
+      "totalGoals": 4,
+      "source": "pl-enzo-fernandez"
+    },
+    {
+      "id": "moises-caicedo",
+      "name": "Moisés Caicedo",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 0,
+      "totalApps": 8,
+      "totalGoals": 0,
+      "source": "pl-moises-caicedo"
+    },
+    {
+      "id": "moises-caicedo",
+      "name": "Moisés Caicedo",
+      "season": "2021–22",
+      "componentApps": 10,
+      "componentGoals": 2,
+      "totalApps": 14,
+      "totalGoals": 2,
+      "source": "pl-moises-caicedo"
+    },
+    {
+      "id": "fernando-torres",
+      "name": "Fernando Torres",
+      "season": "2010–11",
+      "componentApps": 40,
+      "componentGoals": 10,
+      "totalApps": 26,
+      "totalGoals": 9,
+      "source": "pl-fernando-torres"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2024–25",
+      "componentApps": 35,
+      "componentGoals": 9,
+      "totalApps": 36,
+      "totalGoals": 10,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2022–23",
+      "componentApps": 37,
+      "componentGoals": 3,
+      "totalApps": 42,
+      "totalGoals": 6,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2021–22",
+      "componentApps": 32,
+      "componentGoals": 15,
+      "totalApps": 33,
+      "totalGoals": 17,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2020–21",
+      "componentApps": 38,
+      "componentGoals": 17,
+      "totalApps": 42,
+      "totalGoals": 17,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2019–20",
+      "componentApps": 35,
+      "componentGoals": 23,
+      "totalApps": 40,
+      "totalGoals": 23,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2018–19",
+      "componentApps": 34,
+      "componentGoals": 18,
+      "totalApps": 36,
+      "totalGoals": 18,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2017–18",
+      "componentApps": 37,
+      "componentGoals": 20,
+      "totalApps": 42,
+      "totalGoals": 23,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2016–17",
+      "componentApps": 45,
+      "componentGoals": 16,
+      "totalApps": 48,
+      "totalGoals": 16,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2015–16",
+      "componentApps": 36,
+      "componentGoals": 24,
+      "totalApps": 38,
+      "totalGoals": 24,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "season": "2014–15",
+      "componentApps": 34,
+      "componentGoals": 5,
+      "totalApps": 36,
+      "totalGoals": 5,
+      "source": "pl-jamie-vardy"
+    },
+    {
+      "id": "alexis-mac-allister",
+      "name": "Alexis Mac Allister",
+      "season": "2019–20",
+      "componentApps": 16,
+      "componentGoals": 1,
+      "totalApps": 20,
+      "totalGoals": 2,
+      "source": "pl-alexis-mac-allister"
+    },
+    {
+      "id": "emiliano-martinez",
+      "name": "Emiliano Martínez",
+      "season": "2014–15",
+      "componentApps": 4,
+      "componentGoals": 0,
+      "totalApps": 8,
+      "totalGoals": 0,
+      "source": "pl-emiliano-martinez"
+    },
+    {
+      "id": "luis-diaz",
+      "name": "Luis Díaz",
+      "season": "2021–22",
+      "componentApps": 23,
+      "componentGoals": 6,
+      "totalApps": 28,
+      "totalGoals": 16,
+      "source": "pl-luis-diaz"
+    },
+    {
+      "id": "ademola-lookman",
+      "name": "Ademola Lookman",
+      "season": "2016–17",
+      "componentApps": 12,
+      "componentGoals": 3,
+      "totalApps": 25,
+      "totalGoals": 7,
+      "source": "pl-ademola-lookman"
+    },
+    {
+      "id": "joao-felix",
+      "name": "João Félix",
+      "season": "2024–25",
+      "componentApps": 18,
+      "componentGoals": 2,
+      "totalApps": 21,
+      "totalGoals": 3,
+      "source": "pl-joao-felix"
+    },
+    {
+      "id": "joao-felix",
+      "name": "João Félix",
+      "season": "2022–23",
+      "componentApps": 22,
+      "componentGoals": 5,
+      "totalApps": 20,
+      "totalGoals": 5,
+      "source": "pl-joao-felix"
+    },
+    {
+      "id": "scott-mctominay",
+      "name": "Scott McTominay",
+      "season": "2024–25",
+      "componentApps": 4,
+      "componentGoals": 1,
+      "totalApps": 36,
+      "totalGoals": 13,
+      "source": "pl-scott-mctominay"
+    },
+    {
+      "id": "sandro-tonali",
+      "name": "Sandro Tonali",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "pl-sandro-tonali"
+    },
+    {
+      "id": "weston-mckennie",
+      "name": "Weston McKennie",
+      "season": "2022–23",
+      "componentApps": 25,
+      "componentGoals": 2,
+      "totalApps": 21,
+      "totalGoals": 3,
+      "source": "pl-weston-mckennie"
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "season": "2014–15",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 12,
+      "totalGoals": 0,
+      "source": "pl-rio-ferdinand"
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "season": "2013–14",
+      "componentApps": 21,
+      "componentGoals": 0,
+      "totalApps": 23,
+      "totalGoals": 0,
+      "source": "pl-rio-ferdinand"
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "season": "2012–13",
+      "componentApps": 32,
+      "componentGoals": 1,
+      "totalApps": 34,
+      "totalGoals": 1,
+      "source": "pl-rio-ferdinand"
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "season": "2011–12",
+      "componentApps": 37,
+      "componentGoals": 0,
+      "totalApps": 38,
+      "totalGoals": 0,
+      "source": "pl-rio-ferdinand"
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "season": "2010–11",
+      "componentApps": 26,
+      "componentGoals": 0,
+      "totalApps": 29,
+      "totalGoals": 0,
+      "source": "pl-rio-ferdinand"
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "season": "2009–10",
+      "componentApps": 20,
+      "componentGoals": 0,
+      "totalApps": 21,
+      "totalGoals": 0,
+      "source": "pl-rio-ferdinand"
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "season": "2008–09",
+      "componentApps": 39,
+      "componentGoals": 0,
+      "totalApps": 43,
+      "totalGoals": 0,
+      "source": "pl-rio-ferdinand"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2016–17",
+      "componentApps": 9,
+      "componentGoals": 1,
+      "totalApps": 14,
+      "totalGoals": 1,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2015–16",
+      "componentApps": 29,
+      "componentGoals": 1,
+      "totalApps": 33,
+      "totalGoals": 1,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2014–15",
+      "componentApps": 45,
+      "componentGoals": 7,
+      "totalApps": 49,
+      "totalGoals": 8,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2013–14",
+      "componentApps": 46,
+      "componentGoals": 2,
+      "totalApps": 47,
+      "totalGoals": 2,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2012–13",
+      "componentApps": 23,
+      "componentGoals": 5,
+      "totalApps": 27,
+      "totalGoals": 6,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2011–12",
+      "componentApps": 39,
+      "componentGoals": 7,
+      "totalApps": 44,
+      "totalGoals": 7,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2010–11",
+      "componentApps": 42,
+      "componentGoals": 4,
+      "totalApps": 46,
+      "totalGoals": 4,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2009–10",
+      "componentApps": 46,
+      "componentGoals": 2,
+      "totalApps": 52,
+      "totalGoals": 3,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "season": "2008–09",
+      "componentApps": 46,
+      "componentGoals": 3,
+      "totalApps": 51,
+      "totalGoals": 3,
+      "source": "pl-john-terry"
+    },
+    {
+      "id": "mohammed-kudus",
+      "name": "Mohammed Kudus",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 5,
+      "totalGoals": 0,
+      "source": "pl-mohammed-kudus"
+    },
+    {
+      "id": "pierre-emerick-aubameyang",
+      "name": "Pierre-Emerick Aubameyang",
+      "season": "2021–22",
+      "componentApps": 20,
+      "componentGoals": 6,
+      "totalApps": 23,
+      "totalGoals": 13,
+      "source": "pl-pierre-emerick-aubameyang"
+    },
+    {
+      "id": "pierre-emerick-aubameyang",
+      "name": "Pierre-Emerick Aubameyang",
+      "season": "2017–18",
+      "componentApps": 21,
+      "componentGoals": 18,
+      "totalApps": 24,
+      "totalGoals": 21,
+      "source": "pl-pierre-emerick-aubameyang"
+    },
+    {
+      "id": "micky-van-de-ven",
+      "name": "Micky van de Ven",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "pl-micky-van-de-ven"
+    },
+    {
+      "id": "pedro-porro",
+      "name": "Pedro Porro",
+      "season": "2026–27",
+      "componentApps": 9,
+      "componentGoals": 0,
+      "totalApps": 8,
+      "totalGoals": 0,
+      "source": "pl-pedro-porro"
+    },
+    {
+      "id": "pedro-porro",
+      "name": "Pedro Porro",
+      "season": "2022–23",
+      "componentApps": 27,
+      "componentGoals": 4,
+      "totalApps": 26,
+      "totalGoals": 3,
+      "source": "pl-pedro-porro"
+    },
+    {
+      "id": "andy-robertson",
+      "name": "Andy Robertson",
+      "season": "2026–27",
+      "componentApps": 13,
+      "componentGoals": 0,
+      "totalApps": 11,
+      "totalGoals": 0,
+      "source": "pl-andy-robertson"
+    },
+    {
+      "id": "robert-pires",
+      "name": "Robert Pirès",
+      "season": "2010–11",
+      "componentApps": 9,
+      "componentGoals": 0,
+      "totalApps": 12,
+      "totalGoals": 1,
+      "source": "pl-robert-pires"
+    },
+    {
+      "id": "juan-mata",
+      "name": "Juan Mata",
+      "season": "2013–14",
+      "componentApps": 32,
+      "componentGoals": 7,
+      "totalApps": 17,
+      "totalGoals": 1,
+      "source": "pl-juan-mata"
+    },
+    {
+      "id": "nani",
+      "name": "Nani",
+      "season": "2014–15",
+      "componentApps": 11,
+      "componentGoals": 5,
+      "totalApps": 37,
+      "totalGoals": 12,
+      "source": "pl-nani"
+    },
+    {
+      "id": "nani",
+      "name": "Nani",
+      "season": "2009–10",
+      "componentApps": 34,
+      "componentGoals": 7,
+      "totalApps": 34,
+      "totalGoals": 6,
+      "source": "pl-nani"
+    },
+    {
+      "id": "alexis-sanchez",
+      "name": "Alexis Sánchez",
+      "season": "2017–18",
+      "componentApps": 34,
+      "componentGoals": 10,
+      "totalApps": 22,
+      "totalGoals": 8,
+      "source": "pl-alexis-sanchez"
+    },
+    {
+      "id": "javier-hernandez",
+      "name": "Javier Hernández",
+      "season": "2019–20",
+      "componentApps": 8,
+      "componentGoals": 3,
+      "totalApps": 15,
+      "totalGoals": 3,
+      "source": "pl-javier-hernandez"
+    },
+    {
+      "id": "javier-hernandez",
+      "name": "Javier Hernández",
+      "season": "2015–16",
+      "componentApps": 13,
+      "componentGoals": 9,
+      "totalApps": 40,
+      "totalGoals": 26,
+      "source": "pl-javier-hernandez"
+    },
+    {
+      "id": "javier-hernandez",
+      "name": "Javier Hernández",
+      "season": "2014–15",
+      "componentApps": 11,
+      "componentGoals": 2,
+      "totalApps": 33,
+      "totalGoals": 9,
+      "source": "pl-javier-hernandez"
+    },
+    {
+      "id": "nwankwo-kanu",
+      "name": "Nwankwo Kanu",
+      "season": "2009–10",
+      "componentApps": 23,
+      "componentGoals": 2,
+      "totalApps": 28,
+      "totalGoals": 4,
+      "source": "pl-nwankwo-kanu"
+    },
+    {
+      "id": "nwankwo-kanu",
+      "name": "Nwankwo Kanu",
+      "season": "2008–09",
+      "componentApps": 22,
+      "componentGoals": 2,
+      "totalApps": 25,
+      "totalGoals": 2,
+      "source": "pl-nwankwo-kanu"
+    }
+  ],
   "officialOverlays": [
     {
       "id": "lionel-messi",
@@ -321,10 +1640,24 @@
       ]
     },
     {
+      "id": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
       "id": "erling-haaland",
       "name": "Erling Haaland",
       "seasons": [
-        "2025–26"
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23"
       ],
       "career": []
     },
@@ -332,7 +1665,102 @@
       "id": "mohamed-salah",
       "name": "Mohamed Salah",
       "seasons": [
-        "2025–26"
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2014–15",
+        "2013–14"
+      ],
+      "career": []
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "name": "Kevin De Bruyne",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2013–14"
+      ],
+      "career": []
+    },
+    {
+      "id": "rodri",
+      "name": "Rodri",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20"
+      ],
+      "career": []
+    },
+    {
+      "id": "harry-kane",
+      "name": "Harry Kane",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13"
+      ],
+      "career": []
+    },
+    {
+      "id": "luka-modric",
+      "name": "Luka Modrić",
+      "seasons": [
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "gareth-bale",
+      "name": "Gareth Bale",
+      "seasons": [
+        "2020–21",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "luis-suarez",
+      "name": "Luis Suárez",
+      "seasons": [
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11"
       ],
       "career": []
     },
@@ -340,7 +1768,65 @@
       "id": "virgil-van-dijk",
       "name": "Virgil van Dijk",
       "seasons": [
-        "2025–26"
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16"
+      ],
+      "career": []
+    },
+    {
+      "id": "sadio-mane",
+      "name": "Sadio Mané",
+      "seasons": [
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "alisson-becker",
+      "name": "Alisson Becker",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19"
+      ],
+      "career": []
+    },
+    {
+      "id": "trent-alexander-arnold",
+      "name": "Trent Alexander-Arnold",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17"
       ],
       "career": []
     },
@@ -348,7 +1834,29 @@
       "id": "bukayo-saka",
       "name": "Bukayo Saka",
       "seasons": [
-        "2025–26"
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19"
+      ],
+      "career": []
+    },
+    {
+      "id": "martin-odegaard",
+      "name": "Martin Ødegaard",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21"
       ],
       "career": []
     },
@@ -356,7 +1864,1294 @@
       "id": "declan-rice",
       "name": "Declan Rice",
       "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17"
+      ],
+      "career": []
+    },
+    {
+      "id": "phil-foden",
+      "name": "Phil Foden",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18"
+      ],
+      "career": []
+    },
+    {
+      "id": "bernardo-silva",
+      "name": "Bernardo Silva",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18"
+      ],
+      "career": []
+    },
+    {
+      "id": "bruno-fernandes",
+      "name": "Bruno Fernandes",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20"
+      ],
+      "career": []
+    },
+    {
+      "id": "paul-pogba",
+      "name": "Paul Pogba",
+      "seasons": [
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2011–12"
+      ],
+      "career": []
+    },
+    {
+      "id": "eden-hazard",
+      "name": "Eden Hazard",
+      "seasons": [
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13"
+      ],
+      "career": []
+    },
+    {
+      "id": "thibaut-courtois",
+      "name": "Thibaut Courtois",
+      "seasons": [
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "son-heung-min",
+      "name": "Son Heung-min",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16"
+      ],
+      "career": []
+    },
+    {
+      "id": "christian-pulisic",
+      "name": "Christian Pulisic",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20"
+      ],
+      "career": []
+    },
+    {
+      "id": "florian-wirtz",
+      "name": "Florian Wirtz",
+      "seasons": [
+        "2026–27",
         "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22"
+      ],
+      "career": []
+    },
+    {
+      "id": "ruben-dias",
+      "name": "Rúben Dias",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "kyle-walker",
+      "name": "Kyle Walker",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10"
+      ],
+      "career": []
+    },
+    {
+      "id": "steven-gerrard",
+      "name": "Steven Gerrard",
+      "seasons": [
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "frank-lampard",
+      "name": "Frank Lampard",
+      "seasons": [
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "wayne-rooney",
+      "name": "Wayne Rooney",
+      "seasons": [
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "seasons": [
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "patrick-vieira",
+      "name": "Patrick Vieira",
+      "seasons": [
+        "2010–11",
+        "2009–10"
+      ],
+      "career": []
+    },
+    {
+      "id": "zlatan-ibrahimovic",
+      "name": "Zlatan Ibrahimović",
+      "seasons": [
+        "2017–18",
+        "2016–17"
+      ],
+      "career": []
+    },
+    {
+      "id": "andriy-shevchenko",
+      "name": "Andriy Shevchenko",
+      "seasons": [
+        "2009–10"
+      ],
+      "career": []
+    },
+    {
+      "id": "samuel-etoo",
+      "name": "Samuel Eto'o",
+      "seasons": [
+        "2014–15",
+        "2013–14"
+      ],
+      "career": []
+    },
+    {
+      "id": "didier-drogba",
+      "name": "Didier Drogba",
+      "seasons": [
+        "2014–15",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "yaya-toure",
+      "name": "Yaya Touré",
+      "seasons": [
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11"
+      ],
+      "career": []
+    },
+    {
+      "id": "sergio-aguero",
+      "name": "Sergio Agüero",
+      "seasons": [
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12"
+      ],
+      "career": []
+    },
+    {
+      "id": "angel-di-maria",
+      "name": "Ángel Di María",
+      "seasons": [
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "xabi-alonso",
+      "name": "Xabi Alonso",
+      "seasons": [
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "ngolo-kante",
+      "name": "N'Golo Kanté",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16"
+      ],
+      "career": []
+    },
+    {
+      "id": "vincent-kompany",
+      "name": "Vincent Kompany",
+      "seasons": [
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "thiago-silva",
+      "name": "Thiago Silva",
+      "seasons": [
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "raphinha",
+      "name": "Raphinha",
+      "seasons": [
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "ronald-araujo",
+      "name": "Ronald Araújo",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "antonio-rudiger",
+      "name": "Antonio Rüdiger",
+      "seasons": [
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18"
+      ],
+      "career": []
+    },
+    {
+      "id": "gabriel-magalhaes",
+      "name": "Gabriel Magalhães",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "william-saliba",
+      "name": "William Saliba",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "bruno-guimaraes",
+      "name": "Bruno Guimarães",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22"
+      ],
+      "career": []
+    },
+    {
+      "id": "alexander-isak",
+      "name": "Alexander Isak",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "ollie-watkins",
+      "name": "Ollie Watkins",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "marcus-rashford",
+      "name": "Marcus Rashford",
+      "seasons": [
+        "2026–27",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16"
+      ],
+      "career": []
+    },
+    {
+      "id": "enzo-fernandez",
+      "name": "Enzo Fernández",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "moises-caicedo",
+      "name": "Moisés Caicedo",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22"
+      ],
+      "career": []
+    },
+    {
+      "id": "gianluigi-donnarumma",
+      "name": "Gianluigi Donnarumma",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "vitinha",
+      "name": "Vitinha",
+      "seasons": [
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "leroy-sane",
+      "name": "Leroy Sané",
+      "seasons": [
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17"
+      ],
+      "career": []
+    },
+    {
+      "id": "serge-gnabry",
+      "name": "Serge Gnabry",
+      "seasons": [
+        "2015–16",
+        "2013–14",
+        "2012–13"
+      ],
+      "career": []
+    },
+    {
+      "id": "michael-essien",
+      "name": "Michael Essien",
+      "seasons": [
+        "2013–14",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "cesc-fabregas",
+      "name": "Cesc Fàbregas",
+      "seasons": [
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "fernando-torres",
+      "name": "Fernando Torres",
+      "seasons": [
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "roberto-firmino",
+      "name": "Roberto Firmino",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16"
+      ],
+      "career": []
+    },
+    {
+      "id": "riyad-mahrez",
+      "name": "Riyad Mahrez",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "seasons": [
+        "2024–25",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "viktor-gyokeres",
+      "name": "Viktor Gyökeres",
+      "seasons": [
+        "2026–27",
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "julian-alvarez",
+      "name": "Julián Álvarez",
+      "seasons": [
+        "2023–24",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "alexis-mac-allister",
+      "name": "Alexis Mac Allister",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20"
+      ],
+      "career": []
+    },
+    {
+      "id": "emiliano-martinez",
+      "name": "Emiliano Martínez",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2016–17",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "cristian-romero",
+      "name": "Cristian Romero",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22"
+      ],
+      "career": []
+    },
+    {
+      "id": "darwin-nunez",
+      "name": "Darwin Núñez",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "luis-diaz",
+      "name": "Luis Díaz",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22"
+      ],
+      "career": []
+    },
+    {
+      "id": "ademola-lookman",
+      "name": "Ademola Lookman",
+      "seasons": [
+        "2021–22",
+        "2020–21",
+        "2018–19",
+        "2017–18",
+        "2016–17"
+      ],
+      "career": []
+    },
+    {
+      "id": "joao-cancelo",
+      "name": "João Cancelo",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20"
+      ],
+      "career": []
+    },
+    {
+      "id": "diogo-jota",
+      "name": "Diogo Jota",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19"
+      ],
+      "career": []
+    },
+    {
+      "id": "joao-felix",
+      "name": "João Félix",
+      "seasons": [
+        "2024–25",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "kai-havertz",
+      "name": "Kai Havertz",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "michael-olise",
+      "name": "Michael Olise",
+      "seasons": [
+        "2023–24",
+        "2022–23",
+        "2021–22"
+      ],
+      "career": []
+    },
+    {
+      "id": "gabriel-martinelli",
+      "name": "Gabriel Martinelli",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20"
+      ],
+      "career": []
+    },
+    {
+      "id": "gabriel-jesus",
+      "name": "Gabriel Jesus",
+      "seasons": [
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17"
+      ],
+      "career": []
+    },
+    {
+      "id": "rasmus-hojlund",
+      "name": "Rasmus Højlund",
+      "seasons": [
+        "2024–25",
+        "2023–24"
+      ],
+      "career": []
+    },
+    {
+      "id": "scott-mctominay",
+      "name": "Scott McTominay",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17"
+      ],
+      "career": []
+    },
+    {
+      "id": "sandro-tonali",
+      "name": "Sandro Tonali",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24"
+      ],
+      "career": []
+    },
+    {
+      "id": "federico-chiesa",
+      "name": "Federico Chiesa",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25"
+      ],
+      "career": []
+    },
+    {
+      "id": "weston-mckennie",
+      "name": "Weston McKennie",
+      "seasons": [
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "edson-alvarez",
+      "name": "Edson Álvarez",
+      "seasons": [
+        "2024–25",
+        "2023–24"
+      ],
+      "career": []
+    },
+    {
+      "id": "james-rodriguez",
+      "name": "James Rodríguez",
+      "seasons": [
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "seasons": [
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "seasons": [
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "ashley-cole",
+      "name": "Ashley Cole",
+      "seasons": [
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "michael-ballack",
+      "name": "Michael Ballack",
+      "seasons": [
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "bastian-schweinsteiger",
+      "name": "Bastian Schweinsteiger",
+      "seasons": [
+        "2015–16"
+      ],
+      "career": []
+    },
+    {
+      "id": "mesut-ozil",
+      "name": "Mesut Özil",
+      "seasons": [
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14"
+      ],
+      "career": []
+    },
+    {
+      "id": "edwin-van-der-sar",
+      "name": "Edwin van der Sar",
+      "seasons": [
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "robin-van-persie",
+      "name": "Robin van Persie",
+      "seasons": [
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "ilkay-gundogan",
+      "name": "İlkay Gündoğan",
+      "seasons": [
+        "2024–25",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17"
+      ],
+      "career": []
+    },
+    {
+      "id": "hakim-ziyech",
+      "name": "Hakim Ziyech",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "mohammed-kudus",
+      "name": "Mohammed Kudus",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24"
+      ],
+      "career": []
+    },
+    {
+      "id": "thomas-partey",
+      "name": "Thomas Partey",
+      "seasons": [
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "pierre-emerick-aubameyang",
+      "name": "Pierre-Emerick Aubameyang",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18"
+      ],
+      "career": []
+    },
+    {
+      "id": "kalidou-koulibaly",
+      "name": "Kalidou Koulibaly",
+      "seasons": [
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "edouard-mendy",
+      "name": "Édouard Mendy",
+      "seasons": [
+        "2022–23",
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "randal-kolo-muani",
+      "name": "Randal Kolo Muani",
+      "seasons": [
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "bradley-barcola",
+      "name": "Bradley Barcola",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "xavi-simons",
+      "name": "Xavi Simons",
+      "seasons": [
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "cody-gakpo",
+      "name": "Cody Gakpo",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "dominik-szoboszlai",
+      "name": "Dominik Szoboszlai",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24"
+      ],
+      "career": []
+    },
+    {
+      "id": "micky-van-de-ven",
+      "name": "Micky van de Ven",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24"
+      ],
+      "career": []
+    },
+    {
+      "id": "pedro-porro",
+      "name": "Pedro Porro",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23"
+      ],
+      "career": []
+    },
+    {
+      "id": "andy-robertson",
+      "name": "Andy Robertson",
+      "seasons": [
+        "2026–27",
+        "2025–26",
+        "2024–25",
+        "2023–24",
+        "2022–23",
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "robert-pires",
+      "name": "Robert Pirès",
+      "seasons": [
+        "2010–11"
+      ],
+      "career": []
+    },
+    {
+      "id": "david-silva",
+      "name": "David Silva",
+      "seasons": [
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11"
+      ],
+      "career": []
+    },
+    {
+      "id": "juan-mata",
+      "name": "Juan Mata",
+      "seasons": [
+        "2021–22",
+        "2020–21",
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12"
+      ],
+      "career": []
+    },
+    {
+      "id": "santi-cazorla",
+      "name": "Santi Cazorla",
+      "seasons": [
+        "2016–17",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13"
+      ],
+      "career": []
+    },
+    {
+      "id": "nani",
+      "name": "Nani",
+      "seasons": [
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11",
+        "2009–10",
+        "2008–09"
+      ],
+      "career": []
+    },
+    {
+      "id": "alexis-sanchez",
+      "name": "Alexis Sánchez",
+      "seasons": [
+        "2018–19",
+        "2017–18",
+        "2016–17",
+        "2015–16",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "radamel-falcao",
+      "name": "Radamel Falcao",
+      "seasons": [
+        "2015–16",
+        "2014–15"
+      ],
+      "career": []
+    },
+    {
+      "id": "edinson-cavani",
+      "name": "Edinson Cavani",
+      "seasons": [
+        "2021–22",
+        "2020–21"
+      ],
+      "career": []
+    },
+    {
+      "id": "javier-hernandez",
+      "name": "Javier Hernández",
+      "seasons": [
+        "2019–20",
+        "2018–19",
+        "2017–18",
+        "2015–16",
+        "2014–15",
+        "2013–14",
+        "2012–13",
+        "2011–12",
+        "2010–11"
+      ],
+      "career": []
+    },
+    {
+      "id": "nwankwo-kanu",
+      "name": "Nwankwo Kanu",
+      "seasons": [
+        "2009–10",
+        "2008–09"
       ],
       "career": []
     }

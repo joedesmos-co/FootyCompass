@@ -76,7 +76,8 @@ export default function MyClubCard({ compact = false }) {
       </div>
       {squad ? <p className={styles.statusNote}>Current squad verified from an official source, as of {squad.asOf}. Coverage is partial and can lag transfers.</p> : <p className={styles.statusNote}>A current squad is not independently verified for this club yet. The former-player and legends records are still available.</p>}
       <div className={styles.links}>
-        <Link to={`/clubs/${club.id}`} className={styles.primaryLink}>Open club profile →</Link>
+        <Link to="/my-club" className={styles.primaryLink}>Open My Club →</Link>
+        <Link to={`/clubs/${club.id}`}>Club profile</Link>
         <Link to={`/play/club-mastery?club=${club.id}`}>Club Mastery</Link>
         <Link to={`/tools/xi-builder?club=${club.id}`}>Build a club XI</Link>
         {guide ? <Link to={guide.href}>Fan guide</Link> : <Link to="/learn/club-guides">Club guides</Link>}
