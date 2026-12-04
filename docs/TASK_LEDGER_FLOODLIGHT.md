@@ -1,6 +1,7 @@
 # Project Floodlight — task ledger
 
 Starting commit: **02aeedf**  
+Ending commit: **bedd744**  
 Campaign: autonomous overnight development, private-beta quality.  
 Rules: remain on `footycompass-redesign`; no merge, push, deployment, purchases or restricted scraping.
 
@@ -95,3 +96,12 @@ Rules: remain on `footycompass-redesign`; no merge, push, deployment, purchases 
 - [x] Fixed Marcel Desailly’s malformed 1958 youth start to 1986.
 - [x] Reworked “longest senior career” to exclude youth spells and impossible starts.
 - [x] Added overlay/source-total reconciliation warnings.
+
+## Final checkpoint
+
+- Commit: **bedd744**
+- Build: 562/562 routes, 523 indexable
+- Tests: 405 passed, 25 skipped, 0 failed (430 cases)
+- Static audit: 0 errors, 0 warnings, 23,449 links, 0 missing
+- axe: 0 violations across 8 surfaces
+- Preview: `npm run preview` → http://127.0.0.1:4173/

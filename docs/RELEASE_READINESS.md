@@ -1,7 +1,7 @@
 # Release readiness assessment
 
 Status: **private-beta candidate — owner acceptance pending. Not merged, pushed or deployed.**
-Assessment date: 3 December 2026.
+Assessment date: 3 December 2026. Campaign checkpoint: `bedd744`.
 
 ## Verdict
 
