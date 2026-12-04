@@ -6,6 +6,7 @@ import Badge from '../components/ui/Badge.jsx';
 import { Button, ButtonLink } from '../components/ui/Button.jsx';
 import { createDailyChallenge, getShareGrid, getUtcDateKey } from '../lib/games.js';
 import { readJson, writeJson, STORAGE_KEYS } from '../lib/storage.js';
+import { useGameAudio } from '../lib/useGameAudio.js';
 import styles from '../styles/games.module.css';
 
 const TYPE_LABEL = {
@@ -40,6 +41,7 @@ function countdownLabel(now) {
 }
 
 export default function DailyChallengePage() {
+  const audio = useGameAudio();
   const today = getUtcDateKey();
   const puzzle = useMemo(() => createDailyChallenge(today), [today]);
   const total = puzzle.questions.length;
@@ -68,6 +70,7 @@ export default function DailyChallengePage() {
     next[current] = { chosen: index, correct: index === question.correctIndex };
     setAnswers(next);
     setFeedback({ correct: index === question.correctIndex });
+    audio.play(index === question.correctIndex ? 'correct' : 'wrong');
   }
 
   function finishGame(nextAnswers) {
@@ -96,6 +99,7 @@ export default function DailyChallengePage() {
     };
     setStreak(nextStreak);
     writeJson(STORAGE_KEYS.dailyStreak, nextStreak);
+    audio.play('result');
   }
 
   function advance() {
@@ -123,6 +127,7 @@ export default function DailyChallengePage() {
         intro="A deterministic football challenge built from the same sourced pool as the rest of FootyCompass. Everyone gets the same puzzle for the UTC day; your answers, score and streak stay in your browser."
         crumbs={[{ label: 'Play', href: '/play' }, { label: 'Daily Challenge' }]}
         meta={[formatUtcDate(today), `${total} questions`, 'UTC daily']}
+        audio={audio}
         side={(
           <>
             <SideCard eyebrow="Daily rhythm" title="One shared puzzle.">

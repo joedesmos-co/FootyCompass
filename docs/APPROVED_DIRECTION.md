@@ -109,7 +109,7 @@ Licensing details are in `docs/ASSET_MANIFEST.md` and `src/design-lab/assetManif
 ## QA evidence
 
 - Production build: 561 routes, 522 indexable, 561/561 prerendered.
-- Full Playwright suite: 380 passed, 25 skipped, 0 failed across five projects (405 cases).
+- Full Playwright suite: 405 passed, 25 skipped, 0 failed across five projects (430 cases).
 - axe-core checks: 0 WCAG A/AA violations on home, player, club, league, players directory, search, play, daily, XI builder, Learn and Sources.
 - Browser widths captured: 1440, 1280, 670 and 390 pixels.
 - Screenshots: `qa/approved-direction/screens/` contains 48 width captures (12 surfaces × 4 widths), 7 expanded-data/club-record states and 8 interaction/export states, 63 files in total.
@@ -144,3 +144,18 @@ npx playwright test tests/accessibility.spec.js --project=chromium-desktop
 ## Approval checkpoint
 
 The approved visual direction has been implemented on the redesign branch and is ready for owner review. No production merge, push or deployment has been performed.
+
+## Matchday product pass (December 2026)
+
+The owner's second acceptance pass kept the compact layout and navigation but rejected the flat visual execution, weak game loops and ambiguous statistics. This pass preserves the approved player-profile reference and adds:
+
+- **Barlow Condensed** for sports headlines, club/player names, game prompts and key numerals, alongside Archivo and Instrument Sans.
+- Club-specific primary-colour rules and title underlines on club profiles.
+- A real scoped-statistics hero on the homepage rather than an unscoped fixture.
+- A player career-output chart and an interactive spell selector.
+- Current / Former / Legends separation inside the Players tab.
+- Beginner / Intermediate / Expert Club Mastery levels with local best scores.
+- My Club, a local favourite-club path that surfaces squad, legends, guide, history, Club Mastery and XI links.
+- Restrained generated game sounds (off by default) and reduced-motion support.
+
+The visual system is still light, compact and editorial. No full redesign, decorative gradient system or generic card expansion was introduced.

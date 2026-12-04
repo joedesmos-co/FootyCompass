@@ -6,12 +6,12 @@ Build date: 3 December 2026. These are lab measurements from the static producti
 
 | Asset | Raw | Gzip |
 |---|---:|---:|
-| `index-*.js` (app) | 695.6 KB | 160.5 KB |
+| `index-*.js` (app) | 626.6 KB | 131.2 KB |
 | `vendor-*.js` (React/router) | 258.0 KB | 82.0 KB |
-| `football-data-*.js` (shared snapshot) | 1,032.6 KB | 139.5 KB |
-| `index-*.css` | 127.4 KB | 21.1 KB |
-| `PlayerPage-*.js` (lazy route chunk) | 1,721.8 KB | 121.4 KB |
-| `ClubPage-*.js` (lazy route chunk) | 485.8 KB | 40.8 KB |
+| `football-data-*.js` (shared snapshot) | 1,033.4 KB | 139.7 KB |
+| `index-*.css` | 136.1 KB | 22.4 KB |
+| `PlayerPage-*.js` (lazy route chunk) | 1,738.0 KB | 126.0 KB |
+| `ClubPage-*.js` (lazy route chunk) | 494.8 KB | 42.8 KB |
 
 The shared football-data chunk is the largest request on most pages. The PlayerPage chunk contains the generated statistical tables and is loaded only on player profiles. The app and vendor chunks are shared across the site.
 
@@ -21,7 +21,7 @@ Other assets:
 - 281 player portraits at 480px in `public/images/players/` plus 96px directory thumbnails in `public/images/players/thumbs/`.
 - 79 stadium/venue photographs.
 - 132 KB of original brand assets (icons + OG image).
-- `dist/` is about 78 MB because it contains 561 prerendered HTML routes, the image library and the downloadable dataset.
+- `dist/` is about 82 MB because it contains 561 prerendered HTML routes, the image library, official squad data and the downloadable dataset.
 - No external font requests, analytics or ad scripts.
 
 The player directory now paginates at 60 rows and uses 96px thumbnails. Before that change, a first page loaded ~6.3 MB of portraits; after it, the same first page transferred ~225 KB of images and assets in the local test (raw, not gzip). This is the single largest performance improvement in the beta pass.
@@ -32,11 +32,11 @@ Measured with Playwright against the local static preview (Chromium, 1440×1000,
 
 | Page | DCL | Load | FCP | Requests | Transfer |
 |---|---:|---:|---:|---:|---:|
-| Home | ~70 ms | ~71 ms | ~64 ms | 12 | ~2.6 MB |
-| Player directory (first page) | ~27 ms | ~35 ms | ~48 ms | 61 | ~225 KB |
-| Player profile | ~11 ms | ~25 ms | ~28 ms | 13 | ~1.73 MB |
-| Club profile | ~12 ms | ~13 ms | ~32 ms | 17 | ~509 KB |
-| XI builder | ~25 ms | ~25 ms | ~32 ms | 11 | data cached |
+| Home | ~50 ms | ~51 ms | ~48 ms | 16 | ~2.7 MB |
+| Player directory (first page) | ~27 ms | ~34 ms | ~48 ms | 65 | ~225 KB |
+| Player profile | ~11 ms | ~21 ms | ~32 ms | 17 | ~1.75 MB |
+| Club profile | ~7 ms | ~8 ms | ~24 ms | 21 | ~517 KB |
+| XI builder | ~12 ms | ~19 ms | ~32 ms | 14 | data cached |
 | Club guide | ~24 ms | ~28 ms | ~48 ms | 16 | ~19 KB |
 
 Mobile Chromium (Pixel 7 emulation) produced no horizontal overflow on the home, player directory, player profile or XI builder. The same caveats apply: these are local lab measurements, not field data. The preview server does not gzip every response; production gzip/brotli will be materially smaller.
@@ -64,7 +64,7 @@ The site is static and CDN-friendly. No application server is required.
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 21,116 |
+| Internal links checked | 22,325 |
 | Missing internal links | 0 |
 | Unique external links checked | 154 |
 | Broken external links | 0 |

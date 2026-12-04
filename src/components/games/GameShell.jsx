@@ -4,7 +4,7 @@ import Badge from '../ui/Badge.jsx';
 import CompassMark from '../brand/CompassMark.jsx';
 import styles from '../../styles/games.module.css';
 
-export default function GameShell({ eyebrow, title, intro, crumbs = [], meta = [], children, side, footer }) {
+export default function GameShell({ eyebrow, title, intro, crumbs = [], meta = [], children, side, footer, audio = null }) {
   return (
     <div className={styles.page}>
       <div className="container">
@@ -14,11 +14,10 @@ export default function GameShell({ eyebrow, title, intro, crumbs = [], meta = [
             <span className="eyebrow">{eyebrow}</span>
             <h1 className={styles.heroTitle}>{title}</h1>
             <p className={styles.heroLede}>{intro}</p>
-            {meta.length ? (
-              <div className={styles.heroMeta}>
-                {meta.map((item) => <Badge key={item} tone="outline">{item}</Badge>)}
-              </div>
-            ) : null}
+            <div className={styles.heroMeta}>
+              {meta.map((item) => <Badge key={item} tone="outline">{item}</Badge>)}
+              {audio ? <button type="button" className={styles.soundToggle} onClick={audio.toggle} aria-pressed={audio.enabled}>{audio.enabled ? 'Sound on' : 'Sound off'}</button> : null}
+            </div>
           </div>
           <div className={styles.heroMark} aria-hidden="true">
             <CompassMark size={150} title={null} />

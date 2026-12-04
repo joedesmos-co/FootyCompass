@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:42:48.208Z",
+  "generatedAt": "2026-12-04T02:22:41.607Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -401,12 +401,6 @@
         "latestClubId": "la-galaxy"
       },
       {
-        "id": "gerd-muller",
-        "datasetLastClub": "Fort Lauderdale Strikers (1977–83)",
-        "latestSeasonClub": "Fort Lauderdale Strikers",
-        "latestClubId": "fort-lauderdale-strikers-q6502565"
-      },
-      {
         "id": "george-weah",
         "datasetLastClub": "Al Jazira Club",
         "latestSeasonClub": "Marseille",
@@ -569,7 +563,7 @@
     "decision": "Rebuild statistics from Wikipedia with attribution and source revisions; do not use the archived stats."
   },
   "contradictionsAndGaps": [
-    "28 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
+    "27 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
     "26 players have no accepted portrait; profiles use an original type fallback.",
     "983 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
     "32 profile clubs have no founded year in the dataset.",

@@ -2,6 +2,9 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import Wordmark from '../brand/Wordmark.jsx';
 import SearchDialog from '../ui/SearchDialog.jsx';
+import ClubMark from '../ui/ClubMark.jsx';
+import { getClub } from '../../lib/football.js';
+import { getMyClubId } from '../../lib/myClub.js';
 import styles from '../../styles/layout.module.css';
 
 const navItems = [
@@ -16,10 +19,13 @@ const navItems = [
 export default function SiteHeader() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [myClubId, setMyClubId] = useState(() => getMyClubId());
   const location = useLocation();
+  const myClub = myClubId ? getClub(myClubId) : null;
 
   useEffect(() => {
     setMenuOpen(false);
+    setMyClubId(getMyClubId());
   }, [location.pathname]);
 
   useEffect(() => {
@@ -69,6 +75,7 @@ export default function SiteHeader() {
               <span className={styles.searchLabel}>Search</span>
             </button>
             <kbd className={styles.kbd} aria-hidden="true">{isMac ? '⌘' : 'Ctrl'} K</kbd>
+            {myClub ? <Link to={`/clubs/${myClub.id}`} className={styles.myClubLink}><ClubMark club={myClub} size={22} /><span>{myClub.shortName || myClub.name}</span></Link> : null}
             <Link to="/play/daily" className={styles.dailyLink}>
               <span className={styles.dailyDot} aria-hidden="true" />
               Daily
@@ -103,6 +110,7 @@ export default function SiteHeader() {
               <span>Search the football world</span>
               <span aria-hidden="true">↗</span>
             </button>
+            {myClub ? <Link to={`/clubs/${myClub.id}`} className={styles.mobileDaily} onClick={() => setMenuOpen(false)}><ClubMark club={myClub} size={24} /><span>My club · {myClub.shortName || myClub.name}</span></Link> : null}
             <Link to="/play/daily" className={styles.mobileDaily} onClick={() => setMenuOpen(false)}>
               <span className={styles.dailyDot} aria-hidden="true" />
               Today’s daily challenge

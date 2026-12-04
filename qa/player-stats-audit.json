@@ -1,0 +1,364 @@
+{
+  "generatedAt": "2026-12-04T02:01:21.251Z",
+  "datasetRetrievedAt": "2026-12-03",
+  "totals": {
+    "players": 307,
+    "withStatistics": 287,
+    "withoutStatistics": 20,
+    "withOfficialOverlay": 6,
+    "withInternational": 265,
+    "seasonRows": 5003,
+    "withAssists": 6,
+    "withMinutes": 5,
+    "verifiedCurrentPlayers": 51
+  },
+  "missing": [
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ryan-giggs",
+      "name": "Ryan Giggs",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "ferenc-puskas",
+      "name": "Ferenc Puskás",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "zico",
+      "name": "Zico",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "mia-hamm",
+      "name": "Mia Hamm",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "hope-solo",
+      "name": "Hope Solo",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "hristo-stoichkov",
+      "name": "Hristo Stoichkov",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "gheorghe-hagi",
+      "name": "Gheorghe Hagi",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "mapi-leon",
+      "name": "Mapi León",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "asisat-oshoala",
+      "name": "Asisat Oshoala",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "gary-lineker",
+      "name": "Gary Lineker",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "michael-owen",
+      "name": "Michael Owen",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "carli-lloyd",
+      "name": "Carli Lloyd",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "alex-morgan",
+      "name": "Alex Morgan",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "birgit-prinz",
+      "name": "Birgit Prinz",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "nadine-angerer",
+      "name": "Nadine Angerer",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "alexandra-popp",
+      "name": "Alexandra Popp",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "amandine-henry",
+      "name": "Amandine Henry",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "jenni-hermoso",
+      "name": "Jenni Hermoso",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "lindsey-horan",
+      "name": "Lindsey Horan",
+      "reason": "No compatible career table"
+    }
+  ],
+  "scopeIssues": [],
+  "latestClubMismatches": [
+    {
+      "id": "kaka",
+      "name": "Kaká",
+      "latestSeason": "2017",
+      "latestSeasonClub": "orlando-city",
+      "datasetLastClub": "sao-paulo"
+    },
+    {
+      "id": "david-beckham",
+      "name": "David Beckham",
+      "latestSeason": "2012–13",
+      "latestSeasonClub": "la-galaxy",
+      "datasetLastClub": "paris-saint-germain"
+    },
+    {
+      "id": "george-weah",
+      "name": "George Weah",
+      "latestSeason": "2000–01",
+      "latestSeasonClub": "marseille",
+      "datasetLastClub": "al-jazira-club"
+    },
+    {
+      "id": "roberto-baggio",
+      "name": "Roberto Baggio",
+      "latestSeason": "2003–04",
+      "latestSeasonClub": "brescia",
+      "datasetLastClub": "ascoli-1898"
+    },
+    {
+      "id": "michael-laudrup",
+      "name": "Michael Laudrup",
+      "latestSeason": "1997–98",
+      "latestSeasonClub": "ajax",
+      "datasetLastClub": "al-rayyan"
+    },
+    {
+      "id": "abby-wambach",
+      "name": "Abby Wambach",
+      "latestSeason": "2014",
+      "latestSeasonClub": "western-new-york-flash",
+      "datasetLastClub": "seattle-reign"
+    },
+    {
+      "id": "megan-rapinoe",
+      "name": "Megan Rapinoe",
+      "latestSeason": "2023",
+      "latestSeasonClub": "seattle-reign",
+      "datasetLastClub": "lyon-feminin"
+    },
+    {
+      "id": "lucy-bronze",
+      "name": "Lucy Bronze",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "chelsea",
+      "datasetLastClub": "barcelona"
+    },
+    {
+      "id": "mary-earps",
+      "name": "Mary Earps",
+      "latestSeason": "2024–25",
+      "latestSeasonClub": "paris-saint-germain",
+      "datasetLastClub": "manchester-united-w"
+    },
+    {
+      "id": "william-saliba",
+      "name": "William Saliba",
+      "latestSeason": "2025–26",
+      "latestSeasonClub": "arsenal",
+      "datasetLastClub": "marseille"
+    },
+    {
+      "id": "marcus-rashford",
+      "name": "Marcus Rashford",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "manchester-united",
+      "datasetLastClub": "barcelona"
+    },
+    {
+      "id": "federico-dimarco",
+      "name": "Federico Dimarco",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "inter-milan",
+      "datasetLastClub": "verona"
+    },
+    {
+      "id": "serge-gnabry",
+      "name": "Serge Gnabry",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "bayern-munich",
+      "datasetLastClub": "hoffenheim"
+    },
+    {
+      "id": "carlos-valderrama",
+      "name": "Carlos Valderrama",
+      "latestSeason": "2002",
+      "latestSeasonClub": "colorado-rapids",
+      "datasetLastClub": "deportivo-la-coruna-brasil-futebol-clube"
+    },
+    {
+      "id": "lena-oberdorf",
+      "name": "Lena Oberdorf",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "bayern-munich",
+      "datasetLastClub": "sgs-essen"
+    },
+    {
+      "id": "vivianne-miedema",
+      "name": "Vivianne Miedema",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "manchester-city",
+      "datasetLastClub": "arsenal-w"
+    },
+    {
+      "id": "beth-mead",
+      "name": "Beth Mead",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "manchester-city",
+      "datasetLastClub": "arsenal-w"
+    },
+    {
+      "id": "lauren-james",
+      "name": "Lauren James",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "chelsea",
+      "datasetLastClub": "manchester-united-w"
+    },
+    {
+      "id": "joao-felix",
+      "name": "João Félix",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "al-nassr",
+      "datasetLastClub": "fcsb"
+    },
+    {
+      "id": "alessandro-bastoni",
+      "name": "Alessandro Bastoni",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "inter-milan",
+      "datasetLastClub": "parma"
+    },
+    {
+      "id": "weston-mckennie",
+      "name": "Weston McKennie",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "juventus",
+      "datasetLastClub": "leeds-united"
+    },
+    {
+      "id": "edson-alvarez",
+      "name": "Edson Álvarez",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "west-ham-united",
+      "datasetLastClub": "fenerbahce-istanbul"
+    },
+    {
+      "id": "endrick",
+      "name": "Endrick",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "real-madrid",
+      "datasetLastClub": "lyon"
+    },
+    {
+      "id": "bobby-moore",
+      "name": "Bobby Moore",
+      "latestSeason": "1976–77",
+      "latestSeasonClub": "fulham",
+      "datasetLastClub": "seattle-sounders"
+    },
+    {
+      "id": "ashley-cole",
+      "name": "Ashley Cole",
+      "latestSeason": "2018–19",
+      "latestSeasonClub": "la-galaxy",
+      "datasetLastClub": "derby-county"
+    },
+    {
+      "id": "philipp-lahm",
+      "name": "Philipp Lahm",
+      "latestSeason": "2016–17",
+      "latestSeasonClub": "bayern-munich",
+      "datasetLastClub": "vfb-stuttgart"
+    },
+    {
+      "id": "ronald-koeman",
+      "name": "Ronald Koeman",
+      "latestSeason": "1996–97",
+      "latestSeasonClub": "feyenoord",
+      "datasetLastClub": "grc-groningen"
+    }
+  ],
+  "currentClubMismatches": [],
+  "duplicateRows": [],
+  "suspiciousRows": [],
+  "officialOverlays": [
+    {
+      "id": "lionel-messi",
+      "name": "Lionel Messi",
+      "seasons": [
+        "2026"
+      ],
+      "career": [
+        "international"
+      ]
+    },
+    {
+      "id": "erling-haaland",
+      "name": "Erling Haaland",
+      "seasons": [
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "mohamed-salah",
+      "name": "Mohamed Salah",
+      "seasons": [
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "virgil-van-dijk",
+      "name": "Virgil van Dijk",
+      "seasons": [
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "bukayo-saka",
+      "name": "Bukayo Saka",
+      "seasons": [
+        "2025–26"
+      ],
+      "career": []
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "seasons": [
+        "2025–26"
+      ],
+      "career": []
+    }
+  ]
+}

@@ -51,10 +51,14 @@ The source is English Wikipedia career tables (CC BY-SA 4.0), imported by `scrip
 - **287 imported**, 20 skipped because no compatible table was found.
 - 5,003 season rows, no duplicate season + club keys.
 - 265 players have a validated international total.
+- 6 players have an official verification overlay; 6 have verified assists and 5 have verified minutes for at least one scope.
+- The profile supports separate domestic-league, league-playoff, domestic-cup, league-cup, continental, all-club, senior-international and development scopes.
 - Every imported player has a career total and 5–28 season rows.
 - The parser reads the table’s own total row. It does not add season rows to invent a career total.
 - 983 rows contain competition columns outside the normalized schema. They are labelled **“Source total only”** rather than presented as a false breakdown.
 - No assists, minutes, xG or ratings are fabricated. Assists show `—`.
+
+The full audit is in `docs/STATISTICS_AUDIT.md` and `qa/player-stats-audit.json`. The main gaps are cited there rather than hidden in the UI.
 
 Skipped tables: Pelé, Ryan Giggs, Ferenc Puskás, Zico, Mia Hamm, Hope Solo, Hristo Stoichkov, Gheorghe Hagi, Mapi León, Asisat Oshoala, Gary Lineker, Michael Owen, Carli Lloyd, Alex Morgan, Birgit Prinz, Nadine Angerer, Alexandra Popp, Amandine Henry, Jenni Hermoso and Lindsey Horan.
 
@@ -70,6 +74,15 @@ Skipped tables: Pelé, Ryan Giggs, Ferenc Puskás, Zico, Mia Hamm, Hope Solo, Hr
 - 2025–26 files are incomplete at retrieval and remain labelled **Partial**.
 - Liga MX, Scottish Premiership and Süper Lig are included with per-season completeness flags. Their formats and source completeness are not flattened into a false final table.
 - All-time appearance and scoring leaders remain unavailable and are not fabricated.
+
+## Current squads and former players
+
+- **23 clubs** have dated, official current squads in `src/data/currentSquads.json`.
+- **691 squad entries** are imported; **51** match a FootyCompass player profile and link to it.
+- Current, former and legends are separate views. A missing current-squad entry means “not verified”, not “no players”.
+- **34 clubs** have a curated legends list with a reason for each selection.
+- Player profiles only say “Current club” when the official roster confirms it.
+- Full method and limitations: `docs/CURRENT_SQUADS.md`.
 
 ## Club profiles and guides
 

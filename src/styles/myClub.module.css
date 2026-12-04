@@ -1,0 +1,185 @@
+.card {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: clamp(1rem, 2vw, 1.4rem);
+}
+
+.compact {
+  padding: 1rem;
+}
+
+.head h2,
+.selectedHead h2 {
+  font-family: var(--font-condensed);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  letter-spacing: -0.01em;
+}
+
+.head p {
+  max-width: 620px;
+  margin-top: 0.35rem;
+  color: var(--slate);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.picker {
+  margin-top: 0.9rem;
+}
+
+.picker label input {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 0.7rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+.clubChoices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+}
+
+.clubChoice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  padding: 0.45rem;
+  border: 1px solid var(--line);
+  background: transparent;
+  text-align: left;
+  color: var(--ink);
+}
+
+.clubChoice:hover {
+  border-color: var(--accent);
+}
+
+.clubChoice span {
+  min-width: 0;
+}
+
+.clubChoice strong,
+.clubChoice small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.clubChoice strong {
+  font-size: 0.72rem;
+}
+
+.clubChoice small {
+  color: var(--slate);
+  font-size: 0.6rem;
+}
+
+.empty {
+  margin-top: 0.5rem;
+  color: var(--slate);
+  font-size: 0.72rem;
+}
+
+.selected {
+  border-left: 4px solid var(--accent);
+}
+
+.selectedHead {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.selectedHead p {
+  color: var(--slate);
+  font-size: 0.76rem;
+}
+
+.change {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.statusGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.statusGrid div {
+  border-top: 1px solid var(--ink);
+  padding-top: 0.4rem;
+}
+
+.statusGrid strong {
+  display: block;
+  font-family: var(--font-condensed);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.statusGrid span {
+  color: var(--slate);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.statusNote {
+  margin-top: 0.55rem;
+  color: var(--slate);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.8rem;
+  margin-top: 0.8rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.7rem;
+}
+
+.links a {
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.links a:hover {
+  color: var(--accent);
+}
+
+.primaryLink {
+  color: var(--accent) !important;
+}
+
+@media (max-width: 720px) {
+  .clubChoices {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .selectedHead {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .change {
+    grid-column: 2;
+    justify-self: start;
+    padding: 0;
+  }
+}

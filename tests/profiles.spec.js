@@ -10,7 +10,7 @@ test.describe('profile and connection pages', () => {
     await expect(page.getByText('Season stats')).toBeVisible();
     await page.getByRole('tab', { name: 'Statistics' }).click();
     await expect(page.getByText('Season by season')).toBeVisible();
-    await expect(page.getByText('0.79')).toBeVisible();
+    await expect(page.getByText('0.84')).toBeVisible();
     await page.getByRole('tab', { name: 'Career' }).click();
     await expect(page.getByText('The documented path')).toBeVisible();
     await expect(page.getByText('Paris Saint-Germain').first()).toBeVisible();
@@ -70,7 +70,10 @@ test.describe('expanded data coverage', () => {
     await expect(page.locator('h1')).toContainText('Erling Haaland');
     await expect(page.locator('img[src="/images/players/erling-haaland.jpg"]')).toBeVisible();
     await expect(page.getByText('Manchester City F.C.').first()).toBeVisible();
-    await expect(page.getByText('17', { exact: true }).first()).toBeVisible();
+    await page.locator('select').first().selectOption({ index: 1 });
+    await expect(page.getByText('35', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('27', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('8', { exact: true }).first()).toBeVisible();
     await page.getByRole('tab', { name: 'Statistics' }).click();
     await expect(page.locator('img[src="/images/players/erling-haaland.jpg"]')).toBeVisible();
     await expect(page.getByText('419').first()).toBeVisible();
@@ -109,6 +112,41 @@ test.describe('expanded data coverage', () => {
     expect(await portraits.count()).toBeGreaterThanOrEqual(120);
     const sources = await portraits.evaluateAll((nodes) => nodes.map((node) => node.getAttribute('src')));
     expect(sources.every((src) => src?.startsWith('/images/players/'))).toBe(true);
+  });
+
+  test('Messi shows league and all-competition scopes separately', async ({ page }) => {
+    await page.goto('/players/lionel-messi');
+    await waitForApp(page);
+    await expect(page.getByText('2026 MLS regular season').first()).toBeVisible();
+    await expect(page.getByText('31', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('26', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('17', { exact: true }).first()).toBeVisible();
+    await page.getByRole('button', { name: 'All club' }).first().click();
+    await expect(page.getByText('38', { exact: true }).first()).toBeVisible();
+    await expect(page.getByText('30', { exact: true }).first()).toBeVisible();
+  });
+
+  test('club players separates current, former and legends', async ({ page }) => {
+    await page.goto('/clubs/arsenal');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'Players' }).click();
+    await expect(page.getByText('Verified squad').first()).toBeVisible();
+    await expect(page.getByText('William Saliba').first()).toBeVisible();
+    await page.getByRole('tab', { name: /Former players/ }).click();
+    await expect(page.getByText('Players with a documented historical spell').first()).toBeVisible();
+    await page.getByRole('tab', { name: /Legends/ }).click();
+    await expect(page.getByText('Thierry Henry').first()).toBeVisible();
+    await expect(page.getByText(/record goalscorer/i).first()).toBeVisible();
+  });
+
+  test('a club without a verified squad says so', async ({ page }) => {
+    await page.goto('/clubs/atletico-madrid');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'Players' }).click();
+    await page.getByRole('tab', { name: /Current squad/ }).click();
+    await expect(page.getByText('Current squad not independently verified').first()).toBeVisible();
+    await page.getByRole('tab', { name: /Former players/ }).click();
+    await expect(page.getByText('Players with a documented historical spell').first()).toBeVisible();
   });
 
   test('club profiles use licensed stadium photography where accepted', async ({ page }) => {

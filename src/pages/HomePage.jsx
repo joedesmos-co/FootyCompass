@@ -3,22 +3,12 @@ import Seo from '../components/layout/Seo.jsx';
 import SearchBar from '../components/ui/SearchBar.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import CountryFlag from '../components/ui/CountryFlag.jsx';
-import { messiStats } from '../data/playerStats.js';
 import { getClub, getClubPlayers, getDatasetStats, getPlayer } from '../lib/football.js';
+import homeSpotlight from '../data/homeSpotlight.json';
+import MyClubCard from '../components/football/MyClubCard.jsx';
 import { getFormation } from '../lib/formations.js';
 import { clubGuides, historyFeatures, beginnerGuides } from '../content/articles.js';
 import styles from '../styles/home.module.css';
-
-const PATHS = [
-  { label: 'Players', to: '/explore/players', meta: '142 careers', copy: 'Browse sourced careers, clubs and positions.' },
-  { label: 'Clubs', to: '/explore/clubs', meta: '41 profiles', copy: 'Identity, grounds, honours and the players in coverage.' },
-  { label: 'Leagues', to: '/explore/leagues', meta: '9 competitions', copy: 'Clubs, players and recorded title history.' },
-  { label: 'Games', to: '/play', meta: '4 games', copy: 'Daily questions, career guessing and club mastery.' },
-  { label: 'Tools', to: '/tools', meta: '2 builders', copy: 'Build a starting XI or a dream team on a real pitch.' },
-  { label: 'Learn', to: '/learn', meta: '24 guides', copy: 'Club stories, football history and beginner explainers.' },
-];
-
-const SEASON = messiStats.seasons[0];
 
 function MiniPitch() {
   const slots = getFormation('4-3-3').slots;
@@ -33,6 +23,7 @@ function MiniPitch() {
 export default function HomePage() {
   const stats = getDatasetStats();
   const messi = getPlayer('lionel-messi');
+  const messiLeague = homeSpotlight['lionel-messi'];
   const barcelona = getClub('barcelona');
   const interMiami = getClub('inter-miami');
   const barcelonaPlayers = barcelona ? getClubPlayers(barcelona).length : 0;
@@ -40,7 +31,15 @@ export default function HomePage() {
   const history = historyFeatures[0];
   const beginner = beginnerGuides[0];
   const highlights = [guide, history, beginner].filter(Boolean);
-  const goalsPerMatch = (SEASON.total.goals / SEASON.total.apps).toFixed(2);
+  const goalsPerMatch = messiLeague?.apps ? (messiLeague.goals / messiLeague.apps).toFixed(2) : '—';
+  const paths = [
+    { label: 'Players', to: '/explore/players', meta: `${stats.players} careers`, copy: 'Browse sourced careers, clubs and positions.' },
+    { label: 'Clubs', to: '/explore/clubs', meta: `${stats.clubs} profiles`, copy: 'Identity, grounds, honours and the players in coverage.' },
+    { label: 'Leagues', to: '/explore/leagues', meta: `${stats.leagues} competitions`, copy: 'Clubs, players and recorded title history.' },
+    { label: 'Games', to: '/play', meta: '4 games', copy: 'Daily questions, career guessing and club mastery.' },
+    { label: 'Tools', to: '/tools', meta: '2 builders', copy: 'Build a starting XI or a dream team on a real pitch.' },
+    { label: 'Learn', to: '/learn', meta: '54 guides', copy: 'Club stories, football history and beginner explainers.' },
+  ];
 
   return (
     <>
@@ -84,12 +83,14 @@ export default function HomePage() {
               </div>
             </div>
             <div className={styles.featureStats}>
-              <div><strong>{SEASON.total.apps}</strong><span>Matches</span></div>
-              <div><strong>{SEASON.total.goals}</strong><span>Goals</span></div>
+              <div><strong>{messiLeague?.apps ?? '—'}</strong><span>League apps</span></div>
+              <div><strong>{messiLeague?.goals ?? '—'}</strong><span>League goals</span></div>
+              <div><strong>{messiLeague?.assists ?? '—'}</strong><span>League assists</span></div>
               <div><strong>{goalsPerMatch}</strong><span>Goals / match</span></div>
             </div>
+            <p className={styles.featureScope}>{messiLeague.competition} · {messiLeague.club} official figures. The profile keeps league, all-competition and international scopes separate.</p>
             <Link to="/players/lionel-messi" className={styles.featureLink}>Open the player profile →</Link>
-            <span className={styles.featureCredit}>Portrait: Hossein Zohrevand / CC BY 4.0</span>
+            <span className={styles.featureCredit}>Portrait: Hossein Zohrevand / CC BY 4.0 · Argentina duty</span>
           </aside>
         </div>
 
@@ -102,6 +103,12 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className={styles.myClubSection}>
+        <div className="container">
+          <MyClubCard />
+        </div>
+      </section>
+
       <section className={`section ${styles.pathSection}`}>
         <div className="container">
           <div className={styles.sectionIntro}>
@@ -109,7 +116,7 @@ export default function HomePage() {
             <p>Direct routes to the people, clubs, competitions and tools. No detours through a connection graph.</p>
           </div>
           <div className={styles.pathList}>
-            {PATHS.map((item, index) => (
+            {paths.map((item, index) => (
               <Link key={item.label} to={item.to} className={styles.pathRow}>
                 <span className={styles.pathNumber}>{String(index + 1).padStart(2, '0')}</span>
                 <span className={styles.pathName}>{item.label}</span>
@@ -172,7 +179,7 @@ export default function HomePage() {
           <div className={styles.toolsPreview}>
             <div className={styles.toolsPreviewTop}><span>4–3–3</span><span>Starting XI</span></div>
             <MiniPitch />
-            <div className={styles.toolsPreviewFoot}><span>142 players available</span><span>Local save · PNG export</span></div>
+            <div className={styles.toolsPreviewFoot}><span>{stats.players} players available</span><span>Local save · PNG export</span></div>
           </div>
         </div>
       </section>

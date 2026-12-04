@@ -4,8 +4,7 @@ import GameShell, { SideCard, GameProgress, GameFeedback, GameResult, GameLinks 
 import AnswerForm from '../components/games/AnswerForm.jsx';
 import ShareResult from '../components/games/ShareResult.jsx';
 import PlayerCard from '../components/football/PlayerCard.jsx';
-import { Button } from '../components/ui/Button.jsx';
-import { ButtonLink } from '../components/ui/Button.jsx';
+import { Button, ButtonLink } from '../components/ui/Button.jsx';
 import {
   checkTypedAnswer,
   compareCareerGuess,
@@ -14,22 +13,24 @@ import {
   getAnswerSuggestions,
   getMysteryPool,
 } from '../lib/games.js';
-import { readJson, writeJson, STORAGE_KEYS } from '../lib/storage.js';
 import { getPlayer } from '../lib/football.js';
+import { readJson, writeJson, STORAGE_KEYS } from '../lib/storage.js';
+import { useGameAudio } from '../lib/useGameAudio.js';
 import styles from '../styles/games.module.css';
 
 const DIFFICULTIES = {
-  easy: { label: 'Easy', initial: 3, attempts: 4, hints: 3, base: 50 },
-  normal: { label: 'Normal', initial: 2, attempts: 3, hints: 2, base: 75 },
-  hard: { label: 'Hard', initial: 1, attempts: 2, hints: 0, base: 100 },
+  easy: { label: 'Easy', initial: 3, attempts: 4, hints: 2, revealCost: 5, wrongCost: 10, hintCost: 5 },
+  normal: { label: 'Normal', initial: 2, attempts: 3, hints: 2, revealCost: 6, wrongCost: 12, hintCost: 6 },
+  hard: { label: 'Hard', initial: 1, attempts: 2, hints: 1, revealCost: 8, wrongCost: 15, hintCost: 8 },
 };
 
-function scoreFor(difficulty, wrong, hints, extraClues) {
-  const config = DIFFICULTIES[difficulty];
-  return Math.max(10, config.base - wrong * 10 - hints * 5 - extraClues * 5);
+function scoreFor(config, revealed, wrong, hints) {
+  const extra = Math.max(0, revealed - config.initial);
+  return Math.max(10, 100 - extra * config.revealCost - wrong * config.wrongCost - hints * config.hintCost);
 }
 
 export default function MysteryPlayerPage() {
+  const audio = useGameAudio();
   const [difficulty, setDifficulty] = useState('normal');
   const [seed, setSeed] = useState(() => Date.now());
   const recentRef = useRef(readJson(STORAGE_KEYS.mysteryRecent, []));
@@ -42,11 +43,11 @@ export default function MysteryPlayerPage() {
   const [wrong, setWrong] = useState(0);
   const [hintsUsed, setHintsUsed] = useState(0);
   const [hintText, setHintText] = useState([]);
-  const [extraClues, setExtraClues] = useState(0);
   const [status, setStatus] = useState('playing');
   const [feedback, setFeedback] = useState(null);
   const suggestions = getAnswerSuggestions(guess, getMysteryPool(), 5);
-  const score = scoreFor(difficulty, wrong, hintsUsed, extraClues);
+  const score = scoreFor(config, revealed, wrong, hintsUsed);
+  const hiddenClues = Math.max(0, round.clues.length - revealed);
 
   function reset(nextDifficulty = difficulty) {
     setDifficulty(nextDifficulty);
@@ -56,9 +57,9 @@ export default function MysteryPlayerPage() {
     setWrong(0);
     setHintsUsed(0);
     setHintText([]);
-    setExtraClues(0);
     setStatus('playing');
     setFeedback(null);
+    audio.play('click');
   }
 
   function finishRound(won) {
@@ -71,6 +72,7 @@ export default function MysteryPlayerPage() {
       writeJson(STORAGE_KEYS.mysteryStreak, next);
       return next;
     });
+    audio.play(won ? 'correct' : 'wrong');
   }
 
   function submit(event, explicitValue) {
@@ -82,7 +84,7 @@ export default function MysteryPlayerPage() {
     if (result.correct) {
       setStatus('won');
       finishRound(true);
-      setFeedback({ correct: true, title: 'Player identified', body: `It is ${player.name}. You used ${revealed} clue${revealed === 1 ? '' : 's'}.` });
+      setFeedback({ correct: true, title: 'Mystery solved', body: `It is ${player.name}. You used ${revealed} clue${revealed === 1 ? '' : 's'} and ${wrong + 1} guess${wrong === 0 ? '' : 'es'}.` });
       setGuess('');
       return;
     }
@@ -100,132 +102,128 @@ export default function MysteryPlayerPage() {
       finishRound(false);
       setFeedback({ correct: false, title: 'Out of attempts', body: `The answer was ${player.name}. ${comparison.join(' ')}`.trim() });
     } else {
-      setFeedback({ correct: false, title: 'Not quite', body: `${config.attempts - next} ${config.attempts - next === 1 ? 'attempt' : 'attempts'} left. ${comparison.length ? comparison.join(' ') : 'Reveal another clue if you want a wider view.'}` });
+      audio.play('wrong');
+      setFeedback({
+        correct: false,
+        title: 'Not quite',
+        body: `${config.attempts - next} ${config.attempts - next === 1 ? 'attempt' : 'attempts'} left. ${comparison.length ? comparison.join(' ') : 'Reveal another clue if you want a wider view.'}`,
+      });
     }
   }
 
   function revealClue() {
-    if (revealed >= round.clues.length) return;
-    setRevealed((n) => n + 1);
-    setExtraClues((n) => n + 1);
+    if (revealed >= round.clues.length || status !== 'playing') return;
+    setRevealed((count) => count + 1);
+    audio.play('reveal');
+    setFeedback(null);
   }
 
   function revealHint(type) {
     if (hintsUsed >= config.hints || hintText.includes(type)) return;
-    setHintsUsed((n) => n + 1);
+    setHintsUsed((count) => count + 1);
     setHintText((list) => [...list, type]);
+    audio.play('reveal');
   }
 
   const surname = player.name.split(' ').filter(Boolean).slice(-1)[0];
   const shareText = status === 'won'
-    ? `FootyCompass · Mystery Player\n${score} points · ${config.label} · ${revealed} clues`
-    : `FootyCompass · Mystery Player\n${config.label} · ${config.attempts}/${config.attempts} attempts used`;
+    ? `FootyCompass · Mystery Player\n${score}/100 · ${config.label} · ${revealed} clues · ${wrong + 1}/${config.attempts} guesses${hintsUsed ? ` · ${hintsUsed} hints` : ''}`
+    : `FootyCompass · Mystery Player\n${config.label} · ${config.attempts}/${config.attempts} guesses used`;
 
   return (
     <>
       <Seo
         title="Mystery Player — progressive football clues"
-        description="A sourced football guessing game: reveal progressive clues about a real player and name them. Fair answer matching, difficulty levels and immediate feedback."
+        description="A progressive football guessing game. Reveal sourced clues one at a time, name the player and protect your score. Fair answer matching, difficulty levels and local streaks."
         path="/play/mystery-player"
       />
       <GameShell
         eyebrow="Play / mystery player"
-        title="A real career, revealed one clue at a time."
-        intro="Every clue is a sourced fact about a real footballer: nationality, position, birth year, clubs and documented spells. Reveal more when you need them, but every extra clue costs points."
+        title="A real career, revealed on your terms."
+        intro="Start with one or two facts. Each extra clue costs points. Guess early for a bigger score, or reveal the career and settle for the answer. No invented clues, no trick names."
         crumbs={[{ label: 'Play', href: '/play' }, { label: 'Mystery Player' }]}
-        meta={[`${round.clues.length} possible clues`, `${config.attempts} attempts`, config.label]}
+        meta={[`${revealed}/${round.clues.length} clues visible`, `${config.attempts} guesses`, `${score} pts potential`]}
+        audio={audio}
         side={(
           <>
-            <SideCard eyebrow="How to play" title="Start narrow, then widen.">
-              <p>You begin with {config.initial} clue{config.initial === 1 ? '' : 's'}. Type a name or choose a suggestion. Ambiguous surnames do not cost an attempt.</p>
+            <SideCard eyebrow="How to play" title="Narrow the field.">
+              <p>You begin with {config.initial} clue{config.initial === 1 ? '' : 's'}. Each extra clue costs {config.revealCost} points; a wrong guess costs {config.wrongCost}.</p>
               <ul>
-                <li>Every clue is a sourced fact.</li>
-                <li>Extra clues lower your score.</li>
-                <li>Hints are optional and also cost points.</li>
-                <li>Hard mode starts with one clue.</li>
+                <li>Clues move from broad to specific.</li>
+                <li>Extra clues lower the score.</li>
+                <li>Ambiguous surnames do not cost a guess.</li>
+                <li>Hints are optional and cost points.</li>
               </ul>
             </SideCard>
             <SideCard eyebrow="Difficulty" title="Choose your start.">
               <div className="pillRow">
                 {Object.entries(DIFFICULTIES).map(([key, item]) => (
-                  <button key={key} type="button" className={`${styles.hintButton} ${difficulty === key ? styles.optionCorrect : ''}`} onClick={() => reset(key)} aria-pressed={difficulty === key}>
-                    {item.label}
-                  </button>
+                  <button key={key} type="button" className={`${styles.hintButton} ${difficulty === key ? styles.optionCorrect : ''}`} onClick={() => reset(key)} aria-pressed={difficulty === key}>{item.label}</button>
                 ))}
               </div>
-              <p style={{ marginTop: '0.7rem' }}>{config.initial} starting clue{config.initial === 1 ? '' : 's'} · {config.attempts} attempts · {config.hints} hints.</p>
+              <p style={{ marginTop: '0.7rem' }}>{config.initial} starting clue{config.initial === 1 ? '' : 's'} · {config.attempts} guesses · {config.hints} hints.</p>
             </SideCard>
-            <SideCard eyebrow="Your run" title="Keep the streak alive.">
+            <SideCard eyebrow="Your run" title="A streak with a cost.">
               <div className={styles.dailySummary}>
                 <div className={styles.dailySummaryRow}><span>Current streak</span><span>{streak.current || 0}</span></div>
                 <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0}</span></div>
+                <div className={styles.dailySummaryRow}><span>Score potential</span><span>{score}/100</span></div>
               </div>
               <p className={styles.dailyResultNote}>A win extends the streak; a lost round resets it. Stored only in this browser.</p>
-            </SideCard>
-            <SideCard eyebrow="Data note" title="No invented clues.">
-              <p>Clues come from the player’s identity record and dated career spells. If a field is missing in the source, the clue is not invented. <a href="/sources">Data sources →</a></p>
             </SideCard>
           </>
         )}
       >
         <div className={styles.progress}>
-          <span>Clues revealed: {revealed} of {round.clues.length}</span>
-          <span>{config.label} · {wrong}/{config.attempts} attempts used · streak {streak.current} (best {streak.best})</span>
+          <span>{config.label} · {revealed} of {round.clues.length} clues</span>
+          <span>{wrong}/{config.attempts} guesses used · {score} pts potential</span>
+        </div>
+
+        <div className={styles.mysteryPanel}>
+          <div className={styles.mysteryMark} aria-hidden="true"><span>?</span><small>{player.role}</small></div>
+          <div>
+            <span className={styles.questionMeta}>The mystery player</span>
+            <h2 className={styles.mysteryTitle}>Who is this career?</h2>
+            <p>Every visible line is a verified fact. The locked lines stay hidden until you spend points.</p>
+          </div>
         </div>
 
         <div className={styles.cluePanel}>
-          <div className={styles.questionMeta}>
-            <span>The clues</span>
-            <span>{revealed} visible</span>
-          </div>
+          <div className={styles.questionMeta}><span>The clues</span><span>{revealed} visible · {hiddenClues} hidden</span></div>
           <div className={styles.clueList} style={{ marginTop: '0.8rem' }}>
             {round.clues.map((clue, index) => (
-              <div key={clue} className={styles.clueRow} style={{ gridTemplateColumns: '36px 1fr', opacity: index < revealed ? 1 : 0.35 }}>
-                <span className={styles.clueYear}>{String(index + 1).padStart(2, '0')}</span>
-                <span className={styles.clueClub}>{index < revealed ? clue : 'Clue locked — reveal to read it.'}</span>
+              <div key={clue} className={`${styles.clueRow} ${index >= revealed ? styles.clueMuted : ''}`} style={{ gridTemplateColumns: '32px minmax(0, 1fr)' }}>
+                <span className={styles.clueIndex}>{String(index + 1).padStart(2, '0')}</span>
+                <span className={styles.clueClub}>{index < revealed ? clue : 'Locked clue — reveal to read it.'}</span>
               </div>
             ))}
           </div>
           <div className={styles.hintRow}>
-            <button type="button" className={styles.hintButton} disabled={revealed >= round.clues.length} onClick={revealClue}>
-              {revealed >= round.clues.length ? 'All clues revealed' : 'Reveal another clue (-5)'}
+            <button type="button" className={styles.hintButton} disabled={revealed >= round.clues.length || status !== 'playing'} onClick={revealClue}>
+              {revealed >= round.clues.length ? 'All clues revealed' : `Reveal another clue (−${config.revealCost})`}
             </button>
           </div>
         </div>
 
         {status === 'playing' ? (
           <>
-            <GameProgress current={wrong} total={config.attempts} score={0} label="Attempt" />
-            <AnswerForm
-              value={guess}
-              onChange={setGuess}
-              onSubmit={submit}
-              suggestions={suggestions}
-              disabled={status !== 'playing'}
-              label="Who is the mystery player?"
-              hint="Full name or unique surname. Accents are optional."
-            />
-            {config.hints > 0 ? (
-              <div className={styles.hintRow}>
-                <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('initial')} onClick={() => revealHint('initial')}>
-                  {hintText.includes('initial') ? `Surname starts with ${surname?.[0] || '?'}` : 'Reveal surname initial'}
-                </button>
-                <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('clubs')} onClick={() => revealHint('clubs')}>
-                  {hintText.includes('clubs') ? `${player.spells.length} documented clubs` : 'Reveal club count'}
-                </button>
-                <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('shape')} onClick={() => revealHint('shape')}>
-                  {hintText.includes('shape') ? round.hints.careerShape : 'Reveal career shape'}
-                </button>
-              </div>
-            ) : null}
+            <GameProgress current={wrong} total={config.attempts} score={wrong} label="Guess" />
+            <AnswerForm value={guess} onChange={setGuess} onSubmit={submit} suggestions={suggestions} disabled={status !== 'playing'} label="Who is the mystery player?" hint="Full name or unique surname. Accents are optional." />
+            <div className={styles.hintRow}>
+              <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('initial')} onClick={() => revealHint('initial')}>
+                {hintText.includes('initial') ? `Surname starts with ${surname?.[0] || '?'}` : 'Reveal surname initial'}
+              </button>
+              <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('clubs')} onClick={() => revealHint('clubs')}>
+                {hintText.includes('clubs') ? `${player.spells.length} documented clubs` : 'Reveal club count'}
+              </button>
+              <button type="button" className={styles.hintButton} disabled={hintsUsed >= config.hints || hintText.includes('shape')} onClick={() => revealHint('shape')}>
+                {hintText.includes('shape') ? round.hints.careerShape : 'Reveal career shape'}
+              </button>
+            </div>
           </>
         ) : null}
 
-        {feedback ? (
-          <GameFeedback correct={feedback.correct} title={feedback.title}>
-            <p>{feedback.body}</p>
-          </GameFeedback>
-        ) : null}
+        {feedback ? <GameFeedback correct={feedback.correct} title={feedback.title}><p>{feedback.body}</p></GameFeedback> : null}
 
         {status !== 'playing' ? (
           <div style={{ marginTop: '1.2rem' }}>
@@ -233,7 +231,7 @@ export default function MysteryPlayerPage() {
               title={status === 'won' ? 'Mystery solved.' : 'The player was …'}
               score={status === 'won' ? score : 0}
               total={100}
-              message={status === 'won' ? `${player.name}, identified with ${revealed} clues.` : `The answer was ${player.name}. The profile shows the full career, not just the clues.`}
+              message={status === 'won' ? `${player.name}, identified with ${revealed} clues and ${wrong + 1} guess${wrong === 0 ? '' : 'es'}.` : `The answer was ${player.name}. The profile shows the full career, not just the clues.`}
               actions={<>
                 <Button variant="primary" onClick={() => reset()}>Play another player</Button>
                 <ShareResult text={shareText} />
@@ -245,9 +243,7 @@ export default function MysteryPlayerPage() {
             </GameResult>
           </div>
         ) : (
-          <div style={{ marginTop: '1rem' }}>
-            <Button variant="quiet" onClick={() => reset()}>Skip and load another player →</Button>
-          </div>
+          <div style={{ marginTop: '1rem' }}><Button variant="quiet" onClick={() => reset()}>Skip and load another player →</Button></div>
         )}
       </GameShell>
     </>

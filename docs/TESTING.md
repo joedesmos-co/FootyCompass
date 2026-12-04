@@ -56,7 +56,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 ### `games.spec.js`
 - Career Guess: wrong answer feedback, career-shape hint, correct answer, result, replay and local streak.
 - Mystery Player: progressive clues, career-shape hint, fair answer matching, result/feedback.
-- Club Mastery: a 10-question Arsenal round covering player, career, honours, rivalry, title-season, stadium and founded-year variants; 5-question short round; correct answer for every generated question.
+- Club Mastery: beginner, intermediate and expert level selection; 10-question Arsenal expert round covering player, career, honours, manager, rivalry, culture, title-season, stadium and founded-year variants; 5-question beginner round.
 - Daily Challenge: complete 5 questions, local save, reload persistence, meaningful streak threshold (3/5), best-score display and share grid.
 - Share control presence when a daily result exists.
 
@@ -84,6 +84,11 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 - Neymar incomplete source breakdown labelling.
 - Sam Kerr resolves to Chelsea F.C. Women rather than men’s Chelsea.
 - Player directory paginates, then loads at least 120 documented local portraits.
+- Messi shows the official 2026 MLS league scope separately from all-competition totals.
+- Club players separate verified current squad, former players and curated legends.
+- A club without a verified squad says so.
+- My Club can be chosen, persisted, removed and set from a club profile.
+- Career Guess/Mystery Player progressive reveal, score and streak controls.
 - Real Madrid club profile uses attributed stadium photography.
 - Club Statistics tabs show OpenFootball league records and partial/complete source coverage.
 - Newly eligible clubs meet the depth gate with substantive profiles.
@@ -108,7 +113,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **380 passed, 25 skipped, 0 failed** across 405 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite and the Football Culture suite, both included in the combined total. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility.json` for machine-readable evidence.
+Latest full run: **405 passed, 25 skipped, 0 failed** across 430 cases and five projects. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite and the Football Culture suite, both included in the combined total. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
 
 Expected skips:
 

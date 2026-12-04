@@ -117,3 +117,25 @@ Sources: [Premier League 2023–24 table](https://www.premierleague.com/en/table
 - Aitana Bonmatí’s international total has conflicting source dates. It remains flagged, not silently “fixed.”
 - Marta’s exact current cap total is not consistently published by CBF; her 17 World Cup goals are verified, but the all-time cap count is not treated as a precise field.
 - Club positions remain calculated from the imported match files. They are not official standings where head-to-head, playoffs or competition-specific tiebreakers apply.
+
+## Addendum — Messi 2026 scope correction
+
+The owner identified the Lionel Messi 2026 display as a misleading example: the profile showed **38 appearances, 30 goals and no assists** while Inter Miami’s official 2026 MLS Best XI article reports **31 appearances, 26 goals and 17 assists** in the **MLS regular season**.
+
+These are not contradictory totals. They cover different competitions:
+
+| Scope | Appearances | Goals | Assists | Source |
+|---|---:|---:|---:|---|
+| 2026 MLS regular season | 31 | 26 | 17 | [Inter Miami CF, 2026 MLS Best XI](https://www.intermiamicf.com/news/leo-messi-named-to-2026-mls-best-xi) |
+| All club competitions | 38 | 30 | Not recorded | Wikipedia career table |
+
+The profile no longer presents the all-competition figure as the default without a scope label. It now:
+
+- defaults to the **domestic league** scope where a league row exists;
+- shows the source and coverage line above the numbers;
+- keeps **All club competitions** as a separate selector;
+- shows assists only where the source records them;
+- adds a scope comparison card when league and all-club totals differ;
+- stores the official source URL, retrieval date and coverage in the statistics overlay.
+
+The same model now carries official 2025–26 Premier League assists and minutes for Haaland, Salah, Saka, Rice and Van Dijk. All 307 players were audited in `docs/STATISTICS_AUDIT.md`; 26 still have no portrait, 20 have no compatible career table, and most players still lack verified assists/minutes. Those gaps are labelled rather than estimated.

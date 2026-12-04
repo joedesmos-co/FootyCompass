@@ -74,7 +74,7 @@ export default function ClubGuidePage() {
             <h2>From the story to the data.</h2>
             <p>Use the club profile for the sourced record, the player directory for careers, and the games to test what you have learned.</p>
             <div className={styles.ctaLinks}>
-              {club ? <Link to={`/clubs/${club.id}`}>Club profile →</Link> : null}
+              {hasClubProfile(club) ? <Link to={`/clubs/${club.id}`}>Club profile →</Link> : null}
               <Link to="/explore/players">Player directory →</Link>
               {mastery && club ? <Link to={`/play/club-mastery?club=${club.id}`}>Club Mastery →</Link> : null}
               <Link to="/learn/club-guides">All club guides →</Link>

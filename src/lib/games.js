@@ -1,5 +1,6 @@
 import { clubGuides, rivalries } from '../content/articles.js';
 import playerCareerIndex from '../data/playerCareerIndex.json';
+import clubKnowledge from '../data/clubKnowledge.json';
 import {
   formatSpellRange,
   getClub,
@@ -627,45 +628,86 @@ function buildClubQuestions(club, rng) {
     }
   }
 
+  const knowledge = clubKnowledge.clubs?.[club.id];
+  const allManagers = uniqueBy(
+    Object.values(clubKnowledge.clubs || {}).flatMap((entry) => entry.managers || []).map((manager) => manager.name),
+    (name) => name,
+  );
+  for (const manager of shuffle(knowledge?.managers || [], rng).slice(0, 3)) {
+    const distractors = shuffle(allManagers.filter((name) => name !== manager.name), rng).slice(0, 3).map((name) => ({ id: name, label: name }));
+    if (distractors.length < 3) continue;
+    const { options, correctIndex } = toOptions({ id: manager.name, label: manager.name }, distractors, rng, (item) => item.id);
+    questions.push({
+      id: `manager-${club.id}-${manager.name}`,
+      type: 'club-manager',
+      prompt: `Which manager is associated with ${club.name} in ${manager.era}?`,
+      detail: 'Manager eras are broad historical ranges, not exact appointment dates.',
+      options,
+      correctIndex,
+      explanation: `${manager.name} (${manager.era}): ${manager.note}`,
+      entity: { type: 'club', id: club.id },
+    });
+  }
+
+  if (knowledge?.culture) {
+    const culture = knowledge.culture;
+    const options = culture.options.map((option) => ({ id: option, label: option }));
+    const shuffledOptions = shuffle(options, rng);
+    const correctIndex = shuffledOptions.findIndex((option) => option.id === culture.answer);
+    if (correctIndex >= 0 && shuffledOptions.length === 4) {
+      questions.push({
+        id: `culture-${club.id}`,
+        type: 'club-culture',
+        prompt: culture.prompt,
+        detail: 'Supporter culture from the club guide.',
+        options: shuffledOptions,
+        correctIndex,
+        explanation: culture.explanation,
+        entity: { type: 'club', id: club.id },
+      });
+    }
+  }
+
   return questions;
 }
 
-export function createClubMasteryRound(clubId, seed = 1) {
+const LEVEL_TYPES = {
+  beginner: ['club-player', 'position', 'country', 'club-stadium', 'club-founded'],
+  intermediate: ['club-year', 'club-title', 'club-honour', 'club-manager', 'position', 'country'],
+  expert: ['club-rival', 'club-culture', 'club-title', 'club-honour', 'club-year', 'club-manager', 'club-stadium'],
+};
+
+const LEVEL_LENGTH = { beginner: 5, intermediate: 7, expert: 10 };
+
+export function getClubMasteryLevels(clubId) {
+  const club = getClub(clubId);
+  if (!club) return [];
+  const all = buildClubQuestions(club, mulberry32(hashString(`${clubId}-levels`)));
+  return Object.entries(LEVEL_TYPES).map(([id, types]) => ({
+    id,
+    label: id.charAt(0).toUpperCase() + id.slice(1),
+    length: LEVEL_LENGTH[id],
+    available: all.filter((question) => types.includes(question.type)).length,
+  }));
+}
+
+export function createClubMasteryRound(clubId, seed = 1, level = 'beginner') {
   const club = getClub(clubId);
   if (!club) return null;
   const rng = mulberry32(hashString(`${clubId}-${seed}`));
   const all = buildClubQuestions(club, rng);
-  const byType = new Map();
-  for (const question of all) {
-    if (!byType.has(question.type)) byType.set(question.type, []);
-    byType.get(question.type).push(question);
-  }
-  for (const list of byType.values()) {
-    const shuffled = shuffle(list, rng);
-    list.length = 0;
-    list.push(...shuffled);
-  }
-  const order = ['club-player', 'club-honour', 'club-year', 'club-rival', 'position', 'club-title', 'country', 'club-stadium', 'birth', 'club-founded'];
+  const types = LEVEL_TYPES[level] || LEVEL_TYPES.beginner;
+  const preferred = shuffle(all.filter((question) => types.includes(question.type)), rng);
+  const fallback = shuffle(all.filter((question) => !types.includes(question.type)), rng);
   const questions = [];
   const used = new Set();
-  for (const type of order) {
-    const list = byType.get(type) || [];
-    const question = list.find((item) => !used.has(item.id));
-    if (question) {
-      used.add(question.id);
-      questions.push(question);
-    }
+  for (const question of [...preferred, ...fallback]) {
+    if (questions.length >= LEVEL_LENGTH[level]) break;
+    if (used.has(question.id)) continue;
+    used.add(question.id);
+    questions.push(question);
   }
-  for (const list of byType.values()) {
-    for (const question of list) {
-      if (questions.length >= 10) break;
-      if (!used.has(question.id)) {
-        used.add(question.id);
-        questions.push(question);
-      }
-    }
-  }
-  return { club, questions: questions.slice(0, 10) };
+  return { club, level, questions };
 }
 
 export function getUtcDateKey(date = new Date()) {

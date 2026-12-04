@@ -74,6 +74,7 @@
 }
 
 .identityBody h1 {
+  font-family: var(--font-condensed);
   margin: 0;
   font-size: clamp(2.2rem, 4vw, 2.9rem);
   font-weight: 700;
@@ -720,6 +721,7 @@
   }
 
   .identityBody h1 {
+  font-family: var(--font-condensed);
     font-size: 2.2rem;
   }
 
@@ -755,6 +757,7 @@
   }
 
   .identityBody h1 {
+  font-family: var(--font-condensed);
     font-size: 1.7rem;
   }
 
@@ -896,4 +899,284 @@
   font-size: 0.68rem;
   font-weight: 600;
   line-height: 1.4;
+}
+
+.scopeBanner {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  margin-top: 0.9rem;
+  padding: 0.65rem 0.8rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+}
+
+.scopeBanner strong {
+  font-size: 0.82rem;
+}
+
+.scopeBanner > span:last-child {
+  color: var(--slate);
+  font-size: 0.72rem;
+}
+
+.scopeKicker {
+  color: var(--accent);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.scopeWarning {
+  margin-top: 0.55rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--line);
+  color: var(--slate);
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+.scopeCompare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+.scopeCompare > div {
+  display: grid;
+  gap: 0.18rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.scopeCompare span {
+  color: var(--accent);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.scopeCompare strong {
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.scopeCompare small {
+  color: var(--slate);
+  font-size: 0.66rem;
+  line-height: 1.45;
+}
+
+.sourcePanel {
+  margin-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.8rem;
+}
+
+.sourceRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) auto;
+  gap: 0.8rem;
+  align-items: center;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.72rem;
+}
+
+.sourceRow > div {
+  display: grid;
+  gap: 0.12rem;
+}
+
+.sourceRow strong {
+  font-size: 0.76rem;
+}
+
+.sourceRow span,
+.sourceRow small {
+  color: var(--slate);
+  font-size: 0.66rem;
+  line-height: 1.4;
+}
+
+.sourceRow a {
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+@media (max-width: 670px) {
+  .scopeCompare,
+  .sourceRow {
+    grid-template-columns: 1fr;
+  }
+
+  .sourceRow a {
+    white-space: normal;
+  }
+}
+
+.chart {
+  margin: 1rem 0 0;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 0.8rem 0.9rem 0.6rem;
+}
+
+.chartHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.chartHead figcaption {
+  font-family: var(--font-condensed);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.chartHead span {
+  color: var(--slate);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.chartSvg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0.3rem;
+}
+
+.chartGrid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.chartTick {
+  fill: var(--slate);
+  font-size: 8px;
+  font-family: var(--font-body);
+}
+
+.chartApps {
+  fill: var(--forest);
+}
+
+.chartGoals {
+  fill: var(--accent);
+}
+
+.chartLabel {
+  fill: var(--slate);
+  font-size: 8px;
+  font-family: var(--font-body);
+}
+
+.chartLegend {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 0.2rem;
+  color: var(--slate);
+  font-size: 0.62rem;
+}
+
+.chartLegend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.chartAppsDot,
+.chartGoalsDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+}
+
+.chartAppsDot {
+  background: var(--forest);
+}
+
+.chartGoalsDot {
+  background: var(--accent);
+}
+
+.careerRow {
+  width: 100%;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.careerRow:hover,
+.careerRowActive {
+  background: var(--surface-soft);
+}
+
+.spellDetail {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: 0.8rem;
+  padding: 0.8rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+}
+
+.spellKicker {
+  color: var(--accent);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.spellDetail strong {
+  font-size: 0.82rem;
+}
+
+.spellDetail p {
+  color: var(--slate);
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+.journey {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.9rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.journeyKicker {
+  color: var(--accent);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.journey a {
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.journey a:hover {
+  color: var(--accent);
 }

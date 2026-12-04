@@ -7,6 +7,8 @@ export const data = JSON.parse(fs.readFileSync(file, 'utf8'));
 export const playersByName = new Map(data.players.map((player) => [player.name, player]));
 export const clubsByName = new Map(data.clubs.map((club) => [club.name, club]));
 export const roles = { Goalkeeper: 'GK', Defender: 'DF', Midfielder: 'MF', Forward: 'FW' };
+const knowledgeFile = fileURLToPath(new URL('../src/data/clubKnowledge.json', import.meta.url));
+export const clubKnowledge = JSON.parse(fs.readFileSync(knowledgeFile, 'utf8'));
 
 export async function waitForApp(page) {
   await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true);
@@ -80,6 +82,14 @@ export function correctOptionIndex(prompt, optionTexts) {
   if ((match = prompt.match(/^In which year was (.+) founded\?/))) {
     const club = clubsByName.get(match[1]);
     return options.findIndex((option) => option === String(club?.foundedYear));
+  }
+  if ((match = prompt.match(/^Which manager is associated with (.+) in (.+)\?/))) {
+    const club = clubsByName.get(match[1]);
+    const manager = (clubKnowledge.clubs?.[club?.id]?.managers || []).find((item) => item.era === match[2]);
+    return options.findIndex((option) => option === manager?.name);
+  }
+  for (const entry of Object.values(clubKnowledge.clubs || {})) {
+    if (entry.culture?.prompt === prompt) return options.findIndex((option) => option === entry.culture.answer);
   }
   return -1;
 }

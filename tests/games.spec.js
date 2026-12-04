@@ -5,6 +5,11 @@ test.describe('games', () => {
   test('career guess handles wrong and correct answers', async ({ page }) => {
     await page.goto('/play/career-guess');
     await waitForApp(page);
+    for (let i = 0; i < 10; i += 1) {
+      const reveal = page.getByRole('button', { name: /Reveal another club/ });
+      if (!(await reveal.count()) || !(await reveal.isEnabled())) break;
+      await reveal.click();
+    }
     const clubTexts = await page.locator('[class*="clueClub"]').allInnerTexts();
     const clubs = clubTexts.map((text) => text.split(' · ')[0].trim());
     const player = findCareerPlayer(clubs);
@@ -52,8 +57,9 @@ test.describe('games', () => {
   test('club mastery full round includes honours and rivalry variants', async ({ page }) => {
     await page.goto('/play/club-mastery');
     await waitForApp(page);
-    await page.getByRole('button', { name: /Full · 10 questions/ }).click();
     await page.locator('[class*="setupCard"]').filter({ hasText: 'Arsenal' }).first().click();
+    await page.locator('[class*="levelCard"]').filter({ hasText: 'Expert' }).click();
+    await page.getByRole('button', { name: /Start Expert/ }).click();
     const types = new Set();
     for (let i = 0; i < 10; i += 1) {
       types.add(await page.locator('[class*="questionMeta"] span').first().innerText());
@@ -72,8 +78,8 @@ test.describe('games', () => {
   test('club mastery answers a full short round', async ({ page }) => {
     await page.goto('/play/club-mastery');
     await waitForApp(page);
-    await page.getByRole('button', { name: /Short · 5 questions/ }).click();
     await page.locator('[class*="setupCard"]').filter({ hasText: 'Arsenal' }).first().click();
+    await page.getByRole('button', { name: /Start Beginner/ }).click();
     for (let i = 0; i < 5; i += 1) {
       const prompt = await page.locator('[class*="questionPrompt"]').innerText();
       const options = await page.locator('button[class*="option"]').allInnerTexts();

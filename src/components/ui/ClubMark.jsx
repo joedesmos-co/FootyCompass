@@ -25,7 +25,7 @@ export default function ClubMark({ club, size = 48, className = '', quiet = fals
         y="38"
         textAnchor="middle"
         fill={ink}
-        fontFamily="Archivo, Helvetica Neue, Arial, sans-serif"
+        fontFamily="Barlow Condensed, Archivo, Helvetica Neue, Arial, sans-serif"
         fontWeight="800"
         fontSize={initials.length > 3 ? 10 : initials.length === 3 ? 14 : 20}
         letterSpacing="-0.7"

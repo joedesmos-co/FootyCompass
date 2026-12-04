@@ -1,9 +1,10 @@
-import { useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { useEffect, useMemo, useState } from 'react';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import PlayerPortrait from '../components/ui/PlayerPortrait.jsx';
 import stadiumPhotos from '../data/stadiumPhotos.json';
+import { getClubColors } from '../data/brand.js';
 import clubSeasons from '../data/clubSeasons.json';
 import NotFoundPage from './NotFoundPage.jsx';
 import {
@@ -15,11 +16,13 @@ import {
   roleLabel,
 } from '../lib/football.js';
 import { getClubGuide } from '../content/articles.js';
+import { getFormerPlayers, getLegendsForClub, getSquadSource, getVerifiedSquad, squadCoverageLabel } from '../lib/squads.js';
+import { getMyClubId, setMyClubId } from '../lib/myClub.js';
 import styles from '../styles/club.module.css';
 
 const TABS = [
   { id: 'overview', label: 'Overview' },
-  { id: 'squad', label: 'Squad' },
+  { id: 'squad', label: 'Players' },
   { id: 'statistics', label: 'Statistics' },
   { id: 'history', label: 'History' },
   { id: 'honours', label: 'Honours' },
@@ -47,14 +50,27 @@ function uniqueSeasons(honours) {
 
 export default function ClubPage() {
   const { id } = useParams();
+  const [searchParams] = useSearchParams();
   const club = getClub(id);
   if (!club) return <NotFoundPage />;
 
-  const [tab, setTab] = useState('overview');
+  const initialTab = TABS.some((item) => item.id === searchParams.get('tab')) ? searchParams.get('tab') : 'overview';
+  const [tab, setTab] = useState(initialTab);
   const [query, setQuery] = useState('');
   const [role, setRole] = useState('');
+  const [era, setEra] = useState('');
+  const [nationality, setNationality] = useState('');
+  const [squadView, setSquadView] = useState(() => (getVerifiedSquad(club.id) ? 'current' : 'former'));
+  const [isMyClub, setIsMyClub] = useState(() => getMyClubId() === club.id);
   const league = getLeague(club.leagueId);
   const players = getClubPlayers(club);
+  const verifiedSquad = getVerifiedSquad(club.id);
+  const squadSource = getSquadSource(club.id);
+  const formerPlayers = getFormerPlayers(club);
+  const legends = getLegendsForClub(club.id);
+  const currentPlayers = verifiedSquad?.players || [];
+  const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
+  const eras = [...new Set(formerPlayers.map((player) => player.spells.find((spell) => spell.clubId === club.id)?.start?.slice(0, 3) + '0').filter(Boolean))].sort().reverse();
   const guide = getClubGuide(club.id);
   const supported = hasClubProfile(club);
   const honours = club.honours || [];
@@ -64,27 +80,50 @@ export default function ClubPage() {
   const titleSeasons = uniqueSeasons(honours);
   const filteredPlayers = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return players.filter((player) => {
+    return formerPlayers.filter((player) => {
       if (role && player.role !== role) return false;
+      if (nationality && player.nationality !== nationality) return false;
+      if (era) {
+        const start = player.spells.find((spell) => spell.clubId === club.id)?.start?.slice(0, 3) + '0';
+        if (start !== era) return false;
+      }
       if (!q) return true;
       return `${player.name} ${player.nationality} ${player.positions?.join(' ')}`.toLowerCase().includes(q);
     });
-  }, [players, query, role]);
+  }, [formerPlayers, query, role, nationality, era, club.id]);
+  const filteredCurrent = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return currentPlayers.filter((player) => {
+      if (role && player.position !== role) return false;
+      if (!q) return true;
+      return `${player.name} ${player.nationality || ''} ${roleLabel(player.position)}`.toLowerCase().includes(q);
+    });
+  }, [currentPlayers, query, role]);
   const roleCounts = players.reduce((counts, player) => {
     counts[player.role] = (counts[player.role] || 0) + 1;
     return counts;
   }, {});
   const seasonRecords = clubSeasons.clubs[club.id]?.seasons || [];
   const seasonTotals = clubSeasons.clubs[club.id]?.totals || null;
+  const clubColors = getClubColors(club);
   const stadiumPhoto = club.id === 'barcelona'
     ? { file: '/images/stadiums/camp-nou-aerial.jpg', author: 'Oh-Barcelona.com', license: 'CC BY 2.0' }
     : stadiumPhotos.clubs[club.id] || null;
 
+  useEffect(() => {
+    setIsMyClub(getMyClubId() === club.id);
+    setSquadView(getVerifiedSquad(club.id) ? 'current' : 'former');
+    setQuery('');
+    setRole('');
+    setEra('');
+    setNationality('');
+  }, [club.id]);
+
   return (
     <>
       <Seo
-        title={`${club.name} — club profile, squad and honours`}
-        description={`${club.name}: ${[club.leagueName, club.stadium, club.country].filter(Boolean).join(', ')}. Players in coverage, recorded honours, club history and the integrated fan guide.`}
+        title={`${club.name} — current squad, former players and club profile`}
+        description={`${club.name}: ${[club.leagueName, club.stadium, club.country].filter(Boolean).join(', ')}. Verified current squad where available, documented former players, curated legends, honours, history and the integrated fan guide.`}
         path={`/clubs/${club.id}`}
         type="profile"
         noindex={!supported}
@@ -99,7 +138,7 @@ export default function ClubPage() {
         }}
       />
 
-      <div className={styles.page}>
+      <div className={styles.page} style={{ '--club-primary': clubColors.primary }}>
         <div className="container">
           <div className={styles.shell}>
             <nav className={styles.crumbs} aria-label="Breadcrumb">
@@ -115,10 +154,15 @@ export default function ClubPage() {
                       <h1>{club.name}</h1>
                       <p>{[club.leagueName || 'League not recorded', club.stadium || 'Ground not recorded', club.country, club.foundedYear ? `Founded ${club.foundedYear}` : null].filter(Boolean).join(' · ')}</p>
                       <div className={styles.heroMeta}>
-                        <span>{players.length} players in coverage</span>
+                        <span>{currentPlayers.length ? `${currentPlayers.length} verified current players` : `${players.length} players in coverage`}</span>
                         <span className={styles.metaDot} aria-hidden="true" />
                         <span>{honours.length} recorded competitions</span>
                         {league ? <><span className={styles.metaDot} aria-hidden="true" /><Link to={`/leagues/${league.id}`}>{league.name}</Link></> : null}
+                      </div>
+                      <div className={styles.heroActions}>
+                        <button type="button" className={isMyClub ? styles.myClubActive : styles.myClubButton} onClick={() => { const next = !isMyClub; setIsMyClub(next); setMyClubId(next ? club.id : null); }} aria-pressed={isMyClub}>{isMyClub ? 'Your club ✓' : 'Set as my club'}</button>
+                        <Link to={`/play/club-mastery?club=${club.id}`} className={styles.heroActionLink}>Test your knowledge</Link>
+                        <Link to={`/tools/xi-builder?club=${club.id}`} className={styles.heroActionLink}>Build a club XI</Link>
                       </div>
                     </div>
                   </div>
@@ -159,7 +203,7 @@ export default function ClubPage() {
                       <div><strong>{continentalHonour?.count ?? '—'}</strong><span>{continentalHonour?.competition || 'continental titles'}</span></div>
                     </div>
 
-                    <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Players in coverage</h2><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>Full squad →</button></div>
+                    <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Recorded players</h2><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>Current, former and legends →</button></div>
                     <div className={styles.playerPreview}>
                       {players.slice(0, 6).map((player) => {
                         const spell = player.spells.find((item) => item.clubId === club.id);
@@ -172,7 +216,7 @@ export default function ClubPage() {
                         );
                       })}
                     </div>
-                    <p className={styles.note}>A documented spell is not a current registration. This is a coverage snapshot, not a live squad list.</p>
+                    <p className={styles.note}>Historical coverage selected from documented spells. See the Players tab for the verified current squad, former players and curated legends. A spell is not a current registration.</p>
                   </div>
 
                   <aside className={styles.side}>
@@ -208,19 +252,74 @@ export default function ClubPage() {
 
               {tab === 'squad' ? (
                 <div>
-                  <div className={styles.detailHead}><div><span className={styles.kicker}>Squad</span><h2>The coverage squad</h2></div><p>Players with a documented spell at {club.name}. Not a current squad or transfer list.</p></div>
-                  <div className={styles.squadControls}>
-                    <label><span className="sr-only">Search players</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search by name, nation or position" /></label>
-                    <label><span className="sr-only">Filter by role</span><select value={role} onChange={(event) => setRole(event.target.value)}>{ROLE_FILTERS.map((item) => <option key={item.value} value={item.value}>{item.label}</option>)}</select></label>
-                    <span>{filteredPlayers.length} of {players.length}</span>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>Players</span><h2>Current, former and legendary</h2></div><p>Three separate records. A current squad place is only claimed where an official, dated source confirms it.</p></div>
+                  <div className={styles.squadToggle} role="tablist" aria-label="Player groups">
+                    <button type="button" role="tab" aria-selected={squadView === 'current'} className={squadView === 'current' ? styles.squadToggleActive : ''} onClick={() => { setSquadView('current'); setQuery(''); setRole(''); }}>Current squad <span>{currentPlayers.length}</span></button>
+                    <button type="button" role="tab" aria-selected={squadView === 'former'} className={squadView === 'former' ? styles.squadToggleActive : ''} onClick={() => { setSquadView('former'); setQuery(''); setRole(''); setEra(''); setNationality(''); }}>Former players <span>{formerPlayers.length}</span></button>
+                    <button type="button" role="tab" aria-selected={squadView === 'legends'} className={squadView === 'legends' ? styles.squadToggleActive : ''} onClick={() => { setSquadView('legends'); setQuery(''); }}>Legends <span>{legends.length}</span></button>
                   </div>
-                  <div className={styles.squadList}>
-                    {filteredPlayers.map((player) => {
-                      const spell = player.spells.find((item) => item.clubId === club.id);
-                      return <Link key={player.id} to={`/players/${player.id}`} className={styles.squadRow}><span><strong>{player.name}</strong><small>{roleLabel(player.role)} · {player.nationality}</small></span><span>{formatSpellRange(spell)}</span><span aria-hidden="true">→</span></Link>;
-                    })}
-                  </div>
-                  <p className={styles.note}>Coverage snapshot. Birth years and spell dates come from the shared dataset; current registration is not claimed.</p>
+                  {squadView === 'current' ? (
+                    <>
+                      <div className={styles.squadSource}>
+                        {verifiedSquad ? (
+                          <>
+                            <strong>{squadCoverageLabel(club.id)}</strong>
+                            <span>{squadSource ? <>Source: <a href={squadSource.url} target="_blank" rel="noreferrer">{squadSource.name} ↗</a> · retrieved {squadSource.retrievedAt}</> : 'Official club/league squad page.'}</span>
+                          </>
+                        ) : (
+                          <><strong>Current squad not independently verified</strong><span>This club has no dated official roster in the current coverage. The former-player and legends records are still available.</span></>
+                        )}
+                      </div>
+                      {currentPlayers.length ? (
+                        <>
+                          <div className={styles.squadControls}>
+                            <label><span className="sr-only">Search current squad</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search current squad" /></label>
+                            <label><span className="sr-only">Filter by position</span><select value={role} onChange={(event) => setRole(event.target.value)}>{ROLE_FILTERS.map((item) => <option key={item.value} value={item.value}>{item.label}</option>)}</select></label>
+                            <span>{filteredCurrent.length} of {currentPlayers.length}</span>
+                          </div>
+                          <div className={styles.squadList}>
+                            {filteredCurrent.map((entry) => {
+                              const content = <><span><strong>{entry.name}</strong><small>{roleLabel(entry.position)}{entry.nationality ? ` · ${entry.nationality}` : ''}</small></span><span>{entry.number ? `#${entry.number}` : '—'}</span><span aria-hidden="true">{entry.playerId ? '→' : '·'}</span></>;
+                              return entry.playerId ? <Link key={`${entry.name}-${entry.number}`} to={`/players/${entry.playerId}`} className={styles.squadRow}>{content}</Link> : <div key={`${entry.name}-${entry.number}`} className={styles.squadRow}>{content}</div>;
+                            })}
+                          </div>
+                          <p className={styles.note}>Official squad page, imported {verifiedSquad.asOf}. Players with an arrow have a sourced FootyCompass profile; roster-only players are still listed from the official squad. Coverage is partial and can lag transfers; it is not a live registration feed.</p>
+                        </>
+                      ) : null}
+                    </>
+                  ) : squadView === 'former' ? (
+                    <>
+                      <div className={styles.squadControls}>
+                        <label><span className="sr-only">Search former players</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search former players" /></label>
+                        <label><span className="sr-only">Filter by role</span><select value={role} onChange={(event) => setRole(event.target.value)}>{ROLE_FILTERS.map((item) => <option key={item.value} value={item.value}>{item.label}</option>)}</select></label>
+                        <label><span className="sr-only">Filter by era</span><select value={era} onChange={(event) => setEra(event.target.value)}><option value="">All eras</option>{eras.map((item) => <option key={item} value={item}>{item}s</option>)}</select></label>
+                        <label><span className="sr-only">Filter by nationality</span><select value={nationality} onChange={(event) => setNationality(event.target.value)}><option value="">All nationalities</option>{formerNationalities.map((item) => <option key={item} value={item}>{item}</option>)}</select></label>
+                        <span>{filteredPlayers.length} of {formerPlayers.length}</span>
+                      </div>
+                      <div className={styles.squadList}>
+                        {filteredPlayers.map((player) => {
+                          const spell = player.spells.find((item) => item.clubId === club.id);
+                          return <Link key={player.id} to={`/players/${player.id}`} className={styles.squadRow}><span><strong>{player.name}</strong><small>{roleLabel(player.role)} · {player.nationality}</small></span><span>{formatSpellRange(spell)}</span><span aria-hidden="true">→</span></Link>;
+                        })}
+                      </div>
+                      <p className={styles.note}>Players with a documented historical spell. This is not a current squad, and an open-ended spell is not proof of current employment.</p>
+                    </>
+                  ) : (
+                    <>
+                      {legends.length ? (
+                        <div className={styles.legendList}>
+                          {legends.map(({ player, reason }) => (
+                            <Link key={player.id} to={`/players/${player.id}`} className={styles.legendRow}>
+                              <PlayerPortrait player={player} size="sm" />
+                              <span><strong>{player.name}</strong><small>{reason}</small></span>
+                              <span>{roleLabel(player.role)}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      ) : <p className={styles.note}>A curated legends list is not yet available for this club. We do not replace it with an arbitrary rating.</p>}
+                      <p className={styles.note}>Editorial selections with a documented reason. They are not a greatest-of-all-time ranking.</p>
+                    </>
+                  )}
                 </div>
               ) : null}
 

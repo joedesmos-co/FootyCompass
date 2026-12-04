@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import PlayerMark from '../ui/PlayerMark.jsx';
 import ClubMark from '../ui/ClubMark.jsx';
-import { getClub } from '../../lib/football.js';
+import { getClub, hasClubProfile } from '../../lib/football.js';
 import styles from '../../styles/football.module.css';
 
 export function ConnectionChain({ player, club, teammate, label = 'Documented overlap' }) {
@@ -16,10 +16,10 @@ export function ConnectionChain({ player, club, teammate, label = 'Documented ov
         <span className={styles.chainLine} />
         <span className={styles.chainLabel}>with</span>
       </span>
-      <Link to={`/clubs/${club.id}`} className={styles.chainNode}>
+      {hasClubProfile(club) ? <Link to={`/clubs/${club.id}`} className={styles.chainNode}>
         <ClubMark club={club} size={56} />
         <span>{club.name}</span>
-      </Link>
+      </Link> : <span className={styles.chainNode}><ClubMark club={club} size={56} /><span>{club.name}</span></span>}
       <span className={styles.chainLink} aria-hidden="true">
         <span className={styles.chainLine} />
         <span className={styles.chainLabel}>and</span>
@@ -45,10 +45,10 @@ export default function ConnectionBoard({ player, teammates = [], shared = [], c
         <ul className={styles.connectionClubList}>
           {topClubs.map((club) => (
             <li key={club.id}>
-              <Link to={`/clubs/${club.id}`} className={styles.connectionClubLink}>
+              {hasClubProfile(club) ? <Link to={`/clubs/${club.id}`} className={styles.connectionClubLink}>
                 <ClubMark club={club} size={30} />
                 <span>{club.name}</span>
-              </Link>
+              </Link> : <span className={styles.connectionClubLink}><ClubMark club={club} size={30} /><span>{club.name}</span></span>}
             </li>
           ))}
         </ul>

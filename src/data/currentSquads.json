@@ -1,0 +1,5215 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-03T01:28:17.182Z",
+  "retrievedAt": "2026-12-03",
+  "policy": "Current squads are imported only from official club or league pages. Coverage is partial and dated. A missing entry means the current squad is not verified, not that the club has no players.",
+  "sources": {
+    "pl-arsenal": {
+      "name": "Arsenal — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/3/arsenal/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-aston-villa": {
+      "name": "Aston Villa — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/7/aston-villa/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-bournemouth": {
+      "name": "AFC Bournemouth — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/91/bournemouth/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-brentford": {
+      "name": "Brentford — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/94/brentford/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-brighton": {
+      "name": "Brighton & Hove Albion — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-chelsea": {
+      "name": "Chelsea — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/8/chelsea/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-coventry-city": {
+      "name": "Coventry City — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/9/coventry-city/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-crystal-palace": {
+      "name": "Crystal Palace — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/31/crystal-palace/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-everton": {
+      "name": "Everton — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/11/everton/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-fulham": {
+      "name": "Fulham — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/54/fulham/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-hull-city": {
+      "name": "Hull City — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/88/hull-city/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-ipswich-town": {
+      "name": "Ipswich Town — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/40/ipswich-town/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-leeds-united": {
+      "name": "Leeds United — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/2/leeds-united/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-liverpool": {
+      "name": "Liverpool — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/14/liverpool/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-manchester-city": {
+      "name": "Manchester City — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/43/manchester-city/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-manchester-united": {
+      "name": "Manchester United — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/1/manchester-united/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-newcastle-united": {
+      "name": "Newcastle United — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/4/newcastle-united/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-nottingham-forest": {
+      "name": "Nottingham Forest — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/17/nottingham-forest/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-sunderland": {
+      "name": "Sunderland — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/56/sunderland/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "pl-tottenham-hotspur": {
+      "name": "Tottenham Hotspur — Premier League squad",
+      "url": "https://www.premierleague.com/en/clubs/6/tottenham-hotspur/squad",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Premier League",
+      "coverage": "2026/27 official league squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "inter-miami": {
+      "name": "Inter Miami CF official roster",
+      "url": "https://www.intermiamicf.com/club/roster",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Inter Miami CF",
+      "coverage": "2026/27 official club squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "barcelona": {
+      "name": "FC Barcelona official first-team squad",
+      "url": "https://www.fcbarcelona.com/en/football/first-team/players",
+      "retrievedAt": "2026-12-03",
+      "publisher": "FC Barcelona",
+      "coverage": "2026/27 official club squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    },
+    "real-madrid": {
+      "name": "Real Madrid official first-team squad",
+      "url": "https://www.realmadrid.com/en-US/football/first-team/players",
+      "retrievedAt": "2026-12-03",
+      "publisher": "Real Madrid",
+      "coverage": "2026/27 official club squad",
+      "license": "Official club/league page; factual squad data used with attribution. No images or article text reproduced."
+    }
+  },
+  "clubs": {
+    "arsenal": {
+      "name": "Arsenal",
+      "sourceId": "pl-arsenal",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "David Raya",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Kepa Arrizabalaga",
+          "number": 13,
+          "position": "GK",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Illan Meslier",
+          "number": 30,
+          "position": "GK",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Jack Porter",
+          "number": 55,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "William Saliba",
+          "number": 2,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": "william-saliba"
+        },
+        {
+          "name": "Cristhian Mosquera",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Ben White",
+          "number": 4,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Piero Hincapié",
+          "number": 5,
+          "position": "DF",
+          "nationality": "Ecuador",
+          "playerId": null
+        },
+        {
+          "name": "Gabriel Magalhães",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Brazil",
+          "playerId": "gabriel-magalhaes"
+        },
+        {
+          "name": "Jurriën Timber",
+          "number": 12,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Ezri Konsa",
+          "number": 15,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Riccardo Calafiori",
+          "number": 33,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Myles Lewis-Skelly",
+          "number": 49,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Marcell Washington",
+          "number": 60,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Marli Salmon",
+          "number": 89,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Martin Ødegaard",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Norway",
+          "playerId": "martin-odegaard"
+        },
+        {
+          "name": "Eberechi Eze",
+          "number": 10,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Mikel Merino",
+          "number": 23,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Martín Zubimendi",
+          "number": 36,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Bruno Guimarães",
+          "number": 39,
+          "position": "MF",
+          "nationality": "Brazil",
+          "playerId": "bruno-guimaraes"
+        },
+        {
+          "name": "Declan Rice",
+          "number": 41,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": "declan-rice"
+        },
+        {
+          "name": "Ife Ibrahim",
+          "number": 44,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Theo Julienne",
+          "number": 45,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Maalik Hashi",
+          "number": 74,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Bukayo Saka",
+          "number": 7,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": "bukayo-saka"
+        },
+        {
+          "name": "Viktor Gyökeres",
+          "number": 14,
+          "position": "FW",
+          "nationality": "Sweden",
+          "playerId": "viktor-gyokeres"
+        },
+        {
+          "name": "Christos Tzolis",
+          "number": 17,
+          "position": "FW",
+          "nationality": "Greece",
+          "playerId": null
+        },
+        {
+          "name": "Noni Madueke",
+          "number": 20,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Kai Havertz",
+          "number": 29,
+          "position": "FW",
+          "nationality": "Germany",
+          "playerId": "kai-havertz"
+        },
+        {
+          "name": "Andre Harriman-Annous",
+          "number": 43,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ceadach O’Neill",
+          "number": 53,
+          "position": "FW",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Max Dowman",
+          "number": 56,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        }
+      ]
+    },
+    "aston-villa": {
+      "name": "Aston Villa",
+      "sourceId": "pl-aston-villa",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Zion Suzuki",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Marco Bizot",
+          "number": 40,
+          "position": "GK",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "James Wright",
+          "number": 42,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Owen Asemota",
+          "number": 60,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Matty Cash",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Poland",
+          "playerId": null
+        },
+        {
+          "name": "Victor Lindelöf",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Taylor Harwood-Bellis",
+          "number": 4,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tyrone Mings",
+          "number": 5,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Matteo Ruggeri",
+          "number": 13,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Pau Torres",
+          "number": 14,
+          "position": "DF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Ian Maatsen",
+          "number": 22,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Aaron Wan-Bissaka",
+          "number": 29,
+          "position": "DF",
+          "nationality": "DR Congo",
+          "playerId": null
+        },
+        {
+          "name": "Modou Kéba Cissé",
+          "number": 48,
+          "position": "DF",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Ross Barkley",
+          "number": 6,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "John McGinn",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Boubacar Kamara",
+          "number": 8,
+          "position": "MF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Emiliano Buendía",
+          "number": 10,
+          "position": "MF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Amadou Onana",
+          "number": 24,
+          "position": "MF",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Lamare Bogarde",
+          "number": 26,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Leon Goretzka",
+          "number": 27,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "João Gomes",
+          "number": 35,
+          "position": "MF",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Johan Manzambi",
+          "number": 44,
+          "position": "MF",
+          "nationality": "Switzerland",
+          "playerId": null
+        },
+        {
+          "name": "George Hemmings",
+          "number": 53,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Nicolas Jackson",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Alejandro Garnacho",
+          "number": 17,
+          "position": "FW",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Tammy Abraham",
+          "number": 18,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ibrahim Mbaye",
+          "number": 19,
+          "position": "FW",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Brian Madjo",
+          "number": 39,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Alysson",
+          "number": 47,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        }
+      ]
+    },
+    "bournemouth": {
+      "name": "AFC Bournemouth",
+      "sourceId": "pl-bournemouth",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Djordje Petrovic",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Serbia",
+          "playerId": null
+        },
+        {
+          "name": "Fraser Forster",
+          "number": 17,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Michele Di Gregorio",
+          "number": 20,
+          "position": "GK",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Mack Allan",
+          "number": 55,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Julián Araujo",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Mexico",
+          "playerId": null
+        },
+        {
+          "name": "Adrien Truffert",
+          "number": 3,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "James Hill",
+          "number": 5,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Julio Soler",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "António Silva",
+          "number": 14,
+          "position": "DF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Adam Smith",
+          "number": 15,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Bafodé Diakité",
+          "number": 18,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Max Aarons",
+          "number": 28,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Veljko Milosavljevic",
+          "number": 44,
+          "position": "DF",
+          "nationality": "Serbia",
+          "playerId": null
+        },
+        {
+          "name": "Lewis Cook",
+          "number": 4,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "David Brooks",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Alex Scott",
+          "number": 8,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ryan Christie",
+          "number": 10,
+          "position": "MF",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Tyler Adams",
+          "number": 12,
+          "position": "MF",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Marcus Tavernier",
+          "number": 16,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Juanlu Sánchez",
+          "number": 24,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Alex Tóth",
+          "number": 27,
+          "position": "MF",
+          "nationality": "Hungary",
+          "playerId": null
+        },
+        {
+          "name": "Evanilson",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Ben Gannon-Doak",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Justin Kluivert",
+          "number": 19,
+          "position": "FW",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Amine Adli",
+          "number": 21,
+          "position": "FW",
+          "nationality": "Morocco",
+          "playerId": null
+        },
+        {
+          "name": "Junior Kroupi",
+          "number": 22,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Daniel Jebbison",
+          "number": 29,
+          "position": "FW",
+          "nationality": "Canada",
+          "playerId": null
+        },
+        {
+          "name": "Álvaro Rodríguez",
+          "number": 30,
+          "position": "FW",
+          "nationality": "Uruguay",
+          "playerId": null
+        },
+        {
+          "name": "Rayan",
+          "number": 37,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        }
+      ]
+    },
+    "brentford": {
+      "name": "Brentford",
+      "sourceId": "pl-brentford",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Caoimhín Kelleher",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Hákon Valdimarsson",
+          "number": 12,
+          "position": "GK",
+          "nationality": "Iceland",
+          "playerId": null
+        },
+        {
+          "name": "Ellery Balcombe",
+          "number": 31,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Aaron Hickey",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Rico Henry",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Jamaica",
+          "playerId": null
+        },
+        {
+          "name": "Sepp van den Berg",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Kristoffer Ajer",
+          "number": 20,
+          "position": "DF",
+          "nationality": "Norway",
+          "playerId": null
+        },
+        {
+          "name": "Nathan Collins",
+          "number": 22,
+          "position": "DF",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "El Hadji Malick Diouf",
+          "number": 25,
+          "position": "DF",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Michael Kayode",
+          "number": 33,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Kim Ji-Soo",
+          "number": 36,
+          "position": "DF",
+          "nationality": "South Korea",
+          "playerId": null
+        },
+        {
+          "name": "Jannik Schuster",
+          "number": 44,
+          "position": "DF",
+          "nationality": "Austria",
+          "playerId": null
+        },
+        {
+          "name": "Benjamin Fredrick",
+          "number": 48,
+          "position": "DF",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "Yehor Yarmoliuk",
+          "number": 6,
+          "position": "MF",
+          "nationality": "Ukraine",
+          "playerId": null
+        },
+        {
+          "name": "Kevin Schade",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Mathias Jensen",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Josh Dasilva",
+          "number": 10,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Fábio Carvalho",
+          "number": 14,
+          "position": "MF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Antoni Milambo",
+          "number": 17,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Mamadou Sangaré",
+          "number": 18,
+          "position": "MF",
+          "nationality": "Mali",
+          "playerId": null
+        },
+        {
+          "name": "Mikkel Damsgaard",
+          "number": 24,
+          "position": "MF",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Vitaly Janelt",
+          "number": 27,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Igor Thiago",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Dango Ouattara",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Burkina Faso",
+          "playerId": null
+        },
+        {
+          "name": "Callum Wilson",
+          "number": 13,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jaidon Anthony",
+          "number": 19,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Keane Lewis-Potter",
+          "number": 23,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Gustavo Nunes",
+          "number": 39,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Kaye Furo",
+          "number": 47,
+          "position": "FW",
+          "nationality": "Belgium",
+          "playerId": null
+        }
+      ]
+    },
+    "brighton": {
+      "name": "Brighton & Hove Albion",
+      "sourceId": "pl-brighton",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Bart Verbruggen",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Jason Steele",
+          "number": 23,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tom McGill",
+          "number": 38,
+          "position": "GK",
+          "nationality": "Canada",
+          "playerId": null
+        },
+        {
+          "name": "Steven Hall",
+          "number": 61,
+          "position": "GK",
+          "nationality": "Australia",
+          "playerId": null
+        },
+        {
+          "name": "Jaouen Hadjam",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Algeria",
+          "playerId": null
+        },
+        {
+          "name": "Pascal Struijk",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Lewis Dunk",
+          "number": 5,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Costinha",
+          "number": 20,
+          "position": "DF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Olivier Boscagli",
+          "number": 21,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Ferdi Kadıoğlu",
+          "number": 24,
+          "position": "DF",
+          "nationality": "Turkey",
+          "playerId": null
+        },
+        {
+          "name": "Maxim De Cuyper",
+          "number": 29,
+          "position": "DF",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Michael Svoboda",
+          "number": 30,
+          "position": "DF",
+          "nationality": "Austria",
+          "playerId": null
+        },
+        {
+          "name": "Luka Vuskovic",
+          "number": 44,
+          "position": "DF",
+          "nationality": "Croatia",
+          "playerId": null
+        },
+        {
+          "name": "Kaoru Mitoma",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Jack Hinshelwood",
+          "number": 8,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Pascal Groß",
+          "number": 13,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Chema Andrés",
+          "number": 14,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Diego Gómez",
+          "number": 25,
+          "position": "MF",
+          "nationality": "Paraguay",
+          "playerId": null
+        },
+        {
+          "name": "Yasin Ayari",
+          "number": 26,
+          "position": "MF",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Mats Wieffer",
+          "number": 27,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Matt O'Riley",
+          "number": 33,
+          "position": "MF",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Malick Yalcouyé",
+          "number": 35,
+          "position": "MF",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Nehemiah Oriola",
+          "number": 49,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Shane Nti",
+          "number": 51,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Younes Ibrahim",
+          "number": 59,
+          "position": "MF",
+          "nationality": "Egypt",
+          "playerId": null
+        },
+        {
+          "name": "Stefanos Tzimas",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Greece",
+          "playerId": null
+        },
+        {
+          "name": "Georginio Rutter",
+          "number": 10,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Yankuba Minteh",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Gambia",
+          "playerId": null
+        },
+        {
+          "name": "Promise David",
+          "number": 12,
+          "position": "FW",
+          "nationality": "Canada",
+          "playerId": null
+        },
+        {
+          "name": "Ibrahim Osman",
+          "number": 15,
+          "position": "FW",
+          "nationality": "Ghana",
+          "playerId": null
+        },
+        {
+          "name": "Charalampos Kostoulas",
+          "number": 19,
+          "position": "FW",
+          "nationality": "Greece",
+          "playerId": null
+        },
+        {
+          "name": "Evan Ferguson",
+          "number": 28,
+          "position": "FW",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Zadok Yohanna",
+          "number": 36,
+          "position": "FW",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "Femi Azeez",
+          "number": 39,
+          "position": "FW",
+          "nationality": "Nigeria",
+          "playerId": null
+        }
+      ]
+    },
+    "chelsea": {
+      "name": "Chelsea",
+      "sourceId": "pl-chelsea",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Emiliano Martínez",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Argentina",
+          "playerId": "emiliano-martinez"
+        },
+        {
+          "name": "Teddy Sharman-Lowe",
+          "number": 28,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Mike Penders",
+          "number": 39,
+          "position": "GK",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Gabriel Slonina",
+          "number": 44,
+          "position": "GK",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Marco Palestra",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Wesley Fofana",
+          "number": 3,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Maxence Lacroix",
+          "number": 5,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Levi Colwill",
+          "number": 6,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jorrel Hato",
+          "number": 21,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Reece James",
+          "number": 24,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Malo Gusto",
+          "number": 27,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Pep Chavarría",
+          "number": 29,
+          "position": "DF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Aaron Anselmino",
+          "number": 30,
+          "position": "DF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Josh Acheampong",
+          "number": 34,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Olutayo Subuloye",
+          "number": 37,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Valentín Barco",
+          "number": 4,
+          "position": "MF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Cole Palmer",
+          "number": 10,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": "cole-palmer"
+        },
+        {
+          "name": "Jordan Henderson",
+          "number": 14,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Morgan Rogers",
+          "number": 17,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Geovany Quenda",
+          "number": 23,
+          "position": "MF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Moisés Caicedo",
+          "number": 25,
+          "position": "MF",
+          "nationality": "Ecuador",
+          "playerId": "moises-caicedo"
+        },
+        {
+          "name": "Reggie Watson",
+          "number": 31,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Mahdi Nicoll-Jazuli",
+          "number": 32,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Roméo Lavia",
+          "number": 45,
+          "position": "MF",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Pedro Neto",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "João Pedro",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Jamie Gittens",
+          "number": 11,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Danny Welbeck",
+          "number": 18,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Emmanuel Emegha",
+          "number": 22,
+          "position": "FW",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Estêvão",
+          "number": 41,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        }
+      ]
+    },
+    "coventry-city": {
+      "name": "Coventry City",
+      "sourceId": "pl-coventry-city",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Ben Wilson",
+          "number": 13,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Carl Rushworth",
+          "number": 19,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Dan Bentley",
+          "number": 25,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ethan Pinnock",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Jamaica",
+          "playerId": null
+        },
+        {
+          "name": "Jay Dasilva",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Bobby Thomas",
+          "number": 4,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Stephen Mfuni",
+          "number": 12,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Kaine Kesler-Hayden",
+          "number": 20,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jake Bidwell",
+          "number": 21,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Joël Latibeaudiere",
+          "number": 22,
+          "position": "DF",
+          "nationality": "Jamaica",
+          "playerId": null
+        },
+        {
+          "name": "Aurèle Amenda",
+          "number": 24,
+          "position": "DF",
+          "nationality": "Switzerland",
+          "playerId": null
+        },
+        {
+          "name": "Luke Woolfenden",
+          "number": 26,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Milan van Ewijk",
+          "number": 27,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Jack Rudoni",
+          "number": 5,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Matt Grimes",
+          "number": 6,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tatsuhiro Sakamoto",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Caleb Yirenkyi",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Ghana",
+          "playerId": null
+        },
+        {
+          "name": "Ephron Mason-Clark",
+          "number": 10,
+          "position": "MF",
+          "nationality": "Jamaica",
+          "playerId": null
+        },
+        {
+          "name": "Frank Onyeka",
+          "number": 16,
+          "position": "MF",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "Josh Eccles",
+          "number": 28,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Victor Torp",
+          "number": 29,
+          "position": "MF",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Gustavo Hamer",
+          "number": 38,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Ellis Simms",
+          "number": 9,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Haji Wright",
+          "number": 11,
+          "position": "FW",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Taiwo Awoniyi",
+          "number": 14,
+          "position": "FW",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "Loum Tchaouna",
+          "number": 17,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Brandon Thomas-Asante",
+          "number": 23,
+          "position": "FW",
+          "nationality": "Ghana",
+          "playerId": null
+        },
+        {
+          "name": "Yann Gboho",
+          "number": 34,
+          "position": "FW",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Sidiki Cherif",
+          "number": 49,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        }
+      ]
+    },
+    "crystal-palace": {
+      "name": "Crystal Palace",
+      "sourceId": "pl-crystal-palace",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Dean Henderson",
+          "number": 1,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Remi Matthews",
+          "number": 31,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Walter Benítez",
+          "number": 44,
+          "position": "GK",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Lucca Benetton",
+          "number": 81,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tyrick Mitchell",
+          "number": 3,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Chadi Riad",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Morocco",
+          "playerId": null
+        },
+        {
+          "name": "Axel Disasi",
+          "number": 5,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Jaydee Canvot",
+          "number": 6,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Takehiro Tomiyasu",
+          "number": 17,
+          "position": "DF",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Honest Ahanor",
+          "number": 21,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Anan Khalaili",
+          "number": 25,
+          "position": "DF",
+          "nationality": "Israel",
+          "playerId": null
+        },
+        {
+          "name": "Chris Richards",
+          "number": 26,
+          "position": "DF",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Óscar Mingueza",
+          "number": 30,
+          "position": "DF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Ben Chilwell",
+          "number": 33,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Caleb Kporha",
+          "number": 38,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Dean Benamar",
+          "number": 54,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Charlie Walker-Smith",
+          "number": 56,
+          "position": "DF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "George King",
+          "number": 60,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Nathanael James Kalembo",
+          "number": 65,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jefferson Lerma",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Colombia",
+          "playerId": null
+        },
+        {
+          "name": "Yéremy Pino",
+          "number": 10,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Daichi Kamada",
+          "number": 18,
+          "position": "MF",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Will Hughes",
+          "number": 19,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Adam Wharton",
+          "number": 20,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Quinten Timber",
+          "number": 23,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Darío Osorio",
+          "number": 24,
+          "position": "MF",
+          "nationality": "Chile",
+          "playerId": null
+        },
+        {
+          "name": "Cheick Doucouré",
+          "number": 28,
+          "position": "MF",
+          "nationality": "Mali",
+          "playerId": null
+        },
+        {
+          "name": "Sebastian Williams",
+          "number": 43,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ismaïla Sarr",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Eddie Nketiah",
+          "number": 9,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Dwight McNeil",
+          "number": 11,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Zavier Gozo",
+          "number": 12,
+          "position": "FW",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Jean-Philippe Mateta",
+          "number": 14,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Jørgen Strand Larsen",
+          "number": 22,
+          "position": "FW",
+          "nationality": "Norway",
+          "playerId": null
+        },
+        {
+          "name": "Evann Guessand",
+          "number": 29,
+          "position": "FW",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        }
+      ]
+    },
+    "everton": {
+      "name": "Everton",
+      "sourceId": "pl-everton",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Jordan Pickford",
+          "number": 1,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Mark Travers",
+          "number": 12,
+          "position": "GK",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Tom King",
+          "number": 31,
+          "position": "GK",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "George Pickford",
+          "number": 50,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jarrad Branthwaite",
+          "number": 4,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Michael Keane",
+          "number": 5,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "James Tarkowski",
+          "number": 6,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jake O'Brien",
+          "number": 15,
+          "position": "DF",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Vitalii Mykolenko",
+          "number": 16,
+          "position": "DF",
+          "nationality": "Ukraine",
+          "playerId": null
+        },
+        {
+          "name": "Ainsley Maitland-Niles",
+          "number": 2,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Kiernan Dewsbury-Hall",
+          "number": 8,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jack Grealish",
+          "number": 10,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Christian Nørgaard",
+          "number": 23,
+          "position": "MF",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Charly Alcaraz",
+          "number": 24,
+          "position": "MF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Hayden Hackney",
+          "number": 30,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Merlin Röhl",
+          "number": 34,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "James Garner",
+          "number": 37,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Harrison Armstrong",
+          "number": 45,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Malik Olayiwola",
+          "number": 76,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Harvey Foster",
+          "number": 81,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Thierno Barry",
+          "number": 11,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Tyrique George",
+          "number": 19,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tyler Dibling",
+          "number": 20,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Brennan Johnson",
+          "number": 22,
+          "position": "FW",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Braiden Graham",
+          "number": 58,
+          "position": "FW",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        }
+      ]
+    },
+    "fulham": {
+      "name": "Fulham",
+      "sourceId": "pl-fulham",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Bernd Leno",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Benjamin Lecomte",
+          "number": 23,
+          "position": "GK",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Alex Borto",
+          "number": 36,
+          "position": "GK",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Dino Kaiser",
+          "number": 37,
+          "position": "GK",
+          "nationality": "Bosnia & Herzegovina",
+          "playerId": null
+        },
+        {
+          "name": "Kenny Tete",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Calvin Bassey",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "Jorge Cuenca",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Joachim Andersen",
+          "number": 5,
+          "position": "DF",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Timothy Castagne",
+          "number": 21,
+          "position": "DF",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "David Affengruber",
+          "number": 22,
+          "position": "DF",
+          "nationality": "Austria",
+          "playerId": null
+        },
+        {
+          "name": "Antonee Robinson",
+          "number": 33,
+          "position": "DF",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Bradley Slade",
+          "number": 40,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Harrison Reed",
+          "number": 6,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "César Palacios",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Tom Cairney",
+          "number": 10,
+          "position": "MF",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Oscar Bobb",
+          "number": 14,
+          "position": "MF",
+          "nationality": "Norway",
+          "playerId": null
+        },
+        {
+          "name": "Hugo Larsson",
+          "number": 15,
+          "position": "MF",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Sander Berge",
+          "number": 16,
+          "position": "MF",
+          "nationality": "Norway",
+          "playerId": null
+        },
+        {
+          "name": "Shea Charles",
+          "number": 19,
+          "position": "MF",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Manuel Ángel",
+          "number": 20,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Josh King",
+          "number": 24,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ryan Sessegnon",
+          "number": 30,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Emile Smith Rowe",
+          "number": 32,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Chibby Nwoko",
+          "number": 34,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Gonzalo García",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Rodrigo Muniz",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Kevin",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Alex Iwobi",
+          "number": 17,
+          "position": "FW",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "Jonah Kusi-Asare",
+          "number": 18,
+          "position": "FW",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Macaulay Zepa",
+          "number": 35,
+          "position": "FW",
+          "nationality": "Cameroon",
+          "playerId": null
+        }
+      ]
+    },
+    "hull-city": {
+      "name": "Hull City",
+      "sourceId": "pl-hull-city",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Jack Butland",
+          "number": 1,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Dillon Phillips",
+          "number": 12,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Konstantinos Tzolakis",
+          "number": 19,
+          "position": "GK",
+          "nationality": "Greece",
+          "playerId": null
+        },
+        {
+          "name": "Archie Howard",
+          "number": 55,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lewie Coyle",
+          "number": 2,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ryan Giles",
+          "number": 3,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Charlie Hughes",
+          "number": 4,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Semi Ajayi",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "John Egan",
+          "number": 15,
+          "position": "DF",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Paddy McNair",
+          "number": 17,
+          "position": "DF",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Brooke Norton-Cuffy",
+          "number": 18,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lucas Herrington",
+          "number": 22,
+          "position": "DF",
+          "nationality": "Australia",
+          "playerId": null
+        },
+        {
+          "name": "Matt Targett",
+          "number": 23,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Nobel Mendy",
+          "number": 32,
+          "position": "DF",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Hidemasa Morita",
+          "number": 5,
+          "position": "MF",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Eliot Matazo",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Jens Hjertø-Dahl",
+          "number": 14,
+          "position": "MF",
+          "nationality": "Norway",
+          "playerId": null
+        },
+        {
+          "name": "Óscar Zambrano",
+          "number": 20,
+          "position": "MF",
+          "nationality": "Ecuador",
+          "playerId": null
+        },
+        {
+          "name": "Elliot Stroud",
+          "number": 21,
+          "position": "MF",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Darko Gyabi",
+          "number": 24,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Matt Crooks",
+          "number": 25,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Kieran Dowell",
+          "number": 26,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Regan Slater",
+          "number": 27,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lucas Gourna-Douath",
+          "number": 29,
+          "position": "MF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Abdülkadir Ömür",
+          "number": 33,
+          "position": "MF",
+          "nationality": "Turkey",
+          "playerId": null
+        },
+        {
+          "name": "Christos Mouzakitis",
+          "number": 36,
+          "position": "MF",
+          "nationality": "Greece",
+          "playerId": null
+        },
+        {
+          "name": "Tim Iroegbunam",
+          "number": 42,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Sorba Thomas",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Oliver McBurnie",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Mohamed Belloumi",
+          "number": 10,
+          "position": "FW",
+          "nationality": "Algeria",
+          "playerId": null
+        },
+        {
+          "name": "Joe Gelhardt",
+          "number": 11,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ilyas Ansah",
+          "number": 28,
+          "position": "FW",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Robinio Vaz",
+          "number": 47,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Mohamed-Ali Cho",
+          "number": 50,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        }
+      ]
+    },
+    "ipswich-town": {
+      "name": "Ipswich Town",
+      "sourceId": "pl-ipswich-town",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Alex Palmer",
+          "number": 1,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "David Button",
+          "number": 27,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Christian Walton",
+          "number": 28,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Kjell Scherpen",
+          "number": 37,
+          "position": "GK",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Darnell Furlong",
+          "number": 2,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Leif Davis",
+          "number": 3,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Cédric Kipré",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Issa Diop",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Morocco",
+          "playerId": null
+        },
+        {
+          "name": "Jacob Greaves",
+          "number": 24,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Dara O'Shea",
+          "number": 26,
+          "position": "DF",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Abdoul Ouattara",
+          "number": 42,
+          "position": "DF",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Azor Matusiwa",
+          "number": 5,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Julio Enciso",
+          "number": 10,
+          "position": "MF",
+          "nationality": "Paraguay",
+          "playerId": null
+        },
+        {
+          "name": "Florentino",
+          "number": 12,
+          "position": "MF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Jack Taylor",
+          "number": 14,
+          "position": "MF",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Kasey McAteer",
+          "number": 20,
+          "position": "MF",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Sasa Lukic",
+          "number": 23,
+          "position": "MF",
+          "nationality": "Serbia",
+          "playerId": null
+        },
+        {
+          "name": "Exequiel Palacios",
+          "number": 25,
+          "position": "MF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Marcelino Núñez",
+          "number": 32,
+          "position": "MF",
+          "nationality": "Chile",
+          "playerId": null
+        },
+        {
+          "name": "Anis Mehmeti",
+          "number": 33,
+          "position": "MF",
+          "nationality": "Albania",
+          "playerId": null
+        },
+        {
+          "name": "Charlie Compton",
+          "number": 40,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Abdul Fatawu Issahaku",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Ghana",
+          "playerId": null
+        },
+        {
+          "name": "Sindre Egeli",
+          "number": 8,
+          "position": "FW",
+          "nationality": "Norway",
+          "playerId": null
+        },
+        {
+          "name": "Zian Flemming",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Jaden Philogene",
+          "number": 11,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Emersonn",
+          "number": 19,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Chuba Akpom",
+          "number": 29,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Daizen Maeda",
+          "number": 38,
+          "position": "FW",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Jack Clarke",
+          "number": 47,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        }
+      ]
+    },
+    "leeds-united": {
+      "name": "Leeds United",
+      "sourceId": "pl-leeds-united",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "James Trafford",
+          "number": 1,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Michael Zetterer",
+          "number": 16,
+          "position": "GK",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Alex Cairns",
+          "number": 21,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Rory Mahady",
+          "number": 48,
+          "position": "GK",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Darryl Ombang",
+          "number": 49,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jayden Bogle",
+          "number": 2,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Gabriel Gudmundsson",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Tarik Muharemovic",
+          "number": 5,
+          "position": "DF",
+          "nationality": "Bosnia & Herzegovina",
+          "playerId": null
+        },
+        {
+          "name": "Joe Rodon",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Jaka Bijol",
+          "number": 15,
+          "position": "DF",
+          "nationality": "Slovenia",
+          "playerId": null
+        },
+        {
+          "name": "James Justin",
+          "number": 24,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Melvin Bard",
+          "number": 26,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Nico Elvedi",
+          "number": 30,
+          "position": "DF",
+          "nationality": "Switzerland",
+          "playerId": null
+        },
+        {
+          "name": "Jayden Lienou",
+          "number": 65,
+          "position": "DF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Ethan Ampadu",
+          "number": 4,
+          "position": "MF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Sean Longstaff",
+          "number": 8,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Brenden Aaronson",
+          "number": 11,
+          "position": "MF",
+          "nationality": "United States",
+          "playerId": null
+        },
+        {
+          "name": "Anton Stach",
+          "number": 18,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Ao Tanaka",
+          "number": 22,
+          "position": "MF",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Ilia Gruev",
+          "number": 44,
+          "position": "MF",
+          "nationality": "Bulgaria",
+          "playerId": null
+        },
+        {
+          "name": "Rhys Chadwick",
+          "number": 47,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Alfie Cresswell",
+          "number": 50,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Callum Mills",
+          "number": 72,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Daniel James",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Dominic Calvert-Lewin",
+          "number": 9,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Harry Wilson",
+          "number": 10,
+          "position": "FW",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Lukas Nmecha",
+          "number": 14,
+          "position": "FW",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Noah Okafor",
+          "number": 19,
+          "position": "FW",
+          "nationality": "Switzerland",
+          "playerId": null
+        },
+        {
+          "name": "Jean-Mattéo Bahoya",
+          "number": 23,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        }
+      ]
+    },
+    "liverpool": {
+      "name": "Liverpool",
+      "sourceId": "pl-liverpool",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Alisson Becker",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Brazil",
+          "playerId": "alisson-becker"
+        },
+        {
+          "name": "Giorgi Mamardashvili",
+          "number": 25,
+          "position": "GK",
+          "nationality": "Georgia",
+          "playerId": null
+        },
+        {
+          "name": "Freddie Woodman",
+          "number": 28,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Vítezslav Jaros",
+          "number": 56,
+          "position": "GK",
+          "nationality": "Czech Republic",
+          "playerId": null
+        },
+        {
+          "name": "Harvey Davies",
+          "number": 95,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Joe Gomez",
+          "number": 2,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Virgil van Dijk",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": "virgil-van-dijk"
+        },
+        {
+          "name": "Jérémy Jacquet",
+          "number": 5,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Milos Kerkez",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Hungary",
+          "playerId": null
+        },
+        {
+          "name": "Conor Bradley",
+          "number": 12,
+          "position": "DF",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Giovanni Leoni",
+          "number": 15,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Kostas Tsimikas",
+          "number": 21,
+          "position": "DF",
+          "nationality": "Greece",
+          "playerId": null
+        },
+        {
+          "name": "Jeremie Frimpong",
+          "number": 30,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Ronald Araujo",
+          "number": 33,
+          "position": "DF",
+          "nationality": "Uruguay",
+          "playerId": "ronald-araujo"
+        },
+        {
+          "name": "Luke Chambers",
+          "number": 44,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Wellity Lucky",
+          "number": 92,
+          "position": "DF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Wataru Endo",
+          "number": 3,
+          "position": "MF",
+          "nationality": "Japan",
+          "playerId": null
+        },
+        {
+          "name": "Florian Wirtz",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": "florian-wirtz"
+        },
+        {
+          "name": "Dominik Szoboszlai",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Hungary",
+          "playerId": "dominik-szoboszlai"
+        },
+        {
+          "name": "Alexis Mac Allister",
+          "number": 10,
+          "position": "MF",
+          "nationality": "Argentina",
+          "playerId": "alexis-mac-allister"
+        },
+        {
+          "name": "Ryan Gravenberch",
+          "number": 38,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Trey Nyoni",
+          "number": 42,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "James McConnell",
+          "number": 53,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Michael Laffey",
+          "number": 94,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Alexander Isak",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Sweden",
+          "playerId": "alexander-isak"
+        },
+        {
+          "name": "Federico Chiesa",
+          "number": 14,
+          "position": "FW",
+          "nationality": "Italy",
+          "playerId": "federico-chiesa"
+        },
+        {
+          "name": "Cody Gakpo",
+          "number": 18,
+          "position": "FW",
+          "nationality": "Netherlands",
+          "playerId": "cody-gakpo"
+        },
+        {
+          "name": "Hugo Ekitiké",
+          "number": 22,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Víctor Muñoz",
+          "number": 23,
+          "position": "FW",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Bradley Barcola",
+          "number": 29,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": "bradley-barcola"
+        },
+        {
+          "name": "Lewis Koumas",
+          "number": 67,
+          "position": "FW",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Rio Ngumoha",
+          "number": 73,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jayden Danns",
+          "number": 76,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Joshua Sonni-Lambie",
+          "number": 82,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        }
+      ]
+    },
+    "manchester-city": {
+      "name": "Manchester City",
+      "sourceId": "pl-manchester-city",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Gianluigi Donnarumma",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Italy",
+          "playerId": "gianluigi-donnarumma"
+        },
+        {
+          "name": "Marcus Bettinelli",
+          "number": 13,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Gerónimo Rulli",
+          "number": 28,
+          "position": "GK",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Max-Edgar Chabot",
+          "number": 94,
+          "position": "GK",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Rúben Dias",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Portugal",
+          "playerId": "ruben-dias"
+        },
+        {
+          "name": "Marc Guéhi",
+          "number": 6,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Rayan Aït-Nouri",
+          "number": 21,
+          "position": "DF",
+          "nationality": "Algeria",
+          "playerId": null
+        },
+        {
+          "name": "Vitor Reis",
+          "number": 22,
+          "position": "DF",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Josko Gvardiol",
+          "number": 24,
+          "position": "DF",
+          "nationality": "Croatia",
+          "playerId": null
+        },
+        {
+          "name": "Nico O'Reilly",
+          "number": 33,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Abdukodir Khusanov",
+          "number": 45,
+          "position": "DF",
+          "nationality": "Uzbekistan",
+          "playerId": null
+        },
+        {
+          "name": "Kaden Braithwaite",
+          "number": 61,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Rico Lewis",
+          "number": 82,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Elliot Anderson",
+          "number": 5,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Mateo Kovacic",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Croatia",
+          "playerId": null
+        },
+        {
+          "name": "Rayan Cherki",
+          "number": 10,
+          "position": "MF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Enzo Fernández",
+          "number": 17,
+          "position": "MF",
+          "nationality": "Argentina",
+          "playerId": "enzo-fernandez"
+        },
+        {
+          "name": "Matheus Nunes",
+          "number": 27,
+          "position": "MF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Ayyoub Bouaddi",
+          "number": 32,
+          "position": "MF",
+          "nationality": "Morocco",
+          "playerId": null
+        },
+        {
+          "name": "Phil Foden",
+          "number": 47,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": "phil-foden"
+        },
+        {
+          "name": "Floyd Samba",
+          "number": 75,
+          "position": "MF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Dexter Oliver",
+          "number": 76,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Iliman Ndiaye",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Erling Haaland",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Norway",
+          "playerId": "erling-haaland"
+        },
+        {
+          "name": "Jérémy Doku",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Allan",
+          "number": 37,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Antoine Semenyo",
+          "number": 42,
+          "position": "FW",
+          "nationality": "Ghana",
+          "playerId": null
+        },
+        {
+          "name": "Ryan McAidoo",
+          "number": 56,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        }
+      ]
+    },
+    "manchester-united": {
+      "name": "Manchester United",
+      "sourceId": "pl-manchester-united",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Senne Lammens",
+          "number": 1,
+          "position": "GK",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Karl Darlow",
+          "number": 12,
+          "position": "GK",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Tom Heaton",
+          "number": 22,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Dermot Mee",
+          "number": 45,
+          "position": "GK",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Diogo Dalot",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Noussair Mazraoui",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Morocco",
+          "playerId": null
+        },
+        {
+          "name": "Matthijs de Ligt",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Harry Maguire",
+          "number": 5,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lisandro Martínez",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Patrick Dorgu",
+          "number": 13,
+          "position": "DF",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Leny Yoro",
+          "number": 15,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Luke Shaw",
+          "number": 23,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Ayden Heaven",
+          "number": 26,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Harry Amass",
+          "number": 41,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jaydan Kamason",
+          "number": 56,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Daniel Armer",
+          "number": 57,
+          "position": "DF",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Mason Mount",
+          "number": 7,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Bruno Fernandes",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Portugal",
+          "playerId": "bruno-fernandes"
+        },
+        {
+          "name": "Andrey Santos",
+          "number": 17,
+          "position": "MF",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Youri Tielemans",
+          "number": 18,
+          "position": "MF",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Carlos Baleba",
+          "number": 20,
+          "position": "MF",
+          "nationality": "Cameroon",
+          "playerId": null
+        },
+        {
+          "name": "Manuel Ugarte",
+          "number": 25,
+          "position": "MF",
+          "nationality": "Uruguay",
+          "playerId": null
+        },
+        {
+          "name": "Kobbie Mainoo",
+          "number": 37,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jack Fletcher",
+          "number": 38,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tyler Fletcher",
+          "number": 39,
+          "position": "MF",
+          "nationality": "Scotland",
+          "playerId": null
+        },
+        {
+          "name": "Marcus Rashford",
+          "number": 9,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": "marcus-rashford"
+        },
+        {
+          "name": "Matheus Cunha",
+          "number": 10,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Joshua Zirkzee",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Amad Diallo",
+          "number": 16,
+          "position": "FW",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Bryan Mbeumo",
+          "number": 19,
+          "position": "FW",
+          "nationality": "Cameroon",
+          "playerId": null
+        },
+        {
+          "name": "Tynan Thompson",
+          "number": 27,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Benjamin Sesko",
+          "number": 30,
+          "position": "FW",
+          "nationality": "Slovenia",
+          "playerId": null
+        },
+        {
+          "name": "Shea Lacey",
+          "number": 31,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        }
+      ]
+    },
+    "newcastle-united": {
+      "name": "Newcastle United",
+      "sourceId": "pl-newcastle-united",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Nick Pope",
+          "number": 1,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lukás Hornícek",
+          "number": 21,
+          "position": "GK",
+          "nationality": "Czech Republic",
+          "playerId": null
+        },
+        {
+          "name": "Ewen Jaouen",
+          "number": 24,
+          "position": "GK",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Mark Gillespie",
+          "number": 29,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tino Livramento",
+          "number": 2,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lewis Hall",
+          "number": 3,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Sven Botman",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Fabian Schär",
+          "number": 5,
+          "position": "DF",
+          "nationality": "Switzerland",
+          "playerId": null
+        },
+        {
+          "name": "Malick Thiaw",
+          "number": 12,
+          "position": "DF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Dan Burn",
+          "number": 33,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Amar Dedic",
+          "number": 37,
+          "position": "DF",
+          "nationality": "Bosnia & Herzegovina",
+          "playerId": null
+        },
+        {
+          "name": "Miodrag Pivas",
+          "number": 48,
+          "position": "DF",
+          "nationality": "Serbia",
+          "playerId": null
+        },
+        {
+          "name": "Nico González",
+          "number": 6,
+          "position": "MF",
+          "nationality": "Spain",
+          "playerId": null
+        },
+        {
+          "name": "Joelinton",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Aladji Bamba",
+          "number": 8,
+          "position": "MF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Harvey Barnes",
+          "number": 11,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Sean Steur",
+          "number": 14,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Jacob Murphy",
+          "number": 23,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Joe Willock",
+          "number": 28,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Jacob Ramsey",
+          "number": 41,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lewis Miley",
+          "number": 67,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Mason Miley",
+          "number": 76,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Yoane Wissa",
+          "number": 9,
+          "position": "FW",
+          "nationality": "DR Congo",
+          "playerId": null
+        },
+        {
+          "name": "William Osula",
+          "number": 10,
+          "position": "FW",
+          "nationality": "Denmark",
+          "playerId": null
+        },
+        {
+          "name": "Bazoumana Touré",
+          "number": 17,
+          "position": "FW",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Anthony Elanga",
+          "number": 19,
+          "position": "FW",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Matias Fernandez-Pardo",
+          "number": 20,
+          "position": "FW",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Kyran Thompson",
+          "number": 44,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Vakhtang Salia",
+          "number": 49,
+          "position": "FW",
+          "nationality": "Georgia",
+          "playerId": null
+        },
+        {
+          "name": "Michael Mills",
+          "number": 77,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        }
+      ]
+    },
+    "nottingham-forest": {
+      "name": "Nottingham Forest",
+      "sourceId": "pl-nottingham-forest",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "John Victor",
+          "number": 12,
+          "position": "GK",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Matz Sels",
+          "number": 26,
+          "position": "GK",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Steven Benda",
+          "number": 33,
+          "position": "GK",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Ousmane Diomande",
+          "number": 2,
+          "position": "DF",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Neco Williams",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Murillo",
+          "number": 5,
+          "position": "DF",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Jair Cunha",
+          "number": 23,
+          "position": "DF",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Luca Netz",
+          "number": 25,
+          "position": "DF",
+          "nationality": "Germany",
+          "playerId": null
+        },
+        {
+          "name": "Daniel Muñoz",
+          "number": 27,
+          "position": "DF",
+          "nationality": "Colombia",
+          "playerId": null
+        },
+        {
+          "name": "Nikola Milenkovic",
+          "number": 31,
+          "position": "DF",
+          "nationality": "Serbia",
+          "playerId": null
+        },
+        {
+          "name": "Ola Aina",
+          "number": 34,
+          "position": "DF",
+          "nationality": "Nigeria",
+          "playerId": null
+        },
+        {
+          "name": "Nicolò Savona",
+          "number": 37,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Ibrahim Sangaré",
+          "number": 6,
+          "position": "MF",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Nicolás Domínguez",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Morgan Gibbs-White",
+          "number": 10,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Xaver Schlager",
+          "number": 21,
+          "position": "MF",
+          "nationality": "Austria",
+          "playerId": null
+        },
+        {
+          "name": "Ryan Yates",
+          "number": 22,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "James McAtee",
+          "number": 24,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Callum Hudson-Odoi",
+          "number": 7,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Chris Wood",
+          "number": 9,
+          "position": "FW",
+          "nationality": "New Zealand",
+          "playerId": null
+        },
+        {
+          "name": "Igor Jesus",
+          "number": 11,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Dan Ndoye",
+          "number": 14,
+          "position": "FW",
+          "nationality": "Switzerland",
+          "playerId": null
+        },
+        {
+          "name": "Arnaud Kalimuendo",
+          "number": 15,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Liam Delap",
+          "number": 19,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        }
+      ]
+    },
+    "sunderland": {
+      "name": "Sunderland",
+      "sourceId": "pl-sunderland",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Simon Moore",
+          "number": 21,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Robin Roefs",
+          "number": 22,
+          "position": "GK",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Melker Ellborg",
+          "number": 31,
+          "position": "GK",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Joe Cowan",
+          "number": 60,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Kevin Danso",
+          "number": 4,
+          "position": "DF",
+          "nationality": "Austria",
+          "playerId": null
+        },
+        {
+          "name": "Dan Ballard",
+          "number": 5,
+          "position": "DF",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Dayann Méthalie",
+          "number": 6,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Thomas Meunier",
+          "number": 12,
+          "position": "DF",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Omar Alderete",
+          "number": 15,
+          "position": "DF",
+          "nationality": "Paraguay",
+          "playerId": null
+        },
+        {
+          "name": "Reinildo Mandava",
+          "number": 17,
+          "position": "DF",
+          "nationality": "Mozambique",
+          "playerId": null
+        },
+        {
+          "name": "Nordi Mukiele",
+          "number": 20,
+          "position": "DF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Trai Hume",
+          "number": 32,
+          "position": "DF",
+          "nationality": "Northern Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Jenson Jones",
+          "number": 48,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Alan Browne",
+          "number": 8,
+          "position": "MF",
+          "nationality": "Ireland",
+          "playerId": null
+        },
+        {
+          "name": "Chris Rigg",
+          "number": 11,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Luke O'Nien",
+          "number": 13,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Habib Diarra",
+          "number": 19,
+          "position": "MF",
+          "nationality": "Senegal",
+          "playerId": null
+        },
+        {
+          "name": "Noah Sadiki",
+          "number": 27,
+          "position": "MF",
+          "nationality": "DR Congo",
+          "playerId": null
+        },
+        {
+          "name": "Enzo Le Fée",
+          "number": 28,
+          "position": "MF",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Jules Ahoka",
+          "number": 29,
+          "position": "MF",
+          "nationality": "DR Congo",
+          "playerId": null
+        },
+        {
+          "name": "Granit Xhaka",
+          "number": 34,
+          "position": "MF",
+          "nationality": "Switzerland",
+          "playerId": null
+        },
+        {
+          "name": "Jack Whittaker",
+          "number": 40,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Tom Proctor",
+          "number": 77,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Chemsdine Talbi",
+          "number": 7,
+          "position": "FW",
+          "nationality": "Morocco",
+          "playerId": null
+        },
+        {
+          "name": "Brian Brobbey",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Nilson Angulo",
+          "number": 10,
+          "position": "FW",
+          "nationality": "Ecuador",
+          "playerId": null
+        },
+        {
+          "name": "Romaine Mundle",
+          "number": 14,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Wilson Isidor",
+          "number": 18,
+          "position": "FW",
+          "nationality": "Haiti",
+          "playerId": null
+        },
+        {
+          "name": "Jocelin Ta Bi",
+          "number": 37,
+          "position": "FW",
+          "nationality": "Cote d’Ivoire",
+          "playerId": null
+        },
+        {
+          "name": "Malick Fofana",
+          "number": 39,
+          "position": "FW",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Trey Samuel-Ogunsuyi",
+          "number": 47,
+          "position": "FW",
+          "nationality": "Belgium",
+          "playerId": null
+        },
+        {
+          "name": "Felix Scott",
+          "number": 49,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Juan Angulo",
+          "number": 50,
+          "position": "FW",
+          "nationality": "Ecuador",
+          "playerId": null
+        },
+        {
+          "name": "Tymur Tutierov",
+          "number": 57,
+          "position": "FW",
+          "nationality": "Ukraine",
+          "playerId": null
+        }
+      ]
+    },
+    "tottenham-hotspur": {
+      "name": "Tottenham Hotspur",
+      "sourceId": "pl-tottenham-hotspur",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Antonín Kinsky",
+          "number": 31,
+          "position": "GK",
+          "nationality": "Czech Republic",
+          "playerId": null
+        },
+        {
+          "name": "Martin Dúbravka",
+          "number": 39,
+          "position": "GK",
+          "nationality": "Slovakia",
+          "playerId": null
+        },
+        {
+          "name": "Brandon Austin",
+          "number": 40,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Luca Gunter",
+          "number": 46,
+          "position": "GK",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Andy Robertson",
+          "number": 3,
+          "position": "DF",
+          "nationality": "Scotland",
+          "playerId": "andy-robertson"
+        },
+        {
+          "name": "Tosin Adarabioyo",
+          "number": 4,
+          "position": "DF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Marcos Senesi",
+          "number": 5,
+          "position": "DF",
+          "nationality": "Argentina",
+          "playerId": null
+        },
+        {
+          "name": "Jan Paul van Hecke",
+          "number": 6,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": null
+        },
+        {
+          "name": "Destiny Udogie",
+          "number": 13,
+          "position": "DF",
+          "nationality": "Italy",
+          "playerId": null
+        },
+        {
+          "name": "Pedro Porro",
+          "number": 23,
+          "position": "DF",
+          "nationality": "Spain",
+          "playerId": "pedro-porro"
+        },
+        {
+          "name": "Ben Davies",
+          "number": 33,
+          "position": "DF",
+          "nationality": "Wales",
+          "playerId": null
+        },
+        {
+          "name": "Micky van de Ven",
+          "number": 37,
+          "position": "DF",
+          "nationality": "Netherlands",
+          "playerId": "micky-van-de-ven"
+        },
+        {
+          "name": "Xavi Simons",
+          "number": 7,
+          "position": "MF",
+          "nationality": "Netherlands",
+          "playerId": "xavi-simons"
+        },
+        {
+          "name": "Conor Gallagher",
+          "number": 8,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "James Maddison",
+          "number": 10,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Archie Gray",
+          "number": 14,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Lucas Bergvall",
+          "number": 15,
+          "position": "MF",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Sandro Tonali",
+          "number": 16,
+          "position": "MF",
+          "nationality": "Italy",
+          "playerId": "sandro-tonali"
+        },
+        {
+          "name": "Mateus Fernandes",
+          "number": 18,
+          "position": "MF",
+          "nationality": "Portugal",
+          "playerId": null
+        },
+        {
+          "name": "Mohammed Kudus",
+          "number": 20,
+          "position": "MF",
+          "nationality": "Ghana",
+          "playerId": "mohammed-kudus"
+        },
+        {
+          "name": "Dejan Kulusevski",
+          "number": 21,
+          "position": "MF",
+          "nationality": "Sweden",
+          "playerId": null
+        },
+        {
+          "name": "Mykhailo Mudryk",
+          "number": 27,
+          "position": "MF",
+          "nationality": "Ukraine",
+          "playerId": null
+        },
+        {
+          "name": "Rodrigo Bentancur",
+          "number": 30,
+          "position": "MF",
+          "nationality": "Uruguay",
+          "playerId": null
+        },
+        {
+          "name": "Callum Olusesi",
+          "number": 52,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Luca Williams-Barnett",
+          "number": 68,
+          "position": "MF",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Richarlison",
+          "number": 9,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Mathys Tel",
+          "number": 11,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        },
+        {
+          "name": "Sávio",
+          "number": 17,
+          "position": "FW",
+          "nationality": "Brazil",
+          "playerId": null
+        },
+        {
+          "name": "Dominic Solanke",
+          "number": 19,
+          "position": "FW",
+          "nationality": "England",
+          "playerId": null
+        },
+        {
+          "name": "Omar Marmoush",
+          "number": 22,
+          "position": "FW",
+          "nationality": "Egypt",
+          "playerId": null
+        },
+        {
+          "name": "Wilson Odobert",
+          "number": 28,
+          "position": "FW",
+          "nationality": "France",
+          "playerId": null
+        }
+      ]
+    },
+    "inter-miami": {
+      "name": "Inter Miami CF",
+      "sourceId": "inter-miami",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Gonzalo Luján",
+          "number": 2,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Sergio Reguilón",
+          "number": 3,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Facundo Mura",
+          "number": 4,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Casemiro",
+          "number": 5,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Rodrigo De Paul",
+          "number": 7,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Telasco Segovia",
+          "number": 8,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Luis Suárez",
+          "number": 9,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "luis-suarez"
+        },
+        {
+          "name": "Leo Messi",
+          "number": 10,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "lionel-messi"
+        },
+        {
+          "name": "Luis Barraza",
+          "number": 13,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Fricio Caicedo",
+          "number": 15,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Micael dos Santos Silva",
+          "number": 16,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Ian Fray",
+          "number": 17,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Germán Berterame",
+          "number": 19,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Santiago Morales",
+          "number": 20,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Tadeo Allende",
+          "number": 21,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "David Ayala",
+          "number": 22,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Mateo Silvetti",
+          "number": 24,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Tyler Hall",
+          "number": 26,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Rocco Ríos Novo",
+          "number": 34,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Maximiliano Falcón",
+          "number": 37,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Yannick Bright",
+          "number": 42,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Lovend’s Delinois",
+          "number": 54,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Daniel Pinter",
+          "number": 56,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Preston Plambeck",
+          "number": 59,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Israel Boatwright",
+          "number": 62,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Daniel Sumalla",
+          "number": 70,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Cesar Abadia",
+          "number": 76,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Matías Galarza",
+          "number": 80,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Alexander Shaw",
+          "number": 88,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Dayne St. Clair",
+          "number": 97,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        }
+      ]
+    },
+    "barcelona": {
+      "name": "FC Barcelona",
+      "sourceId": "barcelona",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Joan GARCIA",
+          "number": 1,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Wojciech SZCZĘSNY",
+          "number": 13,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Dominik LIVAKOVIĆ",
+          "number": 25,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "João CANCELO",
+          "number": 2,
+          "position": "DF",
+          "nationality": null,
+          "playerId": "joao-cancelo"
+        },
+        {
+          "name": "Alejandro BALDE",
+          "number": 3,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Pau CUBARSÍ",
+          "number": 5,
+          "position": "DF",
+          "nationality": null,
+          "playerId": "pau-cubarsi"
+        },
+        {
+          "name": "Xavi ESPART",
+          "number": 12,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Andreas CHRISTENSEN",
+          "number": 15,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Gerard MARTÍN",
+          "number": 18,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Jules KOUNDE",
+          "number": 23,
+          "position": "DF",
+          "nationality": null,
+          "playerId": "jules-kounde"
+        },
+        {
+          "name": "Eric GARCIA",
+          "number": 24,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Brian FARIÑAS",
+          "number": 4,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "GAVI",
+          "number": 6,
+          "position": "MF",
+          "nationality": null,
+          "playerId": "gavi"
+        },
+        {
+          "name": "FERMÍN",
+          "number": 7,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "PEDRI",
+          "number": 8,
+          "position": "MF",
+          "nationality": null,
+          "playerId": "pedri"
+        },
+        {
+          "name": "RODRIGO",
+          "number": 16,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Dani OLMO",
+          "number": 20,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Frenkie DE JONG",
+          "number": 21,
+          "position": "MF",
+          "nationality": null,
+          "playerId": "frenkie-de-jong"
+        },
+        {
+          "name": "Marc BERNAL",
+          "number": 22,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Gabriel JESUS",
+          "number": 9,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "gabriel-jesus"
+        },
+        {
+          "name": "LAMINE YAMAL",
+          "number": 10,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "lamine-yamal"
+        },
+        {
+          "name": "RAPHINHA",
+          "number": 11,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "raphinha"
+        },
+        {
+          "name": "Karim ADEYEMI",
+          "number": 14,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Anthony GORDON",
+          "number": 17,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Roony BARDGHJI",
+          "number": 19,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Jesse BISIWU",
+          "number": 27,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Hamza ABDELKARIM",
+          "number": 29,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        }
+      ]
+    },
+    "real-madrid": {
+      "name": "Real Madrid",
+      "sourceId": "real-madrid",
+      "asOf": "2026-12-03",
+      "coverage": "verified-official-partial",
+      "players": [
+        {
+          "name": "Courtois",
+          "number": 1,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Lunin",
+          "number": 13,
+          "position": "GK",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Asencio",
+          "number": 2,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "E. Militão",
+          "number": 3,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Huijsen",
+          "number": 4,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Trent",
+          "number": 12,
+          "position": "DF",
+          "nationality": null,
+          "playerId": "trent-alexander-arnold"
+        },
+        {
+          "name": "Konaté",
+          "number": 16,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Cucurella",
+          "number": 17,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Á. Carreras",
+          "number": 18,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Rüdiger",
+          "number": 22,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "F. Mendy",
+          "number": 23,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Dumfries",
+          "number": 24,
+          "position": "DF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Bellingham",
+          "number": 5,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Camavinga",
+          "number": 6,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Valverde",
+          "number": 8,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Tchouaméni",
+          "number": 14,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Arda Güler",
+          "number": 15,
+          "position": "MF",
+          "nationality": null,
+          "playerId": "arda-guler"
+        },
+        {
+          "name": "Bernardo Silva",
+          "number": 20,
+          "position": "MF",
+          "nationality": null,
+          "playerId": "bernardo-silva"
+        },
+        {
+          "name": "Thiago",
+          "number": 27,
+          "position": "MF",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Brahim",
+          "number": 21,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Vini Jr.",
+          "number": 7,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "vinicius-junior"
+        },
+        {
+          "name": "Endrick",
+          "number": 9,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "endrick"
+        },
+        {
+          "name": "Mbappé",
+          "number": 10,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Rodrygo",
+          "number": 11,
+          "position": "FW",
+          "nationality": null,
+          "playerId": "rodrygo"
+        },
+        {
+          "name": "C. Espí",
+          "number": 19,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        },
+        {
+          "name": "Diomande",
+          "number": 25,
+          "position": "FW",
+          "nationality": null,
+          "playerId": null
+        }
+      ]
+    }
+  }
+}

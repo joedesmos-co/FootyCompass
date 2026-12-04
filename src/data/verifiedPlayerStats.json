@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-03",
+  "note": "Verified overlays for statistics that the Wikipedia career table does not provide, or where an official source gives a cleaner competition-scoped figure. No value is estimated.",
+  "sources": {
+    "wikipedia": {
+      "name": "English Wikipedia career statistics",
+      "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+      "publisher": "Wikipedia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "coverage": "Career and season tables; appearances and goals only in the normalized source."
+    },
+    "inter-miami-2026-best-xi": {
+      "name": "Inter Miami CF — Leo Messi named to 2026 MLS Best XI",
+      "url": "https://www.intermiamicf.com/news/leo-messi-named-to-2026-mls-best-xi",
+      "publisher": "Inter Miami CF",
+      "license": "Official club website. Factual data used for verification; no image or article text is reproduced.",
+      "coverage": "2026 MLS regular season: 31 appearances, 26 goals, 17 assists."
+    },
+    "pl-haaland-2025-26": {
+      "name": "Premier League — Erling Haaland 2025/26 stats",
+      "url": "https://www.premierleague.com/en/players/223094/erling-haaland/stats",
+      "publisher": "Premier League",
+      "license": "Official league website. Factual data used for verification; no image or article text is reproduced.",
+      "coverage": "2025/26 Premier League: 35 appearances (1 substitute), 27 goals, 8 assists, 2958 minutes."
+    },
+    "pl-salah-2025-26": {
+      "name": "Premier League — Mohamed Salah 2025/26 stats",
+      "url": "https://www.premierleague.com/en/players/118748/mohamed-salah/stats",
+      "publisher": "Premier League",
+      "license": "Official league website. Factual data used for verification; no image or article text is reproduced.",
+      "coverage": "2025/26 Premier League: 27 appearances (4 substitute), 7 goals, 7 assists, 2148 minutes."
+    },
+    "pl-saka-2025-26": {
+      "name": "Premier League — Bukayo Saka 2025/26 stats",
+      "url": "https://www.premierleague.com/en/players/223340/bukayo-saka/stats",
+      "publisher": "Premier League",
+      "license": "Official league website. Factual data used for verification; no image or article text is reproduced.",
+      "coverage": "2025/26 Premier League: 31 appearances (6 substitute), 7 goals, 5 assists, 2225 minutes."
+    },
+    "pl-rice-2025-26": {
+      "name": "Premier League — Declan Rice 2025/26 stats",
+      "url": "https://www.premierleague.com/en/players/204480/declan-rice/stats",
+      "publisher": "Premier League",
+      "license": "Official league website. Factual data used for verification; no image or article text is reproduced.",
+      "coverage": "2025/26 Premier League: 36 appearances (1 substitute), 4 goals, 5 assists, 3099 minutes."
+    },
+    "pl-van-dijk-2025-26": {
+      "name": "Premier League — Virgil van Dijk 2025/26 stats",
+      "url": "https://www.premierleague.com/en/players/97032/virgil-van-dijk/stats",
+      "publisher": "Premier League",
+      "license": "Official league website. Factual data used for verification; no image or article text is reproduced.",
+      "coverage": "2025/26 Premier League: 38 appearances, 6 goals, 0 assists, 3420 minutes."
+    }
+  },
+  "players": {
+    "lionel-messi": {
+      "seasons": {
+        "2026": {
+          "scopes": {
+            "league": {
+              "apps": 31,
+              "goals": 26,
+              "assists": 17,
+              "minutes": null,
+              "sourceRef": "inter-miami-2026-best-xi",
+              "verified": true,
+              "coverage": "2026 MLS regular season"
+            },
+            "allClub": {
+              "apps": 38,
+              "goals": 30,
+              "assists": null,
+              "minutes": null,
+              "sourceRef": "wikipedia",
+              "verified": false,
+              "coverage": "All club competitions in the Wikipedia table; assists are not recorded in that table"
+            }
+          }
+        }
+      },
+      "career": {
+        "international": {
+          "apps": 208,
+          "goals": 126,
+          "assists": null,
+          "minutes": null,
+          "sourceRef": "wikipedia",
+          "verified": false,
+          "coverage": "Senior Argentina record in the Wikipedia table"
+        }
+      }
+    },
+    "erling-haaland": {
+      "seasons": {
+        "2025–26": {
+          "scopes": {
+            "league": {
+              "apps": 35,
+              "goals": 27,
+              "assists": 8,
+              "minutes": 2958,
+              "sourceRef": "pl-haaland-2025-26",
+              "verified": true,
+              "coverage": "2025/26 Premier League"
+            }
+          }
+        }
+      }
+    },
+    "mohamed-salah": {
+      "seasons": {
+        "2025–26": {
+          "scopes": {
+            "league": {
+              "apps": 27,
+              "goals": 7,
+              "assists": 7,
+              "minutes": 2148,
+              "sourceRef": "pl-salah-2025-26",
+              "verified": true,
+              "coverage": "2025/26 Premier League"
+            }
+          }
+        }
+      }
+    },
+    "bukayo-saka": {
+      "seasons": {
+        "2025–26": {
+          "scopes": {
+            "league": {
+              "apps": 31,
+              "goals": 7,
+              "assists": 5,
+              "minutes": 2225,
+              "sourceRef": "pl-saka-2025-26",
+              "verified": true,
+              "coverage": "2025/26 Premier League"
+            }
+          }
+        }
+      }
+    },
+    "declan-rice": {
+      "seasons": {
+        "2025–26": {
+          "scopes": {
+            "league": {
+              "apps": 36,
+              "goals": 4,
+              "assists": 5,
+              "minutes": 3099,
+              "sourceRef": "pl-rice-2025-26",
+              "verified": true,
+              "coverage": "2025/26 Premier League"
+            }
+          }
+        }
+      }
+    },
+    "virgil-van-dijk": {
+      "seasons": {
+        "2025–26": {
+          "scopes": {
+            "league": {
+              "apps": 38,
+              "goals": 6,
+              "assists": 0,
+              "minutes": 3420,
+              "sourceRef": "pl-van-dijk-2025-26",
+              "verified": true,
+              "coverage": "2025/26 Premier League"
+            }
+          }
+        }
+      }
+    }
+  }
+}

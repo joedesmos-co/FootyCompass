@@ -395,3 +395,34 @@
 .mobileNavActive {
   color: var(--paper);
 }
+
+.myClubLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 30px;
+  padding: 0 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.66rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.myClubLink:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.myClubLink span {
+  max-width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 1080px) {
+  .myClubLink span {
+    display: none;
+  }
+}

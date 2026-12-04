@@ -7,6 +7,8 @@ import ClubMark from '../components/ui/ClubMark.jsx';
 import { Button } from '../components/ui/Button.jsx';
 import { createClubMasteryRound, getClubMasteryClubs } from '../lib/games.js';
 import { getClub } from '../lib/football.js';
+import { readJson, writeJson } from '../lib/storage.js';
+import { useGameAudio } from '../lib/useGameAudio.js';
 import styles from '../styles/games.module.css';
 
 const TYPE_LABEL = {
@@ -17,39 +19,69 @@ const TYPE_LABEL = {
   'club-title': 'Title season',
   'club-stadium': 'Home ground',
   'club-founded': 'Club history',
+  'club-manager': 'Manager',
+  'club-culture': 'Supporter culture',
   position: 'Position',
   country: 'Nationality',
   birth: 'Birth year',
 };
 
+const LEVELS = [
+  { id: 'beginner', label: 'Beginner', length: 5, copy: 'Players, positions, nationality, ground and founding year.' },
+  { id: 'intermediate', label: 'Intermediate', length: 7, copy: 'Careers, title seasons, honours and the managers who built the club.' },
+  { id: 'expert', label: 'Expert', length: 10, copy: 'Rivalries, culture, title seasons and the harder club-history calls.' },
+];
+
+const PROGRESS_KEY = 'club-mastery-progress.v1';
+
 export default function ClubMasteryPage() {
+  const audio = useGameAudio();
   const [params, setParams] = useSearchParams();
   const clubs = getClubMasteryClubs();
   const initial = clubs.find((club) => club.id === params.get('club'))?.id || null;
   const [clubId, setClubId] = useState(initial);
   const [started, setStarted] = useState(Boolean(initial));
-  const [length, setLength] = useState(10);
+  const [playing, setPlaying] = useState(false);
+  const [level, setLevel] = useState('beginner');
   const [seed, setSeed] = useState(() => Date.now());
   const [current, setCurrent] = useState(0);
   const [answers, setAnswers] = useState([]);
   const [finished, setFinished] = useState(false);
+  const [query, setQuery] = useState('');
+  const [progress, setProgress] = useState(() => readJson(PROGRESS_KEY, {}));
   const club = getClub(clubId);
-  const round = useMemo(() => (clubId ? createClubMasteryRound(clubId, seed) : null), [clubId, seed]);
-  const questions = round ? round.questions.slice(0, length) : [];
+  const round = useMemo(() => (clubId ? createClubMasteryRound(clubId, seed, level) : null), [clubId, seed, level]);
+  const questions = round ? round.questions : [];
   const question = questions[current] || null;
   const answer = answers[current] || null;
   const score = answers.filter((item) => item?.correct).length;
 
-  function startClub(id) {
+  const filteredClubs = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return q ? clubs.filter((item) => `${item.name} ${item.leagueName} ${item.country}`.toLowerCase().includes(q)) : clubs;
+  }, [clubs, query]);
+
+  function chooseClub(id) {
     setClubId(id);
     setStarted(true);
+    setPlaying(false);
+    setLevel('beginner');
     setCurrent(0);
     setAnswers([]);
     setFinished(false);
-    setSeed(Date.now());
     const next = new URLSearchParams(params);
     next.set('club', id);
     setParams(next, { replace: true });
+  }
+
+  function startLevel(nextLevel = level) {
+    setLevel(nextLevel);
+    setSeed(Date.now());
+    setPlaying(true);
+    setCurrent(0);
+    setAnswers([]);
+    setFinished(false);
+    audio.play('click');
   }
 
   function choose(index) {
@@ -57,26 +89,33 @@ export default function ClubMasteryPage() {
     const next = [...answers];
     next[current] = { chosen: index, correct: index === question.correctIndex };
     setAnswers(next);
+    audio.play(index === question.correctIndex ? 'correct' : 'wrong');
   }
 
   function advance() {
     if (current + 1 >= questions.length) {
+      const finalScore = answers.filter((item) => item?.correct).length;
+      const previous = progress?.[clubId]?.[level] || { best: 0, attempts: 0 };
+      const next = {
+        ...progress,
+        [clubId]: {
+          ...(progress[clubId] || {}),
+          [level]: { best: Math.max(previous.best || 0, finalScore), attempts: (previous.attempts || 0) + 1 },
+        },
+      };
+      setProgress(next);
+      writeJson(PROGRESS_KEY, next);
       setFinished(true);
+      audio.play('result');
       return;
     }
     setCurrent((n) => n + 1);
-  }
-
-  function replay() {
-    setSeed(Date.now());
-    setCurrent(0);
-    setAnswers([]);
-    setFinished(false);
-    setStarted(true);
+    audio.play('click');
   }
 
   function changeClub() {
     setStarted(false);
+    setPlaying(false);
     setClubId(null);
     setCurrent(0);
     setAnswers([]);
@@ -84,66 +123,91 @@ export default function ClubMasteryPage() {
     setParams(new URLSearchParams(), { replace: true });
   }
 
-  const shareText = `FootyCompass · Club Mastery\n${club?.name || 'Club'} · ${score}/${questions.length}`;
+  const shareText = `FootyCompass · Club Mastery\n${club?.name || 'Club'} · ${level} · ${score}/${questions.length}`;
+  const nextLevel = LEVELS[LEVELS.findIndex((item) => item.id === level) + 1];
 
   return (
     <>
       <Seo
-        title="Club Mastery — test your knowledge of a club"
-        description="Choose a supported club and answer sourced questions about its players, positions, nationality, birth years and league. Immediate feedback and a shareable result."
+        title="Club Mastery — become an expert on your club"
+        description="A club-specific football challenge with beginner, intermediate and expert levels. Players, managers, honours, rivalries, stadiums and supporter culture, all sourced and explained."
         path="/play/club-mastery"
       />
       <GameShell
         eyebrow="Play / club mastery"
-        title="How well do you know this club?"
-        intro="Choose a club, then answer questions generated from the players and history in the dataset. Every option is checked against the same source; every answer gets an explanation."
+        title="Become an expert on one club."
+        intro="Start with the players and the ground. Then move into careers, managers, honours, rivalries and the culture that makes the club itself. Every answer has a reason."
         crumbs={[{ label: 'Play', href: '/play' }, { label: 'Club Mastery' }]}
-        meta={club ? [club.name, `${questions.length} questions`, `${clubs.length}-club pool`] : [`${clubs.length} supported clubs`, '5 or 10 questions', 'sourced options']}
+        meta={club ? [club.name, `${questions.length || LEVELS.find((item) => item.id === level)?.length || 0} questions`, level] : [`${clubs.length} clubs`, '3 levels', 'local progress']}
+        audio={audio}
         side={(
           <>
-            <SideCard eyebrow="How it works" title="A club-specific quiz.">
-              <p>Questions are generated from the players linked to the club, their documented spells, positions, nationalities and birth years, plus the club’s recorded honours, rivalries, home ground and founding year.</p>
+            <SideCard eyebrow="How it works" title="Three levels. One club.">
+              <p>Beginner is identity and place. Intermediate adds careers, honours and managers. Expert asks about rivalries, supporter culture and the harder history.</p>
               <ul>
-                <li>Choose a club to start.</li>
-                <li>Pick 5 or 10 questions.</li>
-                <li>Every answer is graded immediately.</li>
-                <li>Replay with a new question order.</li>
+                <li>Choose a club.</li>
+                <li>Pick a level.</li>
+                <li>Every answer is explained.</li>
+                <li>Your best score and attempts stay in this browser.</li>
               </ul>
             </SideCard>
-            <SideCard eyebrow="Supported clubs" title="Deep enough to be fair.">
-              <p>Club Mastery offers clubs with a deep player pool or a supported fan guide. The guide clubs bring honours, rivalries and club-history questions, so the quiz stays specific rather than padded.</p>
-              <div className={styles.gameLinks} style={{ marginTop: '0.7rem' }}>
-                <Link to="/explore/clubs">Browse all club profiles →</Link>
-              </div>
+            <SideCard eyebrow="Your progress" title={club ? club.name : 'Pick a club'}>
+              {club ? (
+                <div className={styles.dailySummary}>
+                  {LEVELS.map((item) => (
+                    <div key={item.id} className={styles.dailySummaryRow}><span>{item.label}</span><span>{progress?.[club.id]?.[item.id]?.best ?? 0}/{item.length}</span></div>
+                  ))}
+                </div>
+              ) : <p>Choose a club to see your beginner, intermediate and expert bests.</p>}
             </SideCard>
-            <SideCard eyebrow="Data note" title="Options are not random filler.">
-              <p>Distractors are other real players, clubs, competitions and seasons from the dataset. If a fact is missing in the source, that question type is not used. <Link to="/sources">Data policy →</Link></p>
+            <SideCard eyebrow="Supported clubs" title="Deep enough to be fair.">
+              <p>Club Mastery uses clubs with a deep player pool or a supported fan guide. The guide clubs bring honours, rivalries, managers and culture questions.</p>
+              <div className={styles.gameLinks} style={{ marginTop: '0.7rem' }}><Link to="/explore/clubs">Browse all club profiles →</Link></div>
             </SideCard>
           </>
         )}
       >
         {!started || !club ? (
           <div>
-            <div className={styles.questionMeta}>
-              <span>Choose a club</span>
-              <span>Question set</span>
-            </div>
-            <div className={styles.dailyHead} style={{ marginTop: '0.8rem' }}>
-              <div className="pillRow">
-                <button type="button" className={`${styles.hintButton} ${length === 5 ? styles.optionCorrect : ''}`} onClick={() => setLength(5)} aria-pressed={length === 5}>Short · 5 questions</button>
-                <button type="button" className={`${styles.hintButton} ${length === 10 ? styles.optionCorrect : ''}`} onClick={() => setLength(10)} aria-pressed={length === 10}>Full · 10 questions</button>
-              </div>
-              <span className={styles.dailyCountdown}>{clubs.length} clubs available</span>
-            </div>
+            <div className={styles.questionMeta}><span>Choose a club</span><span>{clubs.length} available</span></div>
+            <label className={styles.pickerSearch} style={{ marginTop: '0.8rem' }}>
+              <span className="sr-only">Search clubs</span>
+              <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a club or league" />
+            </label>
             <div className={styles.setupGrid} style={{ marginTop: '1rem' }}>
-              {clubs.map((item) => (
-                <button key={item.id} type="button" className={styles.setupCard} onClick={() => startClub(item.id)}>
+              {filteredClubs.map((item) => (
+                <button key={item.id} type="button" className={styles.setupCard} onClick={() => chooseClub(item.id)}>
                   <ClubMark club={item} size={44} />
                   <h3>{item.name}</h3>
                   <p>{item.leagueName || 'League not recorded'} · {item.playerCount} players</p>
-                  <span>Start →</span>
+                  <span>Choose club →</span>
                 </button>
               ))}
+            </div>
+          </div>
+        ) : !playing ? (
+          <div>
+            <div className={styles.clubMasteryHead}>
+              <ClubMark club={club} size={60} />
+              <div><span className="eyebrow">Your club</span><h2>{club.name}</h2><p>{club.leagueName || 'League not recorded'} · {club.stadium || 'Ground not recorded'}</p></div>
+              <button type="button" className={styles.hintButton} onClick={changeClub}>Change club</button>
+            </div>
+            <div className={styles.levelGrid}>
+              {LEVELS.map((item) => {
+                const record = progress?.[club.id]?.[item.id];
+                return (
+                  <button key={item.id} type="button" className={`${styles.levelCard} ${level === item.id ? styles.levelCardActive : ''}`} onClick={() => setLevel(item.id)}>
+                    <span className={styles.levelNumber}>{String(LEVELS.indexOf(item) + 1).padStart(2, '0')}</span>
+                    <strong>{item.label}</strong>
+                    <p>{item.copy}</p>
+                    <span className={styles.levelMeta}>{item.length} questions · best {record?.best ?? 0}/{item.length}</span>
+                  </button>
+                );
+              })}
+            </div>
+            <div className={styles.levelActions}>
+              <Button variant="primary" onClick={() => startLevel(level)}>Start {LEVELS.find((item) => item.id === level)?.label} →</Button>
+              <span>No timer. No setup beyond the club and level.</span>
             </div>
           </div>
         ) : finished ? (
@@ -151,9 +215,10 @@ export default function ClubMasteryPage() {
             title={score === questions.length ? 'Full marks. The club is yours.' : 'Club mastery result'}
             score={score}
             total={questions.length}
-            message={score === questions.length ? `Perfect score on ${club.name}. Try another club or a shorter set.` : `You scored ${score} of ${questions.length} on ${club.name}. The explanations below are the useful part.`}
+            message={score === questions.length ? `Perfect ${level} score on ${club.name}. ${nextLevel ? `Try ${nextLevel.label} next.` : 'You have completed the expert round.'}` : `You scored ${score} of ${questions.length} on ${club.name} at ${level}. The explanations are the useful part.`}
             actions={<>
-              <Button variant="primary" onClick={replay}>Replay {club.name}</Button>
+              <Button variant="primary" onClick={() => startLevel(level)}>Replay {level}</Button>
+              {nextLevel ? <Button variant="ghost" onClick={() => startLevel(nextLevel.id)}>Try {nextLevel.label}</Button> : null}
               <ShareResult text={shareText} />
               <Button variant="ghost" onClick={changeClub}>Choose another club</Button>
             </>}
@@ -162,10 +227,7 @@ export default function ClubMasteryPage() {
             <div className={styles.dailySummary}>
               {questions.map((item, index) => (
                 <div key={item.id} className={styles.dailySummaryItem}>
-                  <div className={styles.dailySummaryRow}>
-                    <span>{index + 1}. {item.prompt}</span>
-                    <span>{answers[index]?.correct ? 'Correct' : 'Incorrect'}</span>
-                  </div>
+                  <div className={styles.dailySummaryRow}><span>{index + 1}. {item.prompt}</span><span>{answers[index]?.correct ? 'Correct' : 'Incorrect'} · {TYPE_LABEL[item.type] || 'Question'}</span></div>
                   <p className={styles.dailyExplanation}>{item.explanation}</p>
                 </div>
               ))}
@@ -175,10 +237,7 @@ export default function ClubMasteryPage() {
           <>
             <GameProgress current={current} total={questions.length} score={score} />
             <div className={styles.questionCard}>
-              <div className={styles.questionMeta}>
-                <span>{TYPE_LABEL[question.type] || 'Question'}</span>
-                <span>{club.name}</span>
-              </div>
+              <div className={styles.questionMeta}><span>{TYPE_LABEL[question.type] || 'Question'}</span><span>{club.name} · {level}</span></div>
               <h2 className={styles.questionPrompt}>{question.prompt}</h2>
               <p className={styles.questionDetail}>{question.detail}</p>
               <div className={styles.optionGrid}>
@@ -187,33 +246,17 @@ export default function ClubMasteryPage() {
                   const correct = answer && index === question.correctIndex;
                   const wrong = answer && selected && !correct;
                   return (
-                    <button
-                      key={option.id}
-                      type="button"
-                      className={`${styles.option} ${correct ? styles.optionCorrect : ''} ${wrong ? styles.optionWrong : ''} ${answer && !selected && !correct ? styles.optionDim : ''}`}
-                      onClick={() => choose(index)}
-                      disabled={Boolean(answer)}
-                    >
+                    <button key={option.id} type="button" className={`${styles.option} ${correct ? styles.optionCorrect : ''} ${wrong ? styles.optionWrong : ''} ${answer && !selected && !correct ? styles.optionDim : ''}`} onClick={() => choose(index)} disabled={Boolean(answer)}>
                       <span aria-hidden="true" style={{ color: correct ? 'var(--ink)' : 'var(--slate)', marginRight: '0.5rem', fontSize: '0.62rem', letterSpacing: '0.08em' }}>{String.fromCharCode(65 + index)}</span>
                       {option.label}
                     </button>
                   );
                 })}
               </div>
-              {answer ? (
-                <GameFeedback correct={answer.correct} title={answer.correct ? 'Correct' : 'Not quite'}>
-                  <p>{question.explanation}</p>
-                </GameFeedback>
-              ) : null}
+              {answer ? <GameFeedback correct={answer.correct} title={answer.correct ? 'Correct' : 'Not quite'}><p>{question.explanation}</p></GameFeedback> : null}
               <div className={styles.questionActions}>
                 <button type="button" className={styles.hintButton} onClick={changeClub}>Change club</button>
-                {answer ? (
-                  <Button variant="primary" onClick={advance}>
-                    {current + 1 >= questions.length ? 'See result' : 'Next question'}
-                  </Button>
-                ) : (
-                  <span className={styles.dailyCountdown}>Select an option to continue</span>
-                )}
+                {answer ? <Button variant="primary" onClick={advance}>{current + 1 >= questions.length ? 'See result' : 'Next question'}</Button> : <span className={styles.dailyCountdown}>Select an option to continue</span>}
               </div>
             </div>
           </>

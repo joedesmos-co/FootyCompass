@@ -25,7 +25,9 @@
 }
 
 .hero {
+  padding-top: 1rem;
   padding-bottom: 0.2rem;
+  border-top: 4px solid var(--club-primary, var(--accent));
 }
 
 .heroGrid {
@@ -42,10 +44,20 @@
 }
 
 .identity h1 {
+  font-family: var(--font-condensed);
   font-size: clamp(2.1rem, 3.4vw, 2.8rem);
   font-weight: 700;
   letter-spacing: -0.05em;
   line-height: 1.02;
+}
+
+.identity h1::after {
+  content: '';
+  display: block;
+  width: 44px;
+  height: 4px;
+  margin-top: 0.4rem;
+  background: var(--club-primary, var(--accent));
 }
 
 .identity p {
@@ -661,6 +673,7 @@
   }
 
   .identity h1 {
+  font-family: var(--font-condensed);
     font-size: 2.05rem;
   }
 
@@ -732,4 +745,157 @@
 .seasonTable th:nth-child(5) {
   text-align: right;
   font-variant-numeric: tabular-nums;
+}
+
+.squadToggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.8rem 0 0.2rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.6rem;
+}
+
+.squadToggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 36px;
+  padding: 0 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--slate);
+  font-size: 0.72rem;
+  font-weight: 650;
+}
+
+.squadToggle button span {
+  padding: 0.05rem 0.35rem;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.62rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.squadToggle button:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.squadToggle .squadToggleActive {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--paper);
+}
+
+.squadToggle .squadToggleActive span {
+  background: rgba(252, 250, 245, 0.16);
+  color: var(--paper);
+}
+
+.squadSource {
+  display: grid;
+  gap: 0.2rem;
+  margin: 0.7rem 0;
+  padding: 0.65rem 0.8rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+}
+
+.squadSource strong {
+  font-size: 0.78rem;
+}
+
+.squadSource span {
+  color: var(--slate);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.squadSource a {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.legendList {
+  border-top: 1px solid var(--line);
+  margin-top: 0.7rem;
+}
+
+.legendRow {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  gap: 0.7rem;
+  align-items: center;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.legendRow strong {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+
+.legendRow small {
+  display: block;
+  margin-top: 0.12rem;
+  color: var(--slate);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.legendRow > span:last-child {
+  color: var(--slate);
+  font-size: 0.66rem;
+  text-align: right;
+}
+
+@media (max-width: 670px) {
+  .legendRow {
+    grid-template-columns: 38px minmax(0, 1fr);
+  }
+
+  .legendRow > span:last-child {
+    display: none;
+  }
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+  margin-top: 0.9rem;
+}
+
+.myClubButton,
+.myClubActive,
+.heroActionLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.7rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.myClubButton:hover,
+.heroActionLink:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.myClubActive {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--paper);
 }
