@@ -7,7 +7,7 @@ Snapshot: **29 November 2026** for the base Wikidata/OpenFootball dataset, exten
 | Source | Licence | What it supports | How it is used |
 |---|---|---|---|
 | [Wikidata](https://www.wikidata.org/) | CC0 1.0 | Player identity, nationality, positions, dated club/national-team spells, club/league metadata, award records, competition winners | Programmatic extraction; per-entity QID and revision ID stored in the snapshot |
-| [Wikipedia](https://en.wikipedia.org/) | CC BY-SA 4.0 | Further reading and article source links | Links only; no article text is copied |
+| [Wikipedia](https://en.wikipedia.org/) | CC BY-SA 4.0 | Further reading, career tables and short club introductions | Career tables and attributed club source summaries; licence and revision stored; no article text is presented as original editorial |
 | Archivo, Instrument Sans, Newsreader | SIL Open Font License 1.1 | Self-hosted typefaces | Licence files in `public/fonts/` |
 | Original FootyCompass graphics | © FootyCompass | Player/club marks, compass identity, layout, editorial graphics | Created for this build; no official crests or photographs |
 
@@ -18,14 +18,16 @@ No Transfermarkt, Getty, Shutterstock, FotMob, EA/FC, club-site or search-engine
 | Measure | Value |
 |---|---|
 | Core players | 1,176 |
-| Club profiles (indexable) | 164 |
-| Clubs in the full career graph | 1,048 |
+| Club profiles (indexable) | 326 |
+| Clubs in the full career graph | 1,046 |
 | Leagues profiled | 12 |
 | Documented club spells | 5,036 |
+| Attributed club source summaries | 468 |
+| Attributed player source biographies | 741 |
 | Women players | 35 |
 | Original articles | 60 (46 club guides, 6 history, 8 beginner) |
-| Indexable routes | 1,438 |
-| Total prerendered routes | 3,197 |
+| Indexable routes | 1,600 |
+| Total prerendered routes | 3,201 |
 | Overlapping spells flagged | 264 |
 | Conflicting source statements excluded | 3 |
 | Club-season records | 130 clubs / 30,515 matches |

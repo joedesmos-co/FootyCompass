@@ -9,11 +9,13 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs
 | Area | Current | Target | Status |
 |---|---:|---:|---|
 | Curated players | **1,176** | 300 | Met |
-| Indexable club profiles | **164** | 100 | Met |
+| Indexable club profiles | **326** | 100 | Met |
 | League profiles | **12** | 12 | Met |
 | Original club fan guides | **46** | 40 | Met |
 | Player portraits | **953 / 1,176 (81.0%)** | >90% | Below target |
 | Players with sourced career tables | **984 / 1,176 (83.7%)** | >90% | Below target |
+| Players with attributed source biographies | **741 / 1,176 (63.0%)** | — | In progress |
+| Clubs with attributed source summaries | **468** | — | In progress |
 | International totals | **602** | — | 574 without a compatible total row |
 | Season rows | **12,734** | — | 2,830 rows carry source-only competition columns |
 | Club-season records | **130 clubs / 30,515 matches** | — | 2016–17 to 2025–26, complete/partial labelled |
@@ -21,7 +23,7 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs
 | Club profiles with stadium photo | **79 accepted venue photographs overall** | — | Free licences do not resolve stadium marks |
 | Official club crests | **0** | 0 | Permission unresolved; original colour marks used |
 
-The career graph contains **1,048 clubs** (977 with a route), **12 leagues** and **5,036 documented club spells**. The full graph is larger than the indexable club set; thin clubs remain available through player timelines but are not given standalone indexable profiles.
+The career graph contains **1,046 clubs** (977 with a route), **12 leagues** and **5,036 documented club spells**. **468** clubs carry a short, attributed Wikipedia source summary where no original FootyCompass guide exists. The full graph is larger than the indexable club set; thin clubs remain available through player timelines but are not given standalone indexable profiles.
 
 ## Player identity and biography
 

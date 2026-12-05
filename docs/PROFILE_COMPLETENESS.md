@@ -1,6 +1,6 @@
 # Profile completeness
 
-Generated: 2026-12-05T13:08:38.431Z
+Generated: 2026-12-05T18:05:33.351Z
 
 ## Player profiles
 
@@ -18,11 +18,13 @@ Generated: 2026-12-05T13:08:38.431Z
 - Basic identities without a dated career: **924**
 - Basic identities with a statistics source: **295**
 - With official overlay: **689**
+- Core players with an attributed source biography: **741**
+- Core players without a source biography: **435**
 
 ## Club profiles
 
-- Substantive club profiles: **164 / 1048**
-- Routed/indexable: **164**
+- Substantive club profiles: **189 / 1046**
+- Routed/indexable: **326**
 - With verified current squad: **60**
 - With fan guide: **46**
 - With curated legends: **47**
@@ -127,28 +129,18 @@ Generated: 2026-12-05T13:08:38.431Z
 | Gavi | career |
 | Giorgi Tsitaishvili | career |
 | Lamine Yamal | career |
-| Lewis Miley | career |
 | Noussair Mazraoui | career |
 | Pedri | career |
 | Phil Foden | career |
-| Aarón Escandell | portrait, honours |
 | Aaron Hickey | career, honours |
 | Abdel Abqar | career, honours |
-| Abdón Prats | portrait, honours |
 | Abdukodir Khusanov | portrait, honours |
 | Abdul Mumin | portrait, honours |
 | Aitana Bonmatí | career, officialOverlay |
-| Aitor Fraga | portrait, honours |
-| Aitor Ruibal | portrait, honours |
-| Aladji Bamba | career, honours |
-| Alejandro Francés | career, honours |
 | Alemão | career, honours |
-| Álex Millán | portrait, honours |
 | Alex Morgan | statistics, officialOverlay |
 | Alexandra Popp | statistics, officialOverlay |
 | Alphonso Davies | career, officialOverlay |
-| Álvaro Fidalgo | career, honours |
-| Álvaro Núñez | portrait, honours |
 | Amandine Henry | statistics, officialOverlay |
 | Asisat Oshoala | statistics, officialOverlay |
 | Ayden Heaven | portrait, honours |
@@ -162,104 +154,114 @@ Generated: 2026-12-05T13:08:38.431Z
 | Bukayo Saka | career, honours |
 | Caleb Yirenkyi | career, honours |
 | Calvin Bassey | career, honours |
-| Carl Starfelt | career, honours |
 | Carles Puyol | career, officialOverlay |
 | Carli Lloyd | statistics, officialOverlay |
-| Carlos Romero | portrait, honours |
 | Charalampos Kostoulas | career, honours |
 | Chema Andrés | portrait, honours |
-| Chemsdine Talbi | career, honours |
-| Chidera Ejuke | portrait, honours |
 | Christian Walton | portrait, honours |
 | Clemens Riedel | nationality, honours |
 | Couhaib Driouech | career, honours |
 | Daizen Maeda | portrait, honours |
 | Dango Ouattara | career, honours |
-| Dani Villahermosa | portrait, honours |
 | David Brooks | career, honours |
-| Dávid Hancko | portrait, honours |
-| Edu Expósito | portrait, honours |
-| Enzo Bardeli | career, honours |
-| Enzo Le Fée | career, honours |
 | Ethan Pinnock | career, honours |
 | Evanilson | career, honours |
 | Ferenc Puskás | statistics, officialOverlay |
-| Fran García | portrait, honours |
 | Francesco Totti | career, officialOverlay |
 | Franco Baresi | career, officialOverlay |
 | Frank Onyeka | career, honours |
-| Gabriel Gudmundsson | career, honours |
 | Gary Lineker | statistics, officialOverlay |
 | Geovany Quenda | portrait, honours |
 | Gheorghe Hagi | statistics, officialOverlay |
 | Giorgi Kochorashvili | portrait, honours |
-| Gorka Carrera | portrait, honours |
-| Héctor Fort | portrait, honours |
-| Honest Ahanor | portrait, honours |
 | Hristo Stoichkov | statistics, officialOverlay |
 | Hugo Larsson | career, honours |
-| Hugo Sotelo | portrait, honours |
-| Ibai Aguirre | portrait, honours |
-| Ibrahim Mbaye | career, honours |
 | Ibrahim Sangaré | career, honours |
-| Igor Zubeldia | career, honours |
+| Ilia Gruev | career, honours |
+| Jake O'Brien | career, honours |
+| James Garner | career, honours |
+| Jean-Mattéo Bahoya | portrait, honours |
+| Joachim Andersen | career, honours |
+| Johan Manzambi | portrait, honours |
+| Johan Mojica | portrait, honours |
+| Jon Guridi | portrait, honours |
+| Junior Firpo | career, honours |
+| Justin Kluivert | career, honours |
+| Keane Lewis-Potter | career, honours |
+| Kiernan Dewsbury-Hall | portrait, honours |
+| Kobbie Mainoo | career, honours |
+| Koke | career, honours |
+| Konstantinos Tzolakis | career, honours |
+| Kristoffer Ajer | career, honours |
+| Lamare Bogarde | career, honours |
+| Leif Davis | career, honours |
+| Lev Yashin | career, officialOverlay |
+| Lewis Miley | career, biography |
+| Lindsey Horan | statistics, officialOverlay |
+| Luca Zidane | portrait, honours |
+| Lucas Bergvall | career, honours |
+| Lucas Stassin | career, honours |
+| Lukas Nmecha | career, honours |
+| Manuel Locatelli | portrait, officialOverlay |
+| Marcos Senesi | career, honours |
+| Marcus Tavernier | career, honours |
 
 ## Club backlog
 
 | Club | Players | League | Missing fields |
 |---|---:|---|---|
 | CD Berio FT | 15 | Primera Federación | route, city, stadium, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| RB Salzburg | 15 | Bundesliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| RB Salzburg | 15 | Bundesliga | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Real Zaragoza | 15 | LaLiga 2 | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Club Brugge K.V. | 13 | Belgian Pro League | route, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Club Brugge K.V. | 13 | Belgian Pro League | founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | R.S.C. Anderlecht | 13 | Belgian Pro League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| K.R.C. Genk | 12 | Belgian Pro League | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| K.R.C. Genk | 12 | Belgian Pro League | honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Wolves | 12 | Premier League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Derby County | 11 | EFL Championship | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Derby County | 11 | EFL Championship | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Preston North End | 10 | EFL Championship | route, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Bristol City | 9 | EFL Championship | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| CD Mirandés | 9 | LaLiga 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Charlton Athletic | 9 | EFL Championship | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| FC Basel | 9 | Swiss Super League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Bristol City | 9 | EFL Championship | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| CD Mirandés | 9 | LaLiga 2 | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Charlton Athletic | 9 | EFL Championship | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| FC Basel | 9 | Swiss Super League | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Olympiacos | 9 | Super League Greece | route, city, honours, squad, legends, guide, seasonRecords |
-| Al Hilal | 8 | Saudi Pro League | route, city, honours, squad, legends, guide, seasonRecords |
-| Alavés | 8 | La Liga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Al Hilal | 8 | Saudi Pro League | city, honours, squad, legends, guide, seasonRecords |
+| Alavés | 8 | La Liga | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Freiburg | 8 | Bundesliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Royale Union Saint-Gilloise | 8 | Belgian First Division B | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Unión Deportiva Almería | 8 | LaLiga 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Watford | 8 | Premier League | route, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Dinamo Zagreb | 7 | Croatian Football League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| FC Liefering | 7 | Austrian Football Second League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Granada | 7 | LaLiga 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Dinamo Zagreb | 7 | Croatian Football League | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| FC Liefering | 7 | Austrian Football Second League | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Granada | 7 | LaLiga 2 | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Hertha BSC | 7 | Bundesliga | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | IF Brommapojkarna | 7 | Allsvenskan | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| KAA Gent | 7 | Belgian Pro League | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| KAA Gent | 7 | Belgian Pro League | honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | RC Celta Fortuna | 7 | Segunda División B | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Sint-Truidense V.V. | 7 | Belgian Pro League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Union Berlin | 7 | Bundesliga | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Cardiff City | 6 | Premier League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Elche | 6 | LaLiga 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Fortuna Düsseldorf | 6 | Bundesliga | route, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Mainz 05 | 6 | Bundesliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Union Berlin | 7 | Bundesliga | honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Cardiff City | 6 | Premier League | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Elche | 6 | LaLiga 2 | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Fortuna Düsseldorf | 6 | Bundesliga | founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Mainz 05 | 6 | Bundesliga | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Malmö FF | 6 | Allsvenskan | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Millwall | 6 | EFL Championship | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Portland Thorns | 6 | National Women's Soccer League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Queens Park Rangers | 6 | EFL Championship | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Royal Antwerp | 6 | Belgian Pro League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Western New York Flash | 6 | National Women's Soccer League | route, stadium, honours, squad, legends, guide, seasonRecords |
-| Al Ittihad | 5 | Saudi Pro League | route, city, honours, squad, legends, guide, seasonRecords |
-| Al Sadd | 5 | Qatar Stars League | route, honours, squad, legends, guide, seasonRecords |
-| Al-Nassr | 5 | Saudi Pro League | route, city, honours, squad, legends, guide, seasonRecords |
-| Augsburg | 5 | Bundesliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Barnsley | 5 | EFL Championship | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Bolton Wanderers | 5 | EFL League One | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| CD Baskonia | 5 | Tercera Federación | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Club Atlético Osasuna | 5 | La Liga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| F.C. Copenhagen | 5 | Danish Superliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| FC Midtjylland | 5 | Danish Superliga | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Al Ittihad | 5 | Saudi Pro League | city, honours, squad, legends, guide, seasonRecords |
+| Al Sadd | 5 | Qatar Stars League | honours, squad, legends, guide, seasonRecords |
+| Al-Nassr | 5 | Saudi Pro League | city, honours, squad, legends, guide, seasonRecords |
+| Augsburg | 5 | Bundesliga | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Barnsley | 5 | EFL Championship | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Bolton Wanderers | 5 | EFL League One | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| CD Baskonia | 5 | Tercera Federación | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Club Atlético Osasuna | 5 | La Liga | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| F.C. Copenhagen | 5 | Danish Superliga | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| FC Midtjylland | 5 | Danish Superliga | honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Hércules | 5 | LaLiga 2 | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Huddersfield Town | 5 | Premier League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Karlsruher SC | 5 | 3. Liga | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Karlsruher SC | 5 | 3. Liga | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Kawasaki Frontale | 5 | J1 League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Milton Keynes Dons | 5 | EFL League Two | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | New York City | 5 | Major League Soccer | route, honours, squad, legends, guide, seasonRecords |
@@ -270,18 +272,18 @@ Generated: 2026-12-05T13:08:38.431Z
 | Vissel Kobe | 5 | J1 League | route, honours, squad, legends, guide, seasonRecords |
 | Wigan Athletic | 5 | EFL Championship | route, city, stadium, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Wycombe Wanderers | 5 | EFL League One | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| AC Sparta Prague | 4 | Czech First League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| AIK Fotboll | 4 | Allsvenskan | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Albacete Balompié | 4 | Segunda División B | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Birmingham City | 4 | EFL Championship | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Blackpool | 4 | EFL League One | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Brøndby IF | 4 | Danish Superliga | route, city, honours, squad, legends, guide, seasonRecords |
-| CF Montréal | 4 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| En Avant de Guingamp | 4 | Ligue 1 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| ES Troyes AC | 4 | Ligue 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| F.C. Lorient | 4 | Ligue 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| FC Dynamo Kyiv | 4 | Premier League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| FC Nordsjælland | 4 | Danish Superliga | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| AC Sparta Prague | 4 | Czech First League | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| AIK Fotboll | 4 | Allsvenskan | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Albacete Balompié | 4 | Segunda División B | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Birmingham City | 4 | EFL Championship | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Blackpool | 4 | EFL League One | city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Brøndby IF | 4 | Danish Superliga | city, honours, squad, legends, guide, seasonRecords |
+| CF Montréal | 4 | Major League Soccer | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| En Avant de Guingamp | 4 | Ligue 1 | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| ES Troyes AC | 4 | Ligue 2 | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| F.C. Lorient | 4 | Ligue 2 | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| FC Dynamo Kyiv | 4 | Premier League | city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| FC Nordsjælland | 4 | Danish Superliga | honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Gimnàstic de Tarragona | 4 | Primera Federación | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Luton Town | 4 | Premier League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | New York Cosmos | 4 | North American Soccer League | route, stadium, honours, squad, legends, guide, seasonRecords |

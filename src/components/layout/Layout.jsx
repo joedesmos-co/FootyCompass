@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react';
+import { getLayoutClub, getLayoutLeague, hasLayoutPlayer } from '../../lib/layoutIndex.js';
+import { recordPassport } from '../../lib/passport.js';
 import { Outlet, useLocation } from 'react-router-dom';
 import SiteHeader from './SiteHeader.jsx';
 import SiteFooter from './SiteFooter.jsx';
@@ -31,6 +33,17 @@ function PageReady() {
   return null;
 }
 
+function PassportTracker() {
+  const location = useLocation();
+  useEffect(() => {
+    const parts = location.pathname.split('/').filter(Boolean);
+    if (parts[0] === 'players' && parts[1] && hasLayoutPlayer(parts[1])) recordPassport('players', parts[1]);
+    if (parts[0] === 'clubs' && parts[1] && getLayoutClub(parts[1])) recordPassport('clubs', parts[1]);
+    if (parts[0] === 'leagues' && parts[1] && getLayoutLeague(parts[1])) recordPassport('leagues', parts[1]);
+  }, [location.pathname]);
+  return null;
+}
+
 function RouteAnnouncer() {
   const location = useLocation();
   const [message, setMessage] = useState('');
@@ -56,6 +69,7 @@ export default function Layout() {
       <ScrollManager />
       <PageReady />
       <RouteAnnouncer />
+      <PassportTracker />
       <SiteHeader />
       <main id="main" className={styles.main} tabIndex={-1}>
         <Outlet />

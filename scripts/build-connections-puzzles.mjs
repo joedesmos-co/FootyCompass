@@ -33,6 +33,17 @@ function overlap(a, b) {
   }
   return null;
 }
+function clubShared(a, b) {
+  const clubs = new Map((a.spells || []).filter((spell) => spell.start && spell.clubId).map((spell) => [spell.clubId, spell.clubName]));
+  return (b.spells || []).find((spell) => spell.start && spell.clubId && clubs.has(spell.clubId))?.clubName || null;
+}
+function nationalShared(a, b) {
+  const teams = new Set((a.nationalTeamSpells || []).map((spell) => spell.name));
+  return (b.nationalTeamSpells || []).find((spell) => teams.has(spell.name))?.name || null;
+}
+function connectsBoth(candidate, a, b) {
+  return Boolean((overlap(a, candidate) && overlap(candidate, b)) || (nationalShared(a, candidate) && nationalShared(candidate, b)) || (clubShared(a, candidate) && clubShared(candidate, b)));
+}
 
 const POOL = [
   'lionel-messi', 'cristiano-ronaldo', 'kylian-mbappe', 'erling-haaland', 'mohamed-salah', 'harry-kane',
@@ -49,8 +60,14 @@ const POOL = [
   'cesc-fabregas', 'fernando-torres', 'david-villa', 'iker-casillas', 'sergio-busquets', 'jordi-alba',
   'raphael-varane', 'marcelo', 'casemiro', 'toni-kroos', 'manuel-neuer', 'thomas-muller', 'jamal-musiala',
 ];
-const players = [...new Set(POOL)].map((id) => byId.get(id)).filter((player) => player && PORTRAITS.players?.[player.id]?.file && (player.spells || []).length >= 3);
-console.log('eligible pool', players.length);
+const curated = [...new Set(POOL)].map((id) => byId.get(id)).filter((player) => player && PORTRAITS.players?.[player.id]?.file && (player.spells || []).length >= 3);
+const extra = DATA.players
+  .filter((player) => !POOL.includes(player.id) && PORTRAITS.players?.[player.id]?.file && (player.spells || []).length >= 3)
+  .sort((a, b) => (b.honours?.length || 0) - (a.honours?.length || 0) || b.spells.length - a.spells.length || a.name.localeCompare(b.name))
+  .slice(0, 90);
+const players = [...curated, ...extra];
+const distractorPool = DATA.players.filter((player) => player.spells?.length >= 2 && PORTRAITS.players?.[player.id]?.file);
+console.log('eligible pool', players.length, 'distractor pool', distractorPool.length);
 
 function hash(value) {
   let h = 2166136261;
@@ -76,31 +93,43 @@ for (const a of players) {
     if (overlap(a, b)) continue;
     const key = `${a.id}|${b.id}`;
     if (seen.has(key)) continue;
-    const bridges = players.filter((candidate) => candidate.id !== a.id && candidate.id !== b.id)
-      .map((candidate) => ({ candidate, aClub: overlap(a, candidate), bClub: overlap(candidate, b) }))
-      .filter((item) => item.aClub && item.bClub)
-      .sort((x, y) => (y.candidate.honours?.length || 0) - (x.candidate.honours?.length || 0));
-    if (!bridges.length) continue;
-    const bridge = bridges[0];
-    const distractors = shuffle(players.filter((candidate) => {
-      if ([a.id, b.id, bridge.candidate.id].includes(candidate.id)) return false;
-      return !overlap(a, candidate) || !overlap(candidate, b);
-    }), hash(key)).slice(0, 3);
-    if (distractors.length < 3) continue;
-    const options = shuffle([
-      { id: bridge.candidate.id, name: bridge.candidate.name, correct: true, aClub: bridge.aClub, bClub: bridge.bClub },
-      ...distractors.map((candidate) => ({ id: candidate.id, name: candidate.name, correct: false, aClub: null, bClub: null })),
-    ], hash(`${key}-options`));
-    puzzles.push({
-      id: key,
-      a: { id: a.id, name: a.name, nationality: a.nationality, role: a.role, portrait: BOOLEAN_PORTRAIT(a.id), clubs: [...new Set((a.spells || []).map((spell) => spell.clubName))].slice(0, 6) },
-      b: { id: b.id, name: b.name, nationality: b.nationality, role: b.role, portrait: BOOLEAN_PORTRAIT(b.id), clubs: [...new Set((b.spells || []).map((spell) => spell.clubName))].slice(0, 6) },
-      options,
-      correctId: bridge.candidate.id,
-      explanation: `${bridge.candidate.name} shared ${bridge.aClub} with ${a.name} and ${bridge.bClub} with ${b.name}.`,
-    });
+    const bridgeTypes = [];
+    const teammate = players.filter((candidate) => candidate.id !== a.id && candidate.id !== b.id && overlap(a, candidate) && overlap(candidate, b))
+      .sort((x, y) => (y.honours?.length || 0) - (x.honours?.length || 0))[0];
+    if (teammate) bridgeTypes.push({ candidate: teammate, type: 'teammate', aLink: overlap(a, teammate), bLink: overlap(teammate, b), label: 'shared a club at the same time' });
+    const international = players.filter((candidate) => candidate.id !== a.id && candidate.id !== b.id && nationalShared(a, candidate) && nationalShared(candidate, b))
+      .sort((x, y) => (y.honours?.length || 0) - (x.honours?.length || 0))[0];
+    if (international) bridgeTypes.push({ candidate: international, type: 'international', aLink: nationalShared(a, international), bLink: nationalShared(international, b), label: 'shared a national-team squad' });
+    if (!clubShared(a, b)) {
+      const clubBridge = players.filter((candidate) => candidate.id !== a.id && candidate.id !== b.id && clubShared(a, candidate) && clubShared(candidate, b) && (!overlap(a, candidate) || !overlap(candidate, b)))
+        .sort((x, y) => (y.honours?.length || 0) - (x.honours?.length || 0))[0];
+      if (clubBridge) bridgeTypes.push({ candidate: clubBridge, type: 'club', aLink: clubShared(a, clubBridge), bLink: clubShared(clubBridge, b), label: 'shared a former club, not necessarily at the same time' });
+    }
+    for (const bridge of bridgeTypes) {
+      const distractors = shuffle(distractorPool.filter((candidate) => {
+        if ([a.id, b.id, bridge.candidate.id].includes(candidate.id)) return false;
+        return !connectsBoth(candidate, a, b);
+      }), hash(`${key}-${bridge.type}`)).slice(0, 3);
+      if (distractors.length < 3) continue;
+      const options = shuffle([
+        { id: bridge.candidate.id, name: bridge.candidate.name, correct: true, aClub: bridge.aLink, bClub: bridge.bLink },
+        ...distractors.map((candidate) => ({ id: candidate.id, name: candidate.name, correct: false, aClub: null, bClub: null })),
+      ], hash(`${key}-${bridge.type}-options`));
+      const bridgeHonours = (bridge.candidate.honours || []).length;
+      puzzles.push({
+        id: `${key}-${bridge.type}`,
+        connectionType: bridge.type,
+        difficulty: bridgeHonours >= 8 ? 'easy' : bridgeHonours >= 4 ? 'normal' : 'hard',
+        a: { id: a.id, name: a.name, nationality: a.nationality, role: a.role, portrait: BOOLEAN_PORTRAIT(a.id), clubs: [...new Set((a.spells || []).map((spell) => spell.clubName))].slice(0, 6) },
+        b: { id: b.id, name: b.name, nationality: b.nationality, role: b.role, portrait: BOOLEAN_PORTRAIT(b.id), clubs: [...new Set((b.spells || []).map((spell) => spell.clubName))].slice(0, 6) },
+        options,
+        correctId: bridge.candidate.id,
+        explanation: `${bridge.candidate.name} ${bridge.label} with ${a.name} (${bridge.aLink}) and ${b.name} (${bridge.bLink}).`,
+      });
+      if (puzzles.length >= 240) break;
+    }
     seen.add(key);
-    if (puzzles.length >= 24) break;
+    if (puzzles.length >= 240) break;
   }
   if (puzzles.length >= 24) break;
 }

@@ -59,6 +59,10 @@ const BroadcastDirection = lazy(() => import('./design-lab/directions/Broadcast.
 const CollectionDirection = lazy(() => import('./design-lab/directions/Collection.jsx'));
 const CultureDirection = lazy(() => import('./design-lab/directions/Culture.jsx'));
 const ConnectionsPrototypePage = lazy(() => import('./pages/ConnectionsPrototypePage.jsx'));
+const JourneyPrototypePage = lazy(() => import('./pages/JourneyPrototypePage.jsx'));
+const TimeMachinePrototypePage = lazy(() => import('./pages/TimeMachinePrototypePage.jsx'));
+const HeadToHeadPrototypePage = lazy(() => import('./pages/HeadToHeadPrototypePage.jsx'));
+const PassportPrototypePage = lazy(() => import('./pages/PassportPrototypePage.jsx'));
 
 function LabRoute({ children }) {
   return <Suspense fallback={<div style={{ minHeight: '100vh', background: '#f6f7f8' }} />}>{children}</Suspense>;
@@ -107,6 +111,10 @@ export default function App() {
         <Route path="design-lab/collection" element={<LabRoute><CollectionDirection /></LabRoute>} />
         <Route path="design-lab/culture-proof" element={<LabRoute><CultureDirection /></LabRoute>} />
         <Route path="design-lab/connections" element={<LabRoute><ConnectionsPrototypePage /></LabRoute>} />
+        <Route path="design-lab/journey" element={<LabRoute><JourneyPrototypePage /></LabRoute>} />
+        <Route path="design-lab/time-machine" element={<LabRoute><TimeMachinePrototypePage /></LabRoute>} />
+        <Route path="design-lab/head-to-head" element={<LabRoute><HeadToHeadPrototypePage /></LabRoute>} />
+        <Route path="design-lab/passport" element={<LabRoute><PassportPrototypePage /></LabRoute>} />
         <Route element={<Layout />}>
           <Route index element={<PageRoute><HomePage /></PageRoute>} />
           <Route path="my-club" element={<PageRoute><MyClubPage /></PageRoute>} />

@@ -12,6 +12,8 @@ Starting commit: `cf6c26a`
 | Basic identities with an official statistics source | 0 | **295** |
 | All navigable player records | 307 | **2,100** |
 | Full profiles (identity, career, stats, portrait) | 261 | **747** |
+| Core players with an attributed source biography | 0 | **741** |
+| Club source summaries | 0 | **468** |
 | With a Wikipedia career table | 287 | **984** |
 | Without a compatible table | 20 | **192** (90 with no official overlay either) |
 | With a licence-checked portrait | 302 | **953** |
@@ -25,22 +27,23 @@ The new cohort was resolved from the official current-squad lists, not from an o
 
 | Measure | Before | Now |
 |---|---:|---:|
-| Clubs in the career graph | 543 | **1,048** |
+| Clubs in the career graph | 543 | **1,046** |
 | Routable club profiles | 125 | **977** |
-| Indexable / substantive club profiles | 125 | **164** |
+| Indexable / substantive club profiles | 125 | **326** |
 | Verified current squads | 60 | **60** |
 | Squad entries | 1,884 | **1,884** |
 | Linked to a full profile | 82 (4.4%) | **960 (51.0%)** |
 | Curated legends lists | 47 | **47** |
 | Club guides | 40 | **46** |
 
-The remaining 813 routable club profiles are marked noindex because they do not yet meet the indexable-depth gate. A route is not the same as a complete club history. Seventy-one zero-player clubs remain unrouted until a place or player context is recorded.
+The remaining 651 routable club profiles are marked noindex because they do not yet meet the indexable-depth gate. A route is not the same as a complete club history. Sixty-nine zero-player clubs remain unrouted until a place or player context is recorded.
 
 ## Profile completeness
 
 From `qa/profile-completeness.json`:
 
 - **Comprehensive profiles:** 747 / 1,176 core records.
+- **Attributed source biographies:** 741 / 1,176 core records; 435 remain without one.
 - **Basic squad identities:** 924, explicitly not comprehensive and noindex; **295** now have an official current-season statistics source.
 - **Partial core profiles:** 429.
 - Missing statistics (no table and no official overlay): **90**.
@@ -64,14 +67,14 @@ From `qa/profile-completeness.json`:
 
 ## Delivery evidence
 
-- Private build: **3,197 routes / 1,438 indexable**; sitemap **1,438**.
-- Full Playwright matrix: **515 passed, 25 skipped, 0 failed across 540 cases**.
-- Static audit: **0 errors, 0 warnings, 139,051 links, 0 missing**; 0 duplicate titles/descriptions.
+- Private build: **3,201 routes / 1,600 indexable**; sitemap **1,600**.
+- Full Playwright matrix: **545 passed, 25 skipped, 0 failed across 570 cases**.
+- Static audit: **0 errors, 0 warnings, 139,107 links, 0 missing, 171 external links**; 0 duplicate titles/descriptions.
 - axe: **0 violations across 8 surfaces**.
 
 ## Commercial-safe build test
 
-A commercial-safe build was produced and tested independently: **2,273 routes / 1,434 indexable**, with **983 overlays, 60 official squads and 924 basic squad identities withheld**. The safe home page shows the Wikipedia all-competition Messi line (38/30/—), not the official 31/26/17; Illan Meslier falls back to his Wikipedia table with no verified current club; Arsenal has no verified current squad; basic squad URLs return 404. All 1,176 core profiles, 953 portraits, 984 Wikipedia career tables, games, design-lab experiments and the XI builder remain functional.
+A commercial-safe build was produced and tested independently: **2,277 routes / 1,598 indexable**, with **983 overlays, 60 official squads and 924 basic squad identities withheld**. The safe home page shows the Wikipedia all-competition Messi line (38/30/—), not the official 31/26/17; Illan Meslier falls back to his Wikipedia table with no verified current club; Arsenal has no verified current squad; basic squad URLs return 404. All 1,176 core profiles, 953 portraits, 984 Wikipedia career tables, 741 player source biographies, 468 club source summaries, games, design-lab experiments and the XI builder remain functional.
 
 ## Source status
 
@@ -89,7 +92,7 @@ The safe export withholds all official league/club squads and overlays. This is 
 - 90 core players still lack both a compatible career table and an official overlay.
 - 223 core players lack a free portrait.
 - All 1,884 squad entries are navigable; 924 are basic identities, not comprehensive profiles.
-- 71 zero-player clubs remain without a routable profile; 977 clubs with at least one player and a place are navigable.
+- 69 zero-player clubs remain without a routable profile; 977 clubs with at least one player and a place are navigable.
 - Only 60 clubs have a dated official squad.
 - 47 clubs have curated legends.
 - 46 club guides.

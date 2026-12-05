@@ -20,6 +20,7 @@ const LEGENDS = JSON.parse(fs.readFileSync('src/data/clubLegends.json', 'utf8'))
 const SEASONS = JSON.parse(fs.readFileSync('src/data/clubSeasonCoverage.json', 'utf8'));
 const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
 const STADIUMS = JSON.parse(fs.readFileSync('src/data/stadiumPhotos.json', 'utf8'));
+const PLAYER_EXTRACTS = JSON.parse(fs.readFileSync('src/data/playerExtracts.json', 'utf8'));
 
 const clubById = new Map(DATA.clubs.map((club) => [club.id, club]));
 const playerById = new Map(DATA.players.map((player) => [player.id, player]));
@@ -54,6 +55,7 @@ const players = DATA.players.map((player) => {
     portrait: Boolean(portrait?.file),
     honours: (player.honours || []).length > 0,
     officialOverlay: Boolean(overlay),
+    biography: Boolean(PLAYER_EXTRACTS.players?.[player.id]?.extract),
   };
   const full = fields.identity && fields.nationality && fields.position && fields.birth && fields.career && fields.statistics && fields.portrait;
   return { id: player.id, name: player.name, fields, full, missing: Object.entries(fields).filter(([, value]) => !value).map(([key]) => key), clubCount: player.spells?.length || 0 };
@@ -70,6 +72,7 @@ const basicRecords = basicPlayers.map((player) => {
     portrait: false,
     honours: false,
     officialOverlay: Boolean(VERIFIED.players[player.id]),
+    biography: false,
   };
   const club = clubById.get(player.lastClubId);
   return { id: player.id, name: player.name, fields, full: false, level: 'basic', missing: Object.entries(fields).filter(([, value]) => !value).map(([key]) => key), clubCount: 1, club: club?.name || null, league: club?.leagueName || null, sourceType: 'official squad roster' };
@@ -129,6 +132,8 @@ const report = {
     missingBirth: allPlayerRecords.filter((player) => !player.fields.birth).length,
     missingHonours: allPlayerRecords.filter((player) => !player.fields.honours).length,
     withOfficialOverlay: players.filter((player) => player.fields.officialOverlay).length,
+    coreWithBiography: players.filter((player) => player.fields.biography).length,
+    coreMissingBiography: players.filter((player) => !player.fields.biography).length,
     basicWithStatistics: basicRecords.filter((player) => player.fields.statistics).length,
     basicWithOfficialOverlay: basicRecords.filter((player) => player.fields.officialOverlay).length,
     missingDatedCareer: allPlayerRecords.filter((player) => !player.fields.career).length,
@@ -174,6 +179,7 @@ const summary = {
   squadEntries: report.squads.entries,
   linkedSquadEntries: report.squads.linked,
   portraits: report.players.total - report.players.missingPortrait,
+  biographies: report.players.coreWithBiography,
   officialOverlays: report.players.withOfficialOverlay,
   legendsClubs: report.clubs.withLegends,
   guides: report.clubs.withGuide,
@@ -204,6 +210,8 @@ const lines = [
   `- Basic identities without a dated career: **${report.players.basicMissingDatedCareer}**`,
   `- Basic identities with a statistics source: **${report.players.basicWithStatistics}**`,
   `- With official overlay: **${report.players.withOfficialOverlay}**`,
+  `- Core players with an attributed source biography: **${report.players.coreWithBiography}**`,
+  `- Core players without a source biography: **${report.players.coreMissingBiography}**`,
   '',
   '## Club profiles',
   '',

@@ -1,0 +1,62 @@
+.page { min-height: 100vh; background: #ede6d5; color: #1d2a24; font-family: var(--font-sans); }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem clamp(1rem, 4vw, 3.5rem); border-bottom: 1px solid #c8bda7; background: rgba(237, 230, 213, 0.95); position: sticky; top: 0; z-index: 20; backdrop-filter: blur(12px); }
+.brand { display: inline-flex; align-items: center; gap: 0.7rem; color: #1d2a24; font-family: var(--font-condensed); font-size: 1.35rem; font-weight: 700; letter-spacing: 0.02em; text-decoration: none; text-transform: uppercase; }
+.brand small { display: block; margin-top: 0.15rem; color: #6e6758; font-family: var(--font-sans); font-size: 0.52rem; letter-spacing: 0.13em; }
+.mark { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; background: #1d2a24; color: #ede6d5; font-family: var(--font-condensed); font-size: 1rem; clip-path: polygon(0 0, 100% 0, 100% 78%, 78% 100%, 0 100%); }
+.headerMeta { display: flex; align-items: center; gap: 1rem; color: #6e6758; font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.headerMeta a { color: #9a3d2c; }
+.main { width: min(1180px, calc(100% - 2rem)); margin: 0 auto; padding: clamp(1.5rem, 4vw, 3rem) 0 3rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(19rem, 0.75fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-bottom: 1.4rem; border-bottom: 1px solid #c8bda7; }
+.kicker { display: block; color: #9a3d2c; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; }
+.hero h1 { margin: 0.4rem 0 0.8rem; font-family: var(--font-condensed); font-size: clamp(3.2rem, 7vw, 6.2rem); font-weight: 700; line-height: 0.86; letter-spacing: -0.045em; text-transform: uppercase; }
+.hero h1 em { color: #9a3d2c; font-style: normal; }
+.hero > div > p { max-width: 40rem; color: #6e6758; font-size: 0.9rem; line-height: 1.65; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1rem; }
+.primary, .secondary { min-height: 2.4rem; padding: 0 0.8rem; border: 1px solid #1d2a24; font: inherit; font-size: 0.6rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; }
+.primary { background: #1d2a24; color: #ede6d5; }
+.secondary { background: transparent; color: #1d2a24; }
+.status { color: #6e6758; font-size: 0.6rem; }
+.passportCover { padding: 1rem; border: 2px solid #1d2a24; background: #f8f1df; box-shadow: 8px 8px 0 #b78b4a; transform: rotate(-1deg); }
+.coverTop { display: flex; justify-content: space-between; padding-bottom: 0.5rem; border-bottom: 1px solid #1d2a24; font-size: 0.54rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+.coverMark { display: grid; place-items: center; width: 4.2rem; height: 4.2rem; margin: 0.9rem auto 0.4rem; border: 2px solid #9a3d2c; border-radius: 50%; color: #9a3d2c; font-family: var(--font-condensed); font-size: 1.3rem; font-weight: 700; }
+.passportCover h2 { margin: 0.2rem 0 0.8rem; text-align: center; font-family: 'Newsreader', Georgia, serif; font-size: 2.2rem; font-weight: 500; line-height: 0.9; }
+.coverStats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.3rem; padding: 0.6rem 0; border-top: 1px solid #1d2a24; border-bottom: 1px solid #1d2a24; }
+.coverStats strong { display: block; font-family: var(--font-condensed); font-size: 1.2rem; line-height: 1; }
+.coverStats span { display: block; color: #6e6758; font-size: 0.46rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.coverNote { display: block; padding-top: 0.5rem; text-align: center; color: #6e6758; font-size: 0.5rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.section { padding: 1.4rem 0; border-bottom: 1px solid #c8bda7; }
+.sectionHead { display: flex; justify-content: space-between; align-items: end; gap: 1.2rem; margin-bottom: 0.8rem; }
+.sectionHead h2 { margin: 0.2rem 0 0; font-family: var(--font-condensed); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 0.9; text-transform: uppercase; }
+.sectionHead p { max-width: 28rem; margin: 0; color: #6e6758; font-size: 0.7rem; line-height: 1.5; }
+.milestoneGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.4rem; }
+.milestone, .milestoneDone { display: flex; gap: 0.5rem; padding: 0.5rem; border: 1px solid #c8bda7; background: #f8f1df; }
+.milestoneDone { border-color: #1d2a24; background: #e3e8d8; }
+.milestoneMark { display: grid; place-items: center; flex: 0 0 1.5rem; width: 1.5rem; height: 1.5rem; border: 1px solid #9a3d2c; border-radius: 50%; color: #9a3d2c; font-size: 0.7rem; font-weight: 800; }
+.milestoneDone .milestoneMark { background: #1d2a24; border-color: #1d2a24; color: #ede6d5; }
+.milestone strong, .milestoneDone strong { display: block; font-size: 0.65rem; }
+.milestone p, .milestoneDone p { margin: 0.1rem 0 0; color: #6e6758; font-size: 0.56rem; line-height: 1.4; }
+.stampColumns { display: grid; grid-template-columns: 1.2fr 1fr 0.8fr; gap: 0.7rem; align-items: start; }
+.stampHead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.35rem; padding-bottom: 0.25rem; border-bottom: 1px solid #c8bda7; }
+.stampHead h3 { margin: 0; font-family: var(--font-condensed); font-size: 1.25rem; text-transform: uppercase; }
+.stampHead button { border: 0; background: transparent; color: #9a3d2c; font: inherit; font-size: 0.54rem; font-weight: 800; cursor: pointer; text-transform: uppercase; }
+.stampGrid, .clubStamps, .leagueStamps { display: grid; gap: 0.25rem; max-height: 17rem; overflow-y: auto; }
+.playerStamp, .clubStamp, .leagueStamp { display: flex; align-items: center; gap: 0.4rem; padding: 0.3rem; border: 1px solid transparent; border-bottom-color: #d8cfbb; color: #1d2a24; text-decoration: none; font-size: 0.64rem; }
+.playerStamp:hover, .clubStamp:hover, .leagueStamp:hover { border-color: #1d2a24; background: #f8f1df; }
+.playerStamp span, .clubStamp span { display: block; min-width: 0; }
+.playerStamp small, .clubStamp small { display: block; color: #6e6758; font-size: 0.52rem; }
+.leagueStamp span { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border: 1px solid #9a3d2c; color: #9a3d2c; font-size: 0.5rem; font-weight: 800; }
+.leagueStamp strong { font-size: 0.62rem; }
+.empty { color: #6e6758; font-size: 0.62rem; line-height: 1.5; }
+.gameGrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; }
+.gameGrid > div { padding: 0.5rem; border: 1px solid #c8bda7; background: #f8f1df; }
+.gameGrid span { display: block; color: #6e6758; font-size: 0.52rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.gameGrid strong { display: block; margin: 0.15rem 0; font-family: var(--font-condensed); font-size: 1rem; }
+.gameGrid a { color: #9a3d2c; font-size: 0.56rem; font-weight: 800; text-decoration: none; text-transform: uppercase; }
+.privacyGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+.privacyGrid > div { padding: 0.55rem; border-left: 2px solid #9a3d2c; background: #f8f1df; }
+.privacyGrid strong { display: block; font-size: 0.65rem; }
+.privacyGrid p { margin: 0.2rem 0 0; color: #6e6758; font-size: 0.6rem; line-height: 1.45; }
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.7rem; padding: 1rem clamp(1rem, 4vw, 3.5rem); border-top: 1px solid #c8bda7; color: #6e6758; font-size: 0.55rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.footer a { color: #9a3d2c; }
+@media (max-width: 900px) { .hero, .stampColumns { grid-template-columns: 1fr; } .milestoneGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gameGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .privacyGrid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .headerMeta { display: none; } .sectionHead { flex-direction: column; align-items: start; } .milestoneGrid { grid-template-columns: 1fr; } .passportCover { transform: none; box-shadow: 5px 5px 0 #b78b4a; } .coverStats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gameGrid { grid-template-columns: 1fr; } }

@@ -7,6 +7,8 @@ import stadiumPhotos from '../data/stadiumPhotos.json';
 import { getClubColors, getClubCode } from '../data/brand.js';
 import clubSeasons from '../data/clubSeasons.json';
 import clubSeasonCoverage from '../data/clubSeasonCoverage.json';
+import clubExtractIndex from '../data/clubExtractIndex.json';
+import { loadClubExtract } from '../lib/clubExtracts.js';
 import NotFoundPage from './NotFoundPage.jsx';
 import {
   formatSpellRange,
@@ -72,9 +74,12 @@ export default function ClubPage() {
   const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
   const eras = [...new Set(formerPlayers.map((player) => player.spells.find((spell) => spell.clubId === club.id)?.start?.slice(0, 3) + '0').filter(Boolean))].sort().reverse();
   const guide = getClubGuide(club.id);
+  const [sourceHistory, setSourceHistory] = useState(null);
+  const sourceHistoryIndex = clubExtractIndex.clubs?.[club.id] || null;
+  const hasSourceHistory = Boolean(sourceHistoryIndex && sourceHistoryIndex.length >= 260);
   const hasContext = Boolean(guide) || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) > 0 || Boolean(verifiedSquad?.players?.length);
   const hasPlace = Boolean(club.stadium || club.city || club.country);
-  const indexable = hasContext && hasPlace && (club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5));
+  const indexable = hasPlace && (hasContext && (club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5)) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)));
   const honours = club.honours || [];
   const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
   const leagueHonour = honours.find((item) => item.type === 'league');
@@ -112,6 +117,13 @@ export default function ClubPage() {
   const stadiumPhoto = club.id === 'barcelona'
     ? { file: '/images/stadiums/camp-nou-aerial.jpg', author: 'Oh-Barcelona.com', license: 'CC BY 2.0' }
     : stadiumPhotos.clubs[club.id] || null;
+
+  useEffect(() => {
+    let alive = true;
+    setSourceHistory(null);
+    if (sourceHistoryIndex) loadClubExtract(club.id).then((value) => { if (alive) setSourceHistory(value); }).catch(() => {});
+    return () => { alive = false; };
+  }, [club.id, sourceHistoryIndex]);
 
   useEffect(() => {
     setIsMyClub(getMyClubId() === club.id);
@@ -197,7 +209,7 @@ export default function ClubPage() {
                     <div className={styles.sectionHead}><h2>About the club</h2><span>{guide?.readingTime ? `${guide.readingTime} min read` : 'Sourced club file'}</span></div>
                     <div className={styles.prose}>
                       {players.length < 2 ? <p className={styles.note}>Limited coverage: this club is navigable for career context, but it is excluded from search until more players or club history are recorded.</p> : null}
-                      <p>{guide?.sections?.[0]?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass dataset with ${players.length} players in career coverage.`}</p>
+                      <p>{guide?.sections?.[0]?.paragraphs?.[0] || sourceHistory?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass dataset with ${players.length} players in career coverage.`}</p>
                       <p>{guide?.sections?.[0]?.paragraphs?.[1] || 'The club profile separates identity and recorded honours from the players whose documented careers pass through the club.'}</p>
                       {club.metaSource === 'wikidata' ? <p className={styles.note}>Ground and city are Wikidata source values. Curated overrides replace them for clubs where the historical first value would be misleading.</p> : null}
                     </div>
@@ -390,10 +402,11 @@ export default function ClubPage() {
                   ) : (
                     <div className={styles.guideLayout}>
                       <div className={styles.guideBody}>
+                        {sourceHistory ? <section><h3>Source history</h3>{sourceHistory.paragraphs.slice(0, 3).map((paragraph) => <p key={paragraph.slice(0, 48)}>{paragraph}</p>)}<p className={styles.note}>Source summary: <a href={sourceHistory.url} target="_blank" rel="noreferrer">Wikipedia — {sourceHistory.title} ↗</a> · {sourceHistory.license} · retrieved {sourceHistory.retrievedAt}. This is an attributed source summary, not original FootyCompass editorial.</p></section> : null}
                         <section><h3>Recorded identity</h3><p>{club.name}{club.foundedYear ? ` was founded in ${club.foundedYear}` : ' has no recorded founding year'}{club.country ? ` and is recorded in ${club.country}` : ''}. {club.stadium ? `The recorded home venue is ${club.stadium}.` : 'No home venue is recorded in the current source.'}</p><p>{club.leagueName ? `The club is recorded in the ${club.leagueName}.` : 'The club is not mapped to one of the supported leagues.'} This profile includes {players.length} player{players.length === 1 ? '' : 's'} with a documented spell and {honours.length} recorded honour competition{honours.length === 1 ? '' : 's'}.</p></section>
-                        <section><h3>What is still missing</h3><p>A full narrative history is not written for this club yet. We do not fill that gap with generic copy; the squad, statistics and honours tabs contain the sourced record we do hold.</p></section>
+                        <section><h3>What is still missing</h3><p>{sourceHistory ? 'An original FootyCompass club guide is not written for this club yet. The source summary above is attributed; the squad, statistics and honours tabs contain the structured record we hold.' : 'A full narrative history is not written for this club yet. We do not fill that gap with generic copy; the squad, statistics and honours tabs contain the sourced record we do hold.'}</p></section>
                       </div>
-                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Use the record</span><p className={styles.sideCopy}>See the players, the match-derived league record or the title list.</p><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all club guides →</Link></div></aside>
+                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Use the record</span>{sourceHistory ? <a href={sourceHistory.url} target="_blank" rel="noreferrer" className={styles.sourceLink}>Wikipedia source ↗</a> : null}<p className={styles.sideCopy}>See the players, the match-derived league record or the title list.</p><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all club guides →</Link></div></aside>
                     </div>
                   )}
                 </div>

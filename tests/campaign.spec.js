@@ -79,10 +79,10 @@ test.describe('campaign additions', () => {
   });
 
   test('a newly routable one-player club is navigable but noindex', async ({ page }) => {
-    const response = await page.goto('/clubs/bahia');
+    const response = await page.goto('/clubs/molde');
     expect(response.status()).toBe(200);
     await waitForApp(page);
-    await expect(page.locator('h1')).toContainText('Bahia');
+    await expect(page.locator('h1')).toContainText('Molde');
     await expect(page.getByText(/Limited coverage/i).first()).toBeVisible();
     const robots = await page.locator('meta[name="robots"]').getAttribute('content');
     expect(robots).toContain('noindex');
@@ -96,6 +96,73 @@ test.describe('campaign additions', () => {
     await expect(page.getByText('Recent seasons and the trophy cabinet').first()).toBeVisible();
     await expect(page.getByText('Recent league record').first()).toBeVisible();
     await expect(page.getByText('Recorded honours').first()).toBeVisible();
+  });
+
+  test('a player profile shows an attributed source biography on the About tab', async ({ page }) => {
+    await page.goto('/players/neymar');
+    await waitForApp(page);
+    await page.getByRole('tab', { name: 'About' }).click();
+    await expect(page.getByText('Source biography').first()).toBeVisible();
+    await expect(page.getByText(/Wikipedia — /i).first()).toBeVisible();
+    await expect(page.getByText(/attributed source summary/i).first()).toBeVisible();
+  });
+
+  test('football journey maps a career and provides a table alternative', async ({ page }) => {
+    await page.goto('/design-lab/journey?player=lionel-messi');
+    await waitForApp(page);
+    await expect(page.getByRole('heading', { name: /One career/i })).toBeVisible();
+    await expect(page.getByRole('table', { name: /Football Journey stages/i })).toBeVisible();
+    const dots = page.locator('button[class*="mapDot"]');
+    expect(await dots.count()).toBeGreaterThan(0);
+    await page.locator('button[class*="stage"]').first().click();
+    await expect(page.getByText(/Stage 01/i).first()).toBeVisible();
+    await page.setViewportSize({ width: 390, height: 844 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)).toBe(false);
+  });
+
+  test('football time machine reads a club season without inventing a lineup', async ({ page }) => {
+    await page.goto('/design-lab/time-machine?club=arsenal');
+    await waitForApp(page);
+    await expect(page.getByText('What the season file says.').first()).toBeVisible();
+    await expect(page.getByText(/not a confirmed starting XI/i).first()).toBeVisible();
+    await expect(page.getByRole('link', { name: /Build a historical XI/i })).toBeVisible();
+    await expect(page.getByText(/Calculated partial|Calculated final/i).first()).toBeVisible();
+  });
+
+  test('head to head compares compatible scopes and exposes the share control', async ({ page }) => {
+    await page.goto('/design-lab/head-to-head');
+    await waitForApp(page);
+    await expect(page.getByRole('table', { name: /Erling Haaland and Kylian Mbappé/i })).toBeVisible();
+    await page.getByLabel('Comparison scope').selectOption('latest');
+    await expect(page.getByRole('heading', { name: 'Latest season' })).toBeVisible();
+    await expect(page.getByRole('button', { name: /Share comparison/i })).toBeVisible();
+    await expect(page.getByText(/No overall score/i).first()).toBeVisible();
+  });
+
+  test('football passport records visits and can be reset', async ({ page }) => {
+    await page.goto('/players/erling-haaland');
+    await waitForApp(page);
+    await page.goto('/clubs/manchester-city');
+    await waitForApp(page);
+    await page.goto('/design-lab/passport');
+    await waitForApp(page);
+    await expect(page.getByText(/First player file/i).first()).toBeVisible();
+    await expect(page.getByText(/First club file/i).first()).toBeVisible();
+    page.once('dialog', (dialog) => dialog.accept());
+    await page.getByRole('button', { name: /Reset passport/i }).click();
+    await expect(page.getByText(/No player stamps yet/i).first()).toBeVisible();
+  });
+
+  test('connection five supports difficulty levels and scoring', async ({ page }) => {
+    await page.goto('/design-lab/connections');
+    await waitForApp(page);
+    await page.getByRole('button', { name: /Hard/i }).click();
+    await expect(page.getByText(/Less decorated bridges/i).first()).toBeVisible();
+    const options = page.locator('section[class*="answerSection"] button[class*="option"]');
+    await expect(options).toHaveCount(4);
+    await options.first().click();
+    await expect(page.getByText(/Correct bridge|Not the bridge/i)).toBeVisible();
+    await expect(page.getByRole('button', { name: /Next connection|See final score/i })).toBeVisible();
   });
 
   test('key surfaces reflow at a 200% zoom-equivalent viewport', async ({ page }) => {

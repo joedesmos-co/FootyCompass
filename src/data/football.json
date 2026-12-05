@@ -3,7 +3,7 @@
   "meta": {
     "name": "FootyCompass football data",
     "retrievedAt": "2026-11-29",
-    "generatedAt": "2026-12-05T13:08:38.085Z",
+    "generatedAt": "2026-12-05T17:56:09.801Z",
     "sources": [
       {
         "name": "Wikidata",
@@ -41,7 +41,9 @@
       "enrichedSquadPlayers": 220,
       "currentLeagueAlignments": 7,
       "heightCorrections": 316,
-      "duplicateClubFixes": 7
+      "duplicateClubFixes": 7,
+      "clubCoordinates": 53,
+      "prunedEmptyClubs": 2
     },
     "exclusions": {
       "playersWithoutClubSpells": [
@@ -15077,31 +15079,6 @@
       "honours": []
     },
     {
-      "id": "umea-ik",
-      "qid": "Q1856774",
-      "name": "Umeå IK",
-      "fullName": "Umeå IK",
-      "shortName": "Umeå IK",
-      "leagueQid": null,
-      "leagueId": null,
-      "leagueName": null,
-      "country": "Sweden",
-      "city": null,
-      "stadium": null,
-      "foundedYear": null,
-      "website": null,
-      "coordinates": null,
-      "playerCount": 0,
-      "source": {
-        "wikidata": "https://www.wikidata.org/wiki/Q1856774",
-        "revisionId": null,
-        "retrievedAt": "2026-11-29"
-      },
-      "metaSource": null,
-      "playerIds": [],
-      "honours": []
-    },
-    {
       "id": "santos-q1321034",
       "qid": "Q1321034",
       "name": "Santos Women",
@@ -15154,31 +15131,6 @@
         "marta",
         "lieke-martens"
       ],
-      "honours": []
-    },
-    {
-      "id": "santa-cruz-futebol-clube-q10367798",
-      "qid": "Q10367798",
-      "name": "Santa Cruz Futebol Clube",
-      "fullName": "Santa Cruz Futebol Clube",
-      "shortName": "Santa Cruz Futebol Clube",
-      "leagueQid": null,
-      "leagueId": null,
-      "leagueName": null,
-      "country": "Brazil",
-      "city": null,
-      "stadium": null,
-      "foundedYear": 1951,
-      "website": null,
-      "coordinates": null,
-      "playerCount": 0,
-      "source": {
-        "wikidata": "https://www.wikidata.org/wiki/Q10367798",
-        "revisionId": null,
-        "retrievedAt": "2026-11-29"
-      },
-      "metaSource": null,
-      "playerIds": [],
       "honours": []
     },
     {

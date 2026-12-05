@@ -1346,3 +1346,27 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+
+.sourceBio {
+  margin-bottom: 0.9rem;
+  padding: 0.75rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-soft);
+}
+
+.sourceBio > p {
+  color: var(--slate);
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+.sourceBio .sourceLine {
+  margin-top: 0.45rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.58rem;
+}
+
+.sourceBio .sourceLine a {
+  color: var(--accent);
+}

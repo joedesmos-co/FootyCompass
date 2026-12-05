@@ -1255,3 +1255,35 @@
     grid-template-columns: 5rem minmax(0, 1fr) 2rem;
   }
 }
+
+.knowledgeNext {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.8rem;
+  margin: 0.8rem 0;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  background: var(--surface-soft);
+}
+
+.knowledgeNext > span {
+  color: var(--accent);
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.knowledgeNext strong {
+  font-family: var(--font-condensed);
+  font-size: 1.15rem;
+}
+
+.knowledgeNext a {
+  color: var(--accent);
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-decoration: none;
+}

@@ -6,18 +6,18 @@ This matrix counts every club in the career graph and every club with a verified
 
 | League | Country | Clubs in graph | Routable clubs | Indexable clubs | Verified squad clubs | Squad entries | Comprehensive | Partial | Basic | Missing portrait | Missing career | Missing stats | Comprehensive % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| La Liga | Spain | 23 | 23 | 20 | 18 | 609 | 132 | 139 | 338 | 445 | 417 | 144 | 21.7% |
-| Premier League | England | 31 | 31 | 26 | 20 | 608 | 274 | 152 | 182 | 247 | 296 | 92 | 45.1% |
-| Bundesliga | Germany | 21 | 21 | 12 | 9 | 291 | 58 | 50 | 183 | 210 | 201 | 203 | 19.9% |
-| Ligue 1 | France | 22 | 22 | 14 | 9 | 266 | 49 | 22 | 195 | 205 | 207 | 209 | 18.4% |
-| Serie A | Italy | 23 | 23 | 17 | 3 | 80 | 43 | 14 | 23 | 29 | 26 | 32 | 53.8% |
-| Major League Soccer | United States | 25 | 25 | 5 | 1 | 30 | 7 | 20 | 3 | 10 | 18 | 20 | 23.3% |
-| Campeonato Brasileiro Série A | Brazil | 18 | 18 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
-| Eredivisie | Netherlands | 12 | 12 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
-| Liga MX | Mexico | 9 | 9 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
-| Primeira Liga | Portugal | 14 | 13 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
-| Scottish Premiership | Scotland | 7 | 7 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
-| Süper Lig | Turkey | 8 | 8 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
+| La Liga | Spain | 23 | 23 | 22 | 18 | 609 | 132 | 139 | 338 | 445 | 417 | 144 | 21.7% |
+| Premier League | England | 31 | 31 | 27 | 20 | 608 | 274 | 152 | 182 | 247 | 296 | 92 | 45.1% |
+| Bundesliga | Germany | 21 | 21 | 16 | 9 | 291 | 58 | 50 | 183 | 210 | 201 | 203 | 19.9% |
+| Ligue 1 | France | 22 | 22 | 15 | 9 | 266 | 49 | 22 | 195 | 205 | 207 | 209 | 18.4% |
+| Serie A | Italy | 23 | 23 | 18 | 3 | 80 | 43 | 14 | 23 | 29 | 26 | 32 | 53.8% |
+| Major League Soccer | United States | 25 | 25 | 9 | 1 | 30 | 7 | 20 | 3 | 10 | 18 | 20 | 23.3% |
+| Campeonato Brasileiro Série A | Brazil | 18 | 18 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
+| Eredivisie | Netherlands | 12 | 12 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
+| Liga MX | Mexico | 9 | 9 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
+| Primeira Liga | Portugal | 14 | 13 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
+| Scottish Premiership | Scotland | 7 | 7 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
+| Süper Lig | Turkey | 8 | 8 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
 
 ## Squad completion by league
 

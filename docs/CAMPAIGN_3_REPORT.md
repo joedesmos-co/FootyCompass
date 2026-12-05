@@ -13,6 +13,7 @@ Status: **development checkpoint**; no merge, push, deployment, purchase or owne
 | Basic squad identities | 924 | **924** |
 | Basic identities with an official stat source | 295 | **295** |
 | Accepted portraits | 897 | **953** |
+| Attributed player source biographies | 0 | **741** |
 | Core players without a portrait | 279 | **223** |
 | Wikipedia career tables | 984 | **984** |
 | Official overlays | 689 | **689** |
@@ -26,16 +27,16 @@ The basic-identity backlog remains 924. Of these, 295 have an official current-s
 
 | Measure | Before | Now |
 |---|---:|---:|
-| Clubs in career graph | 1,050 | **1,048** |
+| Clubs in career graph | 1,050 | **1,046** |
 | Routable club profiles | 464 | **977** |
-| Indexable/substantive club profiles | 164 | **164** |
+| Indexable/substantive club profiles | 164 | **326** |
 | Verified current squads | 60 | **60** |
 | Squad entries | 1,884 | **1,884** |
 | Linked to a core profile | 960 | **960** |
 | Curated legends lists | 47 | **47** |
 | Club guides | 46 | **46** |
 
-The route threshold now includes every club with at least one player and a recorded place. Thin pages remain noindex and show a “limited coverage” note. Eight hundred and thirteen routable clubs are intentionally noindex; 71 zero-player clubs remain unrouted.
+The route threshold now includes every club with at least one player and a recorded place. Thin pages remain noindex and show a “limited coverage” note. Six hundred and fifty-one routable clubs are intentionally noindex; 69 zero-player clubs remain unrouted.
 
 Seven duplicate club labels were resolved: two exact first-team duplicates were merged, and five distinct women’s/historical teams received disambiguated names. The static audit now reports **0 duplicate titles and 0 duplicate descriptions**.
 
@@ -72,18 +73,18 @@ The official league/club imports remain a public-release blocker: the audit flag
 
 | Check | Result |
 |---|---|
-| Production build | **3,197 / 3,197 routes prerendered; 1,438 indexable** |
-| Full Playwright matrix | **515 passed, 25 skipped, 0 failed across 540 cases** |
-| Static audit | **0 errors, 0 warnings; 139,051 links, 0 missing**; 0 duplicate titles/descriptions |
+| Production build | **3,201 / 3,201 routes prerendered; 1,600 indexable** |
+| Full Playwright matrix | **545 passed, 25 skipped, 0 failed across 570 cases** |
+| Static audit | **0 errors, 0 warnings; 139,107 links, 0 missing, 171 external**; 0 duplicate titles/descriptions |
 | axe-core | **0 violations across 8 production and 12 design-lab surfaces** |
 | Zoom-equivalent test | No horizontal overflow at 720×500 on home, player, club, game, My Club and Broadcast |
-| Commercial-safe build | **2,273 routes / 1,434 indexable**; 983 overlays, 60 squads and 924 basics withheld |
+| Commercial-safe build | **2,277 routes / 1,598 indexable**; 983 overlays, 60 squads and 924 basics withheld |
 
 ## 7. Remaining limitations
 
 1. **223 core players have no accepted portrait.**
 2. **90 core players have neither a career table nor an official overlay**; 192 have no Wikipedia table.
-3. **813 routable club profiles are noindex** and thin; 71 zero-player clubs have no route.
+3. **651 routable club profiles are noindex** and thin; 69 zero-player clubs have no route.
 4. Only **60 clubs** have a dated official squad.
 5. **Official league/club data is not cleared for commercial redistribution.**
 6. Manual screen-reader, 200% zoom and Lighthouse/CrUX reviews remain outstanding; the automated zoom-equivalent test passes.

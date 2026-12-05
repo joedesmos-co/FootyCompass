@@ -42,6 +42,7 @@ const CATEGORY_BY_TYPE = {
   'club-culture': 'Supporter culture',
 };
 const CATEGORIES = ['Players', 'History', 'Trophies', 'Rivalries', 'Managers', 'Stadiums', 'Supporter culture'];
+const CATEGORY_TAB = { Players: 'squad', History: 'history', Trophies: 'honours', Rivalries: 'fan-guide', Managers: 'history', Stadiums: 'overview', 'Supporter culture': 'fan-guide' };
 
 function categoryFor(type) {
   return CATEGORY_BY_TYPE[type] || 'History';
@@ -170,6 +171,7 @@ export default function ClubMasteryPage() {
   const attemptedCategories = categoryRows.filter((row) => row.total > 0);
   const strongest = [...attemptedCategories].sort((a, b) => b.pct - a.pct || b.total - a.total)[0];
   const weakest = [...attemptedCategories].sort((a, b) => a.pct - b.pct || b.total - a.total)[0];
+  const recommendedLevel = LEVELS.find((item) => !progress?.[clubId]?.[item.id]?.best) || LEVELS[LEVELS.length - 1];
 
   return (
     <>
@@ -260,7 +262,7 @@ export default function ClubMasteryPage() {
             </div>
             <div className={styles.levelActions}>
               <Button variant="primary" onClick={() => startLevel(level)}>Start {LEVELS.find((item) => item.id === level)?.label} →</Button>
-              <span>No timer. No setup beyond the club and level.</span>
+              <span>No timer. Recommended next: {recommendedLevel.label}.</span>
             </div>
             {attemptedCategories.length ? <div className={styles.knowledgePanel}><div className={styles.knowledgeHead}><span className="eyebrow">Your knowledge map</span><strong>{strongest?.category} is strongest · {weakest?.category} needs work</strong></div><div className={styles.knowledgeMap}>{categoryRows.map((row) => <div key={row.category} className={styles.knowledgeRow}><span>{row.category}</span><div className={styles.knowledgeBar}><span style={{ width: `${row.pct}%` }} /></div><b>{row.total ? `${row.pct}%` : '—'}</b></div>)}</div></div> : null}
           </div>
@@ -278,6 +280,7 @@ export default function ClubMasteryPage() {
             </>}
             footer={<GameLinks links={[{ label: 'Club profile', to: `/clubs/${club.id}` }, { label: 'Daily Challenge', to: '/play/daily' }, { label: 'All games', to: '/play' }]} />}
           >
+            {weakest?.total ? <div className={styles.knowledgeNext}><span>Next step</span><strong>{weakest.category} · {weakest.pct}%</strong><Link to={`/clubs/${club.id}?tab=${CATEGORY_TAB[weakest.category] || 'overview'}`}>Open the club's {weakest.category.toLowerCase()} record →</Link>{clubGuide ? <Link to={clubGuide.href}>Read the club guide →</Link> : null}</div> : null}
             <div className={styles.dailySummary}>
               {questions.map((item, index) => (
                 <div key={item.id} className={styles.dailySummaryItem}>

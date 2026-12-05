@@ -156,6 +156,7 @@ export default function MyClubPage() {
                 </div>
                 <div className={styles.heroActions}>
                   <Link to={`/clubs/${club.id}`} className={styles.primaryAction}>Open club profile →</Link>
+                  <Link to="/design-lab/passport" className={styles.quietAction}>Football passport</Link>
                   <button type="button" className={styles.quietAction} onClick={shareClubhouse}>Share clubhouse</button>
                   <button type="button" className={styles.quietAction} onClick={remove}>Remove</button>
                 </div>

@@ -1,0 +1,2345 @@
+{
+  "generatedAt": "2026-12-05T19:06:44.286Z",
+  "clubs": {
+    "roma": {
+      "title": "AS Roma",
+      "url": "https://en.wikipedia.org/wiki/AS_Roma",
+      "length": 1195
+    },
+    "fiorentina": {
+      "title": "ACF Fiorentina",
+      "url": "https://en.wikipedia.org/wiki/ACF_Fiorentina",
+      "length": 1178
+    },
+    "chelsea": {
+      "title": "Chelsea F.C.",
+      "url": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+      "length": 1208
+    },
+    "barcelona": {
+      "title": "FC Barcelona",
+      "url": "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "length": 1145
+    },
+    "atletico-madrid": {
+      "title": "Atlético Madrid",
+      "url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+      "length": 1178
+    },
+    "bayern-munich": {
+      "title": "FC Bayern Munich",
+      "url": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+      "length": 1158
+    },
+    "birmingham-city": {
+      "title": "Birmingham City F.C.",
+      "url": "https://en.wikipedia.org/wiki/Birmingham_City_F.C.",
+      "length": 1203
+    },
+    "flamengo": {
+      "title": "CR Flamengo",
+      "url": "https://en.wikipedia.org/wiki/CR_Flamengo",
+      "length": 1173
+    },
+    "bryne": {
+      "title": "Bryne FK",
+      "url": "https://en.wikipedia.org/wiki/Bryne_FK",
+      "length": 329
+    },
+    "monaco": {
+      "title": "AS Monaco FC",
+      "url": "https://en.wikipedia.org/wiki/AS_Monaco_FC",
+      "length": 1093
+    },
+    "chicago-fire": {
+      "title": "Chicago Fire FC",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Fire_FC",
+      "length": 1124
+    },
+    "borussia-dortmund": {
+      "title": "Borussia Dortmund",
+      "url": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+      "length": 1129
+    },
+    "basel": {
+      "title": "FC Basel",
+      "url": "https://en.wikipedia.org/wiki/FC_Basel",
+      "length": 754
+    },
+    "c-d-nacional": {
+      "title": "C.D. Nacional",
+      "url": "https://en.wikipedia.org/wiki/C.D._Nacional",
+      "length": 1152
+    },
+    "red-bull-salzburg": {
+      "title": "FC Red Bull Salzburg",
+      "url": "https://en.wikipedia.org/wiki/FC_Red_Bull_Salzburg",
+      "length": 1204
+    },
+    "al-nassr": {
+      "title": "Al-Nassr FC",
+      "url": "https://en.wikipedia.org/wiki/Al-Nassr_FC",
+      "length": 328
+    },
+    "al-mokawloon-al-arab": {
+      "title": "Al Mokawloon Al Arab SC",
+      "url": "https://en.wikipedia.org/wiki/Al_Mokawloon_Al_Arab_SC",
+      "length": 526
+    },
+    "rayo-majadahonda": {
+      "title": "CF Rayo Majadahonda",
+      "url": "https://en.wikipedia.org/wiki/CF_Rayo_Majadahonda",
+      "length": 272
+    },
+    "andorinha": {
+      "title": "CF Andorinha",
+      "url": "https://en.wikipedia.org/wiki/CF_Andorinha",
+      "length": 387
+    },
+    "inter-miami": {
+      "title": "Inter Miami CF",
+      "url": "https://en.wikipedia.org/wiki/Inter_Miami_CF",
+      "length": 1205
+    },
+    "arsenal": {
+      "title": "Arsenal F.C.",
+      "url": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+      "length": 1205
+    },
+    "ajax": {
+      "title": "AFC Ajax",
+      "url": "https://en.wikipedia.org/wiki/AFC_Ajax",
+      "length": 1194
+    },
+    "celtic": {
+      "title": "Celtic F.C.",
+      "url": "https://en.wikipedia.org/wiki/Celtic_F.C.",
+      "length": 1209
+    },
+    "bahia": {
+      "title": "Esporte Clube Bahia",
+      "url": "https://en.wikipedia.org/wiki/Esporte_Clube_Bahia",
+      "length": 1151
+    },
+    "schalke-04": {
+      "title": "FC Schalke 04",
+      "url": "https://en.wikipedia.org/wiki/FC_Schalke_04",
+      "length": 1167
+    },
+    "bayer-leverkusen": {
+      "title": "Bayer 04 Leverkusen",
+      "url": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+      "length": 1184
+    },
+    "monterrey": {
+      "title": "C.F. Monterrey",
+      "url": "https://en.wikipedia.org/wiki/C.F._Monterrey",
+      "length": 1205
+    },
+    "al-hilal-sfc": {
+      "title": "Al Hilal SFC",
+      "url": "https://en.wikipedia.org/wiki/Al_Hilal_SFC",
+      "length": 911
+    },
+    "groningen": {
+      "title": "FC Groningen",
+      "url": "https://en.wikipedia.org/wiki/FC_Groningen",
+      "length": 1169
+    },
+    "metz": {
+      "title": "FC Metz",
+      "url": "https://en.wikipedia.org/wiki/FC_Metz",
+      "length": 387
+    },
+    "club-nacional-de-football": {
+      "title": "Club Nacional de Football",
+      "url": "https://en.wikipedia.org/wiki/Club_Nacional_de_Football",
+      "length": 1092
+    },
+    "al-ittihad": {
+      "title": "Al-Ittihad Club (Jeddah)",
+      "url": "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Jeddah)",
+      "length": 1064
+    },
+    "nk-inter-zapresic": {
+      "title": "NK Inter Zaprešić",
+      "url": "https://en.wikipedia.org/wiki/NK_Inter_Zapre%C5%A1i%C4%87",
+      "length": 460
+    },
+    "al-sadd": {
+      "title": "Al Sadd SC",
+      "url": "https://en.wikipedia.org/wiki/Al_Sadd_SC",
+      "length": 1204
+    },
+    "emirates-club": {
+      "title": "Emirates Club",
+      "url": "https://en.wikipedia.org/wiki/Emirates_Club",
+      "length": 274
+    },
+    "gremio": {
+      "title": "Grêmio FBPA",
+      "url": "https://en.wikipedia.org/wiki/Gr%C3%AAmio_FBPA",
+      "length": 1119
+    },
+    "ac-milan": {
+      "title": "AC Milan",
+      "url": "https://en.wikipedia.org/wiki/AC_Milan",
+      "length": 1109
+    },
+    "hsk-zrinjski-mostar": {
+      "title": "HŠK Zrinjski Mostar",
+      "url": "https://en.wikipedia.org/wiki/H%C5%A0K_Zrinjski_Mostar",
+      "length": 1204
+    },
+    "gnk-dinamo-zagreb": {
+      "title": "GNK Dinamo Zagreb",
+      "url": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
+      "length": 1174
+    },
+    "los-angeles-fc": {
+      "title": "Los Angeles FC",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_FC",
+      "length": 1198
+    },
+    "inter-milan": {
+      "title": "Inter Milan",
+      "url": "https://en.wikipedia.org/wiki/Inter_Milan",
+      "length": 1139
+    },
+    "aston-villa": {
+      "title": "Aston Villa F.C.",
+      "url": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+      "length": 1207
+    },
+    "cruzeiro-e-c": {
+      "title": "Cruzeiro EC",
+      "url": "https://en.wikipedia.org/wiki/Cruzeiro_EC",
+      "length": 1178
+    },
+    "atletico-mineiro": {
+      "title": "Clube Atlético Mineiro",
+      "url": "https://en.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
+      "length": 1118
+    },
+    "fluminense": {
+      "title": "Fluminense FC",
+      "url": "https://en.wikipedia.org/wiki/Fluminense_FC",
+      "length": 1183
+    },
+    "burnley": {
+      "title": "Burnley F.C.",
+      "url": "https://en.wikipedia.org/wiki/Burnley_F.C.",
+      "length": 1201
+    },
+    "boca-juniors": {
+      "title": "Boca Juniors",
+      "url": "https://en.wikipedia.org/wiki/Boca_Juniors",
+      "length": 1150
+    },
+    "hamburger-sv": {
+      "title": "Hamburger SV",
+      "url": "https://en.wikipedia.org/wiki/Hamburger_SV",
+      "length": 1089
+    },
+    "dinamo-tbilisi": {
+      "title": "FC Dinamo Tbilisi",
+      "url": "https://en.wikipedia.org/wiki/FC_Dinamo_Tbilisi",
+      "length": 1146
+    },
+    "rubin-kazan": {
+      "title": "FC Rubin Kazan",
+      "url": "https://en.wikipedia.org/wiki/FC_Rubin_Kazan",
+      "length": 531
+    },
+    "cagliari": {
+      "title": "Cagliari Calcio",
+      "url": "https://en.wikipedia.org/wiki/Cagliari_Calcio",
+      "length": 729
+    },
+    "lokomotiv-moscow": {
+      "title": "FC Lokomotiv Moscow",
+      "url": "https://en.wikipedia.org/wiki/FC_Lokomotiv_Moscow",
+      "length": 456
+    },
+    "argentinos-juniors": {
+      "title": "Argentinos Juniors",
+      "url": "https://en.wikipedia.org/wiki/Argentinos_Juniors",
+      "length": 976
+    },
+    "k-r-c-genk": {
+      "title": "KRC Genk",
+      "url": "https://en.wikipedia.org/wiki/KRC_Genk",
+      "length": 870
+    },
+    "como": {
+      "title": "Como 1907",
+      "url": "https://en.wikipedia.org/wiki/Como_1907",
+      "length": 1157
+    },
+    "dinamo-batumi": {
+      "title": "FC Dinamo Batumi",
+      "url": "https://en.wikipedia.org/wiki/FC_Dinamo_Batumi",
+      "length": 558
+    },
+    "laguna-de-tenerife": {
+      "title": "CD Laguna de Tenerife",
+      "url": "https://en.wikipedia.org/wiki/CD_Laguna_de_Tenerife",
+      "length": 255
+    },
+    "galatasaray": {
+      "title": "Galatasaray S.K. (football)",
+      "url": "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football)",
+      "length": 1205
+    },
+    "rustavi": {
+      "title": "FC Rustavi",
+      "url": "https://en.wikipedia.org/wiki/FC_Rustavi",
+      "length": 331
+    },
+    "feyenoord": {
+      "title": "Feyenoord",
+      "url": "https://en.wikipedia.org/wiki/Feyenoord",
+      "length": 1191
+    },
+    "everton": {
+      "title": "Everton F.C.",
+      "url": "https://en.wikipedia.org/wiki/Everton_F.C.",
+      "length": 1199
+    },
+    "porto": {
+      "title": "FC Porto",
+      "url": "https://en.wikipedia.org/wiki/FC_Porto",
+      "length": 1153
+    },
+    "cr-vasco-da-gama": {
+      "title": "CR Vasco da Gama",
+      "url": "https://en.wikipedia.org/wiki/CR_Vasco_da_Gama",
+      "length": 1104
+    },
+    "deportivo-de-a-coruna": {
+      "title": "Deportivo de A Coruña",
+      "url": "https://en.wikipedia.org/wiki/Deportivo_de_A_Coru%C3%B1a",
+      "length": 1203
+    },
+    "dc-united": {
+      "title": "D.C. United",
+      "url": "https://en.wikipedia.org/wiki/D.C._United",
+      "length": 1203
+    },
+    "borussia-monchengladbach": {
+      "title": "Borussia Mönchengladbach",
+      "url": "https://en.wikipedia.org/wiki/Borussia_M%C3%B6nchengladbach",
+      "length": 1165
+    },
+    "1-kaiserslautern": {
+      "title": "1. FC Kaiserslautern",
+      "url": "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern",
+      "length": 1110
+    },
+    "aek-athens": {
+      "title": "AEK Athens F.C.",
+      "url": "https://en.wikipedia.org/wiki/AEK_Athens_F.C.",
+      "length": 1199
+    },
+    "girondins-de-bordeaux": {
+      "title": "FC Girondins de Bordeaux",
+      "url": "https://en.wikipedia.org/wiki/FC_Girondins_de_Bordeaux",
+      "length": 939
+    },
+    "adelaide-united": {
+      "title": "Adelaide United FC",
+      "url": "https://en.wikipedia.org/wiki/Adelaide_United_FC",
+      "length": 1205
+    },
+    "america": {
+      "title": "America Football Club (Rio de Janeiro)",
+      "url": "https://en.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)",
+      "length": 756
+    },
+    "hfc-haarlem": {
+      "title": "HFC Haarlem",
+      "url": "https://en.wikipedia.org/wiki/HFC_Haarlem",
+      "length": 825
+    },
+    "cannes": {
+      "title": "AS Cannes",
+      "url": "https://en.wikipedia.org/wiki/AS_Cannes",
+      "length": 1101
+    },
+    "fort-lauderdale-strikers": {
+      "title": "Fort Lauderdale Strikers (2006–2016)",
+      "url": "https://en.wikipedia.org/wiki/Fort_Lauderdale_Strikers_(2006%E2%80%932016)",
+      "length": 580
+    },
+    "derby-county": {
+      "title": "Derby County F.C.",
+      "url": "https://en.wikipedia.org/wiki/Derby_County_F.C.",
+      "length": 928
+    },
+    "bunyodkor": {
+      "title": "FC Bunyodkor",
+      "url": "https://en.wikipedia.org/wiki/FC_Bunyodkor",
+      "length": 829
+    },
+    "kabuscorp": {
+      "title": "Kabuscorp S.C.P.",
+      "url": "https://en.wikipedia.org/wiki/Kabuscorp_S.C.P.",
+      "length": 562
+    },
+    "dws": {
+      "title": "AFC DWS",
+      "url": "https://en.wikipedia.org/wiki/AFC_DWS",
+      "length": 332
+    },
+    "reggina-1914": {
+      "title": "AS Reggina 1914",
+      "url": "https://en.wikipedia.org/wiki/AS_Reggina_1914",
+      "length": 1046
+    },
+    "sparta-prague": {
+      "title": "AC Sparta Prague",
+      "url": "https://en.wikipedia.org/wiki/AC_Sparta_Prague",
+      "length": 755
+    },
+    "dukla-prague": {
+      "title": "Dukla Prague",
+      "url": "https://en.wikipedia.org/wiki/Dukla_Prague",
+      "length": 1210
+    },
+    "dynamo-kyiv": {
+      "title": "FC Dynamo Kyiv",
+      "url": "https://en.wikipedia.org/wiki/FC_Dynamo_Kyiv",
+      "length": 1190
+    },
+    "brescia": {
+      "title": "Brescia Calcio",
+      "url": "https://en.wikipedia.org/wiki/Brescia_Calcio",
+      "length": 1087
+    },
+    "en-avant-de-guingamp": {
+      "title": "En Avant Guingamp",
+      "url": "https://en.wikipedia.org/wiki/En_Avant_Guingamp",
+      "length": 778
+    },
+    "boston-minutemen": {
+      "title": "Boston Minutemen",
+      "url": "https://en.wikipedia.org/wiki/Boston_Minutemen",
+      "length": 1062
+    },
+    "leganes": {
+      "title": "CD Leganés",
+      "url": "https://en.wikipedia.org/wiki/CD_Legan%C3%A9s",
+      "length": 514
+    },
+    "asec-mimosas": {
+      "title": "ASEC Mimosas",
+      "url": "https://en.wikipedia.org/wiki/ASEC_Mimosas",
+      "length": 812
+    },
+    "c-d-maxaquene": {
+      "title": "CD Maxaquene",
+      "url": "https://en.wikipedia.org/wiki/CD_Maxaquene",
+      "length": 841
+    },
+    "viktoria-plzen": {
+      "title": "FC Viktoria Plzeň",
+      "url": "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88",
+      "length": 777
+    },
+    "antalyaspor": {
+      "title": "Antalyaspor",
+      "url": "https://en.wikipedia.org/wiki/Antalyaspor",
+      "length": 1130
+    },
+    "anzhi-makhachkala": {
+      "title": "FC Anzhi Makhachkala",
+      "url": "https://en.wikipedia.org/wiki/FC_Anzhi_Makhachkala",
+      "length": 727
+    },
+    "invincible-eleven": {
+      "title": "Invincible Eleven",
+      "url": "https://en.wikipedia.org/wiki/Invincible_Eleven",
+      "length": 580
+    },
+    "dukla-prague-q2757426": {
+      "title": "FK Dukla Prague",
+      "url": "https://en.wikipedia.org/wiki/FK_Dukla_Prague",
+      "length": 570
+    },
+    "cf-montreal": {
+      "title": "CF Montréal",
+      "url": "https://en.wikipedia.org/wiki/CF_Montr%C3%A9al",
+      "length": 754
+    },
+    "padova": {
+      "title": "Calcio Padova",
+      "url": "https://en.wikipedia.org/wiki/Calcio_Padova",
+      "length": 635
+    },
+    "trastevere": {
+      "title": "ASD Trastevere Calcio",
+      "url": "https://en.wikipedia.org/wiki/ASD_Trastevere_Calcio",
+      "length": 386
+    },
+    "hibernian": {
+      "title": "Hibernian F.C.",
+      "url": "https://en.wikipedia.org/wiki/Hibernian_F.C.",
+      "length": 1206
+    },
+    "botafogo-f-r": {
+      "title": "Botafogo FR",
+      "url": "https://en.wikipedia.org/wiki/Botafogo_FR",
+      "length": 1205
+    },
+    "blackburn-rovers": {
+      "title": "Blackburn Rovers F.C.",
+      "url": "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+      "length": 1206
+    },
+    "club-atletico-river-plate": {
+      "title": "Club Atlético River Plate",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+      "length": 1147
+    },
+    "brondby": {
+      "title": "Brøndby IF",
+      "url": "https://en.wikipedia.org/wiki/Br%C3%B8ndby_IF",
+      "length": 1105
+    },
+    "dinamo-moscow": {
+      "title": "FC Dynamo Moscow",
+      "url": "https://en.wikipedia.org/wiki/FC_Dynamo_Moscow",
+      "length": 979
+    },
+    "club-atletico-independiente": {
+      "title": "Club Atlético Independiente",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente",
+      "length": 1020
+    },
+    "esporte-clube-juventude": {
+      "title": "Esporte Clube Juventude",
+      "url": "https://en.wikipedia.org/wiki/Esporte_Clube_Juventude",
+      "length": 528
+    },
+    "associacao-atletica-portuguesa": {
+      "title": "Associação Atlética Portuguesa (RJ)",
+      "url": "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Portuguesa_(RJ)",
+      "length": 409
+    },
+    "club-atletico-banfield": {
+      "title": "Club Atlético Banfield",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
+      "length": 1208
+    },
+    "cork-celtic": {
+      "title": "Cork Celtic F.C.",
+      "url": "https://en.wikipedia.org/wiki/Cork_Celtic_F.C.",
+      "length": 321
+    },
+    "junior-de-barranquilla": {
+      "title": "Atlético Junior",
+      "url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Junior",
+      "length": 1092
+    },
+    "club-atletico-huracan": {
+      "title": "Club Atlético Huracán",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n",
+      "length": 992
+    },
+    "hong-kong-rangers": {
+      "title": "Hong Kong Rangers F.C.",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_Rangers_F.C.",
+      "length": 377
+    },
+    "al-arabi": {
+      "title": "Al-Arabi SC (Qatar)",
+      "url": "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Qatar)",
+      "length": 1119
+    },
+    "antiguoko": {
+      "title": "Antiguoko",
+      "url": "https://en.wikipedia.org/wiki/Antiguoko",
+      "length": 239
+    },
+    "fenerbahce-istanbul": {
+      "title": "Fenerbahçe S.K. (football)",
+      "url": "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)",
+      "length": 1132
+    },
+    "fulham": {
+      "title": "Fulham F.C.",
+      "url": "https://en.wikipedia.org/wiki/Fulham_F.C.",
+      "length": 1205
+    },
+    "den-bosch": {
+      "title": "FC Den Bosch",
+      "url": "https://en.wikipedia.org/wiki/FC_Den_Bosch",
+      "length": 458
+    },
+    "bologna-1909": {
+      "title": "Bologna FC 1909",
+      "url": "https://en.wikipedia.org/wiki/Bologna_FC_1909",
+      "length": 1040
+    },
+    "bournemouth": {
+      "title": "AFC Bournemouth",
+      "url": "https://en.wikipedia.org/wiki/AFC_Bournemouth",
+      "length": 1209
+    },
+    "auxerre": {
+      "title": "AJ Auxerre",
+      "url": "https://en.wikipedia.org/wiki/AJ_Auxerre",
+      "length": 1150
+    },
+    "ascoli-1898": {
+      "title": "Ascoli Calcio 1898 FC",
+      "url": "https://en.wikipedia.org/wiki/Ascoli_Calcio_1898_FC",
+      "length": 239
+    },
+    "helsingborgs": {
+      "title": "Helsingborgs IF",
+      "url": "https://en.wikipedia.org/wiki/Helsingborgs_IF",
+      "length": 1171
+    },
+    "montpellier-herault-sport-club": {
+      "title": "Montpellier HSC",
+      "url": "https://en.wikipedia.org/wiki/Montpellier_HSC",
+      "length": 1047
+    },
+    "martigues": {
+      "title": "FC Martigues",
+      "url": "https://en.wikipedia.org/wiki/FC_Martigues",
+      "length": 370
+    },
+    "kjobenhavns-boldklub": {
+      "title": "Kjøbenhavns Boldklub",
+      "url": "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub",
+      "length": 846
+    },
+    "al-rayyan": {
+      "title": "Al-Rayyan SC",
+      "url": "https://en.wikipedia.org/wiki/Al-Rayyan_SC",
+      "length": 861
+    },
+    "leeds-united": {
+      "title": "Leeds United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+      "length": 852
+    },
+    "chicago-stars": {
+      "title": "Chicago Stars FC",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Stars_FC",
+      "length": 1206
+    },
+    "los-angeles-sol": {
+      "title": "Los Angeles Sol",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Sol",
+      "length": 401
+    },
+    "gold-pride": {
+      "title": "FC Gold Pride",
+      "url": "https://en.wikipedia.org/wiki/FC_Gold_Pride",
+      "length": 649
+    },
+    "jewish-guild": {
+      "title": "Jewish Guild",
+      "url": "https://en.wikipedia.org/wiki/Jewish_Guild",
+      "length": 246
+    },
+    "magicjack": {
+      "title": "MagicJack (WPS)",
+      "url": "https://en.wikipedia.org/wiki/MagicJack_(WPS)",
+      "length": 308
+    },
+    "rosengard": {
+      "title": "FC Rosengård",
+      "url": "https://en.wikipedia.org/wiki/FC_Roseng%C3%A5rd",
+      "length": 741
+    },
+    "club-athletico-paranaense": {
+      "title": "Club Athletico Paranaense",
+      "url": "https://en.wikipedia.org/wiki/Club_Athletico_Paranaense",
+      "length": 919
+    },
+    "aik-fotboll": {
+      "title": "AIK Fotboll",
+      "url": "https://en.wikipedia.org/wiki/AIK_Fotboll",
+      "length": 796
+    },
+    "exeter-city": {
+      "title": "Exeter City F.C.",
+      "url": "https://en.wikipedia.org/wiki/Exeter_City_F.C.",
+      "length": 1207
+    },
+    "hacken-ff": {
+      "title": "BK Häcken FF",
+      "url": "https://en.wikipedia.org/wiki/BK_H%C3%A4cken_FF",
+      "length": 785
+    },
+    "saint-etienne": {
+      "title": "AS Saint-Étienne",
+      "url": "https://en.wikipedia.org/wiki/AS_Saint-%C3%89tienne",
+      "length": 921
+    },
+    "avai-futebol-clube": {
+      "title": "Avaí FC",
+      "url": "https://en.wikipedia.org/wiki/Ava%C3%AD_FC",
+      "length": 274
+    },
+    "es-troyes": {
+      "title": "ES Troyes AC",
+      "url": "https://en.wikipedia.org/wiki/ES_Troyes_AC",
+      "length": 417
+    },
+    "1-ffc-turbine-potsdam": {
+      "title": "1. FFC Turbine Potsdam",
+      "url": "https://en.wikipedia.org/wiki/1._FFC_Turbine_Potsdam",
+      "length": 1200
+    },
+    "kolbotn": {
+      "title": "Kolbotn Fotball",
+      "url": "https://en.wikipedia.org/wiki/Kolbotn_Fotball",
+      "length": 537
+    },
+    "chelsea-women": {
+      "title": "Chelsea F.C. Women",
+      "url": "https://en.wikipedia.org/wiki/Chelsea_F.C._Women",
+      "length": 1097
+    },
+    "doncaster-rovers-belles-l": {
+      "title": "Doncaster Rovers Belles L.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Doncaster_Rovers_Belles_L.F.C.",
+      "length": 877
+    },
+    "everton-women": {
+      "title": "Everton F.C. Women",
+      "url": "https://en.wikipedia.org/wiki/Everton_F.C._Women",
+      "length": 521
+    },
+    "bristol-city-w": {
+      "title": "Bristol City W.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bristol_City_W.F.C.",
+      "length": 886
+    },
+    "boston-river": {
+      "title": "Boston River",
+      "url": "https://en.wikipedia.org/wiki/Boston_River",
+      "length": 408
+    },
+    "gotham": {
+      "title": "Gotham FC",
+      "url": "https://en.wikipedia.org/wiki/Gotham_FC",
+      "length": 462
+    },
+    "atlanta-beat": {
+      "title": "Atlanta Beat (WPS)",
+      "url": "https://en.wikipedia.org/wiki/Atlanta_Beat_(WPS)",
+      "length": 458
+    },
+    "barcelona-femeni": {
+      "title": "FC Barcelona Femení",
+      "url": "https://en.wikipedia.org/wiki/FC_Barcelona_Femen%C3%AD",
+      "length": 1165
+    },
+    "audax-sao-paulo-esporte-clube": {
+      "title": "Grêmio Osasco Audax Esporte Clube",
+      "url": "https://en.wikipedia.org/wiki/Gr%C3%AAmio_Osasco_Audax_Esporte_Clube",
+      "length": 358
+    },
+    "ce-sabadell": {
+      "title": "CE Sabadell (women)",
+      "url": "https://en.wikipedia.org/wiki/CE_Sabadell_(women)",
+      "length": 430
+    },
+    "brighton": {
+      "title": "Brighton & Hove Albion F.C.",
+      "url": "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+      "length": 1202
+    },
+    "aberdeen": {
+      "title": "Aberdeen F.C.",
+      "url": "https://en.wikipedia.org/wiki/Aberdeen_F.C.",
+      "length": 1203
+    },
+    "bolton-wanderers": {
+      "title": "Bolton Wanderers F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C.",
+      "length": 1204
+    },
+    "coventry-city": {
+      "title": "Coventry City F.C.",
+      "url": "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
+      "length": 1212
+    },
+    "brentford": {
+      "title": "Brentford F.C.",
+      "url": "https://en.wikipedia.org/wiki/Brentford_F.C.",
+      "length": 1210
+    },
+    "eintracht-frankfurt": {
+      "title": "Eintracht Frankfurt",
+      "url": "https://en.wikipedia.org/wiki/Eintracht_Frankfurt",
+      "length": 888
+    },
+    "fcsb": {
+      "title": "FCSB",
+      "url": "https://en.wikipedia.org/wiki/FCSB",
+      "length": 1164
+    },
+    "sion": {
+      "title": "FC Sion",
+      "url": "https://en.wikipedia.org/wiki/FC_Sion",
+      "length": 371
+    },
+    "estudiantes-de-la-plata": {
+      "title": "Estudiantes de La Plata",
+      "url": "https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata",
+      "length": 869
+    },
+    "nantes": {
+      "title": "FC Nantes",
+      "url": "https://en.wikipedia.org/wiki/FC_Nantes",
+      "length": 1188
+    },
+    "empoli": {
+      "title": "Empoli FC",
+      "url": "https://en.wikipedia.org/wiki/Empoli_FC",
+      "length": 427
+    },
+    "besiktas": {
+      "title": "Beşiktaş J.K.",
+      "url": "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_J.K.",
+      "length": 1134
+    },
+    "beerschot": {
+      "title": "Beerschot AC",
+      "url": "https://en.wikipedia.org/wiki/Beerschot_AC",
+      "length": 1139
+    },
+    "farul-constanta": {
+      "title": "FCV Farul Constanța",
+      "url": "https://en.wikipedia.org/wiki/FCV_Farul_Constan%C8%9Ba",
+      "length": 883
+    },
+    "coronel-bolognesi": {
+      "title": "Coronel Bolognesi",
+      "url": "https://en.wikipedia.org/wiki/Coronel_Bolognesi",
+      "length": 824
+    },
+    "maritsa-plovdiv": {
+      "title": "FC Maritsa Plovdiv",
+      "url": "https://en.wikipedia.org/wiki/FC_Maritsa_Plovdiv",
+      "length": 923
+    },
+    "defensa-y-justicia": {
+      "title": "Defensa y Justicia",
+      "url": "https://en.wikipedia.org/wiki/Defensa_y_Justicia",
+      "length": 782
+    },
+    "hebros": {
+      "title": "FC Hebros",
+      "url": "https://en.wikipedia.org/wiki/FC_Hebros",
+      "length": 508
+    },
+    "brandsen": {
+      "title": "Asociación Coronel Brandsen",
+      "url": "https://en.wikipedia.org/wiki/Asociaci%C3%B3n_Coronel_Brandsen",
+      "length": 400
+    },
+    "atalanta": {
+      "title": "Atalanta BC",
+      "url": "https://en.wikipedia.org/wiki/Atalanta_BC",
+      "length": 1175
+    },
+    "colorado-rapids": {
+      "title": "Colorado Rapids",
+      "url": "https://en.wikipedia.org/wiki/Colorado_Rapids",
+      "length": 985
+    },
+    "st-pauli": {
+      "title": "FC St. Pauli",
+      "url": "https://en.wikipedia.org/wiki/FC_St._Pauli",
+      "length": 1160
+    },
+    "getafe": {
+      "title": "Getafe CF",
+      "url": "https://en.wikipedia.org/wiki/Getafe_CF",
+      "length": 592
+    },
+    "figueirense-futebol-clube": {
+      "title": "Figueirense FC",
+      "url": "https://en.wikipedia.org/wiki/Figueirense_FC",
+      "length": 359
+    },
+    "deportivo-cali": {
+      "title": "Deportivo Cali",
+      "url": "https://en.wikipedia.org/wiki/Deportivo_Cali",
+      "length": 1212
+    },
+    "arsenal-w": {
+      "title": "Arsenal W.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Arsenal_W.F.C.",
+      "length": 1205
+    },
+    "al-ahli": {
+      "title": "Al-Ahli Saudi FC",
+      "url": "https://en.wikipedia.org/wiki/Al-Ahli_Saudi_FC",
+      "length": 1122
+    },
+    "club-atletico-belgrano": {
+      "title": "Club Atlético Belgrano",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano",
+      "length": 665
+    },
+    "fleetwood-town": {
+      "title": "Fleetwood Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C.",
+      "length": 1208
+    },
+    "bayern-munich-women": {
+      "title": "FC Bayern Munich (women)",
+      "url": "https://en.wikipedia.org/wiki/FC_Bayern_Munich_(women)",
+      "length": 341
+    },
+    "club-leon": {
+      "title": "Club León",
+      "url": "https://en.wikipedia.org/wiki/Club_Le%C3%B3n",
+      "length": 1203
+    },
+    "al-shamal-sports-club": {
+      "title": "Al-Shamal SC",
+      "url": "https://en.wikipedia.org/wiki/Al-Shamal_SC",
+      "length": 342
+    },
+    "ce-mataro": {
+      "title": "CE Mataró",
+      "url": "https://en.wikipedia.org/wiki/CE_Matar%C3%B3",
+      "length": 411
+    },
+    "halifax-town": {
+      "title": "FC Halifax Town",
+      "url": "https://en.wikipedia.org/wiki/FC_Halifax_Town",
+      "length": 827
+    },
+    "robo": {
+      "title": "FC Robo",
+      "url": "https://en.wikipedia.org/wiki/FC_Robo",
+      "length": 725
+    },
+    "bay": {
+      "title": "Bay FC",
+      "url": "https://en.wikipedia.org/wiki/Bay_FC",
+      "length": 927
+    },
+    "charlton-athletic": {
+      "title": "Charlton Athletic F.C.",
+      "url": "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C.",
+      "length": 1203
+    },
+    "crystal-palace": {
+      "title": "Crystal Palace F.C.",
+      "url": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+      "length": 1204
+    },
+    "boston-united": {
+      "title": "Boston United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Boston_United_F.C.",
+      "length": 1208
+    },
+    "cruz-azul": {
+      "title": "Cruz Azul",
+      "url": "https://en.wikipedia.org/wiki/Cruz_Azul",
+      "length": 1207
+    },
+    "copenhagen": {
+      "title": "F.C. Copenhagen",
+      "url": "https://en.wikipedia.org/wiki/F.C._Copenhagen",
+      "length": 868
+    },
+    "atletico-nacional": {
+      "title": "Atlético Nacional",
+      "url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Nacional",
+      "length": 1191
+    },
+    "club-america": {
+      "title": "Club América",
+      "url": "https://en.wikipedia.org/wiki/Club_Am%C3%A9rica",
+      "length": 1205
+    },
+    "kaa-gent": {
+      "title": "KAA Gent",
+      "url": "https://en.wikipedia.org/wiki/KAA_Gent",
+      "length": 1098
+    },
+    "karlsruher": {
+      "title": "Karlsruher SC",
+      "url": "https://en.wikipedia.org/wiki/Karlsruher_SC",
+      "length": 1076
+    },
+    "ituano-futebol-clube": {
+      "title": "Ituano FC",
+      "url": "https://en.wikipedia.org/wiki/Ituano_FC",
+      "length": 444
+    },
+    "gansu-tianma": {
+      "title": "Dongguan Dongcheng F.C.",
+      "url": "https://en.wikipedia.org/wiki/Dongguan_Dongcheng_F.C.",
+      "length": 568
+    },
+    "pacos-de-ferreira": {
+      "title": "F.C. Paços de Ferreira",
+      "url": "https://en.wikipedia.org/wiki/F.C._Pa%C3%A7os_de_Ferreira",
+      "length": 747
+    },
+    "midtjylland": {
+      "title": "FC Midtjylland",
+      "url": "https://en.wikipedia.org/wiki/FC_Midtjylland",
+      "length": 664
+    },
+    "chemnitzer": {
+      "title": "Chemnitzer FC",
+      "url": "https://en.wikipedia.org/wiki/Chemnitzer_FC",
+      "length": 308
+    },
+    "al-hilal-club": {
+      "title": "Al Hilal Club (Omdurman)",
+      "url": "https://en.wikipedia.org/wiki/Al_Hilal_Club_(Omdurman)",
+      "length": 317
+    },
+    "al-gharafa": {
+      "title": "Al-Gharafa SC",
+      "url": "https://en.wikipedia.org/wiki/Al-Gharafa_SC",
+      "length": 960
+    },
+    "envigado-futbol-club": {
+      "title": "Envigado F.C.",
+      "url": "https://en.wikipedia.org/wiki/Envigado_F.C.",
+      "length": 615
+    },
+    "corvinul-hunedoara": {
+      "title": "FC Corvinul Hunedoara",
+      "url": "https://en.wikipedia.org/wiki/FC_Corvinul_Hunedoara",
+      "length": 975
+    },
+    "carolina-courage": {
+      "title": "Carolina Courage",
+      "url": "https://en.wikipedia.org/wiki/Carolina_Courage",
+      "length": 262
+    },
+    "dundee-united": {
+      "title": "Dundee United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+      "length": 1206
+    },
+    "1-nurnberg": {
+      "title": "1. FC Nürnberg",
+      "url": "https://en.wikipedia.org/wiki/1._FC_N%C3%BCrnberg",
+      "length": 1128
+    },
+    "djurgardens-dam": {
+      "title": "Djurgårdens IF Fotboll (women)",
+      "url": "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll_(women)",
+      "length": 303
+    },
+    "nancy-lorraine": {
+      "title": "AS Nancy Lorraine",
+      "url": "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine",
+      "length": 1149
+    },
+    "nordsj-lland": {
+      "title": "FC Nordsjælland",
+      "url": "https://en.wikipedia.org/wiki/FC_Nordsj%C3%A6lland",
+      "length": 1048
+    },
+    "club-atletico-platense": {
+      "title": "Club Atlético Platense",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Platense",
+      "length": 450
+    },
+    "dijon-fco": {
+      "title": "Dijon FCO",
+      "url": "https://en.wikipedia.org/wiki/Dijon_FCO",
+      "length": 633
+    },
+    "brisbane-roar-q839997": {
+      "title": "Brisbane Roar FC",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Roar_FC",
+      "length": 780
+    },
+    "al-shabab": {
+      "title": "Al Shabab Club",
+      "url": "https://en.wikipedia.org/wiki/Al_Shabab_Club",
+      "length": 774
+    },
+    "cherbourg-football": {
+      "title": "AS Cherbourg Football",
+      "url": "https://en.wikipedia.org/wiki/AS_Cherbourg_Football",
+      "length": 312
+    },
+    "al-qadsiah": {
+      "title": "Al Qadsiah FC",
+      "url": "https://en.wikipedia.org/wiki/Al_Qadsiah_FC",
+      "length": 247
+    },
+    "aviron-bayonnais": {
+      "title": "Aviron Bayonnais FC",
+      "url": "https://en.wikipedia.org/wiki/Aviron_Bayonnais_FC",
+      "length": 337
+    },
+    "fcr-2001-duisburg": {
+      "title": "FCR 2001 Duisburg",
+      "url": "https://en.wikipedia.org/wiki/FCR_2001_Duisburg",
+      "length": 811
+    },
+    "brisbane-roar": {
+      "title": "Brisbane Roar FC (women)",
+      "url": "https://en.wikipedia.org/wiki/Brisbane_Roar_FC_(women)",
+      "length": 262
+    },
+    "al-duhail": {
+      "title": "Al Duhail SC",
+      "url": "https://en.wikipedia.org/wiki/Al_Duhail_SC",
+      "length": 640
+    },
+    "liefering": {
+      "title": "FC Liefering",
+      "url": "https://en.wikipedia.org/wiki/FC_Liefering",
+      "length": 968
+    },
+    "club-celaya": {
+      "title": "Celaya F.C.",
+      "url": "https://en.wikipedia.org/wiki/Celaya_F.C.",
+      "length": 384
+    },
+    "atlas": {
+      "title": "Atlas F.C.",
+      "url": "https://en.wikipedia.org/wiki/Atlas_F.C.",
+      "length": 760
+    },
+    "c-s-maritimo": {
+      "title": "C.S. Marítimo",
+      "url": "https://en.wikipedia.org/wiki/C.S._Mar%C3%ADtimo",
+      "length": 1165
+    },
+    "cerezo-osaka": {
+      "title": "Cerezo Osaka",
+      "url": "https://en.wikipedia.org/wiki/Cerezo_Osaka",
+      "length": 683
+    },
+    "club-social-y-deportivo-colo-colo": {
+      "title": "Colo-Colo",
+      "url": "https://en.wikipedia.org/wiki/Colo-Colo",
+      "length": 1027
+    },
+    "club-atletico-velez-sarsfield": {
+      "title": "Club Atlético Vélez Sarsfield",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield",
+      "length": 1169
+    },
+    "club-universidad-de-chile": {
+      "title": "Club Universidad de Chile",
+      "url": "https://en.wikipedia.org/wiki/Club_Universidad_de_Chile",
+      "length": 688
+    },
+    "danubio": {
+      "title": "Danubio F.C.",
+      "url": "https://en.wikipedia.org/wiki/Danubio_F.C.",
+      "length": 248
+    },
+    "cobreloa": {
+      "title": "Cobreloa",
+      "url": "https://en.wikipedia.org/wiki/Cobreloa",
+      "length": 1148
+    },
+    "estrela-da-amadora": {
+      "title": "C.F. Estrela da Amadora",
+      "url": "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora",
+      "length": 716
+    },
+    "adana-demirspor": {
+      "title": "Adana Demirspor",
+      "url": "https://en.wikipedia.org/wiki/Adana_Demirspor",
+      "length": 1204
+    },
+    "c-a-cerro": {
+      "title": "C.A. Cerro",
+      "url": "https://en.wikipedia.org/wiki/C.A._Cerro",
+      "length": 424
+    },
+    "atletico-celaya": {
+      "title": "Atlético Celaya",
+      "url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Celaya",
+      "length": 481
+    },
+    "al-ahli-q284452": {
+      "title": "Al Ahli SC (Doha)",
+      "url": "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Doha)",
+      "length": 293
+    },
+    "angers": {
+      "title": "Angers SCO",
+      "url": "https://en.wikipedia.org/wiki/Angers_SCO",
+      "length": 366
+    },
+    "atlante": {
+      "title": "Atlante F.C.",
+      "url": "https://en.wikipedia.org/wiki/Atlante_F.C.",
+      "length": 1071
+    },
+    "c-d-guadalajara": {
+      "title": "C.D. Guadalajara",
+      "url": "https://en.wikipedia.org/wiki/C.D._Guadalajara",
+      "length": 1206
+    },
+    "ipswich-town": {
+      "title": "Ipswich Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+      "length": 926
+    },
+    "chesterfield": {
+      "title": "Chesterfield F.C.",
+      "url": "https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+      "length": 1204
+    },
+    "barrow-a": {
+      "title": "Barrow A.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Barrow_A.F.C.",
+      "length": 1204
+    },
+    "ks-lechia-gdan": {
+      "title": "Lechia Gdańsk",
+      "url": "https://en.wikipedia.org/wiki/Lechia_Gda%C5%84sk",
+      "length": 1022
+    },
+    "dinamo-bucharest": {
+      "title": "FC Dinamo București",
+      "url": "https://en.wikipedia.org/wiki/FC_Dinamo_Bucure%C8%99ti",
+      "length": 1158
+    },
+    "club-atletico-osasuna": {
+      "title": "CA Osasuna",
+      "url": "https://en.wikipedia.org/wiki/CA_Osasuna",
+      "length": 1179
+    },
+    "central-coast-mariners": {
+      "title": "Central Coast Mariners FC",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Mariners_FC",
+      "length": 1204
+    },
+    "c-d-tenerife": {
+      "title": "CD Tenerife",
+      "url": "https://en.wikipedia.org/wiki/CD_Tenerife",
+      "length": 1021
+    },
+    "burgos": {
+      "title": "Burgos CF",
+      "url": "https://en.wikipedia.org/wiki/Burgos_CF",
+      "length": 526
+    },
+    "cartagena": {
+      "title": "FC Cartagena",
+      "url": "https://en.wikipedia.org/wiki/FC_Cartagena",
+      "length": 335
+    },
+    "mirandes": {
+      "title": "CD Mirandés",
+      "url": "https://en.wikipedia.org/wiki/CD_Mirand%C3%A9s",
+      "length": 314
+    },
+    "granada": {
+      "title": "Granada CF",
+      "url": "https://en.wikipedia.org/wiki/Granada_CF",
+      "length": 1153
+    },
+    "roquetas": {
+      "title": "CD Roquetas",
+      "url": "https://en.wikipedia.org/wiki/CD_Roquetas",
+      "length": 435
+    },
+    "canberra-united": {
+      "title": "Canberra United FC",
+      "url": "https://en.wikipedia.org/wiki/Canberra_United_FC",
+      "length": 441
+    },
+    "central-coast-mariners-w-league": {
+      "title": "Central Coast Mariners FC (women)",
+      "url": "https://en.wikipedia.org/wiki/Central_Coast_Mariners_FC_(women)",
+      "length": 550
+    },
+    "floridsdorfer": {
+      "title": "Floridsdorfer AC",
+      "url": "https://en.wikipedia.org/wiki/Floridsdorfer_AC",
+      "length": 383
+    },
+    "hb-koge": {
+      "title": "HB Køge",
+      "url": "https://en.wikipedia.org/wiki/HB_K%C3%B8ge",
+      "length": 306
+    },
+    "ardoi-fe": {
+      "title": "CF Ardoi FE",
+      "url": "https://en.wikipedia.org/wiki/CF_Ardoi_FE",
+      "length": 242
+    },
+    "beti-kozkor-ke": {
+      "title": "Beti Kozkor KE",
+      "url": "https://en.wikipedia.org/wiki/Beti_Kozkor_KE",
+      "length": 230
+    },
+    "bristol-city": {
+      "title": "Bristol City F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
+      "length": 1204
+    },
+    "albacete-balompie": {
+      "title": "Albacete Balompié",
+      "url": "https://en.wikipedia.org/wiki/Albacete_Balompi%C3%A9",
+      "length": 290
+    },
+    "athletic-club": {
+      "title": "Athletic Bilbao",
+      "url": "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+      "length": 1211
+    },
+    "bodo-glimt": {
+      "title": "FK Bodø/Glimt",
+      "url": "https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt",
+      "length": 1161
+    },
+    "club-brugge-k-v": {
+      "title": "Club Brugge KV",
+      "url": "https://en.wikipedia.org/wiki/Club_Brugge_KV",
+      "length": 1138
+    },
+    "boavista": {
+      "title": "Boavista F.C.",
+      "url": "https://en.wikipedia.org/wiki/Boavista_F.C.",
+      "length": 1165
+    },
+    "mainz": {
+      "title": "1. FSV Mainz 05",
+      "url": "https://en.wikipedia.org/wiki/1._FSV_Mainz_05",
+      "length": 510
+    },
+    "bath-city": {
+      "title": "Bath City F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bath_City_F.C.",
+      "length": 1207
+    },
+    "fortuna-dusseldorf": {
+      "title": "Fortuna Düsseldorf",
+      "url": "https://en.wikipedia.org/wiki/Fortuna_D%C3%BCsseldorf",
+      "length": 613
+    },
+    "esperance-sportive-de-tunis": {
+      "title": "Espérance Sportive de Tunis",
+      "url": "https://en.wikipedia.org/wiki/Esp%C3%A9rance_Sportive_de_Tunis",
+      "length": 1143
+    },
+    "elche": {
+      "title": "Elche CF",
+      "url": "https://en.wikipedia.org/wiki/Elche_CF",
+      "length": 592
+    },
+    "luzern": {
+      "title": "FC Luzern",
+      "url": "https://en.wikipedia.org/wiki/FC_Luzern",
+      "length": 668
+    },
+    "augsburg": {
+      "title": "FC Augsburg",
+      "url": "https://en.wikipedia.org/wiki/FC_Augsburg",
+      "length": 1163
+    },
+    "club-africain": {
+      "title": "Club Africain",
+      "url": "https://en.wikipedia.org/wiki/Club_Africain",
+      "length": 480
+    },
+    "eldense": {
+      "title": "CD Eldense",
+      "url": "https://en.wikipedia.org/wiki/CD_Eldense",
+      "length": 423
+    },
+    "football-bourg-en-bresse-peronnas-01": {
+      "title": "Football Bourg-en-Bresse Péronnas 01",
+      "url": "https://en.wikipedia.org/wiki/Football_Bourg-en-Bresse_P%C3%A9ronnas_01",
+      "length": 424
+    },
+    "baskonia": {
+      "title": "CD Basconia",
+      "url": "https://en.wikipedia.org/wiki/CD_Basconia",
+      "length": 576
+    },
+    "aris-thessaloniki": {
+      "title": "Aris Thessaloniki F.C.",
+      "url": "https://en.wikipedia.org/wiki/Aris_Thessaloniki_F.C.",
+      "length": 1198
+    },
+    "castellon": {
+      "title": "CD Castellón",
+      "url": "https://en.wikipedia.org/wiki/CD_Castell%C3%B3n",
+      "length": 278
+    },
+    "club-deportivo-numancia-de-soria": {
+      "title": "CD Numancia",
+      "url": "https://en.wikipedia.org/wiki/CD_Numancia",
+      "length": 360
+    },
+    "columbus-crew": {
+      "title": "Columbus Crew",
+      "url": "https://en.wikipedia.org/wiki/Columbus_Crew",
+      "length": 1203
+    },
+    "barnsley": {
+      "title": "Barnsley F.C.",
+      "url": "https://en.wikipedia.org/wiki/Barnsley_F.C.",
+      "length": 1202
+    },
+    "1-koln": {
+      "title": "1. FC Köln",
+      "url": "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln",
+      "length": 1162
+    },
+    "zenit-saint-petersburg": {
+      "title": "FC Zenit Saint Petersburg",
+      "url": "https://en.wikipedia.org/wiki/FC_Zenit_Saint_Petersburg",
+      "length": 826
+    },
+    "hammarby-fotboll": {
+      "title": "Hammarby Fotboll",
+      "url": "https://en.wikipedia.org/wiki/Hammarby_Fotboll",
+      "length": 777
+    },
+    "ajaccio": {
+      "title": "AC Ajaccio",
+      "url": "https://en.wikipedia.org/wiki/AC_Ajaccio",
+      "length": 456
+    },
+    "delfino-pescara-1936": {
+      "title": "Delfino Pescara 1936",
+      "url": "https://en.wikipedia.org/wiki/Delfino_Pescara_1936",
+      "length": 538
+    },
+    "cercle-brugge-k": {
+      "title": "Cercle Brugge KSV",
+      "url": "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV",
+      "length": 575
+    },
+    "america-de-cali": {
+      "title": "América de Cali",
+      "url": "https://en.wikipedia.org/wiki/Am%C3%A9rica_de_Cali",
+      "length": 1208
+    },
+    "monza": {
+      "title": "AC Monza",
+      "url": "https://en.wikipedia.org/wiki/AC_Monza",
+      "length": 1168
+    },
+    "cambridge": {
+      "title": "Cambridge FC",
+      "url": "https://en.wikipedia.org/wiki/Cambridge_FC",
+      "length": 494
+    },
+    "horsens": {
+      "title": "FC Horsens",
+      "url": "https://en.wikipedia.org/wiki/FC_Horsens",
+      "length": 610
+    },
+    "el-ejido-2012": {
+      "title": "CP El Ejido 1969",
+      "url": "https://en.wikipedia.org/wiki/CP_El_Ejido_1969",
+      "length": 263
+    },
+    "roda": {
+      "title": "CD Roda",
+      "url": "https://en.wikipedia.org/wiki/CD_Roda",
+      "length": 467
+    },
+    "torre-levante": {
+      "title": "CF Torre Levante",
+      "url": "https://en.wikipedia.org/wiki/CF_Torre_Levante",
+      "length": 259
+    },
+    "bristol-rovers": {
+      "title": "Bristol Rovers F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C.",
+      "length": 1211
+    },
+    "grimsby-town": {
+      "title": "Grimsby Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Grimsby_Town_F.C.",
+      "length": 1202
+    },
+    "darlington": {
+      "title": "Darlington F.C.",
+      "url": "https://en.wikipedia.org/wiki/Darlington_F.C.",
+      "length": 1211
+    },
+    "zeljeznicar-sarajevo": {
+      "title": "FK Željezničar Sarajevo",
+      "url": "https://en.wikipedia.org/wiki/FK_%C5%BDeljezni%C4%8Dar_Sarajevo",
+      "length": 1207
+    },
+    "bsc-young-boys": {
+      "title": "BSC Young Boys",
+      "url": "https://en.wikipedia.org/wiki/BSC_Young_Boys",
+      "length": 418
+    },
+    "leixoes": {
+      "title": "Leixões S.C.",
+      "url": "https://en.wikipedia.org/wiki/Leix%C3%B5es_S.C.",
+      "length": 414
+    },
+    "alaves": {
+      "title": "Deportivo Alavés",
+      "url": "https://en.wikipedia.org/wiki/Deportivo_Alav%C3%A9s",
+      "length": 913
+    },
+    "sochaux-montbeliard": {
+      "title": "FC Sochaux-Montbéliard",
+      "url": "https://en.wikipedia.org/wiki/FC_Sochaux-Montb%C3%A9liard",
+      "length": 1115
+    },
+    "st-gallen": {
+      "title": "FC St. Gallen",
+      "url": "https://en.wikipedia.org/wiki/FC_St._Gallen",
+      "length": 548
+    },
+    "teplice": {
+      "title": "FK Teplice",
+      "url": "https://en.wikipedia.org/wiki/FK_Teplice",
+      "length": 953
+    },
+    "lausanne-sport": {
+      "title": "FC Lausanne-Sport",
+      "url": "https://en.wikipedia.org/wiki/FC_Lausanne-Sport",
+      "length": 629
+    },
+    "club-libertad": {
+      "title": "Club Libertad",
+      "url": "https://en.wikipedia.org/wiki/Club_Libertad",
+      "length": 370
+    },
+    "bursaspor": {
+      "title": "Bursaspor",
+      "url": "https://en.wikipedia.org/wiki/Bursaspor",
+      "length": 1202
+    },
+    "javor-ivanjica": {
+      "title": "FK Javor Ivanjica",
+      "url": "https://en.wikipedia.org/wiki/FK_Javor_Ivanjica",
+      "length": 239
+    },
+    "usti-nad-labem": {
+      "title": "FK Viagem Ústí nad Labem",
+      "url": "https://en.wikipedia.org/wiki/FK_Viagem_%C3%9Ast%C3%AD_nad_Labem",
+      "length": 343
+    },
+    "gnk-dinamo-zagreb-academy": {
+      "title": "GNK Dinamo Zagreb Academy",
+      "url": "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb_Academy",
+      "length": 421
+    },
+    "k-w-united": {
+      "title": "K–W United FC (2011–2017)",
+      "url": "https://en.wikipedia.org/wiki/K%E2%80%93W_United_FC_(2011%E2%80%932017)",
+      "length": 450
+    },
+    "forward-madison": {
+      "title": "Forward Madison FC",
+      "url": "https://en.wikipedia.org/wiki/Forward_Madison_FC",
+      "length": 403
+    },
+    "crewe-alexandra": {
+      "title": "Crewe Alexandra F.C.",
+      "url": "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
+      "length": 1213
+    },
+    "bohemian": {
+      "title": "Bohemian F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bohemian_F.C.",
+      "length": 1203
+    },
+    "pyunik": {
+      "title": "FC Pyunik",
+      "url": "https://en.wikipedia.org/wiki/FC_Pyunik",
+      "length": 1057
+    },
+    "shakhtar-donetsk": {
+      "title": "FC Shakhtar Donetsk",
+      "url": "https://en.wikipedia.org/wiki/FC_Shakhtar_Donetsk",
+      "length": 1203
+    },
+    "wil-1900": {
+      "title": "FC Wil",
+      "url": "https://en.wikipedia.org/wiki/FC_Wil",
+      "length": 669
+    },
+    "lokomotivi-tbilisi": {
+      "title": "FC Locomotive Tbilisi",
+      "url": "https://en.wikipedia.org/wiki/FC_Locomotive_Tbilisi",
+      "length": 358
+    },
+    "perugia": {
+      "title": "AC Perugia Calcio",
+      "url": "https://en.wikipedia.org/wiki/AC_Perugia_Calcio",
+      "length": 1067
+    },
+    "frosinone": {
+      "title": "Frosinone Calcio",
+      "url": "https://en.wikipedia.org/wiki/Frosinone_Calcio",
+      "length": 1164
+    },
+    "hallescher": {
+      "title": "Hallescher FC",
+      "url": "https://en.wikipedia.org/wiki/Hallescher_FC",
+      "length": 756
+    },
+    "cardiff-city": {
+      "title": "Cardiff City F.C.",
+      "url": "https://en.wikipedia.org/wiki/Cardiff_City_F.C.",
+      "length": 1203
+    },
+    "s-d-saluzzo": {
+      "title": "ACSD Saluzzo",
+      "url": "https://en.wikipedia.org/wiki/ACSD_Saluzzo",
+      "length": 235
+    },
+    "club-tijuana": {
+      "title": "Club Tijuana",
+      "url": "https://en.wikipedia.org/wiki/Club_Tijuana",
+      "length": 815
+    },
+    "union-berlin": {
+      "title": "1. FC Union Berlin",
+      "url": "https://en.wikipedia.org/wiki/1._FC_Union_Berlin",
+      "length": 1150
+    },
+    "bfc-preussen": {
+      "title": "BFC Preussen",
+      "url": "https://en.wikipedia.org/wiki/BFC_Preussen",
+      "length": 271
+    },
+    "peralada": {
+      "title": "CF Peralada",
+      "url": "https://en.wikipedia.org/wiki/CF_Peralada",
+      "length": 386
+    },
+    "d-comunale-fontanafredda": {
+      "title": "ASD Comunale Fontanafredda",
+      "url": "https://en.wikipedia.org/wiki/ASD_Comunale_Fontanafredda",
+      "length": 231
+    },
+    "iberia-1999": {
+      "title": "FC Iberia 1999",
+      "url": "https://en.wikipedia.org/wiki/FC_Iberia_1999",
+      "length": 248
+    },
+    "blackpool": {
+      "title": "Blackpool F.C.",
+      "url": "https://en.wikipedia.org/wiki/Blackpool_F.C.",
+      "length": 1209
+    },
+    "wimbledon": {
+      "title": "AFC Wimbledon",
+      "url": "https://en.wikipedia.org/wiki/AFC_Wimbledon",
+      "length": 1142
+    },
+    "bradford-city-a": {
+      "title": "Bradford City A.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bradford_City_A.F.C.",
+      "length": 1206
+    },
+    "colchester-united": {
+      "title": "Colchester United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Colchester_United_F.C.",
+      "length": 1204
+    },
+    "carlisle-united": {
+      "title": "Carlisle United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Carlisle_United_F.C.",
+      "length": 1207
+    },
+    "cheltenham-town": {
+      "title": "Cheltenham Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Cheltenham_Town_F.C.",
+      "length": 1207
+    },
+    "doncaster-rovers": {
+      "title": "Doncaster Rovers F.C.",
+      "url": "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+      "length": 1204
+    },
+    "burton-albion": {
+      "title": "Burton Albion F.C.",
+      "url": "https://en.wikipedia.org/wiki/Burton_Albion_F.C.",
+      "length": 1204
+    },
+    "club-atletico-lanus": {
+      "title": "Club Atlético Lanús",
+      "url": "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Lan%C3%BAs",
+      "length": 1053
+    },
+    "arminia-bielefeld": {
+      "title": "Arminia Bielefeld",
+      "url": "https://en.wikipedia.org/wiki/Arminia_Bielefeld",
+      "length": 876
+    },
+    "coritiba": {
+      "title": "Coritiba Foot Ball Club",
+      "url": "https://en.wikipedia.org/wiki/Coritiba_Foot_Ball_Club",
+      "length": 1204
+    },
+    "alfreton-town": {
+      "title": "Alfreton Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Alfreton_Town_F.C.",
+      "length": 230
+    },
+    "aarhus-gymnastikforening": {
+      "title": "Aarhus Gymnastikforening",
+      "url": "https://en.wikipedia.org/wiki/Aarhus_Gymnastikforening",
+      "length": 921
+    },
+    "clermont-foot-63": {
+      "title": "Clermont Foot 63",
+      "url": "https://en.wikipedia.org/wiki/Clermont_Foot_63",
+      "length": 590
+    },
+    "ad-alcorcon": {
+      "title": "AD Alcorcón",
+      "url": "https://en.wikipedia.org/wiki/AD_Alcorc%C3%B3n",
+      "length": 264
+    },
+    "cordoba": {
+      "title": "Córdoba CF",
+      "url": "https://en.wikipedia.org/wiki/C%C3%B3rdoba_CF",
+      "length": 306
+    },
+    "atletico-huila": {
+      "title": "Atlético Huila",
+      "url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Huila",
+      "length": 873
+    },
+    "al-ettifaq": {
+      "title": "Al-Ettifaq Club",
+      "url": "https://en.wikipedia.org/wiki/Al-Ettifaq_Club",
+      "length": 544
+    },
+    "bradford-park-avenue-a": {
+      "title": "Bradford (Park Avenue) A.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C.",
+      "length": 1206
+    },
+    "az-alkmaar": {
+      "title": "AZ Alkmaar",
+      "url": "https://en.wikipedia.org/wiki/AZ_Alkmaar",
+      "length": 519
+    },
+    "chievoverona": {
+      "title": "AC ChievoVerona",
+      "url": "https://en.wikipedia.org/wiki/AC_ChievoVerona",
+      "length": 1025
+    },
+    "alemannia-aachen": {
+      "title": "Alemannia Aachen",
+      "url": "https://en.wikipedia.org/wiki/Alemannia_Aachen",
+      "length": 921
+    },
+    "crotone": {
+      "title": "FC Crotone",
+      "url": "https://en.wikipedia.org/wiki/FC_Crotone",
+      "length": 294
+    },
+    "slovan-liberec": {
+      "title": "FC Slovan Liberec",
+      "url": "https://en.wikipedia.org/wiki/FC_Slovan_Liberec",
+      "length": 346
+    },
+    "defensor-sporting-club": {
+      "title": "Defensor Sporting",
+      "url": "https://en.wikipedia.org/wiki/Defensor_Sporting",
+      "length": 816
+    },
+    "djurgardens-fotboll": {
+      "title": "Djurgårdens IF Fotboll",
+      "url": "https://en.wikipedia.org/wiki/Djurg%C3%A5rdens_IF_Fotboll",
+      "length": 1177
+    },
+    "esbjerg-fb": {
+      "title": "Esbjerg fB",
+      "url": "https://en.wikipedia.org/wiki/Esbjerg_fB",
+      "length": 407
+    },
+    "blyth-spartans-a": {
+      "title": "Blyth Spartans A.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Blyth_Spartans_A.F.C.",
+      "length": 697
+    },
+    "admira-wacker": {
+      "title": "Admira Wacker",
+      "url": "https://en.wikipedia.org/wiki/Admira_Wacker",
+      "length": 888
+    },
+    "bognor-regis-town": {
+      "title": "Bognor Regis Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bognor_Regis_Town_F.C.",
+      "length": 365
+    },
+    "atletico-clube-goianiense": {
+      "title": "Atlético Clube Goianiense",
+      "url": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Clube_Goianiense",
+      "length": 680
+    },
+    "beijing-guoan": {
+      "title": "Beijing Guoan F.C.",
+      "url": "https://en.wikipedia.org/wiki/Beijing_Guoan_F.C.",
+      "length": 1207
+    },
+    "winterthur": {
+      "title": "FC Winterthur",
+      "url": "https://en.wikipedia.org/wiki/FC_Winterthur",
+      "length": 264
+    },
+    "centro-atletico-fenix": {
+      "title": "Centro Atlético Fénix",
+      "url": "https://en.wikipedia.org/wiki/Centro_Atl%C3%A9tico_F%C3%A9nix",
+      "length": 279
+    },
+    "elgoibar": {
+      "title": "CD Elgoibar",
+      "url": "https://en.wikipedia.org/wiki/CD_Elgoibar",
+      "length": 244
+    },
+    "famalicao": {
+      "title": "F.C. Famalicão",
+      "url": "https://en.wikipedia.org/wiki/F.C._Famalic%C3%A3o",
+      "length": 681
+    },
+    "ce-manresa": {
+      "title": "CE Manresa",
+      "url": "https://en.wikipedia.org/wiki/CE_Manresa",
+      "length": 271
+    },
+    "juniors-oo": {
+      "title": "FC Juniors OÖ",
+      "url": "https://en.wikipedia.org/wiki/FC_Juniors_O%C3%96",
+      "length": 904
+    },
+    "gimnastic-de-manresa": {
+      "title": "Club Gimnàstic de Manresa",
+      "url": "https://en.wikipedia.org/wiki/Club_Gimn%C3%A0stic_de_Manresa",
+      "length": 385
+    },
+    "excelsior-rotterdam": {
+      "title": "Excelsior Rotterdam",
+      "url": "https://en.wikipedia.org/wiki/Excelsior_Rotterdam",
+      "length": 923
+    },
+    "cambridge-united": {
+      "title": "Cambridge United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Cambridge_United_F.C.",
+      "length": 1204
+    },
+    "aldershot-town": {
+      "title": "Aldershot Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Aldershot_Town_F.C.",
+      "length": 1206
+    },
+    "bury": {
+      "title": "Bury F.C.",
+      "url": "https://en.wikipedia.org/wiki/Bury_F.C.",
+      "length": 1207
+    },
+    "dagenham-and-redbridge": {
+      "title": "Dagenham & Redbridge F.C.",
+      "url": "https://en.wikipedia.org/wiki/Dagenham_%26_Redbridge_F.C.",
+      "length": 1203
+    },
+    "zurich": {
+      "title": "FC Zürich",
+      "url": "https://en.wikipedia.org/wiki/FC_Z%C3%BCrich",
+      "length": 1201
+    },
+    "arsenal-kyiv": {
+      "title": "FC Arsenal Kyiv",
+      "url": "https://en.wikipedia.org/wiki/FC_Arsenal_Kyiv",
+      "length": 1204
+    },
+    "g-d-estoril-praia": {
+      "title": "G.D. Estoril Praia",
+      "url": "https://en.wikipedia.org/wiki/G.D._Estoril_Praia",
+      "length": 840
+    },
+    "renate": {
+      "title": "AC Renate",
+      "url": "https://en.wikipedia.org/wiki/AC_Renate",
+      "length": 295
+    },
+    "casa-sports": {
+      "title": "Casa Sports",
+      "url": "https://en.wikipedia.org/wiki/Casa_Sports",
+      "length": 462
+    },
+    "desna-chernihiv": {
+      "title": "FC Desna Chernihiv",
+      "url": "https://en.wikipedia.org/wiki/FC_Desna_Chernihiv",
+      "length": 1123
+    },
+    "guangzhou": {
+      "title": "Guangzhou F.C.",
+      "url": "https://en.wikipedia.org/wiki/Guangzhou_F.C.",
+      "length": 1203
+    },
+    "fus-de-rabat": {
+      "title": "Fath Union Sport",
+      "url": "https://en.wikipedia.org/wiki/Fath_Union_Sport",
+      "length": 329
+    },
+    "krasnodar": {
+      "title": "FC Krasnodar",
+      "url": "https://en.wikipedia.org/wiki/FC_Krasnodar",
+      "length": 744
+    },
+    "atlanta-united": {
+      "title": "Atlanta United FC",
+      "url": "https://en.wikipedia.org/wiki/Atlanta_United_FC",
+      "length": 1146
+    },
+    "colorado-rapids-2": {
+      "title": "Colorado Rapids 2",
+      "url": "https://en.wikipedia.org/wiki/Colorado_Rapids_2",
+      "length": 345
+    },
+    "g-d-u-ericeirense": {
+      "title": "G.D.U. Ericeirense",
+      "url": "https://en.wikipedia.org/wiki/G.D.U._Ericeirense",
+      "length": 290
+    },
+    "amigo": {
+      "title": "CD Amigó",
+      "url": "https://en.wikipedia.org/wiki/CD_Amig%C3%B3",
+      "length": 240
+    },
+    "utrecht": {
+      "title": "FC Utrecht",
+      "url": "https://en.wikipedia.org/wiki/FC_Utrecht",
+      "length": 766
+    },
+    "austria-wien": {
+      "title": "FK Austria Wien",
+      "url": "https://en.wikipedia.org/wiki/FK_Austria_Wien",
+      "length": 797
+    },
+    "bohemians-1905": {
+      "title": "Bohemians 1905",
+      "url": "https://en.wikipedia.org/wiki/Bohemians_1905",
+      "length": 808
+    },
+    "dynamo-dresden": {
+      "title": "Dynamo Dresden",
+      "url": "https://en.wikipedia.org/wiki/Dynamo_Dresden",
+      "length": 878
+    },
+    "america-futebol-clube": {
+      "title": "América Futebol Clube (MG)",
+      "url": "https://en.wikipedia.org/wiki/Am%C3%A9rica_Futebol_Clube_(MG)",
+      "length": 528
+    },
+    "heracles-almelo": {
+      "title": "Heracles Almelo",
+      "url": "https://en.wikipedia.org/wiki/Heracles_Almelo",
+      "length": 778
+    },
+    "akademisk-boldklub": {
+      "title": "Akademisk Boldklub",
+      "url": "https://en.wikipedia.org/wiki/Akademisk_Boldklub",
+      "length": 1207
+    },
+    "grenoble-foot-38": {
+      "title": "Grenoble Foot 38",
+      "url": "https://en.wikipedia.org/wiki/Grenoble_Foot_38",
+      "length": 563
+    },
+    "associazione-sportiva-cittadella": {
+      "title": "AS Cittadella",
+      "url": "https://en.wikipedia.org/wiki/AS_Cittadella",
+      "length": 361
+    },
+    "ingolstadt-04": {
+      "title": "FC Ingolstadt 04",
+      "url": "https://en.wikipedia.org/wiki/FC_Ingolstadt_04",
+      "length": 283
+    },
+    "al-wakrah-sports-club": {
+      "title": "Al-Wakrah SC",
+      "url": "https://en.wikipedia.org/wiki/Al-Wakrah_SC",
+      "length": 234
+    },
+    "vysocina-jihlava": {
+      "title": "FC Vysočina Jihlava",
+      "url": "https://en.wikipedia.org/wiki/FC_Vyso%C4%8Dina_Jihlava",
+      "length": 301
+    },
+    "wurzburger-kickers": {
+      "title": "FC Würzburger Kickers",
+      "url": "https://en.wikipedia.org/wiki/FC_W%C3%BCrzburger_Kickers",
+      "length": 635
+    },
+    "1-heidenheim-1846": {
+      "title": "1. FC Heidenheim",
+      "url": "https://en.wikipedia.org/wiki/1._FC_Heidenheim",
+      "length": 285
+    },
+    "annecy": {
+      "title": "FC Annecy",
+      "url": "https://en.wikipedia.org/wiki/FC_Annecy",
+      "length": 1204
+    },
+    "c-d-mafra": {
+      "title": "C.D. Mafra",
+      "url": "https://en.wikipedia.org/wiki/C.D._Mafra",
+      "length": 550
+    },
+    "tsc": {
+      "title": "FK TSC",
+      "url": "https://en.wikipedia.org/wiki/FK_TSC",
+      "length": 349
+    },
+    "ain-sud": {
+      "title": "Ain Sud",
+      "url": "https://en.wikipedia.org/wiki/Ain_Sud",
+      "length": 492
+    },
+    "energie-cottbus": {
+      "title": "FC Energie Cottbus",
+      "url": "https://en.wikipedia.org/wiki/FC_Energie_Cottbus",
+      "length": 746
+    },
+    "crawley-town": {
+      "title": "Crawley Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Crawley_Town_F.C.",
+      "length": 1202
+    },
+    "tokyo": {
+      "title": "FC Tokyo",
+      "url": "https://en.wikipedia.org/wiki/FC_Tokyo",
+      "length": 651
+    },
+    "basingstoke-town": {
+      "title": "Basingstoke Town F.C.",
+      "url": "https://en.wikipedia.org/wiki/Basingstoke_Town_F.C.",
+      "length": 283
+    },
+    "rabotnicki": {
+      "title": "FK Rabotnicki",
+      "url": "https://en.wikipedia.org/wiki/FK_Rabotnicki",
+      "length": 1208
+    },
+    "dordrecht": {
+      "title": "FC Dordrecht",
+      "url": "https://en.wikipedia.org/wiki/FC_Dordrecht",
+      "length": 1162
+    },
+    "asker": {
+      "title": "Asker Fotball",
+      "url": "https://en.wikipedia.org/wiki/Asker_Fotball",
+      "length": 745
+    },
+    "chornomorets-odesa": {
+      "title": "FC Chornomorets Odesa",
+      "url": "https://en.wikipedia.org/wiki/FC_Chornomorets_Odesa",
+      "length": 896
+    },
+    "q582342": {
+      "title": "Cultural y Deportiva Leonesa",
+      "url": "https://en.wikipedia.org/wiki/Cultural_y_Deportiva_Leonesa",
+      "length": 583
+    },
+    "amiens": {
+      "title": "Amiens SC",
+      "url": "https://en.wikipedia.org/wiki/Amiens_SC",
+      "length": 406
+    },
+    "chelsea-development-squad-and-academy": {
+      "title": "Chelsea F.C. Academy",
+      "url": "https://en.wikipedia.org/wiki/Chelsea_F.C._Academy",
+      "length": 1207
+    },
+    "hlucin": {
+      "title": "FC Hlučín",
+      "url": "https://en.wikipedia.org/wiki/FC_Hlu%C4%8D%C3%ADn",
+      "length": 271
+    },
+    "lagun-onak": {
+      "title": "CD Lagun Onak",
+      "url": "https://en.wikipedia.org/wiki/CD_Lagun_Onak",
+      "length": 357
+    },
+    "danok-bat": {
+      "title": "Danok Bat CF",
+      "url": "https://en.wikipedia.org/wiki/Danok_Bat_CF",
+      "length": 945
+    },
+    "atlanta-united-2": {
+      "title": "Atlanta United 2",
+      "url": "https://en.wikipedia.org/wiki/Atlanta_United_2",
+      "length": 259
+    },
+    "accrington-stanley": {
+      "title": "Accrington Stanley F.C.",
+      "url": "https://en.wikipedia.org/wiki/Accrington_Stanley_F.C.",
+      "length": 1206
+    },
+    "ado-den-haag": {
+      "title": "ADO Den Haag",
+      "url": "https://en.wikipedia.org/wiki/ADO_Den_Haag",
+      "length": 707
+    },
+    "heart-of-midlothian": {
+      "title": "Heart of Midlothian F.C.",
+      "url": "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C.",
+      "length": 1156
+    },
+    "hartlepool-united": {
+      "title": "Hartlepool United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Hartlepool_United_F.C.",
+      "length": 1203
+    },
+    "barnet": {
+      "title": "Barnet F.C.",
+      "url": "https://en.wikipedia.org/wiki/Barnet_F.C.",
+      "length": 1201
+    },
+    "farnborough": {
+      "title": "Farnborough F.C.",
+      "url": "https://en.wikipedia.org/wiki/Farnborough_F.C.",
+      "length": 262
+    },
+    "forest-green-rovers": {
+      "title": "Forest Green Rovers F.C.",
+      "url": "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C.",
+      "length": 1206
+    },
+    "gateshead": {
+      "title": "Gateshead F.C.",
+      "url": "https://en.wikipedia.org/wiki/Gateshead_F.C.",
+      "length": 1204
+    },
+    "club-deportivo-universidad-catolica": {
+      "title": "Club Deportivo Universidad Católica",
+      "url": "https://en.wikipedia.org/wiki/Club_Deportivo_Universidad_Cat%C3%B3lica",
+      "length": 1003
+    },
+    "halmstads": {
+      "title": "Halmstads BK",
+      "url": "https://en.wikipedia.org/wiki/Halmstads_BK",
+      "length": 828
+    },
+    "emmen": {
+      "title": "FC Emmen",
+      "url": "https://en.wikipedia.org/wiki/FC_Emmen",
+      "length": 405
+    },
+    "harrogate-town-a": {
+      "title": "Harrogate Town A.F.C.",
+      "url": "https://en.wikipedia.org/wiki/Harrogate_Town_A.F.C.",
+      "length": 1180
+    },
+    "dartford": {
+      "title": "Dartford F.C.",
+      "url": "https://en.wikipedia.org/wiki/Dartford_F.C.",
+      "length": 827
+    },
+    "centre-desports-sabadell-futbol-club": {
+      "title": "CE Sabadell FC",
+      "url": "https://en.wikipedia.org/wiki/CE_Sabadell_FC",
+      "length": 1132
+    },
+    "lorient": {
+      "title": "FC Lorient",
+      "url": "https://en.wikipedia.org/wiki/FC_Lorient",
+      "length": 1159
+    },
+    "denguele": {
+      "title": "AS Denguélé",
+      "url": "https://en.wikipedia.org/wiki/AS_Dengu%C3%A9l%C3%A9",
+      "length": 359
+    },
+    "dreams": {
+      "title": "Dreams F.C.",
+      "url": "https://en.wikipedia.org/wiki/Dreams_F.C.",
+      "length": 289
+    },
+    "cska-moscow": {
+      "title": "CSKA Moscow",
+      "url": "https://en.wikipedia.org/wiki/CSKA_Moscow",
+      "length": 1203
+    },
+    "club-de-gimnasia-y-esgrima-la-plata": {
+      "title": "Club de Gimnasia y Esgrima La Plata",
+      "url": "https://en.wikipedia.org/wiki/Club_de_Gimnasia_y_Esgrima_La_Plata",
+      "length": 763
+    },
+    "cork-city": {
+      "title": "Cork City F.C.",
+      "url": "https://en.wikipedia.org/wiki/Cork_City_F.C.",
+      "length": 817
+    },
+    "al-ahly": {
+      "title": "Al Ahly SC",
+      "url": "https://en.wikipedia.org/wiki/Al_Ahly_SC",
+      "length": 1209
+    },
+    "kyoto-sanga": {
+      "title": "Kyoto Sanga FC",
+      "url": "https://en.wikipedia.org/wiki/Kyoto_Sanga_FC",
+      "length": 726
+    },
+    "cfr-cluj": {
+      "title": "CFR Cluj",
+      "url": "https://en.wikipedia.org/wiki/CFR_Cluj",
+      "length": 1138
+    },
+    "ifk-malmo-fotboll": {
+      "title": "IFK Malmö Fotboll",
+      "url": "https://en.wikipedia.org/wiki/IFK_Malm%C3%B6_Fotboll",
+      "length": 693
+    },
+    "djoliba": {
+      "title": "Djoliba AC",
+      "url": "https://en.wikipedia.org/wiki/Djoliba_AC",
+      "length": 727
+    },
+    "club-deportivo-badajoz": {
+      "title": "CD Badajoz",
+      "url": "https://en.wikipedia.org/wiki/CD_Badajoz",
+      "length": 255
+    },
+    "albacete": {
+      "title": "CD Guijuelo",
+      "url": "https://en.wikipedia.org/wiki/CD_Guijuelo",
+      "length": 267
+    },
+    "gava": {
+      "title": "CF Gavà",
+      "url": "https://en.wikipedia.org/wiki/CF_Gav%C3%A0",
+      "length": 231
+    },
+    "gimnastica-arandina": {
+      "title": "Arandina CF",
+      "url": "https://en.wikipedia.org/wiki/Arandina_CF",
+      "length": 261
+    },
+    "viitorul-constanta": {
+      "title": "FC Viitorul Constanța",
+      "url": "https://en.wikipedia.org/wiki/FC_Viitorul_Constan%C8%9Ba",
+      "length": 1049
+    },
+    "voluntari": {
+      "title": "FC Voluntari",
+      "url": "https://en.wikipedia.org/wiki/FC_Voluntari",
+      "length": 682
+    },
+    "union-viera": {
+      "title": "CF Unión Viera",
+      "url": "https://en.wikipedia.org/wiki/CF_Uni%C3%B3n_Viera",
+      "length": 223
+    },
+    "atsv-stadl-paura": {
+      "title": "ATSV Stadl-Paura",
+      "url": "https://en.wikipedia.org/wiki/ATSV_Stadl-Paura",
+      "length": 258
+    },
+    "baztan": {
+      "title": "CD Baztán",
+      "url": "https://en.wikipedia.org/wiki/CD_Bazt%C3%A1n",
+      "length": 220
+    },
+    "gillingham": {
+      "title": "Gillingham F.C.",
+      "url": "https://en.wikipedia.org/wiki/Gillingham_F.C.",
+      "length": 1212
+    },
+    "hacken": {
+      "title": "BK Häcken",
+      "url": "https://en.wikipedia.org/wiki/BK_H%C3%A4cken",
+      "length": 502
+    },
+    "clube-desportivo-primeiro-de-agosto": {
+      "title": "C.D. Primeiro de Agosto",
+      "url": "https://en.wikipedia.org/wiki/C.D._Primeiro_de_Agosto",
+      "length": 916
+    },
+    "clevedon-united": {
+      "title": "Clevedon United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Clevedon_United_F.C.",
+      "length": 230
+    },
+    "fuenlabrada": {
+      "title": "CF Fuenlabrada",
+      "url": "https://en.wikipedia.org/wiki/CF_Fuenlabrada",
+      "length": 235
+    },
+    "ce-lhospitalet": {
+      "title": "CE L'Hospitalet",
+      "url": "https://en.wikipedia.org/wiki/CE_L%27Hospitalet",
+      "length": 300
+    },
+    "cda-navalcarnero": {
+      "title": "CDA Navalcarnero",
+      "url": "https://en.wikipedia.org/wiki/CDA_Navalcarnero",
+      "length": 247
+    },
+    "ohiggins": {
+      "title": "O'Higgins F.C.",
+      "url": "https://en.wikipedia.org/wiki/O%27Higgins_F.C.",
+      "length": 738
+    },
+    "godoy-cruz-antonio-tomba": {
+      "title": "Godoy Cruz Antonio Tomba",
+      "url": "https://en.wikipedia.org/wiki/Godoy_Cruz_Antonio_Tomba",
+      "length": 423
+    },
+    "c-d-santa-clara": {
+      "title": "C.D. Santa Clara",
+      "url": "https://en.wikipedia.org/wiki/C.D._Santa_Clara",
+      "length": 805
+    },
+    "manacor": {
+      "title": "CE Manacor",
+      "url": "https://en.wikipedia.org/wiki/CE_Manacor",
+      "length": 693
+    },
+    "hammarby-talang-ff": {
+      "title": "Hammarby Talang FF",
+      "url": "https://en.wikipedia.org/wiki/Hammarby_Talang_FF",
+      "length": 517
+    },
+    "andorra": {
+      "title": "FC Andorra",
+      "url": "https://en.wikipedia.org/wiki/FC_Andorra",
+      "length": 470
+    },
+    "ue-cornella": {
+      "title": "UE Cornellà",
+      "url": "https://en.wikipedia.org/wiki/UE_Cornell%C3%A0",
+      "length": 283
+    },
+    "arouca": {
+      "title": "F.C. Arouca",
+      "url": "https://en.wikipedia.org/wiki/F.C._Arouca",
+      "length": 237
+    },
+    "stade-lausanne-ouchy": {
+      "title": "FC Stade Lausanne Ouchy",
+      "url": "https://en.wikipedia.org/wiki/FC_Stade_Lausanne_Ouchy",
+      "length": 227
+    },
+    "san-diego-fc": {
+      "title": "San Diego FC",
+      "url": "https://en.wikipedia.org/wiki/San_Diego_FC",
+      "length": 537
+    }
+  }
+}

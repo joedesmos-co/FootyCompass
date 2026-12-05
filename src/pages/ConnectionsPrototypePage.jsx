@@ -8,6 +8,12 @@ import puzzlesData from '../data/connectionsPuzzles.json';
 import styles from '../styles/connections.module.css';
 
 const ROUNDS = 5;
+const DIFFICULTIES = {
+  easy: { label: 'Easy', points: 100, copy: 'More decorated bridges and familiar careers.' },
+  normal: { label: 'Normal', points: 150, copy: 'A mix of famous and deeper career links.' },
+  hard: { label: 'Hard', points: 200, copy: 'Less decorated bridges and more obscure paths.' },
+};
+const TYPE_LABEL = { teammate: 'Teammate connection', club: 'Former-club connection', international: 'National-team connection' };
 
 function shuffle(values, seed) {
   const list = [...values];
@@ -33,19 +39,24 @@ function PlayerSide({ player, side }) {
 export default function ConnectionsPrototypePage() {
   useDesignLabReady();
   const [seed, setSeed] = useState(17);
-  const rounds = useMemo(() => shuffle(puzzlesData.puzzles, seed).slice(0, ROUNDS), [seed]);
+  const [difficulty, setDifficulty] = useState('normal');
+  const pool = useMemo(() => puzzlesData.puzzles.filter((puzzle) => difficulty === 'all' || puzzle.difficulty === difficulty), [difficulty]);
+  const rounds = useMemo(() => shuffle(pool, seed).slice(0, ROUNDS), [pool, seed]);
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState(null);
   const [results, setResults] = useState([]);
   const [finished, setFinished] = useState(false);
   const round = rounds[index];
   const correct = choice === round?.correctId;
-  const score = results.filter((result) => result.correct).length * 100;
+  const score = results.reduce((total, result) => total + (result.points || 0), 0);
 
   function choose(id) {
     if (choice) return;
+    const correct = id === round.correctId;
+    const streak = results.filter((result) => result.correct).length;
+    const points = correct ? DIFFICULTIES[difficulty].points + streak * 25 : 0;
     setChoice(id);
-    setResults((previous) => [...previous, { roundId: round.id, correct: id === round.correctId }]);
+    setResults((previous) => [...previous, { roundId: round.id, correct, points }]);
   }
 
   function next() {
@@ -62,7 +73,8 @@ export default function ConnectionsPrototypePage() {
     setFinished(false);
   }
 
-  const shareText = `FootyCompass · Connection Five\n${score}/500\n${results.map((result) => result.correct ? '●' : '○').join('')}\nfootycompass.com/design-lab/connections`;
+  const maxScore = ROUNDS * DIFFICULTIES[difficulty].points + 100;
+  const shareText = `FootyCompass · Connection Five\n${score}/${maxScore} · ${DIFFICULTIES[difficulty].label}\n${results.map((result) => result.correct ? '●' : '○').join('')}\nfootycompass.com/design-lab/connections`;
 
   return (
     <div className={styles.page}>
@@ -78,8 +90,9 @@ export default function ConnectionsPrototypePage() {
             <section className={styles.hero}>
               <span className={styles.kicker}>Connection Five · round {index + 1} of {ROUNDS}</span>
               <h1>Football is a web.<br /><em>Find the link.</em></h1>
-              <p>Two careers that never overlapped. One player who shared a club with both. Pick the bridge; every connection is checked against documented teammate spells.</p>
-              <div className={styles.scoreBar}><div><span>Score</span><strong>{score}</strong></div><div><span>Round</span><strong>{String(index + 1).padStart(2, '0')} / 05</strong></div><div><span>Correct</span><strong>{results.filter((result) => result.correct).length}</strong></div></div>
+              <p>Two careers that never overlapped. One player who connects both. Pick the bridge; every connection is checked against documented club, teammate or national-team spells.</p>
+              <div className={styles.difficultyRow} role="group" aria-label="Difficulty">{Object.entries(DIFFICULTIES).map(([key, item]) => <button key={key} type="button" className={difficulty === key ? styles.difficultyActive : styles.difficultyButton} onClick={() => { setDifficulty(key); setSeed((value) => value + 7); setIndex(0); setChoice(null); setResults([]); setFinished(false); }} aria-pressed={difficulty === key}>{item.label}<small>{item.copy}</small></button>)}</div>
+              <div className={styles.scoreBar}><div><span>Score</span><strong>{score}</strong></div><div><span>Round</span><strong>{String(index + 1).padStart(2, '0')} / 05</strong></div><div><span>Correct</span><strong>{results.filter((result) => result.correct).length}</strong></div><div><span>Difficulty</span><strong>{DIFFICULTIES[difficulty].label}</strong></div></div>
             </section>
 
             <section className={styles.board}>
@@ -89,7 +102,7 @@ export default function ConnectionsPrototypePage() {
             </section>
 
             <section className={styles.answerSection}>
-              <div className={styles.answerHead}><span className={styles.kicker}>Who connects both?</span><span>{choice ? 'Answer locked' : 'One correct bridge'}</span></div>
+              <div className={styles.answerHead}><span className={styles.kicker}>Who connects both? · {TYPE_LABEL[round.connectionType] || 'Connection'}</span><span>{choice ? 'Answer locked' : 'One correct bridge'}</span></div>
               <div className={styles.options}>
                 {round.options.map((option) => (
                   <button key={option.id} type="button" className={`${styles.option} ${choice ? (option.correct ? styles.optionCorrect : option.id === choice ? styles.optionWrong : styles.optionDim) : ''}`} onClick={() => choose(option.id)} disabled={Boolean(choice)}>
@@ -112,8 +125,8 @@ export default function ConnectionsPrototypePage() {
           <section className={styles.result}>
             <span className={styles.kicker}>Full time · connection five</span>
             <h1>{score >= 400 ? 'The web is yours.' : score >= 200 ? 'A useful map.' : 'The connections held.'}</h1>
-            <p>{score} of 500 points. {results.filter((result) => result.correct).length} of 5 bridges identified from documented career overlaps.</p>
-            <div className={styles.resultScore}><strong>{score}</strong><span>/ 500</span></div>
+            <p>{score} of {maxScore} points on {DIFFICULTIES[difficulty].label}. {results.filter((result) => result.correct).length} of 5 bridges identified from documented career links.</p>
+            <div className={styles.resultScore}><strong>{score}</strong><span>/ {maxScore}</span></div>
             <div className={styles.resultGrid}>{results.map((result, resultIndex) => { const puzzle = rounds.find((item) => item.id === result.roundId); return <div key={result.roundId}><span>{String(resultIndex + 1).padStart(2, '0')}</span><strong>{puzzle?.a.name} ↔ {puzzle?.b.name}</strong><small>{puzzle?.options.find((option) => option.correct)?.name}</small><b>{result.correct ? '●' : '○'}</b></div>; })}</div>
             <div className={styles.resultActions}><button type="button" className={styles.primary} onClick={replay}>Play another five</button><ShareResult text={shareText} /><Link to="/design-lab" className={styles.secondary}>Back to the design lab →</Link></div>
             <p className={styles.note}>Prototype only. The game is not in the main Games navigation until it has been reviewed and played repeatedly.</p>

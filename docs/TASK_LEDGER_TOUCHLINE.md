@@ -29,16 +29,19 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 - [x] Enrich La Liga squad records with full names, birth dates and league ids.
 - [x] Resolve 659 squad players to validated Wikidata identities using exact labels, current-club membership and birth dates.
 - [x] Generate 650 new player seeds and link 659 squad entries.
-- [x] Rebuild the dataset: **1,176 core players + 924 basic identities, 1,048 clubs, 977 routable profiles, 164 indexable/substantive**; duplicate QID/slug removed.
+- [x] Rebuild the dataset: **1,176 core players + 924 basic identities, 1,046 clubs, 977 routable profiles, 326 indexable/substantive**; duplicate QID/slug removed.
 - [x] Resolve 659 squad players, adding 650 core profiles; link **960 / 1,884** to core profiles.
 - [x] Add **924 basic squad identities**, all noindex and clearly labelled; **1,884 / 1,884 (100%)** squad entries are now navigable. **295** basic identities now have official current-season statistics.
 - [x] Second exact-date-of-birth resolver pass: **427 high-confidence identities**, **220 promoted to core profiles** with dated careers, portraits and source links. The remainder are youth/reserve players without a senior Wikidata career.
-- [x] Expand club eligibility to every club with at least one player and a recorded place: **977 routable / 164 indexable**; thin pages stay noindex and carry a limited-coverage note. Seventy-one zero-player clubs remain unrouted.
+- [x] Expand club eligibility to every club with at least one player and a recorded place: **977 routable / 326 indexable**; thin pages stay noindex and carry a limited-coverage note. Sixty-nine zero-player clubs remain unrouted.
 - [x] Keep Wikidata ground/city fallback with a source label.
 - [x] Add 6 club guides (Atlético, Villarreal, Lyon, Lille, River Plate, Parma): **46 total**.
 - [x] Re-run completeness audit: **747 / 1,176 comprehensive**, 90 core without a stats source, 223 without a portrait. `docs/PROFILE_COMPLETENESS.md` is regenerated.
 - [x] Add a Wikipedia page-image fallback for missing portraits: **56** additional Commons-cleared portraits, taking coverage to **953 / 1,176 (81.0%)**.
 - [x] Generate `docs/LEAGUE_COMPLETION_MATRIX.md` with club, squad and player coverage for all 12 leagues.
+- [x] Import **741** attributed Wikipedia player biographies for the About tab, lazy-loaded per profile.
+- [x] Import **468** attributed Wikipedia club source summaries; substantive club profiles rise from **164 to 326**.
+- [x] Keep **651** thin club profiles noindex and remove the last duplicate club labels; 69 zero-player clubs remain unrouted.
 - [x] Normalise **316** Wikidata heights stored in metres; all 1,151 recorded heights now fall between 157 and 205 cm.
 - [x] Generate **118** missing 96px portrait thumbnails so every accepted portrait has a directory-size image.
 - [x] Resize **97** newly imported portraits to max 640px JPEG quality 80; the new player profile transfer fell from ~395 KB to ~234 KB.
@@ -62,6 +65,8 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 - [x] Add a compact trophy shelf to club overview.
 - [x] Inspect desktop/mobile screenshots and refine: new-player, club, home, My Club and Club Mastery surfaces reviewed.
 - [x] Build three complete five-surface design proofs: Football Broadcast, Football Collection and Football Culture, each with homepage, directory, player, club and game sections.
+- [x] Build four new isolated experiences: Football Journey, Football Time Machine, Head to Head and Football Passport.
+- [x] Add a public-domain schematic map, accessible table alternatives and local-only passport tracking.
 - [x] Capture desktop and mobile screenshots and write `docs/DESIGN_DIRECTIONS.md`.
 - [x] Add a daily discovery band and a coverage atlas to the functional homepage.
 - [x] Add an optional gallery view to the player directory without removing the compact list.
@@ -74,7 +79,10 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 - [x] Career Guess and Mystery Player use multi-round session scoring; Club Mastery adds a mastery ladder and guide links on misses.
 - [x] Add a five-round Career Challenge with early-answer bonus, progressive clues, final breakdown and shareable result; keep single-round play intact.
 - [x] Add category-level strengths and weaknesses to Club Mastery, stored locally across attempts.
-- [x] Build an isolated Connection Five prototype with 24 validated two-step teammate puzzles and a five-round score.
+- [x] Expand Connection Five to **79 validated puzzles** across teammate, former-club and national-team links, with Easy/Normal/Hard scoring and checked distractors.
+- [x] Add **Career Challenge difficulty levels** (Club/Scout/Analyst), dynamic scoring and final-breakdown links.
+- [x] Add **Club Mastery next-step links** and category-level knowledge maps.
+- [x] Add recent seasons and a trophy cabinet to My Club.
 - [ ] Improve challenge design/scoring/progression/presentation.
 - [ ] Connect results to profiles.
 - [ ] Add meaningful expanded-profile tests.
@@ -90,7 +98,9 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 - [x] Add source-level eligibility metadata (`src/data/sourceEligibility.json`).
 - [x] Add source audit (`qa/source-eligibility.json`, `docs/SOURCE_LICENSING.md`).
 - [x] Add commercial-safe data export and build wrapper.
-- [x] Commercial-safe build verified independently: **2,273 routes / 1,434 indexable**, withholding **983 overlays, 60 official squads and 924 basic identities** while retaining 1,176 core profiles, 953 portraits and 984 Wikipedia tables.
+- [x] Verify provider terms directly: API-Football grants no publication or competition rights; Sportmonks terms conflict with its commercial product pages; football-data.org requires commercial contact and attribution; TheSportsDB now permits ad-supported public display but not resale.
+- [x] Add a cross-cutting data integrity audit (`qa/integrity-audit.json`).
+- [x] Commercial-safe build verified independently: **2,277 routes / 1,598 indexable**, withholding **983 overlays, 60 official squads and 924 basic identities** while retaining 1,176 core profiles, 953 portraits, 984 Wikipedia tables, 741 player biographies and 468 club source summaries.
 - [!] Official league/club data remains a release blocker pending written permission or licensed replacement.
 
 ## Mission 7 — Scalable engineering
@@ -104,10 +114,10 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 
 ## QA
 
-- [x] Production build: **3,197/3,197 routes prerendered, 1,438 indexable**.
-- [x] Static audit: **0 errors, 0 warnings, 139,051 links, 0 missing**, 170 external links, 0 duplicate titles/descriptions.
-- [x] Browser matrix: **515 passed, 25 skipped, 0 failed across 540 cases**.
+- [x] Production build: **3,201/3,201 routes prerendered, 1,600 indexable**.
+- [x] Static audit: **0 errors, 0 warnings, 139,107 links, 0 missing**, 171 external links, 0 duplicate titles/descriptions.
+- [x] Browser matrix: **545 passed, 25 skipped, 0 failed across 570 cases**.
 - [x] axe-core: 0 violations across 8 surfaces.
-- [x] Data completeness audit: 1,176 core players + 924 basic identities / 977 routable clubs / 164 indexable; 1,884 squad entries navigable (960 core, 924 basic).
+- [x] Data completeness audit: 1,176 core players + 924 basic identities / 977 routable clubs / 326 indexable; 1,884 squad entries navigable (960 core, 924 basic).
 - [x] Screenshots desktop/mobile captured for the enriched player, Fulham, home, My Club and Club Mastery surfaces.
 - [x] Report exact evidence and remaining blockers in `docs/TESTING.md` and `docs/RELEASE_READINESS.md`.

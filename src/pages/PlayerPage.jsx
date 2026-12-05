@@ -27,6 +27,7 @@ import {
   per90,
 } from '../lib/playerStatsMeta.js';
 import { loadPlayerStats } from '../lib/playerStatsShards.js';
+import { loadPlayerExtract } from '../lib/playerExtracts.js';
 import { getPlayerCurrentClub } from '../lib/squads.js';
 import { getClubGuide } from '../content/articles.js';
 import styles from '../styles/player.module.css';
@@ -178,6 +179,16 @@ function PlayerProfile({ player, stats }) {
   const [selectedSpellIndex, setSelectedSpellIndex] = useState(0);
   const [seasonId, setSeasonId] = useState(stats?.seasons?.[0]?.id || '');
   const [scope, setScope] = useState(stats?.defaultScope || 'league');
+  const [sourceBio, setSourceBio] = useState(null);
+
+  useEffect(() => {
+    if (tab !== 'about') return undefined;
+    let alive = true;
+    loadPlayerExtract(player.id).then((value) => {
+      if (alive) setSourceBio(value);
+    }).catch(() => {});
+    return () => { alive = false; };
+  }, [tab, player.id]);
   const latestSeason = stats?.seasons?.[0] || null;
   const datasetClub = player.lastClubId ? getClub(player.lastClubId) : null;
   const latestClub = stats?.latestClubId ? getClub(stats.latestClubId) : null;
@@ -605,6 +616,7 @@ function PlayerProfile({ player, stats }) {
                 <div className={styles.detailHead}><div><span className={styles.kicker}>About</span><h2>The player, in context</h2></div><p>Original editorial copy, separated from the sourced numbers.</p></div>
                 <div className={styles.aboutGrid}>
                   <div className={styles.aboutCopy}>
+                    {sourceBio ? <div className={styles.sourceBio}><span className={styles.kicker}>Source biography</span>{sourceBio.paragraphs.slice(0, 2).map((paragraph) => <p key={paragraph.slice(0, 48)}>{paragraph}</p>)}<p className={styles.sourceLine}>Source summary: <a href={sourceBio.url} target="_blank" rel="noreferrer">Wikipedia — {sourceBio.title} ↗</a> · {sourceBio.license} · retrieved {sourceBio.retrievedAt}. This is an attributed source summary, not original FootyCompass editorial.</p></div> : null}
                     <p>{player.name} is a {roleLabel(player.role).toLowerCase()} from {nationality}, recorded across {player.spells.length} senior club {player.spells.length === 1 ? 'spell' : 'spells'} in the FootyCompass dataset. The last club in the source is {player.lastClubName || 'not recorded'}.</p>
                     <p>This profile separates the identity and career record from the statistics layer. Where a season table exists, appearances, goals, assists and minutes are shown with their source and scope. Where a field is missing, the page says so instead of filling the gap.</p>
                     <p>FootyCompass is an independent football archive. The aim is a readable, sourced profile — not a ratings product or a live registration feed.</p>

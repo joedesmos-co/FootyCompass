@@ -141,6 +141,44 @@ export default function DesignLabIndex() {
           </div>
         </section>
 
+        <section className={styles.directions}>
+          <div className={styles.container}>
+            <div className={styles.sectionHead}>
+              <div>
+                <span className={styles.eyebrow}>New experiences · isolated prototypes</span>
+                <h2>Four ways into the record.</h2>
+              </div>
+              <p>All four use the real FootyCompass snapshot and stay outside the primary navigation until owner review.</p>
+            </div>
+            <div className={styles.directionGrid}>
+              <article className={styles.directionCard}>
+                <div className={styles.directionTop}><span>Experience 01</span><span>Career atlas</span></div>
+                <h3>Football Journey</h3>
+                <p>A career map with club and country stages, chronology, club totals and a full accessible table alternative.</p>
+                <div className={styles.directionLinks}><Link to="/design-lab/journey">Open Football Journey →</Link></div>
+              </article>
+              <article className={styles.directionCard}>
+                <div className={styles.directionTop}><span>Experience 02</span><span>Historical club</span></div>
+                <h3>Football Time Machine</h3>
+                <p>Select a club and season for the match record, players in coverage, honours and context — without pretending it is a confirmed lineup.</p>
+                <div className={styles.directionLinks}><Link to="/design-lab/time-machine">Open the Time Machine →</Link></div>
+              </article>
+              <article className={styles.directionCard}>
+                <div className={styles.directionTop}><span>Experience 03</span><span>Comparison</span></div>
+                <h3>Head to Head</h3>
+                <p>Compare compatible career, season and international scopes. Missing values stay missing; no overall rating or superiority verdict.</p>
+                <div className={styles.directionLinks}><Link to="/design-lab/head-to-head">Open Head to Head →</Link></div>
+              </article>
+              <article className={styles.directionCard}>
+                <div className={styles.directionTop}><span>Experience 04</span><span>Local passport</span></div>
+                <h3>Football Passport</h3>
+                <p>A local-first record of players, clubs, leagues and challenges explored. Optional, erasable, no account or randomised packs.</p>
+                <div className={styles.directionLinks}><Link to="/design-lab/passport">Open the Passport →</Link></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
         <section className={styles.featured}>
           <div className={styles.container}>
             <div className={styles.featuredGrid}>

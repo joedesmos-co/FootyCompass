@@ -42,6 +42,9 @@ async function main() {
   execFileSync(process.execPath, ['scripts/build-routes.mjs'], { stdio: 'inherit' });
   execFileSync(process.execPath, ['scripts/build-layout-index.mjs'], { stdio: 'inherit' });
   execFileSync(process.execPath, ['scripts/build-player-stats-shards.mjs'], { stdio: 'inherit' });
+  execFileSync(process.execPath, ['scripts/build-player-extract-shards.mjs'], { stdio: 'inherit' });
+  execFileSync(process.execPath, ['scripts/build-club-extract-shards.mjs'], { stdio: 'inherit' });
+  execFileSync(process.execPath, ['scripts/build-experience-data.mjs'], { stdio: 'inherit' });
   const routeData = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/routes.json'), 'utf8'));
   const routes = routeData.routes;
 
@@ -74,7 +77,8 @@ async function main() {
       await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true, { timeout: 45000 });
       await page.waitForFunction(() => Boolean(document.querySelector('h1')), { timeout: 20000 }).catch(() => {});
       await page.waitForTimeout(30);
-      const html = (await page.content()).replaceAll(`${BASE}/`, '/').replaceAll(BASE, '');
+      const rawHtml = (await page.content()).replaceAll(`${BASE}/`, '/').replaceAll(BASE, '');
+      const html = route.type === 'design-lab' ? rawHtml.replace(/<link[^>]+rel="modulepreload"[^>]*>/g, '') : rawHtml;
       const file = routeToFile(route.path);
       await fs.mkdir(path.dirname(file), { recursive: true });
       await fs.writeFile(file, html);
