@@ -7,7 +7,9 @@ import { normalizeSearch } from '../lib/search.js';
 import { getVerifiedSquad, getLegendsForClub, getFormerPlayers } from '../lib/squads.js';
 import { getMyClubId, setMyClubId } from '../lib/myClub.js';
 import { readJson, STORAGE_KEYS } from '../lib/storage.js';
-import { getClubGuide } from '../content/articles.js';
+import { getClubGuide, rivalries } from '../content/articles.js';
+import clubKnowledge from '../data/clubKnowledge.json';
+import { getAccessibleInk, getClubColors } from '../data/brand.js';
 import styles from '../styles/myClubPage.module.css';
 
 const MASTERY_KEY = 'club-mastery-progress.v1';
@@ -30,6 +32,7 @@ export default function MyClubPage() {
   const [daily, setDaily] = useState(() => readJson(STORAGE_KEYS.dailyStreak, null));
   const [career, setCareer] = useState(() => readJson(STORAGE_KEYS.careerStreak, null));
   const [mystery, setMystery] = useState(() => readJson(STORAGE_KEYS.mysteryStreak, null));
+  const [shareStatus, setShareStatus] = useState('');
   const clubs = useMemo(() => getClubProfileClubs().sort((a, b) => (b.playerCount || 0) - (a.playerCount || 0) || a.name.localeCompare(b.name)), []);
 
   useEffect(() => {
@@ -48,6 +51,16 @@ export default function MyClubPage() {
   const guide = club ? getClubGuide(club.id) : null;
   const mastery = club ? progress?.[club.id] || {} : {};
   const xiCount = (xi?.slots || []).filter(Boolean).length;
+  const clubColors = club ? getClubColors(club) : null;
+  const clubInk = clubColors ? getAccessibleInk(clubColors.primary) : '#ffffff';
+  const dossier = club ? clubKnowledge.clubs?.[club.id] || null : null;
+  const clubRivalries = club ? (rivalries[club.id] || []).slice(0, 2) : [];
+  const nextMastery = (() => {
+    if (mastery.expert?.best) return null;
+    if ((mastery.intermediate?.best || 0) >= 4) return { id: 'expert', label: 'Expert' };
+    if ((mastery.beginner?.best || 0) >= 3) return { id: 'intermediate', label: 'Intermediate' };
+    return { id: 'beginner', label: 'Beginner' };
+  })();
 
   const filtered = useMemo(() => {
     const q = normalizeSearch(query);
@@ -69,6 +82,17 @@ export default function MyClubPage() {
     setMyClubId(null);
     setClubId(null);
     setQuery('');
+  }
+
+  async function shareClubhouse() {
+    const text = `My FootyCompass clubhouse — ${club.name}\n${squad ? `${squad.players.length} verified squad players` : 'Squad not verified'} · ${legends.length} legends · ${guide ? 'guide ready' : 'guide pending'}\nClub Mastery: ${LEVELS.map((level) => `${level.label} ${mastery[level.id]?.best || 0}`).join(' · ')}\nfootycompass.com/my-club`;
+    try {
+      if (navigator.share) await navigator.share({ title: `${club.name} — My Club`, text });
+      else await navigator.clipboard.writeText(text);
+      setShareStatus(navigator.share ? 'Shared.' : 'Copied to clipboard.');
+    } catch {
+      setShareStatus('Sharing was cancelled.');
+    }
   }
 
   return (
@@ -118,7 +142,7 @@ export default function MyClubPage() {
             </>
           ) : (
             <>
-              <section className={styles.hero} style={{ '--club-primary': club.primaryColor || 'var(--ink)', '--club-secondary': club.secondaryColor || 'var(--accent)' }}>
+              <section className={styles.hero} style={{ '--club-primary': clubColors?.primary || 'var(--ink)', '--club-secondary': clubColors?.secondary || 'var(--accent)', '--club-ink': clubInk }}>
                 <div className={styles.heroIdentity}>
                   <ClubMark club={club} size={78} />
                   <div>
@@ -129,6 +153,7 @@ export default function MyClubPage() {
                 </div>
                 <div className={styles.heroActions}>
                   <Link to={`/clubs/${club.id}`} className={styles.primaryAction}>Open club profile →</Link>
+                  <button type="button" className={styles.quietAction} onClick={shareClubhouse}>Share clubhouse</button>
                   <button type="button" className={styles.quietAction} onClick={remove}>Remove</button>
                 </div>
               </section>
@@ -141,6 +166,7 @@ export default function MyClubPage() {
                 <div><strong>{xiCount ? `${xiCount}/11` : '—'}</strong><span>saved XI</span></div>
               </section>
 
+              {shareStatus ? <p className={styles.sourceNote}>{shareStatus}</p> : null}
               {squad ? (
                 <p className={styles.sourceNote}>Current squad from the official {squad.asOf} roster. Coverage is partial and can lag transfers. {formerCount ? 'Historical players are listed separately.' : ''}</p>
               ) : (
@@ -185,6 +211,15 @@ export default function MyClubPage() {
                 </section>
               </div>
 
+              {(dossier?.culture || clubRivalries.length) ? (
+                <section className={styles.panel + ' ' + styles.widePanel} aria-labelledby="dossier-heading">
+                  <div className={styles.panelHead}><div><span className="eyebrow">Club dossier</span><h2 id="dossier-heading">Traditions and rivalries</h2></div>{guide ? <Link to={guide.href}>Full guide →</Link> : null}</div>
+                  {dossier?.culture ? <div className={styles.cultureBlock}><span>Supporter culture</span><strong>{dossier.culture.answer}</strong><p>{dossier.culture.explanation}</p></div> : null}
+                  {clubRivalries.length ? <div className={styles.rivalryGrid}>{clubRivalries.map((rival) => <div key={rival.name}><strong>{rival.name}</strong><p>{rival.description}</p></div>)}</div> : null}
+                  <div className={styles.xiActions}><Link to={`/tools/xi-builder?club=${club.id}`} className={styles.panelAction}>Build a current XI →</Link><Link to={`/tools/dream-team?club=${club.id}`} className={styles.panelAction}>Build a legends XI →</Link></div>
+                </section>
+              ) : null}
+
               <section className={styles.panel + ' ' + styles.widePanel} aria-labelledby="progress-heading">
                 <div className={styles.panelHead}>
                   <div><span className="eyebrow">Your progress</span><h2 id="progress-heading">Pick up where you left off</h2></div>
@@ -206,7 +241,7 @@ export default function MyClubPage() {
                         );
                       })}
                     </div>
-                    <Link to={`/play/club-mastery?club=${club.id}`} className={styles.panelAction}>Start Club Mastery →</Link>
+                    {nextMastery ? <div className={styles.nextChallenge}><span>Next challenge</span><strong>{nextMastery.label}</strong><Link to={`/play/club-mastery?club=${club.id}`}>Continue the ladder →</Link></div> : <p className={styles.panelNote}>All three levels have a recorded best score. Replay to protect them.</p>}
                   </div>
                   <div className={styles.sideProgress}>
                     <div>

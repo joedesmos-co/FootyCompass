@@ -1,6 +1,7 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Seo from '../components/layout/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
+import { useSearchParams } from 'react-router-dom';
 import LineupBuilder from '../components/tools/LineupBuilder.jsx';
 import { getClub, getClubProfileClubs, getNationalityCounts, players } from '../lib/football.js';
 import { allTimePreset, blankPreset, clubPreset, nationalityPreset } from '../lib/presets.js';
@@ -16,6 +17,17 @@ export default function DreamTeamPage() {
   const [preset, setPreset] = useState(null);
   const [version, setVersion] = useState(0);
   const [label, setLabel] = useState('');
+  const [params] = useSearchParams();
+
+  useEffect(() => {
+    const requested = params.get('club');
+    if (!requested || !clubs.some((club) => club.id === requested)) return;
+    const next = clubPreset(requested);
+    if (!next) return;
+    setMode('club');
+    setClubId(requested);
+    apply(next, `${getClub(requested)?.name || 'Club'} legends`);
+  }, []);
 
   function apply(next, name) {
     setPreset(next);

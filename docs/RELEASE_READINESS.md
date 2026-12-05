@@ -72,7 +72,7 @@ Full method: `docs/CURRENT_SQUADS.md`.
 | Target | Target | Actual |
 |---|---:|---:|
 | Players | 300 | **956** |
-| Useful club profiles | 100 | **401 routable / 227 indexable** |
+| Useful club profiles | 100 | **401 routable / 162 indexable** |
 | Leagues | 12 | **12** |
 | Original club guides | 40 | **46** |
 | Portraits | >90% | **98.4% (302/307)** |

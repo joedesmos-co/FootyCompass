@@ -211,7 +211,7 @@
   min-height: 40px;
   padding: 0 0.9rem;
   background: var(--club-primary, var(--accent));
-  color: #fff;
+  color: var(--club-ink, #fff);
   font-size: 0.77rem;
   font-weight: 700;
   text-decoration: none;
@@ -646,5 +646,105 @@
 
   .heroIdentity h1 {
     font-size: 1.9rem;
+  }
+}
+
+.cultureBlock {
+  margin-top: 0.75rem;
+  padding: 0.8rem;
+  border-left: 3px solid var(--club-primary, var(--accent));
+  background: var(--surface-soft);
+}
+
+.cultureBlock > span {
+  display: block;
+  color: var(--slate);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cultureBlock strong {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--font-condensed);
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.cultureBlock p {
+  margin-top: 0.25rem;
+  color: var(--slate);
+  font-size: 0.74rem;
+  line-height: 1.55;
+}
+
+.rivalryGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.rivalryGrid > div {
+  padding: 0.6rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.rivalryGrid strong {
+  font-size: 0.76rem;
+}
+
+.rivalryGrid p {
+  margin-top: 0.2rem;
+  color: var(--slate);
+  font-size: 0.68rem;
+  line-height: 1.5;
+}
+
+.xiActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.65rem;
+}
+
+.nextChallenge {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.15rem 0.5rem;
+  margin-top: 0.6rem;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
+.nextChallenge span {
+  grid-column: span 2;
+  color: var(--slate);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nextChallenge strong {
+  font-family: var(--font-condensed);
+  font-size: 1.15rem;
+}
+
+.nextChallenge a {
+  justify-self: end;
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 560px) {
+  .rivalryGrid {
+    grid-template-columns: 1fr;
   }
 }

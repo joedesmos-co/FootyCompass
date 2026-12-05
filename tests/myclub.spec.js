@@ -25,6 +25,9 @@ test.describe('my club', () => {
     await expect(page.getByRole('heading', { name: 'Arsenal' }).first()).toBeVisible();
     await expect(page.getByText(/verified squad players/i).first()).toBeVisible();
     await expect(page.getByText(/Club Mastery/i).first()).toBeVisible();
+    await expect(page.getByText('Traditions and rivalries').first()).toBeVisible();
+    await expect(page.getByRole('link', { name: /Build a current XI/i })).toBeVisible();
+    await expect(page.getByRole('link', { name: /Build a legends XI/i })).toBeVisible();
     await page.goto('/');
     await waitForApp(page);
     await page.getByRole('button', { name: 'Change' }).click();

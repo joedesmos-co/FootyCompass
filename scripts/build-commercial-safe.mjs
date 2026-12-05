@@ -28,6 +28,7 @@ for (const [live, safe] of FILES) {
 function regenerateRoutes() {
   spawnSync('node', ['scripts/build-routes.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-layout-index.mjs'], { stdio: 'inherit' });
+  spawnSync('node', ['scripts/build-player-stats-shards.mjs'], { stdio: 'inherit' });
 }
 try {
   regenerateRoutes();

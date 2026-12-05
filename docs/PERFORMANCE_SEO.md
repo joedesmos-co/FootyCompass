@@ -10,11 +10,12 @@ Build date: 3 December 2026. These are lab measurements from the static producti
 | `vendor-*.js` (React/router) | 258.0 KB | 82.0 KB |
 | `football-data-*.js` (route snapshot) | 2,573.4 KB | 352.1 KB |
 | `index-*.css` | 24.7 KB | 5.4 KB |
-| `PlayerPage-*.js` (lazy route chunk) | 4,332.8 KB | 290.8 KB |
+| `PlayerPage-*.js` (lazy route chunk) | 41.7 KB | 11.5 KB |
 | `ClubPage-*.js` (lazy route chunk) | 496.3 KB | 43.3 KB |
 | `squadProfiles-*.js` (lazy basic identities) | 1,476.3 KB | 59.5 KB |
+| `m-*.js` (example stats shard; one letter bucket) | 3,024.5 KB | 93.9 KB |
 
-The shared football-data chunk is the largest request on most pages. The PlayerPage chunk contains the generated statistical tables and is loaded only on player profiles. The app and vendor chunks are shared across the site.
+The shared football-data chunk is the largest request on most pages. The PlayerPage chunk is now only **41.7 KB**; its statistics are loaded as one letter-bucket shard for the player being opened. The app and vendor chunks are shared across the site.
 
 Other assets:
 
@@ -35,9 +36,9 @@ Measured with Playwright against the local static preview (Chromium, 1440×1000,
 |---|---:|---:|---:|---:|---:|
 | Home | ~56 ms | ~64 ms | ~60 ms | 25 | ~1.26 MB |
 | Player directory (first page) | ~36 ms | ~43 ms | ~56 ms | 79 | ~374 KB |
-| Player profile | ~33 ms | ~47 ms | ~60 ms | 28 | ~338 KB |
+| Player profile | ~37 ms | ~47 ms | ~60 ms | 28 | ~175 KB |
 | Club profile | ~12 ms | ~13 ms | ~36 ms | 35 | ~72 KB |
-| My Club | ~11 ms | ~13 ms | ~32 ms | 17 | ~7 KB |
+| My Club | ~7 ms | ~9 ms | ~24 ms | 17 | ~11 KB |
 | XI builder | ~43 ms | ~52 ms | ~64 ms | 31 | ~16 KB |
 | Club Mastery | ~37 ms | ~41 ms | ~64 ms | 29 | ~26 KB |
 | Sources | ~30 ms | ~31 ms | ~52 ms | 25 | ~4 KB |
@@ -51,8 +52,9 @@ Playwright Chromium, Pixel-class viewport, **Fast 3G (1.6 Mbps / 150 ms RTT)** a
 | Page | FCP | Load | Compressed transfer |
 |---|---:|---:|---:|
 | Home | ~848 ms | ~3.4 s | ~852 KB |
-| Player profile | ~460 ms | ~0.90 s | ~418 KB |
+| Player profile | ~528 ms | ~0.82 s | ~175 KB |
 | Club profile | ~444 ms | ~0.44 s | ~74 KB |
+| My Club | ~408 ms | ~0.41 s | ~11 KB |
 
 The home page remains the heaviest surface because of editorial photography; below-fold club photography is now lazy-loaded. Player pages no longer download the 1,144 basic squad identities unless the route is a basic identity profile.
 

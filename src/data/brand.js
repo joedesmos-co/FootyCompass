@@ -257,3 +257,20 @@ export function getPlayerColors(player, club) {
   const [primary, secondary] = FALLBACKS[hash(key) % FALLBACKS.length];
   return { primary, secondary, ink: getContrastInk(primary) };
 }
+
+function relativeLuminance(hex) {
+  if (!hex || !hex.startsWith('#')) return 0;
+  const value = hex.replace('#', '');
+  const [r, g, b] = [0, 2, 4].map((index) => {
+    const channel = parseInt(value.slice(index, index + 2), 16) / 255;
+    return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+export function getAccessibleInk(background, dark = '#000000', light = '#f4f4ed') {
+  const backgroundLuminance = relativeLuminance(background);
+  const darkContrast = (Math.max(backgroundLuminance, 0) + 0.05) / 0.05;
+  const lightContrast = (Math.max(relativeLuminance(light), backgroundLuminance) + 0.05) / (Math.min(relativeLuminance(light), backgroundLuminance) + 0.05);
+  return darkContrast >= 4.5 && darkContrast >= lightContrast ? dark : light;
+}

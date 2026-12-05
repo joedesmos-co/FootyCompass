@@ -33,7 +33,8 @@
     "data:commercial-safe": "node scripts/export-commercial-safe-data.mjs",
     "build:commercial-safe": "node scripts/build-commercial-safe.mjs",
     "data:layout-index": "node scripts/build-layout-index.mjs",
-    "data:stats:all": "node scripts/import-player-stats.mjs --all"
+    "data:stats:all": "node scripts/import-player-stats.mjs --all",
+    "data:stats-shards": "node scripts/build-player-stats-shards.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",

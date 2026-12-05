@@ -60,6 +60,13 @@ From `qa/profile-completeness.json`:
 - Duplicate season+club rows: **3** flagged, not merged.
 - Unreconciled league vs source-all-club totals: disclosed per season; the profile labels them **Source total · not reconciled**.
 
+## Delivery evidence
+
+- Private build: **2,616 routes / 1,215 indexable**; sitemap **1,215**.
+- Full Playwright matrix: **440 passed, 25 skipped, 0 failed across 465 cases**.
+- Static audit: **0 errors, 0 warnings, 116,367 links, 0 missing**; 0 duplicate titles/descriptions.
+- axe: **0 violations across 8 surfaces**.
+
 ## Commercial-safe build test
 
 A commercial-safe build was produced and tested independently: **1,472 routes / 1,211 indexable**, with **509 overlays, 60 official squads and 1,144 basic squad identities withheld**. The safe home page shows the Wikipedia all-competition Messi line (38/30/—), not the official 31/26/17; David Raya falls back to his Wikipedia table with no official minutes or clean sheets; Arsenal has no verified current squad; basic squad URLs return 404. Player profiles, clubs, portraits, Wikipedia statistics, games and the XI builder remain functional.

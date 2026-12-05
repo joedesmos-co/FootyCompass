@@ -20,13 +20,13 @@ import {
 } from '../lib/football.js';
 import {
   formatMetric,
-  getPlayerStats,
   getScope,
   getScopeOptions,
   getSeasonScope,
   hasVerifiedData,
   per90,
-} from '../lib/playerStats.js';
+} from '../lib/playerStatsMeta.js';
+import { loadPlayerStats } from '../lib/playerStatsShards.js';
 import { getPlayerCurrentClub } from '../lib/squads.js';
 import { getClubGuide } from '../content/articles.js';
 import styles from '../styles/player.module.css';
@@ -141,6 +141,8 @@ export default function PlayerPage() {
   const corePlayer = getPlayer(id);
   const [basicPlayer, setBasicPlayer] = useState(null);
   const [loading, setLoading] = useState(!corePlayer);
+  const [stats, setStats] = useState(null);
+  const [statsLoading, setStatsLoading] = useState(true);
 
   useEffect(() => {
     if (corePlayer) return undefined;
@@ -153,15 +155,30 @@ export default function PlayerPage() {
     return () => { alive = false; };
   }, [corePlayer, id]);
 
-  if (corePlayer) return <PlayerProfile player={corePlayer} />;
-  if (loading) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading squad identity…</p></div></div>;
+  useEffect(() => {
+    if (!corePlayer) {
+      setStats(null);
+      setStatsLoading(false);
+      return undefined;
+    }
+    let alive = true;
+    setStatsLoading(true);
+    loadPlayerStats(id).then((value) => {
+      if (!alive) return;
+      setStats(value);
+      setStatsLoading(false);
+    });
+    return () => { alive = false; };
+  }, [corePlayer, id]);
+
+  if (loading || statsLoading) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading player record…</p></div></div>;
+  if (corePlayer) return <PlayerProfile player={corePlayer} stats={stats} />;
   if (!basicPlayer) return <NotFoundPage />;
-  return <PlayerProfile player={basicPlayer} />;
+  return <PlayerProfile player={basicPlayer} stats={stats} />;
 }
 
-function PlayerProfile({ player }) {
+function PlayerProfile({ player, stats }) {
 
-  const stats = getPlayerStats(player.id);
   const [tab, setTab] = useState('overview');
   const [selectedSpellIndex, setSelectedSpellIndex] = useState(0);
   const [seasonId, setSeasonId] = useState(stats?.seasons?.[0]?.id || '');

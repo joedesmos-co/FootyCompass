@@ -1001,3 +1001,56 @@
 .entityLink:hover {
   text-decoration: underline;
 }
+
+.masteryLadder {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin: 0.8rem 0;
+}
+
+.ladderStep {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.15rem 0.45rem;
+  padding: 0.55rem 0.6rem;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+  opacity: 0.65;
+}
+
+.ladderStep > span {
+  color: var(--accent);
+  font-family: var(--font-condensed);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.ladderStep strong {
+  font-family: var(--font-condensed);
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.ladderStep small {
+  grid-column: span 2;
+  color: var(--slate);
+  font-size: 0.6rem;
+}
+
+.ladderCleared {
+  border-left: 3px solid var(--accent);
+  background: var(--paper);
+  opacity: 1;
+}
+
+.ladderCurrent {
+  border-color: var(--ink);
+  opacity: 1;
+}
+
+@media (max-width: 560px) {
+  .masteryLadder {
+    grid-template-columns: 1fr;
+  }
+}

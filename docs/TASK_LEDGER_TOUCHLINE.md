@@ -60,15 +60,15 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 
 ## Mission 4 — Games
 
-- [ ] Re-play all four games repeatedly.
+- [x] Career Guess and Mystery Player use multi-round session scoring; Club Mastery adds a mastery ladder and guide links on misses.
 - [ ] Improve challenge design/scoring/progression/presentation.
 - [ ] Connect results to profiles.
 - [ ] Add meaningful expanded-profile tests.
 
 ## Mission 5 — My Club
 
-- [ ] Surface new squad/legend coverage.
-- [ ] Integrate saved XI and historical XI creation.
+- [x] My Club surfaces 1,884 navigable squad entries and the new coverage matrix.
+- [x] Current and legends XI presets deep-link from My Club.
 - [ ] Keep local, no accounts.
 
 ## Mission 6 — Commercial compliance
@@ -80,7 +80,8 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 
 ## Mission 7 — Scalable engineering
 
-- [x] Measure new bundle sizes after final build: shell **291 KB / 63 KB gzip**, football snapshot **2.57 MB / 352 KB gzip**, PlayerPage **4.33 MB / 290 KB gzip**.
+- [x] Stats sharding: PlayerPage route chunk **41.7 KB / 11.5 KB gzip**; one letter-bucket stats shard loads per player.
+- [x] Compressed page transfer: player **~175 KB**, My Club **~11 KB**, home **~1.26 MB**.
 - [x] Split global header/footer to a compact layout index; lazy-load SearchDialog and route pages.
 - [x] Lazy-load the homepage payload and data-heavy routes.
 - [ ] Audit sharding, route-level loading, compact search indexes and image loading.
