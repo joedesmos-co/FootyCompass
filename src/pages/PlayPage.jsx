@@ -20,10 +20,10 @@ const GAMES = [
   {
     number: '02',
     title: 'Career Guess',
-    copy: 'Read a documented club career and name the player. Three difficulty levels, optional hints, fair answer matching.',
-    meta: '3 difficulty levels · 4–6 club clues',
-    to: '/play/career-guess',
-    label: 'Start a round',
+    copy: 'Take a five-round career challenge or switch to the original single-round game. Progressive clubs, fair scoring and a shareable final result.',
+    meta: '5 rounds · 3 attempts · early bonus',
+    to: '/play/career-guess/challenge',
+    label: 'Start the challenge',
   },
   {
     number: '03',
@@ -54,8 +54,8 @@ export default function PlayPage() {
   return (
     <>
       <Seo
-        title="Football games — Daily Challenge, Career Guess, Mystery Player and Club Mastery"
-        description="Four football games built from sourced data: a shared daily challenge, career guessing, progressive mystery clues and club-specific mastery. No fake questions or placeholder modes."
+        title="Football games — Daily Challenge, Career Challenge, Mystery Player and Club Mastery"
+        description="Four football games built from sourced data: a shared daily challenge, a five-round career challenge, progressive mystery clues and club-specific mastery. No fake questions or placeholder modes."
         path="/play"
         jsonLd={{
           '@context': 'https://schema.org',

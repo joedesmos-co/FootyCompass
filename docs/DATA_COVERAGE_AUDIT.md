@@ -12,7 +12,7 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs
 | Indexable club profiles | **164** | 100 | Met |
 | League profiles | **12** | 12 | Met |
 | Original club fan guides | **46** | 40 | Met |
-| Player portraits | **897 / 1,176 (76.3%)** | >90% | Below target |
+| Player portraits | **953 / 1,176 (81.0%)** | >90% | Below target |
 | Players with sourced career tables | **984 / 1,176 (83.7%)** | >90% | Below target |
 | International totals | **602** | — | 574 without a compatible total row |
 | Season rows | **12,734** | — | 2,830 rows carry source-only competition columns |
@@ -21,7 +21,7 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs
 | Club profiles with stadium photo | **79 accepted venue photographs overall** | — | Free licences do not resolve stadium marks |
 | Official club crests | **0** | 0 | Permission unresolved; original colour marks used |
 
-The career graph contains **1,050 clubs**, **12 leagues** and **5,036 documented club spells**. The full graph is larger than the indexable club set; thin clubs remain available through player timelines but are not given standalone indexable profiles.
+The career graph contains **1,048 clubs** (977 with a route), **12 leagues** and **5,036 documented club spells**. The full graph is larger than the indexable club set; thin clubs remain available through player timelines but are not given standalone indexable profiles.
 
 ## Player identity and biography
 
@@ -34,8 +34,8 @@ The career graph contains **1,050 clubs**, **12 leagues** and **5,036 documented
 
 ### Player portraits
 
-- **897 accepted portraits**, each linked to the player’s Wikidata QID.
-- **279 core players are missing a portrait**, shown with the original type fallback. The main causes are licence/MIME rejection, unsuitable source images and no Commons portrait.
+- **953 accepted portraits**, each linked to the player’s Wikidata QID or Wikipedia page image and a Commons licence.
+- **223 core players are missing a portrait**, shown with the original type fallback. The main causes are no Commons page image, licence/MIME rejection or an unsuitable source image.
 - Portraits use Wikimedia thumbnails up to 640px, with a 240px minimum source dimension. 96px thumbnails are generated for directory lists.
 - Author and licence appear under the portrait; the manifest stores the Commons title, source URL, dimensions, licence and review status.
 - Personality rights remain separate from copyright. No endorsement is implied.

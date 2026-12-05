@@ -2,11 +2,14 @@ import { Link } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import SearchBar from '../components/ui/SearchBar.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
-import { getClub, getClubPlayers, getClubProfileClubs, getDatasetStats, getPlayer, players } from '../lib/football.js';
+import PlayerPortrait from '../components/ui/PlayerPortrait.jsx';
+import { findConnection, getClub, getClubPlayers, getClubProfileClubs, getDatasetStats, getLeagueClubs, getLeaguePlayers, getPlayer, leagues, players } from '../lib/football.js';
 import homeSpotlight from '../data/homeSpotlight.json';
 import coverage from '../data/coverageSummary.json';
 import MyClubCard from '../components/football/MyClubCard.jsx';
 import { getFormation } from '../lib/formations.js';
+import { getLegendsForClub, getVerifiedSquad } from '../lib/squads.js';
+import { getUtcDateKey } from '../lib/games.js';
 import { clubGuides, historyFeatures, beginnerGuides } from '../content/articles.js';
 import styles from '../styles/home.module.css';
 
@@ -48,6 +51,44 @@ export default function HomePage() {
     .filter(Boolean)
     .sort((a, b) => b.span - a.span || a.player.name.localeCompare(b.player.name))[0];
   const deepestClub = [...getClubProfileClubs()].sort((a, b) => (b.playerCount || 0) - (a.playerCount || 0) || a.name.localeCompare(b.name))[0];
+  const dailyKey = getUtcDateKey();
+  const dailySeed = [...dailyKey].reduce((total, char) => total + char.charCodeAt(0), 0);
+  const dailyPool = [
+    'erling-haaland', 'lamine-yamal', 'marta', 'bukayo-saka', 'jude-bellingham',
+    'aitana-bonmati', 'kylian-mbappe', 'mohamed-salah', 'sam-kerr', 'pedri',
+    'vinicius-junior', 'william-saliba', 'david-raya', 'harry-kane',
+  ].map(getPlayer).filter((player) => player && player.spells?.length >= 2);
+  const dailyPlayer = dailyPool.length ? dailyPool[dailySeed % dailyPool.length] : null;
+  const connectionPairs = [
+    ['lionel-messi', 'cristiano-ronaldo'],
+    ['lionel-messi', 'erling-haaland'],
+    ['lionel-messi', 'mohamed-salah'],
+    ['lamine-yamal', 'kylian-mbappe'],
+    ['bukayo-saka', 'jude-bellingham'],
+    ['marta', 'sam-kerr'],
+  ];
+  const dailyConnection = connectionPairs
+    .map((_, offset) => connectionPairs[(dailySeed + offset) % connectionPairs.length])
+    .map(([a, b]) => findConnection(a, b))
+    .find((result) => result?.type === 'two-step') || null;
+  const squadClubs = getClubProfileClubs().filter((club) => getVerifiedSquad(club.id));
+  const dailyClub = squadClubs.length ? squadClubs[dailySeed % squadClubs.length] : null;
+  const dailyLegends = dailyClub ? getLegendsForClub(dailyClub.id).slice(0, 1) : [];
+  const leagueAtlas = ['premier-league', 'la-liga', 'bundesliga', 'ligue-1', 'serie-a', 'mls']
+    .map((id) => {
+      const league = leagues.find((item) => item.id === id);
+      if (!league) return null;
+      const leagueClubs = getLeagueClubs(league);
+      return {
+        id: league.id,
+        name: league.name,
+        country: league.country,
+        clubs: leagueClubs.length,
+        squads: leagueClubs.filter((club) => getVerifiedSquad(club.id)).length,
+        players: getLeaguePlayers(league).length,
+      };
+    })
+    .filter(Boolean);
   const paths = [
     { label: 'Players', to: '/explore/players', meta: `${stats.players} careers`, copy: 'Browse sourced careers, clubs and positions.' },
     { label: 'Clubs', to: '/explore/clubs', meta: `${stats.clubs} profiles`, copy: 'Identity, grounds, honours and the players in coverage.' },
@@ -124,6 +165,63 @@ export default function HomePage() {
       <section className={styles.myClubSection}>
         <div className="container">
           <MyClubCard />
+        </div>
+      </section>
+
+      <section className={styles.dailySection}>
+        <div className="container">
+          <div className={styles.sectionIntro}>
+            <div><span className="eyebrow">Today at FootyCompass</span><h2>Three things worth following.</h2></div>
+            <p>A daily player, a real connection and a club with a verified squad. Every entry opens into the sourced record.</p>
+          </div>
+          <div className={styles.dailyGrid}>
+            {dailyPlayer ? (
+              <Link to={`/players/${dailyPlayer.id}`} className={styles.dailyPlayer}>
+                <div className={styles.dailyPortrait}><PlayerPortrait player={dailyPlayer} size="profile" /></div>
+                <div className={styles.dailyCopy}>
+                  <span className={styles.dailyLabel}>Player to follow</span>
+                  <h3>{dailyPlayer.name}</h3>
+                  <p>{dailyPlayer.nationality} · {dailyPlayer.role} · {dailyPlayer.spells.length} documented clubs</p>
+                  <div className={styles.dailyPath}>{dailyPlayer.spells.slice(-4).map((spell) => <span key={`${spell.clubId}-${spell.start}`}>{spell.clubName}</span>)}</div>
+                  <strong>Open the career file →</strong>
+                </div>
+              </Link>
+            ) : null}
+            {dailyConnection ? (
+              <Link to={`/connections?player=${dailyConnection.a.id}`} className={styles.dailyConnection}>
+                <span className={styles.dailyLabel}>Connection to trace</span>
+                <div className={styles.connectionNames}><strong>{dailyConnection.a.name}</strong><span>↔</span><strong>{dailyConnection.b.name}</strong></div>
+                <p>Linked through <b>{dailyConnection.via.name}</b> via {dailyConnection.aClub} and {dailyConnection.bClub}.</p>
+                <span className={styles.connectionFoot}>Trace the network →</span>
+              </Link>
+            ) : null}
+            {dailyClub ? (
+              <Link to={`/clubs/${dailyClub.id}`} className={styles.dailyClub}>
+                <div className={styles.dailyClubTop}><ClubMark club={dailyClub} size={56} /><span className={styles.dailyLabel}>Club to explore</span></div>
+                <h3>{dailyClub.name}</h3>
+                <p>{getVerifiedSquad(dailyClub.id)?.players.length || 0} verified current players · {dailyClub.playerCount} in career coverage</p>
+                {dailyLegends[0]?.player ? <div className={styles.dailyLegend}><span>Legend file</span><strong>{dailyLegends[0].player.name}</strong></div> : null}
+                <strong>Open the clubhouse →</strong>
+              </Link>
+            ) : null}
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.atlasSection}>
+        <div className="container">
+          <div className={styles.atlasHead}><div><span className="eyebrow">Football atlas</span><h2>Where the coverage actually is.</h2></div><Link to="/explore/leagues" className={styles.plainLink}>All leagues →</Link></div>
+          <div className={styles.atlasGrid}>
+            {leagueAtlas.map((league) => (
+              <Link key={league.id} to={`/leagues/${league.id}`} className={styles.atlasCard}>
+                <span className={styles.atlasCountry}>{league.country || 'International'}</span>
+                <strong>{league.name}</strong>
+                <div className={styles.atlasMeta}><span>{league.clubs} clubs</span><span>{league.squads} verified squads</span><span>{league.players} players</span></div>
+                <div className={styles.atlasBar} aria-hidden="true"><span style={{ width: `${league.clubs ? Math.round((league.squads / league.clubs) * 100) : 0}%` }} /></div>
+                <small>{league.clubs ? Math.round((league.squads / league.clubs) * 100) : 0}% of clubs with a dated squad</small>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

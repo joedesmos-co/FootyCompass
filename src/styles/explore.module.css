@@ -657,3 +657,62 @@
   content-visibility: auto;
   contain-intrinsic-size: 88px;
 }
+
+.viewToggle {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
+.viewButton,
+.viewActive {
+  min-height: 2.35rem;
+  padding: 0 0.75rem;
+  border: 0;
+  background: transparent;
+  color: var(--slate);
+  font: inherit;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.viewActive {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.playerCardGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+@media (max-width: 1100px) {
+  .playerCardGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .playerCardGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .playerCardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .viewToggle {
+    width: 100%;
+  }
+
+  .viewButton,
+  .viewActive {
+    flex: 1;
+  }
+}

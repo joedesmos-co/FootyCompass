@@ -1,6 +1,6 @@
 # Player statistics audit
 
-Generated: 2026-12-05T02:25:27.231Z
+Generated: 2026-12-05T12:49:05.775Z
 
 ## Totals
 
@@ -20,7 +20,8 @@ Generated: 2026-12-05T02:25:27.231Z
 - Scope mismatches (sum of components vs source total): 0
 - Latest-season club vs dataset last-club differences: 117
 - Verified current club vs latest-season club differences: 40
-- Duplicate season+club keys: 3
+- Duplicate season+club keys: 0
+- Same season+club split across competitions (quarantined as separate rows): 3
 - Suspicious rows (goals with zero appearances): 6
 - Verified league overlays that no longer sum to the source all-club total: 439
 

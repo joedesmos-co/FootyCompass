@@ -668,3 +668,8 @@
     font-size: 1.25rem;
   }
 }
+
+/* The playable-prototype band reuses the light brief card inside the dark notes section. */
+.notes .brief .eyebrow {
+  color: #0a1f3d;
+}

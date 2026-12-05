@@ -19,13 +19,13 @@ No Transfermarkt, Getty, Shutterstock, FotMob, EA/FC, club-site or search-engine
 |---|---|
 | Core players | 1,176 |
 | Club profiles (indexable) | 164 |
-| Clubs in the full career graph | 1,050 |
+| Clubs in the full career graph | 1,048 |
 | Leagues profiled | 12 |
 | Documented club spells | 5,036 |
 | Women players | 35 |
 | Original articles | 60 (46 club guides, 6 history, 8 beginner) |
-| Indexable routes | 1,437 |
-| Total prerendered routes | 2,679 |
+| Indexable routes | 1,438 |
+| Total prerendered routes | 3,197 |
 | Overlapping spells flagged | 264 |
 | Conflicting source statements excluded | 3 |
 | Club-season records | 130 clubs / 30,515 matches |

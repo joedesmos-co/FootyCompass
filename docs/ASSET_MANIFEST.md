@@ -76,7 +76,7 @@ Two maintainable manifests extend the approved production imagery:
 
 | Manifest | Assets | Policy |
 |---|---|---|
-| `src/data/playerPortraits.json` + `public/images/players/` | 897 portraits for 1,176 core players (76.3%); every accepted portrait has a 96px directory thumbnail in `public/images/players/thumbs/` | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; max 640px local JPEG; 96px thumbnails for lists; 240px minimum source dimension; per-profile credit |
+| `src/data/playerPortraits.json` + `public/images/players/` | 953 portraits for 1,176 core players (81.0%); every accepted portrait has a 96px directory thumbnail in `public/images/players/thumbs/` | Wikidata P18 identity; Commons raster source; CC0/PD/CC BY/CC BY-SA only; max 640px local JPEG; 96px thumbnails for lists; 240px minimum source dimension; per-profile credit |
 | `src/data/stadiumPhotos.json` + `public/images/stadiums/` | 79 stadium/venue photographs, covering 55 of 125 indexable club profiles | Wikidata P115 home venue then P18; same licence policy; manual rejection of historical/wrong venue images; club caption credit |
 
 ### Acquisition scripts

@@ -37,6 +37,7 @@ const report = {
   latestClubMismatches: [],
   currentClubMismatches: [],
   duplicateRows: [],
+  splitSeasonRows: [],
   suspiciousRows: [],
   overlayMismatches: [],
   officialOverlays: [],
@@ -80,7 +81,15 @@ for (const player of dataset.players) {
   for (const row of stats.seasons || []) {
     report.totals.seasonRows += 1;
     const key = `${player.id}|${row.season}|${row.club}`;
-    if (seenKeys.has(key)) report.duplicateRows.push(key);
+    if (seenKeys.has(key)) {
+      const competition = row.competition || row.league?.name || null;
+      const previous = report.splitSeasonRows.find((item) => item.key === key);
+      if (previous) {
+        if (competition && !previous.competitions.includes(competition)) previous.competitions.push(competition);
+      } else {
+        report.splitSeasonRows.push({ key, playerId: player.id, name: player.name, season: row.season, club: row.club, competitions: competition ? [competition] : [] });
+      }
+    }
     seenKeys.add(key);
     const league = row.league || {};
     const cup = row.cup || {};
@@ -150,6 +159,7 @@ const lines = [
   `- Latest-season club vs dataset last-club differences: ${output.latestClubMismatches.length}`,
   `- Verified current club vs latest-season club differences: ${output.currentClubMismatches.length}`,
   `- Duplicate season+club keys: ${output.duplicateRows.length}`,
+  `- Same season+club split across competitions (quarantined as separate rows): ${output.splitSeasonRows.length}`,
   `- Suspicious rows (goals with zero appearances): ${output.suspiciousRows.length}
 - Verified league overlays that no longer sum to the source all-club total: ${output.overlayMismatches.length}`,
   '',
@@ -169,4 +179,4 @@ const lines = [
 ];
 fs.writeFileSync('docs/STATISTICS_AUDIT.md', `${lines.join('\n')}\n`);
 console.log(JSON.stringify(output.totals, null, 2));
-console.log(`Scope mismatches: ${output.scopeIssues.length}; missing: ${output.missing.length}; duplicate rows: ${output.duplicateRows.length}`);
+console.log(`Scope mismatches: ${output.scopeIssues.length}; missing: ${output.missing.length}; duplicate rows: ${output.duplicateRows.length}; split competition rows: ${output.splitSeasonRows.length}`);

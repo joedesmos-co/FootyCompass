@@ -72,10 +72,10 @@ Full method: `docs/CURRENT_SQUADS.md`.
 | Target | Target | Actual |
 |---|---:|---:|
 | Players | 300 | **1,176** |
-| Useful club profiles | 100 | **464 routable / 164 indexable** |
+| Useful club profiles | 100 | **977 routable / 164 indexable** |
 | Leagues | 12 | **12** |
 | Original club guides | 40 | **46** |
-| Portraits | >90% | **76.3% (897/1,176 core; 100% of the pre-expansion cohort)** |
+| Portraits | >90% | **81.0% (953/1,176 core)** |
 | Sourced career tables | >90% | **83.7% (984/1,176 core)** |
 | Current squads | 60 | **60 clubs / 1,884 entries** |
 | Curated legends lists | >34 | **47 clubs / 182 entries** |
@@ -85,10 +85,10 @@ Full method: `docs/CURRENT_SQUADS.md`.
 
 | Check | Result |
 |---|---|
-| Production build | **2,679 routes, 1,437 indexable** |
-| Commercial-safe build | **1,755 routes, 1,433 indexable**; withholds 983 overlays, 60 squads and 924 basic identities |
-| Full Playwright matrix | **460 passed, 25 skipped, 0 failed across 485 cases and five projects** |
-| Static site audit | **0 errors, 0 warnings**, 118,896 internal links, 0 missing, 170 external links |
+| Production build | **3,197 routes, 1,437 indexable** |
+| Commercial-safe build | **2,273 routes, 1,434 indexable**; withholds 983 overlays, 60 squads and 924 basic identities |
+| Full Playwright matrix | **515 passed, 25 skipped, 0 failed across 540 cases and five projects** |
+| Static site audit | **0 errors, 0 warnings**, 139,051 internal links, 0 missing, 170 external links, 0 duplicate titles/descriptions |
 | Duplicate titles / descriptions | 0 / 0 |
 | JSON-LD errors | 0 |
 | axe-core | 0 WCAG A/AA violations across 8 surfaces |
@@ -110,8 +110,8 @@ The 25 skips are intentional device/feature conditionals (touch-only, browser-sp
 
 1. **689 core players have an official overlay; 90 still have neither a compatible table nor an overlay.** Official coverage remains strongest in the Premier League and La Liga. Missing metrics are shown as dashes, not zeros.
 2. **192 players have no compatible Wikipedia career table**; 984 do, and 204 were added in the final enrichment pass.
-3. **279 core players have no accepted portrait**; the rest use an original type fallback.
-4. **Current squads cover 60 clubs.** The other indexable clubs are labelled unverified.
+3. **223 core players have no accepted portrait**; the rest use an original type fallback.
+4. **Current squads cover 60 clubs.** The other 919 routable clubs are labelled unverified or limited coverage.
 5. **Legends lists cover 47 clubs.** Other clubs show a clear “not yet curated” state.
 6. **36 of the 164 indexable club profiles have no mapped OpenFootball season record.**
 7. **85 of the 164 indexable club profiles have no stadium photograph.**

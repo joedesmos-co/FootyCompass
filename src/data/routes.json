@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T03:17:45.126Z",
+  "generatedAt": "2026-12-05T13:40:18.493Z",
   "dataAsOf": "2026-11-29",
-  "total": 2679,
-  "indexable": 1437,
+  "total": 3197,
+  "indexable": 1438,
   "routes": [
     {
       "path": "/",
@@ -67,6 +67,12 @@
     },
     {
       "path": "/play/career-guess",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "game"
+    },
+    {
+      "path": "/play/career-guess/challenge",
       "priority": 0.8,
       "changefreq": "monthly",
       "type": "game"
@@ -275,6 +281,34 @@
     },
     {
       "path": "/design-lab/culture/xi",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/broadcast",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/collection",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/culture-proof",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/connections",
       "priority": 0.01,
       "changefreq": "yearly",
       "type": "design-lab",
@@ -13868,6 +13902,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/molde",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/red-bull-salzburg",
       "priority": 0.8,
       "changefreq": "monthly",
@@ -13908,6 +13949,13 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/al-mokawloon-al-arab",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/chelsea",
@@ -14029,11 +14077,39 @@
       "indexable": true
     },
     {
+      "path": "/clubs/lech-poznan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/znicz-pruszkow",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/chicago-fire",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/hsk-zrinjski-mostar",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/nk-inter-zapresic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/gnk-dinamo-zagreb",
@@ -14148,6 +14224,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/emirates-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/al-sadd",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -14157,6 +14240,13 @@
     {
       "path": "/clubs/real-zaragoza",
       "priority": 0.8,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bahia",
+      "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
       "indexable": false
@@ -14400,6 +14490,20 @@
       "indexable": true
     },
     {
+      "path": "/clubs/olhanense",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/u-d-leiria",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/rio-ave",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -14414,7 +14518,35 @@
       "indexable": false
     },
     {
+      "path": "/clubs/lokomotiv-moscow",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dinamo-tbilisi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/rustavi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rubin-kazan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dinamo-batumi",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14470,6 +14602,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/queretaro",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/fluminense",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -14477,11 +14616,25 @@
       "indexable": true
     },
     {
+      "path": "/clubs/ravenna-sport",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/valencia",
       "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/america",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/fort-lauderdale-strikers",
@@ -14498,7 +14651,35 @@
       "indexable": true
     },
     {
+      "path": "/clubs/adelaide-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/olympiacos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/mogi-mirim-esporte-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/associacao-desportiva-sao-caetano",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/aek-athens",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14517,6 +14698,34 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/bunyodkor",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/santa-cruz-futebol-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kabuscorp",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/paulista-futebol-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/cannes",
@@ -14589,6 +14798,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/hfc-haarlem",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/feyenoord",
       "priority": 0.8,
       "changefreq": "monthly",
@@ -14603,7 +14819,21 @@
       "indexable": true
     },
     {
+      "path": "/clubs/washington-diplomats",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/los-angeles-aztecs",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tsv-1861-nordlingen",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14615,6 +14845,13 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/08-homburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/lazio",
@@ -14673,7 +14910,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/sydney",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/padova",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dukla-prague",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14688,6 +14939,13 @@
     },
     {
       "path": "/clubs/viktoria-plzen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dukla-prague-q2757426",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14743,6 +15001,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/konyaspor",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/qatar",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -14762,6 +15027,13 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/shanghai-shenhua",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/le-mans",
@@ -14785,7 +15057,105 @@
       "indexable": false
     },
     {
+      "path": "/clubs/levallois",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bong-range-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/mighty-barrolle",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/invincible-eleven",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tonnerre-yaounde",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/al-jazira-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/k-s-k-beveren",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/metalurh-donetsk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/qingdao",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/asec-mimosas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/boston-minutemen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/toronto-blizzard",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/las-vegas-quicksilvers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/u-i-tomar",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/new-jersey-americans",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14799,11 +15169,25 @@
       "indexable": false
     },
     {
+      "path": "/clubs/club-atletico-talleres-de-remedios-de-escalada",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/club-atletico-river-plate",
       "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/al-arabi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/club-atletico-independiente",
@@ -14827,11 +15211,25 @@
       "indexable": false
     },
     {
+      "path": "/clubs/melbourne-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/sd-eibar",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/antiguoko",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/stade-malherbe-caen",
@@ -14862,6 +15260,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/pedrabranca-futebol-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/dinamo-moscow",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -14870,6 +15275,13 @@
     },
     {
       "path": "/clubs/esporte-clube-juventude",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/uniao-sao-joao-e-c",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14890,7 +15302,21 @@
       "indexable": true
     },
     {
+      "path": "/clubs/kispest-honved",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/millonarios",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/club-atletico-huracan",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14911,6 +15337,20 @@
       "indexable": false
     },
     {
+      "path": "/clubs/associacao-atletica-portuguesa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/olaria-atletico-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/kashima-antlers",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -14925,6 +15365,41 @@
       "indexable": false
     },
     {
+      "path": "/clubs/hvidovre",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/gladsaxe-hero",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hong-kong-rangers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/nuneaton-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sea-bee",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/hibernian",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -14932,7 +15407,35 @@
       "indexable": true
     },
     {
+      "path": "/clubs/tobermore-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/cork-celtic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/stockport-county",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dunstable-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/jewish-guild",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -14946,11 +15449,25 @@
       "indexable": true
     },
     {
+      "path": "/clubs/queensland-lions",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/fulham",
       "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/san-jose-earthquakes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/san-jose-earthquakes-q575370",
@@ -14974,11 +15491,32 @@
       "indexable": true
     },
     {
+      "path": "/clubs/nimes-olympique",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/leeds-united",
       "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/martigues",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vicenza",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/bologna-1909",
@@ -15002,7 +15540,21 @@
       "indexable": true
     },
     {
+      "path": "/clubs/den-bosch",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/ad-fafe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kjobenhavns-boldklub",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15016,6 +15568,34 @@
       "indexable": false
     },
     {
+      "path": "/clubs/hogaborgs",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/helsingborgs",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/raa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/los-angeles-sol",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/gold-pride",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15023,7 +15603,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/santos-q1321034",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/rosengard",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/umea-ik-q20792292",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15077,6 +15671,13 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/philadelphia-independence",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/sydney-q15649515",
@@ -15142,6 +15743,27 @@
       "indexable": true
     },
     {
+      "path": "/clubs/levante-women",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/london-city-lionesses",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/manchester-city-w",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/liverpool-women",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15156,6 +15778,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/everton-women",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/hacken-ff",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15164,6 +15793,41 @@
     },
     {
       "path": "/clubs/atlanta-beat",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/saint-louis-athletica",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/philadelphia-charge",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/nottingham-forest-women",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/doncaster-rovers-belles-l",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bristol-city-w",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15212,6 +15876,20 @@
       "indexable": false
     },
     {
+      "path": "/clubs/c-a-rentistas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/boston-river",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/club-atletico-penarol",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15254,6 +15932,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/audax-sao-paulo-esporte-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/aik-fotboll",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15262,6 +15947,13 @@
     },
     {
       "path": "/clubs/exeter-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/weston-super-mare-a",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15310,6 +16002,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/beerschot",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/empoli",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15346,6 +16045,13 @@
     },
     {
       "path": "/clubs/palermo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/instituto-atletico-central-cordoba",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15394,7 +16100,28 @@
       "indexable": true
     },
     {
+      "path": "/clubs/bastia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/persib-bandung",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/panathinaikos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/s-bail",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15415,6 +16142,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/borussia-neunkirchen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/eintracht-frankfurt",
       "priority": 0.8,
       "changefreq": "monthly",
@@ -15422,7 +16156,35 @@
       "indexable": true
     },
     {
+      "path": "/clubs/pfc-cska-sofia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kashiwa-reysol",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/fcsb",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sportul-studentesc-bucuresti",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/farul-constanta",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15434,6 +16196,20 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/brandsen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/coronel-bolognesi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/genoa",
@@ -15448,6 +16224,27 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/tampa-bay-mutiny",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/miami-fusion",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/deportivo-independiente-medellin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/colorado-rapids",
@@ -15471,7 +16268,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/deportivo-la-coruna-brasil-futebol-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/sagan-tosu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/figueirense-futebol-clube",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15492,6 +16303,34 @@
       "indexable": true
     },
     {
+      "path": "/clubs/quimper-kerfeunteun",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/al-shamal-sports-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/stocksbridge-park-steels",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/halifax-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/fleetwood-town",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15500,6 +16339,27 @@
     },
     {
       "path": "/clubs/us-cremonese",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sgs-essen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kkpk-medyk-konin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/atletico-de-madrid-femenino",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15518,6 +16378,41 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/washington-spirit",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rivers-angels",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/robo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dalian-quanjian",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bay",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/brommapojkarna",
@@ -15541,6 +16436,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/oxford-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/rotherham-united",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15553,6 +16455,13 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/club-atletico-belgrano",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/atalanta",
@@ -15569,7 +16478,42 @@
       "indexable": false
     },
     {
+      "path": "/clubs/al-diriyah-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/barranquilla",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/charlton-athletic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/pacos-de-ferreira",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/corvinul-hunedoara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/al-hilal-club",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15611,6 +16555,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/cruz-azul",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/club-america",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15646,7 +16597,28 @@
       "indexable": false
     },
     {
+      "path": "/clubs/waterford-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/melbourne-victory",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/san-antonio-thunder",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/seattle-sounders",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15667,11 +16639,32 @@
       "indexable": false
     },
     {
+      "path": "/clubs/nagoya-grampus",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/middlesbrough",
       "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/boston-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/gansu-tianma",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/rangers",
@@ -15695,7 +16688,70 @@
       "indexable": true
     },
     {
+      "path": "/clubs/chemnitzer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/stuttgarter-kickers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/orange-county-blue-star",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/istanbul-basaksehir-f-k",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/grc-groningen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vv-noordwijk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/al-gharafa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/south-jersey-banshees",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/new-jersey-wildcats",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/houston-dash",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15709,7 +16765,35 @@
       "indexable": false
     },
     {
+      "path": "/clubs/west-coast",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/san-diego-wave",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vancouver-whitecaps-q3567798",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/1-ffc-frankfurt",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/carolina-courage",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15723,6 +16807,20 @@
       "indexable": false
     },
     {
+      "path": "/clubs/hoffenheim-q15849946",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/djurgardens-dam",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/1-nurnberg",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15730,7 +16828,42 @@
       "indexable": true
     },
     {
+      "path": "/clubs/wacker-munchen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/brisbane-roar",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/brisbane-roar-q839997",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/1-nurnberg-women",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/fcr-2001-duisburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/en-avant-guingamp",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15751,6 +16884,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/rot-weiss-ahlen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/liefering",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15763,6 +16903,13 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/al-duhail",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/wydad-athletic-club",
@@ -15800,6 +16947,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/al-qadsiah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/reims",
       "priority": 0.8,
       "changefreq": "monthly",
@@ -15807,7 +16961,28 @@
       "indexable": true
     },
     {
+      "path": "/clubs/cherbourg-football",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/volendam",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/queens-park",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dundee-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15828,7 +17003,42 @@
       "indexable": true
     },
     {
+      "path": "/clubs/club-atletico-platense",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/hercules",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/pune-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/baniyas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/goa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/us-marocaine-casablanca",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15843,6 +17053,13 @@
     },
     {
       "path": "/clubs/gimnastic-de-tarragona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/western-sydney-wanderers",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15877,11 +17094,46 @@
       "indexable": false
     },
     {
+      "path": "/clubs/al-ahli-q284452",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dorados-de-sinaloa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/venezia",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/adana-demirspor",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/estrela-da-amadora",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/aktobe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/c-s-maritimo",
@@ -15898,6 +17150,20 @@
       "indexable": false
     },
     {
+      "path": "/clubs/cobreloa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/club-universidad-de-chile",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/cerezo-osaka",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15905,7 +17171,35 @@
       "indexable": false
     },
     {
+      "path": "/clubs/mumbai-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kitchee",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/c-a-cerro",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/club-atletico-velez-sarsfield",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/q8343694",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15926,6 +17220,27 @@
       "indexable": false
     },
     {
+      "path": "/clubs/san-diego-sockers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/atlante",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/linz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/lask-linz",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15940,6 +17255,41 @@
       "indexable": false
     },
     {
+      "path": "/clubs/c-d-guadalajara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/atletico-dallas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/portsmouth",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/heerenveen-vrouwen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vvv-venlo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/standard-liege",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -15948,6 +17298,20 @@
     },
     {
       "path": "/clubs/paris-saint-germain-feminine",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/central-coast-mariners",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/canberra-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -15989,7 +17353,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/burgos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/c-d-tenerife",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ska-1938",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16003,6 +17381,34 @@
       "indexable": true
     },
     {
+      "path": "/clubs/hb-koge",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ks-lechia-gdan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/zag-ebie-lubin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/pogon-szczecin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/new-england-revolution",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16011,6 +17417,13 @@
     },
     {
       "path": "/clubs/wycombe-wanderers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/torquay-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16031,6 +17444,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/ardoi-fe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/ipswich-town",
       "priority": 0.8,
       "changefreq": "monthly",
@@ -16038,7 +17458,28 @@
       "indexable": true
     },
     {
+      "path": "/clubs/beti-kozkor-ke",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/royal-excel-mouscron",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dinamo-bucharest",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/pfc-cska-moscow",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16060,6 +17501,76 @@
     },
     {
       "path": "/clubs/chesterfield",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/udc-chantrea",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/grodig",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/floridsdorfer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rosenborg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bodo-glimt",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/esperance-sportive-de-tunis",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/stade-tunisien",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sfax-railways-sports",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/js-kairouan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/club-africain",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16101,6 +17612,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/sd-amorebieta",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/elche",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16129,6 +17647,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/san-marino",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/eldense",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16137,6 +17662,13 @@
     },
     {
       "path": "/clubs/sint-truidense-v-v",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/football-bourg-en-bresse-peronnas-01",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16157,6 +17689,27 @@
       "indexable": false
     },
     {
+      "path": "/clubs/nk-lokomotiva",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hnk-rijeka",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/boavista",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/newport-county-a",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16164,7 +17717,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/bath-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/bristol-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ssv-jeddeloh",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16234,7 +17801,28 @@
       "indexable": false
     },
     {
+      "path": "/clubs/gornik-zabrze",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/n-e-c",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/zenit-saint-petersburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tianjin-tianhai",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16262,6 +17850,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/peterborough-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/sd-beasain",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16283,6 +17878,20 @@
       "indexable": false
     },
     {
+      "path": "/clubs/roda",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/jura-sud-foot",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/u-s-salernitana-1919",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16290,7 +17899,70 @@
       "indexable": false
     },
     {
+      "path": "/clubs/p-v-oyonnax",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/el-ejido-2012",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kettering-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tamworth",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/us-livorno-1915",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/modena",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/viareggio",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/delfino-pescara-1936",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/monza",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/torre-levante",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16311,6 +17983,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/paderborn-07",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/barnsley",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16318,7 +17997,35 @@
       "indexable": false
     },
     {
+      "path": "/clubs/horsens",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/paok",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/darmstadt-98",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/c-a-bella-vista",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/america-de-cali",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16333,6 +18040,20 @@
     },
     {
       "path": "/clubs/watford",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/columbus-crew",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/yeovil-town",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16360,6 +18081,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/gnk-dinamo-zagreb-academy",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/shrewsbury-town",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16367,7 +18095,63 @@
       "indexable": false
     },
     {
+      "path": "/clubs/gold-eagles",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/skiljebo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/portland-timbers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/southport",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/k-w-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/forward-madison",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/san-antonio",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/grimsby-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/wiener-neustadt",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16395,7 +18179,91 @@
       "indexable": false
     },
     {
+      "path": "/clubs/meppen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tsv-havelse",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/sparta-rotterdam",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/lubeck",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vfr-neumunster",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/javor-ivanjica",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/panetolikos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/club-libertad",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sk-slovan-bratislava",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/teplice",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/usti-nad-labem",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/zeljeznicar-sarajevo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/leixoes",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16423,6 +18291,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/bursaspor",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/nac-breda",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16444,6 +18319,13 @@
       "indexable": true
     },
     {
+      "path": "/clubs/st-gallen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/freiburg",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16452,6 +18334,20 @@
     },
     {
       "path": "/clubs/spezia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bohemian",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rodez-af",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16472,7 +18368,70 @@
       "indexable": false
     },
     {
+      "path": "/clubs/bfc-preussen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/lichtenrader-bc-25",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/wil-1900",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/d-c-verbania",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/aurora-pro-patria-1919",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/frosinone",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/s-d-saluzzo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/us-alessandria-1912",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/osnabruck",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/linares-deportivo",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16486,7 +18445,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/holstein-kiel",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/tsv-1860-munchen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rfc-seraing",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16500,7 +18473,63 @@
       "indexable": true
     },
     {
+      "path": "/clubs/deportivo-maldonado",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/k-eupen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/iberia-1999",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/peralada",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/lokomotivi-tbilisi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/touring-kirol-elkartea",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/q8347095",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/union-berlin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/d-comunale-fontanafredda",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16514,7 +18543,21 @@
       "indexable": false
     },
     {
+      "path": "/clubs/club-tijuana",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/sandhausen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vvv-venlo-q24689",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16542,7 +18585,28 @@
       "indexable": false
     },
     {
+      "path": "/clubs/pyunik",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/shakhtar-donetsk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/degerfors",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vejle-boldklub",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16556,7 +18620,56 @@
       "indexable": false
     },
     {
+      "path": "/clubs/pfc-ludogorets-1945",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/racing-club-de-ferrol",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/u-s-avellino-1912",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rapido-bahia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/notts-county",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/wimbledon",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/colchester-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/scunthorpe-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16598,6 +18711,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/oldham-athletic-a",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/carlisle-united",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16619,7 +18739,28 @@
       "indexable": false
     },
     {
+      "path": "/clubs/atletico-huila",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/clermont-foot-63",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/sassuolo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/johor-darul-tazim",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16633,7 +18774,49 @@
       "indexable": false
     },
     {
+      "path": "/clubs/sport-club-do-recife",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/academia-cali",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/llaneros",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/st-mirren",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/arminia-bielefeld",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/al-ettifaq",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/alfreton-town",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16661,6 +18844,13 @@
       "indexable": false
     },
     {
+      "path": "/clubs/viking",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/club-atletico-lanus",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16668,7 +18858,28 @@
       "indexable": false
     },
     {
+      "path": "/clubs/aarhus-gymnastikforening",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bradford-park-avenue-a",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/gamba-osaka",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/juniors-oo",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16689,7 +18900,42 @@
       "indexable": false
     },
     {
+      "path": "/clubs/jeonbuk-hyundai-motors",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/beijing-guoan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/gyeongju-korea-hydro-and-nuclear-power",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vegalta-sendai",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/esbjerg-fb",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/defensor-sporting-club",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16710,7 +18956,56 @@
       "indexable": false
     },
     {
+      "path": "/clubs/bognor-regis-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/valenciennes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tps-turku",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/abo-ifk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/elgoibar",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rwdm-brussels",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/winterthur",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/centro-atletico-fenix",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16731,7 +19026,42 @@
       "indexable": false
     },
     {
+      "path": "/clubs/g-d-chaves",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/guaratingueta-futebol",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ferroviario-atletico-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/atletico-clube-goianiense",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/admira-wacker",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/cambuur",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16743,6 +19073,27 @@
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
+    },
+    {
+      "path": "/clubs/alemannia-aachen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/msv-duisburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/blyth-spartans-a",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
     },
     {
       "path": "/clubs/walsall",
@@ -16780,6 +19131,34 @@
       "indexable": false
     },
     {
+      "path": "/clubs/mfk-dubnica",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/chievoverona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/g-d-u-ericeirense",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/g-d-estoril-praia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/atlanta-united",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16795,6 +19174,13 @@
     },
     {
       "path": "/clubs/dagenham-and-redbridge",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/krasnodar",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16822,6 +19208,55 @@
       "indexable": false
     },
     {
+      "path": "/clubs/houston-dynamo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/renate",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/pordenone",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/amigo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/gyori-eto",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/cs-st-hubert",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/colorado-rapids-2",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/lincoln-city",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16836,7 +19271,63 @@
       "indexable": false
     },
     {
+      "path": "/clubs/arsenal-kyiv",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/desna-chernihiv",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/red-bull-bragantino",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/fus-de-rabat",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tianjin-jinmen-tiger",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/guangzhou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bury-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/harrow-borough",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/welling-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16850,7 +19341,28 @@
       "indexable": false
     },
     {
+      "path": "/clubs/aldershot-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/york-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/bury",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/elversberg",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16864,6 +19376,20 @@
       "indexable": false
     },
     {
+      "path": "/clubs/casa-sports",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/real-murcia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/preu-en-munster",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16871,7 +19397,49 @@
       "indexable": false
     },
     {
+      "path": "/clubs/nk-neretvanac-opuzen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/nk-slaven-belupo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hnk-hajduk-split",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/plymouth-argyle",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/teleoptik",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ain-sud",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/annecy",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16892,7 +19460,98 @@
       "indexable": false
     },
     {
+      "path": "/clubs/tours",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/grenoble-foot-38",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/wadi-degla",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/c-d-mafra",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rayo-cantabria",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ingolstadt-04",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/wurzburger-kickers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/austria-wien",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/young-violets-austria-wien",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/bohemians-1905",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vysocina-jihlava",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/sfc-opava",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dynamo-ceske-budejovice",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/jablonec",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16906,6 +19565,76 @@
       "indexable": false
     },
     {
+      "path": "/clubs/ue-olot",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tsc",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tranmere-rovers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/mtk-budapest",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hereford-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/talleres-de-cordoba",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/utrecht",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/associazione-sportiva-cittadella",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/latina-1932",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/unione-sportiva-catanzaro",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/ue-sant-andreu",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16913,7 +19642,112 @@
       "indexable": false
     },
     {
+      "path": "/clubs/paradou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rsc-internacional",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/al-wakrah-sports-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/america-futebol-clube",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dynamo-dresden",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/wehen-wiesbaden",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/1-heidenheim-1846",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/heracles-almelo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dordrecht",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/eintracht-05-trier",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/eintracht-trier-05",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/atlanta-united-2",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/q582342",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tokyo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/fagiano-okayama",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/valerenga",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16934,6 +19768,41 @@
       "indexable": false
     },
     {
+      "path": "/clubs/telstar",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/logrones",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/amiens",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rabotnicki",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sigma",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/yokohama-f-marinos",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16941,7 +19810,77 @@
       "indexable": false
     },
     {
+      "path": "/clubs/avispa-fukuoka",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/chelsea-development-squad-and-academy",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/manhattan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/minnesota-united-2",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/new-york-pancyprian-freedoms",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/north-texas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/sportkring-beveren",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/energie-cottbus",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/rochdale-a",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/worthing",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/greenwich-borough",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16962,6 +19901,69 @@
       "indexable": false
     },
     {
+      "path": "/clubs/clitheroe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/yate-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/chippenham-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/lagun-onak",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/q5773971",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/club-lleida-esportiu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hlucin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/chornomorets-odesa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/shonan-bellmare",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/urawa-red-diamonds",
       "priority": 0.7,
       "changefreq": "monthly",
@@ -16969,7 +19971,63 @@
       "indexable": false
     },
     {
+      "path": "/clubs/monagas-sport-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/atletico-venezuela",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/odense-boldklub",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/lorient",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/karacabey-belediyespor",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/istanbulspor-a-s",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/inverness-caledonian-thistle",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/heart-of-midlothian",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/schwechat",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -16990,7 +20048,49 @@
       "indexable": false
     },
     {
+      "path": "/clubs/gateshead",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/accrington-stanley",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/braintree-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/forest-green-rovers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ado-den-haag",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kv-oostende",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/montedio-yamagata",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -17004,7 +20104,126 @@
       "indexable": false
     },
     {
+      "path": "/clubs/quilmes-atletico-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/centre-desports-sabadell-futbol-club",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/real-salt-lake",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/shamrock-rovers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/stevenage",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/lyngby-boldklub",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/q10723787",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/kidderminster-harriers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/grays-athletic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/emmen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/club-deportivo-universidad-catolica",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/woodford-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/dreams",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/matsumoto-yamaga",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/mito-hollyhock",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/halmstads",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/philadelphia-union",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hartlepool-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -17018,7 +20237,119 @@
       "indexable": false
     },
     {
+      "path": "/clubs/denguele",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/farnborough",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ifk-malmo-fotboll",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ifk-berga",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/trelleborgs-ff",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/r-e-virton",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/club-de-gimnasia-y-esgrima-la-plata",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/cork-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/wealdstone",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/racing-club-de-montevideo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/colo-colo-de-futebol-e-regatas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/cska-moscow",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/valerengens",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/deportivo-la-guaira",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/real-union",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/q25476948",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/baztan",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -17032,7 +20363,182 @@
       "indexable": false
     },
     {
+      "path": "/clubs/ontinyent",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/union-viera",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/club-deportivo-badajoz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/gimnastica-arandina",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/san-fernando",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/atsv-stadl-paura",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/mattersburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/vorwarts-steyr",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ried",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/voluntari",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/viitorul-constanta",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/cfr-cluj",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/pafos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/panserraikos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/renofa-yamaguchi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/tokushima-vortis",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/costa-del-este",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ecija-balompie",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/pd-santa-eulalia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/djoliba",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/mc-algiers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/al-ahly",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/real-avila",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/albacete",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/gava",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/stade-lausanne-ouchy",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
@@ -17046,7 +20552,126 @@
       "indexable": false
     },
     {
+      "path": "/clubs/clube-desportivo-primeiro-de-agosto",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/orgryte-is-fotboll",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hacken",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/hammarby-talang-ff",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ik-frej",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/liverpool-montevideo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/godoy-cruz-antonio-tomba",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ohiggins",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/arouca",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/rco-agde",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/manacor",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
       "path": "/clubs/gillingham",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/cda-navalcarnero",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ue-cornella",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/ce-lhospitalet",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/andorra",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/san-diego-fc",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "club",
+      "indexable": false
+    },
+    {
+      "path": "/clubs/c-d-santa-clara",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",

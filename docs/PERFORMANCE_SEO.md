@@ -23,7 +23,7 @@ Other assets:
 - 302 player portraits at up to 640px in `public/images/players/` plus 96px directory thumbnails in `public/images/players/thumbs/`.
 - 79 stadium/venue photographs.
 - 132 KB of original brand assets (icons + OG image).
-- `dist/` is about 364 MB because it contains 2,679 prerendered HTML routes, 897 portraits, official squad data and the downloadable dataset.
+- `dist/` is about 387 MB because it contains 3,197 prerendered HTML routes, 953 portraits, official squad data, design-lab screenshots and the downloadable dataset.
 - No external font requests, analytics or ad scripts.
 
 The player directory now paginates at 60 rows and uses 96px thumbnails. Before that change, a first page loaded ~6.3 MB of portraits; after it, the same first page transferred ~225 KB of images and assets in the local test (raw, not gzip). This is the single largest performance improvement in the beta pass.
@@ -75,9 +75,9 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 2,679 (1,437 indexable + 1,242 noindex) |
-| Indexable routes / sitemap URLs | 1,437 |
-| Noindex routes | 1,242 (924 basic identities, 300 thin club routes, `/search`, `/404`, 16 design-lab routes) |
+| Prerendered routes | 3,197 (1,438 indexable + 1,759 noindex) |
+| Indexable routes / sitemap URLs | 1,438 |
+| Noindex routes | 1,759 (924 basic identities, 813 thin club routes, 20 design-lab routes, `/search`, `/404`) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
@@ -112,7 +112,7 @@ Latest output: `qa/site-audit.json`. External-link statuses: `qa/external-link-a
 
 - 54 original articles with source lists and related entities (40 club guides, 6 history features, 8 beginner guides).
 - 307 player profiles with dated timelines, source QIDs/revision IDs and honest gaps.
-- 164 indexable club profiles with depth gates; 300 thin club routes are noindex.
+- 164 indexable club profiles with depth gates; 813 thin club routes are noindex. Every club with at least one player and a recorded place now has a route.
 - Source/provenance and correction pages are public.
 - No placeholder pages, fake statistics, coming-soon buttons or unlicensed imagery.
 - No AdSense approval is claimed; no ad code is present.

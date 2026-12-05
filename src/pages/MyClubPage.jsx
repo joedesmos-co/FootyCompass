@@ -9,6 +9,7 @@ import { getMyClubId, setMyClubId } from '../lib/myClub.js';
 import { readJson, STORAGE_KEYS } from '../lib/storage.js';
 import { getClubGuide, rivalries } from '../content/articles.js';
 import clubKnowledge from '../data/clubKnowledge.json';
+import clubSeasons from '../data/clubSeasons.json';
 import { getAccessibleInk, getClubColors } from '../data/brand.js';
 import styles from '../styles/myClubPage.module.css';
 
@@ -54,6 +55,8 @@ export default function MyClubPage() {
   const clubColors = club ? getClubColors(club) : null;
   const clubInk = clubColors ? getAccessibleInk(clubColors.primary) : '#ffffff';
   const dossier = club ? clubKnowledge.clubs?.[club.id] || null : null;
+  const seasonRows = club ? (clubSeasons.clubs[club.id]?.seasons || []).slice(0, 3) : [];
+  const honours = club ? [...(club.honours || [])].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 4) : [];
   const clubRivalries = club ? (rivalries[club.id] || []).slice(0, 2) : [];
   const nextMastery = (() => {
     if (mastery.expert?.best) return null;
@@ -217,6 +220,23 @@ export default function MyClubPage() {
                   {dossier?.culture ? <div className={styles.cultureBlock}><span>Supporter culture</span><strong>{dossier.culture.answer}</strong><p>{dossier.culture.explanation}</p></div> : null}
                   {clubRivalries.length ? <div className={styles.rivalryGrid}>{clubRivalries.map((rival) => <div key={rival.name}><strong>{rival.name}</strong><p>{rival.description}</p></div>)}</div> : null}
                   <div className={styles.xiActions}><Link to={`/tools/xi-builder?club=${club.id}`} className={styles.panelAction}>Build a current XI →</Link><Link to={`/tools/dream-team?club=${club.id}`} className={styles.panelAction}>Build a legends XI →</Link></div>
+                </section>
+              ) : null}
+
+              {(seasonRows.length || honours.length) ? (
+                <section className={styles.panel + ' ' + styles.widePanel} aria-labelledby="history-heading">
+                  <div className={styles.panelHead}><div><span className="eyebrow">Club history</span><h2 id="history-heading">Recent seasons and the trophy cabinet</h2></div>{guide ? <Link to={guide.href}>Full guide →</Link> : null}</div>
+                  <div className={styles.historyGrid}>
+                    <div className={styles.historyBlock}>
+                      <span>Recent league record</span>
+                      {seasonRows.length ? seasonRows.map((season) => <div key={season.season} className={styles.seasonRow}><strong>{season.season}</strong><span>{season.position ? `${season.position}${season.position === 1 ? 'st' : season.position === 2 ? 'nd' : season.position === 3 ? 'rd' : 'th'}` : '—'}</span><span>{season.points ?? '—'} pts</span><span>{season.wins ?? '—'}–{season.draws ?? '—'}–{season.losses ?? '—'}</span><small>{season.seasonComplete ? 'Final' : 'Partial source'}</small></div>) : <p className={styles.panelNote}>No mapped league season is recorded for this club yet.</p>}
+                    </div>
+                    <div className={styles.historyBlock}>
+                      <span>Recorded honours</span>
+                      {honours.length ? honours.map((honour) => <div key={honour.competition} className={styles.honourRow}><strong>{honour.count}×</strong><span>{honour.competition}</span><small>{honour.type || 'recorded'}</small></div>) : <p className={styles.panelNote}>No club honours are recorded in the current source.</p>}
+                    </div>
+                  </div>
+                  <p className={styles.panelNote}>League records from OpenFootball (CC0); incomplete seasons are labelled. Honours are source rows, not a definitive medal count.</p>
                 </section>
               ) : null}
 

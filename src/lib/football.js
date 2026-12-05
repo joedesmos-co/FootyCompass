@@ -1,6 +1,5 @@
 import data from '../data/football.json';
-import { clubGuides, rivalries } from '../content/articles.js';
-import clubSeasonCoverage from '../data/clubSeasonCoverage.json';
+import { clubGuides } from '../content/articles.js';
 
 export const DATASET = data;
 export const META = data.meta;
@@ -70,11 +69,11 @@ export function getLeaguePlayers(league) {
 export function hasClubProfile(club) {
   if (!club) return false;
   const count = club.playerCount || 0;
+  const hasPlace = Boolean(club.stadium || club.city || club.country);
   return (
     count >= CLUB_PROFILE_MIN_PLAYERS ||
     GUIDE_CLUB_IDS.has(club.id) ||
-    (count >= 3 && (Boolean(rivalries[club.id]?.length) || Boolean(club.honours?.length))) ||
-    (count >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5)
+    (count >= 1 && hasPlace)
   );
 }
 

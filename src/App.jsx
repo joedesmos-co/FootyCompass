@@ -21,6 +21,7 @@ const PlayPage = lazy(() => import('./pages/PlayPage.jsx'));
 const CareerGuessPage = lazy(() => import('./pages/CareerGuessPage.jsx'));
 const MysteryPlayerPage = lazy(() => import('./pages/MysteryPlayerPage.jsx'));
 const ClubMasteryPage = lazy(() => import('./pages/ClubMasteryPage.jsx'));
+const CareerChallengePage = lazy(() => import('./pages/CareerChallengePage.jsx'));
 const DailyChallengePage = lazy(() => import('./pages/DailyChallengePage.jsx'));
 const ToolsPage = lazy(() => import('./pages/ToolsPage.jsx'));
 const XiBuilderPage = lazy(() => import('./pages/XiBuilderPage.jsx'));
@@ -54,6 +55,10 @@ const CulturePlayer = lazy(() => import('./design-lab/culture/Player.jsx'));
 const CultureClub = lazy(() => import('./design-lab/culture/Club.jsx'));
 const CultureGame = lazy(() => import('./design-lab/culture/Game.jsx'));
 const CultureXi = lazy(() => import('./design-lab/culture/Xi.jsx'));
+const BroadcastDirection = lazy(() => import('./design-lab/directions/Broadcast.jsx'));
+const CollectionDirection = lazy(() => import('./design-lab/directions/Collection.jsx'));
+const CultureDirection = lazy(() => import('./design-lab/directions/Culture.jsx'));
+const ConnectionsPrototypePage = lazy(() => import('./pages/ConnectionsPrototypePage.jsx'));
 
 function LabRoute({ children }) {
   return <Suspense fallback={<div style={{ minHeight: '100vh', background: '#f6f7f8' }} />}>{children}</Suspense>;
@@ -98,6 +103,10 @@ export default function App() {
         <Route path="design-lab/culture/club" element={<LabRoute><CultureClub /></LabRoute>} />
         <Route path="design-lab/culture/game" element={<LabRoute><CultureGame /></LabRoute>} />
         <Route path="design-lab/culture/xi" element={<LabRoute><CultureXi /></LabRoute>} />
+        <Route path="design-lab/broadcast" element={<LabRoute><BroadcastDirection /></LabRoute>} />
+        <Route path="design-lab/collection" element={<LabRoute><CollectionDirection /></LabRoute>} />
+        <Route path="design-lab/culture-proof" element={<LabRoute><CultureDirection /></LabRoute>} />
+        <Route path="design-lab/connections" element={<LabRoute><ConnectionsPrototypePage /></LabRoute>} />
         <Route element={<Layout />}>
           <Route index element={<PageRoute><HomePage /></PageRoute>} />
           <Route path="my-club" element={<PageRoute><MyClubPage /></PageRoute>} />
@@ -112,6 +121,7 @@ export default function App() {
           <Route path="search" element={<PageRoute><SearchPage /></PageRoute>} />
           <Route path="play" element={<PageRoute><PlayPage /></PageRoute>} />
           <Route path="play/career-guess" element={<PageRoute><CareerGuessPage /></PageRoute>} />
+          <Route path="play/career-guess/challenge" element={<PageRoute><CareerChallengePage /></PageRoute>} />
           <Route path="play/mystery-player" element={<PageRoute><MysteryPlayerPage /></PageRoute>} />
           <Route path="play/club-mastery" element={<PageRoute><ClubMasteryPage /></PageRoute>} />
           <Route path="play/daily" element={<PageRoute><DailyChallengePage /></PageRoute>} />

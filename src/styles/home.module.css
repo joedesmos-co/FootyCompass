@@ -1413,3 +1413,296 @@
   font-size: 0.53rem;
   white-space: nowrap;
 }
+
+/* Daily discovery band */
+.dailySection {
+  padding: 3.2rem 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.dailyGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.9fr 0.9fr;
+  gap: 0.7rem;
+}
+
+.dailyPlayer,
+.dailyConnection,
+.dailyClub {
+  display: flex;
+  min-width: 0;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.dailyPlayer {
+  gap: 0.8rem;
+  padding: 0.7rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.dailyPortrait {
+  flex: 0 0 42%;
+  min-height: 13rem;
+  overflow: hidden;
+  background: var(--surface-soft);
+}
+
+.dailyPortrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dailyCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.dailyLabel {
+  display: block;
+  color: var(--accent);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.dailyCopy h3,
+.dailyClub h3 {
+  margin: 0.3rem 0 0.2rem;
+  font-family: var(--font-condensed);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 0.95;
+}
+
+.dailyCopy p,
+.dailyConnection p,
+.dailyClub p {
+  margin: 0.2rem 0;
+  color: var(--slate);
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.dailyPath {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0.5rem 0;
+}
+
+.dailyPath span {
+  padding: 0.16rem 0.3rem;
+  border: 1px solid var(--line);
+  color: var(--slate);
+  font-size: 0.55rem;
+}
+
+.dailyCopy > strong,
+.dailyClub > strong {
+  margin-top: auto;
+  padding-top: 0.55rem;
+  color: var(--accent);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dailyConnection {
+  flex-direction: column;
+  padding: 0.9rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.dailyConnection .dailyLabel {
+  color: #e1ff87;
+}
+
+.connectionNames {
+  display: grid;
+  gap: 0.1rem;
+  margin: 0.8rem 0;
+}
+
+.connectionNames strong {
+  font-family: var(--font-condensed);
+  font-size: clamp(2rem, 3.6vw, 3.1rem);
+  line-height: 0.9;
+}
+
+.connectionNames span {
+  color: #e1ff87;
+  font-size: 1.2rem;
+}
+
+.dailyConnection p {
+  color: #c8cec2;
+}
+
+.dailyConnection p b {
+  color: var(--paper);
+}
+
+.connectionFoot {
+  margin-top: auto;
+  padding-top: 0.7rem;
+  color: #e1ff87;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dailyClub {
+  flex-direction: column;
+  padding: 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
+.dailyClubTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.dailyLegend {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.dailyLegend span {
+  color: var(--slate);
+  font-size: 0.56rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dailyLegend strong {
+  font-size: 0.72rem;
+}
+
+/* Football atlas */
+.atlasSection {
+  padding: 2.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.atlasHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.atlasHead h2 {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-condensed);
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  line-height: 0.9;
+}
+
+.atlasGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.atlasCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.atlasCountry {
+  color: var(--slate);
+  font-size: 0.54rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.atlasCard strong {
+  margin: 0.15rem 0 0.35rem;
+  font-size: 0.78rem;
+  line-height: 1.1;
+}
+
+.atlasMeta {
+  display: grid;
+  gap: 0.1rem;
+  color: var(--slate);
+  font-size: 0.56rem;
+}
+
+.atlasBar {
+  height: 0.28rem;
+  margin: 0.5rem 0 0.25rem;
+  background: var(--surface-soft);
+}
+
+.atlasBar span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+.atlasCard small {
+  color: var(--slate);
+  font-size: 0.53rem;
+}
+
+@media (max-width: 980px) {
+  .dailyGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dailyPlayer {
+    grid-column: span 2;
+  }
+
+  .atlasGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .dailyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .dailyPlayer {
+    grid-column: auto;
+  }
+
+  .dailyPortrait {
+    flex-basis: 38%;
+    min-height: 10rem;
+  }
+
+  .atlasGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .atlasHead {
+    align-items: start;
+    flex-direction: column;
+  }
+}

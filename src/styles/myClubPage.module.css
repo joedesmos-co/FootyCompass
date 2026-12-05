@@ -748,3 +748,68 @@
     grid-template-columns: 1fr;
   }
 }
+
+.historyGrid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+}
+
+.historyBlock {
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.historyBlock > span {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--slate);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.seasonRow {
+  display: grid;
+  grid-template-columns: 4.2rem 2.2rem 3.2rem 1fr auto;
+  gap: 0.4rem;
+  align-items: center;
+  padding: 0.35rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.66rem;
+}
+
+.seasonRow strong { font-family: var(--font-condensed); font-size: 0.9rem; }
+.seasonRow span { color: var(--slate); }
+.seasonRow small { color: var(--accent); font-size: 0.52rem; text-transform: uppercase; }
+
+.honourRow {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  gap: 0.35rem;
+  align-items: baseline;
+  padding: 0.35rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.66rem;
+}
+
+.honourRow strong { color: var(--accent); font-family: var(--font-condensed); font-size: 1rem; }
+.honourRow small { color: var(--slate); font-size: 0.52rem; text-transform: uppercase; }
+
+@media (max-width: 700px) {
+  .historyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .seasonRow {
+    grid-template-columns: 4rem 2rem 3rem 1fr;
+  }
+
+  .seasonRow small {
+    grid-column: 2 / -1;
+  }
+}

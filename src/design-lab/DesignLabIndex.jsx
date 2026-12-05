@@ -83,6 +83,64 @@ export default function DesignLabIndex() {
           </div>
         </section>
 
+        <section className={styles.directions}>
+          <div className={styles.container}>
+            <div className={styles.sectionHead}>
+              <div>
+                <span className={styles.eyebrow}>Phase 3 · three working experiments</span>
+                <h2>Three ways to feel football.</h2>
+              </div>
+              <p>Each direction is a complete five-surface proof: front page, player directory, player file, club file and game interface. They are isolated from the live site and noindex.</p>
+            </div>
+            <div className={styles.directionGrid}>
+              <article className={styles.directionCard}>
+                <div className={styles.swatches}><span style={{ background: '#080b0d' }} /><span style={{ background: '#d7ff3f' }} /><span style={{ background: '#ff5c35' }} /><span style={{ background: '#f4f7f1' }} /></div>
+                <div className={styles.directionTop}><span>Direction 01</span><span>Broadcast</span></div>
+                <h3>Football Broadcast</h3>
+                <p>Full-bleed photography, a live-desk scoreboard, squad sheets and a quiz built like a studio segment. Loud, contemporary and data-forward.</p>
+                <div className={styles.typeSample} style={{ fontFamily: 'Anton' }}>Aa <span>Anton / Barlow Condensed</span></div>
+                <div className={styles.directionLinks}><Link to="/design-lab/broadcast">Open the five-surface proof →</Link></div>
+              </article>
+              <article className={styles.directionCard}>
+                <div className={styles.swatches}><span style={{ background: '#f4edda' }} /><span style={{ background: '#a83f28' }} /><span style={{ background: '#2b3a2f' }} /><span style={{ background: '#23271f' }} /></div>
+                <div className={styles.directionTop}><span>Direction 02</span><span>Collection</span></div>
+                <h3>Football Collection</h3>
+                <p>A football album of real player cards, career stamps and club checklists. Collectible without invented ratings, rarity or pack mechanics.</p>
+                <div className={styles.typeSample} style={{ fontFamily: 'Fraunces' }}>Aa <span>Fraunces / Instrument Sans</span></div>
+                <div className={styles.directionLinks}><Link to="/design-lab/collection">Open the five-surface proof →</Link></div>
+              </article>
+              <article className={styles.directionCard}>
+                <div className={styles.swatches}><span style={{ background: '#f2e9d7' }} /><span style={{ background: '#9d2f24' }} /><span style={{ background: '#b7833f' }} /><span style={{ background: '#1d1b16' }} /></div>
+                <div className={styles.directionTop}><span>Direction 03</span><span>Culture</span></div>
+                <h3>Football Culture</h3>
+                <p>Programme covers, terrace photography, editorial indexes and a pub-quiz voice. The archive as a football publication, not a dashboard.</p>
+                <div className={styles.typeSample} style={{ fontFamily: 'Newsreader' }}>Aa <span>Newsreader / Instrument Sans</span></div>
+                <div className={styles.directionLinks}><Link to="/design-lab/culture-proof">Open the five-surface proof →</Link></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.notes}>
+          <div className={`${styles.container} ${styles.notesGrid}`}>
+            <div>
+              <span className={styles.eyebrow}>Playable prototype · not in Games navigation</span>
+              <h2>Connection Five.</h2>
+              <p>Two careers that never overlapped. One player who shared a club with both. The prototype uses only validated teammate overlaps, checks every distractor and runs for five rounds with a shareable result.</p>
+              <div className={styles.featuredLinks}><Link to="/design-lab/connections" className={styles.featuredPrimary}>Play the prototype →</Link></div>
+            </div>
+            <div className={styles.brief}>
+              <span className={styles.eyebrow}>What it proves</span>
+              <ul>
+                <li>24 validated two-step connection puzzles</li>
+                <li>Portrait-led player cards and career club chips</li>
+                <li>Immediate explanation and profile links</li>
+                <li>Five-round score, local replay and share</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
         <section className={styles.featured}>
           <div className={styles.container}>
             <div className={styles.featuredGrid}>

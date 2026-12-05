@@ -154,6 +154,10 @@ export default function CareerGuessPage() {
         audio={audio}
         side={(
           <>
+            <SideCard eyebrow="Five-round mode" title="Take the full challenge.">
+              <p>A complete run: five players, one score, a final breakdown and a shareable result. The single-round game stays exactly where it is.</p>
+              <div className={styles.gameLinks}><Link to="/play/career-guess/challenge">Start the five-round challenge →</Link></div>
+            </SideCard>
             <SideCard eyebrow="How to play" title="Reveal, then commit.">
               <p>You begin with {config.initialClues} clubs. Each extra club costs {config.revealCost} points. A wrong name costs {config.wrongCost}.</p>
               <ul>

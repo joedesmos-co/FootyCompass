@@ -22,6 +22,7 @@ const staticRoutes = [
   { path: '/play', priority: 0.9, changefreq: 'weekly', type: 'hub' },
   { path: '/play/daily', priority: 0.9, changefreq: 'daily', type: 'game' },
   { path: '/play/career-guess', priority: 0.8, changefreq: 'monthly', type: 'game' },
+  { path: '/play/career-guess/challenge', priority: 0.8, changefreq: 'monthly', type: 'game' },
   { path: '/play/mystery-player', priority: 0.8, changefreq: 'monthly', type: 'game' },
   { path: '/play/club-mastery', priority: 0.8, changefreq: 'monthly', type: 'game' },
   { path: '/tools', priority: 0.8, changefreq: 'monthly', type: 'hub' },
@@ -54,6 +55,10 @@ const staticRoutes = [
   { path: '/design-lab/culture/club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/culture/game', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/culture/xi', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/broadcast', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/collection', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/culture-proof', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/connections', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
 
 ];
 
@@ -68,7 +73,7 @@ for (const player of Object.values(squadProfiles.players || {})) {
 const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
 const rivalryIds = new Set(Object.keys(rivalries || {}));
 const seasonClubIds = new Set(Object.entries(clubSeasonCoverage.clubs).filter(([, coverage]) => coverage.seasons >= 5).map(([id]) => id));
-for (const club of data.clubs.filter((item) => item.playerCount >= 2 || (item.playerCount >= 1 && seasonClubIds.has(item.id)))) {
+for (const club of data.clubs.filter((item) => item.playerCount >= 1 && Boolean(item.stadium || item.city || item.country))) {
   const hasContext = guideIds.has(club.id) || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) > 0 || squadClubIds.has(club.id);
   const hasPlace = Boolean(club.stadium || club.city || club.country);
   const eligible = hasContext && hasPlace && (club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && seasonClubIds.has(club.id)));

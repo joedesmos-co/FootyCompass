@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
 import PlayerRow from '../components/ui/PlayerRow.jsx';
+import PlayerDiscoveryCard from '../components/football/PlayerDiscoveryCard.jsx';
 import EmptyState from '../components/ui/EmptyState.jsx';
 import { Button } from '../components/ui/Button.jsx';
 import { getNationalityCounts, players } from '../lib/football.js';
@@ -29,6 +30,7 @@ export default function PlayersPage() {
   const [params, setParams] = useSearchParams();
   const [query, setQuery] = useState(params.get('q') || '');
   const [visible, setVisible] = useState(PAGE_SIZE);
+  const view = params.get('view') === 'cards' ? 'cards' : 'list';
   const role = params.get('role') || '';
   const gender = params.get('gender') || '';
   const sort = params.get('sort') || 'name';
@@ -38,7 +40,7 @@ export default function PlayersPage() {
 
   const nationalities = useMemo(() => getNationalityCounts().slice(0, 14), []);
 
-  useEffect(() => { setVisible(PAGE_SIZE); }, [query, role, gender, collection, nation, club, sort]);
+  useEffect(() => { setVisible(PAGE_SIZE); }, [query, role, gender, collection, nation, club, sort, view]);
 
   function update(key, value) {
     const next = new URLSearchParams(params);
@@ -152,6 +154,10 @@ export default function PlayersPage() {
                 {SORTS.map((item) => <option key={item.value} value={item.value}>{item.label}</option>)}
               </select>
             </label>
+            <div className={styles.viewToggle} role="group" aria-label="Player directory view">
+              <button type="button" className={view === 'list' ? styles.viewActive : styles.viewButton} onClick={() => update('view', '')} aria-pressed={view === 'list'}>List</button>
+              <button type="button" className={view === 'cards' ? styles.viewActive : styles.viewButton} onClick={() => update('view', 'cards')} aria-pressed={view === 'cards'}>Gallery</button>
+            </div>
             {activeFilters ? <Button variant="quiet" size="sm" onClick={clear}>Clear</Button> : null}
           </div>
 
@@ -168,11 +174,17 @@ export default function PlayersPage() {
 
           {filtered.length ? (
             <>
-              <div className={styles.playerList}>
-                {shown.map((player) => (
-                  <PlayerRow key={player.id} player={player} aside={sort === 'spells' ? `${player.spells.length} spells` : player.birthYear ? `b. ${player.birthYear}` : ''} />
-                ))}
-              </div>
+              {view === 'cards' ? (
+                <div className={styles.playerCardGrid}>
+                  {shown.map((player, index) => <PlayerDiscoveryCard key={player.id} player={player} index={index} />)}
+                </div>
+              ) : (
+                <div className={styles.playerList}>
+                  {shown.map((player) => (
+                    <PlayerRow key={player.id} player={player} aside={sort === 'spells' ? `${player.spells.length} spells` : player.birthYear ? `b. ${player.birthYear}` : ''} />
+                  ))}
+                </div>
+              )}
               {visible < filtered.length ? (
                 <div className={styles.loadMore}>
                   <Button variant="ghost" onClick={() => setVisible((count) => count + PAGE_SIZE)}>Show {Math.min(PAGE_SIZE, filtered.length - visible)} more players</Button>
@@ -189,7 +201,7 @@ export default function PlayersPage() {
           )}
 
           <div className={styles.coverageFooter}>
-            <span>Coverage snapshot: 29 November 2026 · {players.length} players · Wikidata career statements</span>
+            <span>Coverage snapshot: 5 December 2026 · {players.length} players · Wikidata career statements · {params.get('view') === 'cards' ? 'gallery view' : 'list view'}</span>
             <Link to="/explore/clubs">Browse clubs instead →</Link>
           </div>
         </div>

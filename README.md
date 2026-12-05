@@ -67,17 +67,17 @@ The owner approved the player-profile reference in `qa/approved-direction/player
 - My Club: an optional local favourite club that surfaces its verified squad, legends, guide, Club Mastery challenge, history and XI preset.
 - Licensed Messi and Camp Nou photography is used with attribution; official club crests are not used.
 - Original club marks are circular monograms; the crest licensing gap is documented.
-- 2,679 routes, 1,437 indexable; full Playwright matrix recorded in `docs/TESTING.md`.
+- 3,197 routes, 1,437 indexable; full Playwright matrix recorded in `docs/TESTING.md`.
 - Screenshots: `qa/approved-direction/screens/` at 1440, 1280, 670 and 390 pixels.
 
 Previous Matchday, Heritage, Night Match and Football Culture experiments remain available under `/design-lab` as secondary references. The owner's approved direction is the production redesign; no merge, push or deployment has been performed. See `docs/APPROVED_DIRECTION.md`.
 ## What is in the build
 
 ### Explore
-- 1,176 curated player records, including 717 comprehensive profiles, with dated career spells, positions, nationality, honours, source links and interactive timelines.
-- 780 sourced career tables with explicit league, cup, continental, all-club and international scopes; assists and minutes only where verified.
-- 1,176 core player records (717 comprehensive profiles) plus 924 basic squad identities (295 with official current-season stats), 1,050 clubs in the graph, 464 routable club profiles (164 indexable/substantive), 60 dated official current squads, 47 curated legends lists and 46 club guides.
-- 141 indexable club profiles; further clubs remain in the career graph and player timelines.
+- 1,176 curated player records, including 747 comprehensive profiles, with dated career spells, positions, nationality, honours, source links and interactive timelines.
+- 984 sourced career tables with explicit league, cup, continental, all-club and international scopes; assists and minutes only where verified.
+- 1,176 core player records (747 comprehensive profiles) plus 924 basic squad identities (295 with official current-season stats), 1,048 clubs in the graph, 977 routable club profiles (164 indexable/substantive), 60 dated official current squads, 47 curated legends lists and 46 club guides.
+- 164 indexable club profiles; 977 clubs are routable, with thin pages noindex and labelled limited coverage.
 - 12 league profiles with clubs, players, editorial context and recorded title history.
 - Documented teammate overlaps computed from intersecting dated spells, with a conservative 18th-birthday floor so youth spells do not create false teammate claims.
 - Connection explorer with a direct-link finder and separate labels for direct overlap, shared club in different eras and two-step paths.
@@ -85,11 +85,12 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 
 ### Play
 - **Daily Challenge**: five deterministic questions per UTC day, local completion, local streaks, spoiler-free share grid.
-- **Career Guess**: documented club sequence, three difficulty levels, optional hints, fair typed-answer matching.
+- **Career Guess**: a five-round Career Challenge with progressive clubs and early-answer bonuses, plus the original single-round mode with three difficulty levels and fair typed-answer matching.
 - **Mystery Player**: progressive factual clues, reveal costs, difficulty levels, fair typed-answer matching.
-- **Club Mastery**: beginner, intermediate and expert levels; players, careers, honours, managers, rivalries, ground and supporter-culture questions; local best scores.
-- **My Club**: choose one club locally, then get its current squad, legends, guide, history, Club Mastery and XI links on the homepage.
+- **Club Mastery**: beginner, intermediate and expert levels; players, careers, honours, managers, rivalries, ground and supporter-culture questions; local best scores and a category-level strengths/weaknesses map.
+- **My Club**: choose one club locally, then get its current squad, legends, guide, recent league record, trophy cabinet, Club Mastery and XI links on the homepage.
 - All four have instructions, immediate play, progress, correct/incorrect feedback, results, replay and mobile controls.
+- **Connection Five** is an isolated design-lab prototype: 24 validated two-step teammate connections, five rounds, explanations and a shareable result. It is not in the main Games navigation until reviewed.
 
 ### Tools
 - **Starting XI Builder**: seven formations, eleven selectable positions, searchable player pool, role-aware recommendations without restrictions, replace/remove, clear, custom title, local save and 1200×1600 PNG export.
@@ -97,13 +98,13 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 - Exports use original typographic marks, not official crests or player photos.
 
 ### Learn
-- 40 original club guides.
+- 46 original club guides.
 - 6 football history features.
 - 8 beginner explainers.
 - Each article has a source list, related players/clubs and links into the product. No mass-generated template articles.
 
 ### Trust and SEO
-- 2,679 prerendered routes, 1,437 indexable URLs; basic squad identities, the design-lab routes and thin club pages are noindex.
+- 3,197 prerendered routes, 1,437 indexable URLs; basic squad identities, the design-lab routes and thin club pages are noindex.
 - Design-lab routes are lazy-loaded and excluded from the sitemap and production navigation.
 - Unique titles/descriptions, canonicals, Open Graph/Twitter metadata, JSON-LD (`WebSite`, `Organization`, `Person`, `SportsTeam`, `SportsOrganization`, `Article`, `BreadcrumbList`).
 - XML sitemap, robots.txt, `_headers`, legacy `_redirects`.
@@ -115,7 +116,7 @@ Previous Matchday, Heritage, Night Match and Football Culture experiments remain
 - Player identity, dated career spells, club and league metadata, honours and competition winners come from **Wikidata (CC0)**.
 - Wikipedia links are used for further reading under **CC BY-SA**; no Wikipedia article text is copied.
 - Fonts are self-hosted under the **SIL Open Font License**.
-- The production build uses 897 licence-checked player portraits, 79 stadium/venue photographs and Camp Nou photography, with per-profile and club captions. Official club crests are not used; club and league marks remain original FootyCompass graphics. 984 players have validated Wikipedia career tables; the rest show an explicit unavailable state. 689 core players have an official statistical overlay. 60 clubs have dated official current squads, and 47 clubs have curated legends. 464 routable club profiles include 128 clubs with OpenFootball league records. 46 club fan guides and 47 curated legends lists are integrated. See `docs/DATA_COVERAGE_AUDIT.md`, `docs/CURRENT_SQUADS.md` and `docs/STATISTICS_AUDIT.md`.
+- The production build uses 953 licence-checked player portraits, 79 stadium/venue photographs and Camp Nou photography, with per-profile and club captions. Official club crests are not used; club and league marks remain original FootyCompass graphics. 984 players have validated Wikipedia career tables; the rest show an explicit unavailable state. 689 core players have an official statistical overlay. 60 clubs have dated official current squads, and 47 clubs have curated legends. 977 routable club profiles include 128 clubs with OpenFootball league records. 46 club fan guides and 47 curated legends lists are integrated. Three design directions and a playable Connection Five prototype live under `/design-lab`. See `docs/DATA_COVERAGE_AUDIT.md`, `docs/CURRENT_SQUADS.md` and `docs/STATISTICS_AUDIT.md`.
 - The snapshot date is **29 November 2026**. It is not a live registration or results feed.
 - The exact runtime snapshot is downloadable at `/data/football.json`.
 

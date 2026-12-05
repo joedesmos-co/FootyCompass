@@ -1,0 +1,536 @@
+{
+  "generatedAt": "2026-12-05T12:31:30.007Z",
+  "missingWithArticle": 269,
+  "pageImageCandidates": 130,
+  "added": 48,
+  "rejected": [
+    {
+      "id": "kenan-yildiz",
+      "name": "Kenan Yıldız",
+      "reason": "Licence not accepted: Attribution",
+      "imageName": "Kenan_Yıldız_in_the_international_match_(March_2025)_(cropped).jpg"
+    },
+    {
+      "id": "michel-platini",
+      "name": "Michel Platini",
+      "reason": "Licence not accepted: GFDL 1.2",
+      "imageName": "Michel_Platini_2010_(cropped).jpg"
+    },
+    {
+      "id": "abdukodir-khusanov",
+      "name": "Abdukodir Khusanov",
+      "reason": "Source image too small",
+      "imageName": "Abdukodir_Khusanov_(cropped).jpg",
+      "width": 237,
+      "height": 354
+    },
+    {
+      "id": "ayden-heaven",
+      "name": "Ayden Heaven",
+      "reason": "Source image too small",
+      "imageName": "Ayden_Heaven_2025.png",
+      "width": 185,
+      "height": 227
+    },
+    {
+      "id": "bart-verbruggen",
+      "name": "Bart Verbruggen",
+      "reason": "Source image too small",
+      "imageName": "Bart_Verbruggen.png",
+      "width": 226,
+      "height": 352
+    },
+    {
+      "id": "facundo-mura",
+      "name": "Facundo Mura",
+      "reason": "Source image too small",
+      "imageName": "Facundo_Mura.jpg",
+      "width": 210,
+      "height": 312
+    },
+    {
+      "id": "george-hemmings",
+      "name": "George Hemmings",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "George_Hemmings_(cropped).jpg"
+    },
+    {
+      "id": "gerard-martin",
+      "name": "Gerard Martín",
+      "reason": "Source image too small",
+      "imageName": "2025_04_26_Final_de_la_Copa_del_Rey_-_54482387776_-_Gerard_Martín.jpg",
+      "width": 179,
+      "height": 237
+    },
+    {
+      "id": "guglielmo-vicario",
+      "name": "Guglielmo Vicario",
+      "reason": "Source image too small",
+      "imageName": "Guglielmo_Vicario.png",
+      "width": 177,
+      "height": 241
+    },
+    {
+      "id": "jeff-chabot",
+      "name": "Jeff Chabot",
+      "reason": "Source image too small",
+      "imageName": "Jeff_Chabot_(2018).jpg",
+      "width": 187,
+      "height": 250
+    },
+    {
+      "id": "jeremy-toljan",
+      "name": "Jeremy Toljan",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "20161011_U21_AUT_GER_9302.jpg"
+    },
+    {
+      "id": "joao-pedro",
+      "name": "João Pedro",
+      "reason": "Source image too small",
+      "imageName": "João_Pedro,_2025_FIFA_Club_World_Cup_final_(54654843615).jpg",
+      "width": 146,
+      "height": 179
+    },
+    {
+      "id": "johan-mojica",
+      "name": "Johan Mojica",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_102_(cropped)_2.jpg"
+    },
+    {
+      "id": "jon-guridi",
+      "name": "Jon Guridi",
+      "reason": "Source image too small",
+      "imageName": "DSC_2424_(51299094836)_(guridi).jpg",
+      "width": 149,
+      "height": 199
+    },
+    {
+      "id": "jonas-hofmann",
+      "name": "Jonas Hofmann",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "2022128153308_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_Mönchengladbach_-_Sven_-_1D_X_MK_II_-_0729_-_B70I6840_(cropped)_(cropped).jpg"
+    },
+    {
+      "id": "jorrel-hato",
+      "name": "Jorrel Hato",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Jorrel_Hato_Chelsea_AC_Milan_warm_up.jpg"
+    },
+    {
+      "id": "kaoru-mitoma",
+      "name": "Kaoru Mitoma",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Kaoru_Mitoma_2026.jpg"
+    },
+    {
+      "id": "keyliane-abdallah",
+      "name": "Keyliane Abdallah",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Abdallah_asse_om_2425.png"
+    },
+    {
+      "id": "kiernan-dewsbury-hall",
+      "name": "Kiernan Dewsbury-Hall",
+      "reason": "Source image too small",
+      "imageName": "Kiernan_Dewsbury-Hall_FIFA_Club_World_Cup_final_extraction.jpg",
+      "width": 217,
+      "height": 291
+    },
+    {
+      "id": "lilian-brassier",
+      "name": "Lilian Brassier",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Brassier_asse_om_2425.png"
+    },
+    {
+      "id": "luca-zidane",
+      "name": "Luca Zidane",
+      "reason": "Source image too small",
+      "imageName": "Real_Madrid_C.F._the_Winner_Of_The_Champions_League_in_2018_(Luca2).jpg",
+      "width": 70,
+      "height": 165
+    },
+    {
+      "id": "ludovic-blas",
+      "name": "Ludovic Blas",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Blas_asse_srfc_2425.png"
+    },
+    {
+      "id": "manuel-locatelli",
+      "name": "Manuel Locatelli",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "FC_Zenit_Saint_Petersburg_vs._Juventus,_20_October_2021_34_(Manuel_Locatelli).jpg"
+    },
+    {
+      "id": "marcao",
+      "name": "Marcão",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Marcão_15_November_2021.png"
+    },
+    {
+      "id": "marco-bizot",
+      "name": "Marco Bizot",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Bizot_asse_sb_2425.png"
+    },
+    {
+      "id": "nemanja-gudelj",
+      "name": "Nemanja Gudelj",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Nemanja_Gudelj_(2016).jpg"
+    },
+    {
+      "id": "niclas-fullkrug",
+      "name": "Niclas Füllkrug",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "NiclasFüllkrug_(cropped).jpg"
+    },
+    {
+      "id": "nico-elvedi",
+      "name": "Nico Elvedi",
+      "reason": "Source image too small",
+      "imageName": "Wales-Switzerland_match_at_Euro_2020_in_Baku_(cropped).jpg",
+      "width": 218,
+      "height": 251
+    },
+    {
+      "id": "nikola-katic",
+      "name": "Nikola Katić",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "SM-Rangers18_(16).jpg"
+    },
+    {
+      "id": "nikola-milenkovic",
+      "name": "Nikola Milenković",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Nikola_Milenković_2018.jpg"
+    },
+    {
+      "id": "ozan-kabak",
+      "name": "Ozan Kabak",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Ozan_kabak.jpg"
+    },
+    {
+      "id": "raul-de-tomas",
+      "name": "Raúl de Tomás",
+      "reason": "Source image too small",
+      "imageName": "Real_Valladolid_-_Rayo_Vallecano_2019-01-05_20_(cropped)_RDT.jpg",
+      "width": 180,
+      "height": 330
+    },
+    {
+      "id": "stole-dimitrievski",
+      "name": "Stole Dimitrievski",
+      "reason": "Source image too small",
+      "imageName": "Real_Valladolid_-_Rayo_Vallecano_2019-01-05_51_(cropped).jpg",
+      "width": 180,
+      "height": 323
+    },
+    {
+      "id": "teddy-boulhendi",
+      "name": "Teddy Boulhendi",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Boulhendi_asse_ogcn_2425.png"
+    },
+    {
+      "id": "timothy-chandler",
+      "name": "Timothy Chandler",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Timothy_Chandler_2014.jpg"
+    },
+    {
+      "id": "tobias-sippel",
+      "name": "Tobias Sippel",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Tobias_Sippel1112.jpg"
+    },
+    {
+      "id": "vitaly-janelt",
+      "name": "Vitaly Janelt",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Vitaly_Janelt.jpg"
+    },
+    {
+      "id": "vladyslav-vanat",
+      "name": "Vladyslav Vanat",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Владислав_Ванат._1_вересня_2024_року_—_1555370_(cropped).jpg"
+    },
+    {
+      "id": "abel-ruiz",
+      "name": "Abel Ruiz",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Abel_Ruiz_2019_(cropped).jpg"
+    },
+    {
+      "id": "alex-palmer",
+      "name": "Alex Palmer",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Alex_Palmer.png"
+    },
+    {
+      "id": "andoni-gorosabel",
+      "name": "Andoni Gorosabel",
+      "reason": "Source image too small",
+      "imageName": "DSC_2424_(51299094836)_(gorosabel).jpg",
+      "width": 159,
+      "height": 199
+    },
+    {
+      "id": "azor-matusiwa",
+      "name": "Azor Matusiwa",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Lens_-_Reims_(12-05-2023)_10_(cropped).jpg"
+    },
+    {
+      "id": "ben-wilson",
+      "name": "Ben Wilson",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Ben_Wilson_2018.jpg"
+    },
+    {
+      "id": "brennan-johnson",
+      "name": "Brennan Johnson",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Brennan_Johnson_(cropped).jpg"
+    },
+    {
+      "id": "chidera-ejuke",
+      "name": "Chidera Ejuke",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Chidera_Ejuke_2020.jpg"
+    },
+    {
+      "id": "christian-walton",
+      "name": "Christian Walton",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Christian_Walton_190926.jpg"
+    },
+    {
+      "id": "daizen-maeda",
+      "name": "Daizen Maeda",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Celtic-20240722-018_(cropped).jpg"
+    },
+    {
+      "id": "dan-bentley",
+      "name": "Dan Bentley",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Dan_Bentley_01112025_(3)_(cropped).jpg"
+    },
+    {
+      "id": "dara-o-shea",
+      "name": "Dara O'Shea",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Dara_O'Shea.png"
+    },
+    {
+      "id": "david-button",
+      "name": "David Button",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "David_Button,_Brentford_FC,_November_2014.jpg"
+    },
+    {
+      "id": "david-hancko",
+      "name": "Dávid Hancko",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Dávid_Hancko.jpg"
+    },
+    {
+      "id": "fran-beltran",
+      "name": "Fran Beltrán",
+      "reason": "Source image too small",
+      "imageName": "“Siempre_hay_que_soñar_y_vuestras_gestas_nos_hacen_ir_soñando,_soñando,_soñando…”_01_(cropped).jpg",
+      "width": 196,
+      "height": 291
+    },
+    {
+      "id": "gustavo-hamer",
+      "name": "Gustavo Hamer",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Guga_Wiki_2.45.jpg"
+    },
+    {
+      "id": "hugo-sotelo",
+      "name": "Hugo Sotelo",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Hugo_Sotelo_(cropped).png"
+    },
+    {
+      "id": "jack-clarke",
+      "name": "Jack Clarke",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Jack_Clarke.jpg"
+    },
+    {
+      "id": "jack-taylor",
+      "name": "Jack Taylor",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Jack_Taylor.jpg"
+    },
+    {
+      "id": "james-hill",
+      "name": "James Hill",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "James_Hill_2022.jpg"
+    },
+    {
+      "id": "jay-dasilva",
+      "name": "Jay Dasilva",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Jay_Dasilva_2015.jpg"
+    },
+    {
+      "id": "jon-aramburu",
+      "name": "Jon Aramburu",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Jon_Mikel_Aranburu.jpg"
+    },
+    {
+      "id": "jon-martin",
+      "name": "Jon Martín",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Jon_Martin_Vicente.jpg"
+    },
+    {
+      "id": "jon-pacheco",
+      "name": "Jon Pacheco",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "J_pacheco.jpg"
+    },
+    {
+      "id": "julian-araujo",
+      "name": "Julián Araujo",
+      "reason": "Licence not accepted: Attribution",
+      "imageName": "D'esquerra_a_dreta,_Julián_Araujo_i_Marc_Casadó,_jugadors_del_FCBarcelona_durant_la_gira_de_pretemporada_a_EUA._(05-08-2024)_(cropped2).jpg"
+    },
+    {
+      "id": "lucien-agoume",
+      "name": "Lucien Agoumé",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Lucien_Agoumé.jpg"
+    },
+    {
+      "id": "marash-kumbulla",
+      "name": "Marash Kumbulla",
+      "reason": "Licence not accepted: GFDL",
+      "imageName": "UEFA_Europa_Conference_League_CSKA_Sofia_-_Roma,_2021-12-09_(Kumbulla).jpg"
+    },
+    {
+      "id": "marcelino-nunez",
+      "name": "Marcelino Núñez",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Marcelino_Nunez.png"
+    },
+    {
+      "id": "marcus-bettinelli",
+      "name": "Marcus Bettinelli",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Marcus_Bettinelli_12-04-2014_1.jpg"
+    },
+    {
+      "id": "matt-targett",
+      "name": "Matt Targett",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Matt_Targett_v_Augsburg_2017.jpg"
+    },
+    {
+      "id": "max-aarons",
+      "name": "Max Aarons",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Max_Aarons_2021-08-07_1.jpg"
+    },
+    {
+      "id": "nicolo-savona",
+      "name": "Nicolò Savona",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Nicolò_Savona.jpg"
+    },
+    {
+      "id": "orel-mangala",
+      "name": "Orel Mangala",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Orel_mangala.jpg"
+    },
+    {
+      "id": "pablo-maffeo",
+      "name": "Pablo Maffeo",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Pablo_maffeo.jpg"
+    },
+    {
+      "id": "paulo-gazzaniga",
+      "name": "Paulo Gazzaniga",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Paulo_Gazzaniga_-_Audi-quattro-Cup_(2015).jpg"
+    },
+    {
+      "id": "portu",
+      "name": "Portu",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Portu_RSO.jpg"
+    },
+    {
+      "id": "romaine-mundle",
+      "name": "Romaine Mundle",
+      "reason": "Source image too small",
+      "imageName": "Romainemundlesafcplayerawards.jpg",
+      "width": 185,
+      "height": 256
+    },
+    {
+      "id": "ruben-pena",
+      "name": "Rubén Peña",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Rubén_Peña_(cropped).jpg"
+    },
+    {
+      "id": "sandro-ramirez",
+      "name": "Sandro Ramírez",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Sandro_Ramirez_v_Eibar_2014.jpg"
+    },
+    {
+      "id": "santi-comesana",
+      "name": "Santi Comesaña",
+      "reason": "Source image too small",
+      "imageName": "Real_Valladolid_-_Rayo_Vallecano_2019-01-05_47_(cropped)_2.jpg",
+      "width": 149,
+      "height": 341
+    },
+    {
+      "id": "sebastian-caceres",
+      "name": "Sebastián Cáceres",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Sebastián_Cáceres.jpg"
+    },
+    {
+      "id": "sepp-van-den-berg",
+      "name": "Sepp van den Berg",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Sepp_van_den_Berg_and_Nathan_Collins_29112025_(2)_(Sepp_van_den_Berg).jpg"
+    },
+    {
+      "id": "wilson-isidor",
+      "name": "Wilson Isidor",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Wilson_Isidor_2022.jpg"
+    },
+    {
+      "id": "yann-gboho",
+      "name": "Yann Gboho",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "TFC_players_on_Fan_days_-_Gboho_(cropped)_-_1.jpg"
+    },
+    {
+      "id": "zian-flemming",
+      "name": "Zian Flemming",
+      "reason": "Download failed: HTTP 429",
+      "imageName": "Queen_Park_Rangers_v_Burnley_26042025_(7)_(Zian_Flemming).jpg"
+    }
+  ]
+}

@@ -27,6 +27,43 @@ const TYPE_LABEL = {
   birth: 'Birth year',
 };
 
+const CATEGORY_BY_TYPE = {
+  'club-player': 'Players',
+  position: 'Players',
+  country: 'Players',
+  birth: 'Players',
+  'club-year': 'History',
+  'club-title': 'History',
+  'club-founded': 'History',
+  'club-honour': 'Trophies',
+  'club-rival': 'Rivalries',
+  'club-manager': 'Managers',
+  'club-stadium': 'Stadiums',
+  'club-culture': 'Supporter culture',
+};
+const CATEGORIES = ['Players', 'History', 'Trophies', 'Rivalries', 'Managers', 'Stadiums', 'Supporter culture'];
+
+function categoryFor(type) {
+  return CATEGORY_BY_TYPE[type] || 'History';
+}
+
+function mergeCategories(previous = {}, questions = [], answers = []) {
+  const next = { ...previous };
+  questions.forEach((question, index) => {
+    const category = categoryFor(question.type);
+    const record = next[category] || { correct: 0, total: 0 };
+    next[category] = {
+      correct: (record.correct || 0) + (answers[index]?.correct ? 1 : 0),
+      total: (record.total || 0) + 1,
+    };
+  });
+  return next;
+}
+
+function percentage(record) {
+  return record?.total ? Math.round((record.correct / record.total) * 100) : 0;
+}
+
 const LEVELS = [
   { id: 'beginner', label: 'Beginner', length: 5, copy: 'Players, positions, nationality, ground and founding year.' },
   { id: 'intermediate', label: 'Intermediate', length: 7, copy: 'Careers, title seasons, honours and the managers who built the club.' },
@@ -103,6 +140,7 @@ export default function ClubMasteryPage() {
         [clubId]: {
           ...(progress[clubId] || {}),
           [level]: { best: Math.max(previous.best || 0, finalScore), attempts: (previous.attempts || 0) + 1 },
+          categories: mergeCategories(progress?.[clubId]?.categories, questions, answers),
         },
       };
       setProgress(next);
@@ -127,6 +165,11 @@ export default function ClubMasteryPage() {
 
   const shareText = `FootyCompass · Club Mastery\n${club?.name || 'Club'} · ${level} · ${score}/${questions.length}`;
   const nextLevel = LEVELS[LEVELS.findIndex((item) => item.id === level) + 1];
+  const clubCategories = progress?.[clubId]?.categories || {};
+  const categoryRows = CATEGORIES.map((category) => ({ category, ...(clubCategories[category] || { correct: 0, total: 0 }), pct: percentage(clubCategories[category]) }));
+  const attemptedCategories = categoryRows.filter((row) => row.total > 0);
+  const strongest = [...attemptedCategories].sort((a, b) => b.pct - a.pct || b.total - a.total)[0];
+  const weakest = [...attemptedCategories].sort((a, b) => a.pct - b.pct || b.total - a.total)[0];
 
   return (
     <>
@@ -161,6 +204,14 @@ export default function ClubMasteryPage() {
                   ))}
                 </div>
               ) : <p>Choose a club to see your beginner, intermediate and expert bests.</p>}
+            </SideCard>
+            <SideCard eyebrow="Knowledge map" title={club ? `${club.name} strengths` : 'Strength map'}>
+              {club && attemptedCategories.length ? (
+                <>
+                  <div className={styles.knowledgeMap}>{categoryRows.map((row) => <div key={row.category} className={styles.knowledgeRow}><span>{row.category}</span><div className={styles.knowledgeBar}><span style={{ width: `${row.pct}%` }} /></div><b>{row.total ? `${row.pct}%` : '—'}</b></div>)}</div>
+                  <p className={styles.dailyResultNote}>Strongest: {strongest?.category || '—'} · Needs work: {weakest?.category || '—'}. Stored locally across attempts.</p>
+                </>
+              ) : <p>Complete a round to build a category-level knowledge map: players, history, trophies, rivalries, managers, stadiums and supporter culture.</p>}
             </SideCard>
             <SideCard eyebrow="Supported clubs" title="Deep enough to be fair.">
               <p>Club Mastery uses clubs with a deep player pool or a supported fan guide. The guide clubs bring honours, rivalries, managers and culture questions.</p>
@@ -211,6 +262,7 @@ export default function ClubMasteryPage() {
               <Button variant="primary" onClick={() => startLevel(level)}>Start {LEVELS.find((item) => item.id === level)?.label} →</Button>
               <span>No timer. No setup beyond the club and level.</span>
             </div>
+            {attemptedCategories.length ? <div className={styles.knowledgePanel}><div className={styles.knowledgeHead}><span className="eyebrow">Your knowledge map</span><strong>{strongest?.category} is strongest · {weakest?.category} needs work</strong></div><div className={styles.knowledgeMap}>{categoryRows.map((row) => <div key={row.category} className={styles.knowledgeRow}><span>{row.category}</span><div className={styles.knowledgeBar}><span style={{ width: `${row.pct}%` }} /></div><b>{row.total ? `${row.pct}%` : '—'}</b></div>)}</div></div> : null}
           </div>
         ) : finished ? (
           <GameResult
@@ -229,7 +281,7 @@ export default function ClubMasteryPage() {
             <div className={styles.dailySummary}>
               {questions.map((item, index) => (
                 <div key={item.id} className={styles.dailySummaryItem}>
-                  <div className={styles.dailySummaryRow}><span>{index + 1}. {item.prompt}</span><span>{answers[index]?.correct ? 'Correct' : 'Incorrect'} · {TYPE_LABEL[item.type] || 'Question'}</span></div>
+                  <div className={styles.dailySummaryRow}><span>{index + 1}. {item.prompt}</span><span>{answers[index]?.correct ? 'Correct' : 'Incorrect'} · {categoryFor(item.type)} · {TYPE_LABEL[item.type] || 'Question'}</span></div>
                   <p className={styles.dailyExplanation}>{item.explanation}</p>
                   <GameEntityLink entity={item.entity} />
                 </div>
@@ -240,7 +292,7 @@ export default function ClubMasteryPage() {
           <>
             <GameProgress current={current} total={questions.length} score={score} />
             <div className={styles.questionCard}>
-              <div className={styles.questionMeta}><span>{TYPE_LABEL[question.type] || 'Question'}</span><span>{club.name} · {level}</span></div>
+              <div className={styles.questionMeta}><span>{categoryFor(question.type)} · {TYPE_LABEL[question.type] || 'Question'}</span><span>{club.name} · {level}</span></div>
               <h2 className={styles.questionPrompt}>{question.prompt}</h2>
               <p className={styles.questionDetail}>{question.detail}</p>
               <div className={styles.optionGrid}>

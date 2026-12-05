@@ -1,16 +1,16 @@
 # Profile completeness
 
-Generated: 2026-12-05T02:24:12.285Z
+Generated: 2026-12-05T13:08:38.431Z
 
 ## Player profiles
 
 - Core records: **1176**
 - Basic squad identities: **924**
-- Comprehensive profiles: **717 / 1176**
-- Substantive but partial: **459**
+- Comprehensive profiles: **747 / 1176**
+- Substantive but partial: **429**
 - All navigable records: **2100**
 - Missing statistics: **90**
-- Core missing portrait: **279**
+- Core missing portrait: **223**
 - Basic identities without a portrait: **924**
 - Core missing birth date/year: **0**
 - Basic identities missing birth date/year: **586**
@@ -21,13 +21,13 @@ Generated: 2026-12-05T02:24:12.285Z
 
 ## Club profiles
 
-- Substantive club profiles: **164 / 1050**
+- Substantive club profiles: **164 / 1048**
 - Routed/indexable: **164**
 - With verified current squad: **60**
 - With fan guide: **46**
 - With curated legends: **47**
 - With league-season records: **128**
-- With recorded stadium: **890**
+- With recorded stadium: **889**
 
 ## Squad linkage
 
@@ -126,31 +126,32 @@ Generated: 2026-12-05T02:24:12.285Z
 | Arda Güler | career |
 | Gavi | career |
 | Giorgi Tsitaishvili | career |
-| Kevin De Bruyne | portrait |
 | Lamine Yamal | career |
+| Lewis Miley | career |
 | Noussair Mazraoui | career |
 | Pedri | career |
 | Phil Foden | career |
 | Aarón Escandell | portrait, honours |
+| Aaron Hickey | career, honours |
+| Abdel Abqar | career, honours |
 | Abdón Prats | portrait, honours |
 | Abdukodir Khusanov | portrait, honours |
 | Abdul Mumin | portrait, honours |
 | Aitana Bonmatí | career, officialOverlay |
 | Aitor Fraga | portrait, honours |
 | Aitor Ruibal | portrait, honours |
+| Aladji Bamba | career, honours |
 | Alejandro Francés | career, honours |
+| Alemão | career, honours |
 | Álex Millán | portrait, honours |
 | Alex Morgan | statistics, officialOverlay |
 | Alexandra Popp | statistics, officialOverlay |
-| Aliou Dieng | portrait, honours |
 | Alphonso Davies | career, officialOverlay |
 | Álvaro Fidalgo | career, honours |
 | Álvaro Núñez | portrait, honours |
-| Álvaro Rodríguez | portrait, honours |
 | Amandine Henry | statistics, officialOverlay |
 | Asisat Oshoala | statistics, officialOverlay |
 | Ayden Heaven | portrait, honours |
-| Bafodé Diakité | portrait, honours |
 | Bart Verbruggen | portrait, honours |
 | Birgit Prinz | statistics, officialOverlay |
 | Boubacar Kamara | career, honours |
@@ -175,18 +176,18 @@ Generated: 2026-12-05T02:24:12.285Z
 | Daizen Maeda | portrait, honours |
 | Dango Ouattara | career, honours |
 | Dani Villahermosa | portrait, honours |
-| Daniel James | portrait, honours |
 | David Brooks | career, honours |
 | Dávid Hancko | portrait, honours |
 | Edu Expósito | portrait, honours |
-| Emerson Palmieri | portrait, officialOverlay |
 | Enzo Bardeli | career, honours |
 | Enzo Le Fée | career, honours |
+| Ethan Pinnock | career, honours |
 | Evanilson | career, honours |
 | Ferenc Puskás | statistics, officialOverlay |
 | Fran García | portrait, honours |
 | Francesco Totti | career, officialOverlay |
 | Franco Baresi | career, officialOverlay |
+| Frank Onyeka | career, honours |
 | Gabriel Gudmundsson | career, honours |
 | Gary Lineker | statistics, officialOverlay |
 | Geovany Quenda | portrait, honours |
@@ -194,7 +195,6 @@ Generated: 2026-12-05T02:24:12.285Z
 | Giorgi Kochorashvili | portrait, honours |
 | Gorka Carrera | portrait, honours |
 | Héctor Fort | portrait, honours |
-| Hidemasa Morita | portrait, honours |
 | Honest Ahanor | portrait, honours |
 | Hristo Stoichkov | statistics, officialOverlay |
 | Hugo Larsson | career, honours |
@@ -202,7 +202,7 @@ Generated: 2026-12-05T02:24:12.285Z
 | Ibai Aguirre | portrait, honours |
 | Ibrahim Mbaye | career, honours |
 | Ibrahim Sangaré | career, honours |
-| Ignasi Miquel | portrait, honours |
+| Igor Zubeldia | career, honours |
 
 ## Club backlog
 

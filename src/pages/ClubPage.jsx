@@ -196,6 +196,7 @@ export default function ClubPage() {
                   <div>
                     <div className={styles.sectionHead}><h2>About the club</h2><span>{guide?.readingTime ? `${guide.readingTime} min read` : 'Sourced club file'}</span></div>
                     <div className={styles.prose}>
+                      {players.length < 2 ? <p className={styles.note}>Limited coverage: this club is navigable for career context, but it is excluded from search until more players or club history are recorded.</p> : null}
                       <p>{guide?.sections?.[0]?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass dataset with ${players.length} players in career coverage.`}</p>
                       <p>{guide?.sections?.[0]?.paragraphs?.[1] || 'The club profile separates identity and recorded honours from the players whose documented careers pass through the club.'}</p>
                       {club.metaSource === 'wikidata' ? <p className={styles.note}>Ground and city are Wikidata source values. Curated overrides replace them for clubs where the historical first value would be misleading.</p> : null}

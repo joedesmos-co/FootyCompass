@@ -113,7 +113,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **460 passed, 25 skipped, 0 failed** across 485 cases and five projects (4 workers, 2.3 minutes). Production build: **2,679/2,679 routes prerendered, 1,437 indexable**. Static audit: **0 errors, 0 warnings, 118,896 internal links, 0 missing, 170 external links**. axe-core: **0 violations across 8 surfaces**. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite and the Football Culture suite, both included in the combined total. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
+Latest full run: **515 passed, 25 skipped, 0 failed** across 540 cases and five projects (4 workers, 2.6 minutes). Production build: **3,197/3,197 routes prerendered, 1,438 indexable**. Static audit: **0 errors, 0 warnings, 139,051 internal links, 0 missing, 170 external links, 0 duplicate titles/descriptions**. axe-core: **0 violations across 8 production surfaces and 12 design-lab surfaces**. Player tests were updated for the five-tab approved profile; the connection route remains legacy-only. This includes the Phase 1 design-lab suite and the Football Culture suite, both included in the combined total. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/external-link-audit.json` and `qa/accessibility-audit.json` for machine-readable evidence.
 
 Expected skips:
 

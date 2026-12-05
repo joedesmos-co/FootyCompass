@@ -16,7 +16,7 @@ Status: **commercial release remains blocked**; no provider was purchased and no
 | Bundesliga / Ligue 1 / Serie A pages | 21 squads | **Review; no written redistribution permission** |
 | Official club pages | Inter Miami and selected basic identities | **Review; no written redistribution permission** |
 
-The audit currently flags **579 source entries** for review. The commercial-safe build removes those imports, not just the labels.
+The audit currently flags **1,053 source entries** for review: 993 official statistical or squad sources and 60 official squad sources. The commercial-safe build removes those imports, not just the labels. The private-beta snapshot retains **689 core official overlays**, **984 Wikipedia career tables**, **953 accepted portraits** and **60 dated squads**.
 
 ## Provider comparison
 
@@ -66,17 +66,51 @@ Useful for basic identity, squad and artwork metadata, but not reliable enough a
 
 Use only Wikidata, Wikipedia, OpenFootball and per-file Commons material. This is the only path that can be defended without a new data contract, but it loses current squads and official overlays. It is a public-reference product, not a commercial statistics product.
 
+## Attribution and redistribution matrix
+
+| Source | Attribution obligation | Share-alike | Redistribution | Caching / derived data | Images |
+|---|---|---|---|---|---|
+| Wikidata | None required under CC0; attribution is good practice | No | Allowed | Allowed | P18 files are separate Commons licences |
+| English Wikipedia | Yes: source, article link, CC BY-SA 4.0 | Yes for adapted text/tables | Allowed with licence notice | Allowed with share-alike | Page images are separate Commons files |
+| OpenFootball | None required under CC0 | No | Allowed | Allowed | None |
+| Wikimedia Commons | Per-file author and licence | Per-file | Per-file | Per-file | Personality/trademark rights remain |
+| API-Football | Provider terms; attribution may be required | No | Resale/redistribution restricted | Confirm caching and derived-data rights | Not included |
+| Sportmonks | Provider terms; one domain | No | No resale/redistribution without written consent | Confirm caching and historical add-on scope | Not included |
+| football-data.org | Provider terms | No | No redistribution or white-label | Confirm caching | Not included |
+| TheSportsDB | Not required on paid tiers | No | No resale; artwork rights separate | Community data may change | Artwork licensing separate |
+| Sportradar / Stats Perform / Opta | Negotiated | Negotiated | Negotiated | Negotiated | Negotiated |
+
+## Can a viable strategy preserve comprehensive profiles and current squads?
+
+**Yes, but not at zero cost and not with the current official-site imports.**
+
+| Strategy | Comprehensive player profiles | Current squads | Season statistics | Advertising-supported viability | Verdict |
+|---|---|---|---|---|---|
+| Current private-beta imports | Yes | Yes (60 clubs) | Yes, with official overlays | **No** — permission unresolved | Owner review only |
+| Wikidata + Wikipedia + OpenFootball + Commons | Yes, career-history depth | **No** | Appearances/goals, not reliable minutes/assists | Yes if non-commercial or licence-compliant | Public reference product |
+| Sportmonks Growth + open sources | Yes, for the selected 30 leagues | Yes | Yes, player/season statistics | **Most credible paid path**, subject to written terms | Leading candidate |
+| API-Football Pro + open sources | Yes, within its coverage | Yes | Yes, within its coverage | Possible if commercial terms are confirmed in writing | Budget candidate |
+| football-data.org + open sources | Yes, but not a player-history archive | Limited | Limited | Possible on paid tiers, but not enough depth | Insufficient alone |
+| TheSportsDB Small Business + open sources | Basic profiles only | Partial | Weak | Possible, but not a statistics product | Metadata supplement only |
+| Enterprise provider | Yes | Yes | Yes | Yes, with negotiated budget | Out of current scope |
+
+Sportmonks Growth is the closest functional replacement for the current 12-league private beta: 30 selectable leagues, current squads, player/season statistics and historical data. It does not solve image rights, and its one-domain/no-resale terms must be reviewed before advertising. API-Football Pro is materially cheaper but its commercial-use language could not be verified directly because the official terms page returned HTTP 403 during research.
+
 ## What the commercial-safe build proves
 
-The current safe build was produced and inspected:
+The current safe build is produced from the same code and data, with every review-status import removed. It proves the site can still function without official league/club material:
 
-- **1,472 routes / 1,211 indexable**.
-- Withheld: **509 overlays, 60 official squads, 1,144 basic identities**.
-- Home uses the Wikipedia Messi all-competition line (38/30/—), not the official 31/26/17.
-- David Raya falls back to Wikipedia; official minutes and clean sheets are absent.
+- **2,273 routes / 1,434 indexable**.
+- Withheld: **983 overlays, 60 official squads, 924 basic identities and 993 official stat sources**.
+- Retained: **1,176 core profiles, 953 portraits and 984 Wikipedia career tables**.
+
+- Core profiles, Wikipedia career tables, portraits, clubs, games and the XI builder remain.
+- Official overlays, current squads and basic identities are withheld.
+- The safe home page uses the Wikipedia all-competition Messi line (38/30/—), not the official 31/26/17.
+- A promoted player such as Illan Meslier falls back to Wikipedia and loses the verified current-club label.
 - Arsenal has no verified current squad.
 - Basic squad URLs return 404.
-- Core profiles, 401 club profiles, Wikipedia tables, portraits, games and XI builder remain.
+- The safe build is a reference product, not a current-squad product.
 
 ## Uncertainties requiring professional legal review
 
@@ -88,4 +122,4 @@ The current safe build was produced and inspected:
 6. Whether advertising or sponsorship changes the permitted use tier.
 7. Whether official league/club pages can be used under fair dealing/editorial exceptions at the intended scale.
 
-No purchase, trial or terms acceptance was performed. The site remains a development build until owner acceptance and a cleared data strategy are in place.
+No purchase, trial or terms acceptance was performed. The site remains a development build until owner acceptance and a cleared data strategy are in place. The recommended next step is a written commercial-terms review of Sportmonks Growth and API-Football Pro, followed by a small adapter proof against a non-public staging key. No production data migration should begin before that review.

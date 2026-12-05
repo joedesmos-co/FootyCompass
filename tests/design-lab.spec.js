@@ -60,7 +60,7 @@ test.describe('design lab reference pages', () => {
 
   test('design lab surfaces pass automated WCAG A/AA checks', async ({ page }, testInfo) => {
     test.skip(testInfo.project.name !== 'chromium-desktop', 'Axe scan runs once per build');
-    for (const path of ['/design-lab/matchday', '/design-lab/matchday/player', '/design-lab/matchday/club', '/design-lab/heritage', '/design-lab/heritage/player', '/design-lab/heritage/club', '/design-lab/night', '/design-lab/night/player', '/design-lab/night/club']) {
+    for (const path of ['/design-lab/matchday', '/design-lab/matchday/player', '/design-lab/matchday/club', '/design-lab/heritage', '/design-lab/heritage/player', '/design-lab/heritage/club', '/design-lab/night', '/design-lab/night/player', '/design-lab/night/club', '/design-lab/broadcast', '/design-lab/collection', '/design-lab/culture-proof', '/design-lab/connections']) {
       await page.goto(path);
       await waitForApp(page);
       const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();

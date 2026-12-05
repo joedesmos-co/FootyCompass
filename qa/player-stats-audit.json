@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:25:27.231Z",
+  "generatedAt": "2026-12-05T12:49:05.775Z",
   "datasetRetrievedAt": "2026-12-05",
   "totals": {
     "players": 1176,
@@ -2038,10 +2038,38 @@
       "latestSeasonClub": "real-salt-lake"
     }
   ],
-  "duplicateRows": [
-    "jonathan-clauss|2013–14|SV Linx",
-    "nico-o-reilly|2024–25|Manchester City",
-    "niklas-stark|2021–22|Hertha BSC"
+  "duplicateRows": [],
+  "splitSeasonRows": [
+    {
+      "key": "jonathan-clauss|2013–14|SV Linx",
+      "playerId": "jonathan-clauss",
+      "name": "Jonathan Clauss",
+      "season": "2013–14",
+      "club": "SV Linx",
+      "competitions": [
+        "Oberliga Baden-Württemberg"
+      ]
+    },
+    {
+      "key": "nico-o-reilly|2024–25|Manchester City",
+      "playerId": "nico-o-reilly",
+      "name": "Nico O'Reilly",
+      "season": "2024–25",
+      "club": "Manchester City",
+      "competitions": [
+        "—"
+      ]
+    },
+    {
+      "key": "niklas-stark|2021–22|Hertha BSC",
+      "playerId": "niklas-stark",
+      "name": "Niklas Stark",
+      "season": "2021–22",
+      "club": "Hertha BSC",
+      "competitions": [
+        "Bundesliga"
+      ]
+    }
   ],
   "suspiciousRows": [
     {

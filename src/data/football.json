@@ -3,7 +3,7 @@
   "meta": {
     "name": "FootyCompass football data",
     "retrievedAt": "2026-11-29",
-    "generatedAt": "2026-12-05T02:31:40.114Z",
+    "generatedAt": "2026-12-05T13:08:38.085Z",
     "sources": [
       {
         "name": "Wikidata",
@@ -40,7 +40,8 @@
       "retrievedAt": "2026-11-29",
       "enrichedSquadPlayers": 220,
       "currentLeagueAlignments": 7,
-      "heightCorrections": 316
+      "heightCorrections": 316,
+      "duplicateClubFixes": 7
     },
     "exclusions": {
       "playersWithoutClubSpells": [
@@ -1237,7 +1238,9 @@
         "taisei-miyashiro",
         "williot-swedberg",
         "zaid-romero",
-        "zito-luvumbo"
+        "zito-luvumbo",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q324867",
@@ -1269,7 +1272,6 @@
         "mainz",
         "fortuna-dusseldorf",
         "augsburg",
-        "augsburg-q97905916",
         "1-koln",
         "paderborn-07",
         "freiburg",
@@ -1512,7 +1514,8 @@
         "orel-mangala",
         "pablo-maffeo",
         "taiwo-awoniyi",
-        "thomas-meunier"
+        "thomas-meunier",
+        "ilia-gruev"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q82595",
@@ -1783,7 +1786,9 @@
         "lucien-agoume",
         "marash-kumbulla",
         "nicholas-opoku",
-        "nicolo-savona"
+        "nicolo-savona",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q15804",
@@ -2049,7 +2054,9 @@
         "valentin-barco",
         "walter-benitez",
         "wilson-isidor",
-        "yann-gboho"
+        "yann-gboho",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q13394",
@@ -2175,7 +2182,9 @@
         "steven-benda",
         "taiwo-awoniyi",
         "yann-gboho",
-        "zian-flemming"
+        "zian-flemming",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q167541",
@@ -2269,7 +2278,9 @@
         "abdul-fatawu-issahaku",
         "daizen-maeda",
         "hidemasa-morita",
-        "ismael-gharbi"
+        "ismael-gharbi",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q182994",
@@ -2392,7 +2403,9 @@
         "lucas-herrington",
         "obed-vargas",
         "paddy-mcnair",
-        "zavier-gozo"
+        "zavier-gozo",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q18543",
@@ -2474,7 +2487,9 @@
         "neto",
         "richarlison",
         "evanilson",
-        "rayan"
+        "rayan",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q206813",
@@ -2515,7 +2530,9 @@
         "javier-hernandez",
         "alvaro-fidalgo",
         "guido-rodriguez",
-        "patrick-soko"
+        "patrick-soko",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q764690",
@@ -2564,7 +2581,9 @@
         "freddie-woodman",
         "jack-butland",
         "kristoffer-ajer",
-        "ryan-christie"
+        "ryan-christie",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q14377162",
@@ -2628,7 +2647,9 @@
         "sidiki-cherif",
         "tammy-abraham",
         "zeki-celik",
-        "thomas-meunier"
+        "thomas-meunier",
+        "ilia-gruev",
+        "kevin-danso"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q485568",
@@ -4842,7 +4863,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 17,
+      "playerCount": 18,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q51976",
         "revisionId": null,
@@ -4866,7 +4887,8 @@
         "oliver-deman",
         "paul-erevbenagie",
         "senne-lynen",
-        "michael-zetterer"
+        "michael-zetterer",
+        "ilia-gruev"
       ],
       "honours": [
         {
@@ -14341,9 +14363,9 @@
     {
       "id": "san-jose-earthquakes",
       "qid": "Q1095113",
-      "name": "San Jose Earthquakes",
-      "fullName": "San Jose Earthquakes",
-      "shortName": "San Jose Earthquakes",
+      "name": "San Jose Earthquakes (NASL)",
+      "fullName": "San Jose Earthquakes (NASL)",
+      "shortName": "Earthquakes NASL",
       "leagueQid": "Q1095556",
       "leagueId": null,
       "leagueName": "North American Soccer League",
@@ -15082,9 +15104,9 @@
     {
       "id": "santos-q1321034",
       "qid": "Q1321034",
-      "name": "Santos",
-      "fullName": "Santos FC",
-      "shortName": "Santos",
+      "name": "Santos Women",
+      "fullName": "Santos FC Women",
+      "shortName": "Santos Women",
       "leagueQid": null,
       "leagueId": null,
       "leagueName": null,
@@ -20457,9 +20479,9 @@
     {
       "id": "seattle-sounders",
       "qid": "Q956200",
-      "name": "Seattle Sounders",
-      "fullName": "Seattle Sounders",
-      "shortName": "Seattle Sounders",
+      "name": "Seattle Sounders (NASL)",
+      "fullName": "Seattle Sounders (NASL)",
+      "shortName": "Sounders NASL",
       "leagueQid": "Q1095556",
       "leagueId": null,
       "leagueName": "North American Soccer League",
@@ -21241,9 +21263,9 @@
     {
       "id": "vancouver-whitecaps-q3567798",
       "qid": "Q3567798",
-      "name": "Vancouver Whitecaps",
-      "fullName": "Vancouver Whitecaps",
-      "shortName": "Vancouver Whitecaps",
+      "name": "Vancouver Whitecaps Women",
+      "fullName": "Vancouver Whitecaps FC Women",
+      "shortName": "Whitecaps Women",
       "leagueQid": "Q1574327",
       "leagueId": null,
       "leagueName": "USL W-League",
@@ -23729,9 +23751,9 @@
     {
       "id": "vvv-venlo",
       "qid": "Q1866807",
-      "name": "VVV-Venlo",
-      "fullName": "VVV-Venlo",
-      "shortName": "VVV-Venlo",
+      "name": "VVV-Venlo Women",
+      "fullName": "VVV-Venlo Women",
+      "shortName": "VVV Women",
       "leagueQid": "Q1785497",
       "leagueId": null,
       "leagueName": "Vrouwen Eredivisie",
@@ -36522,33 +36544,6 @@
       "honours": []
     },
     {
-      "id": "werder-bremen-q97906014",
-      "qid": "Q97906014",
-      "name": "Werder Bremen",
-      "fullName": "SV Werder Bremen",
-      "shortName": "Werder Bremen",
-      "leagueQid": null,
-      "leagueId": null,
-      "leagueName": null,
-      "country": "Germany",
-      "city": null,
-      "stadium": null,
-      "foundedYear": null,
-      "website": null,
-      "coordinates": null,
-      "playerCount": 1,
-      "source": {
-        "wikidata": "https://www.wikidata.org/wiki/Q97906014",
-        "revisionId": null,
-        "retrievedAt": "2026-11-29"
-      },
-      "metaSource": null,
-      "playerIds": [
-        "ilia-gruev"
-      ],
-      "honours": []
-    },
-    {
       "id": "hartlepool-united",
       "qid": "Q19592",
       "name": "Hartlepool United",
@@ -36735,33 +36730,6 @@
       "metaSource": "wikidata",
       "playerIds": [
         "melker-ellborg"
-      ],
-      "honours": []
-    },
-    {
-      "id": "augsburg-q97905916",
-      "qid": "Q97905916",
-      "name": "Augsburg",
-      "fullName": "FC Augsburg",
-      "shortName": "Augsburg",
-      "leagueQid": "Q82595",
-      "leagueId": "bundesliga",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "city": null,
-      "stadium": "WWK Arena",
-      "foundedYear": null,
-      "website": null,
-      "coordinates": null,
-      "playerCount": 1,
-      "source": {
-        "wikidata": "https://www.wikidata.org/wiki/Q97905916",
-        "revisionId": null,
-        "retrievedAt": "2026-11-29"
-      },
-      "metaSource": "wikidata",
-      "playerIds": [
-        "kevin-danso"
       ],
       "honours": []
     },
@@ -174876,8 +174844,8 @@
       "gender": "men",
       "spells": [
         {
-          "clubQid": "Q97906014",
-          "clubId": "werder-bremen-q97906014",
+          "clubQid": "Q51976",
+          "clubId": "werder-bremen",
           "clubName": "Werder Bremen",
           "clubFullName": "SV Werder Bremen",
           "start": "2019-01-01",
@@ -179155,8 +179123,8 @@
           ]
         },
         {
-          "clubQid": "Q97905916",
-          "clubId": "augsburg-q97905916",
+          "clubQid": "Q15755",
+          "clubId": "augsburg",
           "clubName": "Augsburg",
           "clubFullName": "FC Augsburg",
           "start": "2017-03-01",
@@ -179210,8 +179178,8 @@
           ]
         },
         {
-          "clubQid": "Q97905916",
-          "clubId": "augsburg-q97905916",
+          "clubQid": "Q15755",
+          "clubId": "augsburg",
           "clubName": "Augsburg",
           "clubFullName": "FC Augsburg",
           "start": "2020-06-30",
@@ -179248,8 +179216,8 @@
           ]
         },
         {
-          "clubQid": "Q97905916",
-          "clubId": "augsburg-q97905916",
+          "clubQid": "Q15755",
+          "clubId": "augsburg",
           "clubName": "Augsburg",
           "clubFullName": "FC Augsburg",
           "start": "2021-06-30",

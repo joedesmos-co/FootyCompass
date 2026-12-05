@@ -11,6 +11,7 @@ const BASIC = JSON.parse(fs.readFileSync('src/data/squadProfiles.json', 'utf8'))
 const STATS = JSON.parse(fs.readFileSync('src/data/playerStats.generated.json', 'utf8'));
 const VERIFIED = JSON.parse(fs.readFileSync('src/data/verifiedPlayerStats.json', 'utf8'));
 const PORTRAITS = JSON.parse(fs.readFileSync('src/data/playerPortraits.json', 'utf8'));
+const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
 
 const coreById = new Map(DATA.players.map((player) => [player.id, player]));
 const clubs = new Map(DATA.clubs.map((club) => [club.id, club]));
@@ -62,8 +63,37 @@ for (const [clubId, squad] of Object.entries(SQUADS.clubs || {})) {
 }
 rows.sort((a, b) => a.league.localeCompare(b.league) || b.squad - a.squad || a.club.localeCompare(b.club));
 
+const clubRoutes = new Map(ROUTES.routes.filter((route) => route.type === 'club').map((route) => [route.path.replace('/clubs/', ''), route]));
+const leagueRows = DATA.leagues.map((league) => {
+  const leagueClubs = DATA.clubs.filter((club) => club.leagueId === league.id);
+  const squadRows = rows.filter((row) => row.league === league.name);
+  const routable = leagueClubs.filter((club) => clubRoutes.has(club.id));
+  const indexable = routable.filter((club) => clubRoutes.get(club.id).indexable !== false);
+  const squadClubs = squadRows.length;
+  const squadEntries = squadRows.reduce((total, row) => total + row.squad, 0);
+  const comprehensive = squadRows.reduce((total, row) => total + row.comprehensive, 0);
+  return {
+    leagueId: league.id,
+    league: league.name,
+    country: league.country,
+    clubsInGraph: leagueClubs.length,
+    routableClubs: routable.length,
+    indexableClubs: indexable.length,
+    squadClubs,
+    squadEntries,
+    comprehensive,
+    partial: squadRows.reduce((total, row) => total + row.partial, 0),
+    basic: squadRows.reduce((total, row) => total + row.basic, 0),
+    missingPortrait: squadRows.reduce((total, row) => total + row.missingPortrait, 0),
+    missingCareer: squadRows.reduce((total, row) => total + row.missingCareer, 0),
+    missingStats: squadRows.reduce((total, row) => total + row.missingStats, 0),
+    comprehensivePct: squadEntries ? Math.round((comprehensive / squadEntries) * 1000) / 10 : 0,
+  };
+}).sort((a, b) => b.squadEntries - a.squadEntries || a.league.localeCompare(b.league));
+
 fs.mkdirSync('qa', { recursive: true });
 fs.writeFileSync('qa/club-completion-matrix.json', JSON.stringify({ generatedAt: new Date().toISOString(), rows }, null, 2));
+fs.writeFileSync('qa/league-completion-matrix.json', JSON.stringify({ generatedAt: new Date().toISOString(), rows: leagueRows }, null, 2));
 
 const lines = [
   '# Club-by-club squad completion',
@@ -78,4 +108,33 @@ const lines = [
   'Basic = official squad identity only; no career table, statistics or portrait.',
 ];
 fs.writeFileSync('docs/CLUB_COMPLETION_MATRIX.md', `${lines.join('\n')}\n`);
-console.log({ clubs: rows.length, comprehensive: rows.reduce((n, row) => n + row.comprehensive, 0), basic: rows.reduce((n, row) => n + row.basic, 0) });
+
+const leagueLines = [
+  '# League-by-league coverage',
+  '',
+  `Generated: ${new Date().toISOString().slice(0, 10)}`,
+  '',
+  'This matrix counts every club in the career graph and every club with a verified 2026/27 squad. A league is not described as complete unless its defined squad coverage is complete.',
+  '',
+  '| League | Country | Clubs in graph | Routable clubs | Indexable clubs | Verified squad clubs | Squad entries | Comprehensive | Partial | Basic | Missing portrait | Missing career | Missing stats | Comprehensive % |',
+  '|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',
+  ...leagueRows.map((row) => `| ${row.league} | ${row.country || '—'} | ${row.clubsInGraph} | ${row.routableClubs} | ${row.indexableClubs} | ${row.squadClubs} | ${row.squadEntries} | ${row.comprehensive} | ${row.partial} | ${row.basic} | ${row.missingPortrait} | ${row.missingCareer} | ${row.missingStats} | ${row.comprehensivePct}% |`),
+  '',
+  '## Squad completion by league',
+  '',
+  'Only the 60 clubs with a dated official squad appear in this section. A zero-squad league is present in the graph but has no verified 2026/27 squad in this build.',
+  '',
+  ...leagueRows.filter((row) => row.squadClubs > 0).flatMap((league) => {
+    const leagueClubs = rows.filter((row) => row.league === league.league);
+    return [
+      `### ${league.league} — ${league.comprehensive}/${league.squadEntries} comprehensive (${league.comprehensivePct}%) across ${league.squadClubs} clubs`,
+      '',
+      '| Club | Squad | Comprehensive | Partial | Basic | Missing portrait | Missing career | Missing stats | Comprehensive % |',
+      '|---|---:|---:|---:|---:|---:|---:|---:|---:|',
+      ...leagueClubs.map((row) => `| ${row.club} | ${row.squad} | ${row.comprehensive} | ${row.partial} | ${row.basic} | ${row.missingPortrait} | ${row.missingCareer} | ${row.missingStats} | ${row.comprehensivePct}% |`),
+      '',
+    ];
+  }),
+];
+fs.writeFileSync('docs/LEAGUE_COMPLETION_MATRIX.md', `${leagueLines.join('\n')}\n`);
+console.log({ clubs: rows.length, comprehensive: rows.reduce((n, row) => n + row.comprehensive, 0), basic: rows.reduce((n, row) => n + row.basic, 0), leagues: leagueRows.length });

@@ -1,0 +1,1490 @@
+{
+  "generatedAt": "2026-12-05T12:45:21.954Z",
+  "note": "Validated two-step teammate connections. A and B never overlapped; the bridge overlapped with both. Each distractor does not connect both.",
+  "puzzles": [
+    {
+      "id": "lionel-messi|mohamed-salah",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "mohamed-salah",
+        "name": "Mohamed Salah",
+        "nationality": "Egypt",
+        "role": "FW",
+        "portrait": "/images/players/mohamed-salah.jpg",
+        "clubs": [
+          "Al Mokawloon Al Arab SC",
+          "FC Basel",
+          "Chelsea",
+          "Fiorentina",
+          "Roma",
+          "Liverpool"
+        ]
+      },
+      "options": [
+        {
+          "id": "cesc-fabregas",
+          "name": "Cesc Fàbregas",
+          "correct": true,
+          "aClub": "Barcelona",
+          "bClub": "Chelsea"
+        },
+        {
+          "id": "gerard-pique",
+          "name": "Gerard Piqué",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "robert-lewandowski",
+          "name": "Robert Lewandowski",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "erling-haaland",
+          "name": "Erling Haaland",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "cesc-fabregas",
+      "explanation": "Cesc Fàbregas shared Barcelona with Lionel Messi and Chelsea with Mohamed Salah."
+    },
+    {
+      "id": "lionel-messi|robert-lewandowski",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "robert-lewandowski",
+        "name": "Robert Lewandowski",
+        "nationality": "Poland",
+        "role": "FW",
+        "portrait": "/images/players/robert-lewandowski.jpg",
+        "clubs": [
+          "Znicz Pruszków",
+          "Lech Poznań",
+          "Borussia Dortmund",
+          "Bayern Munich",
+          "Barcelona",
+          "Chicago Fire"
+        ]
+      },
+      "options": [
+        {
+          "id": "gerard-pique",
+          "name": "Gerard Piqué",
+          "correct": true,
+          "aClub": "Barcelona",
+          "bClub": "Barcelona"
+        },
+        {
+          "id": "mohamed-salah",
+          "name": "Mohamed Salah",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "neymar",
+          "name": "Neymar",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "kylian-mbappe",
+          "name": "Kylian Mbappé",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "gerard-pique",
+      "explanation": "Gerard Piqué shared Barcelona with Lionel Messi and Barcelona with Robert Lewandowski."
+    },
+    {
+      "id": "lionel-messi|luka-modric",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "luka-modric",
+        "name": "Luka Modrić",
+        "nationality": "Croatia",
+        "role": "MF",
+        "portrait": "/images/players/luka-modric.jpg",
+        "clubs": [
+          "Zrinjski Mostar",
+          "Dinamo Zagreb",
+          "NK Inter Zaprešić",
+          "Tottenham Hotspur",
+          "Real Madrid",
+          "AC Milan"
+        ]
+      },
+      "options": [
+        {
+          "id": "thibaut-courtois",
+          "name": "Thibaut Courtois",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "kylian-mbappe",
+          "name": "Kylian Mbappé",
+          "correct": true,
+          "aClub": "Paris Saint-Germain",
+          "bClub": "Real Madrid"
+        },
+        {
+          "id": "sadio-mane",
+          "name": "Sadio Mané",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "gareth-bale",
+          "name": "Gareth Bale",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "kylian-mbappe",
+      "explanation": "Kylian Mbappé shared Paris Saint-Germain with Lionel Messi and Real Madrid with Luka Modrić."
+    },
+    {
+      "id": "lionel-messi|toni-kroos",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "toni-kroos",
+        "name": "Toni Kroos",
+        "nationality": "Germany",
+        "role": "MF",
+        "portrait": "/images/players/toni-kroos.jpg",
+        "clubs": [
+          "Bayern Munich",
+          "Bayer Leverkusen",
+          "Real Madrid"
+        ]
+      },
+      "options": [
+        {
+          "id": "vincent-kompany",
+          "name": "Vincent Kompany",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "paul-pogba",
+          "name": "Paul Pogba",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "sergio-ramos",
+          "name": "Sergio Ramos",
+          "correct": true,
+          "aClub": "Paris Saint-Germain",
+          "bClub": "Real Madrid"
+        },
+        {
+          "id": "gerard-pique",
+          "name": "Gerard Piqué",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "sergio-ramos",
+      "explanation": "Sergio Ramos shared Paris Saint-Germain with Lionel Messi and Real Madrid with Toni Kroos."
+    },
+    {
+      "id": "lionel-messi|paul-pogba",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "paul-pogba",
+        "name": "Paul Pogba",
+        "nationality": "France",
+        "role": "MF",
+        "portrait": "/images/players/paul-pogba.jpg",
+        "clubs": [
+          "Manchester United",
+          "Juventus",
+          "Monaco"
+        ]
+      },
+      "options": [
+        {
+          "id": "neymar",
+          "name": "Neymar",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "zlatan-ibrahimovic",
+          "name": "Zlatan Ibrahimović",
+          "correct": true,
+          "aClub": "Barcelona",
+          "bClub": "Manchester United"
+        },
+        {
+          "id": "david-silva",
+          "name": "David Silva",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "sergio-aguero",
+          "name": "Sergio Agüero",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "zlatan-ibrahimovic",
+      "explanation": "Zlatan Ibrahimović shared Barcelona with Lionel Messi and Manchester United with Paul Pogba."
+    },
+    {
+      "id": "lionel-messi|ronaldo-nazario",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "ronaldo-nazario",
+        "name": "Ronaldo Nazário",
+        "nationality": "Brazil",
+        "role": "FW",
+        "portrait": "/images/players/ronaldo-nazario.jpg",
+        "clubs": [
+          "Cruzeiro E.C.",
+          "PSV",
+          "Barcelona",
+          "Inter Milan",
+          "Real Madrid",
+          "AC Milan"
+        ]
+      },
+      "options": [
+        {
+          "id": "zlatan-ibrahimovic",
+          "name": "Zlatan Ibrahimović",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "marta",
+          "name": "Marta",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "sergio-ramos",
+          "name": "Sergio Ramos",
+          "correct": true,
+          "aClub": "Paris Saint-Germain",
+          "bClub": "Real Madrid"
+        },
+        {
+          "id": "paul-pogba",
+          "name": "Paul Pogba",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "sergio-ramos",
+      "explanation": "Sergio Ramos shared Paris Saint-Germain with Lionel Messi and Real Madrid with Ronaldo Nazário."
+    },
+    {
+      "id": "lionel-messi|martin-odegaard",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "martin-odegaard",
+        "name": "Martin Ødegaard",
+        "nationality": "Norway",
+        "role": "MF",
+        "portrait": "/images/players/martin-odegaard.jpg",
+        "clubs": [
+          "Real Madrid",
+          "Heerenveen",
+          "SBV Vitesse",
+          "Real Sociedad",
+          "Arsenal"
+        ]
+      },
+      "options": [
+        {
+          "id": "sergio-ramos",
+          "name": "Sergio Ramos",
+          "correct": true,
+          "aClub": "Paris Saint-Germain",
+          "bClub": "Real Madrid"
+        },
+        {
+          "id": "harry-kane",
+          "name": "Harry Kane",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "robert-lewandowski",
+          "name": "Robert Lewandowski",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "sergio-aguero",
+          "name": "Sergio Agüero",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "sergio-ramos",
+      "explanation": "Sergio Ramos shared Paris Saint-Germain with Lionel Messi and Real Madrid with Martin Ødegaard."
+    },
+    {
+      "id": "lionel-messi|thibaut-courtois",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "thibaut-courtois",
+        "name": "Thibaut Courtois",
+        "nationality": "Belgium",
+        "role": "GK",
+        "portrait": "/images/players/thibaut-courtois.jpg",
+        "clubs": [
+          "K.R.C. Genk",
+          "Atlético Madrid",
+          "Chelsea",
+          "Real Madrid"
+        ]
+      },
+      "options": [
+        {
+          "id": "toni-kroos",
+          "name": "Toni Kroos",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "didier-drogba",
+          "name": "Didier Drogba",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "neymar",
+          "name": "Neymar",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "kylian-mbappe",
+          "name": "Kylian Mbappé",
+          "correct": true,
+          "aClub": "Paris Saint-Germain",
+          "bClub": "Real Madrid"
+        }
+      ],
+      "correctId": "kylian-mbappe",
+      "explanation": "Kylian Mbappé shared Paris Saint-Germain with Lionel Messi and Real Madrid with Thibaut Courtois."
+    },
+    {
+      "id": "lionel-messi|sergio-aguero",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "sergio-aguero",
+        "name": "Sergio Agüero",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/sergio-aguero.jpg",
+        "clubs": [
+          "Atlético Madrid",
+          "Manchester City",
+          "Barcelona"
+        ]
+      },
+      "options": [
+        {
+          "id": "didier-drogba",
+          "name": "Didier Drogba",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "toni-kroos",
+          "name": "Toni Kroos",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "gerard-pique",
+          "name": "Gerard Piqué",
+          "correct": true,
+          "aClub": "Barcelona",
+          "bClub": "Barcelona"
+        },
+        {
+          "id": "alexia-putellas",
+          "name": "Alexia Putellas",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "gerard-pique",
+      "explanation": "Gerard Piqué shared Barcelona with Lionel Messi and Barcelona with Sergio Agüero."
+    },
+    {
+      "id": "lionel-messi|patrick-vieira",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "patrick-vieira",
+        "name": "Patrick Vieira",
+        "nationality": "France",
+        "role": "MF",
+        "portrait": "/images/players/patrick-vieira.jpg",
+        "clubs": [
+          "AS Cannes",
+          "AC Milan",
+          "Arsenal",
+          "Juventus",
+          "Inter Milan",
+          "Manchester City"
+        ]
+      },
+      "options": [
+        {
+          "id": "zlatan-ibrahimovic",
+          "name": "Zlatan Ibrahimović",
+          "correct": true,
+          "aClub": "Barcelona",
+          "bClub": "Juventus"
+        },
+        {
+          "id": "dani-alves",
+          "name": "Dani Alves",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "erling-haaland",
+          "name": "Erling Haaland",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "toni-kroos",
+          "name": "Toni Kroos",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "zlatan-ibrahimovic",
+      "explanation": "Zlatan Ibrahimović shared Barcelona with Lionel Messi and Juventus with Patrick Vieira."
+    },
+    {
+      "id": "lionel-messi|wayne-rooney",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "wayne-rooney",
+        "name": "Wayne Rooney",
+        "nationality": "England",
+        "role": "FW",
+        "portrait": "/images/players/wayne-rooney.jpg",
+        "clubs": [
+          "Everton",
+          "Manchester United",
+          "D.C. United",
+          "Derby County"
+        ]
+      },
+      "options": [
+        {
+          "id": "mohamed-salah",
+          "name": "Mohamed Salah",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "harry-kane",
+          "name": "Harry Kane",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "zlatan-ibrahimovic",
+          "name": "Zlatan Ibrahimović",
+          "correct": true,
+          "aClub": "Barcelona",
+          "bClub": "Manchester United"
+        },
+        {
+          "id": "alexia-putellas",
+          "name": "Alexia Putellas",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "zlatan-ibrahimovic",
+      "explanation": "Zlatan Ibrahimović shared Barcelona with Lionel Messi and Manchester United with Wayne Rooney."
+    },
+    {
+      "id": "lionel-messi|rodri",
+      "a": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "b": {
+        "id": "rodri",
+        "name": "Rodri",
+        "nationality": "Spain",
+        "role": "MF",
+        "portrait": "/images/players/rodri.jpg",
+        "clubs": [
+          "Villarreal",
+          "Atlético Madrid",
+          "Manchester City",
+          "Barcelona"
+        ]
+      },
+      "options": [
+        {
+          "id": "gianluigi-buffon",
+          "name": "Gianluigi Buffon",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "antoine-griezmann",
+          "name": "Antoine Griezmann",
+          "correct": true,
+          "aClub": "Barcelona",
+          "bClub": "Atlético Madrid"
+        },
+        {
+          "id": "neymar",
+          "name": "Neymar",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "thibaut-courtois",
+          "name": "Thibaut Courtois",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "antoine-griezmann",
+      "explanation": "Antoine Griezmann shared Barcelona with Lionel Messi and Atlético Madrid with Rodri."
+    },
+    {
+      "id": "cristiano-ronaldo|lionel-messi",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "lionel-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "role": "FW",
+        "portrait": "/images/players/lionel-messi.jpg",
+        "clubs": [
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Inter Miami"
+        ]
+      },
+      "options": [
+        {
+          "id": "sam-kerr",
+          "name": "Sam Kerr",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "neymar",
+          "name": "Neymar",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "gerard-pique",
+          "name": "Gerard Piqué",
+          "correct": true,
+          "aClub": "Manchester United",
+          "bClub": "Barcelona"
+        },
+        {
+          "id": "harry-kane",
+          "name": "Harry Kane",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "gerard-pique",
+      "explanation": "Gerard Piqué shared Manchester United with Cristiano Ronaldo and Barcelona with Lionel Messi."
+    },
+    {
+      "id": "cristiano-ronaldo|kylian-mbappe",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "kylian-mbappe",
+        "name": "Kylian Mbappé",
+        "nationality": "France",
+        "role": "FW",
+        "portrait": "/images/players/kylian-mbappe.jpg",
+        "clubs": [
+          "Monaco",
+          "Paris Saint-Germain",
+          "Real Madrid"
+        ]
+      },
+      "options": [
+        {
+          "id": "mohamed-salah",
+          "name": "Mohamed Salah",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "cesc-fabregas",
+          "name": "Cesc Fàbregas",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "gianluigi-buffon",
+          "name": "Gianluigi Buffon",
+          "correct": true,
+          "aClub": "Juventus",
+          "bClub": "Paris Saint-Germain"
+        },
+        {
+          "id": "rodri",
+          "name": "Rodri",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "gianluigi-buffon",
+      "explanation": "Gianluigi Buffon shared Juventus with Cristiano Ronaldo and Paris Saint-Germain with Kylian Mbappé."
+    },
+    {
+      "id": "cristiano-ronaldo|mohamed-salah",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "mohamed-salah",
+        "name": "Mohamed Salah",
+        "nationality": "Egypt",
+        "role": "FW",
+        "portrait": "/images/players/mohamed-salah.jpg",
+        "clubs": [
+          "Al Mokawloon Al Arab SC",
+          "FC Basel",
+          "Chelsea",
+          "Fiorentina",
+          "Roma",
+          "Liverpool"
+        ]
+      },
+      "options": [
+        {
+          "id": "andres-iniesta",
+          "name": "Andrés Iniesta",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "sadio-mane",
+          "name": "Sadio Mané",
+          "correct": true,
+          "aClub": "Al-Nassr",
+          "bClub": "Liverpool"
+        },
+        {
+          "id": "gianluigi-buffon",
+          "name": "Gianluigi Buffon",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "martin-odegaard",
+          "name": "Martin Ødegaard",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "sadio-mane",
+      "explanation": "Sadio Mané shared Al-Nassr with Cristiano Ronaldo and Liverpool with Mohamed Salah."
+    },
+    {
+      "id": "cristiano-ronaldo|harry-kane",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "harry-kane",
+        "name": "Harry Kane",
+        "nationality": "England",
+        "role": "FW",
+        "portrait": "/images/players/harry-kane.jpg",
+        "clubs": [
+          "Tottenham Hotspur",
+          "Leyton Orient",
+          "Millwall",
+          "Norwich City",
+          "Leicester City",
+          "Bayern Munich"
+        ]
+      },
+      "options": [
+        {
+          "id": "luka-modric",
+          "name": "Luka Modrić",
+          "correct": true,
+          "aClub": "Real Madrid",
+          "bClub": "Tottenham Hotspur"
+        },
+        {
+          "id": "diego-maradona",
+          "name": "Diego Maradona",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "kaka",
+          "name": "Kaká",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "luka-modric",
+      "explanation": "Luka Modrić shared Real Madrid with Cristiano Ronaldo and Tottenham Hotspur with Harry Kane."
+    },
+    {
+      "id": "cristiano-ronaldo|robert-lewandowski",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "robert-lewandowski",
+        "name": "Robert Lewandowski",
+        "nationality": "Poland",
+        "role": "FW",
+        "portrait": "/images/players/robert-lewandowski.jpg",
+        "clubs": [
+          "Znicz Pruszków",
+          "Lech Poznań",
+          "Borussia Dortmund",
+          "Bayern Munich",
+          "Barcelona",
+          "Chicago Fire"
+        ]
+      },
+      "options": [
+        {
+          "id": "fernando-torres",
+          "name": "Fernando Torres",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "mohamed-salah",
+          "name": "Mohamed Salah",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "gerard-pique",
+          "name": "Gerard Piqué",
+          "correct": true,
+          "aClub": "Manchester United",
+          "bClub": "Barcelona"
+        },
+        {
+          "id": "andres-iniesta",
+          "name": "Andrés Iniesta",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "gerard-pique",
+      "explanation": "Gerard Piqué shared Manchester United with Cristiano Ronaldo and Barcelona with Robert Lewandowski."
+    },
+    {
+      "id": "cristiano-ronaldo|neymar",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "neymar",
+        "name": "Neymar",
+        "nationality": "Brazil",
+        "role": "FW",
+        "portrait": "/images/players/neymar.jpg",
+        "clubs": [
+          "Santos",
+          "Barcelona",
+          "Paris Saint-Germain",
+          "Al Hilal"
+        ]
+      },
+      "options": [
+        {
+          "id": "gianluigi-buffon",
+          "name": "Gianluigi Buffon",
+          "correct": true,
+          "aClub": "Juventus",
+          "bClub": "Paris Saint-Germain"
+        },
+        {
+          "id": "sergio-aguero",
+          "name": "Sergio Agüero",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "alexia-putellas",
+          "name": "Alexia Putellas",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "gianluigi-buffon",
+      "explanation": "Gianluigi Buffon shared Juventus with Cristiano Ronaldo and Paris Saint-Germain with Neymar."
+    },
+    {
+      "id": "cristiano-ronaldo|luis-suarez",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "luis-suarez",
+        "name": "Luis Suárez",
+        "nationality": "Uruguay",
+        "role": "FW",
+        "portrait": "/images/players/luis-suarez.jpg",
+        "clubs": [
+          "Nacional",
+          "Groningen",
+          "Ajax",
+          "Liverpool",
+          "Barcelona",
+          "Atlético Madrid"
+        ]
+      },
+      "options": [
+        {
+          "id": "gerard-pique",
+          "name": "Gerard Piqué",
+          "correct": true,
+          "aClub": "Manchester United",
+          "bClub": "Barcelona"
+        },
+        {
+          "id": "ronaldinho",
+          "name": "Ronaldinho",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "robert-lewandowski",
+          "name": "Robert Lewandowski",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "rodri",
+          "name": "Rodri",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "gerard-pique",
+      "explanation": "Gerard Piqué shared Manchester United with Cristiano Ronaldo and Barcelona with Luis Suárez."
+    },
+    {
+      "id": "cristiano-ronaldo|zlatan-ibrahimovic",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "zlatan-ibrahimovic",
+        "name": "Zlatan Ibrahimović",
+        "nationality": "Sweden",
+        "role": "FW",
+        "portrait": "/images/players/zlatan-ibrahimovic.jpg",
+        "clubs": [
+          "Malmö FF",
+          "Ajax",
+          "Juventus",
+          "Inter Milan",
+          "Barcelona",
+          "AC Milan"
+        ]
+      },
+      "options": [
+        {
+          "id": "antoine-griezmann",
+          "name": "Antoine Griezmann",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "david-beckham",
+          "name": "David Beckham",
+          "correct": true,
+          "aClub": "Manchester United",
+          "bClub": "AC Milan"
+        },
+        {
+          "id": "neymar",
+          "name": "Neymar",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "david-beckham",
+      "explanation": "David Beckham shared Manchester United with Cristiano Ronaldo and AC Milan with Zlatan Ibrahimović."
+    },
+    {
+      "id": "cristiano-ronaldo|ronaldinho",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "ronaldinho",
+        "name": "Ronaldinho",
+        "nationality": "Brazil",
+        "role": "FW",
+        "portrait": "/images/players/ronaldinho.jpg",
+        "clubs": [
+          "Grêmio",
+          "Paris Saint-Germain",
+          "Barcelona",
+          "AC Milan",
+          "Flamengo",
+          "Atlético Mineiro"
+        ]
+      },
+      "options": [
+        {
+          "id": "david-beckham",
+          "name": "David Beckham",
+          "correct": true,
+          "aClub": "Manchester United",
+          "bClub": "AC Milan"
+        },
+        {
+          "id": "cesc-fabregas",
+          "name": "Cesc Fàbregas",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "harry-kane",
+          "name": "Harry Kane",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "lionel-messi",
+          "name": "Lionel Messi",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "david-beckham",
+      "explanation": "David Beckham shared Manchester United with Cristiano Ronaldo and AC Milan with Ronaldinho."
+    },
+    {
+      "id": "cristiano-ronaldo|ronaldo-nazario",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "ronaldo-nazario",
+        "name": "Ronaldo Nazário",
+        "nationality": "Brazil",
+        "role": "FW",
+        "portrait": "/images/players/ronaldo-nazario.jpg",
+        "clubs": [
+          "Cruzeiro E.C.",
+          "PSV",
+          "Barcelona",
+          "Inter Milan",
+          "Real Madrid",
+          "AC Milan"
+        ]
+      },
+      "options": [
+        {
+          "id": "david-beckham",
+          "name": "David Beckham",
+          "correct": true,
+          "aClub": "Manchester United",
+          "bClub": "Real Madrid"
+        },
+        {
+          "id": "thierry-henry",
+          "name": "Thierry Henry",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "karim-benzema",
+          "name": "Karim Benzema",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "rodri",
+          "name": "Rodri",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "david-beckham",
+      "explanation": "David Beckham shared Manchester United with Cristiano Ronaldo and Real Madrid with Ronaldo Nazário."
+    },
+    {
+      "id": "cristiano-ronaldo|thibaut-courtois",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "thibaut-courtois",
+        "name": "Thibaut Courtois",
+        "nationality": "Belgium",
+        "role": "GK",
+        "portrait": "/images/players/thibaut-courtois.jpg",
+        "clubs": [
+          "K.R.C. Genk",
+          "Atlético Madrid",
+          "Chelsea",
+          "Real Madrid"
+        ]
+      },
+      "options": [
+        {
+          "id": "toni-kroos",
+          "name": "Toni Kroos",
+          "correct": true,
+          "aClub": "Real Madrid",
+          "bClub": "Real Madrid"
+        },
+        {
+          "id": "harry-kane",
+          "name": "Harry Kane",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "roberto-firmino",
+          "name": "Roberto Firmino",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "alisson-becker",
+          "name": "Alisson Becker",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "toni-kroos",
+      "explanation": "Toni Kroos shared Real Madrid with Cristiano Ronaldo and Real Madrid with Thibaut Courtois."
+    },
+    {
+      "id": "cristiano-ronaldo|virgil-van-dijk",
+      "a": {
+        "id": "cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "role": "FW",
+        "portrait": "/images/players/cristiano-ronaldo.jpg",
+        "clubs": [
+          "Sporting CP",
+          "Manchester United",
+          "Real Madrid",
+          "Juventus",
+          "Al-Nassr"
+        ]
+      },
+      "b": {
+        "id": "virgil-van-dijk",
+        "name": "Virgil van Dijk",
+        "nationality": "Netherlands",
+        "role": "DF",
+        "portrait": "/images/players/virgil-van-dijk.jpg",
+        "clubs": [
+          "Groningen",
+          "Celtic",
+          "Southampton",
+          "Liverpool"
+        ]
+      },
+      "options": [
+        {
+          "id": "erling-haaland",
+          "name": "Erling Haaland",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "vincent-kompany",
+          "name": "Vincent Kompany",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        },
+        {
+          "id": "sadio-mane",
+          "name": "Sadio Mané",
+          "correct": true,
+          "aClub": "Al-Nassr",
+          "bClub": "Southampton"
+        },
+        {
+          "id": "neymar",
+          "name": "Neymar",
+          "correct": false,
+          "aClub": null,
+          "bClub": null
+        }
+      ],
+      "correctId": "sadio-mane",
+      "explanation": "Sadio Mané shared Al-Nassr with Cristiano Ronaldo and Southampton with Virgil van Dijk."
+    }
+  ]
+}
