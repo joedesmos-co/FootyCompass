@@ -16,7 +16,7 @@ Status: **commercial release remains blocked**; no provider was purchased and no
 | Bundesliga / Ligue 1 / Serie A pages | 21 squads | **Review; no written redistribution permission** |
 | Official club pages | Inter Miami and selected basic identities | **Review; no written redistribution permission** |
 
-The audit currently flags **1,053 source entries** for review: 993 official statistical or squad sources and 60 official squad sources. The commercial-safe build removes those imports, not just the labels. The private-beta snapshot retains **689 core official overlays**, **984 Wikipedia career tables**, **953 accepted portraits** and **60 dated squads**.
+The audit currently flags **1,053 source entries** for review: 993 official statistical or squad sources and 60 official squad sources. The commercial-safe build removes those imports, not just the labels. The private-beta snapshot retains **788 official overlays**, **1,145 Wikipedia career tables**, **1,036 accepted portraits**, **782 basic squad identities** and **60 dated squads**.
 
 ## Provider comparison
 
@@ -27,7 +27,7 @@ Prices are the published entry prices checked in December 2026 and exclude VAT. 
 | **API-Football / API-Sports** | Free 100 req/day; **$19/mo Pro** (7,500/day), $29 Ultra, $39 Mega | 1,200+ competitions | Yes | Yes | **Official terms grant no publication licence and no commercial rights on competitions**; rights must be obtained from the competent authorities | No publication/redistribution rights granted | Live polling; plan quotas | Not a standalone commercial clearance; image rights not included |
 | **Sportmonks** | **€29/mo Starter** (5 leagues), **€99/mo Growth** (30 leagues), €249 Pro (120) | 2,200+ leagues | Yes, full player/season stats | Yes | Commercial subscriptions; one domain; resale/redistribution prohibited without consent | No resale/redistribution without written consent | Live, hourly quotas; 14-day trial; historical add-on €29 one-time | Recurring cost; one domain; historical older than 3 seasons is an add-on |
 | **football-data.org** | Free 12 competitions; **€12/mo live scores**, €29 Deep Data, €49 Standard, €99 Advanced, €199 Pro | 12 free; 30–100 paid | Player data on Deep Data/paid tiers | Squads on paid tiers | Commercial use is permitted on paid plans; **redistribution and white-label are not** | No redistribution | Delayed/live depending on plan | Not a player-history archive; statistics add-on €15/mo; limited competitions |
-| **TheSportsDB** | Free; **$9/mo Single Developer**; **$20/mo Small Business**; lifetime options | 600+ soccer leagues, community-maintained | Limited/changing | Partial | Current terms permit public display and monetisation including advertising on free and paid plans; attribution optional | No resale; third-party image rights not granted; paid plan required for app stores | Community-updated; 30/100/120 req/min | Accuracy varies; not suitable as the sole source for a statistics product; artwork licensing is separate |
+| **TheSportsDB** | Free for development/testing; **$9/mo Single Developer** (personal non-commercial); **$20/mo Small Business** (commercial apps/services, including advertising and sponsorship); lifetime options | 600+ soccer leagues, community-maintained | Limited/changing | Partial | Small Business required for commercial apps/services and advertising; attribution optional | No resale; third-party image rights not granted; local caching permitted under the same plan | Community-updated; 30/100/120 req/min | Accuracy varies; not suitable as the sole source for a statistics product; artwork licensing is separate |
 | **Sportradar / Stats Perform / Opta** | Custom; published commentary suggests ~$1,250+/mo for some Sportradar API entry points | Enterprise, broad | Deep event/player data | Yes | Negotiated enterprise licence | Negotiated | Live/enterprise | Cost, procurement and long contracts |
 | **StatsBomb Open Data** | Free | Selected historical competitions/events | Event data, not a current stats feed | No | Open-data licence must be checked; not a general commercial current-data replacement | Depends on licence | Static releases | Research/analytics, not a live club/player directory |
 | **Wikidata + Wikipedia + OpenFootball + Commons** | Free | Broad identity/history, limited current data | Appearances/goals from Wikipedia; no reliable current minutes/assists | No | Cleared with attribution/share-alike for Wikipedia; Commons per file | Yes within each licence | Static snapshots | No current squads; no complete player statistics; Wikipedia tables vary |
@@ -59,16 +59,17 @@ This section records what the providers' own pages actually say. Marketing label
 
 ### TheSportsDB
 
-- **Terms updated 26 November 2026:** the provider explicitly permits public display and monetisation, including advertising, on both free and paid plans. Attribution is optional and appreciated.
-- Paid plans are still required for app-store publication; raw resale is prohibited; third-party artwork and image rights remain separate.
-- **Consequence:** TheSportsDB is viable for an advertising-supported metadata/artwork layer, but its community-maintained statistics are not deep or reliable enough to be the sole source for a comprehensive statistics product.
+- **Terms updated 4 December 2026:** the free tier is for development and testing. The **$9/month Single Developer** plan is for personal, non-commercial apps. **Commercial apps and services — including advertising or sponsorship — require the $20/month Small Business plan.**
+- Local caching in an application database is permitted under the same subscription, image-licence and third-party-rights conditions. Attribution is optional and appreciated.
+- Raw resale is prohibited. Original TheSportsDB artwork is Creative Commons, but third-party photographs, logos and trademarks are not relicensed. The `strCreativeCommons` field is a status flag, not proof that every image is cleared. Unknown or missing artwork must not be published.
+- **Consequence:** TheSportsDB Small Business is viable for an advertising-supported metadata/artwork layer, but its community-maintained statistics are not deep or reliable enough to be the sole source for a comprehensive statistics product.
 
 ### What this means for FootyCompass
 
 1. **No provider currently gives both a data feed and public-display/competition rights for official league data.** The unresolved blocker is not just API access; it is the right to publish the competition data.
 2. **Sportmonks Growth is the strongest feed candidate** for current squads and season statistics across 30 leagues, subject to written clarification of the terms contradiction and a legal review of competition rights.
 3. **API-Football is not a commercial clearance** under its current official terms. It could be used for a non-commercial/reference product or with separate rights-holder permission.
-4. **TheSportsDB can support an ad-supported metadata layer** but cannot carry the statistical product alone.
+4. **TheSportsDB Small Business ($20/month) can support an ad-supported metadata/artwork layer** but cannot carry the statistical product alone; third-party image rights remain separate.
 5. **The only zero-purchase path that can be defended today is the open-data, non-commercial reference product**: Wikidata, Wikipedia, OpenFootball and per-file Commons material, with no current official squads or official overlays.
 6. A viable advertising-supported product likely needs a two-part strategy: a feed contract with written public-display rights, plus a separate competition/club rights review for names, marks and imagery. Budget and legal review must cover both.
 
@@ -114,10 +115,10 @@ Use only Wikidata, Wikipedia, OpenFootball and per-file Commons material. This i
 | English Wikipedia | Yes: source, article link, CC BY-SA 4.0 | Yes for adapted text/tables | Allowed with licence notice | Allowed with share-alike | Page images are separate Commons files |
 | OpenFootball | None required under CC0 | No | Allowed | Allowed | None |
 | Wikimedia Commons | Per-file author and licence | Per-file | Per-file | Per-file | Personality/trademark rights remain |
-| API-Football | Provider terms; attribution may be required | No | Resale/redistribution restricted | Confirm caching and derived-data rights | Not included |
+| API-Football | Provider terms; no publication licence or competition rights granted | No | No publication/redistribution rights; rights holders must be approached | API access only; confirm caching/derived-data terms | Not included |
 | Sportmonks | Provider terms; one domain | No | No resale/redistribution without written consent | Confirm caching and historical add-on scope | Not included |
 | football-data.org | Provider terms | No | No redistribution or white-label | Confirm caching | Not included |
-| TheSportsDB | Not required on paid tiers | No | No resale; artwork rights separate | Community data may change | Artwork licensing separate |
+| TheSportsDB | Optional and appreciated | No | No resale; Small Business required for commercial/advertising use | Local caching permitted under the same plan | Artwork licensing separate; third-party rights not granted |
 | Sportradar / Stats Perform / Opta | Negotiated | Negotiated | Negotiated | Negotiated | Negotiated |
 
 ## Can a viable strategy preserve comprehensive profiles and current squads?
@@ -129,20 +130,20 @@ Use only Wikidata, Wikipedia, OpenFootball and per-file Commons material. This i
 | Current private-beta imports | Yes | Yes (60 clubs) | Yes, with official overlays | **No** — permission unresolved | Owner review only |
 | Wikidata + Wikipedia + OpenFootball + Commons | Yes, career-history depth | **No** | Appearances/goals, not reliable minutes/assists | Yes if non-commercial or licence-compliant | Public reference product |
 | Sportmonks Growth + open sources | Yes, for the selected 30 leagues | Yes | Yes, player/season statistics | **Most credible paid path**, subject to written terms | Leading candidate |
-| API-Football Pro + open sources | Yes, within its coverage | Yes | Yes, within its coverage | Possible if commercial terms are confirmed in writing | Budget candidate |
+| API-Football Pro + open sources | Yes, within its coverage | Yes | Yes, within its coverage | **No — official terms grant no publication or competition rights** | Not a commercial clearance |
 | football-data.org + open sources | Yes, but not a player-history archive | Limited | Limited | Possible on paid tiers, but not enough depth | Insufficient alone |
-| TheSportsDB Small Business + open sources | Basic profiles only | Partial | Weak | Possible, but not a statistics product | Metadata supplement only |
+| TheSportsDB Small Business + open sources | Basic profiles only | Partial | Weak | Possible for metadata/artwork; not a statistics product | Metadata supplement only |
 | Enterprise provider | Yes | Yes | Yes | Yes, with negotiated budget | Out of current scope |
 
-Sportmonks Growth is the closest functional replacement for the current 12-league private beta: 30 selectable leagues, current squads, player/season statistics and historical data. It does not solve image rights, and its one-domain/no-resale terms must be reviewed before advertising. API-Football Pro is materially cheaper but its commercial-use language could not be verified directly because the official terms page returned HTTP 403 during research.
+Sportmonks Growth is the closest functional replacement for the current 12-league private beta: 30 selectable leagues, current squads, player/season statistics and historical data. It does not solve image rights, and its general terms conflict with its commercial pages, so written clarification is required before advertising. API-Football Pro is materially cheaper, but its official terms explicitly grant no publication licence and no commercial rights on competitions; it is not a standalone clearance.
 
 ## What the commercial-safe build proves
 
 The current safe build is produced from the same code and data, with every review-status import removed. It proves the site can still function without official league/club material:
 
-- **2,277 routes / 1,598 indexable**.
-- Withheld: **983 overlays, 60 official squads, 924 basic identities and 993 official stat sources**.
-- Retained: **1,176 core profiles, 953 portraits, 984 Wikipedia career tables, 741 player source biographies and 468 club source summaries**.
+- **2,421 routes / 1,921 indexable**.
+- Withheld: **983 overlay records, 60 official squads, 782 basic identities and 993 official stat sources**.
+- Retained: **1,320 core profiles, 1,036 portraits, 1,145 Wikipedia career tables, 825 player source biographies and 468 club source summaries**.
 
 - Core profiles, Wikipedia career tables, portraits, clubs, games and the XI builder remain.
 - Official overlays, current squads and basic identities are withheld.

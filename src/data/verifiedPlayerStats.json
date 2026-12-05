@@ -1323,7 +1323,7 @@
       "retrievedAt": "2026-12-04"
     },
     "laliga-pepe": {
-      "name": "La Liga — Pepe official statistics",
+      "name": "La Liga — Nicolas Pépé official statistics",
       "url": "https://www.laliga.com/en-GB/players/nicolas-pepe/stats",
       "publisher": "La Liga",
       "license": "Official league player-statistics service. Factual performance totals are used with attribution for private-beta verification. Commercial redistribution permission has not been confirmed; review before launch.",
@@ -1803,7 +1803,7 @@
       "retrievedAt": "2026-12-04"
     },
     "laliga-zico": {
-      "name": "La Liga — Zico official statistics",
+      "name": "La Liga — Zico Buurmeester official statistics",
       "url": "https://www.laliga.com/en-GB/players/zico-buurmeester/stats",
       "publisher": "La Liga",
       "license": "Official league player-statistics service. Factual performance totals are used with attribution for private-beta verification. Commercial redistribution permission has not been confirmed; review before launch.",
@@ -23293,31 +23293,6 @@
         }
       }
     },
-    "pepe": {
-      "seasons": {
-        "2026–27": {
-          "club": "Villarreal CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 9,
-              "goals": 2,
-              "assists": 1,
-              "minutes": 523,
-              "starts": 5,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-pepe",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "carlos-romero": {
       "seasons": {
         "2026–27": {
@@ -25257,31 +25232,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-jeremy-toljan",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "zico": {
-      "seasons": {
-        "2026–27": {
-          "club": "CD Leganés",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": null,
-              "assists": null,
-              "minutes": 860,
-              "starts": 10,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-zico",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -33416,31 +33366,6 @@
         }
       }
     },
-    "squad-aston-villa-joao-gomes": {
-      "seasons": {
-        "2026–27": {
-          "club": "Aston Villa",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 9,
-              "goals": 2,
-              "assists": 1,
-              "minutes": 558,
-              "starts": 7,
-              "yellowCards": 4,
-              "redCards": 1,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-aston-villa-joao-gomes",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-aston-villa-brian-madjo": {
       "seasons": {
         "2026–27": {
@@ -33466,31 +33391,6 @@
         }
       }
     },
-    "squad-aston-villa-alysson": {
-      "seasons": {
-        "2026–27": {
-          "club": "Aston Villa",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": 3,
-              "assists": 0,
-              "minutes": 535,
-              "starts": 7,
-              "yellowCards": 3,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-aston-villa-alysson",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-bournemouth-djordje-petrovic": {
       "seasons": {
         "2026–27": {
@@ -33509,81 +33409,6 @@
               "saves": null,
               "goalsConceded": 15,
               "sourceRef": "pl-squad-bournemouth-djordje-petrovic",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-bournemouth-antonio-silva": {
-      "seasons": {
-        "2026–27": {
-          "club": "AFC Bournemouth",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 1170,
-              "starts": 13,
-              "yellowCards": 4,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-bournemouth-antonio-silva",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-bournemouth-alex-scott": {
-      "seasons": {
-        "2026–27": {
-          "club": "AFC Bournemouth",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": 1,
-              "assists": 1,
-              "minutes": 565,
-              "starts": 6,
-              "yellowCards": 2,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-bournemouth-alex-scott",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-bournemouth-alex-toth": {
-      "seasons": {
-        "2026–27": {
-          "club": "AFC Bournemouth",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 17,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-bournemouth-alex-toth",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -33641,31 +33466,6 @@
         }
       }
     },
-    "squad-brentford-michael-kayode": {
-      "seasons": {
-        "2026–27": {
-          "club": "Brentford",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 1,
-              "assists": 1,
-              "minutes": 1015,
-              "starts": 12,
-              "yellowCards": 2,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-brentford-michael-kayode",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-brentford-jannik-schuster": {
       "seasons": {
         "2026–27": {
@@ -33709,81 +33509,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-brentford-yehor-yarmoliuk",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-brentford-kevin-schade": {
-      "seasons": {
-        "2026–27": {
-          "club": "Brentford",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 4,
-              "assists": 0,
-              "minutes": 932,
-              "starts": 10,
-              "yellowCards": 2,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-brentford-kevin-schade",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-brentford-mamadou-sangare": {
-      "seasons": {
-        "2026–27": {
-          "club": "Brentford",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 779,
-              "starts": 9,
-              "yellowCards": 2,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-brentford-mamadou-sangare",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-brentford-jaidon-anthony": {
-      "seasons": {
-        "2026–27": {
-          "club": "Brentford",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": 1,
-              "assists": 4,
-              "minutes": 725,
-              "starts": 8,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-brentford-jaidon-anthony",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -33841,81 +33566,6 @@
         }
       }
     },
-    "squad-brighton-ibrahim-osman": {
-      "seasons": {
-        "2026–27": {
-          "club": "Brighton & Hove Albion",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 5,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 53,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-brighton-ibrahim-osman",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-brighton-femi-azeez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Brighton & Hove Albion",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 1,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 11,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-brighton-femi-azeez",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-chelsea-mahdi-nicoll-jazuli": {
-      "seasons": {
-        "2026–27": {
-          "club": "Chelsea",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 1,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 3,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-chelsea-mahdi-nicoll-jazuli",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-chelsea-emmanuel-emegha": {
       "seasons": {
         "2026–27": {
@@ -33966,81 +33616,6 @@
         }
       }
     },
-    "squad-coventry-city-carl-rushworth": {
-      "seasons": {
-        "2026–27": {
-          "club": "Coventry City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 1170,
-              "starts": 13,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": 2,
-              "saves": null,
-              "goalsConceded": 24,
-              "sourceRef": "pl-squad-coventry-city-carl-rushworth",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-coventry-city-bobby-thomas": {
-      "seasons": {
-        "2026–27": {
-          "club": "Coventry City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 948,
-              "starts": 11,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-coventry-city-bobby-thomas",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-coventry-city-stephen-mfuni": {
-      "seasons": {
-        "2026–27": {
-          "club": "Coventry City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": 1,
-              "assists": 0,
-              "minutes": 577,
-              "starts": 6,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-coventry-city-stephen-mfuni",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-coventry-city-joel-latibeaudiere": {
       "seasons": {
         "2026–27": {
@@ -34059,131 +33634,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-coventry-city-joel-latibeaudiere",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-coventry-city-aurele-amenda": {
-      "seasons": {
-        "2026–27": {
-          "club": "Coventry City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 4,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 360,
-              "starts": 4,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-coventry-city-aurele-amenda",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-coventry-city-victor-torp": {
-      "seasons": {
-        "2026–27": {
-          "club": "Coventry City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 9,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 390,
-              "starts": 4,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-coventry-city-victor-torp",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-coventry-city-ellis-simms": {
-      "seasons": {
-        "2026–27": {
-          "club": "Coventry City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 5,
-              "goals": 1,
-              "assists": 0,
-              "minutes": 144,
-              "starts": 1,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-coventry-city-ellis-simms",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-coventry-city-loum-tchaouna": {
-      "seasons": {
-        "2026–27": {
-          "club": "Coventry City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 5,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 217,
-              "starts": 2,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-coventry-city-loum-tchaouna",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-crystal-palace-jaydee-canvot": {
-      "seasons": {
-        "2026–27": {
-          "club": "Crystal Palace",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 10,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 827,
-              "starts": 9,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-crystal-palace-jaydee-canvot",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -34266,106 +33716,6 @@
         }
       }
     },
-    "squad-everton-hayden-hackney": {
-      "seasons": {
-        "2026–27": {
-          "club": "Everton",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 345,
-              "starts": 3,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-everton-hayden-hackney",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-everton-merlin-rohl": {
-      "seasons": {
-        "2026–27": {
-          "club": "Everton",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 10,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 751,
-              "starts": 9,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-everton-merlin-rohl",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-everton-harrison-armstrong": {
-      "seasons": {
-        "2026–27": {
-          "club": "Everton",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 992,
-              "starts": 11,
-              "yellowCards": 3,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-everton-harrison-armstrong",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-everton-tyrique-george": {
-      "seasons": {
-        "2026–27": {
-          "club": "Everton",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 1,
-              "assists": 0,
-              "minutes": 703,
-              "starts": 8,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-everton-tyrique-george",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-everton-tyler-dibling": {
       "seasons": {
         "2026–27": {
@@ -34384,81 +33734,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-everton-tyler-dibling",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-fulham-oscar-bobb": {
-      "seasons": {
-        "2026–27": {
-          "club": "Fulham",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": 1,
-              "assists": 1,
-              "minutes": 816,
-              "starts": 11,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-fulham-oscar-bobb",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-fulham-shea-charles": {
-      "seasons": {
-        "2026–27": {
-          "club": "Fulham",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 994,
-              "starts": 11,
-              "yellowCards": 3,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-fulham-shea-charles",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-fulham-manuel-angel": {
-      "seasons": {
-        "2026–27": {
-          "club": "Fulham",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 1,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 19,
-              "starts": 0,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-fulham-manuel-angel",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -34509,56 +33784,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-fulham-gonzalo-garcia",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-fulham-rodrigo-muniz": {
-      "seasons": {
-        "2026–27": {
-          "club": "Fulham",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": 4,
-              "assists": 0,
-              "minutes": 340,
-              "starts": 3,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-fulham-rodrigo-muniz",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-fulham-kevin": {
-      "seasons": {
-        "2026–27": {
-          "club": "Fulham",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 5,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 75,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-fulham-kevin",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -34666,31 +33891,6 @@
         }
       }
     },
-    "squad-ipswich-town-kasey-mcateer": {
-      "seasons": {
-        "2026–27": {
-          "club": "Ipswich Town",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 3,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 42,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-ipswich-town-kasey-mcateer",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-ipswich-town-sasa-lukic": {
       "seasons": {
         "2026–27": {
@@ -34734,31 +33934,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-ipswich-town-sindre-egeli",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-ipswich-town-emersonn": {
-      "seasons": {
-        "2026–27": {
-          "club": "Ipswich Town",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 3,
-              "assists": 1,
-              "minutes": 822,
-              "starts": 12,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-ipswich-town-emersonn",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -34816,81 +33991,6 @@
         }
       }
     },
-    "squad-liverpool-lewis-koumas": {
-      "seasons": {
-        "2026–27": {
-          "club": "Liverpool",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 149,
-              "starts": 1,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-liverpool-lewis-koumas",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-manchester-city-vitor-reis": {
-      "seasons": {
-        "2026–27": {
-          "club": "Manchester City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 1,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 1,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-manchester-city-vitor-reis",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-manchester-city-ryan-mcaidoo": {
-      "seasons": {
-        "2026–27": {
-          "club": "Manchester City",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 3,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 32,
-              "starts": 0,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-manchester-city-ryan-mcaidoo",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-manchester-united-harry-maguire": {
       "seasons": {
         "2026–27": {
@@ -34916,31 +34016,6 @@
         }
       }
     },
-    "squad-manchester-united-andrey-santos": {
-      "seasons": {
-        "2026–27": {
-          "club": "Manchester United",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 347,
-              "starts": 4,
-              "yellowCards": 3,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-manchester-united-andrey-santos",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-manchester-united-benjamin-sesko": {
       "seasons": {
         "2026–27": {
@@ -34959,31 +34034,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-manchester-united-benjamin-sesko",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-manchester-united-shea-lacey": {
-      "seasons": {
-        "2026–27": {
-          "club": "Manchester United",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 4,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 66,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-manchester-united-shea-lacey",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -35091,31 +34141,6 @@
         }
       }
     },
-    "squad-nottingham-forest-murillo": {
-      "seasons": {
-        "2026–27": {
-          "club": "Nottingham Forest",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 1168,
-              "starts": 13,
-              "yellowCards": 4,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-nottingham-forest-murillo",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-nottingham-forest-luca-netz": {
       "seasons": {
         "2026–27": {
@@ -35134,31 +34159,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-nottingham-forest-luca-netz",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-nottingham-forest-james-mcatee": {
-      "seasons": {
-        "2026–27": {
-          "club": "Nottingham Forest",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 999,
-              "starts": 12,
-              "yellowCards": 4,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-nottingham-forest-james-mcatee",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -35216,131 +34216,6 @@
         }
       }
     },
-    "squad-sunderland-trai-hume": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sunderland",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 912,
-              "starts": 10,
-              "yellowCards": 2,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-sunderland-trai-hume",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sunderland-chris-rigg": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sunderland",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 342,
-              "starts": 4,
-              "yellowCards": 1,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-sunderland-chris-rigg",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sunderland-habib-diarra": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sunderland",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 4,
-              "goals": 0,
-              "assists": 1,
-              "minutes": 70,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-sunderland-habib-diarra",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sunderland-nilson-angulo": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sunderland",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": 1,
-              "assists": 1,
-              "minutes": 572,
-              "starts": 8,
-              "yellowCards": 3,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-sunderland-nilson-angulo",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sunderland-jocelin-ta-bi": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sunderland",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 25,
-              "starts": 0,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-sunderland-jocelin-ta-bi",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-sunderland-juan-angulo": {
       "seasons": {
         "2026–27": {
@@ -35384,56 +34259,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "pl-squad-sunderland-tymur-tutierov",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-tottenham-hotspur-antonin-kinsky": {
-      "seasons": {
-        "2026–27": {
-          "club": "Tottenham Hotspur",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 0,
-              "assists": 0,
-              "minutes": 1170,
-              "starts": 13,
-              "yellowCards": 0,
-              "redCards": 0,
-              "cleanSheets": 6,
-              "saves": null,
-              "goalsConceded": 12,
-              "sourceRef": "pl-squad-tottenham-hotspur-antonin-kinsky",
-              "verified": true,
-              "coverage": "Premier League official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-tottenham-hotspur-jan-paul-van-hecke": {
-      "seasons": {
-        "2026–27": {
-          "club": "Tottenham Hotspur",
-          "competition": "Premier League",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 2,
-              "assists": 0,
-              "minutes": 1125,
-              "starts": 13,
-              "yellowCards": 3,
-              "redCards": 0,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "pl-squad-tottenham-hotspur-jan-paul-van-hecke",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
             }
@@ -35841,31 +34666,6 @@
         }
       }
     },
-    "squad-barcelona-brian-farinas": {
-      "seasons": {
-        "2026–27": {
-          "club": "FC Barcelona",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": null,
-              "assists": null,
-              "minutes": 135,
-              "starts": 2,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-barcelona-brian-farinas",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-barcelona-wojciech-szczesny": {
       "seasons": {
         "2026–27": {
@@ -36041,31 +34841,6 @@
         }
       }
     },
-    "squad-real-madrid-carlos-espi": {
-      "seasons": {
-        "2026–27": {
-          "club": "Real Madrid",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 10,
-              "goals": 3,
-              "assists": null,
-              "minutes": 81,
-              "starts": null,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-real-madrid-carlos-espi",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-real-madrid-bernardo-mota-veiga-de-carvalho-e-silva": {
       "seasons": {
         "2026–27": {
@@ -36141,31 +34916,6 @@
         }
       }
     },
-    "squad-villarreal-logan-evans-costa": {
-      "seasons": {
-        "2026–27": {
-          "club": "Villarreal CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 4,
-              "goals": null,
-              "assists": null,
-              "minutes": 353,
-              "starts": 4,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-villarreal-logan-evans-costa",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-villarreal-pau-navarro": {
       "seasons": {
         "2026–27": {
@@ -36191,31 +34941,6 @@
         }
       }
     },
-    "squad-villarreal-alberto-moleiro": {
-      "seasons": {
-        "2026–27": {
-          "club": "Villarreal CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": 2,
-              "assists": 5,
-              "minutes": 814,
-              "starts": 10,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-villarreal-alberto-moleiro",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-villarreal-renato-palma-veiga": {
       "seasons": {
         "2026–27": {
@@ -36234,31 +34959,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-villarreal-renato-palma-veiga",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-villarreal-carlos-macia": {
-      "seasons": {
-        "2026–27": {
-          "club": "Villarreal CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 10,
-              "goals": null,
-              "assists": null,
-              "minutes": 483,
-              "starts": 5,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-villarreal-carlos-macia",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -36359,106 +35059,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-atletico-madrid-alejandro-grimaldo",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-atletico-madrid-jorge-dominguez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Atlético de Madrid",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 1,
-              "goals": null,
-              "assists": null,
-              "minutes": 45,
-              "starts": 1,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-atletico-madrid-jorge-dominguez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-atletico-madrid-dani-martinez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Atlético de Madrid",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 3,
-              "goals": null,
-              "assists": null,
-              "minutes": 148,
-              "starts": 2,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-atletico-madrid-dani-martinez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sevilla-juan-iglesias": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sevilla FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": 1,
-              "assists": 1,
-              "minutes": 1242,
-              "starts": 14,
-              "yellowCards": 4,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-sevilla-juan-iglesias",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sevilla-julio-diaz": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sevilla FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 6,
-              "goals": null,
-              "assists": null,
-              "minutes": 104,
-              "starts": 1,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-sevilla-julio-diaz",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -36716,81 +35316,6 @@
         }
       }
     },
-    "squad-sevilla-jose-angel-carmona": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sevilla FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 5,
-              "goals": null,
-              "assists": null,
-              "minutes": 85,
-              "starts": null,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-sevilla-jose-angel-carmona",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sevilla-nico-guillen": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sevilla FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": null,
-              "assists": null,
-              "minutes": 90,
-              "starts": 1,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-sevilla-nico-guillen",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-sevilla-miguel-sierra": {
-      "seasons": {
-        "2026–27": {
-          "club": "Sevilla FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": 2,
-              "assists": null,
-              "minutes": 564,
-              "starts": 8,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-sevilla-miguel-sierra",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-real-sociedad-alex-remiro": {
       "seasons": {
         "2026–27": {
@@ -36941,31 +35466,6 @@
         }
       }
     },
-    "squad-real-sociedad-alex-lebarbier": {
-      "seasons": {
-        "2026–27": {
-          "club": "R. Sociedad B",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": 1,
-              "assists": null,
-              "minutes": 683,
-              "starts": 8,
-              "yellowCards": 4,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-real-sociedad-alex-lebarbier",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-las-palmas-marvin-park": {
       "seasons": {
         "2026–27": {
@@ -37091,31 +35591,6 @@
         }
       }
     },
-    "squad-las-palmas-jeremia-recoba": {
-      "seasons": {
-        "2026–27": {
-          "club": "UD Las Palmas",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": null,
-              "assists": null,
-              "minutes": 12,
-              "starts": null,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-las-palmas-jeremia-recoba",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-las-palmas-jose-antonio-caro": {
       "seasons": {
         "2026–27": {
@@ -37191,31 +35666,6 @@
         }
       }
     },
-    "squad-las-palmas-giovanni-bonfanti": {
-      "seasons": {
-        "2026–27": {
-          "club": "UD Las Palmas",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": null,
-              "assists": null,
-              "minutes": 870,
-              "starts": 9,
-              "yellowCards": 4,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-las-palmas-giovanni-bonfanti",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-las-palmas-ale-garcia": {
       "seasons": {
         "2026–27": {
@@ -37241,31 +35691,6 @@
         }
       }
     },
-    "squad-las-palmas-andres-rodriguez": {
-      "seasons": {
-        "2026–27": {
-          "club": "UD Las Palmas",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 9,
-              "goals": null,
-              "assists": null,
-              "minutes": 466,
-              "starts": 5,
-              "yellowCards": 3,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-las-palmas-andres-rodriguez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-las-palmas-valentin-pezzolesi": {
       "seasons": {
         "2026–27": {
@@ -37284,106 +35709,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-las-palmas-valentin-pezzolesi",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-las-palmas-aboubacar-bassinga": {
-      "seasons": {
-        "2026–27": {
-          "club": "UD Las Palmas",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": null,
-              "assists": null,
-              "minutes": 69,
-              "starts": 1,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-las-palmas-aboubacar-bassinga",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-las-palmas-elias-romero": {
-      "seasons": {
-        "2026–27": {
-          "club": "UD Las Palmas",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 1,
-              "assists": 2,
-              "minutes": 277,
-              "starts": 1,
-              "yellowCards": 3,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-las-palmas-elias-romero",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-las-palmas-ivan-medina": {
-      "seasons": {
-        "2026–27": {
-          "club": "UD Las Palmas",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 3,
-              "goals": null,
-              "assists": null,
-              "minutes": 17,
-              "starts": null,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-las-palmas-ivan-medina",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-las-palmas-rafa-cruz": {
-      "seasons": {
-        "2026–27": {
-          "club": "UD Las Palmas",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 6,
-              "goals": null,
-              "assists": null,
-              "minutes": 152,
-              "starts": null,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-las-palmas-rafa-cruz",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -37441,31 +35766,6 @@
         }
       }
     },
-    "squad-valencia-cesar-tarrega": {
-      "seasons": {
-        "2026–27": {
-          "club": "Valencia CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": null,
-              "assists": null,
-              "minutes": 870,
-              "starts": 10,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-valencia-cesar-tarrega",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-valencia-javi-guerra": {
       "seasons": {
         "2026–27": {
@@ -37509,31 +35809,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-valencia-luis-rioja",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-valencia-justin-de-haas": {
-      "seasons": {
-        "2026–27": {
-          "club": "Valencia CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 7,
-              "goals": null,
-              "assists": 1,
-              "minutes": 503,
-              "starts": 7,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-valencia-justin-de-haas",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -37641,31 +35916,6 @@
         }
       }
     },
-    "squad-valencia-iker-cordoba": {
-      "seasons": {
-        "2026–27": {
-          "club": "Valencia CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 3,
-              "goals": null,
-              "assists": null,
-              "minutes": 102,
-              "starts": null,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-valencia-iker-cordoba",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-valencia-aimar-blazquez": {
       "seasons": {
         "2026–27": {
@@ -37684,31 +35934,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-valencia-aimar-blazquez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-levante-ifeanyi-ndukwe": {
-      "seasons": {
-        "2026–27": {
-          "club": "Levante UD",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": 1,
-              "assists": null,
-              "minutes": 541,
-              "starts": 6,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-levante-ifeanyi-ndukwe",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -37891,31 +36116,6 @@
         }
       }
     },
-    "squad-levante-thiago-fernandez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Levante UD",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": null,
-              "assists": 1,
-              "minutes": 885,
-              "starts": 11,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-levante-thiago-fernandez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-levante-paco-cortes": {
       "seasons": {
         "2026–27": {
@@ -38066,31 +36266,6 @@
         }
       }
     },
-    "squad-leganes-lalo-aguilar": {
-      "seasons": {
-        "2026–27": {
-          "club": "CD Leganés",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": null,
-              "assists": null,
-              "minutes": 951,
-              "starts": 11,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-leganes-lalo-aguilar",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-leganes-yassine-kechta": {
       "seasons": {
         "2026–27": {
@@ -38159,31 +36334,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-leganes-dani-rodriguez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-leganes-andres-campos": {
-      "seasons": {
-        "2026–27": {
-          "club": "CD Leganés",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": null,
-              "assists": null,
-              "minutes": 32,
-              "starts": null,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-leganes-andres-campos",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -38591,31 +36741,6 @@
         }
       }
     },
-    "squad-mallorca-guille-fernandez": {
-      "seasons": {
-        "2026–27": {
-          "club": "RCD Mallorca",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 7,
-              "goals": null,
-              "assists": null,
-              "minutes": 77,
-              "starts": null,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-mallorca-guille-fernandez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-mallorca-antonio-sanchez": {
       "seasons": {
         "2026–27": {
@@ -38634,31 +36759,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-mallorca-antonio-sanchez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-mallorca-alex-sala": {
-      "seasons": {
-        "2026–27": {
-          "club": "RCD Mallorca",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 15,
-              "goals": 2,
-              "assists": 3,
-              "minutes": 1225,
-              "starts": 14,
-              "yellowCards": 3,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-mallorca-alex-sala",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -38691,31 +36791,6 @@
         }
       }
     },
-    "squad-mallorca-arnau-puigmal": {
-      "seasons": {
-        "2026–27": {
-          "club": "RCD Mallorca",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": null,
-              "assists": null,
-              "minutes": 332,
-              "starts": 4,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-mallorca-arnau-puigmal",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-mallorca-adrian-fuentes": {
       "seasons": {
         "2026–27": {
@@ -38741,31 +36816,6 @@
         }
       }
     },
-    "squad-mallorca-josep-cerda": {
-      "seasons": {
-        "2026–27": {
-          "club": "RCD Mallorca",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": null,
-              "assists": 2,
-              "minutes": 462,
-              "starts": 5,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-mallorca-josep-cerda",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-mallorca-antonio-raillo": {
       "seasons": {
         "2026–27": {
@@ -38784,56 +36834,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-mallorca-antonio-raillo",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-mallorca-aboubaka-soumahoro": {
-      "seasons": {
-        "2026–27": {
-          "club": "RCD Mallorca",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 9,
-              "goals": null,
-              "assists": null,
-              "minutes": 553,
-              "starts": 6,
-              "yellowCards": 3,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-mallorca-aboubaka-soumahoro",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-mallorca-luis-orejuela": {
-      "seasons": {
-        "2026–27": {
-          "club": "RCD Mallorca",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 4,
-              "goals": null,
-              "assists": null,
-              "minutes": 57,
-              "starts": null,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-mallorca-luis-orejuela",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -38891,31 +36891,6 @@
         }
       }
     },
-    "squad-mallorca-miguel-calatayud": {
-      "seasons": {
-        "2026–27": {
-          "club": "RCD Mallorca",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": null,
-              "assists": null,
-              "minutes": 722,
-              "starts": 8,
-              "yellowCards": 4,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-mallorca-miguel-calatayud",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-celta-vigo-marcos-alonso": {
       "seasons": {
         "2026–27": {
@@ -38959,31 +36934,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-celta-vigo-sergio-carreira",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-celta-vigo-miguel-roman": {
-      "seasons": {
-        "2026–27": {
-          "club": "Celta",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 7,
-              "goals": 1,
-              "assists": 2,
-              "minutes": 579,
-              "starts": 6,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-celta-vigo-miguel-roman",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -39216,156 +37166,6 @@
         }
       }
     },
-    "squad-getafe-david-cordon-mancha": {
-      "seasons": {
-        "2026–27": {
-          "club": "Getafe CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": null,
-              "assists": null,
-              "minutes": 186,
-              "starts": 2,
-              "yellowCards": 3,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-getafe-david-cordon-mancha",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-getafe-saba-sazonov": {
-      "seasons": {
-        "2026–27": {
-          "club": "Getafe CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 6,
-              "goals": null,
-              "assists": null,
-              "minutes": 156,
-              "starts": 1,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-getafe-saba-sazonov",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-getafe-mario-martin": {
-      "seasons": {
-        "2026–27": {
-          "club": "Getafe CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 10,
-              "goals": null,
-              "assists": null,
-              "minutes": 692,
-              "starts": 9,
-              "yellowCards": 4,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-getafe-mario-martin",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-getafe-martin-satriano": {
-      "seasons": {
-        "2026–27": {
-          "club": "Getafe CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": 3,
-              "assists": 2,
-              "minutes": 1064,
-              "starts": 12,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-getafe-martin-satriano",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-getafe-sebastian-boselli": {
-      "seasons": {
-        "2026–27": {
-          "club": "Getafe CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 10,
-              "goals": null,
-              "assists": null,
-              "minutes": 425,
-              "starts": 4,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-getafe-sebastian-boselli",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-getafe-andres-garcia": {
-      "seasons": {
-        "2026–27": {
-          "club": "Getafe CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": null,
-              "assists": 1,
-              "minutes": 973,
-              "starts": 10,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-getafe-andres-garcia",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-getafe-jean-valou": {
       "seasons": {
         "2026–27": {
@@ -39384,31 +37184,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-getafe-jean-valou",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-getafe-oscar-lopez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Getafe CF",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 2,
-              "goals": null,
-              "assists": null,
-              "minutes": 10,
-              "starts": null,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-getafe-oscar-lopez",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -39641,31 +37416,6 @@
         }
       }
     },
-    "squad-rayo-vallecano-fran-perez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Rayo Vallecano",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 6,
-              "goals": null,
-              "assists": null,
-              "minutes": 152,
-              "starts": 1,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-rayo-vallecano-fran-perez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-rayo-vallecano-pelayo-fernandez": {
       "seasons": {
         "2026–27": {
@@ -39684,31 +37434,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-rayo-vallecano-pelayo-fernandez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-rayo-vallecano-oscar-valentin": {
-      "seasons": {
-        "2026–27": {
-          "club": "Rayo Vallecano",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 10,
-              "goals": null,
-              "assists": null,
-              "minutes": 471,
-              "starts": 5,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-rayo-vallecano-oscar-valentin",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -39741,31 +37466,6 @@
         }
       }
     },
-    "squad-rayo-vallecano-jozhua-vertrouwd": {
-      "seasons": {
-        "2026–27": {
-          "club": "Rayo Vallecano",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 5,
-              "goals": null,
-              "assists": null,
-              "minutes": 191,
-              "starts": 2,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-rayo-vallecano-jozhua-vertrouwd",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-rayo-vallecano-gnangoro-bouare-samake": {
       "seasons": {
         "2026–27": {
@@ -39784,31 +37484,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-rayo-vallecano-gnangoro-bouare-samake",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-girona-javier-bonar": {
-      "seasons": {
-        "2026–27": {
-          "club": "Girona FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": null,
-              "assists": 1,
-              "minutes": 440,
-              "starts": 4,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-girona-javier-bonar",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -39866,56 +37541,6 @@
         }
       }
     },
-    "squad-girona-ivan-morante": {
-      "seasons": {
-        "2026–27": {
-          "club": "Girona FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 11,
-              "goals": null,
-              "assists": 1,
-              "minutes": 497,
-              "starts": 5,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-girona-ivan-morante",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-girona-oleksandr-pyshchur": {
-      "seasons": {
-        "2026–27": {
-          "club": "Girona FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 1,
-              "assists": 2,
-              "minutes": 473,
-              "starts": 4,
-              "yellowCards": 3,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-girona-oleksandr-pyshchur",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-girona-antonino-jastin-garcia-lopez": {
       "seasons": {
         "2026–27": {
@@ -39934,81 +37559,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-girona-antonino-jastin-garcia-lopez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-girona-yaser-asprilla": {
-      "seasons": {
-        "2026–27": {
-          "club": "Girona FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 13,
-              "goals": 5,
-              "assists": 1,
-              "minutes": 642,
-              "starts": 7,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-girona-yaser-asprilla",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-girona-izan-gonzalez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Girona FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 15,
-              "goals": 1,
-              "assists": null,
-              "minutes": 1159,
-              "starts": 14,
-              "yellowCards": 5,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-girona-izan-gonzalez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-girona-vladyslav-krapyvtsov": {
-      "seasons": {
-        "2026–27": {
-          "club": "Girona FC",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 1,
-              "goals": null,
-              "assists": null,
-              "minutes": 45,
-              "starts": null,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-girona-vladyslav-krapyvtsov",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -40141,56 +37691,6 @@
         }
       }
     },
-    "squad-real-betis-balompie-alvaro-valles": {
-      "seasons": {
-        "2026–27": {
-          "club": "Real Betis",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": null,
-              "assists": null,
-              "minutes": 1260,
-              "starts": 14,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": 17,
-              "sourceRef": "laliga-squad-real-betis-balompie-alvaro-valles",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-real-betis-balompie-facundo-bernal": {
-      "seasons": {
-        "2026–27": {
-          "club": "Real Betis",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 8,
-              "goals": null,
-              "assists": null,
-              "minutes": 468,
-              "starts": 6,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-real-betis-balompie-facundo-bernal",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-real-betis-balompie-angel-ortiz": {
       "seasons": {
         "2026–27": {
@@ -40209,81 +37709,6 @@
               "saves": null,
               "goalsConceded": null,
               "sourceRef": "laliga-squad-real-betis-balompie-angel-ortiz",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-real-betis-balompie-valentin-gomez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Real Betis",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 5,
-              "goals": 1,
-              "assists": null,
-              "minutes": 438,
-              "starts": 4,
-              "yellowCards": 1,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-real-betis-balompie-valentin-gomez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-real-betis-balompie-rodrigo-riquelme": {
-      "seasons": {
-        "2026–27": {
-          "club": "Real Betis",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 12,
-              "goals": 3,
-              "assists": null,
-              "minutes": 490,
-              "starts": 6,
-              "yellowCards": null,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-real-betis-balompie-rodrigo-riquelme",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
-    "squad-real-betis-balompie-nelson-deossa": {
-      "seasons": {
-        "2026–27": {
-          "club": "Real Betis",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": null,
-              "assists": 1,
-              "minutes": 477,
-              "starts": 4,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-real-betis-balompie-nelson-deossa",
               "verified": true,
               "coverage": "La Liga official season statistics (2026–27)"
             }
@@ -45261,6 +42686,2581 @@
               "sourceRef": "pl-squad-hull-city-a-jens-hjerto-dahl",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "joao-gomes": {
+      "seasons": {
+        "2026–27": {
+          "club": "Aston Villa",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 9,
+              "goals": 2,
+              "assists": 1,
+              "minutes": 558,
+              "starts": 7,
+              "yellowCards": 4,
+              "redCards": 1,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-aston-villa-joao-gomes",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "alysson": {
+      "seasons": {
+        "2026–27": {
+          "club": "Aston Villa",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": 3,
+              "assists": 0,
+              "minutes": 535,
+              "starts": 7,
+              "yellowCards": 3,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-aston-villa-alysson",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "antonio-silva": {
+      "seasons": {
+        "2026–27": {
+          "club": "AFC Bournemouth",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 1170,
+              "starts": 13,
+              "yellowCards": 4,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-bournemouth-antonio-silva",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "alex-scott": {
+      "seasons": {
+        "2026–27": {
+          "club": "AFC Bournemouth",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": 1,
+              "assists": 1,
+              "minutes": 565,
+              "starts": 6,
+              "yellowCards": 2,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-bournemouth-alex-scott",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "alex-toth": {
+      "seasons": {
+        "2026–27": {
+          "club": "AFC Bournemouth",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 17,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-bournemouth-alex-toth",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "michael-kayode": {
+      "seasons": {
+        "2026–27": {
+          "club": "Brentford",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 1,
+              "assists": 1,
+              "minutes": 1015,
+              "starts": 12,
+              "yellowCards": 2,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-brentford-michael-kayode",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "kevin-schade": {
+      "seasons": {
+        "2026–27": {
+          "club": "Brentford",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 4,
+              "assists": 0,
+              "minutes": 932,
+              "starts": 10,
+              "yellowCards": 2,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-brentford-kevin-schade",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "mamadou-sangare": {
+      "seasons": {
+        "2026–27": {
+          "club": "Brentford",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 779,
+              "starts": 9,
+              "yellowCards": 2,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-brentford-mamadou-sangare",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "jaidon-anthony": {
+      "seasons": {
+        "2026–27": {
+          "club": "Brentford",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": 1,
+              "assists": 4,
+              "minutes": 725,
+              "starts": 8,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-brentford-jaidon-anthony",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "ibrahim-osman": {
+      "seasons": {
+        "2026–27": {
+          "club": "Brighton & Hove Albion",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 5,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 53,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-brighton-ibrahim-osman",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "femi-azeez": {
+      "seasons": {
+        "2026–27": {
+          "club": "Brighton & Hove Albion",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 1,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 11,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-brighton-femi-azeez",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "mahdi-nicoll-jazuli": {
+      "seasons": {
+        "2026–27": {
+          "club": "Chelsea",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 1,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 3,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-chelsea-mahdi-nicoll-jazuli",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "carl-rushworth": {
+      "seasons": {
+        "2026–27": {
+          "club": "Coventry City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 1170,
+              "starts": 13,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": 2,
+              "saves": null,
+              "goalsConceded": 24,
+              "sourceRef": "pl-squad-coventry-city-carl-rushworth",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "bobby-thomas": {
+      "seasons": {
+        "2026–27": {
+          "club": "Coventry City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 948,
+              "starts": 11,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-coventry-city-bobby-thomas",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "stephen-mfuni": {
+      "seasons": {
+        "2026–27": {
+          "club": "Coventry City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": 1,
+              "assists": 0,
+              "minutes": 577,
+              "starts": 6,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-coventry-city-stephen-mfuni",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "aurele-amenda": {
+      "seasons": {
+        "2026–27": {
+          "club": "Coventry City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 4,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 360,
+              "starts": 4,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-coventry-city-aurele-amenda",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "victor-torp": {
+      "seasons": {
+        "2026–27": {
+          "club": "Coventry City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 9,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 390,
+              "starts": 4,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-coventry-city-victor-torp",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "ellis-simms": {
+      "seasons": {
+        "2026–27": {
+          "club": "Coventry City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 5,
+              "goals": 1,
+              "assists": 0,
+              "minutes": 144,
+              "starts": 1,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-coventry-city-ellis-simms",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "loum-tchaouna": {
+      "seasons": {
+        "2026–27": {
+          "club": "Coventry City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 5,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 217,
+              "starts": 2,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-coventry-city-loum-tchaouna",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "jaydee-canvot": {
+      "seasons": {
+        "2026–27": {
+          "club": "Crystal Palace",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 10,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 827,
+              "starts": 9,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-crystal-palace-jaydee-canvot",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "hayden-hackney": {
+      "seasons": {
+        "2026–27": {
+          "club": "Everton",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 345,
+              "starts": 3,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-everton-hayden-hackney",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "merlin-rohl": {
+      "seasons": {
+        "2026–27": {
+          "club": "Everton",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 10,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 751,
+              "starts": 9,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-everton-merlin-rohl",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "harrison-armstrong": {
+      "seasons": {
+        "2026–27": {
+          "club": "Everton",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 992,
+              "starts": 11,
+              "yellowCards": 3,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-everton-harrison-armstrong",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "tyrique-george": {
+      "seasons": {
+        "2026–27": {
+          "club": "Everton",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 1,
+              "assists": 0,
+              "minutes": 703,
+              "starts": 8,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-everton-tyrique-george",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "oscar-bobb": {
+      "seasons": {
+        "2026–27": {
+          "club": "Fulham",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": 1,
+              "assists": 1,
+              "minutes": 816,
+              "starts": 11,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-fulham-oscar-bobb",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "shea-charles": {
+      "seasons": {
+        "2026–27": {
+          "club": "Fulham",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 994,
+              "starts": 11,
+              "yellowCards": 3,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-fulham-shea-charles",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "manuel-angel": {
+      "seasons": {
+        "2026–27": {
+          "club": "Fulham",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 1,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 19,
+              "starts": 0,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-fulham-manuel-angel",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "rodrigo-muniz": {
+      "seasons": {
+        "2026–27": {
+          "club": "Fulham",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": 4,
+              "assists": 0,
+              "minutes": 340,
+              "starts": 3,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-fulham-rodrigo-muniz",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "kevin": {
+      "seasons": {
+        "2026–27": {
+          "club": "Fulham",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 5,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 75,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-fulham-kevin",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "kasey-mcateer": {
+      "seasons": {
+        "2026–27": {
+          "club": "Ipswich Town",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 3,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 42,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-ipswich-town-kasey-mcateer",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "emersonn": {
+      "seasons": {
+        "2026–27": {
+          "club": "Ipswich Town",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 3,
+              "assists": 1,
+              "minutes": 822,
+              "starts": 12,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-ipswich-town-emersonn",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "lewis-koumas": {
+      "seasons": {
+        "2026–27": {
+          "club": "Liverpool",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 149,
+              "starts": 1,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-liverpool-lewis-koumas",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "vitor-reis": {
+      "seasons": {
+        "2026–27": {
+          "club": "Manchester City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 1,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 1,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-manchester-city-vitor-reis",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "ryan-mcaidoo": {
+      "seasons": {
+        "2026–27": {
+          "club": "Manchester City",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 3,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 32,
+              "starts": 0,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-manchester-city-ryan-mcaidoo",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "andrey-santos": {
+      "seasons": {
+        "2026–27": {
+          "club": "Manchester United",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 347,
+              "starts": 4,
+              "yellowCards": 3,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-manchester-united-andrey-santos",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "shea-lacey": {
+      "seasons": {
+        "2026–27": {
+          "club": "Manchester United",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 4,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 66,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-manchester-united-shea-lacey",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "murillo": {
+      "seasons": {
+        "2026–27": {
+          "club": "Nottingham Forest",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 1168,
+              "starts": 13,
+              "yellowCards": 4,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-nottingham-forest-murillo",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "james-mcatee": {
+      "seasons": {
+        "2026–27": {
+          "club": "Nottingham Forest",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 999,
+              "starts": 12,
+              "yellowCards": 4,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-nottingham-forest-james-mcatee",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "trai-hume": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sunderland",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 912,
+              "starts": 10,
+              "yellowCards": 2,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-sunderland-trai-hume",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "chris-rigg": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sunderland",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 342,
+              "starts": 4,
+              "yellowCards": 1,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-sunderland-chris-rigg",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "habib-diarra": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sunderland",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 4,
+              "goals": 0,
+              "assists": 1,
+              "minutes": 70,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-sunderland-habib-diarra",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "nilson-angulo": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sunderland",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": 1,
+              "assists": 1,
+              "minutes": 572,
+              "starts": 8,
+              "yellowCards": 3,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-sunderland-nilson-angulo",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "jocelin-ta-bi": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sunderland",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 25,
+              "starts": 0,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-sunderland-jocelin-ta-bi",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "jan-paul-van-hecke": {
+      "seasons": {
+        "2026–27": {
+          "club": "Tottenham Hotspur",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 2,
+              "assists": 0,
+              "minutes": 1125,
+              "starts": 13,
+              "yellowCards": 3,
+              "redCards": 0,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "pl-squad-tottenham-hotspur-jan-paul-van-hecke",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "brian": {
+      "seasons": {
+        "2026–27": {
+          "club": "FC Barcelona",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": null,
+              "assists": null,
+              "minutes": 135,
+              "starts": 2,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-barcelona-brian-farinas",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "c-espi": {
+      "seasons": {
+        "2026–27": {
+          "club": "Real Madrid",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 10,
+              "goals": 3,
+              "assists": null,
+              "minutes": 81,
+              "starts": null,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-real-madrid-carlos-espi",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "costa": {
+      "seasons": {
+        "2026–27": {
+          "club": "Villarreal CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 4,
+              "goals": null,
+              "assists": null,
+              "minutes": 353,
+              "starts": 4,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-villarreal-logan-evans-costa",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "a-moleiro": {
+      "seasons": {
+        "2026–27": {
+          "club": "Villarreal CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": 2,
+              "assists": 5,
+              "minutes": 814,
+              "starts": 10,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-villarreal-alberto-moleiro",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "macia": {
+      "seasons": {
+        "2026–27": {
+          "club": "Villarreal CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 10,
+              "goals": null,
+              "assists": null,
+              "minutes": 483,
+              "starts": 5,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-villarreal-carlos-macia",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "dominguez": {
+      "seasons": {
+        "2026–27": {
+          "club": "Atlético de Madrid",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 1,
+              "goals": null,
+              "assists": null,
+              "minutes": 45,
+              "starts": 1,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-atletico-madrid-jorge-dominguez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "d-martinez": {
+      "seasons": {
+        "2026–27": {
+          "club": "Atlético de Madrid",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 3,
+              "goals": null,
+              "assists": null,
+              "minutes": 148,
+              "starts": 2,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-atletico-madrid-dani-martinez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "iglesias": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sevilla FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": 1,
+              "assists": 1,
+              "minutes": 1242,
+              "starts": 14,
+              "yellowCards": 4,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-sevilla-juan-iglesias",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "julio-diaz": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sevilla FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 6,
+              "goals": null,
+              "assists": null,
+              "minutes": 104,
+              "starts": 1,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-sevilla-julio-diaz",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "carmona": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sevilla FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 5,
+              "goals": null,
+              "assists": null,
+              "minutes": 85,
+              "starts": null,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-sevilla-jose-angel-carmona",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "nico-guillen": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sevilla FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": null,
+              "assists": null,
+              "minutes": 90,
+              "starts": 1,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-sevilla-nico-guillen",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "miguel-sierra": {
+      "seasons": {
+        "2026–27": {
+          "club": "Sevilla FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": 2,
+              "assists": null,
+              "minutes": 564,
+              "starts": 8,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-sevilla-miguel-sierra",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "lebarbier": {
+      "seasons": {
+        "2026–27": {
+          "club": "R. Sociedad B",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": 1,
+              "assists": null,
+              "minutes": 683,
+              "starts": 8,
+              "yellowCards": 4,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-real-sociedad-alex-lebarbier",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "recoba": {
+      "seasons": {
+        "2026–27": {
+          "club": "UD Las Palmas",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": null,
+              "assists": null,
+              "minutes": 12,
+              "starts": null,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-las-palmas-jeremia-recoba",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "bonfanti": {
+      "seasons": {
+        "2026–27": {
+          "club": "UD Las Palmas",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": null,
+              "assists": null,
+              "minutes": 870,
+              "starts": 9,
+              "yellowCards": 4,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-las-palmas-giovanni-bonfanti",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "andres-rodriguez": {
+      "seasons": {
+        "2026–27": {
+          "club": "UD Las Palmas",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 9,
+              "goals": null,
+              "assists": null,
+              "minutes": 466,
+              "starts": 5,
+              "yellowCards": 3,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-las-palmas-andres-rodriguez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "bassinga": {
+      "seasons": {
+        "2026–27": {
+          "club": "UD Las Palmas",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": null,
+              "assists": null,
+              "minutes": 69,
+              "starts": 1,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-las-palmas-aboubacar-bassinga",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "elias": {
+      "seasons": {
+        "2026–27": {
+          "club": "UD Las Palmas",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 1,
+              "assists": 2,
+              "minutes": 277,
+              "starts": 1,
+              "yellowCards": 3,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-las-palmas-elias-romero",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "ivan-medina": {
+      "seasons": {
+        "2026–27": {
+          "club": "UD Las Palmas",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 3,
+              "goals": null,
+              "assists": null,
+              "minutes": 17,
+              "starts": null,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-las-palmas-ivan-medina",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "rafa-cruz": {
+      "seasons": {
+        "2026–27": {
+          "club": "UD Las Palmas",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 6,
+              "goals": null,
+              "assists": null,
+              "minutes": 152,
+              "starts": null,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-las-palmas-rafa-cruz",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "tarrega": {
+      "seasons": {
+        "2026–27": {
+          "club": "Valencia CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": null,
+              "assists": null,
+              "minutes": 870,
+              "starts": 10,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-valencia-cesar-tarrega",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "de-haas": {
+      "seasons": {
+        "2026–27": {
+          "club": "Valencia CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 7,
+              "goals": null,
+              "assists": 1,
+              "minutes": 503,
+              "starts": 7,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-valencia-justin-de-haas",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "i-cordoba": {
+      "seasons": {
+        "2026–27": {
+          "club": "Valencia CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 3,
+              "goals": null,
+              "assists": null,
+              "minutes": 102,
+              "starts": null,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-valencia-iker-cordoba",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "ndukwe": {
+      "seasons": {
+        "2026–27": {
+          "club": "Levante UD",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": 1,
+              "assists": null,
+              "minutes": 541,
+              "starts": 6,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-levante-ifeanyi-ndukwe",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "thiago": {
+      "seasons": {
+        "2026–27": {
+          "club": "Levante UD",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": null,
+              "assists": 1,
+              "minutes": 885,
+              "starts": 11,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-levante-thiago-fernandez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "lalo": {
+      "seasons": {
+        "2026–27": {
+          "club": "CD Leganés",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": null,
+              "assists": null,
+              "minutes": 951,
+              "starts": 11,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-leganes-lalo-aguilar",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "a-campos": {
+      "seasons": {
+        "2026–27": {
+          "club": "CD Leganés",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": null,
+              "assists": null,
+              "minutes": 32,
+              "starts": null,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-leganes-andres-campos",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "guillermo": {
+      "seasons": {
+        "2026–27": {
+          "club": "RCD Mallorca",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 7,
+              "goals": null,
+              "assists": null,
+              "minutes": 77,
+              "starts": null,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-mallorca-guille-fernandez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "alex-sala": {
+      "seasons": {
+        "2026–27": {
+          "club": "RCD Mallorca",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 15,
+              "goals": 2,
+              "assists": 3,
+              "minutes": 1225,
+              "starts": 14,
+              "yellowCards": 3,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-mallorca-alex-sala",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "arnau": {
+      "seasons": {
+        "2026–27": {
+          "club": "RCD Mallorca",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": null,
+              "assists": null,
+              "minutes": 332,
+              "starts": 4,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-mallorca-arnau-puigmal",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "josep-cerda": {
+      "seasons": {
+        "2026–27": {
+          "club": "RCD Mallorca",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": null,
+              "assists": 2,
+              "minutes": 462,
+              "starts": 5,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-mallorca-josep-cerda",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "soumahoro": {
+      "seasons": {
+        "2026–27": {
+          "club": "RCD Mallorca",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 9,
+              "goals": null,
+              "assists": null,
+              "minutes": 553,
+              "starts": 6,
+              "yellowCards": 3,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-mallorca-aboubaka-soumahoro",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "orejuela": {
+      "seasons": {
+        "2026–27": {
+          "club": "RCD Mallorca",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 4,
+              "goals": null,
+              "assists": null,
+              "minutes": 57,
+              "starts": null,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-mallorca-luis-orejuela",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "calatayud": {
+      "seasons": {
+        "2026–27": {
+          "club": "RCD Mallorca",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": null,
+              "assists": null,
+              "minutes": 722,
+              "starts": 8,
+              "yellowCards": 4,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-mallorca-miguel-calatayud",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "m-roman": {
+      "seasons": {
+        "2026–27": {
+          "club": "Celta",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 7,
+              "goals": 1,
+              "assists": 2,
+              "minutes": 579,
+              "starts": 6,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-celta-vigo-miguel-roman",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "davinchi": {
+      "seasons": {
+        "2026–27": {
+          "club": "Getafe CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": null,
+              "assists": null,
+              "minutes": 186,
+              "starts": 2,
+              "yellowCards": 3,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-getafe-david-cordon-mancha",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "sazonov": {
+      "seasons": {
+        "2026–27": {
+          "club": "Getafe CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 6,
+              "goals": null,
+              "assists": null,
+              "minutes": 156,
+              "starts": 1,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-getafe-saba-sazonov",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "mario-martin": {
+      "seasons": {
+        "2026–27": {
+          "club": "Getafe CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 10,
+              "goals": null,
+              "assists": null,
+              "minutes": 692,
+              "starts": 9,
+              "yellowCards": 4,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-getafe-mario-martin",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "satriano": {
+      "seasons": {
+        "2026–27": {
+          "club": "Getafe CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": 3,
+              "assists": 2,
+              "minutes": 1064,
+              "starts": 12,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-getafe-martin-satriano",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "boselli": {
+      "seasons": {
+        "2026–27": {
+          "club": "Getafe CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 10,
+              "goals": null,
+              "assists": null,
+              "minutes": 425,
+              "starts": 4,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-getafe-sebastian-boselli",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "andres-garcia": {
+      "seasons": {
+        "2026–27": {
+          "club": "Getafe CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": null,
+              "assists": 1,
+              "minutes": 973,
+              "starts": 10,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-getafe-andres-garcia",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "o-lopez": {
+      "seasons": {
+        "2026–27": {
+          "club": "Getafe CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 2,
+              "goals": null,
+              "assists": null,
+              "minutes": 10,
+              "starts": null,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-getafe-oscar-lopez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "fran-perez": {
+      "seasons": {
+        "2026–27": {
+          "club": "Rayo Vallecano",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 6,
+              "goals": null,
+              "assists": null,
+              "minutes": 152,
+              "starts": 1,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-rayo-vallecano-fran-perez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "oscar-v": {
+      "seasons": {
+        "2026–27": {
+          "club": "Rayo Vallecano",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 10,
+              "goals": null,
+              "assists": null,
+              "minutes": 471,
+              "starts": 5,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-rayo-vallecano-oscar-valentin",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "jozhua-v": {
+      "seasons": {
+        "2026–27": {
+          "club": "Rayo Vallecano",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 5,
+              "goals": null,
+              "assists": null,
+              "minutes": 191,
+              "starts": 2,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-rayo-vallecano-jozhua-vertrouwd",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "j-bonar": {
+      "seasons": {
+        "2026–27": {
+          "club": "Girona FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": null,
+              "assists": 1,
+              "minutes": 440,
+              "starts": 4,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-girona-javier-bonar",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "morante": {
+      "seasons": {
+        "2026–27": {
+          "club": "Girona FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 11,
+              "goals": null,
+              "assists": 1,
+              "minutes": 497,
+              "starts": 5,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-girona-ivan-morante",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "pyshchur": {
+      "seasons": {
+        "2026–27": {
+          "club": "Girona FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 1,
+              "assists": 2,
+              "minutes": 473,
+              "starts": 4,
+              "yellowCards": 3,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-girona-oleksandr-pyshchur",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "asprilla": {
+      "seasons": {
+        "2026–27": {
+          "club": "Girona FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 5,
+              "assists": 1,
+              "minutes": 642,
+              "starts": 7,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-girona-yaser-asprilla",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "izan": {
+      "seasons": {
+        "2026–27": {
+          "club": "Girona FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 15,
+              "goals": 1,
+              "assists": null,
+              "minutes": 1159,
+              "starts": 14,
+              "yellowCards": 5,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-girona-izan-gonzalez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "krapyvtsov": {
+      "seasons": {
+        "2026–27": {
+          "club": "Girona FC",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 1,
+              "goals": null,
+              "assists": null,
+              "minutes": 45,
+              "starts": null,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-girona-vladyslav-krapyvtsov",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "a-valles": {
+      "seasons": {
+        "2026–27": {
+          "club": "Real Betis",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": null,
+              "assists": null,
+              "minutes": 1260,
+              "starts": 14,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": 17,
+              "sourceRef": "laliga-squad-real-betis-balompie-alvaro-valles",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "f-bernal": {
+      "seasons": {
+        "2026–27": {
+          "club": "Real Betis",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 8,
+              "goals": null,
+              "assists": null,
+              "minutes": 468,
+              "starts": 6,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-real-betis-balompie-facundo-bernal",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "v-gomez": {
+      "seasons": {
+        "2026–27": {
+          "club": "Real Betis",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 5,
+              "goals": 1,
+              "assists": null,
+              "minutes": 438,
+              "starts": 4,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-real-betis-balompie-valentin-gomez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "riquelme": {
+      "seasons": {
+        "2026–27": {
+          "club": "Real Betis",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 12,
+              "goals": 3,
+              "assists": null,
+              "minutes": 490,
+              "starts": 6,
+              "yellowCards": null,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-real-betis-balompie-rodrigo-riquelme",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "n-deossa": {
+      "seasons": {
+        "2026–27": {
+          "club": "Real Betis",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": null,
+              "assists": 1,
+              "minutes": 477,
+              "starts": 4,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-real-betis-balompie-nelson-deossa",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "antonin-kinsky": {
+      "seasons": {
+        "2026–27": {
+          "club": "Tottenham Hotspur",
+          "competition": "Premier League",
+          "scopes": {
+            "league": {
+              "apps": 13,
+              "goals": 0,
+              "assists": 0,
+              "minutes": 1170,
+              "starts": 13,
+              "yellowCards": 0,
+              "redCards": 0,
+              "cleanSheets": 6,
+              "saves": null,
+              "goalsConceded": 12,
+              "sourceRef": "pl-squad-tottenham-hotspur-antonin-kinsky",
+              "verified": true,
+              "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "nicolas-pepe": {
+      "seasons": {
+        "2026–27": {
+          "club": "Villarreal CF",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 9,
+              "goals": 2,
+              "assists": 1,
+              "minutes": 523,
+              "starts": 5,
+              "yellowCards": 1,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-pepe",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "zico-buurmeester": {
+      "seasons": {
+        "2026–27": {
+          "club": "CD Leganés",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": null,
+              "assists": null,
+              "minutes": 860,
+              "starts": 10,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-zico",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
             }
           }
         }

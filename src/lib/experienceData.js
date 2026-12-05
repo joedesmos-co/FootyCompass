@@ -17,7 +17,7 @@ export const timeMachineClubs = Object.values(timeMachineIndex.clubs || {}).sort
 
 export function experiencePlayer(id) { return playerIndex.players?.[id] || null; }
 export function experienceClub(id) { return clubIndex.clubs?.[id] || null; }
-export function hasExperienceClubProfile(club) { return Boolean(club && club.playerCount >= 1 && (club.stadium || club.city || club.country)); }
+export function hasExperienceClubProfile(club) { return Boolean(club && !club.stub && club.playerCount >= 1 && (club.stadium || club.city || club.country)); }
 export async function loadExperiencePlayer(id) {
   const data = await loadJson(`/data/experience/playerShards/${shardKey(id)}.json`);
   return data?.[id] || null;

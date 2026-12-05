@@ -1,29 +1,29 @@
 # Player statistics audit
 
-Generated: 2026-12-05T12:49:05.775Z
+Generated: 2026-12-05T22:03:19.225Z
 
 ## Totals
 
-- Players: **1176**
-- With statistics: **984**
-- Without statistics: **192**
-- With official verification overlay: **689**
-- With international totals: **602**
-- Season rows: **12734**
-- Players with verified assists in an overlay: **470**
-- Players with verified minutes in an overlay: **586**
+- Players: **1320**
+- With statistics: **1145**
+- Without statistics: **175**
+- With official verification overlay: **788**
+- With international totals: **642**
+- Season rows: **13990**
+- Players with verified assists in an overlay: **524**
+- Players with verified minutes in an overlay: **666**
 - Verified current players in imported squads: **1884**
 
 ## Findings
 
-- Missing statistics: 192
+- Missing statistics: 175
 - Scope mismatches (sum of components vs source total): 0
-- Latest-season club vs dataset last-club differences: 117
-- Verified current club vs latest-season club differences: 40
+- Latest-season club vs dataset last-club differences: 133
+- Verified current club vs latest-season club differences: 56
 - Duplicate season+club keys: 0
-- Same season+club split across competitions (quarantined as separate rows): 3
-- Suspicious rows (goals with zero appearances): 6
-- Verified league overlays that no longer sum to the source all-club total: 439
+- Same season+club split across competitions (quarantined as separate rows): 4
+- Suspicious rows (goals with zero appearances): 0
+- Verified league overlays that no longer sum to the source all-club total: 489
 
 The scope mismatches are expected where the source table has extra competition columns and is labelled “source total only”. They are not silently combined. An overlay mismatch means the official league row is newer than the source’s all-club row; the profile labels that all-club row as an unreconciled source total. The latest-club differences can reflect a later move, a source ordering difference or an incomplete career row. The profile labels the latest-season club separately and never calls it current.
 
@@ -162,7 +162,6 @@ The scope mismatches are expected where the source table has extra competition c
 - Juan Mata: seasons 2021–22, 2020–21, 2019–20, 2018–19, 2017–18, 2016–17, 2015–16, 2014–15, 2013–14, 2012–13, 2011–12; career scopes none
 - Santi Cazorla: seasons 2016–17, 2015–16, 2014–15, 2013–14, 2012–13; career scopes none
 - Nani: seasons 2014–15, 2013–14, 2012–13, 2011–12, 2010–11, 2009–10, 2008–09; career scopes none
-- Pepe: seasons 2026–27; career scopes none
 - Alexis Sánchez: seasons 2018–19, 2017–18, 2016–17, 2015–16, 2014–15; career scopes none
 - Radamel Falcao: seasons 2015–16, 2014–15; career scopes none
 - Edinson Cavani: seasons 2021–22, 2020–21; career scopes none
@@ -616,6 +615,87 @@ The scope mismatches are expected where the source table has extra competition c
 - Zavier Gozo: seasons 2026–27; career scopes none
 - Zian Flemming: seasons 2026–27; career scopes none
 - Zito Luvumbo: seasons 2026–27; career scopes none
+- João Gomes: seasons 2026–27; career scopes none
+- Alysson: seasons 2026–27; career scopes none
+- António Silva: seasons 2026–27; career scopes none
+- Alex Scott: seasons 2026–27; career scopes none
+- Alex Tóth: seasons 2026–27; career scopes none
+- Michael Kayode: seasons 2026–27; career scopes none
+- Kevin Schade: seasons 2026–27; career scopes none
+- Mamadou Sangaré: seasons 2026–27; career scopes none
+- Jaidon Anthony: seasons 2026–27; career scopes none
+- Ibrahim Osman: seasons 2026–27; career scopes none
+- Femi Azeez: seasons 2026–27; career scopes none
+- Mahdi Nicoll-Jazuli: seasons 2026–27; career scopes none
+- Carl Rushworth: seasons 2026–27; career scopes none
+- Bobby Thomas: seasons 2026–27; career scopes none
+- Stephen Mfuni: seasons 2026–27; career scopes none
+- Aurèle Amenda: seasons 2026–27; career scopes none
+- Victor Torp: seasons 2026–27; career scopes none
+- Ellis Simms: seasons 2026–27; career scopes none
+- Loum Tchaouna: seasons 2026–27; career scopes none
+- Jaydee Canvot: seasons 2026–27; career scopes none
+- Hayden Hackney: seasons 2026–27; career scopes none
+- Merlin Röhl: seasons 2026–27; career scopes none
+- Harrison Armstrong: seasons 2026–27; career scopes none
+- Tyrique George: seasons 2026–27; career scopes none
+- Oscar Bobb: seasons 2026–27; career scopes none
+- Shea Charles: seasons 2026–27; career scopes none
+- Manuel Ángel: seasons 2026–27; career scopes none
+- Rodrigo Muniz: seasons 2026–27; career scopes none
+- Kevin: seasons 2026–27; career scopes none
+- Kasey McAteer: seasons 2026–27; career scopes none
+- Emersonn: seasons 2026–27; career scopes none
+- Lewis Koumas: seasons 2026–27; career scopes none
+- Vitor Reis: seasons 2026–27; career scopes none
+- Ryan McAidoo: seasons 2026–27; career scopes none
+- Shea Lacey: seasons 2026–27; career scopes none
+- Murillo: seasons 2026–27; career scopes none
+- James McAtee: seasons 2026–27; career scopes none
+- Trai Hume: seasons 2026–27; career scopes none
+- Chris Rigg: seasons 2026–27; career scopes none
+- Habib Diarra: seasons 2026–27; career scopes none
+- Nilson Angulo: seasons 2026–27; career scopes none
+- Jocelin Ta Bi: seasons 2026–27; career scopes none
+- Jan Paul van Hecke: seasons 2026–27; career scopes none
+- Brian: seasons 2026–27; career scopes none
+- C. Espí: seasons 2026–27; career scopes none
+- Costa: seasons 2026–27; career scopes none
+- A. Moleiro: seasons 2026–27; career scopes none
+- Macia: seasons 2026–27; career scopes none
+- Iglesias: seasons 2026–27; career scopes none
+- Julio Díaz: seasons 2026–27; career scopes none
+- Carmona: seasons 2026–27; career scopes none
+- Recoba: seasons 2026–27; career scopes none
+- Bonfanti: seasons 2026–27; career scopes none
+- Ndukwe: seasons 2026–27; career scopes none
+- Guillermo: seasons 2026–27; career scopes none
+- Alex Sala: seasons 2026–27; career scopes none
+- Arnau: seasons 2026–27; career scopes none
+- Josep Cerdà: seasons 2026–27; career scopes none
+- Soumahoro: seasons 2026–27; career scopes none
+- Orejuela: seasons 2026–27; career scopes none
+- Calatayud: seasons 2026–27; career scopes none
+- M. Román: seasons 2026–27; career scopes none
+- Sazonov: seasons 2026–27; career scopes none
+- Mario Martín: seasons 2026–27; career scopes none
+- Satriano: seasons 2026–27; career scopes none
+- Andres Garcia: seasons 2026–27; career scopes none
+- O. Lopez: seasons 2026–27; career scopes none
+- Fran Pérez: seasons 2026–27; career scopes none
+- Óscar V.: seasons 2026–27; career scopes none
+- Jozhua V.: seasons 2026–27; career scopes none
+- J. Boñar: seasons 2026–27; career scopes none
+- Pyshchur: seasons 2026–27; career scopes none
+- Asprilla: seasons 2026–27; career scopes none
+- Izan: seasons 2026–27; career scopes none
+- Krapyvtsov: seasons 2026–27; career scopes none
+- Á.valles: seasons 2026–27; career scopes none
+- F. Bernal: seasons 2026–27; career scopes none
+- V. Gómez: seasons 2026–27; career scopes none
+- Riquelme: seasons 2026–27; career scopes none
+- N. Deossa: seasons 2026–27; career scopes none
+- Antonín Kinský: seasons 2026–27; career scopes none
 
 ## Limitations
 

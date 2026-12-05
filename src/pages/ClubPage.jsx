@@ -79,7 +79,8 @@ export default function ClubPage() {
   const hasSourceHistory = Boolean(sourceHistoryIndex && sourceHistoryIndex.length >= 260);
   const hasContext = Boolean(guide) || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) > 0 || Boolean(verifiedSquad?.players?.length);
   const hasPlace = Boolean(club.stadium || club.city || club.country);
-  const indexable = hasPlace && (hasContext && (club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5)) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)));
+  const structuredSourceHistory = Boolean(hasSourceHistory && club.playerCount >= 1 && club.foundedYear && club.stadium && club.leagueName);
+  const indexable = hasPlace && (hasContext && (club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5)) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)) || structuredSourceHistory);
   const honours = club.honours || [];
   const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
   const leagueHonour = honours.find((item) => item.type === 'league');
@@ -208,7 +209,7 @@ export default function ClubPage() {
                   <div>
                     <div className={styles.sectionHead}><h2>About the club</h2><span>{guide?.readingTime ? `${guide.readingTime} min read` : 'Sourced club file'}</span></div>
                     <div className={styles.prose}>
-                      {players.length < 2 ? <p className={styles.note}>Limited coverage: this club is navigable for career context, but it is excluded from search until more players or club history are recorded.</p> : null}
+                      {players.length < 2 ? <p className={styles.note}>Limited player coverage: this is a source-history profile with verified identity, ground and competition, but only {players.length} player{players.length === 1 ? '' : 's'} in the career graph.</p> : null}
                       <p>{guide?.sections?.[0]?.paragraphs?.[0] || sourceHistory?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass dataset with ${players.length} players in career coverage.`}</p>
                       <p>{guide?.sections?.[0]?.paragraphs?.[1] || 'The club profile separates identity and recorded honours from the players whose documented careers pass through the club.'}</p>
                       {club.metaSource === 'wikidata' ? <p className={styles.note}>Ground and city are Wikidata source values. Curated overrides replace them for clubs where the historical first value would be misleading.</p> : null}

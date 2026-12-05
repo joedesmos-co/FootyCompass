@@ -84,6 +84,7 @@ for (const player of DATA.players) {
       total: stats.latestSeason.total, league: stats.latestSeason.league,
     } : null,
     overlay,
+    seasons: (stats?.seasons || []).map((row) => ({ season: row.season, club: row.club, competition: row.competition, total: row.total, league: row.league })),
   } });
 }
 

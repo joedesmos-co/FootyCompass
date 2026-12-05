@@ -83,7 +83,7 @@ test.describe('campaign additions', () => {
     expect(response.status()).toBe(200);
     await waitForApp(page);
     await expect(page.locator('h1')).toContainText('Molde');
-    await expect(page.getByText(/Limited coverage/i).first()).toBeVisible();
+    await expect(page.getByText(/Limited player coverage/i).first()).toBeVisible();
     const robots = await page.locator('meta[name="robots"]').getAttribute('content');
     expect(robots).toContain('noindex');
   });

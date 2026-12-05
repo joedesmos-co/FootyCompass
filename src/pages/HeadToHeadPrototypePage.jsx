@@ -17,13 +17,14 @@ const COMPARABLE = players.filter((player) => player.careerApps != null).sort((a
 const METRICS = ['apps', 'goals', 'assists', 'minutes', 'cleanSheets', 'saves'];
 const METRIC_LABEL = { apps: 'Appearances', goals: 'Goals', assists: 'Assists', minutes: 'Minutes', cleanSheets: 'Clean sheets', saves: 'Saves' };
 
-function stat(data, scope, metric) {
+function stat(data, scope, metric, season = null) {
   if (!data) return null;
   if (scope === 'career') return metric === 'apps' || metric === 'goals' ? data.career?.[metric] ?? null : null;
   if (scope === 'international') return metric === 'apps' || metric === 'goals' ? data.international?.[metric] ?? null : null;
   if (scope === 'latest') {
-    if (metric === 'apps' || metric === 'goals') return data.latestSeason?.total?.[metric] ?? null;
-    return data.overlay?.[metric] ?? null;
+    const row = (data.seasons || []).find((item) => item.season === season) || data.latestSeason;
+    if (metric === 'apps' || metric === 'goals') return row?.total?.[metric] ?? null;
+    return data.overlay?.season === (season || data.latestSeason?.season) ? data.overlay?.[metric] ?? null : null;
   }
   return null;
 }
@@ -57,6 +58,7 @@ export default function HeadToHeadPrototypePage() {
   useDesignLabReady();
   const [params, setParams] = useSearchParams();
   const [scope, setScope] = useState('career');
+  const [season, setSeason] = useState('');
   const [choosing, setChoosing] = useState(null);
   const [shareStatus, setShareStatus] = useState('');
   const [comparisonA, setComparisonA] = useState(null);
@@ -73,7 +75,9 @@ export default function HeadToHeadPrototypePage() {
   }, [a?.id, b?.id]);
   const overlayA = comparisonA?.overlay || null;
   const overlayB = comparisonB?.overlay || null;
-  const rows = useMemo(() => METRICS.map((metric) => ({ metric, a: stat(comparisonA, scope, metric), b: stat(comparisonB, scope, metric) })).filter((row) => row.a != null || row.b != null), [comparisonA, comparisonB, scope]);
+  const seasonOptions = useMemo(() => [...new Set([...(comparisonA?.seasons || []), ...(comparisonB?.seasons || [])].map((item) => item.season))].sort((x, y) => y.localeCompare(x)), [comparisonA, comparisonB]);
+  const effectiveSeason = season || seasonOptions[0] || '';
+  const rows = useMemo(() => METRICS.map((metric) => ({ metric, a: stat(comparisonA, scope, metric, effectiveSeason), b: stat(comparisonB, scope, metric, effectiveSeason) })).filter((row) => row.a != null || row.b != null), [comparisonA, comparisonB, scope, effectiveSeason]);
   const contextRows = [
     { label: 'Career clubs', a: a?.spellsCount ?? null, b: b?.spellsCount ?? null },
     { label: 'Countries played in', a: countries(a), b: countries(b) },
@@ -81,7 +85,7 @@ export default function HeadToHeadPrototypePage() {
     { label: 'International apps', a: comparisonA?.international?.apps ?? null, b: comparisonB?.international?.apps ?? null },
     { label: 'International goals', a: comparisonA?.international?.goals ?? null, b: comparisonB?.international?.goals ?? null },
   ];
-  const scopeLabel = scope === 'career' ? 'Career · Wikipedia all-competition totals' : scope === 'international' ? 'Senior international · Wikipedia totals' : 'Latest season · all club competitions + official league overlay';
+  const scopeLabel = scope === 'career' ? 'Career · Wikipedia all-competition totals' : scope === 'international' ? 'Senior international · Wikipedia totals' : `Latest season${effectiveSeason ? ` · ${effectiveSeason}` : ''} · all club competitions + official league overlay`;
   const scopeNote = scope === 'career' ? 'Assists and minutes are not available as comparable career totals in this dataset. They are shown as “Not recorded”, not zero.' : scope === 'international' ? 'Only appearances and goals are comparable at international level in this source.' : 'All-club totals and the official domestic-league overlay are kept separate. Assists and minutes come from the official league row where both players have it.';
 
   function choose(id) {
@@ -103,7 +107,7 @@ export default function HeadToHeadPrototypePage() {
       <header className={styles.header}><Link to="/design-lab" className={styles.brand}><span className={styles.mark}>FC</span><span>FootyCompass<small>Head to Head · prototype</small></span></Link><div className={styles.headerMeta}><span>Design lab · not in main navigation</span><Link to="/design-lab">Back to experiments ↗</Link></div></header>
 
       <main className={styles.main}>
-        <section className={styles.hero}><div><span className={styles.kicker}>Head to Head · like-for-like comparison</span><h1>Two careers.<br /><em>One honest table.</em></h1><p>Compare compatible records, not overall ratings. Missing values stay missing. Official league rows are never blended into all-competition totals.</p></div><div className={styles.scopeBox}><label htmlFor="h2h-scope">Comparison scope</label><select id="h2h-scope" value={scope} onChange={(event) => setScope(event.target.value)}><option value="career">Career</option><option value="latest">Latest season</option><option value="international">International</option></select><span>{scopeLabel}</span><small>{scopeNote}</small></div></section>
+        <section className={styles.hero}><div><span className={styles.kicker}>Head to Head · like-for-like comparison</span><h1>Two careers.<br /><em>One honest table.</em></h1><p>Compare compatible records, not overall ratings. Missing values stay missing. Official league rows are never blended into all-competition totals.</p></div><div className={styles.scopeBox}><label htmlFor="h2h-scope">Comparison scope</label><select id="h2h-scope" value={scope} onChange={(event) => setScope(event.target.value)}><option value="career">Career</option><option value="latest">Latest season</option><option value="international">International</option></select>{scope === 'latest' && seasonOptions.length ? <><label htmlFor="h2h-season">Season</label><select id="h2h-season" value={effectiveSeason} onChange={(event) => setSeason(event.target.value)}>{seasonOptions.map((item) => <option key={item} value={item}>{item}</option>)}</select></> : null}<span>{scopeLabel}</span><small>{scopeNote}</small></div></section>
 
         <section className={styles.matchup}><PlayerSide player={a} side="a" onOpen={() => setChoosing('a')} /><div className={styles.versus}><span>VS</span><small>compatible<br />scopes only</small></div><PlayerSide player={b} side="b" onOpen={() => setChoosing('b')} /></section>
 

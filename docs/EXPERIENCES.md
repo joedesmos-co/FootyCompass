@@ -16,7 +16,8 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 ## Football Journey
 
 - Player selector over the full core register.
-- Career stages grouped by club and country, with chronology, years and club-level stat totals where the Wikipedia table matches.
+- Career stages with chronology, years and club-level stat totals where the Wikipedia table matches. Nearby markers are clustered in screen space, so every stage stays selectable on desktop and mobile.
+- The map scrolls sideways on narrow screens and starts centred on the player's mapped stages; a cluster opens the list of stages at that point.
 - Schematic world map using Wikidata club coordinates where present and explicit country-level placement otherwise. Map image: BlankMap-World, public domain (Canuckguy and contributors, Wikimedia Commons).
 - Youth/development stages separated from senior spells. Overlapping spells are flagged, not asserted as loans.
 - The same data is rendered as an accessible table with a caption.
@@ -24,7 +25,7 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 
 ## Football Time Machine
 
-- Club and season selectors over the existing OpenFootball club-season files.
+- Club and season selectors over the existing OpenFootball club-season files, plus a season rail and earlier/later controls that keep the URL shareable.
 - League record: matches, wins/draws/losses, goals for/against, points and deductions.
 - Positions are labelled **calculated final**, **calculated partial** or not recorded; they are not presented as official tables.
 - Players in coverage whose documented spells overlap the season. The screen says explicitly that this is **not a confirmed starting XI**.
@@ -34,8 +35,8 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 
 ## Head to Head
 
-- Two-player selector over the 984 players with compatible career tables.
-- Scopes: career (Wikipedia all-competition totals), latest season, senior international.
+- Two-player selector over the 1,145 players with compatible career tables.
+- Scopes: career (Wikipedia all-competition totals), latest season (with a season selector), senior international.
 - Career scope shows appearances and goals only where comparable; assists/minutes are “Not recorded”, never zero.
 - Latest-season scope keeps all-club totals and the official domestic-league overlay separate. Official rows are not blended into all-competition totals.
 - Context rows: career clubs, countries, honours, international apps/goals.
@@ -45,15 +46,16 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 ## Football Passport
 
 - Local-only record of players, clubs and leagues visited; game history is read from the existing game storage rather than duplicated.
-- Milestones are exploration markers, not rarity tiers or scores.
+- Milestones are exploration markers, not rarity tiers or scores. The passport shows overall progress and one optional next marker.
 - Optional on/off switch; per-collection clear and full reset.
 - No account, no purchases, no randomised packs, no streak pressure.
 - Linked from My Club and the design-lab index; not in the primary navigation.
 
 ## Connection Five
 
-- Expanded from 24 to **79 validated puzzles**: 32 teammate, 42 former-club and 5 national-team connections.
-- Difficulty: Easy (44), Normal (14), Hard (21).
+- Expanded from 24 to **265 validated puzzles**: 93 teammate, 166 former-club and 6 national-team connections.
+- Difficulty: Easy (120), Normal (49), Hard (96).
+- An independent validator rechecks every correct bridge, every distractor and every direct connection against the current player graph; the latest run has 0 errors.
 - Each puzzle has one correct bridge and three checked distractors that do not connect both targets through any supported relation.
 - Former-club puzzles explicitly say “not necessarily at the same time”; they are not presented as teammate claims.
 - Scoring: 100/150/200 base by difficulty, plus a 25-point consecutive-correct bonus.
@@ -80,7 +82,7 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 
 Desktop and mobile captures:
 
-- `qa/screenshots/experiences/journey-desktop.png`, `journey-mobile.png`, `journey-desktop-full.png`
+- `qa/screenshots/experiences/journey-desktop.png`, `journey-mobile.png`, `journey-desktop-full.png`, `journey-cluster-open.png`
 - `qa/screenshots/experiences/time-machine-desktop.png`, `time-machine-mobile.png`, `time-machine-desktop-full.png`
 - `qa/screenshots/experiences/head-to-head-desktop.png`, `head-to-head-mobile.png`, `head-to-head-desktop-full.png`
 - `qa/screenshots/experiences/passport-desktop.png`, `passport-mobile.png`, `passport-desktop-full.png`
@@ -96,9 +98,9 @@ Local cold-cache mobile measurements (Fast 3G, 4× CPU):
 
 | Prototype | FCP | Load | Transfer |
 |---|---:|---:|---:|
-| Football Journey | ~720 ms | ~2.56 s | ~667 KB |
-| Football Time Machine | ~888 ms | ~2.15 s | ~647 KB |
-| Head to Head | ~888 ms | ~2.19 s | ~603 KB |
-| Football Passport | ~724 ms | ~2.26 s | ~603 KB |
+| Football Journey | 736 ms | 2.67 s | 739 KB |
+| Football Time Machine | 892 ms | 2.15 s | 673 KB |
+| Head to Head | 780 ms | 2.37 s | 650 KB |
+| Football Passport | 716 ms | 2.29 s | 631 KB |
 
 These are local lab numbers, not field data.

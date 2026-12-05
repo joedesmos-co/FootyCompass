@@ -20,6 +20,11 @@ const LEAGUES = [
   { code: 'mx.1', id: 'liga-mx', name: 'Liga MX' },
   { code: 'sco.1', id: 'scottish-premiership', name: 'Scottish Premiership' },
   { code: 'tr.1', id: 'super-lig', name: 'Süper Lig' },
+  { code: 'en.2', id: 'championship', name: 'EFL Championship' },
+  { code: 'es.2', id: 'segunda-division', name: 'Segunda División' },
+  { code: 'de.2', id: '2-bundesliga', name: '2. Bundesliga' },
+  { code: 'it.2', id: 'serie-b', name: 'Serie B' },
+  { code: 'fr.2', id: 'ligue-2', name: 'Ligue 2' },
 ];
 
 // Published points deductions that are not present in the match files. The

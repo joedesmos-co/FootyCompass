@@ -83,7 +83,8 @@ for (const club of data.clubs.filter((item) => item.playerCount >= 1 && Boolean(
   const hasPlace = Boolean(club.stadium || club.city || club.country);
   const sourceHistory = clubExtracts.clubs?.[club.id];
   const hasSourceHistory = Boolean(sourceHistory?.extract && sourceHistory.extract.length >= 260);
-  const eligible = hasPlace && ((hasContext && (club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && seasonClubIds.has(club.id)))) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)));
+  const structuredSourceHistory = Boolean(hasSourceHistory && club.playerCount >= 1 && club.foundedYear && club.stadium && club.leagueName);
+  const eligible = hasPlace && ((hasContext && (club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && seasonClubIds.has(club.id)))) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)) || structuredSourceHistory);
   routes.push({ path: `/clubs/${club.id}`, priority: club.playerCount >= 10 ? 0.8 : 0.7, changefreq: 'monthly', type: 'club', indexable: eligible });
 }
 for (const league of data.leagues) {

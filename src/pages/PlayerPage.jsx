@@ -71,6 +71,25 @@ function careerSentence(player) {
   return `${player.name} is a ${role}${origin}. His documented senior career runs from ${start || 'the first recorded spell'}${ongoing ? ' to the last recorded club' : ''}, with ${player.spells.length} club ${player.spells.length === 1 ? 'spell' : 'spells'} in the FootyCompass source.`;
 }
 
+function careerShapeCopy(player) {
+  const senior = (player.spells || []).filter((spell) => spell.start);
+  const clubs = new Set(senior.map((spell) => spell.clubId));
+  const countries = new Set(senior.map((spell) => getClub(spell.clubId)?.country).filter(Boolean));
+  const longest = [...senior].sort((a, b) => {
+    const aEnd = a.end ? Number(a.end.slice(0, 4)) : 2026;
+    const bEnd = b.end ? Number(b.end.slice(0, 4)) : 2026;
+    return (bEnd - Number(b.start.slice(0, 4))) - (aEnd - Number(a.start.slice(0, 4)));
+  })[0];
+  const youth = (player.development || []).length;
+  const honours = (player.honours || []).reduce((total, honour) => total + (honour.count || 1), 0);
+  const clubPhrase = clubs.size === 1 ? 'one senior club' : `${clubs.size} senior clubs`;
+  const countryPhrase = countries.size === 1 ? 'one country' : `${countries.size} countries`;
+  const longestPhrase = longest ? `The longest recorded spell is ${longest.clubName}${longest.start ? ` from ${longest.start.slice(0, 4)}` : ''}${longest.end ? ` to ${longest.end.slice(0, 4)}` : longest.ongoing ? ' to the present' : ''}.` : 'No dated senior spell is recorded.';
+  const youthPhrase = youth ? ` ${youth} development ${youth === 1 ? 'entry is' : 'entries are'} kept separately from the senior path.` : '';
+  const honourPhrase = honours ? ` The source records ${honours} honour${honours === 1 ? '' : 's'}.` : ' No honours are recorded in the current source.';
+  return `${player.name} has a documented senior career across ${clubPhrase} in ${countryPhrase}. ${longestPhrase}${youthPhrase}${honourPhrase} This is a reading of the sourced record, not a claim that the career is complete.`;
+}
+
 function TrophyIcon() {
   return (
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
@@ -616,6 +635,7 @@ function PlayerProfile({ player, stats }) {
                 <div className={styles.detailHead}><div><span className={styles.kicker}>About</span><h2>The player, in context</h2></div><p>Original editorial copy, separated from the sourced numbers.</p></div>
                 <div className={styles.aboutGrid}>
                   <div className={styles.aboutCopy}>
+                    <p className={styles.careerShape}>{careerShapeCopy(player)}</p>
                     {sourceBio ? <div className={styles.sourceBio}><span className={styles.kicker}>Source biography</span>{sourceBio.paragraphs.slice(0, 2).map((paragraph) => <p key={paragraph.slice(0, 48)}>{paragraph}</p>)}<p className={styles.sourceLine}>Source summary: <a href={sourceBio.url} target="_blank" rel="noreferrer">Wikipedia — {sourceBio.title} ↗</a> · {sourceBio.license} · retrieved {sourceBio.retrievedAt}. This is an attributed source summary, not original FootyCompass editorial.</p></div> : null}
                     <p>{player.name} is a {roleLabel(player.role).toLowerCase()} from {nationality}, recorded across {player.spells.length} senior club {player.spells.length === 1 ? 'spell' : 'spells'} in the FootyCompass dataset. The last club in the source is {player.lastClubName || 'not recorded'}.</p>
                     <p>This profile separates the identity and career record from the statistics layer. Where a season table exists, appearances, goals, assists and minutes are shown with their source and scope. Where a field is missing, the page says so instead of filling the gap.</p>

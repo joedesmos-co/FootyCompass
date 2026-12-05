@@ -1,6 +1,9 @@
 # Owner review checklist — Project World Class
 
-Starting commit: `193edd1`  
+Campaign start: `193edd1`
+
+Previous committed checkpoint: `4580830`
+
 Ending commit: recorded in the final campaign report  
 Status: **development checkpoint**; no owner approval, commercial clearance or launch readiness is claimed.
 
@@ -14,7 +17,7 @@ Status: **development checkpoint**; no owner approval, commercial clearance or l
 
 The directions remain noindex and outside the main navigation. No direction has been selected or permanently applied.
 
-## 2. Review the four new experiences
+## 2. Review the five new experiences
 
 - [ ] Football Journey — `/design-lab/journey?player=lionel-messi`
 - [ ] Football Time Machine — `/design-lab/time-machine?club=arsenal`
@@ -26,11 +29,11 @@ The directions remain noindex and outside the main navigation. No direction has 
 
 Check specifically:
 
-- Journey map: are the close-stage dots acceptable on mobile, and is the table a good alternative?
-- Time Machine: is “players in coverage, not a confirmed lineup” clear enough?
-- Head to Head: does the absence of an overall winner feel like a feature, not a gap?
-- Passport: is the local-only model clear and non-pressuring?
-- Connection Five: are the former-club connections labelled clearly enough?
+- Journey map: do the clustered markers and the stage list make sense on mobile, and is the table still a good alternative?
+- Time Machine: is “players in coverage, not a confirmed lineup” clear enough, and does the season rail make earlier/later seasons easy to find?
+- Head to Head: does the absence of an overall winner feel like a feature, not a gap, and is the season-specific comparison understandable?
+- Passport: is the local-only model clear and non-pressuring, and is the milestone progress useful without becoming a grind?
+- Connection Five: are the former-club connections labelled clearly enough, and do the 265 validated puzzles remain fair?
 
 ## 3. Data spot checks
 
@@ -42,12 +45,12 @@ Check specifically:
 
 Current state:
 
-- 1,176 core players; 747 comprehensive; 741 with attributed source biographies.
-- 953 accepted portraits; 223 core players without one.
-- 1,046 clubs; 977 routable; 326 substantive/indexable; 651 thin/noindex; 69 zero-player clubs unrouted.
-- 60 verified current squads; 1,884 squad entries.
+- 1,320 core players; 943 comprehensive; 825 with attributed source biographies.
+- 1,036 accepted portraits; 284 core players without one.
+- 1,180 clubs; 977 routable; 503 indexable; 464 substantive under the campaign definition; 269 under the stricter structured-data audit; 474 thin/noindex; 132 graph-only stubs and 203 clubs unrouted.
+- 60 verified current squads; 1,884 squad entries; 742 comprehensive players inside those squads.
 - 12 supported leagues.
-- 79 validated Connection Five puzzles.
+- 265 validated Connection Five puzzles; independent validator 0 errors.
 
 ## 4. Commercial decision
 
@@ -71,14 +74,15 @@ The automated zoom-equivalent test covers 720×500. It is not a substitute for b
 
 ## 6. Remaining blockers
 
-1. **435 core players lack an attributed source biography.**
-2. **223 core players lack a portrait.**
-3. **90 core players lack both a career table and an official overlay.**
-4. **651 routable club profiles remain thin/noindex; 69 zero-player clubs have no route.**
+1. **495 core players lack an attributed source biography.**
+2. **284 core players lack a portrait.**
+3. **54 core players lack both a career table and an official overlay.**
+4. **474 routable club profiles remain thin/noindex; 132 stub clubs are graph-only and 203 clubs are unrouted.**
 5. **Official league/club data is not cleared for commercial redistribution.**
 6. **Sportmonks terms conflict** and API-Football does not grant publication rights.
-7. Owner review of the three visual directions and five experiences is pending.
-8. No claim of owner acceptance or launch readiness.
+7. **The 63 portrait-only promoted players are still blocked by available free imagery**, not by missing career data.
+8. Owner review of the three visual directions and five experiences is pending.
+9. No claim of owner acceptance or launch readiness.
 
 ## 7. Approval language
 

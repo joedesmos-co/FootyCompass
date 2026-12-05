@@ -23,7 +23,22 @@
 .coverStats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.3rem; padding: 0.6rem 0; border-top: 1px solid #1d2a24; border-bottom: 1px solid #1d2a24; }
 .coverStats strong { display: block; font-family: var(--font-condensed); font-size: 1.2rem; line-height: 1; }
 .coverStats span { display: block; color: #6e6758; font-size: 0.46rem; letter-spacing: 0.06em; text-transform: uppercase; }
-.coverNote { display: block; padding-top: 0.5rem; text-align: center; color: #6e6758; font-size: 0.5rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.coverProgress { padding: 0.45rem 0 0.2rem; }
+.coverTrack { height: 0.32rem; border: 1px solid #1d2a24; background: #ede6d5; }
+.coverTrack span { display: block; height: 100%; background: #9a3d2c; }
+.coverProgress > span { display: block; margin-top: 0.22rem; color: #6e6758; font-size: 0.46rem; text-align: center; letter-spacing: 0.06em; text-transform: uppercase; }
+.coverNote { display: block; padding-top: 0.35rem; text-align: center; color: #6e6758; font-size: 0.5rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.nextUp { margin: 0 0 0.5rem; padding: 0.45rem 0.55rem; border-left: 2px solid #9a3d2c; background: #f8f1df; color: #6e6758; font-size: 0.62rem; line-height: 1.45; }
+.nextUp span { display: inline-block; margin-right: 0.35rem; color: #9a3d2c; font-size: 0.5rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.nextUp strong { color: #1d2a24; }
+.nextUp a { color: #9a3d2c; font-weight: 800; text-decoration: none; }
+.milestoneBody { min-width: 0; flex: 1; }
+.milestoneTitle { display: flex; justify-content: space-between; gap: 0.35rem; align-items: baseline; }
+.milestoneTitle span { flex: 0 0 auto; color: #6e6758; font-size: 0.5rem; font-weight: 800; }
+.miniTrack { height: 0.24rem; margin-top: 0.3rem; background: #ded4bd; }
+.miniTrack span { display: block; height: 100%; background: #9a3d2c; }
+.milestoneDone .miniTrack { background: #cbd3bf; }
+.milestoneDone .miniTrack span { background: #1d2a24; }
 .section { padding: 1.4rem 0; border-bottom: 1px solid #c8bda7; }
 .sectionHead { display: flex; justify-content: space-between; align-items: end; gap: 1.2rem; margin-bottom: 0.8rem; }
 .sectionHead h2 { margin: 0.2rem 0 0; font-family: var(--font-condensed); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 0.9; text-transform: uppercase; }

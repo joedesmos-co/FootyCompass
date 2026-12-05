@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-05T20:25:35.961Z",
+  "created": [
+    "nicolas-pepe",
+    "zico-buurmeester"
+  ],
+  "relinked": [
+    {
+      "clubId": "villarreal",
+      "from": "pepe",
+      "to": "nicolas-pepe"
+    },
+    {
+      "clubId": "leganes",
+      "from": "zico",
+      "to": "zico-buurmeester"
+    }
+  ],
+  "overlaysMoved": [
+    {
+      "from": "pepe",
+      "to": "nicolas-pepe"
+    },
+    {
+      "from": "zico",
+      "to": "zico-buurmeester"
+    }
+  ],
+  "birthDates": [
+    {
+      "id": "sergi-cardona",
+      "birthDate": "1999-07-08"
+    },
+    {
+      "id": "nathan-saliba",
+      "birthDate": "2004-02-07"
+    },
+    {
+      "id": "ruben-pena",
+      "birthDate": "1991-07-18"
+    },
+    {
+      "id": "omar-el-hilali",
+      "birthDate": "2003-09-12"
+    },
+    {
+      "id": "randy-nteka",
+      "birthDate": "1997-12-06"
+    },
+    {
+      "id": "cucho-hernandez",
+      "birthDate": "1999-04-20"
+    }
+  ]
+}

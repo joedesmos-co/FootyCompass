@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
@@ -21,6 +21,7 @@ function yearRange(spell) {
 function project(lat, lon) {
   return { x: ((lon + 180) / 360) * 100, y: ((90 - lat) / 180) * 100 };
 }
+const MAP_MARKER_GAP = 34;
 
 export default function JourneyPrototypePage() {
   useDesignLabReady();
@@ -30,7 +31,10 @@ export default function JourneyPrototypePage() {
   const player = experiencePlayer(requested) || experiencePlayer('lionel-messi') || eligible[0];
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState(null);
+  const [openCluster, setOpenCluster] = useState('');
   const [playerData, setPlayerData] = useState(null);
+  const [mapSize, setMapSize] = useState({ width: 1220, height: 610 });
+  const mapRef = useRef(null);
 
   useEffect(() => {
     let alive = true;
@@ -38,6 +42,16 @@ export default function JourneyPrototypePage() {
     if (player) loadExperiencePlayer(player.id).then((value) => { if (alive) setPlayerData(value); });
     return () => { alive = false; };
   }, [player?.id]);
+
+  useEffect(() => {
+    const element = mapRef.current;
+    if (!element || typeof ResizeObserver === 'undefined') return undefined;
+    const update = () => setMapSize({ width: element.clientWidth || 1220, height: element.clientHeight || 610 });
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
   const stages = useMemo(() => {
     if (!player) return [];
     return (playerData?.spells || []).map((spell, index) => {
@@ -50,13 +64,55 @@ export default function JourneyPrototypePage() {
   const development = (playerData?.development || []).map((spell) => ({ ...spell, level: 'Youth/development' }));
   const filtered = eligible.filter((item) => !query.trim() || item.name.toLowerCase().includes(query.trim().toLowerCase())).slice(0, 12);
   const active = selected != null ? stages[selected] : null;
-  const mapped = stages.filter((stage) => stage.coords);
+
+  // Cluster in screen space, not geography, so markers never cover each other
+  // at any viewport width. Every cluster opens the list of its stages.
+  const mapped = useMemo(() => {
+    const points = stages.filter((stage) => stage.coords).map((stage) => {
+      const point = project(stage.coords.lat, stage.coords.lon);
+      return { stage, x: (point.x / 100) * mapSize.width, y: (point.y / 100) * mapSize.height };
+    });
+    const groups = [];
+    for (const point of points) {
+      const group = groups.find((candidate) => candidate.some((item) => Math.hypot(item.x - point.x, item.y - point.y) <= MAP_MARKER_GAP));
+      if (group) group.push(point); else groups.push([point]);
+    }
+    return groups.map((group) => {
+      const clusterStages = group.map((item) => item.stage).sort((a, b) => a.index - b.index);
+      const countries = [...new Set(clusterStages.map((stage) => stage.country).filter(Boolean))];
+      return {
+        key: clusterStages.map((stage) => stage.index).join('-'),
+        x: (group.reduce((total, item) => total + item.x, 0) / group.length / mapSize.width) * 100,
+        y: (group.reduce((total, item) => total + item.y, 0) / group.length / mapSize.height) * 100,
+        stages: clusterStages,
+        countries,
+        count: clusterStages.length,
+        level: clusterStages.every((stage) => stage.level === 'Youth') ? 'Youth' : 'Senior',
+      };
+    });
+  }, [stages, mapSize]);
+  const activeCluster = mapped.find((cluster) => cluster.key === openCluster) || null;
+  const mappedStageCount = stages.filter((stage) => stage.coords).length;
+
+  // On a narrow screen, start with the career's markers in view rather than
+  // the empty Atlantic edge of the world map.
+  useEffect(() => {
+    const canvas = mapRef.current;
+    const frame = canvas?.parentElement;
+    if (!canvas || !frame || !mapped.length) return;
+    const overflow = canvas.clientWidth - frame.clientWidth;
+    if (overflow <= 0) { frame.scrollLeft = 0; return; }
+    const positions = mapped.map((cluster) => (cluster.x / 100) * canvas.clientWidth);
+    const center = (Math.min(...positions) + Math.max(...positions)) / 2;
+    frame.scrollLeft = Math.max(0, Math.min(overflow, center - frame.clientWidth / 2));
+  }, [mapped]);
 
   function choosePlayer(id) {
     const next = new URLSearchParams(params);
     next.set('player', id);
     setParams(next, { replace: true });
     setSelected(null);
+    setOpenCluster('');
     setQuery('');
   }
 
@@ -90,12 +146,19 @@ export default function JourneyPrototypePage() {
             </section>
 
             <section className={styles.mapSection}>
-              <div className={styles.mapHead}><div><span className={styles.kicker}>Career atlas</span><h2>{mapped.length} mapped stages</h2></div><p>Club coordinates from Wikidata where available; otherwise country-level placement. No external map service or API key.</p></div>
-              <div className={styles.mapFrame}>
-                <img src="/design-lab/world-map.png" alt="Schematic world map used for country-level career placement" />
-                {mapped.map((stage) => <button key={`${stage.clubId}-${stage.start}-${stage.index}`} type="button" className={`${styles.mapDot} ${stage.level === 'Youth' ? styles.mapDotYouth : ''} ${selected === stage.index ? styles.mapDotActive : ''}`} style={{ left: `${project(stage.coords.lat, stage.coords.lon).x}%`, top: `${project(stage.coords.lat, stage.coords.lon).y}%` }} aria-label={`Stage ${String(stage.index + 1).padStart(2, '0')}: ${stage.clubName}, ${stage.country || 'country not recorded'}, ${stage.years}`} onClick={() => setSelected(stage.index)}><span>{String(stage.index + 1).padStart(2, '0')}</span></button>)}
+              <div className={styles.mapHead}><div><span className={styles.kicker}>Career atlas</span><h2>{mappedStageCount} mapped stages</h2>{mappedStageCount !== mapped.length ? <span className={styles.mapMarkerNote}>Across {mapped.length} map markers</span> : null}</div><p>Club coordinates from Wikidata where available; otherwise country-level placement. No external map service or API key.</p></div>
+              <div className={styles.mapFrame} tabIndex={0} role="group" aria-label="Scrollable career map. The chronology and table below list every stage.">
+                <div className={styles.mapCanvas} ref={mapRef}>
+                  <img src="/design-lab/world-map.png" alt="Schematic world map used for country-level career placement" />
+                  {mapped.map((cluster) => {
+                    const containsSelected = cluster.stages.some((stage) => stage.index === selected);
+                    const first = cluster.stages[0];
+                    return <button key={cluster.key} type="button" className={`${styles.mapDot} ${cluster.level === 'Youth' ? styles.mapDotYouth : ''} ${containsSelected ? styles.mapDotActive : ''} ${activeCluster?.key === cluster.key ? styles.mapDotOpen : ''}`} style={{ left: `${cluster.x}%`, top: `${cluster.y}%` }} data-cluster={cluster.count > 1 ? String(cluster.count) : undefined} title={cluster.count > 1 ? `${cluster.count} stages mapped to this region` : undefined} aria-expanded={cluster.count > 1 ? activeCluster?.key === cluster.key : undefined} aria-label={cluster.count > 1 ? `${cluster.count} stages mapped to this region: ${cluster.countries.join(', ') || 'countries not recorded'}. Select to list them.` : `Stage ${String(first.index + 1).padStart(2, '0')}: ${first.clubName}, ${first.country || 'country not recorded'}, ${first.years}`} onClick={() => { if (cluster.count === 1) { setSelected(first.index); setOpenCluster(''); } else { setOpenCluster(activeCluster?.key === cluster.key ? '' : cluster.key); } }}><span>{cluster.count > 1 ? cluster.count : String(first.index + 1).padStart(2, '0')}</span></button>;
+                  })}
+                </div>
               </div>
-              <p className={styles.mapNote}>Map: BlankMap-World, public domain (Canuckguy and contributors, Wikimedia Commons). Dots are approximate; the table is the authoritative career list.</p>
+              {activeCluster ? <div className={styles.mapCluster} role="group" aria-label="Stages mapped to this place"><div className={styles.mapClusterHead}><div><span className={styles.kicker}>Stages in this region</span><strong>{activeCluster.countries.join(' · ') || 'Country not recorded'} · {activeCluster.count} stages</strong></div><button type="button" onClick={() => setOpenCluster('')}>Close</button></div><div className={styles.mapClusterList}>{activeCluster.stages.map((stage) => <button key={`${stage.clubId}-${stage.start}-${stage.index}`} type="button" className={selected === stage.index ? styles.mapClusterActive : styles.mapClusterRow} onClick={() => { setSelected(stage.index); setOpenCluster(''); }}><span>{String(stage.index + 1).padStart(2, '0')}</span><strong>{stage.clubName}</strong><small>{stage.years} · {stage.level}</small></button>)}</div></div> : null}
+              <p className={styles.mapNote}>Map: BlankMap-World, public domain (Canuckguy and contributors, Wikimedia Commons). Dots are approximate; stages close together on this map share one marker and open a list. On a narrow screen the map scrolls sideways. The table is the authoritative career list.</p>
             </section>
 
             <section className={styles.timelineSection}>

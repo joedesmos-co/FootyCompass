@@ -1,6 +1,6 @@
 # Source eligibility and commercial-use status
 
-Generated: 2026-12-05T12:48:34.767Z
+Generated: 2026-12-05T21:37:06.061Z
 
 Public commercial release: **BLOCKED**
 

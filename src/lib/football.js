@@ -67,7 +67,7 @@ export function getLeaguePlayers(league) {
 }
 
 export function hasClubProfile(club) {
-  if (!club) return false;
+  if (!club || club.stub || club.routable === false) return false;
   const count = club.playerCount || 0;
   const hasPlace = Boolean(club.stadium || club.city || club.country);
   return (

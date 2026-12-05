@@ -26,12 +26,14 @@ for (const [live, safe] of FILES) {
   fs.copyFileSync(safe, live);
 }
 function regenerateRoutes() {
+  spawnSync('node', ['scripts/build-experience-data.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-routes.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-layout-index.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-player-stats-shards.mjs'], { stdio: 'inherit' });
 }
 try {
   regenerateRoutes();
+  fs.copyFileSync('src/data/routes.json', '.cache/commercial-routes.json');
   const result = spawnSync('npm', ['run', 'build'], { stdio: 'inherit' });
   process.exitCode = result.status ?? 1;
 } finally {

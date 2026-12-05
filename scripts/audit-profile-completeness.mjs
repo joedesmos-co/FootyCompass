@@ -50,7 +50,7 @@ const players = DATA.players.map((player) => {
     nationality: Boolean(player.nationality),
     position: Boolean(player.role),
     birth: Boolean(player.birthDate || player.birthYear),
-    career: (player.spells || []).filter((spell) => spell.start).length >= 2,
+    career: (player.spells || []).filter((spell) => spell.start).length >= 1,
     statistics: Boolean(stats || overlay),
     portrait: Boolean(portrait?.file),
     honours: (player.honours || []).length > 0,

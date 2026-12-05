@@ -71,7 +71,7 @@ function columnIndexes(labels) {
     if (index < 0 && fallback) index = labels.findIndex((label) => label.startsWith(fallback) && label.endsWith(sub));
     return index;
   }
-  return {
+  const indexes = {
     leagueApps: find('League', 'Apps'),
     leagueGoals: find('League', 'Goals'),
     cupApps: find('National cup', 'Apps'),
@@ -85,6 +85,14 @@ function columnIndexes(labels) {
     totalApps: find('Total', 'Apps'),
     totalGoals: find('Total', 'Goals'),
   };
+  // A few source tables put the Goals column before Apps in the header even
+  // though the data rows are ordered Apps then Goals. Normalise those pairs.
+  for (const [appsKey, goalsKey] of [['leagueApps', 'leagueGoals'], ['cupApps', 'cupGoals'], ['leagueCupApps', 'leagueCupGoals'], ['continentalApps', 'continentalGoals'], ['otherApps', 'otherGoals'], ['totalApps', 'totalGoals']]) {
+    if (indexes[appsKey] >= 0 && indexes[goalsKey] >= 0 && indexes[goalsKey] < indexes[appsKey]) {
+      [indexes[appsKey], indexes[goalsKey]] = [indexes[goalsKey], indexes[appsKey]];
+    }
+  }
+  return indexes;
 }
 
 function toMetric(row, appsIndex, goalsIndex) {
@@ -103,7 +111,7 @@ async function parsePlayer(page, player) {
     if (!heading) return { error: 'No career statistics heading' };
     const tables = [...document.querySelectorAll('table.wikitable')]
       .filter((table) => heading.compareDocumentPosition(table) & Node.DOCUMENT_POSITION_FOLLOWING);
-    const clubTable = tables.find((table) => /Appearances and goals by club/i.test(table.caption?.innerText || ''));
+    const clubTable = tables.find((table) => /Appearances and goals by club|Club appearances and goals/i.test(table.caption?.innerText || ''));
     if (!clubTable) return { error: 'No club career table' };
     const internationalTable = tables.find((table) => /national team and year/i.test(table.caption?.innerText || ''));
     return {
@@ -119,7 +127,7 @@ async function parsePlayer(page, player) {
     const heading = [...document.querySelectorAll('h2,h3,h4')].find((element) => element.textContent.trim() === 'Career statistics');
     const tables = [...document.querySelectorAll('table.wikitable')]
       .filter((table) => heading.compareDocumentPosition(table) & Node.DOCUMENT_POSITION_FOLLOWING);
-    const club = tables.find((table) => /Appearances and goals by club/i.test(table.caption?.innerText || ''));
+    const club = tables.find((table) => /Appearances and goals by club|Club appearances and goals/i.test(table.caption?.innerText || ''));
     const international = tables.find((table) => /national team and year/i.test(table.caption?.innerText || ''));
     function expand(table) {
       if (!table) return [];
@@ -146,9 +154,11 @@ async function parsePlayer(page, player) {
   });
 
   const clubGrid = grids.club;
+  let headerRow = 0;
+  while (headerRow < 3 && (clubGrid[headerRow] || []).length < 3) headerRow += 1;
   const labels = [];
-  for (let i = 0; i < (clubGrid[0] || []).length; i += 1) {
-    labels[i] = `${clubGrid[0]?.[i] || ''} ${clubGrid[1]?.[i] || ''}`.trim();
+  for (let i = 0; i < (clubGrid[headerRow] || []).length; i += 1) {
+    labels[i] = `${clubGrid[headerRow]?.[i] || ''} ${clubGrid[headerRow + 1]?.[i] || ''}`.trim();
   }
   const idx = columnIndexes(labels);
   if (idx.totalApps < 0 || idx.totalGoals < 0) return { error: 'Could not identify total columns', labels };
@@ -156,7 +166,8 @@ async function parsePlayer(page, player) {
   const seasons = [];
   let currentClub = '';
   let career = null;
-  for (let r = 2; r < clubGrid.length; r += 1) {
+  let bestTotal = null;
+  for (let r = headerRow + 2; r < clubGrid.length; r += 1) {
     const row = clubGrid[r];
     if (!row) continue;
     const first = normalizeSeason(row[0]);
@@ -164,7 +175,13 @@ async function parsePlayer(page, player) {
     if (/career total/i.test(first)) {
       const apps = normalizeNumber(row[idx.totalApps]);
       const goals = normalizeNumber(row[idx.totalGoals]);
-      if (apps != null && goals != null) career = { apps, goals };
+      if (apps != null && goals != null) career = { apps, goals, basis: 'source-total-row' };
+      continue;
+    }
+    if (/^total$/i.test(first)) {
+      const apps = normalizeNumber(row[idx.totalApps]);
+      const goals = normalizeNumber(row[idx.totalGoals]);
+      if (apps != null && goals != null && (!bestTotal || apps > bestTotal.apps)) bestTotal = { apps, goals, basis: 'source-total-row' };
       continue;
     }
     if (!/^\d{4}(?:[–-]\d{2,4})?$/.test(season)) continue;
@@ -198,6 +215,15 @@ async function parsePlayer(page, player) {
     if (numbers.length >= 2) international = { apps: numbers[numbers.length - 2], goals: numbers[numbers.length - 1] };
   }
 
+  if (!career && bestTotal) career = bestTotal;
+  if (!career && seasons.length) {
+    const seniorRows = seasons.filter((row) => !row.development);
+    career = {
+      apps: seniorRows.reduce((total, row) => total + row.total.apps, 0),
+      goals: seniorRows.reduce((total, row) => total + row.total.goals, 0),
+      basis: 'sum-of-season-rows',
+    };
+  }
   if (!career || !seasons.length) return { error: 'No career total or season rows', labels };
 
   if (international && international.apps < 10) international = null;
@@ -259,10 +285,10 @@ function writeSnapshot() {
       name: 'English Wikipedia career statistics tables',
       license: SOURCE_LICENSE,
       licenseUrl: SOURCE_LICENSE_URL,
-      method: 'Rate-limited Playwright parse of the standard club/season table; source total rows retained; no values estimated.',
+      method: 'Rate-limited Playwright parse of the standard club/season table; source total rows retained; missing totals summed from season rows; no values estimated.',
       limitations: [
         'Appearances and goals only. Assists, minutes and advanced metrics are not included unless the source table contains them.',
-        'Career totals follow the source total row and may include development or non-first-team rows; the row coverage is disclosed in the source note.',
+        'Career totals follow the source total row when present; otherwise they are summed from the season rows and marked basis=sum-of-season-rows. Totals may include development or non-first-team rows; the row coverage is disclosed in the source note.',
         'Wikipedia tables vary by player. Players without a standard table are not imported.',
         'Tables can be updated after retrieval; the revision ID is stored where available.',
       ],

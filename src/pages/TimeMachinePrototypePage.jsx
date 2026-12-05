@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
@@ -41,9 +41,14 @@ export default function TimeMachinePrototypePage() {
   const [clubData, setClubData] = useState(null);
   const [sourceHistory, setSourceHistory] = useState(null);
   const [seasonLabel, setSeasonLabel] = useState(params.get('season') || '');
+  const seasonLabelRef = useRef(seasonLabel);
+  seasonLabelRef.current = seasonLabel;
   const club = clubData?.club || null;
   const seasons = clubData ? [...(clubData.seasons || [])].sort((a, b) => String(b.season).localeCompare(String(a.season))) : [];
   const season = seasons.find((item) => item.season === seasonLabel) || seasons[0] || null;
+  const seasonIndex = season ? seasons.findIndex((item) => item.season === season.season) : -1;
+  const earlierSeason = seasonIndex >= 0 ? seasons[seasonIndex + 1] : null;
+  const laterSeason = seasonIndex > 0 ? seasons[seasonIndex - 1] : null;
   const guide = club ? getClubGuide(club.id) : null;
   const context = guide?.sections?.[0]?.paragraphs?.[0] || sourceHistory?.paragraphs?.[0] || null;
 
@@ -54,7 +59,17 @@ export default function TimeMachinePrototypePage() {
     loadTimeMachineClub(clubId).then((value) => {
       if (!alive || !value) return;
       setClubData(value);
-      setSeasonLabel((previous) => value.seasons?.some((item) => item.season === previous) ? previous : value.seasons?.[0]?.season || '');
+      const previous = seasonLabelRef.current;
+      const nextSeason = value.seasons?.some((item) => item.season === previous) ? previous : value.seasons?.[0]?.season || '';
+      setSeasonLabel(nextSeason);
+      if (nextSeason !== previous) {
+        setParams((current) => {
+          const next = new URLSearchParams(current);
+          next.set('club', clubId);
+          if (nextSeason) next.set('season', nextSeason); else next.delete('season');
+          return next;
+        }, { replace: true });
+      }
     });
     if (clubExtractIndex.clubs?.[clubId]) loadClubExtract(clubId).then((value) => { if (alive) setSourceHistory(value); });
     return () => { alive = false; };
@@ -76,6 +91,14 @@ export default function TimeMachinePrototypePage() {
     setClubId(id);
     setSeasonLabel('');
   }
+  function chooseSeason(label) {
+    if (!label) return;
+    const next = new URLSearchParams(params);
+    next.set('club', clubId);
+    next.set('season', label);
+    setParams(next, { replace: true });
+    setSeasonLabel(label);
+  }
 
   return (
     <div className={styles.page}>
@@ -92,13 +115,21 @@ export default function TimeMachinePrototypePage() {
             <label htmlFor="tm-club">Club</label>
             <select id="tm-club" value={clubId} onChange={(event) => chooseClub(event.target.value)}>{SEASON_CLUBS.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}</select>
             <label htmlFor="tm-season">Season</label>
-            <select id="tm-season" value={season?.season || ''} onChange={(event) => setSeasonLabel(event.target.value)}>{seasons.map((item) => <option key={item.season} value={item.season}>{item.season}{item.seasonComplete ? '' : ' · partial'}</option>)}</select>
+            <select id="tm-season" value={season?.season || ''} onChange={(event) => chooseSeason(event.target.value)}>{seasons.map((item) => <option key={item.season} value={item.season}>{item.season}{item.seasonComplete ? '' : ' · partial'}</option>)}</select>
+            <div className={styles.seasonStep}>
+              <button type="button" onClick={() => chooseSeason(earlierSeason?.season)} disabled={!earlierSeason}>← Earlier</button>
+              <span>{seasons.length ? `${seasonIndex + 1} of ${seasons.length}` : 'No seasons'}</span>
+              <button type="button" onClick={() => chooseSeason(laterSeason?.season)} disabled={!laterSeason}>Later →</button>
+            </div>
             <span className={styles.controlNote}>{seasons.length} mapped seasons · OpenFootball CC0</span>
           </div>
         </section>
 
         {club && season ? (
           <>
+            <nav className={styles.seasonRail} aria-label={`Seasons mapped for ${club.name}`}>
+              {seasons.map((item) => <button key={item.season} type="button" className={item.season === season.season ? styles.seasonActive : styles.seasonChip} aria-current={item.season === season.season ? 'date' : undefined} onClick={() => chooseSeason(item.season)}><strong>{item.season}</strong><span>{positionLabel(item)}{item.seasonComplete ? '' : ' · partial'}</span></button>)}
+            </nav>
             <section className={styles.dial}>
               <div className={styles.clubIdentity}><ClubMark club={club} size={66} /><div><span>{club.leagueName || 'League not recorded'} · {club.country || 'Country not recorded'}</span><h2>{club.name}</h2><p>{club.stadium || 'Ground not recorded'} · {season.season} season</p></div></div>
               <div className={styles.scoreboard}><div><strong>{positionLabel(season)}</strong><span>league position</span></div><div><strong>{season.points ?? '—'}</strong><span>points{season.pointsDeducted ? ` (−${season.pointsDeducted})` : ''}</span></div><div><strong>{season.wins ?? '—'}–{season.draws ?? '—'}–{season.losses ?? '—'}</strong><span>won–drawn–lost</span></div><div><strong>{season.goalsFor ?? '—'}:{season.goalsAgainst ?? '—'}</strong><span>goals for:against</span></div><div><strong>{season.matches ?? '—'}</strong><span>matches in source</span></div></div>

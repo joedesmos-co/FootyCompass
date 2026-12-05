@@ -1370,3 +1370,13 @@
 .sourceBio .sourceLine a {
   color: var(--accent);
 }
+
+.careerShape {
+  margin-bottom: 0.8rem;
+  padding: 0.7rem;
+  border-left: 3px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}

@@ -39,7 +39,7 @@ for (const [clubId, squad] of Object.entries(SQUADS.clubs || {})) {
     if (!core) continue;
     const hasPortrait = Boolean(PORTRAITS.players?.[core.id]?.file);
     const hasStats = Boolean(STATS.players?.[core.id] || VERIFIED.players?.[core.id]);
-    const datedCareer = (core.spells || []).filter((spell) => spell.start).length >= 2;
+    const datedCareer = (core.spells || []).filter((spell) => spell.start).length >= 1;
     const full = hasPortrait && hasStats && datedCareer;
     if (full) comprehensive += 1;
     else partial += 1;
@@ -104,8 +104,10 @@ const lines = [
   '|---|---|---:|---:|---:|---:|---:|---:|---:|---:|',
   ...rows.map((row) => `| ${row.club} | ${row.league} | ${row.squad} | ${row.comprehensive} | ${row.partial} | ${row.basic} | ${row.missingPortrait} | ${row.missingCareer} | ${row.missingStats} | ${row.comprehensivePct}% |`),
   '',
-  'Comprehensive = core identity + portrait + statistics (table or official overlay) + at least two dated career spells.',
+  'Comprehensive = core identity + portrait + statistics (table or official overlay) + at least one dated senior career spell. A one-club career is legitimate.',
   'Basic = official squad identity only; no career table, statistics or portrait.',
+  '',
+  'Substantive club profiles include clubs with four or more players, an original guide, honours or season context, or a structured source-history profile with founded year, stadium, competition and at least one player. A Wikipedia summary alone is not enough.',
 ];
 fs.writeFileSync('docs/CLUB_COMPLETION_MATRIX.md', `${lines.join('\n')}\n`);
 
@@ -114,7 +116,7 @@ const leagueLines = [
   '',
   `Generated: ${new Date().toISOString().slice(0, 10)}`,
   '',
-  'This matrix counts every club in the career graph and every club with a verified 2026/27 squad. A league is not described as complete unless its defined squad coverage is complete.',
+  'This matrix counts every club in the career graph and every club with a verified 2026/27 squad. A league is not described as complete unless its defined squad coverage is complete. Substantive club profiles include structured source-history profiles with founded year, stadium, competition and at least one player; a Wikipedia summary alone is not enough.',
   '',
   '| League | Country | Clubs in graph | Routable clubs | Indexable clubs | Verified squad clubs | Squad entries | Comprehensive | Partial | Basic | Missing portrait | Missing career | Missing stats | Comprehensive % |',
   '|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',
