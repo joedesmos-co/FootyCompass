@@ -83,6 +83,21 @@ test.describe('expanded data coverage', () => {
     await expect(page.getByText('68', { exact: true }).first()).toBeVisible();
   });
 
+  test('an exact-door squad identity is promoted to a full profile', async ({ page }) => {
+    const response = await page.goto('/players/illan-meslier');
+    expect(response.status()).toBe(200);
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Illan Meslier');
+    await expect(page.getByText(/Current club · verified squad/i).first()).toBeVisible();
+    await expect(page.getByText('Arsenal').first()).toBeVisible();
+    await page.getByRole('tab', { name: 'About' }).click();
+    await expect(page.locator('a[href="https://www.wikidata.org/wiki/Q56249966"]')).toBeVisible();
+    await page.getByRole('tab', { name: 'Career' }).click();
+    await expect(page.getByText('The documented path')).toBeVisible();
+    const legacy = await page.goto('/players/squad-arsenal-illan-meslier');
+    expect(legacy.status()).toBe(404);
+  });
+
   test('incomplete source breakdowns are labelled rather than fabricated', async ({ page }) => {
     await page.goto('/players/neymar');
     await waitForApp(page);
@@ -138,6 +153,24 @@ test.describe('expanded data coverage', () => {
     await page.getByRole('tab', { name: /Legends/ }).click();
     await expect(page.getByText('Thierry Henry').first()).toBeVisible();
     await expect(page.getByText(/record goalscorer/i).first()).toBeVisible();
+  });
+
+  test('height is normalised from Wikidata metre and centimetre units', async ({ page }) => {
+    await page.goto('/players/boubacar-kamara');
+    await waitForApp(page);
+    await expect(page.getByText('184 cm').first()).toBeVisible();
+    await page.goto('/players/lionel-messi');
+    await waitForApp(page);
+    await expect(page.getByText('169 cm').first()).toBeVisible();
+  });
+
+  test('a promoted club follows its dated current-league squad source', async ({ page }) => {
+    await page.goto('/clubs/fulham');
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Fulham');
+    await expect(page.getByText('Premier League').first()).toBeVisible();
+    await page.getByRole('tab', { name: 'Players' }).click();
+    await expect(page.getByText('Verified squad').first()).toBeVisible();
   });
 
   test('a club without a verified squad says so', async ({ page }) => {

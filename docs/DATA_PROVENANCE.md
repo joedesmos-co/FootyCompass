@@ -1,6 +1,6 @@
 # Data provenance, schema and licensing
 
-Snapshot: **29 November 2026**. This is the exact provenance inventory for the current build.
+Snapshot: **29 November 2026** for the base Wikidata/OpenFootball dataset, extended on **5 December 2026** with exact-date-of-birth squad enrichment. This is the provenance inventory for the current build.
 
 ## Sources
 
@@ -17,20 +17,20 @@ No Transfermarkt, Getty, Shutterstock, FotMob, EA/FC, club-site or search-engine
 
 | Measure | Value |
 |---|---|
-| Players | 307 |
-| Club profiles (indexable) | 125 |
-| Clubs in the full career graph | 543 |
+| Core players | 1,176 |
+| Club profiles (indexable) | 164 |
+| Clubs in the full career graph | 1,050 |
 | Leagues profiled | 12 |
-| Dated club spells | 1,556 |
+| Documented club spells | 5,036 |
 | Women players | 35 |
-| Original articles | 54 (40 club guides, 6 history, 8 beginner) |
-| Indexable routes | 523 |
-| Total prerendered routes | 562 |
+| Original articles | 60 (46 club guides, 6 history, 8 beginner) |
+| Indexable routes | 1,437 |
+| Total prerendered routes | 2,679 |
 | Overlapping spells flagged | 264 |
 | Conflicting source statements excluded | 3 |
 | Club-season records | 130 clubs / 30,515 matches |
 
-The scope is deliberately curated. The old repository contained thousands of auto-generated squad rows with missing birth dates, unreliable current clubs and Transfermarkt-derived images. Those were not reused.
+The scope is deliberately curated. New squad identities are promoted only when an exact name and exact date of birth match a Wikidata footballer; 220 passes produced a dated career and 204 produced a Wikipedia career table. The old repository contained thousands of auto-generated squad rows with missing birth dates, unreliable current clubs and Transfermarkt-derived images. Those were not reused.
 
 ## Build pipeline
 
@@ -47,7 +47,11 @@ The scope is deliberately curated. The old repository contained thousands of aut
 11. **Import records** — CC0 OpenFootball match files are aggregated into club-season records with complete/partial flags and published deduction adjustments.
 12. **Compute** — club honours are counted from distinct season winners in Wikidata for league and continental competitions. Non-league tournaments and cross-country records are filtered out.
 13. **Apply curated ground metadata** — for profile clubs, city/country/stadium are curated where Wikidata’s first value is historical or incomplete.
-14. **Write** — `src/data/football.json` and `public/data/football.json`.
+14. **Enrich roster identities** — exact-name and exact-date-of-birth matching against Wikidata resolves squad players whose current club statement lags a transfer. Only candidates with a dated senior career are promoted.
+15. **Merge additively** — the enriched build is used only as a source of new player records. New spells are remapped to the reviewed club identities, and existing players, clubs and season records are not regenerated.
+16. **Link and prune** — current-squad rows move from basic identity URLs to core profiles, official overlays move with them, and the superseded basic pages are removed.
+17. **Align current league** — a dated 2026/27 squad source overrides a stale Wikidata league statement for the club's current competition.
+18. **Write** — `src/data/football.json` and `public/data/football.json`.
 
 The downloadable snapshot is at `/data/football.json` in the built site.
 

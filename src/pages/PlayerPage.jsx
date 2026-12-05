@@ -153,14 +153,9 @@ export default function PlayerPage() {
       setLoading(false);
     });
     return () => { alive = false; };
-  }, [corePlayer, id]);
+  }, [id]);
 
   useEffect(() => {
-    if (!corePlayer) {
-      setStats(null);
-      setStatsLoading(false);
-      return undefined;
-    }
     let alive = true;
     setStatsLoading(true);
     loadPlayerStats(id).then((value) => {
@@ -169,7 +164,7 @@ export default function PlayerPage() {
       setStatsLoading(false);
     });
     return () => { alive = false; };
-  }, [corePlayer, id]);
+  }, [id]);
 
   if (loading || statsLoading) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading player record…</p></div></div>;
   if (corePlayer) return <PlayerProfile player={corePlayer} stats={stats} />;

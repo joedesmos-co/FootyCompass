@@ -23,7 +23,7 @@ Other assets:
 - 302 player portraits at up to 640px in `public/images/players/` plus 96px directory thumbnails in `public/images/players/thumbs/`.
 - 79 stadium/venue photographs.
 - 132 KB of original brand assets (icons + OG image).
-- `dist/` is about 140 MB because it contains 1,472 prerendered HTML routes, 750 portraits, official squad data and the downloadable dataset.
+- `dist/` is about 364 MB because it contains 2,679 prerendered HTML routes, 897 portraits, official squad data and the downloadable dataset.
 - No external font requests, analytics or ad scripts.
 
 The player directory now paginates at 60 rows and uses 96px thumbnails. Before that change, a first page loaded ~6.3 MB of portraits; after it, the same first page transferred ~225 KB of images and assets in the local test (raw, not gzip). This is the single largest performance improvement in the beta pass.
@@ -34,13 +34,13 @@ Measured with Playwright against the local static preview (Chromium, 1440×1000,
 
 | Page | DCL | Load | FCP | Requests | Compressed transfer |
 |---|---:|---:|---:|---:|---:|
-| Home | ~56 ms | ~64 ms | ~60 ms | 25 | ~1.26 MB |
+| Home | ~91 ms | ~100 ms | ~100 ms | 25 | ~1.32 MB |
 | Player directory (first page) | ~36 ms | ~43 ms | ~56 ms | 79 | ~374 KB |
-| Player profile | ~37 ms | ~47 ms | ~60 ms | 28 | ~175 KB |
-| Club profile | ~12 ms | ~13 ms | ~36 ms | 35 | ~72 KB |
-| My Club | ~7 ms | ~9 ms | ~24 ms | 17 | ~11 KB |
+| Player profile | ~36 ms | ~53 ms | ~76 ms | 28 | ~234 KB |
+| Club profile | ~32 ms | ~34 ms | ~52 ms | 33 | ~71 KB |
+| My Club | ~12 ms | ~14 ms | ~32 ms | 17 | ~11 KB |
 | XI builder | ~43 ms | ~52 ms | ~64 ms | 31 | ~16 KB |
-| Club Mastery | ~37 ms | ~41 ms | ~64 ms | 29 | ~26 KB |
+| Club Mastery | ~35 ms | ~40 ms | ~60 ms | 29 | ~34 KB |
 | Sources | ~30 ms | ~31 ms | ~52 ms | 25 | ~4 KB |
 
 Preview now serves gzip-compressed text assets, so the transfer column reflects compressed bytes rather than the uncompressed localhost bundle.
@@ -51,12 +51,12 @@ Playwright Chromium, Pixel-class viewport, **Fast 3G (1.6 Mbps / 150 ms RTT)** a
 
 | Page | FCP | Load | Compressed transfer |
 |---|---:|---:|---:|
-| Home | ~848 ms | ~3.4 s | ~852 KB |
-| Player profile | ~528 ms | ~0.82 s | ~175 KB |
-| Club profile | ~444 ms | ~0.44 s | ~74 KB |
-| My Club | ~408 ms | ~0.41 s | ~11 KB |
+| Home | ~844 ms | ~3.44 s | ~912 KB |
+| Player profile | ~532 ms | ~1.46 s | ~234 KB |
+| Club profile | ~444 ms | ~0.44 s | ~71 KB |
+| My Club | ~404 ms | ~0.39 s | ~11 KB |
 
-The home page remains the heaviest surface because of editorial photography; below-fold club photography is now lazy-loaded. Player pages no longer download the 1,144 basic squad identities unless the route is a basic identity profile.
+The home page remains the heaviest surface because of editorial photography; below-fold club photography is now lazy-loaded. Player pages no longer download the 924 basic squad identities unless the route is a basic identity profile.
 
 Mobile Chromium (Pixel 7 emulation) produced no horizontal overflow on the home, player directory, player profile or XI builder. The same caveats apply: these are local lab measurements, not field data. The preview server does not gzip every response; production gzip/brotli will be materially smaller.
 
@@ -75,9 +75,9 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 2,616 (1,215 indexable + 1,401 noindex) |
-| Indexable routes / sitemap URLs | 1,215 |
-| Noindex routes | 39 (`/search`, `/404`, 21 thin club pages, 16 design-lab routes) |
+| Prerendered routes | 2,679 (1,437 indexable + 1,242 noindex) |
+| Indexable routes / sitemap URLs | 1,437 |
+| Noindex routes | 1,242 (924 basic identities, 300 thin club routes, `/search`, `/404`, 16 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
@@ -112,7 +112,7 @@ Latest output: `qa/site-audit.json`. External-link statuses: `qa/external-link-a
 
 - 54 original articles with source lists and related entities (40 club guides, 6 history features, 8 beginner guides).
 - 307 player profiles with dated timelines, source QIDs/revision IDs and honest gaps.
-- 125 indexable club profiles with depth gates; 21 thin club routes are noindex.
+- 164 indexable club profiles with depth gates; 300 thin club routes are noindex.
 - Source/provenance and correction pages are public.
 - No placeholder pages, fake statistics, coming-soon buttons or unlicensed imagery.
 - No AdSense approval is claimed; no ad code is present.

@@ -1,6 +1,6 @@
 # Football data and imagery coverage audit
 
-Date: 3 December 2026
+Date: 5 December 2026
 Source report: `qa/data-coverage.json`
 Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs/ASSET_MANIFEST.md`
 
@@ -8,34 +8,34 @@ Related: `docs/APPROVED_DIRECTION.md`, `docs/INDEPENDENT_VERIFICATION.md`, `docs
 
 | Area | Current | Target | Status |
 |---|---:|---:|---|
-| Curated players | **956** | 300 | Met |
-| Indexable club profiles | **227** | 100 | Met |
+| Curated players | **1,176** | 300 | Met |
+| Indexable club profiles | **164** | 100 | Met |
 | League profiles | **12** | 12 | Met |
 | Original club fan guides | **46** | 40 | Met |
-| Player portraits | **750 / 956 (78.5%)** | >90% | Below target |
-| Players with sourced career tables | **780 / 956 (81.6%)** | >90% | Below target |
-| International totals | **531** | — | 425 without a compatible total row |
-| Season rows | **10,505** | — | 2,242 rows carry source-only competition columns |
+| Player portraits | **897 / 1,176 (76.3%)** | >90% | Below target |
+| Players with sourced career tables | **984 / 1,176 (83.7%)** | >90% | Below target |
+| International totals | **602** | — | 574 without a compatible total row |
+| Season rows | **12,734** | — | 2,830 rows carry source-only competition columns |
 | Club-season records | **130 clubs / 30,515 matches** | — | 2016–17 to 2025–26, complete/partial labelled |
-| Club profiles with season records | **96 / 125** | — | 29 profiles have no mapped match file |
-| Club profiles with stadium photo | **55 / 125** | — | 79 accepted venue photographs overall |
+| Club profiles with season records | **128 clubs** | — | Mapped OpenFootball records with complete/partial labels |
+| Club profiles with stadium photo | **79 accepted venue photographs overall** | — | Free licences do not resolve stadium marks |
 | Official club crests | **0** | 0 | Permission unresolved; original colour marks used |
 
-The career graph contains **543 clubs**, **12 leagues** and **1,556 dated club spells**. The full graph is larger than the indexable club set; thin clubs remain available through player timelines but are not given standalone indexable profiles.
+The career graph contains **1,050 clubs**, **12 leagues** and **5,036 documented club spells**. The full graph is larger than the indexable club set; thin clubs remain available through player timelines but are not given standalone indexable profiles.
 
 ## Player identity and biography
 
-- 307/307 have a Wikidata QID.
-- 307/307 have nationality and a broad role.
-- 303/307 have a birthplace.
-- 186/307 have at least one recorded honour.
+- 1,176/1,176 have a Wikidata QID.
+- 1,171/1,176 have a nationality; all 1,176 have a broad role.
+- 1,164/1,176 have a birthplace.
+- 218/1,176 have at least one recorded honour in Wikidata; honours are optional for a substantive profile.
 - 35 players are in the women’s game.
 - The collection spans active players, retired legends, women’s football, the Americas, Africa and the major European leagues.
 
 ### Player portraits
 
-- **302 accepted portraits**, each linked to the player’s Wikidata QID.
-- **5 missing**, shown with the original type fallback: Kevin De Bruyne, Hernán Crespo, Mapi León, Kenan Yıldız and Michel Platini. The main causes are licence/MIME rejection, unsuitable source images and one manual watermark rejection.
+- **897 accepted portraits**, each linked to the player’s Wikidata QID.
+- **279 core players are missing a portrait**, shown with the original type fallback. The main causes are licence/MIME rejection, unsuitable source images and no Commons portrait.
 - Portraits use Wikimedia thumbnails up to 640px, with a 240px minimum source dimension. 96px thumbnails are generated for directory lists.
 - Author and licence appear under the portrait; the manifest stores the Commons title, source URL, dimensions, licence and review status.
 - Personality rights remain separate from copyright. No endorsement is implied.

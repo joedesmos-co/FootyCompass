@@ -2,15 +2,16 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { playerSeeds, leagueSeeds, competitionSeeds, qidOverrides } from './data/seeds.mjs';
 import { squadPlayerSeeds, squadPlayerQidOverrides } from './data/squad-player-seeds.mjs';
+import { enrichedSquadPlayerSeeds, enrichedSquadPlayerQidOverrides } from './data/enriched-squad-seeds.mjs';
 
 const ROOT = process.cwd();
 const seenSeedSlugs = new Set();
-const allPlayerSeeds = [...playerSeeds, ...squadPlayerSeeds].filter(([_name, slug]) => {
+const allPlayerSeeds = [...playerSeeds, ...squadPlayerSeeds, ...enrichedSquadPlayerSeeds].filter(([_name, slug]) => {
   if (seenSeedSlugs.has(slug)) return false;
   seenSeedSlugs.add(slug);
   return true;
 });
-const allQidOverrides = { ...qidOverrides, ...squadPlayerQidOverrides };
+const allQidOverrides = { ...qidOverrides, ...squadPlayerQidOverrides, ...enrichedSquadPlayerQidOverrides };
 
 const CACHE_DIR = path.join(ROOT, '.cache', 'wikidata');
 const OUT_FILE = path.join(ROOT, 'src', 'data', 'football.json');

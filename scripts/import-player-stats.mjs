@@ -45,7 +45,10 @@ const SOURCE_LICENSE = 'CC BY-SA 4.0';
 const SOURCE_LICENSE_URL = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const ALL_PLAYERS = process.argv.includes('--all');
 const REFRESH = process.argv.includes('--refresh');
-const TARGET_IDS = ALL_PLAYERS ? DATASET.players.map((player) => player.id) : COHORT;
+const IDS_ARG = process.argv.find((arg) => arg.startsWith('--ids='));
+const TARGET_IDS = IDS_ARG
+  ? IDS_ARG.slice('--ids='.length).split(',').map((id) => id.trim()).filter(Boolean)
+  : ALL_PLAYERS ? DATASET.players.map((player) => player.id) : COHORT;
 const EXISTING = (() => {
   try { return JSON.parse(fs.readFileSync('src/data/playerStats.generated.json', 'utf8')); }
   catch { return null; }

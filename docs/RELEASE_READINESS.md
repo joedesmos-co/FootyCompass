@@ -71,28 +71,29 @@ Full method: `docs/CURRENT_SQUADS.md`.
 
 | Target | Target | Actual |
 |---|---:|---:|
-| Players | 300 | **956** |
-| Useful club profiles | 100 | **401 routable / 162 indexable** |
+| Players | 300 | **1,176** |
+| Useful club profiles | 100 | **464 routable / 164 indexable** |
 | Leagues | 12 | **12** |
 | Original club guides | 40 | **46** |
-| Portraits | >90% | **98.4% (302/307)** |
-| Sourced career tables | >90% | **93.5% (287/307)** |
+| Portraits | >90% | **76.3% (897/1,176 core; 100% of the pre-expansion cohort)** |
+| Sourced career tables | >90% | **83.7% (984/1,176 core)** |
 | Current squads | 60 | **60 clubs / 1,884 entries** |
 | Curated legends lists | >34 | **47 clubs / 182 entries** |
-| Official stat overlays | 100 assists / 75 minutes | **115 assists / 120 minutes (121 players)** |
+| Official stat overlays | 100 assists / 75 minutes | **695 assists / 983 minutes (689 core, 984 total)** |
 
 ## QA evidence
 
 | Check | Result |
 |---|---|
-| Production build | **2,616 routes, 1,215 indexable, 2,616/2,616 prerendered** |
-| Full Playwright matrix | **440 passed, 25 skipped, 0 failed across 465 cases and five projects** |
-| Static site audit | **0 errors, 0 warnings**, 23,449 internal links, 0 missing, 158 external links |
+| Production build | **2,679 routes, 1,437 indexable** |
+| Commercial-safe build | **1,755 routes, 1,433 indexable**; withholds 983 overlays, 60 squads and 924 basic identities |
+| Full Playwright matrix | **460 passed, 25 skipped, 0 failed across 485 cases and five projects** |
+| Static site audit | **0 errors, 0 warnings**, 118,896 internal links, 0 missing, 170 external links |
 | Duplicate titles / descriptions | 0 / 0 |
 | JSON-LD errors | 0 |
 | axe-core | 0 WCAG A/AA violations across 8 surfaces |
 | Production dependency audit | 0 vulnerabilities |
-| Sitemap | 1,280 indexable URLs |
+| Sitemap | 1,437 indexable URLs |
 
 The 25 skips are intentional device/feature conditionals (touch-only, browser-specific export and isolated-context daily share).
 
@@ -100,20 +101,20 @@ The 25 skips are intentional device/feature conditionals (touch-only, browser-sp
 
 - Player directory first page: ~273 KB after 96px thumbnails and pagination.
 - Home: ~2.9 MB raw / image- and data-heavy snapshot; main app chunk is route-split.
-- Player profile: statistics route chunk is lazy-loaded; gzip ~145 KB after the larger official overlay snapshot.
+- Player profile: statistics route chunk is lazy-loaded; compressed transfer ~234 KB including the 480×640 portrait.
 - Club profile: lazy route chunk; gzip ~43 KB.
 - No horizontal overflow at Pixel 7 width on home, player directory, player profile, club profile or XI builder.
 - Local lab numbers only; no field Lighthouse/CrUX run yet.
 
 ## Remaining limitations
 
-1. **120 players have official Premier League overlays; other leagues remain thinner.** Most non-PL profiles still show a dash for assists/minutes. This is honest, not complete.
-2. **20 players have no compatible career table.**
-3. **5 players have no accepted portrait** (Kevin De Bruyne, Hernán Crespo, Mapi León, Kenan Yıldız, Michel Platini).
-4. **Current squads cover 60 of 125 clubs.** The rest are labelled unverified.
+1. **689 core players have an official overlay; 90 still have neither a compatible table nor an overlay.** Official coverage remains strongest in the Premier League and La Liga. Missing metrics are shown as dashes, not zeros.
+2. **192 players have no compatible Wikipedia career table**; 984 do, and 204 were added in the final enrichment pass.
+3. **279 core players have no accepted portrait**; the rest use an original type fallback.
+4. **Current squads cover 60 clubs.** The other indexable clubs are labelled unverified.
 5. **Legends lists cover 47 clubs.** Other clubs show a clear “not yet curated” state.
-6. **29 club profiles have no mapped OpenFootball season record.**
-7. **70 club profiles have no stadium photograph.**
+6. **36 of the 164 indexable club profiles have no mapped OpenFootball season record.**
+7. **85 of the 164 indexable club profiles have no stadium photograph.**
 8. **No official crest licence.** Original monograms remain; `docs/CREST_LICENSING.md` records the investigation.
 9. **No live data.** No current fixtures, results, transfer feed or live registration claim.
 10. **Manual accessibility review remains outstanding** (screen reader, 200% zoom).

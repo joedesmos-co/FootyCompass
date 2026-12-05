@@ -249,10 +249,16 @@ export default function ClubPage() {
 
                     <div className={styles.sideCard}>
                       <span className={styles.kicker}>Recorded honours</span>
-                      {topHonours.map((honour) => (
-                        <div key={honour.competition} className={styles.honourRow}><strong>{honour.count}</strong><span>{honour.competition}<small>{honour.seasons?.[0]?.label || 'Recorded count'}</small></span></div>
-                      ))}
-                      <button type="button" className={styles.textButton} onClick={() => setTab('honours')}>All honours →</button>
+                      {topHonours.length ? (
+                        <>
+                          {topHonours.map((honour) => (
+                            <div key={honour.competition} className={styles.honourRow}><strong>{honour.count}</strong><span>{honour.competition}<small>{honour.seasons?.[0]?.label || 'Recorded count'}</small></span></div>
+                          ))}
+                          <button type="button" className={styles.textButton} onClick={() => setTab('honours')}>All honours →</button>
+                        </>
+                      ) : (
+                        <p className={styles.sideCopy}>No honours are recorded in the current source.</p>
+                      )}
                     </div>
 
                     <div className={styles.sideCard}>

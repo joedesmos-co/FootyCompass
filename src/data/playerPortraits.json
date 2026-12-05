@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:53:10.146Z",
-  "retrievedAt": "2026-12-04",
+  "generatedAt": "2026-12-05T02:53:19.764Z",
+  "retrievedAt": "2026-12-05",
   "policy": {
     "identity": "Wikidata P18 on the player entity; image title sanity check; manual contact-sheet review where available.",
     "licencesAccepted": [
@@ -23,10 +23,10 @@
     "performance": "640px Wikimedia thumbnails stored locally; lazy-loaded in the interface."
   },
   "coverage": {
-    "players": 956,
-    "withP18": 856,
-    "accepted": 779,
-    "rejected": 452
+    "players": 1176,
+    "withP18": 1031,
+    "accepted": 897,
+    "rejected": 731
   },
   "players": {
     "lionel-messi": {
@@ -15316,6 +15316,2339 @@
       "wikidataQid": "Q64031854",
       "status": "accepted",
       "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "emre-can": {
+      "file": "/images/players/emre-can.jpg",
+      "commonsTitle": "File:2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–148 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93148_(cropped).jpg",
+      "author": "Sandro Halank, Wikimedia Commons",
+      "credit": "Self-photographed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 902,
+      "height": 1010,
+      "thumbWidth": 640,
+      "thumbHeight": 717,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q27694",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "enes-unal": {
+      "file": "/images/players/enes-unal.png",
+      "commonsTitle": "File:Enes Ünal 2024.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_2024.png",
+      "author": "AFC Bournemouth",
+      "credit": "YouTube : https://www.youtube.com/watch?v=jzEaW-n4HtU – View/save archived versions on archive.org around 1:02",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 831,
+      "height": 1079,
+      "thumbWidth": 640,
+      "thumbHeight": 831,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q14637461",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "fabian-schar": {
+      "file": "/images/players/fabian-schar.jpg",
+      "commonsTitle": "File:Fabian Schär.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fabian_Sch%C3%A4r.jpg",
+      "author": "Светлана Бекетова",
+      "credit": "https://www.soccer.ru/galery/1053863/photo/730642",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 494,
+      "height": 740,
+      "thumbWidth": 640,
+      "thumbHeight": 959,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q673691",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "federico-gatti": {
+      "file": "/images/players/federico-gatti.jpg",
+      "commonsTitle": "File:Frosinone Calcio - Federico Gatti - MS 1 cut.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_1_cut.jpg",
+      "author": "Mario Salati",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 647,
+      "height": 886,
+      "thumbWidth": 640,
+      "thumbHeight": 876,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q108491198",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "geoffrey-kondogbia": {
+      "file": "/images/players/geoffrey-kondogbia.jpg",
+      "commonsTitle": "File:France U-19 players vs Spain U-19 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:France_U-19_players_vs_Spain_U-19_(cropped).jpg",
+      "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+      "credit": "U-19 Spain vs France. Uploaded by Dudek1337",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 648,
+      "height": 885,
+      "thumbWidth": 640,
+      "thumbHeight": 874,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q724147",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "guido-rodriguez": {
+      "file": "/images/players/guido-rodriguez.png",
+      "commonsTitle": "File:Guido Rodríguez.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guido_Rodr%C3%ADguez.png",
+      "author": "Los Doble 7",
+      "credit": "Los Doble 7 - Preparando los Regalitos para El #AniversarioDoble7",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 636,
+      "height": 830,
+      "thumbWidth": 640,
+      "thumbHeight": 835,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q18224850",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "ilias-akhomach": {
+      "file": "/images/players/ilias-akhomach.jpg",
+      "commonsTitle": "File:Ilias Akhomach Olympic Games.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilias_Akhomach_Olympic_Games.jpg",
+      "author": "MFonzatti",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 518,
+      "height": 1220,
+      "thumbWidth": 640,
+      "thumbHeight": 1507,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q100300095",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "jacob-ramsey": {
+      "file": "/images/players/jacob-ramsey.jpg",
+      "commonsTitle": "File:Jacob Ramsey 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Ramsey_2021.jpg",
+      "author": "Ardfern",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 269,
+      "height": 424,
+      "thumbWidth": 640,
+      "thumbHeight": 1009,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q63228677",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "jair-cunha": {
+      "file": "/images/players/jair-cunha.png",
+      "commonsTitle": "File:JairPaulaSantosFC2024.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JairPaulaSantosFC2024.png",
+      "author": "Fernando Bortolo",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 340,
+      "height": 622,
+      "thumbWidth": 640,
+      "thumbHeight": 1171,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q123383036",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "james-garner": {
+      "file": "/images/players/james-garner.jpg",
+      "commonsTitle": "File:James Garner 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Garner_2025.jpg",
+      "author": "Toffee TV",
+      "credit": "“The Ref Told Us it Wasn't A Penalty” | James Garner Reacts To Man United Draw",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 701,
+      "height": 925,
+      "thumbWidth": 640,
+      "thumbHeight": 845,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q61908191",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "james-justin": {
+      "file": "/images/players/james-justin.jpg",
+      "commonsTitle": "File:James Justin 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Justin_2022.jpg",
+      "author": "Ardfern",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 536,
+      "height": 1074,
+      "thumbWidth": 640,
+      "thumbHeight": 1282,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q26251403",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "koki-machida": {
+      "file": "/images/players/koki-machida.jpg",
+      "commonsTitle": "File:Koki Machida USG 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koki_Machida_USG_2024.jpg",
+      "author": "Sidney.Cortez",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 732,
+      "height": 922,
+      "thumbWidth": 640,
+      "thumbHeight": 806,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q22910803",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "omar-el-hilali": {
+      "file": "/images/players/omar-el-hilali.jpg",
+      "commonsTitle": "File:BHA 5 v Espanyol 1 pre season 30 07 2022 51 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_51_(cropped).jpg",
+      "author": "jamesboyes",
+      "credit": "https://www.flickr.com/photos/37972999@N07/52252927830/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 830,
+      "height": 1086,
+      "thumbWidth": 640,
+      "thumbHeight": 837,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q106368588",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "pablo-torre": {
+      "file": "/images/players/pablo-torre.jpg",
+      "commonsTitle": "File:Barcelona Training Miami 2022 03 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcelona_Training_Miami_2022_03_(cropped).jpg",
+      "author": "TheSoccerBoy",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 453,
+      "height": 691,
+      "thumbWidth": 640,
+      "thumbHeight": 976,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q111097366",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "teun-koopmeiners": {
+      "file": "/images/players/teun-koopmeiners.jpg",
+      "commonsTitle": "File:Teun Koopmeiners Manchester United v Atalanta BC, 20 October 2021 (12) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teun_Koopmeiners_Manchester_United_v_Atalanta_BC,_20_October_2021_(12)_(cropped).jpg",
+      "author": "Ardfern",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 528,
+      "height": 894,
+      "thumbWidth": 640,
+      "thumbHeight": 1084,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q39498277",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "abdul-fatawu-issahaku": {
+      "file": "/images/players/abdul-fatawu-issahaku.jpg",
+      "commonsTitle": "File:Abdul Fatawu England v Ghana 23 June 2026-277 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdul_Fatawu_England_v_Ghana_23_June_2026-277_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 1343,
+      "height": 2089,
+      "thumbWidth": 411,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q105812639",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "adria-pedrosa": {
+      "file": "/images/players/adria-pedrosa.jpg",
+      "commonsTitle": "File:Adrià Pedrosa 2019 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adri%C3%A0_Pedrosa_2019_(cropped).jpg",
+      "author": "Антон Зайцев",
+      "credit": "https://www.soccer.ru/galery/1141687/photo/831219",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 264,
+      "height": 355,
+      "thumbWidth": 264,
+      "thumbHeight": 355,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q58174944",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "alan-browne": {
+      "file": "/images/players/alan-browne.jpg",
+      "commonsTitle": "File:Alan Browne.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alan_Browne.jpg",
+      "author": "Preston North End F.C.",
+      "credit": "Preston North End F.C.",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1800,
+      "height": 2400,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q16229852",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "alejandro-frances": {
+      "file": "/images/players/alejandro-frances.jpg",
+      "commonsTitle": "File:Alejandro Francés 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alejandro_Franc%C3%A9s_2021.jpg",
+      "author": "Антон Зайцев",
+      "credit": "https://www.soccer.ru/galery/1291936/photo/936622",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1647,
+      "height": 1161,
+      "thumbWidth": 640,
+      "thumbHeight": 451,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q83687842",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "amine-adli": {
+      "file": "/images/players/amine-adli.jpg",
+      "commonsTitle": "File:Amine Adli 09052026 (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amine_Adli_09052026_(3).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2345,
+      "height": 3592,
+      "thumbWidth": 418,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q66586702",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "augusto-batalla": {
+      "file": "/images/players/augusto-batalla.jpg",
+      "commonsTitle": "File:Unión La Calera - Colo-Colo 20190506 33.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uni%C3%B3n_La_Calera_-_Colo-Colo_20190506_33.jpg",
+      "author": "Carlos Figueroa Rojas",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 3250,
+      "height": 3161,
+      "thumbWidth": 640,
+      "thumbHeight": 622,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q17622000",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "benjamin-lecomte": {
+      "file": "/images/players/benjamin-lecomte.jpg",
+      "commonsTitle": "File:FC Lorient - May 24th 2013 training - Benjamin Lecomte 1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_May_24th_2013_training_-_Benjamin_Lecomte_1.JPG",
+      "author": "XIIIfromTOKYO",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 3458,
+      "height": 3106,
+      "thumbWidth": 640,
+      "thumbHeight": 574,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q2070900",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "boubacar-kamara": {
+      "file": "/images/players/boubacar-kamara.jpg",
+      "commonsTitle": "File:Lens - Marseille (22-01-2022) 17.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lens_-_Marseille_(22-01-2022)_17.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1930,
+      "height": 2669,
+      "thumbWidth": 462,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q29962926",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "brandon-austin": {
+      "file": "/images/players/brandon-austin.jpg",
+      "commonsTitle": "File:Brandon Austin in training 25-08-2019.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandon_Austin_in_training_25-08-2019.jpeg",
+      "author": "Govvy",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1103,
+      "height": 1951,
+      "thumbWidth": 362,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q107316392",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "brandon-thomas-asante": {
+      "file": "/images/players/brandon-thomas-asante.jpg",
+      "commonsTitle": "File:Brandon Thomas-Asante England v Ghana 23 June 2026-109.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandon_Thomas-Asante_England_v_Ghana_23_June_2026-109.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q26251815",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "brenden-aaronson": {
+      "file": "/images/players/brenden-aaronson.jpg",
+      "commonsTitle": "File:Brenden Aaronson Australia v USA 19 June 2026-69.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brenden_Aaronson_Australia_v_USA_19_June_2026-69.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q33129609",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "brian-brobbey": {
+      "file": "/images/players/brian-brobbey.jpg",
+      "commonsTitle": "File:GAE - Ajax - 52788469380 (Brobbey).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788469380_(Brobbey).jpg",
+      "author": "Carlo Bruil Fotografie",
+      "credit": "https://www.flickr.com/photos/131306819@N08/52788469380/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1691,
+      "height": 2259,
+      "thumbWidth": 479,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q57456997",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "brooke-norton-cuffy": {
+      "file": "/images/players/brooke-norton-cuffy.jpg",
+      "commonsTitle": "File:Brooke Norton-Cuffy 17102026 (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooke_Norton-Cuffy_17102026_(1).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 3220,
+      "height": 2271,
+      "thumbWidth": 640,
+      "thumbHeight": 451,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q110654763",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "carl-starfelt": {
+      "file": "/images/players/carl-starfelt.jpg",
+      "commonsTitle": "File:Carl Starfelt France v Sweden 6.30.26-052.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Starfelt_France_v_Sweden_6.30.26-052.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q16633442",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "cedric-kipre": {
+      "file": "/images/players/cedric-kipre.jpg",
+      "commonsTitle": "File:CedricKipre.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CedricKipre.jpg",
+      "author": "AlanGBurrows",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2058,
+      "height": 1998,
+      "thumbWidth": 640,
+      "thumbHeight": 621,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q33129919",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "chadi-riad": {
+      "file": "/images/players/chadi-riad.jpg",
+      "commonsTitle": "File:Chadi Riad France v Morocco 9 July 2026-079.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chadi_Riad_France_v_Morocco_9_July_2026-079.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q104784108",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "charalampos-kostoulas": {
+      "file": "/images/players/charalampos-kostoulas.jpg",
+      "commonsTitle": "File:Charalampos Kostoulas 24012026 (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charalampos_Kostoulas_24012026_(2).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1941,
+      "height": 3006,
+      "thumbWidth": 413,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q117360254",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "cheick-doucoure": {
+      "file": "/images/players/cheick-doucoure.jpg",
+      "commonsTitle": "File:Lens - Sochaux (23-11-2019) 81.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lens_-_Sochaux_(23-11-2019)_81.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2093,
+      "height": 2791,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q47490408",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "chemsdine-talbi": {
+      "file": "/images/players/chemsdine-talbi.jpg",
+      "commonsTitle": "File:Chemsdine Talbi Brazil V Morocco 13 June 2026-203.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chemsdine_Talbi_Brazil_V_Morocco_13_June_2026-203.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q113510254",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "christian-norgaard": {
+      "file": "/images/players/christian-norgaard.jpg",
+      "commonsTitle": "File:Christian Nørgaard, Brentford F.C. footballer, May 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christian_N%C3%B8rgaard,_Brentford_F.C._footballer,_May_2022.jpg",
+      "author": "Ardfern",
+      "credit": "File:Manchester_United_v_Brentford,_2_May_2022_(18).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1139,
+      "height": 1661,
+      "thumbWidth": 439,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q5109980",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "chuba-akpom": {
+      "file": "/images/players/chuba-akpom.jpg",
+      "commonsTitle": "File:ChubaAkpom2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChubaAkpom2024.jpg",
+      "author": "Carlo Bruil Fotografie",
+      "credit": "https://www.flickr.com/photos/131306819@N08/53465350405/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1217,
+      "height": 1480,
+      "thumbWidth": 526,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q13467456",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "couhaib-driouech": {
+      "file": "/images/players/couhaib-driouech.jpg",
+      "commonsTitle": "File:Couhaib driouech-1772637324 (cropped).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couhaib_driouech-1772637324_(cropped).JPG",
+      "author": "Hans Reefman",
+      "credit": "wikiportret.nl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2317,
+      "height": 4062,
+      "thumbWidth": 365,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q99485151",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "dango-ouattara": {
+      "file": "/images/players/dango-ouattara.jpg",
+      "commonsTitle": "File:Dango Ouattara 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_2023.jpg",
+      "author": "AFC Bournemouth",
+      "credit": "YouTube : Dango Ouattara's first AFC Bournemouth training session (Time: 3s) – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 374,
+      "height": 535,
+      "thumbWidth": 374,
+      "thumbHeight": 535,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q108000402",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "darnell-furlong": {
+      "file": "/images/players/darnell-furlong.jpg",
+      "commonsTitle": "File:Darnellfurlongqpr2017.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darnellfurlongqpr2017.jpg",
+      "author": "Jrppezza",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2608,
+      "height": 3431,
+      "thumbWidth": 486,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q19356677",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "dillon-phillips": {
+      "file": "/images/players/dillon-phillips.jpg",
+      "commonsTitle": "File:Dillon Phillips warming up prior to the away game against Brentford in 2014.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dillon_Phillips_warming_up_prior_to_the_away_game_against_Brentford_in_2014.jpg",
+      "author": "Adam.P.Shaw",
+      "credit": "I took this photograph from the away end at Brentford's home ground",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1388,
+      "height": 2306,
+      "thumbWidth": 385,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q17496506",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "dimitri-foulquier": {
+      "file": "/images/players/dimitri-foulquier.jpg",
+      "commonsTitle": "File:Dimitri Foulquier.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dimitri_Foulquier.jpg",
+      "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+      "credit": "U-19 Spain vs France. Uploaded by Dudek1337",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1438,
+      "height": 3293,
+      "thumbWidth": 279,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q376902",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "dwight-mcneil": {
+      "file": "/images/players/dwight-mcneil.jpg",
+      "commonsTitle": "File:Dwight McNeil controls the ball.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwight_McNeil_controls_the_ball.jpg",
+      "author": "Kelvin Stuttard",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2496,
+      "height": 3424,
+      "thumbWidth": 466,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q53652291",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "enric-franquesa": {
+      "file": "/images/players/enric-franquesa.jpg",
+      "commonsTitle": "File:2012 2013 - Enric Franquesa - Flickr - Castroquini-FCB.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Enric_Franquesa_-_Flickr_-_Castroquini-FCB.jpg",
+      "author": "Castroquini-FCB",
+      "credit": "2012 2013 - Enric Franquesa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1536,
+      "height": 2048,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q66685099",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "enzo-bardeli": {
+      "file": "/images/players/enzo-bardeli.jpg",
+      "commonsTitle": "File:Enzo Bardeli.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enzo_Bardeli.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1295,
+      "height": 2368,
+      "thumbWidth": 350,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q111154845",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "enzo-le-fee": {
+      "file": "/images/players/enzo-le-fee.jpg",
+      "commonsTitle": "File:Lens - Stade Rennais (20-08-2023) 54.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lens_-_Stade_Rennais_(20-08-2023)_54.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2168,
+      "height": 2891,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q64009974",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "evanilson": {
+      "file": "/images/players/evanilson.jpg",
+      "commonsTitle": "File:Evanilson 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evanilson_2024.jpg",
+      "author": "AFC Bournemouth",
+      "credit": "YouTube : “You can expect big commitment and a hard work rate.” | Evanilson’s first interview. – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2233,
+      "height": 2160,
+      "thumbWidth": 640,
+      "thumbHeight": 619,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q69975567",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "evann-guessand": {
+      "file": "/images/players/evann-guessand.jpg",
+      "commonsTitle": "File:Evann Guessand Cote D'Ivoire v Ecuador 14 June 2026-61.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evann_Guessand_Cote_D%27Ivoire_v_Ecuador_14_June_2026-61.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q98593672",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "exequiel-palacios": {
+      "file": "/images/players/exequiel-palacios.jpg",
+      "commonsTitle": "File:Exequiel Palacios Argentina v Spain 19 July 2026-022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q19345715",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "fabio-carvalho": {
+      "file": "/images/players/fabio-carvalho.jpg",
+      "commonsTitle": "File:2022-07-21 Fabio Carvalho (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fabio_Carvalho_(cropped).jpg",
+      "author": "Steffen Prößdorf",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 1778,
+      "height": 2371,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q104784711",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ferran-jutgla": {
+      "file": "/images/players/ferran-jutgla.jpg",
+      "commonsTitle": "File:Ferran Jutglà - UE Sant Andreu.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferran_Jutgl%C3%A0_-_UE_Sant_Andreu.jpg",
+      "author": "Marc Santaeugenia Ribas from Barcelona",
+      "credit": "This image has been extracted from another file",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1293,
+      "height": 1695,
+      "thumbWidth": 488,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q110070377",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "florian-lejeune": {
+      "file": "/images/players/florian-lejeune.jpg",
+      "commonsTitle": "File:Florian lejeune.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Florian_lejeune.jpg",
+      "author": "Franck92700i",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 630,
+      "height": 500,
+      "thumbWidth": 630,
+      "thumbHeight": 500,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q2070240",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "freddie-woodman": {
+      "file": "/images/players/freddie-woodman.png",
+      "commonsTitle": "File:Freddie Woodman 2022.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freddie_Woodman_2022.png",
+      "author": "AFC Bournemouth",
+      "credit": "YouTube : The Day Of: January transfer deadline day 2022 (Time: 5m26s) – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 429,
+      "height": 572,
+      "thumbWidth": 429,
+      "thumbHeight": 572,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q20127322",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "gabriel-gudmundsson": {
+      "file": "/images/players/gabriel-gudmundsson.jpg",
+      "commonsTitle": "File:Gabriel Gudmundsson (Sweden vs Moldova, 12 October 2023) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gabriel_Gudmundsson_(Sweden_vs_Moldova,_12_October_2023)_(cropped).jpg",
+      "author": "Amanda Aikioniemi",
+      "credit": "https://www.flickr.com/photos/198658015@N03/53255274159/in/album-72177720311890010/",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1100,
+      "height": 1366,
+      "thumbWidth": 515,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q29318963",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "gabriel-suazo": {
+      "file": "/images/players/gabriel-suazo.jpg",
+      "commonsTitle": "File:Audax Italiano v Colo-Colo 20200209 42.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audax_Italiano_v_Colo-Colo_20200209_42.jpg",
+      "author": "Carlos Figueroa",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2691,
+      "height": 3222,
+      "thumbWidth": 534,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q21044405",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "giorgi-tsitaishvili": {
+      "file": "/images/players/giorgi-tsitaishvili.jpg",
+      "commonsTitle": "File:Матч «Динамо» - «Заря» 3-1. 16 июля 2020 года — 1112833.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%97%D0%B0%D1%80%D1%8F%C2%BB_3-1._16_%D0%B8%D1%8E%D0%BB%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1112833.jpg",
+      "author": "Olga Shcherbytska",
+      "credit": "https://www.dynamomania.com/album/1978-dinamo---zarya-31-16-iyulya-2020-goda/1112833",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1230,
+      "height": 820,
+      "thumbWidth": 640,
+      "thumbHeight": 426,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q55108591",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "granit-xhaka": {
+      "file": "/images/players/granit-xhaka.jpg",
+      "commonsTitle": "File:Granit Xhaka (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granit_Xhaka_(cropped).jpg",
+      "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+      "credit": "Chelsea 0 Arsenal 0",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1145,
+      "height": 1834,
+      "thumbWidth": 399,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q514427",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "hugo-larsson": {
+      "file": "/images/players/hugo-larsson.jpg",
+      "commonsTitle": "File:Hugo Larsson (2023).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hugo_Larsson_(2023).jpg",
+      "author": "Reportagefotografen",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1233,
+      "height": 1596,
+      "thumbWidth": 494,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q111586862",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ibrahim-sangare": {
+      "file": "/images/players/ibrahim-sangare.jpg",
+      "commonsTitle": "File:Ibrahim Sangare Cote D'Ivoire v Ecuador 14 June 2026-21.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibrahim_Sangare_Cote_D%27Ivoire_v_Ecuador_14_June_2026-21.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q27832634",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ilaix-moriba": {
+      "file": "/images/players/ilaix-moriba.jpg",
+      "commonsTitle": "File:Ilaixmoriba (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilaixmoriba_(cropped).jpg",
+      "author": "Mamadou Saliou Barry - Fédération Guinéenne de football",
+      "credit": "https://flickr.com/photos/196250323@N06/53342468260/in/album-72177720312797178/",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2411,
+      "height": 3246,
+      "thumbWidth": 475,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q65205090",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ilia-gruev": {
+      "file": "/images/players/ilia-gruev.jpg",
+      "commonsTitle": "File:Ilia Gruev 15032025 (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilia_Gruev_15032025_(1).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1553,
+      "height": 3077,
+      "thumbWidth": 323,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q66433945",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "illan-meslier": {
+      "file": "/images/players/illan-meslier.jpg",
+      "commonsTitle": "File:Illan Meslier April 2019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_April_2019.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1233,
+      "height": 1644,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q56249966",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ismael-gharbi": {
+      "file": "/images/players/ismael-gharbi.jpg",
+      "commonsTitle": "File:Ismaël Gharbi at the PSG-VAFC game (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isma%C3%ABl_Gharbi_at_the_PSG-VAFC_game_(cropped).jpg",
+      "author": "Juju12mrn",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2396,
+      "height": 3460,
+      "thumbWidth": 443,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q107746612",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ivan-balliu": {
+      "file": "/images/players/ivan-balliu.jpg",
+      "commonsTitle": "File:Ivan Balliu (crop).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ivan_Balliu_(crop).jpg",
+      "author": "Ivan_Balliu.jpg : Foto realizada por Javier Segura (@castroquini) Castroquini-FCB derivative work: Sven Manguard",
+      "credit": "This file was derived from: Ivan Balliu.jpg :",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 1100,
+      "height": 1137,
+      "thumbWidth": 619,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q972933",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jack-butland": {
+      "file": "/images/players/jack-butland.jpg",
+      "commonsTitle": "File:Butland 2018.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butland_2018.jpg",
+      "author": "Антон Зайцев",
+      "credit": "https://www.soccer.ru/galery/1055080/photo/732849",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 704,
+      "height": 993,
+      "thumbWidth": 453,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q313089",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jacob-greaves": {
+      "file": "/images/players/jacob-greaves.png",
+      "commonsTitle": "File:Jacob Greaves.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Greaves.png",
+      "author": "MilesaMFC",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 974,
+      "height": 1180,
+      "thumbWidth": 528,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q66685109",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jake-bidwell": {
+      "file": "/images/players/jake-bidwell.jpg",
+      "commonsTitle": "File:Jake+Bidwell+QPR+2016 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jake%2BBidwell%2BQPR%2B2016_(cropped).jpg",
+      "author": "Jrppezza",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2770,
+      "height": 3456,
+      "thumbWidth": 513,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q1678818",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jake-o-brien": {
+      "file": "/images/players/jake-o-brien.png",
+      "commonsTitle": "File:Jake O'Brien in 2024.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jake_O%27Brien_in_2024.png",
+      "author": "Irish Football Fan TV",
+      "credit": "This picture was extracted from this YouTube video, which was published under CC license: https://www.youtube.com/watch?v=9Zw9TBNsntI",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 427,
+      "height": 535,
+      "thumbWidth": 427,
+      "thumbHeight": 535,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q110565461",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "james-trafford": {
+      "file": "/images/players/james-trafford.jpg",
+      "commonsTitle": "File:James Trafford England v Ghana 23 June 2026-027.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Trafford_England_v_Ghana_23_June_2026-027.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q107985608",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jaouen-hadjam": {
+      "file": "/images/players/jaouen-hadjam.jpg",
+      "commonsTitle": "File:RC Lens - FC Nantes (28-10-2023) 10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_FC_Nantes_(28-10-2023)_10.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1988,
+      "height": 2486,
+      "thumbWidth": 512,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q98561102",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "javi-montero": {
+      "file": "/images/players/javi-montero.jpg",
+      "commonsTitle": "File:Javi Montero 20230713 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Javi_Montero_20230713_(cropped).jpg",
+      "author": "Beşiktaş JK",
+      "credit": "Javi Montero",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2136,
+      "height": 3023,
+      "thumbWidth": 452,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q58323200",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jayden-bogle": {
+      "file": "/images/players/jayden-bogle.jpg",
+      "commonsTitle": "File:Jayden Bogle 13092025 (6).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jayden_Bogle_13092025_(6).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2427,
+      "height": 4570,
+      "thumbWidth": 340,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q56223640",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jens-hjerto-dahl": {
+      "file": "/images/players/jens-hjerto-dahl.jpg",
+      "commonsTitle": "File:Jens Hjertø-Dahl 17102026 (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jens_Hjert%C3%B8-Dahl_17102026_(1).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 3618,
+      "height": 3094,
+      "thumbWidth": 640,
+      "thumbHeight": 547,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q119997086",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "joachim-andersen": {
+      "file": "/images/players/joachim-andersen.jpg",
+      "commonsTitle": "File:Joachim Andersen 22122024 (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_22122024_(3).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 3024,
+      "height": 4032,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q15943423",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jonah-kusi-asare": {
+      "file": "/images/players/jonah-kusi-asare.jpg",
+      "commonsTitle": "File:Jonah Kusi-Asare 09052026 (6).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jonah_Kusi-Asare_09052026_(6).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2609,
+      "height": 3786,
+      "thumbWidth": 441,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q122227001",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jorgen-strand-larsen": {
+      "file": "/images/players/jorgen-strand-larsen.jpg",
+      "commonsTitle": "File:Jorgen Strand Larsen France v Norway 26 June 26-152.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jorgen_Strand_Larsen_France_v_Norway_26_June_26-152.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q28933132",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "jules-ahoka": {
+      "file": "/images/players/jules-ahoka.jpg",
+      "commonsTitle": "File:Jules Ahoka 01082026 (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jules_Ahoka_01082026_(2).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1581,
+      "height": 2737,
+      "thumbWidth": 369,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q140986989",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "justin-kluivert": {
+      "file": "/images/players/justin-kluivert.jpg",
+      "commonsTitle": "File:Justin Kluivert 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justin_Kluivert_2023.jpg",
+      "author": "AFC Bournemouth",
+      "credit": "YouTube : Justin Kluivert: The First Interview – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 587,
+      "height": 730,
+      "thumbWidth": 514,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q26934107",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "karl-darlow": {
+      "file": "/images/players/karl-darlow.jpg",
+      "commonsTitle": "File:Karl Darlow 13092025 (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karl_Darlow_13092025_(3).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1677,
+      "height": 2085,
+      "thumbWidth": 514,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q1730695",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "kenny-tete": {
+      "file": "/images/players/kenny-tete.jpg",
+      "commonsTitle": "File:20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0018-2 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0018-2_(cropped).jpg",
+      "author": "Steffen Prößdorf",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 2303,
+      "height": 2014,
+      "thumbWidth": 640,
+      "thumbHeight": 560,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q14495103",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "kevin-danso": {
+      "file": "/images/players/kevin-danso.jpg",
+      "commonsTitle": "File:RC Lens - Lille OSC (17-09-2021) 46.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_Lille_OSC_(17-09-2021)_46.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2236,
+      "height": 2981,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q28868192",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "konstantinos-tzolakis": {
+      "file": "/images/players/konstantinos-tzolakis.jpg",
+      "commonsTitle": "File:Konstantinos Tzolakis (cropped), 2023–24 UEFA Europa Conference League Quarter-Final game Fenerbahçe - Olympiacos FC penalty shootout (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konstantinos_Tzolakis_(cropped),_2023%E2%80%9324_UEFA_Europa_Conference_League_Quarter-Final_game_Fenerbah%C3%A7e_-_Olympiacos_FC_penalty_shootout_(cropped).jpg",
+      "author": "Bjelica",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 415,
+      "height": 614,
+      "thumbWidth": 415,
+      "thumbHeight": 614,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q67228775",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "kristoffer-ajer": {
+      "file": "/images/players/kristoffer-ajer.jpg",
+      "commonsTitle": "File:Kristoffer Vassbakk Ajer France v Norway 26 June 26-013.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kristoffer_Vassbakk_Ajer_France_v_Norway_26_June_26-013.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q18157457",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "lewie-coyle": {
+      "file": "/images/players/lewie-coyle.jpg",
+      "commonsTitle": "File:Lewie Coyle.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewie_Coyle.jpg",
+      "author": "Rccousins",
+      "credit": "preseason tour",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2431,
+      "height": 1836,
+      "thumbWidth": 640,
+      "thumbHeight": 483,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q22003774",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "lucas-bergstrom": {
+      "file": "/images/players/lucas-bergstrom.jpg",
+      "commonsTitle": "File:Lucas Bergström 2021.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucas_Bergstr%C3%B6m_2021.jpg",
+      "author": "Evgeny Asmolov",
+      "credit": "https://fc-zenit.ru/photo/50812/",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 705,
+      "height": 800,
+      "thumbWidth": 564,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q108044559",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "lucas-herrington": {
+      "file": "/images/players/lucas-herrington.jpg",
+      "commonsTitle": "File:Lucas Herrington Australia v USA 19 June 2026-98 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucas_Herrington_Australia_v_USA_19_June_2026-98_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 2023,
+      "height": 3034,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q133105064",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "lucas-stassin": {
+      "file": "/images/players/lucas-stassin.jpg",
+      "commonsTitle": "File:Lucas Stassin USMNT v Belgium Mar 28 2026-33 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucas_Stassin_USMNT_v_Belgium_Mar_28_2026-33_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 2889,
+      "height": 3850,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q105955387",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "lukas-nmecha": {
+      "file": "/images/players/lukas-nmecha.jpg",
+      "commonsTitle": "File:Youth League FC Salzburg gegen Manchester City FC (8. Februar 2017) 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(8._Februar_2017)_01.jpg",
+      "author": "Werner100359",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1523,
+      "height": 2017,
+      "thumbWidth": 483,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q39082413",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "luke-woolfenden": {
+      "file": "/images/players/luke-woolfenden.jpg",
+      "commonsTitle": "File:Luke Woolfenden.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luke_Woolfenden.jpg",
+      "author": "Xaneph",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1212,
+      "height": 1212,
+      "thumbWidth": 640,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q35554570",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "malick-fofana": {
+      "file": "/images/players/malick-fofana.png",
+      "commonsTitle": "File:Fofana asse ol 2425.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fofana_asse_ol_2425.png",
+      "author": "Paté kroute",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 602,
+      "height": 818,
+      "thumbWidth": 471,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q113133054",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "matt-grimes": {
+      "file": "/images/players/matt-grimes.jpg",
+      "commonsTitle": "File:Grimes Leeds QPR.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grimes_Leeds_QPR.jpg",
+      "author": "Jrppezza",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2341,
+      "height": 3021,
+      "thumbWidth": 496,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q16236759",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "melker-ellborg": {
+      "file": "/images/players/melker-ellborg.jpg",
+      "commonsTitle": "File:Melker Ellborg 05092026 (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melker_Ellborg_05092026_(1).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 3308,
+      "height": 3496,
+      "thumbWidth": 605,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q74222613",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "melvin-bard": {
+      "file": "/images/players/melvin-bard.jpg",
+      "commonsTitle": "File:RC Lens - OGC Nice (10-04-2022) 42.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_OGC_Nice_(10-04-2022)_42.jpg",
+      "author": "Supporterhéninois",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1619,
+      "height": 2159,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q55865078",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "michael-svoboda": {
+      "file": "/images/players/michael-svoboda.jpg",
+      "commonsTitle": "File:FC RB Salzburg gegen WSG Swarowski Tirol (7. Dezember 2019) 62 (Michael Svoboda).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_WSG_Swarowski_Tirol_(7._Dezember_2019)_62_(Michael_Svoboda).jpg",
+      "author": "Werner100359",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1063,
+      "height": 1061,
+      "thumbWidth": 640,
+      "thumbHeight": 638,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q55813157",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "michael-zetterer": {
+      "file": "/images/players/michael-zetterer.jpg",
+      "commonsTitle": "File:FC Liefering gegen SK Austria Klagenfurt (1. Juni 2019) 39.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Austria_Klagenfurt_(1._Juni_2019)_39.jpg",
+      "author": "Werner100359",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1531,
+      "height": 2024,
+      "thumbWidth": 484,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q17124764",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "noah-okafor": {
+      "file": "/images/players/noah-okafor.jpg",
+      "commonsTitle": "File:FC RB Salzburg gegen FK Austria Wien (2022-04-24) 68.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(2022-04-24)_68.jpg",
+      "author": "Werner100359",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2110,
+      "height": 2418,
+      "thumbWidth": 558,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q55286732",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "nordi-mukiele": {
+      "file": "/images/players/nordi-mukiele.jpg",
+      "commonsTitle": "File:2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3670 by Stepro.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3670_by_Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "credit": "Self-photographed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 2738,
+      "height": 2738,
+      "thumbWidth": 640,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q20745071",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "olivier-boscagli": {
+      "file": "/images/players/olivier-boscagli.jpg",
+      "commonsTitle": "File:Olivier Boscagli (2024).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olivier_Boscagli_(2024).jpg",
+      "author": "S. Perquin",
+      "credit": "Own work based on: Huldiging PSV landskampioen 2024 (6).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2156,
+      "height": 3630,
+      "thumbWidth": 380,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q19968607",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "omar-alderete": {
+      "file": "/images/players/omar-alderete.jpg",
+      "commonsTitle": "File:Omar Alderete France v Paraguay 4 July 2026-108.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_France_v_Paraguay_4_July_2026-108.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q41800131",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "paddy-mcnair": {
+      "file": "/images/players/paddy-mcnair.jpg",
+      "commonsTitle": "File:Paddy McNair, CZE-NIR 2019-10-14 (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddy_McNair,_CZE-NIR_2019-10-14_(2).jpg",
+      "author": "Tadeáš Bednarz",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 2123,
+      "height": 3184,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q18142105",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "pathe-ciss": {
+      "file": "/images/players/pathe-ciss.jpg",
+      "commonsTitle": "File:Pathé Ciss France v Senegal 16 June 2026-484 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Path%C3%A9_Ciss_France_v_Senegal_16_June_2026-484_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 1883,
+      "height": 2822,
+      "thumbWidth": 427,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q67089591",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "promise-david": {
+      "file": "/images/players/promise-david.jpg",
+      "commonsTitle": "File:Promise David Canada v Qatar 18 June 2026-018.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Promise_David_Canada_v_Qatar_18_June_2026-018.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q112988067",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "rayan": {
+      "file": "/images/players/rayan.jpg",
+      "commonsTitle": "File:Rayan Brazil V Morocco 13 June 2026-142.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rayan_Brazil_V_Morocco_13_June_2026-142.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q115937989",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "reinildo-mandava": {
+      "file": "/images/players/reinildo-mandava.jpg",
+      "commonsTitle": "File:Reinildo Mandava (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava_(cropped).jpg",
+      "author": "Werner100359",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1158,
+      "height": 1714,
+      "thumbWidth": 432,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q24451748",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "remi-matthews": {
+      "file": "/images/players/remi-matthews.jpg",
+      "commonsTitle": "File:Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B30 (Remi Matthews).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B30_(Remi_Matthews).jpg",
+      "author": "MichaelEmilio",
+      "credit": "Own work",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1123,
+      "height": 1697,
+      "thumbWidth": 423,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q21061926",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "robin-roefs": {
+      "file": "/images/players/robin-roefs.jpg",
+      "commonsTitle": "File:Robin Roefs 05092026 (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(1).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 3714,
+      "height": 3564,
+      "thumbWidth": 640,
+      "thumbHeight": 614,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q122789696",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "ryan-christie": {
+      "file": "/images/players/ryan-christie.jpg",
+      "commonsTitle": "File:Ryan Christie Scotland v Bolivia 6 June 2026-33.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q16236700",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ryan-giles": {
+      "file": "/images/players/ryan-giles.jpg",
+      "commonsTitle": "File:Ryan Giles 17102026 (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryan_Giles_17102026_(2).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1549,
+      "height": 3098,
+      "thumbWidth": 320,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q59914064",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "ryan-sessegnon": {
+      "file": "/images/players/ryan-sessegnon.jpg",
+      "commonsTitle": "File:2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3696 by Stepro.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3696_by_Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "credit": "Self-photographed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 2738,
+      "height": 2738,
+      "thumbWidth": 640,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q26250297",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject."
+    },
+    "ryan-yates": {
+      "file": "/images/players/ryan-yates.jpg",
+      "commonsTitle": "File:Ryan Yates.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryan_Yates.jpg",
+      "author": "Nottingham Forest F.C.",
+      "credit": "Nottingham Forest F.C.",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2220,
+      "height": 3276,
+      "thumbWidth": 433,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q28794002",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "semi-ajayi": {
+      "file": "/images/players/semi-ajayi.jpg",
+      "commonsTitle": "File:Semi Ajayyi vs West Brom (9777906261) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semi_Ajayyi_vs_West_Brom_(9777906261)_(cropped).jpg",
+      "author": "Kieran Clarke",
+      "credit": "Semi Ajayyi vs West Brom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1117,
+      "height": 1789,
+      "thumbWidth": 399,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q21592164",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "simon-moore": {
+      "file": "/images/players/simon-moore.jpg",
+      "commonsTitle": "File:Simon Moore 2014.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simon_Moore_2014.jpg",
+      "author": "Jon Candy from Cardiff, Wales",
+      "credit": "DSC08491",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2003,
+      "height": 2907,
+      "thumbWidth": 441,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q7519380",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "steven-benda": {
+      "file": "/images/players/steven-benda.jpg",
+      "commonsTitle": "File:Fulham Goalkeepers training Steven Benda.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulham_Goalkeepers_training_Steven_Benda.jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1221,
+      "height": 1817,
+      "thumbWidth": 430,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q70276774",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "taiwo-awoniyi": {
+      "file": "/images/players/taiwo-awoniyi.jpg",
+      "commonsTitle": "File:2022-04-20 Fußball, Männer, DFB-Pokal, RB Leipzig - 1. FC Union Berlin 1DX 8274 by Stepro.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-04-20_Fu%C3%9Fball,_M%C3%A4nner,_DFB-Pokal,_RB_Leipzig_-_1._FC_Union_Berlin_1DX_8274_by_Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "credit": "Self-photographed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 2236,
+      "height": 3354,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q20932574",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "tatsuhiro-sakamoto": {
+      "file": "/images/players/tatsuhiro-sakamoto.png",
+      "commonsTitle": "File:Tatshurio Sakamoto.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tatshurio_Sakamoto.png",
+      "author": "MilesaMFC",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/png",
+      "width": 968,
+      "height": 1147,
+      "thumbWidth": 540,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q62085112",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "taylor-harwood-bellis": {
+      "file": "/images/players/taylor-harwood-bellis.jpg",
+      "commonsTitle": "File:Taylor Harwood-Bellis 22122024 (3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taylor_Harwood-Bellis_22122024_(3).jpg",
+      "author": "Timmy96",
+      "credit": "Own work",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 2372,
+      "height": 2651,
+      "thumbWidth": 572,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q68485418",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "thomas-meunier": {
+      "file": "/images/players/thomas-meunier.jpg",
+      "commonsTitle": "File:Thomas Meunier USMNT v Belgium Mar 28 2026-16 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Meunier_USMNT_v_Belgium_Mar_28_2026-16_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3133,
+      "height": 4175,
+      "thumbWidth": 480,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q2036160",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "valentin-barco": {
+      "file": "/images/players/valentin-barco.jpg",
+      "commonsTitle": "File:Valentin Barco Argentina v Spain 19 July 2026-027.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg",
+      "author": "Bryan Berlin",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": "personality",
+      "mime": "image/jpeg",
+      "width": 3333,
+      "height": 5000,
+      "thumbWidth": 426,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q107542811",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
+    },
+    "will-hughes": {
+      "file": "/images/players/will-hughes.jpg",
+      "commonsTitle": "File:Will Hughes.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Will_Hughes.jpg",
+      "author": "Matlock-Photo from Derbyshire, England",
+      "credit": "Matlock Town vs Derby County XI 26-07-11 052 Uploaded by Kafuffle",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": null,
+      "mime": "image/jpeg",
+      "width": 1783,
+      "height": 2265,
+      "thumbWidth": 503,
+      "thumbHeight": 640,
+      "retrievedAt": "2026-12-05",
+      "wikidataQid": "Q133920",
+      "status": "accepted",
+      "note": "Identity from the player Wikidata entity. Editorial use only; personality rights remain with the subject.",
+      "modifications": "Resized to max 640px JPEG quality 80."
     }
   },
   "rejected": [
@@ -17557,6 +19890,1309 @@
       "id": "yankuba-minteh",
       "reason": "Download failed: 429",
       "imageName": "Go Ahead Eagles - Feyenoord - 53679350805 (Yankuba Minteh).jpg"
+    },
+    {
+      "id": "kevin-de-bruyne",
+      "reason": "Manual quality rejection: visible watermark in portrait"
+    },
+    {
+      "id": "hernan-crespo",
+      "reason": "Source image too small",
+      "imageName": "Hernán Crespo.png",
+      "width": 224,
+      "height": 401
+    },
+    {
+      "id": "mapi-leon",
+      "reason": "Licence not accepted: Attribution",
+      "imageName": "Ada Colau rep les jugadores del Barça femení després de proclamar-se campiones d’Europa 14 (cropped - León).jpg",
+      "license": "Attribution"
+    },
+    {
+      "id": "kenan-yildiz",
+      "reason": "Licence not accepted: Attribution",
+      "imageName": "Kenan Yıldız in the international match (March 2025) (cropped).jpg",
+      "license": "Attribution"
+    },
+    {
+      "id": "michel-platini",
+      "reason": "Licence not accepted: GFDL 1.2",
+      "imageName": "Michel Platini 2010 (cropped).jpg",
+      "license": "GFDL 1.2"
+    },
+    {
+      "id": "aaron-anselmino",
+      "reason": "Source image too small",
+      "imageName": "Aarón Anselmino FIFA Club World Cup final extraction.jpg",
+      "width": 232,
+      "height": 310
+    },
+    {
+      "id": "aaron-escandell",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "abdon-prats",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "abdukodir-khusanov",
+      "reason": "Source image too small",
+      "imageName": "Abdukodir Khusanov (cropped).jpg",
+      "width": 237,
+      "height": 354
+    },
+    {
+      "id": "abdul-mumin",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "aitor-fraga",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "aladji-bamba",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alberto-risco",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alessandro-longoni",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alex-marchal",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alexander-shaw",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alvaro-nunez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alvaro-rodriguez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ameen-al-dakhil",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "amine-el-ouazzani",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "axel-tape",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ayden-heaven",
+      "reason": "Source image too small",
+      "imageName": "Ayden Heaven 2025.png",
+      "width": 185,
+      "height": 227
+    },
+    {
+      "id": "bart-verbruggen",
+      "reason": "Source image too small",
+      "imageName": "Bart Verbruggen.png",
+      "width": 226,
+      "height": 352
+    },
+    {
+      "id": "bryan-zaragoza",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "can-uzun",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "carlos-romero",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "carney-chukwuemeka",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "chema-andres",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "christ-tape",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "dani-diaz",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "daniel-james",
+      "reason": "Source image too small",
+      "imageName": "Daniel James Wolves vs Man U 2020-01-04 (cropped).jpg",
+      "width": 235,
+      "height": 353
+    },
+    {
+      "id": "daniel-pinter",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "david-ayala",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "david-boly",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "david-hamansenya",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "edu-exposito",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "emerson-palmieri",
+      "reason": "Source image too small",
+      "imageName": "Chelsea vs. Arsenal, 29 May 2019 28 (cropped).jpg",
+      "width": 211,
+      "height": 314
+    },
+    {
+      "id": "ermedin-demirovic",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ewen-jaouen",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "facundo-mura",
+      "reason": "Source image too small",
+      "imageName": "Facundo Mura.jpg",
+      "width": 210,
+      "height": 312
+    },
+    {
+      "id": "fran-garcia",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "fricio-caicedo",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "george-hemmings",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "geovany-quenda",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "gerard-martin",
+      "reason": "Source image too small",
+      "imageName": "2025 04 26 Final de la Copa del Rey - 54482387776 - Gerard Martín.jpg",
+      "width": 179,
+      "height": 237
+    },
+    {
+      "id": "giorgi-kochorashvili",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "giovanni-leoni",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "gorka-carrera",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "guglielmo-vicario",
+      "reason": "Source image too small",
+      "imageName": "Guglielmo Vicario.png",
+      "width": 177,
+      "height": 241
+    },
+    {
+      "id": "hector-fort",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "honest-ahanor",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ilyas-chaira",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jack-porter",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jamie-gittens",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jan-olschowsky",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "javi-galan",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "javi-puado",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jayden-danns",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jean-matteo-bahoya",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jeff-chabot",
+      "reason": "Source image too small",
+      "imageName": "Jeff Chabot (2018).jpg",
+      "width": 187,
+      "height": 250
+    },
+    {
+      "id": "jeff-ekhator",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jeremy-toljan",
+      "reason": "Download failed: 429",
+      "imageName": "20161011 U21 AUT GER 9302.jpg"
+    },
+    {
+      "id": "joao-pedro",
+      "reason": "Source image too small",
+      "imageName": "João Pedro, 2025 FIFA Club World Cup final (54654843615).jpg",
+      "width": 146,
+      "height": 179
+    },
+    {
+      "id": "joe-rodon",
+      "reason": "Source image too small",
+      "imageName": "Wales-Switzerland match at Euro 2020 in Baku 5 (cropped).jpg",
+      "width": 176,
+      "height": 243
+    },
+    {
+      "id": "jofre-carreras",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "johan-manzambi",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "johan-mojica",
+      "reason": "Download failed: 429",
+      "imageName": "FWC 2018 - Round of 16 - COL v ENG - Photo 102 (cropped) 2.jpg"
+    },
+    {
+      "id": "jon-ander-olasagasti",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jon-gorrotxategi",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jon-guridi",
+      "reason": "Download failed: 429",
+      "imageName": "Jon Guridi 2018.jpg"
+    },
+    {
+      "id": "jonas-hofmann",
+      "reason": "Download failed: 429",
+      "imageName": "Jonas Hofmann 2013 in Wilhelmshaven.jpeg"
+    },
+    {
+      "id": "jonathan-burkardt",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jonathan-clauss",
+      "reason": "Download failed: 429",
+      "imageName": "Clauss asse ogcn 2425.png"
+    },
+    {
+      "id": "jones-el-abdellaoui",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jorrel-hato",
+      "reason": "Download failed: 429",
+      "imageName": "Jorrel Hato (cropped).jpg"
+    },
+    {
+      "id": "josh-acheampong",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "josh-eccles",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "juanma-herzog",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "justin-diehl",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "kaden-braithwaite",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "kaoru-mitoma",
+      "reason": "Download failed: 429",
+      "imageName": "Kaoru Mitoma 00-01-48.01.png"
+    },
+    {
+      "id": "kennet-eichhorn",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "keyliane-abdallah",
+      "reason": "Download failed: 429",
+      "imageName": "Abdallah asse om 2425.png"
+    },
+    {
+      "id": "kiernan-dewsbury-hall",
+      "reason": "Source image too small",
+      "imageName": "Kiernan Dewsbury-Hall FIFA Club World Cup final extraction.jpg",
+      "width": 217,
+      "height": 291
+    },
+    {
+      "id": "kiko-femenia",
+      "reason": "Download failed: 429",
+      "imageName": "Kiko Femenia.jpg"
+    },
+    {
+      "id": "ko-itakura",
+      "reason": "Download failed: 429",
+      "imageName": "Kō Itakura - 板倉堰.jpg"
+    },
+    {
+      "id": "lennart-karl",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "lewis-miley",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "lilian-brassier",
+      "reason": "Download failed: 429",
+      "imageName": "Brassier asse om 2425.png"
+    },
+    {
+      "id": "lorenzo-torriani",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "love-arrhov",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "luca-zidane",
+      "reason": "Source image too small",
+      "imageName": "Real Madrid C.F. the Winner Of The Champions League in 2018 (1) (Luca).jpg",
+      "width": 88,
+      "height": 107
+    },
+    {
+      "id": "lucas-vazquez",
+      "reason": "Download failed: 429",
+      "imageName": "Lucas Vázquez.jpg"
+    },
+    {
+      "id": "ludovic-blas",
+      "reason": "Download failed: 429",
+      "imageName": "Blas asse srfc 2425.png"
+    },
+    {
+      "id": "lukas-hradecky",
+      "reason": "Download failed: 429",
+      "imageName": "Lukáš Hrádecký August 2018.jpg"
+    },
+    {
+      "id": "lukas-ullrich",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "luken-beitia-aguirregomezcorta",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "mael-gernigon",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "manu-morlanes",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "manuel-locatelli",
+      "reason": "Download failed: 429",
+      "imageName": "MANUEL LOCATELLI - ZENIT vs JUVENTUS.jpg"
+    },
+    {
+      "id": "manuel-ugarte",
+      "reason": "Download failed: 429",
+      "imageName": "M.UGARTE.jpg"
+    },
+    {
+      "id": "marcao",
+      "reason": "Download failed: 429",
+      "imageName": "Marcão 15 November 2021.png"
+    },
+    {
+      "id": "marco-bizot",
+      "reason": "Source image too small",
+      "imageName": "Marco-bizot-1379534362.jpg",
+      "width": 181,
+      "height": 255
+    },
+    {
+      "id": "marco-palestra",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "marcos-fernandez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "martin-valjent",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "miguel-gutierrez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "mitchell-weiser",
+      "reason": "Download failed: 429",
+      "imageName": "Mitchell-Weiser-2018-08-19.jpg"
+    },
+    {
+      "id": "moritz-nicolas",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "nabil-bentaleb",
+      "reason": "Download failed: 429",
+      "imageName": "Nabil Bentaleb.jpg"
+    },
+    {
+      "id": "nathan-tella",
+      "reason": "Download failed: 429",
+      "imageName": "Nathan-Tella-2025.jpg"
+    },
+    {
+      "id": "nemanja-gudelj",
+      "reason": "Download failed: 429",
+      "imageName": "Nemanja Gudelj.jpg"
+    },
+    {
+      "id": "nick-pope",
+      "reason": "Download failed: 429",
+      "imageName": "Nick Pope 23-04-2016 1.jpg"
+    },
+    {
+      "id": "niclas-fullkrug",
+      "reason": "Download failed: 429",
+      "imageName": "NiclasFüllkrug (cropped).jpg"
+    },
+    {
+      "id": "nico-elvedi",
+      "reason": "Source image too small",
+      "imageName": "Wales-Switzerland match at Euro 2020 in Baku (cropped).jpg",
+      "width": 218,
+      "height": 251
+    },
+    {
+      "id": "nikola-katic",
+      "reason": "Download failed: 429",
+      "imageName": "SM-Rangers18 (16).jpg"
+    },
+    {
+      "id": "nikola-milenkovic",
+      "reason": "Download failed: 429",
+      "imageName": "Nikola Milenković 2018.jpg"
+    },
+    {
+      "id": "noah-codjo-evora",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "noham-kamara",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "oliver-deman",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "orri-oskarsson",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ozan-kabak",
+      "reason": "Download failed: 429",
+      "imageName": "Ozan kabak.jpg"
+    },
+    {
+      "id": "pablo-barrios",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "pascal-struijk",
+      "reason": "Download failed: 429",
+      "imageName": "Struijk.jpg"
+    },
+    {
+      "id": "paul-erevbenagie",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "pep-chavarria",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "pol-lozano",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "preston-plambeck",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "quentin-ndjantou",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "rafel-bauza",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "raffaele-di-gennaro",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ramon-terrats",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "raul-de-tomas",
+      "reason": "Download failed: 429",
+      "imageName": "Raul de Tomas 2019.png"
+    },
+    {
+      "id": "rayane-belaid",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "riccardo-calafiori",
+      "reason": "Download failed: 429",
+      "imageName": "2024 Emirates Cup - Riccardo Calafiori (2) (cropped).jpg"
+    },
+    {
+      "id": "rico-henry",
+      "reason": "Image title looks non-portrait",
+      "imageName": "Rico Henry, Walsall FC footballer, Bescot Stadium, September 2015.jpg",
+      "title": "File:Rico Henry, Walsall FC footballer, Bescot Stadium, September 2015.jpg"
+    },
+    {
+      "id": "robin-koch",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "roger-hinojo",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ryunosuke-sato",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "safouane-benzahra",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "samuel-chukwueze",
+      "reason": "Download failed: 429",
+      "imageName": "Samu Chukwueze.jpg"
+    },
+    {
+      "id": "sean-dulic",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "sergi-cardona",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "serhou-guirassy",
+      "reason": "Download failed: 429",
+      "imageName": "Serhou guirassy.jpg"
+    },
+    {
+      "id": "stole-dimitrievski",
+      "reason": "Source image too small",
+      "imageName": "Real Valladolid - Rayo Vallecano 2019-01-05 51 (cropped).jpg",
+      "width": 180,
+      "height": 323
+    },
+    {
+      "id": "sven-ulreich",
+      "reason": "Download failed: 429",
+      "imageName": "2019147183738 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 0363 - B70I8662 (cropped).jpg"
+    },
+    {
+      "id": "teddy-boulhendi",
+      "reason": "Download failed: 429",
+      "imageName": "Boulhendi asse ogcn 2425.png"
+    },
+    {
+      "id": "thiago-pitarch",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "thierno-barry",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "timothy-chandler",
+      "reason": "Download failed: 429",
+      "imageName": "2022128151252 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0380 - B70I6491 (Timothy Chandler cropped).jpg"
+    },
+    {
+      "id": "tobias-sippel",
+      "reason": "Download failed: 429",
+      "imageName": "Tobias Sippel1112.jpg"
+    },
+    {
+      "id": "tom-bischof",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "tom-mcgill",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "tyler-hall",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "unai-hernandez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "unai-marrero",
+      "reason": "Download failed: 429",
+      "imageName": "Marrero.jpg"
+    },
+    {
+      "id": "unai-nunez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "unax-del-cura",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "vitaly-janelt",
+      "reason": "Download failed: 429",
+      "imageName": "Vitaly Janelt 29112025 (2).jpg"
+    },
+    {
+      "id": "vladyslav-vanat",
+      "reason": "Download failed: 429",
+      "imageName": "Владислав Ванат. 1 вересня 2024 року — 1555370 (cropped).jpg"
+    },
+    {
+      "id": "xavi-espart",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "yankuba-minteh",
+      "reason": "Download failed: 429",
+      "imageName": "Go Ahead Eagles - Feyenoord - 53679350805 (Yankuba Minteh).jpg"
+    },
+    {
+      "id": "aaron-hickey",
+      "reason": "Download failed: 429",
+      "imageName": "Aaron Hickey (2026).jpg"
+    },
+    {
+      "id": "abdel-abqar",
+      "reason": "Download failed: 429",
+      "imageName": "Abqar.jpg"
+    },
+    {
+      "id": "abdoulaye-faye",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "abel-ruiz",
+      "reason": "Download failed: 429",
+      "imageName": "Abel Ruiz 2019 (cropped).jpg"
+    },
+    {
+      "id": "aitor-ruibal",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "aleix-febas",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alemao",
+      "reason": "Download failed: 429",
+      "imageName": "Alemaoen2026.png"
+    },
+    {
+      "id": "alex-millan",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "alex-palmer",
+      "reason": "Download failed: 429",
+      "imageName": "Alex Palmer.png"
+    },
+    {
+      "id": "aliou-dieng",
+      "reason": "Download failed: 429",
+      "imageName": "Aliou Dieng VS C.F. Monterrey in 2021 FIFA Club World Cup.jpg"
+    },
+    {
+      "id": "alvaro-cortes",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "andoni-gorosabel",
+      "reason": "Download failed: 429",
+      "imageName": "Gorosabel.jpg"
+    },
+    {
+      "id": "angel-arcos",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "anis-mehmeti",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "antoni-milambo",
+      "reason": "Download failed: 429",
+      "imageName": "MCI VS FER 2024 (3) (Antoni Milambo).jpg"
+    },
+    {
+      "id": "antoniu-roca",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "arnau-martinez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "azor-matusiwa",
+      "reason": "Download failed: 429",
+      "imageName": "Lens - Reims (12-05-2023) 10 (cropped).jpg"
+    },
+    {
+      "id": "bafode-diakite",
+      "reason": "Download failed: 429",
+      "imageName": "Bafodé Diakité asse losc 2425 (cropped).jpg"
+    },
+    {
+      "id": "ben-wilson",
+      "reason": "Download failed: 429",
+      "imageName": "Ben Wilson 2018.jpg"
+    },
+    {
+      "id": "brennan-johnson",
+      "reason": "Download failed: 429",
+      "imageName": "Brennan Johnson (cropped).jpg"
+    },
+    {
+      "id": "chidera-ejuke",
+      "reason": "Download failed: 429",
+      "imageName": "Chidera Ejuke in 2021.jpg"
+    },
+    {
+      "id": "christian-walton",
+      "reason": "Download failed: 429",
+      "imageName": "Christian Walton 121223.jpg"
+    },
+    {
+      "id": "costinha",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "daizen-maeda",
+      "reason": "Download failed: 429",
+      "imageName": "Celtic-20240722-018 (cropped).jpg"
+    },
+    {
+      "id": "dan-bentley",
+      "reason": "Download failed: 429",
+      "imageName": "Daniel Bentley 28-01-2017 1.jpg"
+    },
+    {
+      "id": "dani-raba",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "dani-villahermosa",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "dara-o-shea",
+      "reason": "Download failed: 429",
+      "imageName": "Dara Oshea 2020.jpg"
+    },
+    {
+      "id": "david-button",
+      "reason": "Download failed: 429",
+      "imageName": "David Button Spurs 2010 (cropped).jpg"
+    },
+    {
+      "id": "david-hancko",
+      "reason": "Download failed: 429",
+      "imageName": "Dávid Hancko.jpg"
+    },
+    {
+      "id": "diego-conde",
+      "reason": "Download failed: 429",
+      "imageName": "Diego Conde.jpg"
+    },
+    {
+      "id": "edward-cedeno",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "eliot-matazo",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "enzo-loiodice",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ephron-mason-clark",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ethan-pinnock",
+      "reason": "Download failed: 429",
+      "imageName": "Ethan Pinnock, footballer, February 2015.jpg"
+    },
+    {
+      "id": "filip-ugrinic",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "fran-beltran",
+      "reason": "Source image too small",
+      "imageName": "“Siempre hay que soñar y vuestras gestas nos hacen ir soñando, soñando, soñando…” 01 (cropped).jpg",
+      "width": 196,
+      "height": 291
+    },
+    {
+      "id": "francho-serrano",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "frank-onyeka",
+      "reason": "Download failed: 429",
+      "imageName": "Frank Onyeka 2025.jpg"
+    },
+    {
+      "id": "gustavo-hamer",
+      "reason": "Download failed: 429",
+      "imageName": "Gustavo hamer-1519829026.jpeg"
+    },
+    {
+      "id": "hidemasa-morita",
+      "reason": "Download failed: 429",
+      "imageName": "守田英正 (cropped).jpg"
+    },
+    {
+      "id": "hugo-duro",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "hugo-sotelo",
+      "reason": "Download failed: 429",
+      "imageName": "Hugo Sotelo (cropped).png"
+    },
+    {
+      "id": "ibai-aguirre",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ignasi-miquel",
+      "reason": "Download failed: 429",
+      "imageName": "Ignasi Miquel 2011.jpg"
+    },
+    {
+      "id": "ivan-azon",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "ivan-jaime",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "jack-clarke",
+      "reason": "Download failed: 429",
+      "imageName": "Jack Clarke.jpg"
+    },
+    {
+      "id": "jack-taylor",
+      "reason": "Download failed: 429",
+      "imageName": "Jack Taylor.jpg"
+    },
+    {
+      "id": "jaden-philogene",
+      "reason": "Download failed: 429",
+      "imageName": "Jaden Philogene Aston Villa.jpg"
+    },
+    {
+      "id": "james-hill",
+      "reason": "Download failed: 429",
+      "imageName": "James Hill 2022.jpg"
+    },
+    {
+      "id": "jay-dasilva",
+      "reason": "Download failed: 429",
+      "imageName": "Jay Dasilva 2015.jpg"
+    },
+    {
+      "id": "jefte-betancor",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "john-egan",
+      "reason": "Source image too small",
+      "imageName": "John Egan (2014).jpg",
+      "width": 91,
+      "height": 121
+    },
+    {
+      "id": "jon-aramburu",
+      "reason": "Download failed: 429",
+      "imageName": "Jon Mikel Aranburu.jpg"
+    },
+    {
+      "id": "jon-martin",
+      "reason": "Download failed: 429",
+      "imageName": "Jon Martin Vicente.jpg"
+    },
+    {
+      "id": "jon-pacheco",
+      "reason": "Download failed: 429",
+      "imageName": "J pacheco.jpg"
+    },
+    {
+      "id": "jose-manuel-arias-copete",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "julian-araujo",
+      "reason": "Licence not accepted: Attribution",
+      "imageName": "D'esquerra a dreta, Julián Araujo i Marc Casadó, jugadors del FCBarcelona durant la gira de pretemporada a EUA. (05-08-2024) (cropped2).jpg",
+      "license": "Attribution"
+    },
+    {
+      "id": "junior-firpo",
+      "reason": "Download failed: 429",
+      "imageName": "Junior Firpo 2021 (cropped).jpg"
+    },
+    {
+      "id": "kaine-kesler-hayden",
+      "reason": "Download failed: 429",
+      "imageName": "Kaide Kesler Hayden.png"
+    },
+    {
+      "id": "kazunari-kita",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "kjell-scherpen",
+      "reason": "Download failed: 429",
+      "imageName": "Kjell Scherpen (Ajax Amsterdam).jpg"
+    },
+    {
+      "id": "leif-davis",
+      "reason": "Download failed: 429",
+      "imageName": "Leif Davis 2021.jpg"
+    },
+    {
+      "id": "lucien-agoume",
+      "reason": "Download failed: 429",
+      "imageName": "Lucien Agoumé.jpg"
+    },
+    {
+      "id": "luke-o-nien",
+      "reason": "Source image too small",
+      "imageName": "O'Nien, Luke.jpg",
+      "width": 183,
+      "height": 244
+    },
+    {
+      "id": "malick-yalcouye",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "manu-fuster",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "manu-sanchez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "marash-kumbulla",
+      "reason": "Licence not accepted: GFDL",
+      "imageName": "UEFA Europa Conference League CSKA Sofia - Roma, 2021-12-09 (Kumbulla).jpg",
+      "license": "GFDL"
+    },
+    {
+      "id": "marcelino-nunez",
+      "reason": "Download failed: 429",
+      "imageName": "Marcelino Nunez.png"
+    },
+    {
+      "id": "marcus-bettinelli",
+      "reason": "Download failed: 429",
+      "imageName": "Marcus Bettinelli 12-04-2014 1.jpg"
+    },
+    {
+      "id": "marcus-tavernier",
+      "reason": "Download failed: 429",
+      "imageName": "Marcus Tavernier 2022.jpg"
+    },
+    {
+      "id": "mark-travers",
+      "reason": "Download failed: 429",
+      "imageName": "Mark Travers 2019.jpg"
+    },
+    {
+      "id": "mateu-morey",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "matt-targett",
+      "reason": "Download failed: 429",
+      "imageName": "Matt Targett v Augsburg 2017.jpg"
+    },
+    {
+      "id": "max-aarons",
+      "reason": "Download failed: 429",
+      "imageName": "Max Aarons 2021-08-07 1.jpg"
+    },
+    {
+      "id": "miguel-atienza",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "miguel-narvaez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "milan-van-ewijk",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "mouctar-diakhaby",
+      "reason": "Download failed: 429",
+      "imageName": "Mouctar Diakhaby 2019.jpg"
+    },
+    {
+      "id": "nathan-collins",
+      "reason": "Source image too small",
+      "imageName": "Nathan Collins (cropped) WWFC training before a West Ham match.jpg",
+      "width": 191,
+      "height": 431
+    },
+    {
+      "id": "nicholas-opoku",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "nicolas-dominguez",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "nicolo-savona",
+      "reason": "Download failed: 429",
+      "imageName": "Nicolò Savona.jpg"
+    },
+    {
+      "id": "noah-sadiki",
+      "reason": "Download failed: 429",
+      "imageName": "Noah Sadiki USG 2024.jpg"
+    },
+    {
+      "id": "obed-vargas",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "orel-mangala",
+      "reason": "Download failed: 429",
+      "imageName": "Orel mangala.jpg"
+    },
+    {
+      "id": "pablo-fornals",
+      "reason": "Download failed: 429",
+      "imageName": "Pablo Fornals.jpg"
+    },
+    {
+      "id": "pablo-maffeo",
+      "reason": "Download failed: 429",
+      "imageName": "Pablo maffeo.jpg"
+    },
+    {
+      "id": "patrick-soko",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "paulo-gazzaniga",
+      "reason": "Download failed: 429",
+      "imageName": "Paulo Gazzaniga - Audi-quattro-Cup (2015).jpg"
+    },
+    {
+      "id": "pepelu",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "portu",
+      "reason": "Download failed: 429",
+      "imageName": "Portu RSO.jpg"
+    },
+    {
+      "id": "randy-nteka",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "rayan-ait-nouri",
+      "reason": "Download failed: 429",
+      "imageName": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg"
+    },
+    {
+      "id": "roger-brugue",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "romaine-mundle",
+      "reason": "Source image too small",
+      "imageName": "Romainemundlesafcplayerawards.jpg",
+      "width": 185,
+      "height": 256
+    },
+    {
+      "id": "ruben-pena",
+      "reason": "Download failed: 429",
+      "imageName": "Rubén Peña (cropped).jpg"
+    },
+    {
+      "id": "sandro-ramirez",
+      "reason": "Download failed: 429",
+      "imageName": "Sandro Ramirez v Eibar 2014.jpg"
+    },
+    {
+      "id": "santi-comesana",
+      "reason": "Source image too small",
+      "imageName": "Real Valladolid - Rayo Vallecano 2019-01-05 47 (cropped) 2.jpg",
+      "width": 149,
+      "height": 341
+    },
+    {
+      "id": "santiago-mourino",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "sebastian-caceres",
+      "reason": "Download failed: 429",
+      "imageName": "Sebastián Cáceres.jpg"
+    },
+    {
+      "id": "sepp-van-den-berg",
+      "reason": "Download failed: 429",
+      "imageName": "Sepp van den berg-1545340900 (cropped).jpeg"
+    },
+    {
+      "id": "taisei-miyashiro",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "tom-king",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "walter-benitez",
+      "reason": "Download failed: 429",
+      "imageName": "Walter benitez 2016.jpg"
+    },
+    {
+      "id": "williot-swedberg",
+      "reason": "Download failed: 429",
+      "imageName": "Cropped, Williot Swedberg, Hammarby IF - Brage 2021-02-07 30.jpg"
+    },
+    {
+      "id": "wilson-isidor",
+      "reason": "Download failed: 429",
+      "imageName": "Wilson Isidor in 2022.jpg"
+    },
+    {
+      "id": "yann-gboho",
+      "reason": "Download failed: 429",
+      "imageName": "TFC players on Fan days - Gboho (cropped) - 1.jpg"
+    },
+    {
+      "id": "zadok-yohanna",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "zaid-romero",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "zavier-gozo",
+      "reason": "No Wikidata P18 image"
+    },
+    {
+      "id": "zian-flemming",
+      "reason": "Download failed: 429",
+      "imageName": "Zian Flemming with a fan.jpg"
+    },
+    {
+      "id": "zito-luvumbo",
+      "reason": "Download failed: 429",
+      "imageName": "ZitoLuvumbo2023.png"
     }
   ]
 }

@@ -1,0 +1,4029 @@
+{
+  "generatedAt": "2026-12-05T02:18:00.239Z",
+  "candidates": 427,
+  "addedPlayers": 220,
+  "addedClubs": 98,
+  "skipped": [
+    {
+      "qid": "Q135615356",
+      "name": "Marli Salmon",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q130279495",
+      "name": "James Wright",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q132719377",
+      "name": "Modou Kéba Cissé",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q103312425",
+      "name": "João Victor Gomes da Silva",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q133462797",
+      "name": "Brian Madjo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q127257240",
+      "name": "Alysson",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q111962649",
+      "name": "António Silva",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q106778648",
+      "name": "Alex Scott",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q125570083",
+      "name": "Alex Tóth",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q104761621",
+      "name": "Ellery Balcombe",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q120668096",
+      "name": "Michael Kayode",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q123149162",
+      "name": "Jannik Schuster",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118957173",
+      "name": "Benjamin Fredrick",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q103845834",
+      "name": "Kevin Schade",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q99296828",
+      "name": "Mamadou Sangaré",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q103417114",
+      "name": "Jaidon Anthony",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q125179502",
+      "name": "Gustavo Nunes",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q121602801",
+      "name": "Kaye Furo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110442637",
+      "name": "Steven Hall",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118791841",
+      "name": "Jack Hinshelwood",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137189904",
+      "name": "Nehemiah Oriola",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q115973968",
+      "name": "Stefanos Tzimas",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q117350353",
+      "name": "Ibrahim Osman",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q105789835",
+      "name": "Femi Azeez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q98970365",
+      "name": "Teddy Sharman-Lowe",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q86218147",
+      "name": "Gabriel Slonina",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141950721",
+      "name": "Olutayo Subuloye",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140775528",
+      "name": "Reggie Watson",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q136678208",
+      "name": "Mahdi Nicoll-Jazuli",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q107985580",
+      "name": "Carl Rushworth",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q97059250",
+      "name": "Bobby Thomas",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q134547817",
+      "name": "Stephen Mfuni",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q111805882",
+      "name": "Aurèle Amenda",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q100144433",
+      "name": "Victor Torp",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q105062238",
+      "name": "Ellis Simms",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q108703725",
+      "name": "Loum Tchaouna",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q129404148",
+      "name": "Jaydee Canvot",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131109014",
+      "name": "Caleb Kporha",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137452927",
+      "name": "Dean Benamar",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137661948",
+      "name": "George King",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q104764328",
+      "name": "Hayden Hackney",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q99752352",
+      "name": "Merlin Röhl",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q129702132",
+      "name": "Harrison Armstrong",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q123002942",
+      "name": "Tyrique George",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q123554514",
+      "name": "Braiden Graham",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141321320",
+      "name": "Alex Borto",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110466658",
+      "name": "Oscar Bobb",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q112214607",
+      "name": "Shea Charles",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q119454675",
+      "name": "Manuel Ángel",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q97097982",
+      "name": "Rodrigo Muniz",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110056642",
+      "name": "Kevin",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131366878",
+      "name": "Abdoul Ouattara",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110086287",
+      "name": "Kasey McAteer",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q117089936",
+      "name": "Emersonn",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q132732272",
+      "name": "Rory Mahady",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140047230",
+      "name": "Jayden Lienou",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q115145113",
+      "name": "Harvey Davies",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q112791108",
+      "name": "Luke Chambers",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118767830",
+      "name": "James McConnell",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q142063286",
+      "name": "Michael Laffey",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118725657",
+      "name": "Lewis Koumas",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q142063312",
+      "name": "Joshua Sonni-Lambie",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q120277811",
+      "name": "Vitor Reis",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q139889492",
+      "name": "Floyd Samba",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q136668030",
+      "name": "Ryan McAidoo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q134080600",
+      "name": "Dermot Mee",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q119971486",
+      "name": "Harry Amass",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q134017281",
+      "name": "Jaydan Kamason",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q106171073",
+      "name": "Andrey Santos",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q129631946",
+      "name": "Jack Fletcher",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137384640",
+      "name": "Tyler Fletcher",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137343216",
+      "name": "Tynan Thompson",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q117207006",
+      "name": "Shea Lacey",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q66685965",
+      "name": "John Victor",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118220069",
+      "name": "Murillo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q96678379",
+      "name": "Luca Netz",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q108653498",
+      "name": "James McAtee",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110425651",
+      "name": "Trai Hume",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q116077683",
+      "name": "Chris Rigg",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q108924143",
+      "name": "Habib Diarra",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q109301509",
+      "name": "Nilson Angulo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137796970",
+      "name": "Jocelin Ta Bi",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140472015",
+      "name": "Luca Gunter",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q66828825",
+      "name": "Jan Paul van Hecke",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131573499",
+      "name": "Callum Olusesi",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q122175057",
+      "name": "Brian Fariñas",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q125822693",
+      "name": "Jessi Bisiwu",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q134463474",
+      "name": "Ebrima Tunkara",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q136379950",
+      "name": "Eder Aller",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q136389010",
+      "name": "Orian Goren",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140960933",
+      "name": "Jordi Pesquer",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141496719",
+      "name": "Guillem Víctor",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124636010",
+      "name": "Carlos Espí",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131005151",
+      "name": "Sergio Mestre",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q139374678",
+      "name": "Javier Navarro Jiménez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140697773",
+      "name": "Alexis Ciria",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140692650",
+      "name": "Gabri Valero",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q136025594",
+      "name": "Sergio Martínez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q129265429",
+      "name": "Illia Voloshyn",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q102410529",
+      "name": "Luiz Lúcio Reis Júnior",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110184199",
+      "name": "Logan Costa",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137925729",
+      "name": "Alassane Diatta",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q123644021",
+      "name": "Pau Navarro",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q108108918",
+      "name": "Alberto Moleiro",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124478799",
+      "name": "Rubén Gómez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137690915",
+      "name": "Carlos Maciá",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q134954030",
+      "name": "Salvi Esquivel",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q139694153",
+      "name": "Romeo Hueso",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q139892525",
+      "name": "Jorge Domínguez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q139785191",
+      "name": "Dani Martínez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q142063289",
+      "name": "Jorge Castillo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q104602884",
+      "name": "Juan Iglesias",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q128123377",
+      "name": "Julio Díaz",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110156344",
+      "name": "Andrés López Gallo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q106860345",
+      "name": "Arouna Sangante",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q122724434",
+      "name": "Fran González",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118744483",
+      "name": "Manu Bueno",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124256126",
+      "name": "Isaac Romero",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q66058411",
+      "name": "Félix Correia",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q111220958",
+      "name": "José Ángel Carmona",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q136513524",
+      "name": "Nico Guillén",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137393350",
+      "name": "Miguel Sierra",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124052882",
+      "name": "Ibrahima Sow",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q135901181",
+      "name": "Alex Lebarbier",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q64877117",
+      "name": "Álex Suárez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124295566",
+      "name": "Iñaki González",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124286804",
+      "name": "Jeremía Recoba",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124167179",
+      "name": "Giovanni Bonfanti",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140753334",
+      "name": "Andrés Rodríguez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131396231",
+      "name": "Valentín Pezzolesi",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124179501",
+      "name": "Aboubacar Bassinga",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141106382",
+      "name": "Elías Romero",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141593061",
+      "name": "Iván Medina",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q134964729",
+      "name": "Adam Arvelo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141106444",
+      "name": "Rafa Cruz",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q134513269",
+      "name": "Sergio Viera",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141777507",
+      "name": "Adrián Rodríguez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110268348",
+      "name": "César Tárrega",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q57457070",
+      "name": "Justin de Haas",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q99539115",
+      "name": "Cristian Rivero",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q122839844",
+      "name": "Kayne van Oevelen",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131436813",
+      "name": "Iker Córdoba",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q121864792",
+      "name": "Marcos Navarro",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q135583601",
+      "name": "Ifeanyi Ndukwe",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q59915026",
+      "name": "Adrián de la Fuente",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118903035",
+      "name": "Dani Requena",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131301989",
+      "name": "Yanis Musuayi",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q105083031",
+      "name": "Oriol Rey",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q125271014",
+      "name": "Thiago Fernández",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q126595833",
+      "name": "Paco Cortés",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137655056",
+      "name": "Nacho Pérez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q117327682",
+      "name": "Lalo Aguilar",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q106860268",
+      "name": "Yassine Kechta",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q135155621",
+      "name": "Andrés Campos",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131319730",
+      "name": "Ángel Fortuño",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q118136957",
+      "name": "Álex Calatrava Torrado",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141990130",
+      "name": "Jan Peries",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q123053457",
+      "name": "Guille Fernández",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124338531",
+      "name": "David López",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q109760874",
+      "name": "Álex Sala",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q63043278",
+      "name": "Daniel Luna",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q107491244",
+      "name": "Arnau Puigmal",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q135215984",
+      "name": "Josep Cerdà",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q129007959",
+      "name": "Aboubaka Soumahoro",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q139846069",
+      "name": "Luis Orejuela",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q139846122",
+      "name": "Miguel Calatayud",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q100529585",
+      "name": "Sergio Carreira",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124377511",
+      "name": "ayoub koujil koujil",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q114906705",
+      "name": "Pablo Durán",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q121610335",
+      "name": "Hugo González",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q126143747",
+      "name": "Yoel Lago",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q109250855",
+      "name": "Hugo Álvarez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q135900851",
+      "name": "Andrés Antañón",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q135206724",
+      "name": "Davinchi",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q106860450",
+      "name": "Saba Sazonov",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q115152735",
+      "name": "Mario Martín",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q108198513",
+      "name": "Martín Satriano",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q116790173",
+      "name": "Sebastián Boselli",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q116265572",
+      "name": "Andrés García",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q131227404",
+      "name": "Óscar López",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q98815421",
+      "name": "Dani Cárdenas",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q113690540",
+      "name": "Fran Pérez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q116481497",
+      "name": "Pelayo Fernández",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q56224005",
+      "name": "Óscar Valentín Martín",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q136296058",
+      "name": "Samu Becerra",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140602711",
+      "name": "Adrián Molina",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q111609883",
+      "name": "Jozhua Vertrouwd",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q114834222",
+      "name": "Javier Boñar",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q113147159",
+      "name": "Iván Morante",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q110897291",
+      "name": "Oleksandr Pyshchur",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q108922253",
+      "name": "Yáser Asprilla",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q137907177",
+      "name": "Izan González",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q132181636",
+      "name": "Vladyslav Krapyvtsov",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q126595830",
+      "name": "Lass Kourouma",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q71333269",
+      "name": "Álvaro Valles",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q111070073",
+      "name": "Facundo Bernal",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q111914282",
+      "name": "Valentín Gómez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q67085348",
+      "name": "Rodrigo Riquelme",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q113330923",
+      "name": "Nelson Deossa",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141493536",
+      "name": "Rodrigo Marina",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140602712",
+      "name": "Manu González",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q138451732",
+      "name": "Iván Corralejo",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q116957806",
+      "name": "Aisar Ahmed Ahmed",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q120482905",
+      "name": "Youness Lachhab",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q140533451",
+      "name": "Samu Rodríguez",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q124300322",
+      "name": "Marco Esteban",
+      "reason": "no senior club spells in the dataset build"
+    },
+    {
+      "qid": "Q141106548",
+      "name": "Enzo Pérez",
+      "reason": "no senior club spells in the dataset build"
+    }
+  ],
+  "players": [
+    {
+      "id": "aaron-hickey",
+      "name": "Aaron Hickey",
+      "qid": "Q64010525",
+      "birthDate": "2002-06-10",
+      "clubs": [
+        "Heart of Midlothian",
+        "Brentford"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Aaron_Hickey"
+    },
+    {
+      "id": "abdel-abqar",
+      "name": "Abdel Abqar",
+      "qid": "Q56600183",
+      "birthDate": "1999-03-10",
+      "clubs": [
+        "Málaga",
+        "Getafe"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Abdel_Abqar"
+    },
+    {
+      "id": "abdoulaye-faye",
+      "name": "Abdoulaye Faye",
+      "qid": "Q133310422",
+      "birthDate": "2004-09-22",
+      "clubs": [
+        "Örgryte IS Fotboll",
+        "BK Häcken",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Abdoulaye_Faye_(footballer%2C_born_2004)"
+    },
+    {
+      "id": "abdul-fatawu-issahaku",
+      "name": "Abdul Fatawu Issahaku",
+      "qid": "Q105812639",
+      "birthDate": "2004-03-08",
+      "clubs": [
+        "Dreams",
+        "Sporting CP",
+        "Leicester City",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Fatawu"
+    },
+    {
+      "id": "abel-ruiz",
+      "name": "Abel Ruiz",
+      "qid": "Q38103648",
+      "birthDate": "2000-01-28",
+      "clubs": [
+        "Barcelona",
+        "Girona"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Abel_Ruiz"
+    },
+    {
+      "id": "adria-pedrosa",
+      "name": "Adrià Pedrosa",
+      "qid": "Q58174944",
+      "birthDate": "1998-05-13",
+      "clubs": [
+        "RCD Espanyol de Barcelona",
+        "Sevilla",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Adri%C3%A0_Pedrosa"
+    },
+    {
+      "id": "aitor-ruibal",
+      "name": "Aitor Ruibal",
+      "qid": "Q46748781",
+      "birthDate": "1996-03-22",
+      "clubs": [
+        "CE Manresa",
+        "UE Cornellá",
+        "CE L'Hospitalet",
+        "Real Betis Balompié",
+        "FC Cartagena",
+        "CF Rayo Majadahonda",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Aitor_Ruibal"
+    },
+    {
+      "id": "alan-browne",
+      "name": "Alan Browne",
+      "qid": "Q16229852",
+      "birthDate": "1995-04-15",
+      "clubs": [
+        "Cork City",
+        "Preston North End",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Alan_Browne_(footballer)"
+    },
+    {
+      "id": "aleix-febas",
+      "name": "Aleix Febas",
+      "qid": "Q20100549",
+      "birthDate": "1996-02-02",
+      "clubs": [
+        "Unión Deportiva Almería",
+        "Real Madrid",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Aleix_Febas"
+    },
+    {
+      "id": "alejandro-frances",
+      "name": "Alejandro Francés",
+      "qid": "Q83687842",
+      "birthDate": "2002-08-01",
+      "clubs": [
+        "Real Zaragoza",
+        "Girona"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Alejandro_Franc%C3%A9s"
+    },
+    {
+      "id": "alemao",
+      "name": "Alemão",
+      "qid": "Q47464997",
+      "birthDate": "1998-04-01",
+      "clubs": [
+        "Real Oviedo",
+        "Kyoto Sanga",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Alem%C3%A3o_(footballer%2C_born_1998)"
+    },
+    {
+      "id": "alex-millan",
+      "name": "Álex Millán",
+      "qid": "Q104370131",
+      "birthDate": "1999-11-07",
+      "clubs": [
+        "Famalicão",
+        "Royale Union Saint-Gilloise",
+        "Real Oviedo",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/%C3%81lex_Mill%C3%A1n"
+    },
+    {
+      "id": "alex-palmer",
+      "name": "Alex Palmer",
+      "qid": "Q60733809",
+      "birthDate": "1996-08-10",
+      "clubs": [
+        "Kidderminster Harriers",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Alex_Palmer"
+    },
+    {
+      "id": "aliou-dieng",
+      "name": "Aliou Dieng",
+      "qid": "Q22958979",
+      "birthDate": "1997-10-16",
+      "clubs": [
+        "Djoliba AC",
+        "MC Algiers",
+        "Al Ahly SC",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Aliou_Dieng"
+    },
+    {
+      "id": "alvaro-cortes",
+      "name": "Álvaro Cortés",
+      "qid": "Q121944083",
+      "birthDate": "2005-03-17",
+      "clubs": [
+        "Barcelona",
+        "Royal Antwerp"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/%C3%81lvaro_Cort%C3%A9s"
+    },
+    {
+      "id": "amine-adli",
+      "name": "Amine Adli",
+      "qid": "Q66586702",
+      "birthDate": "2000-05-10",
+      "clubs": [
+        "Toulouse",
+        "Bayer Leverkusen",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Amine_Adli"
+    },
+    {
+      "id": "andoni-gorosabel",
+      "name": "Andoni Gorosabel",
+      "qid": "Q40958022",
+      "birthDate": "1996-08-04",
+      "clubs": [
+        "SD Beasain",
+        "CD Berio FT",
+        "Real Unión",
+        "Real Sociedad",
+        "Alavés",
+        "Athletic Club",
+        "RCD Espanyol de Barcelona"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Andoni_Gorosabel"
+    },
+    {
+      "id": "angel-arcos",
+      "name": "Ángel Arcos",
+      "qid": "Q135899779",
+      "birthDate": "2006-04-18",
+      "clubs": [
+        "RC Celta Fortuna",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/%C3%81ngel_Arcos"
+    },
+    {
+      "id": "anis-mehmeti",
+      "name": "Anis Mehmeti",
+      "qid": "Q101310788",
+      "birthDate": "2001-01-09",
+      "clubs": [
+        "Woodford Town",
+        "Wycombe Wanderers",
+        "Bristol City",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Anis_Mehmeti"
+    },
+    {
+      "id": "antoni-milambo",
+      "name": "Antoni Milambo",
+      "qid": "Q108067127",
+      "birthDate": "2005-04-03",
+      "clubs": [
+        "Feyenoord",
+        "Brentford"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Antoni_Milambo"
+    },
+    {
+      "id": "antoniu-roca",
+      "name": "Antoniu Roca",
+      "qid": "Q122426118",
+      "birthDate": "2002-09-05",
+      "clubs": [
+        "RCD Espanyol de Barcelona",
+        "Mallorca"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Antoniu_Roca"
+    },
+    {
+      "id": "arnau-martinez",
+      "name": "Arnau Martínez",
+      "qid": "Q104439000",
+      "birthDate": "2003-04-25",
+      "clubs": [
+        "Girona",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Arnau_Mart%C3%ADnez"
+    },
+    {
+      "id": "augusto-batalla",
+      "name": "Augusto Batalla",
+      "qid": "Q17622000",
+      "birthDate": "1996-04-30",
+      "clubs": [
+        "Club Atlético River Plate",
+        "O'Higgins",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Augusto_Batalla"
+    },
+    {
+      "id": "azor-matusiwa",
+      "name": "Azor Matusiwa",
+      "qid": "Q27908084",
+      "birthDate": "1998-04-28",
+      "clubs": [
+        "Ajax",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Azor_Matusiwa"
+    },
+    {
+      "id": "bafode-diakite",
+      "name": "Bafodé Diakité",
+      "qid": "Q59528545",
+      "birthDate": "2001-01-06",
+      "clubs": [
+        "Toulouse",
+        "Lille",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Bafod%C3%A9_Diakit%C3%A9"
+    },
+    {
+      "id": "ben-wilson",
+      "name": "Ben Wilson",
+      "qid": "Q16000020",
+      "birthDate": "1992-08-09",
+      "clubs": [
+        "Sunderland",
+        "Harrogate Town",
+        "Chesterfield",
+        "Gateshead",
+        "Cambridge United",
+        "Accrington Stanley",
+        "Cardiff City",
+        "AFC Wimbledon",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ben_Wilson_(footballer%2C_born_1992)"
+    },
+    {
+      "id": "benjamin-lecomte",
+      "name": "Benjamin Lecomte",
+      "qid": "Q2070900",
+      "birthDate": "1991-04-26",
+      "clubs": [
+        "F.C. Lorient",
+        "Dijon FCO",
+        "Montpellier Hérault Sport Club",
+        "Monaco",
+        "Fulham"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Lecomte"
+    },
+    {
+      "id": "boubacar-kamara",
+      "name": "Boubacar Kamara",
+      "qid": "Q29962926",
+      "birthDate": "1999-11-23",
+      "clubs": [
+        "Marseille",
+        "Aston Villa"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Boubacar_Kamara"
+    },
+    {
+      "id": "brandon-austin",
+      "name": "Brandon Austin",
+      "qid": "Q107316392",
+      "birthDate": "1999-01-08",
+      "clubs": [
+        "Orlando City SC",
+        "Tottenham Hotspur"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Brandon_Austin"
+    },
+    {
+      "id": "brandon-thomas-asante",
+      "name": "Brandon Thomas-Asante",
+      "qid": "Q26251815",
+      "birthDate": "1998-12-29",
+      "clubs": [
+        "Milton Keynes Dons",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Brandon_Thomas-Asante"
+    },
+    {
+      "id": "brenden-aaronson",
+      "name": "Brenden Aaronson",
+      "qid": "Q33129609",
+      "birthDate": "2000-10-22",
+      "clubs": [
+        "Philadelphia Union",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Brenden_Aaronson"
+    },
+    {
+      "id": "brennan-johnson",
+      "name": "Brennan Johnson",
+      "qid": "Q66108160",
+      "birthDate": "2001-05-23",
+      "clubs": [
+        "Nottingham Forest",
+        "Lincoln City",
+        "Tottenham Hotspur",
+        "Crystal Palace",
+        "Everton"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Brennan_Johnson"
+    },
+    {
+      "id": "brian-brobbey",
+      "name": "Brian Brobbey",
+      "qid": "Q57456997",
+      "birthDate": "2002-02-01",
+      "clubs": [
+        "Ajax",
+        "RB Leipzig",
+        "Ajax",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Brian_Brobbey"
+    },
+    {
+      "id": "brooke-norton-cuffy",
+      "name": "Brooke Norton-Cuffy",
+      "qid": "Q110654763",
+      "birthDate": "2004-01-01",
+      "clubs": [
+        "Arsenal",
+        "Lincoln City",
+        "Rotherham United",
+        "Coventry City",
+        "Millwall",
+        "Genoa",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Brooke_Norton-Cuffy"
+    },
+    {
+      "id": "carl-starfelt",
+      "name": "Carl Starfelt",
+      "qid": "Q16633442",
+      "birthDate": "1995-06-01",
+      "clubs": [
+        "IF Brommapojkarna",
+        "IFK Göteborg",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Carl_Starfelt"
+    },
+    {
+      "id": "cedric-kipre",
+      "name": "Cédric Kipré",
+      "qid": "Q33129919",
+      "birthDate": "1996-12-09",
+      "clubs": [
+        "Leicester City",
+        "Motherwell",
+        "Wigan Athletic",
+        "West Bromwich Albion",
+        "Royal Charleroi",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/C%C3%A9dric_Kipr%C3%A9"
+    },
+    {
+      "id": "chadi-riad",
+      "name": "Chadi Riad",
+      "qid": "Q104784108",
+      "birthDate": "2003-06-17",
+      "clubs": [
+        "Centre d'Esports Sabadell Futbol Club",
+        "Barcelona",
+        "Real Betis Balompié",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Chadi_Riad"
+    },
+    {
+      "id": "charalampos-kostoulas",
+      "name": "Charalampos Kostoulas",
+      "qid": "Q117360254",
+      "birthDate": "2007-05-30",
+      "clubs": [
+        "Olympiacos",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Charalampos_Kostoulas"
+    },
+    {
+      "id": "cheick-doucoure",
+      "name": "Cheick Doucouré",
+      "qid": "Q47490408",
+      "birthDate": "2000-01-08",
+      "clubs": [
+        "R.C. Lens",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Cheick_Doucour%C3%A9"
+    },
+    {
+      "id": "chemsdine-talbi",
+      "name": "Chemsdine Talbi",
+      "qid": "Q113510254",
+      "birthDate": "2005-05-09",
+      "clubs": [
+        "Club Brugge K.V.",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Chemsdine_Talbi"
+    },
+    {
+      "id": "chidera-ejuke",
+      "name": "Chidera Ejuke",
+      "qid": "Q37850911",
+      "birthDate": "1998-01-02",
+      "clubs": [
+        "CSKA Moscow",
+        "Hertha BSC",
+        "Royal Antwerp",
+        "Vålerengens IF",
+        "Sevilla"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Chidera_Ejuke"
+    },
+    {
+      "id": "christian-norgaard",
+      "name": "Christian Nørgaard",
+      "qid": "Q5109980",
+      "birthDate": "1994-03-10",
+      "clubs": [
+        "Lyngby Boldklub",
+        "Hamburger SV",
+        "Brøndby IF",
+        "Fiorentina",
+        "Everton"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Christian_N%C3%B8rgaard"
+    },
+    {
+      "id": "christian-walton",
+      "name": "Christian Walton",
+      "qid": "Q18387424",
+      "birthDate": "1995-11-09",
+      "clubs": [
+        "Brighton & Hove Albion",
+        "Plymouth Argyle",
+        "Bury",
+        "Wigan Athletic",
+        "Blackburn Rovers",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Christian_Walton"
+    },
+    {
+      "id": "chuba-akpom",
+      "name": "Chuba Akpom",
+      "qid": "Q13467456",
+      "birthDate": "1995-10-09",
+      "clubs": [
+        "Arsenal",
+        "Brentford",
+        "Coventry City",
+        "Nottingham Forest",
+        "Hull City",
+        "Brighton & Hove Albion",
+        "Leeds United",
+        "Sint-Truidense V.V.",
+        "PAOK",
+        "Middlesbrough",
+        "Ajax",
+        "Lille",
+        "Ipswich Town",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Chuba_Akpom"
+    },
+    {
+      "id": "costinha",
+      "name": "Costinha",
+      "qid": "Q85038325",
+      "birthDate": "2000-03-26",
+      "clubs": [
+        "Olympiacos",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Costinha_(footballer%2C_born_2000)"
+    },
+    {
+      "id": "couhaib-driouech",
+      "name": "Couhaib Driouech",
+      "qid": "Q99485151",
+      "birthDate": "2002-04-17",
+      "clubs": [
+        "Heerenveen",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Couhaib_Driouech"
+    },
+    {
+      "id": "daizen-maeda",
+      "name": "Daizen Maeda",
+      "qid": "Q27990906",
+      "birthDate": "1997-10-20",
+      "clubs": [
+        "Matsumoto Yamaga",
+        "Mito HollyHock",
+        "C.S. Marítimo",
+        "Yokohama F. Marinos",
+        "Yokohama F. Marinos",
+        "Celtic",
+        "Celtic",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Daizen_Maeda"
+    },
+    {
+      "id": "dan-bentley",
+      "name": "Dan Bentley",
+      "qid": "Q5216541",
+      "birthDate": "1993-07-13",
+      "clubs": [
+        "Southend United",
+        "Braintree Town",
+        "Brentford",
+        "Bristol City",
+        "Wolves",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dan_Bentley_(footballer)"
+    },
+    {
+      "id": "dango-ouattara",
+      "name": "Dango Ouattara",
+      "qid": "Q108000402",
+      "birthDate": "2002-02-11",
+      "clubs": [
+        "Bournemouth",
+        "Brentford"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dango_Ouattara"
+    },
+    {
+      "id": "dani-raba",
+      "name": "Dani Raba",
+      "qid": "Q42332999",
+      "birthDate": "1995-10-29",
+      "clubs": [
+        "Villarreal",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dani_Raba"
+    },
+    {
+      "id": "dani-villahermosa",
+      "name": "Dani Villahermosa",
+      "qid": "Q112042200",
+      "birthDate": "2001-01-02",
+      "clubs": [
+        "RCD Espanyol de Barcelona",
+        "CD Castellón",
+        "FC Andorra",
+        "Real Oviedo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dani_Villahermosa"
+    },
+    {
+      "id": "dara-o-shea",
+      "name": "Dara O'Shea",
+      "qid": "Q56331751",
+      "birthDate": "1999-03-04",
+      "clubs": [
+        "West Bromwich Albion",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dara_O'Shea"
+    },
+    {
+      "id": "darnell-furlong",
+      "name": "Darnell Furlong",
+      "qid": "Q19356677",
+      "birthDate": "1995-10-31",
+      "clubs": [
+        "Queens Park Rangers",
+        "Northampton Town",
+        "Cambridge United",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Darnell_Furlong"
+    },
+    {
+      "id": "david-button",
+      "name": "David Button",
+      "qid": "Q1173879",
+      "birthDate": "1989-02-27",
+      "clubs": [
+        "Tottenham Hotspur",
+        "Grays Athletic",
+        "Rochdale",
+        "Shrewsbury Town",
+        "Bournemouth",
+        "Luton Town",
+        "Dagenham & Redbridge",
+        "Crewe Alexandra",
+        "Plymouth Argyle",
+        "Leyton Orient",
+        "Charlton Athletic",
+        "Doncaster Rovers",
+        "Barnsley",
+        "Brentford",
+        "Fulham",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/David_Button"
+    },
+    {
+      "id": "david-hancko",
+      "name": "Dávid Hancko",
+      "qid": "Q23771427",
+      "birthDate": "1997-12-13",
+      "clubs": [
+        "MŠK Žilina",
+        "Fiorentina",
+        "AC Sparta Prague",
+        "Feyenoord",
+        "Atlético Madrid"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/D%C3%A1vid_Hancko"
+    },
+    {
+      "id": "diego-conde",
+      "name": "Diego Conde",
+      "qid": "Q99508995",
+      "birthDate": "1998-10-28",
+      "clubs": [
+        "CDA Navalcarnero",
+        "Leganés",
+        "Getafe",
+        "Leganés",
+        "Villarreal",
+        "Real Betis Balompié"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Diego_Conde"
+    },
+    {
+      "id": "dillon-phillips",
+      "name": "Dillon Phillips",
+      "qid": "Q17496506",
+      "birthDate": "1995-06-11",
+      "clubs": [
+        "Charlton Athletic",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dillon_Phillips"
+    },
+    {
+      "id": "dimitri-foulquier",
+      "name": "Dimitri Foulquier",
+      "qid": "Q376902",
+      "birthDate": "1993-03-23",
+      "clubs": [
+        "Rennes",
+        "Granada",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dimitri_Foulquier"
+    },
+    {
+      "id": "dwight-mcneil",
+      "name": "Dwight McNeil",
+      "qid": "Q53652291",
+      "birthDate": "1999-11-22",
+      "clubs": [
+        "Burnley",
+        "Everton",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dwight_McNeil"
+    },
+    {
+      "id": "edward-cedeno",
+      "name": "Edward Cedeño",
+      "qid": "Q122971931",
+      "birthDate": "2003-07-05",
+      "clubs": [
+        "Costa del Este",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Edward_Cede%C3%B1o"
+    },
+    {
+      "id": "eliot-matazo",
+      "name": "Eliot Matazo",
+      "qid": "Q98829607",
+      "birthDate": "2002-02-15",
+      "clubs": [
+        "Monaco",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Eliot_Matazo"
+    },
+    {
+      "id": "enric-franquesa",
+      "name": "Enric Franquesa",
+      "qid": "Q66685099",
+      "birthDate": "1997-02-26",
+      "clubs": [
+        "Centre d'Esports Sabadell Futbol Club",
+        "CF Gavà",
+        "CD Mirandés",
+        "Girona",
+        "Levante",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Enric_Franquesa"
+    },
+    {
+      "id": "enzo-bardeli",
+      "name": "Enzo Bardeli",
+      "qid": "Q111154845",
+      "birthDate": "2001-04-11",
+      "clubs": [
+        "USL Dunkerque",
+        "Levante"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Enzo_Bardeli"
+    },
+    {
+      "id": "enzo-le-fee",
+      "name": "Enzo Le Fée",
+      "qid": "Q64009974",
+      "birthDate": "2000-02-03",
+      "clubs": [
+        "F.C. Lorient",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Enzo_Le_F%C3%A9e"
+    },
+    {
+      "id": "enzo-loiodice",
+      "name": "Enzo Loiodice",
+      "qid": "Q52730245",
+      "birthDate": "2000-11-27",
+      "clubs": [
+        "Dijon FCO",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Enzo_Loiodice"
+    },
+    {
+      "id": "ephron-mason-clark",
+      "name": "Ephron Mason-Clark",
+      "qid": "Q27107132",
+      "birthDate": "1999-08-25",
+      "clubs": [
+        "Barnet",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ephron_Mason-Clark"
+    },
+    {
+      "id": "ethan-pinnock",
+      "name": "Ethan Pinnock",
+      "qid": "Q36999329",
+      "birthDate": "1993-05-29",
+      "clubs": [
+        "Forest Green Rovers",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ethan_Pinnock"
+    },
+    {
+      "id": "evanilson",
+      "name": "Evanilson",
+      "qid": "Q69975567",
+      "birthDate": "1999-10-06",
+      "clubs": [
+        "Fluminense",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Evanilson_(footballer%2C_born_1999)"
+    },
+    {
+      "id": "evann-guessand",
+      "name": "Evann Guessand",
+      "qid": "Q98593672",
+      "birthDate": "2001-07-01",
+      "clubs": [
+        "Nice",
+        "FC Lausanne-Sport",
+        "Nantes",
+        "Aston Villa",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Evann_Guessand"
+    },
+    {
+      "id": "exequiel-palacios",
+      "name": "Exequiel Palacios",
+      "qid": "Q19345715",
+      "birthDate": "1998-10-05",
+      "clubs": [
+        "Club Atlético River Plate",
+        "Bayer Leverkusen",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Exequiel_Palacios"
+    },
+    {
+      "id": "fabio-carvalho",
+      "name": "Fábio Carvalho",
+      "qid": "Q104784711",
+      "birthDate": "2002-08-30",
+      "clubs": [
+        "Fulham",
+        "Liverpool",
+        "RB Leipzig",
+        "Hull City",
+        "Brentford"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/F%C3%A1bio_Carvalho_(footballer%2C_born_2002)"
+    },
+    {
+      "id": "ferran-jutgla",
+      "name": "Ferran Jutglà",
+      "qid": "Q110070377",
+      "birthDate": "1999-02-01",
+      "clubs": [
+        "UE Sant Andreu",
+        "Valencia",
+        "UE Sant Andreu",
+        "Barcelona",
+        "Club Brugge K.V.",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ferran_Jutgl%C3%A0"
+    },
+    {
+      "id": "filip-ugrinic",
+      "name": "Filip Ugrinic",
+      "qid": "Q27922041",
+      "birthDate": "1999-01-05",
+      "clubs": [
+        "FC Luzern",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Filip_Ugrini%C4%87"
+    },
+    {
+      "id": "florian-lejeune",
+      "name": "Florian Lejeune",
+      "qid": "Q2070240",
+      "birthDate": "1991-05-20",
+      "clubs": [
+        "FC Istres",
+        "RCO Agde",
+        "Villarreal",
+        "Brest",
+        "Girona",
+        "Manchester City",
+        "Girona",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Florian_Lejeune"
+    },
+    {
+      "id": "fran-beltran",
+      "name": "Fran Beltrán",
+      "qid": "Q26475869",
+      "birthDate": "1999-02-03",
+      "clubs": [
+        "Celta Vigo",
+        "Rayo Vallecano",
+        "Girona"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Fran_Beltr%C3%A1n"
+    },
+    {
+      "id": "francho-serrano",
+      "name": "Francho Serrano",
+      "qid": "Q101073910",
+      "birthDate": "2001-10-17",
+      "clubs": [
+        "Real Zaragoza",
+        "Getafe"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Francho_Serrano"
+    },
+    {
+      "id": "frank-onyeka",
+      "name": "Frank Onyeka",
+      "qid": "Q56292818",
+      "birthDate": "1998-01-01",
+      "clubs": [
+        "FC Midtjylland",
+        "Brentford",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Frank_Onyeka"
+    },
+    {
+      "id": "freddie-woodman",
+      "name": "Freddie Woodman",
+      "qid": "Q20127322",
+      "birthDate": "1997-03-04",
+      "clubs": [
+        "Newcastle United",
+        "Hartlepool United",
+        "Crawley Town",
+        "Kilmarnock",
+        "Liverpool"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Freddie_Woodman"
+    },
+    {
+      "id": "gabriel-gudmundsson",
+      "name": "Gabriel Gudmundsson",
+      "qid": "Q29318963",
+      "birthDate": "1999-04-29",
+      "clubs": [
+        "Halmstads BK",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_Gudmundsson"
+    },
+    {
+      "id": "gabriel-suazo",
+      "name": "Gabriel Suazo",
+      "qid": "Q21044405",
+      "birthDate": "1997-08-09",
+      "clubs": [
+        "Colo Colo de Futebol e Regatas",
+        "Toulouse",
+        "Sevilla"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Gabriel_Suazo"
+    },
+    {
+      "id": "giorgi-tsitaishvili",
+      "name": "Giorgi Tsitaishvili",
+      "qid": "Q55108591",
+      "birthDate": "2000-11-18",
+      "clubs": [
+        "FC Dynamo Kyiv",
+        "Rayo Vallecano"
+      ],
+      "honours": 1,
+      "wikipedia": "https://en.wikipedia.org/wiki/Giorgi_Tsitaishvili"
+    },
+    {
+      "id": "granit-xhaka",
+      "name": "Granit Xhaka",
+      "qid": "Q514427",
+      "birthDate": "1992-09-27",
+      "clubs": [
+        "FC Basel",
+        "Borussia Mönchengladbach",
+        "Arsenal",
+        "Bayer Leverkusen",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Granit_Xhaka"
+    },
+    {
+      "id": "gustavo-hamer",
+      "name": "Gustavo Hamer",
+      "qid": "Q27995477",
+      "birthDate": "1997-06-24",
+      "clubs": [
+        "Feyenoord",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Gustavo_Hamer"
+    },
+    {
+      "id": "hidemasa-morita",
+      "name": "Hidemasa Morita",
+      "qid": "Q56254739",
+      "birthDate": "1995-05-10",
+      "clubs": [
+        "Kawasaki Frontale",
+        "C.D. Santa Clara",
+        "Sporting CP",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Hidemasa_Morita"
+    },
+    {
+      "id": "hugo-duro",
+      "name": "Hugo Duro",
+      "qid": "Q42332208",
+      "birthDate": "1999-11-10",
+      "clubs": [
+        "Getafe",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Hugo_Duro"
+    },
+    {
+      "id": "hugo-larsson",
+      "name": "Hugo Larsson",
+      "qid": "Q111586862",
+      "birthDate": "2004-06-27",
+      "clubs": [
+        "Q10723787",
+        "Malmö FF",
+        "Fulham"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Hugo_Larsson_(footballer)"
+    },
+    {
+      "id": "hugo-sotelo",
+      "name": "Hugo Sotelo",
+      "qid": "Q106867353",
+      "birthDate": "2003-12-19",
+      "clubs": [
+        "Celta Vigo",
+        "RC Celta Fortuna",
+        "Levante"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Hugo_Sotelo"
+    },
+    {
+      "id": "ibai-aguirre",
+      "name": "Ibai Aguirre",
+      "qid": "Q136763194",
+      "birthDate": "2007-01-10",
+      "clubs": [
+        "CD Berio FT",
+        "Real Sociedad"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ibai_Aguirre"
+    },
+    {
+      "id": "ibrahim-sangare",
+      "name": "Ibrahim Sangaré",
+      "qid": "Q27832634",
+      "birthDate": "1997-12-02",
+      "clubs": [
+        "Toulouse",
+        "PSV",
+        "AS Denguélé",
+        "Nottingham Forest"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ibrahim_Sangar%C3%A9_(Ivorian_footballer)"
+    },
+    {
+      "id": "ignasi-miquel",
+      "name": "Ignasi Miquel",
+      "qid": "Q538897",
+      "birthDate": "1992-09-28",
+      "clubs": [
+        "Arsenal",
+        "Leicester City",
+        "Norwich City",
+        "Sociedad Deportiva Ponferradina",
+        "Barcelona",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ignasi_Miquel"
+    },
+    {
+      "id": "ilaix-moriba",
+      "name": "Ilaix Moriba",
+      "qid": "Q65205090",
+      "birthDate": "2003-01-19",
+      "clubs": [
+        "RB Leipzig",
+        "Valencia",
+        "Barcelona",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ilaix_Moriba"
+    },
+    {
+      "id": "ilia-gruev",
+      "name": "Ilia Gruev",
+      "qid": "Q66433945",
+      "birthDate": "2000-05-06",
+      "clubs": [
+        "Werder Bremen",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)"
+    },
+    {
+      "id": "illan-meslier",
+      "name": "Illan Meslier",
+      "qid": "Q56249966",
+      "birthDate": "2000-03-02",
+      "clubs": [
+        "F.C. Lorient",
+        "Leeds United",
+        "Arsenal"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Illan_Meslier"
+    },
+    {
+      "id": "ismael-gharbi",
+      "name": "Ismaël Gharbi",
+      "qid": "Q107746612",
+      "birthDate": "2004-04-10",
+      "clubs": [
+        "Paris Saint-Germain",
+        "FC Stade Lausanne-Ouchy",
+        "S.C. Braga",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Isma%C3%ABl_Gharbi"
+    },
+    {
+      "id": "ivan-azon",
+      "name": "Iván Azón",
+      "qid": "Q101420267",
+      "birthDate": "2002-12-24",
+      "clubs": [
+        "Real Zaragoza",
+        "Getafe"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Iv%C3%A1n_Az%C3%B3n"
+    },
+    {
+      "id": "ivan-balliu",
+      "name": "Iván Balliu",
+      "qid": "Q972933",
+      "birthDate": "1992-01-01",
+      "clubs": [
+        "F.C. Arouca",
+        "Metz",
+        "Barcelona",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Iv%C3%A1n_Balliu"
+    },
+    {
+      "id": "ivan-jaime",
+      "name": "Iván Jaime",
+      "qid": "Q56600185",
+      "birthDate": "2000-09-26",
+      "clubs": [
+        "CF Montréal",
+        "Málaga",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Iv%C3%A1n_Jaime"
+    },
+    {
+      "id": "jack-butland",
+      "name": "Jack Butland",
+      "qid": "Q313089",
+      "birthDate": "1993-03-10",
+      "clubs": [
+        "Birmingham City",
+        "Cheltenham Town",
+        "Cheltenham Town",
+        "Stoke City",
+        "Barnsley",
+        "Birmingham City",
+        "Leeds United",
+        "Derby County",
+        "Crystal Palace",
+        "Manchester United",
+        "Rangers",
+        "Hull City",
+        "Clevedon United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jack_Butland"
+    },
+    {
+      "id": "jack-clarke",
+      "name": "Jack Clarke",
+      "qid": "Q57078908",
+      "birthDate": "2000-11-23",
+      "clubs": [
+        "Leeds United",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jack_Clarke_(footballer%2C_born_2000)"
+    },
+    {
+      "id": "jack-taylor",
+      "name": "Jack Taylor",
+      "qid": "Q27915090",
+      "birthDate": "1998-06-23",
+      "clubs": [
+        "Barnet",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer%2C_born_1998)"
+    },
+    {
+      "id": "jacob-greaves",
+      "name": "Jacob Greaves",
+      "qid": "Q66685109",
+      "birthDate": "2000-09-12",
+      "clubs": [
+        "Hull City",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jacob_Greaves"
+    },
+    {
+      "id": "jaden-philogene",
+      "name": "Jaden Philogene",
+      "qid": "Q106916429",
+      "birthDate": "2002-02-08",
+      "clubs": [
+        "Aston Villa",
+        "Stoke City",
+        "Cardiff City",
+        "Hull City",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jaden_Philogene"
+    },
+    {
+      "id": "jake-bidwell",
+      "name": "Jake Bidwell",
+      "qid": "Q1678818",
+      "birthDate": "1993-03-21",
+      "clubs": [
+        "Everton",
+        "Brentford",
+        "Swansea City",
+        "Queens Park Rangers",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jake_Bidwell"
+    },
+    {
+      "id": "jake-o-brien",
+      "name": "Jake O'Brien",
+      "qid": "Q110565461",
+      "birthDate": "2001-05-15",
+      "clubs": [
+        "Lyon",
+        "Everton"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jake_O'Brien_(footballer)"
+    },
+    {
+      "id": "james-hill",
+      "name": "James Hill",
+      "qid": "Q60734582",
+      "birthDate": "2002-01-10",
+      "clubs": [
+        "Fleetwood Town",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/James_Hill_(footballer%2C_born_2002)"
+    },
+    {
+      "id": "james-trafford",
+      "name": "James Trafford",
+      "qid": "Q107985608",
+      "birthDate": "2002-10-10",
+      "clubs": [
+        "Manchester City",
+        "Accrington Stanley",
+        "Bolton Wanderers",
+        "Bolton Wanderers",
+        "Burnley",
+        "Manchester City",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/James_Trafford"
+    },
+    {
+      "id": "jaouen-hadjam",
+      "name": "Jaouen Hadjam",
+      "qid": "Q98561102",
+      "birthDate": "2003-03-26",
+      "clubs": [
+        "Paris FC",
+        "Nantes",
+        "BSC Young Boys",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jaouen_Hadjam"
+    },
+    {
+      "id": "javi-montero",
+      "name": "Javi Montero",
+      "qid": "Q58323200",
+      "birthDate": "1999-01-14",
+      "clubs": [
+        "Atlético Madrid",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Javi_Montero"
+    },
+    {
+      "id": "jay-dasilva",
+      "name": "Jay Dasilva",
+      "qid": "Q21572868",
+      "birthDate": "1998-04-22",
+      "clubs": [
+        "Chelsea",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jay_Dasilva"
+    },
+    {
+      "id": "jayden-bogle",
+      "name": "Jayden Bogle",
+      "qid": "Q56223640",
+      "birthDate": "2000-07-27",
+      "clubs": [
+        "Derby County",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jayden_Bogle"
+    },
+    {
+      "id": "jefte-betancor",
+      "name": "Jefté Betancor",
+      "qid": "Q6176406",
+      "birthDate": "1993-07-06",
+      "clubs": [
+        "Hércules",
+        "Ontinyent",
+        "CD Eldense",
+        "CF Unión Viera",
+        "Club Deportivo Badajoz",
+        "Gimnástica Arandina",
+        "UD San Fernando",
+        "ATSV Stadl-Paura",
+        "SV Mattersburg",
+        "SK Vorwärts Steyr",
+        "SV Ried",
+        "FC Voluntari",
+        "FC Viitorul Constanța",
+        "CFR Cluj",
+        "Pafos",
+        "Panserraikos",
+        "Olympiacos",
+        "Olympiacos",
+        "Albacete Balompié",
+        "Olympiacos",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeft%C3%A9_Betancor"
+    },
+    {
+      "id": "jens-hjerto-dahl",
+      "name": "Jens Hjertø-Dahl",
+      "qid": "Q119997086",
+      "birthDate": "2005-10-31",
+      "clubs": [
+        "Tromsø IL",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jens_Hjert%C3%B8-Dahl"
+    },
+    {
+      "id": "joachim-andersen",
+      "name": "Joachim Andersen",
+      "qid": "Q15943423",
+      "birthDate": "1996-05-31",
+      "clubs": [
+        "Twente",
+        "Sampdoria",
+        "Fulham"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Joachim_Andersen_(footballer)"
+    },
+    {
+      "id": "john-egan",
+      "name": "John Egan",
+      "qid": "Q150332",
+      "birthDate": "1992-10-20",
+      "clubs": [
+        "Sunderland",
+        "Bradford City",
+        "Crystal Palace",
+        "Sheffield United",
+        "Southend United",
+        "Gillingham",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/John_Egan_(footballer%2C_born_1992)"
+    },
+    {
+      "id": "jon-aramburu",
+      "name": "Jon Aramburu",
+      "qid": "Q113400106",
+      "birthDate": "2002-07-23",
+      "clubs": [
+        "Deportivo La Guaira",
+        "Real Unión",
+        "Real Sociedad"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jon_Aramburu"
+    },
+    {
+      "id": "jon-martin",
+      "name": "Jon Martín",
+      "qid": "Q118876123",
+      "birthDate": "2006-04-23",
+      "clubs": [
+        "CD Berio FT",
+        "Real Sociedad",
+        "Q25476948"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jon_Mart%C3%ADn"
+    },
+    {
+      "id": "jon-pacheco",
+      "name": "Jon Pacheco",
+      "qid": "Q96757612",
+      "birthDate": "2001-01-08",
+      "clubs": [
+        "CD Berio FT",
+        "Real Sociedad",
+        "Alavés",
+        "CD Baztán"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jon_Pacheco"
+    },
+    {
+      "id": "jonah-kusi-asare",
+      "name": "Jonah Kusi-Asare",
+      "qid": "Q122227001",
+      "birthDate": "2007-07-04",
+      "clubs": [
+        "AIK Fotboll",
+        "IF Brommapojkarna",
+        "Fulham"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jonah_Kusi-Asare"
+    },
+    {
+      "id": "jorgen-strand-larsen",
+      "name": "Jørgen Strand Larsen",
+      "qid": "Q28933132",
+      "birthDate": "2000-02-06",
+      "clubs": [
+        "Celta Vigo",
+        "Wolves",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Strand_Larsen"
+    },
+    {
+      "id": "jose-manuel-arias-copete",
+      "name": "José Manuel Arias Copete",
+      "qid": "Q107585778",
+      "birthDate": "1999-10-10",
+      "clubs": [
+        "Écija Balompié",
+        "PD Santa Eulalia",
+        "Sociedad Deportiva Ponferradina",
+        "Mallorca",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jos%C3%A9_Manuel_Copete"
+    },
+    {
+      "id": "jules-ahoka",
+      "name": "Jules Ahoka",
+      "qid": "Q140986989",
+      "birthDate": "2006-01-01",
+      "clubs": [
+        "Royal Antwerp",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Jules_Ahoka"
+    },
+    {
+      "id": "julian-araujo",
+      "name": "Julián Araujo",
+      "qid": "Q57242266",
+      "birthDate": "2001-08-13",
+      "clubs": [
+        "LA Galaxy",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Juli%C3%A1n_Araujo"
+    },
+    {
+      "id": "junior-firpo",
+      "name": "Junior Firpo",
+      "qid": "Q48568974",
+      "birthDate": "1996-08-22",
+      "clubs": [
+        "Barcelona",
+        "Real Betis Balompié"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Junior_Firpo"
+    },
+    {
+      "id": "justin-kluivert",
+      "name": "Justin Kluivert",
+      "qid": "Q26934107",
+      "birthDate": "1999-05-05",
+      "clubs": [
+        "RB Leipzig",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Justin_Kluivert"
+    },
+    {
+      "id": "kaine-kesler-hayden",
+      "name": "Kaine Kesler-Hayden",
+      "qid": "Q104733764",
+      "birthDate": "2002-10-23",
+      "clubs": [
+        "Aston Villa",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Kaine_Kesler-Hayden"
+    },
+    {
+      "id": "karl-darlow",
+      "name": "Karl Darlow",
+      "qid": "Q1730695",
+      "birthDate": "1990-10-08",
+      "clubs": [
+        "Nottingham Forest",
+        "Newport County",
+        "Walsall",
+        "Walsall",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Leeds United",
+        "Manchester United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Karl_Darlow"
+    },
+    {
+      "id": "kazunari-kita",
+      "name": "Kazunari Kita",
+      "qid": "Q123675383",
+      "birthDate": "2005-09-16",
+      "clubs": [
+        "Kyoto Sanga",
+        "Real Sociedad"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Kazunari_Kita"
+    },
+    {
+      "id": "kenny-tete",
+      "name": "Kenny Tete",
+      "qid": "Q14495103",
+      "birthDate": "1995-10-09",
+      "clubs": [
+        "Ajax",
+        "Lyon",
+        "Fulham"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Kenny_Tete"
+    },
+    {
+      "id": "kevin-danso",
+      "name": "Kevin Danso",
+      "qid": "Q28868192",
+      "birthDate": "1998-09-19",
+      "clubs": [
+        "Augsburg",
+        "Augsburg",
+        "Southampton",
+        "Fortuna Düsseldorf",
+        "Augsburg",
+        "R.C. Lens",
+        "Augsburg",
+        "Tottenham Hotspur",
+        "Tottenham Hotspur",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Kevin_Danso"
+    },
+    {
+      "id": "kjell-scherpen",
+      "name": "Kjell Scherpen",
+      "qid": "Q42913004",
+      "birthDate": "2000-01-23",
+      "clubs": [
+        "FC Emmen",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Kjell_Scherpen"
+    },
+    {
+      "id": "konstantinos-tzolakis",
+      "name": "Konstantinos Tzolakis",
+      "qid": "Q67228775",
+      "birthDate": "2002-11-08",
+      "clubs": [
+        "Olympiacos",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Konstantinos_Tzolakis"
+    },
+    {
+      "id": "kristoffer-ajer",
+      "name": "Kristoffer Ajer",
+      "qid": "Q18157457",
+      "birthDate": "1998-04-17",
+      "clubs": [
+        "Celtic",
+        "Kilmarnock",
+        "Brentford"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Kristoffer_Ajer"
+    },
+    {
+      "id": "leif-davis",
+      "name": "Leif Davis",
+      "qid": "Q60194671",
+      "birthDate": "1999-12-31",
+      "clubs": [
+        "Ipswich Town",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Leif_Davis"
+    },
+    {
+      "id": "lewie-coyle",
+      "name": "Lewie Coyle",
+      "qid": "Q22003774",
+      "birthDate": "1995-10-15",
+      "clubs": [
+        "Leeds United",
+        "Harrogate Town",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Lewie_Coyle"
+    },
+    {
+      "id": "lucas-bergstrom",
+      "name": "Lucas Bergström",
+      "qid": "Q108044559",
+      "birthDate": "2002-09-05",
+      "clubs": [
+        "Chelsea",
+        "IF Brommapojkarna",
+        "Mallorca"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Lucas_Bergstr%C3%B6m"
+    },
+    {
+      "id": "lucas-herrington",
+      "name": "Lucas Herrington",
+      "qid": "Q133105064",
+      "birthDate": "2007-09-05",
+      "clubs": [
+        "Brisbane Roar",
+        "Colorado Rapids",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Lucas_Herrington"
+    },
+    {
+      "id": "lucas-stassin",
+      "name": "Lucas Stassin",
+      "qid": "Q105955387",
+      "birthDate": "2004-11-29",
+      "clubs": [
+        "K.V.C. Westerlo",
+        "Sevilla"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Lucas_Stassin"
+    },
+    {
+      "id": "lucien-agoume",
+      "name": "Lucien Agoumé",
+      "qid": "Q58494963",
+      "birthDate": "2002-02-09",
+      "clubs": [
+        "Inter Milan",
+        "Sevilla"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Lucien_Agoum%C3%A9"
+    },
+    {
+      "id": "lukas-nmecha",
+      "name": "Lukas Nmecha",
+      "qid": "Q39082413",
+      "birthDate": "1998-12-14",
+      "clubs": [
+        "R.S.C. Anderlecht",
+        "Preston North End",
+        "Manchester City",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Lukas_Nmecha"
+    },
+    {
+      "id": "luke-o-nien",
+      "name": "Luke O'Nien",
+      "qid": "Q16236417",
+      "birthDate": "1994-11-21",
+      "clubs": [
+        "Watford",
+        "Wealdstone",
+        "Wycombe Wanderers",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Luke_O'Nien"
+    },
+    {
+      "id": "luke-woolfenden",
+      "name": "Luke Woolfenden",
+      "qid": "Q35554570",
+      "birthDate": "1998-10-21",
+      "clubs": [
+        "Ipswich Town",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Luke_Woolfenden"
+    },
+    {
+      "id": "malick-fofana",
+      "name": "Malick Fofana",
+      "qid": "Q113133054",
+      "birthDate": "2005-03-31",
+      "clubs": [
+        "KAA Gent",
+        "Lyon",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Malick_Fofana"
+    },
+    {
+      "id": "malick-yalcouye",
+      "name": "Malick Yalcouyé",
+      "qid": "Q124734146",
+      "birthDate": "2005-11-18",
+      "clubs": [
+        "IFK Göteborg",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Malick_Yalcouy%C3%A9"
+    },
+    {
+      "id": "manu-fuster",
+      "name": "Manu Fuster",
+      "qid": "Q67888419",
+      "birthDate": "1997-10-22",
+      "clubs": [
+        "Albacete Balompié",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Manu_Fuster"
+    },
+    {
+      "id": "manu-sanchez",
+      "name": "Manu Sánchez",
+      "qid": "Q78515852",
+      "birthDate": "2000-08-24",
+      "clubs": [
+        "Atlético Madrid",
+        "Levante"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Manu_S%C3%A1nchez_(footballer%2C_born_2000)"
+    },
+    {
+      "id": "marash-kumbulla",
+      "name": "Marash Kumbulla",
+      "qid": "Q37282560",
+      "birthDate": "2000-02-08",
+      "clubs": [
+        "Verona",
+        "Roma",
+        "Sassuolo",
+        "RCD Espanyol de Barcelona",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Marash_Kumbulla"
+    },
+    {
+      "id": "marcelino-nunez",
+      "name": "Marcelino Núñez",
+      "qid": "Q87447048",
+      "birthDate": "2000-03-01",
+      "clubs": [
+        "Club Deportivo Universidad Católica",
+        "Norwich City",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Marcelino_N%C3%BA%C3%B1ez"
+    },
+    {
+      "id": "marcus-bettinelli",
+      "name": "Marcus Bettinelli",
+      "qid": "Q16200385",
+      "birthDate": "1992-05-24",
+      "clubs": [
+        "Fulham",
+        "Dartford",
+        "Accrington Stanley",
+        "Accrington Stanley",
+        "Middlesbrough",
+        "Chelsea",
+        "Manchester City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Bettinelli"
+    },
+    {
+      "id": "marcus-tavernier",
+      "name": "Marcus Tavernier",
+      "qid": "Q37996874",
+      "birthDate": "1999-03-22",
+      "clubs": [
+        "Middlesbrough",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Tavernier"
+    },
+    {
+      "id": "mark-travers",
+      "name": "Mark Travers",
+      "qid": "Q59913688",
+      "birthDate": "1999-05-18",
+      "clubs": [
+        "Shamrock Rovers",
+        "Everton"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Mark_Travers"
+    },
+    {
+      "id": "mateu-morey",
+      "name": "Mateu Morey",
+      "qid": "Q42427279",
+      "birthDate": "2000-03-02",
+      "clubs": [
+        "Borussia Dortmund",
+        "Mallorca",
+        "CD Manacor",
+        "Girona"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Mateu_Morey"
+    },
+    {
+      "id": "matt-grimes",
+      "name": "Matt Grimes",
+      "qid": "Q16236759",
+      "birthDate": "1995-07-15",
+      "clubs": [
+        "Exeter City",
+        "Swansea City",
+        "Blackburn Rovers",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Matt_Grimes"
+    },
+    {
+      "id": "matt-targett",
+      "name": "Matt Targett",
+      "qid": "Q18128628",
+      "birthDate": "1995-09-18",
+      "clubs": [
+        "Southampton",
+        "Fulham",
+        "Aston Villa",
+        "Newcastle United",
+        "Middlesbrough",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Matt_Targett"
+    },
+    {
+      "id": "max-aarons",
+      "name": "Max Aarons",
+      "qid": "Q56641599",
+      "birthDate": "2000-01-04",
+      "clubs": [
+        "Norwich City",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Max_Aarons"
+    },
+    {
+      "id": "melker-ellborg",
+      "name": "Melker Ellborg",
+      "qid": "Q74222613",
+      "birthDate": "2003-05-22",
+      "clubs": [
+        "Malmö FF",
+        "IFK Malmö Fotboll",
+        "IFK Berga",
+        "Trelleborgs FF",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Melker_Ellborg"
+    },
+    {
+      "id": "melvin-bard",
+      "name": "Melvin Bard",
+      "qid": "Q55865078",
+      "birthDate": "2000-11-06",
+      "clubs": [
+        "Lyon",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Melvin_Bard"
+    },
+    {
+      "id": "michael-svoboda",
+      "name": "Michael Svoboda",
+      "qid": "Q55813157",
+      "birthDate": "1998-10-15",
+      "clubs": [
+        "SV Schwechat",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Michael_Svoboda"
+    },
+    {
+      "id": "michael-zetterer",
+      "name": "Michael Zetterer",
+      "qid": "Q17124764",
+      "birthDate": "1995-07-12",
+      "clubs": [
+        "SpVgg Unterhaching",
+        "Werder Bremen",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Michael_Zetterer"
+    },
+    {
+      "id": "miguel-atienza",
+      "name": "Miguel Atienza",
+      "qid": "Q80962810",
+      "birthDate": "1999-05-27",
+      "clubs": [
+        "CF Fuenlabrada",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Miguel_Atienza"
+    },
+    {
+      "id": "miguel-narvaez",
+      "name": "Miguel Narváez",
+      "qid": "Q120763522",
+      "birthDate": "2002-04-29",
+      "clubs": [
+        "Club Deportivo Badajoz",
+        "Real Oviedo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Miguel_Narv%C3%A1ez"
+    },
+    {
+      "id": "milan-van-ewijk",
+      "name": "Milan van Ewijk",
+      "qid": "Q66124842",
+      "birthDate": "2000-09-08",
+      "clubs": [
+        "ADO Den Haag",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Milan_van_Ewijk"
+    },
+    {
+      "id": "mouctar-diakhaby",
+      "name": "Mouctar Diakhaby",
+      "qid": "Q26897360",
+      "birthDate": "1996-12-19",
+      "clubs": [
+        "Lyon",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Mouctar_Diakhaby"
+    },
+    {
+      "id": "nathan-collins",
+      "name": "Nathan Collins",
+      "qid": "Q63067287",
+      "birthDate": "2001-04-30",
+      "clubs": [
+        "Burnley",
+        "Brentford"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Nathan_Collins"
+    },
+    {
+      "id": "nicholas-opoku",
+      "name": "Nicholas Opoku",
+      "qid": "Q42907654",
+      "birthDate": "1997-08-11",
+      "clubs": [
+        "Udinese",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_Opoku"
+    },
+    {
+      "id": "nicolas-dominguez",
+      "name": "Nicolás Domínguez",
+      "qid": "Q29419531",
+      "birthDate": "1998-06-28",
+      "clubs": [
+        "Club Atlético Vélez Sarsfield",
+        "Nottingham Forest"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Dom%C3%ADnguez"
+    },
+    {
+      "id": "nicolo-savona",
+      "name": "Nicolò Savona",
+      "qid": "Q115751484",
+      "birthDate": "2003-03-19",
+      "clubs": [
+        "Juventus",
+        "Nottingham Forest"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Nicol%C3%B2_Savona"
+    },
+    {
+      "id": "noah-okafor",
+      "name": "Noah Okafor",
+      "qid": "Q55286732",
+      "birthDate": "2000-05-24",
+      "clubs": [
+        "FC Basel",
+        "Leeds United"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Noah_Okafor"
+    },
+    {
+      "id": "noah-sadiki",
+      "name": "Noah Sadiki",
+      "qid": "Q112112992",
+      "birthDate": "2004-12-17",
+      "clubs": [
+        "Royale Union Saint-Gilloise",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Noah_Sadiki"
+    },
+    {
+      "id": "nordi-mukiele",
+      "name": "Nordi Mukiele",
+      "qid": "Q20745071",
+      "birthDate": "1997-11-01",
+      "clubs": [
+        "Stade Lavallois",
+        "Montpellier Hérault Sport Club",
+        "RB Leipzig",
+        "Paris Saint-Germain",
+        "Bayer Leverkusen",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Nordi_Mukiele"
+    },
+    {
+      "id": "obed-vargas",
+      "name": "Obed Vargas",
+      "qid": "Q106778770",
+      "birthDate": "2005-08-05",
+      "clubs": [
+        "Seattle Sounders",
+        "Atlético Madrid"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Obed_Vargas"
+    },
+    {
+      "id": "olivier-boscagli",
+      "name": "Olivier Boscagli",
+      "qid": "Q19968607",
+      "birthDate": "1997-11-18",
+      "clubs": [
+        "Nice",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Olivier_Boscagli"
+    },
+    {
+      "id": "omar-alderete",
+      "name": "Omar Alderete",
+      "qid": "Q41800131",
+      "birthDate": "1996-12-26",
+      "clubs": [
+        "Club de Gimnasia y Esgrima La Plata",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Omar_Alderete"
+    },
+    {
+      "id": "orel-mangala",
+      "name": "Orel Mangala",
+      "qid": "Q26838752",
+      "birthDate": "1998-03-18",
+      "clubs": [
+        "R.S.C. Anderlecht",
+        "VfB Stuttgart",
+        "Getafe"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Orel_Mangala"
+    },
+    {
+      "id": "pablo-fornals",
+      "name": "Pablo Fornals",
+      "qid": "Q21027331",
+      "birthDate": "1996-02-22",
+      "clubs": [
+        "Málaga",
+        "Villarreal",
+        "West Ham United",
+        "Real Betis Balompié"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Fornals"
+    },
+    {
+      "id": "pablo-maffeo",
+      "name": "Pablo Maffeo",
+      "qid": "Q22694710",
+      "birthDate": "1997-07-12",
+      "clubs": [
+        "Manchester City",
+        "Girona",
+        "Girona",
+        "VfB Stuttgart",
+        "Girona",
+        "Sociedad Deportiva Huesca",
+        "Mallorca",
+        "Mallorca",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Maffeo"
+    },
+    {
+      "id": "paddy-mcnair",
+      "name": "Paddy McNair",
+      "qid": "Q18142105",
+      "birthDate": "1995-04-27",
+      "clubs": [
+        "Manchester United",
+        "San Diego FC",
+        "Sunderland",
+        "Middlesbrough",
+        "West Bromwich Albion",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Paddy_McNair"
+    },
+    {
+      "id": "pathe-ciss",
+      "name": "Pathé Ciss",
+      "qid": "Q67089591",
+      "birthDate": "1994-03-16",
+      "clubs": [
+        "CF Fuenlabrada",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Path%C3%A9_Ciss"
+    },
+    {
+      "id": "patrick-soko",
+      "name": "Patrick Soko",
+      "qid": "Q34345393",
+      "birthDate": "1997-10-31",
+      "clubs": [
+        "Atlas",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Soko"
+    },
+    {
+      "id": "paulo-gazzaniga",
+      "name": "Paulo Gazzaniga",
+      "qid": "Q93578",
+      "birthDate": "1992-01-02",
+      "clubs": [
+        "Gillingham",
+        "Southampton",
+        "Rayo Vallecano",
+        "Tottenham Hotspur",
+        "Girona"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Paulo_Gazzaniga"
+    },
+    {
+      "id": "pepelu",
+      "name": "Pepelu",
+      "qid": "Q22007369",
+      "birthDate": "1998-08-11",
+      "clubs": [
+        "Levante",
+        "Valencia"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Pepelu"
+    },
+    {
+      "id": "portu",
+      "name": "Portu",
+      "qid": "Q15917247",
+      "birthDate": "1992-05-21",
+      "clubs": [
+        "Valencia",
+        "Girona"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Portu"
+    },
+    {
+      "id": "promise-david",
+      "name": "Promise David",
+      "qid": "Q112988067",
+      "birthDate": "2001-07-03",
+      "clubs": [
+        "Royale Union Saint-Gilloise",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Promise_David"
+    },
+    {
+      "id": "randy-nteka",
+      "name": "Randy Nteka",
+      "qid": "Q65160117",
+      "birthDate": "1997-01-01",
+      "clubs": [
+        "CF Fuenlabrada",
+        "Rayo Vallecano"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Randy_Nteka"
+    },
+    {
+      "id": "rayan",
+      "name": "Rayan",
+      "qid": "Q115937989",
+      "birthDate": "2006-08-03",
+      "clubs": [
+        "CR Vasco da Gama",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Rayan_(footballer%2C_born_2006)"
+    },
+    {
+      "id": "rayan-ait-nouri",
+      "name": "Rayan Aït-Nouri",
+      "qid": "Q50825738",
+      "birthDate": "2001-06-06",
+      "clubs": [
+        "Wolves",
+        "Manchester City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Rayan_A%C3%AFt-Nouri"
+    },
+    {
+      "id": "reinildo-mandava",
+      "name": "Reinildo Mandava",
+      "qid": "Q24451748",
+      "birthDate": "1994-01-21",
+      "clubs": [
+        "AD Fafe",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Reinildo_Mandava"
+    },
+    {
+      "id": "remi-matthews",
+      "name": "Remi Matthews",
+      "qid": "Q21061926",
+      "birthDate": "1994-02-10",
+      "clubs": [
+        "Norwich City",
+        "Burton Albion",
+        "Doncaster Rovers",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Remi_Matthews"
+    },
+    {
+      "id": "robin-roefs",
+      "name": "Robin Roefs",
+      "qid": "Q122789696",
+      "birthDate": "2003-01-17",
+      "clubs": [
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Robin_Roefs"
+    },
+    {
+      "id": "roger-brugue",
+      "name": "Roger Brugué",
+      "qid": "Q42379487",
+      "birthDate": "1996-11-04",
+      "clubs": [
+        "Gimnàstic de Tarragona",
+        "UE Figueres",
+        "Levante"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Roger_Brugu%C3%A9"
+    },
+    {
+      "id": "romaine-mundle",
+      "name": "Romaine Mundle",
+      "qid": "Q121032499",
+      "birthDate": "2003-04-24",
+      "clubs": [
+        "Standard Liège",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Romaine_Mundle"
+    },
+    {
+      "id": "ruben-pena",
+      "name": "Rubén Peña",
+      "qid": "Q7376517",
+      "birthDate": "1992-07-18",
+      "clubs": [
+        "Real Ávila",
+        "Real Valladolid",
+        "CD Albacete",
+        "SD Eibar",
+        "Villarreal",
+        "Leganés"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Pe%C3%B1a"
+    },
+    {
+      "id": "ryan-christie",
+      "name": "Ryan Christie",
+      "qid": "Q16236700",
+      "birthDate": "1995-02-22",
+      "clubs": [
+        "Inverness Caledonian Thistle",
+        "Celtic",
+        "Inverness Caledonian Thistle",
+        "Aberdeen",
+        "Aberdeen",
+        "Bournemouth"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Christie"
+    },
+    {
+      "id": "ryan-giles",
+      "name": "Ryan Giles",
+      "qid": "Q59914064",
+      "birthDate": "2000-01-26",
+      "clubs": [
+        "Wolves",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Giles"
+    },
+    {
+      "id": "ryan-sessegnon",
+      "name": "Ryan Sessegnon",
+      "qid": "Q26250297",
+      "birthDate": "2000-05-18",
+      "clubs": [
+        "Tottenham Hotspur",
+        "Fulham"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Sessegnon"
+    },
+    {
+      "id": "ryan-yates",
+      "name": "Ryan Yates",
+      "qid": "Q28794002",
+      "birthDate": "1997-11-21",
+      "clubs": [
+        "Shrewsbury Town",
+        "Barrow",
+        "Nottingham Forest"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Ryan_Yates"
+    },
+    {
+      "id": "sandro-ramirez",
+      "name": "Sandro Ramírez",
+      "qid": "Q18112619",
+      "birthDate": "1995-07-09",
+      "clubs": [
+        "Barcelona",
+        "Valencia",
+        "Real Valladolid",
+        "Sociedad Deportiva Huesca",
+        "Everton",
+        "Sevilla",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Sandro_Ram%C3%ADrez"
+    },
+    {
+      "id": "santi-comesana",
+      "name": "Santi Comesaña",
+      "qid": "Q26743343",
+      "birthDate": "1996-10-05",
+      "clubs": [
+        "Rayo Vallecano",
+        "Villarreal"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Santi_Comesa%C3%B1a"
+    },
+    {
+      "id": "santiago-mourino",
+      "name": "Santiago Mouriño",
+      "qid": "Q116863669",
+      "birthDate": "2002-02-13",
+      "clubs": [
+        "Racing Club de Montevideo",
+        "Atlético Madrid",
+        "Real Zaragoza",
+        "Alavés",
+        "Villarreal"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Santiago_Mouri%C3%B1o"
+    },
+    {
+      "id": "sebastian-caceres",
+      "name": "Sebastián Cáceres",
+      "qid": "Q58011140",
+      "birthDate": "1999-08-18",
+      "clubs": [
+        "Liverpool F.C. (Montevideo)",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_C%C3%A1ceres"
+    },
+    {
+      "id": "semi-ajayi",
+      "name": "Semi Ajayi",
+      "qid": "Q21592164",
+      "birthDate": "1993-11-09",
+      "clubs": [
+        "Charlton Athletic",
+        "Dartford",
+        "Arsenal",
+        "Cardiff City",
+        "Cardiff City",
+        "AFC Wimbledon",
+        "Crewe Alexandra",
+        "Rotherham United",
+        "Rotherham United",
+        "West Bromwich Albion",
+        "Hull City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Semi_Ajayi"
+    },
+    {
+      "id": "sepp-van-den-berg",
+      "name": "Sepp van den Berg",
+      "qid": "Q50398907",
+      "birthDate": "2001-12-20",
+      "clubs": [
+        "Liverpool",
+        "Brentford"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Sepp_van_den_Berg"
+    },
+    {
+      "id": "simon-moore",
+      "name": "Simon Moore",
+      "qid": "Q7519380",
+      "birthDate": "1990-05-19",
+      "clubs": [
+        "Farnborough",
+        "Brentford",
+        "Basingstoke Town",
+        "Cardiff City",
+        "Bristol City",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Simon_Moore_(footballer)"
+    },
+    {
+      "id": "steven-benda",
+      "name": "Steven Benda",
+      "qid": "Q70276774",
+      "birthDate": "1998-10-01",
+      "clubs": [
+        "Millwall",
+        "Fulham",
+        "Feyenoord",
+        "Swindon Town",
+        "Nottingham Forest"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Steven_Benda"
+    },
+    {
+      "id": "taisei-miyashiro",
+      "name": "Taisei Miyashiro",
+      "qid": "Q52320157",
+      "birthDate": "2000-05-26",
+      "clubs": [
+        "Kawasaki Frontale",
+        "Renofa Yamaguchi",
+        "Sagan Tosu",
+        "Tokushima Vortis",
+        "Vissel Kobe",
+        "Las Palmas"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Taisei_Miyashiro"
+    },
+    {
+      "id": "taiwo-awoniyi",
+      "name": "Taiwo Awoniyi",
+      "qid": "Q20932574",
+      "birthDate": "1997-08-12",
+      "clubs": [
+        "FSV Frankfurt",
+        "Liverpool",
+        "N.E.C.",
+        "Royal Excel Mouscron",
+        "KAA Gent",
+        "Royal Excel Mouscron",
+        "Mainz 05",
+        "Union Berlin",
+        "Nottingham Forest",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Taiwo_Awoniyi"
+    },
+    {
+      "id": "tatsuhiro-sakamoto",
+      "name": "Tatsuhiro Sakamoto",
+      "qid": "Q62085112",
+      "birthDate": "1996-10-22",
+      "clubs": [
+        "KV Oostende",
+        "KV Oostende",
+        "Montedio Yamagata",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Tatsuhiro_Sakamoto"
+    },
+    {
+      "id": "taylor-harwood-bellis",
+      "name": "Taylor Harwood-Bellis",
+      "qid": "Q68485418",
+      "birthDate": "2002-01-30",
+      "clubs": [
+        "R.S.C. Anderlecht",
+        "Manchester City",
+        "Aston Villa"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Taylor_Harwood-Bellis"
+    },
+    {
+      "id": "thomas-meunier",
+      "name": "Thomas Meunier",
+      "qid": "Q2036160",
+      "birthDate": "1991-09-12",
+      "clubs": [
+        "R.E. Virton",
+        "Club Brugge K.V.",
+        "Paris Saint-Germain",
+        "Borussia Dortmund",
+        "Trabzonspor",
+        "Lille",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Meunier"
+    },
+    {
+      "id": "tom-king",
+      "name": "Tom King",
+      "qid": "Q27139397",
+      "birthDate": "1995-03-09",
+      "clubs": [
+        "Stevenage",
+        "Everton"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Tom_King_(footballer%2C_born_1995)"
+    },
+    {
+      "id": "valentin-barco",
+      "name": "Valentín Barco",
+      "qid": "Q107542811",
+      "birthDate": "2004-07-23",
+      "clubs": [
+        "Strasbourg",
+        "Chelsea"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Valent%C3%ADn_Barco"
+    },
+    {
+      "id": "walter-benitez",
+      "name": "Walter Benítez",
+      "qid": "Q17064018",
+      "birthDate": "1993-01-19",
+      "clubs": [
+        "Quilmes Atlético Club",
+        "Nice",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Walter_Ben%C3%ADtez_(footballer)"
+    },
+    {
+      "id": "will-hughes",
+      "name": "Will Hughes",
+      "qid": "Q133920",
+      "birthDate": "1995-04-17",
+      "clubs": [
+        "Derby County",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Will_Hughes"
+    },
+    {
+      "id": "williot-swedberg",
+      "name": "Williot Swedberg",
+      "qid": "Q107485012",
+      "birthDate": "2004-02-01",
+      "clubs": [
+        "Hammarby Talang FF",
+        "IK Frej",
+        "Hammarby Fotboll",
+        "Celta Vigo"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Williot_Swedberg"
+    },
+    {
+      "id": "wilson-isidor",
+      "name": "Wilson Isidor",
+      "qid": "Q58484930",
+      "birthDate": "2000-08-27",
+      "clubs": [
+        "Monaco",
+        "Stade Lavallois",
+        "Sunderland"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Wilson_Isidor"
+    },
+    {
+      "id": "yann-gboho",
+      "name": "Yann Gboho",
+      "qid": "Q66107406",
+      "birthDate": "2001-01-14",
+      "clubs": [
+        "Rennes",
+        "SBV Vitesse",
+        "Coventry City"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Yann_Gboho"
+    },
+    {
+      "id": "zadok-yohanna",
+      "name": "Zadok Yohanna",
+      "qid": "Q135491767",
+      "birthDate": "2007-06-29",
+      "clubs": [
+        "AIK Fotboll",
+        "Brighton & Hove Albion"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Zadok_Yohanna"
+    },
+    {
+      "id": "zaid-romero",
+      "name": "Zaid Romero",
+      "qid": "Q92550871",
+      "birthDate": "1999-12-15",
+      "clubs": [
+        "Godoy Cruz Antonio Tomba",
+        "Getafe"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Zaid_Romero"
+    },
+    {
+      "id": "zavier-gozo",
+      "name": "Zavier Gozo",
+      "qid": "Q123090257",
+      "birthDate": "2007-03-22",
+      "clubs": [
+        "Real Salt Lake",
+        "Crystal Palace"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Zavier_Gozo"
+    },
+    {
+      "id": "zian-flemming",
+      "name": "Zian Flemming",
+      "qid": "Q40451970",
+      "birthDate": "1998-08-01",
+      "clubs": [
+        "Ajax",
+        "Ipswich Town"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Zian_Flemming"
+    },
+    {
+      "id": "zito-luvumbo",
+      "name": "Zito Luvumbo",
+      "qid": "Q63398562",
+      "birthDate": "2002-03-09",
+      "clubs": [
+        "Clube Desportivo Primeiro de Agosto",
+        "Mallorca"
+      ],
+      "honours": 0,
+      "wikipedia": "https://en.wikipedia.org/wiki/Zito_Luvumbo"
+    }
+  ]
+}

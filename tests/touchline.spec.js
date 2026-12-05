@@ -28,12 +28,18 @@ test.describe('Touchline coverage', () => {
   });
 
   test('basic squad identities are navigable but noindex', async ({ page }) => {
-    await page.goto('/players/squad-arsenal-illan-meslier');
+    await page.goto('/players/squad-arsenal-marcell-washington');
     await waitForApp(page);
-    await expect(page.locator('h1')).toContainText('Illan Meslier');
+    await expect(page.locator('h1')).toContainText('Marcell Washington');
     await expect(page.getByText(/Squad identity · basic record/i).first()).toBeVisible();
     const robots = await page.locator('meta[name="robots"]').getAttribute('content');
     expect(robots).toContain('noindex');
+  });
+
+  test('all recorded heights are plausible centimetre values', () => {
+    const data = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
+    const invalid = data.players.filter((player) => player.heightCm != null && (player.heightCm < 140 || player.heightCm > 230));
+    expect(invalid).toEqual([]);
   });
 
   test('commercial-safe data withholds official squads and overlays', () => {

@@ -50,7 +50,7 @@ const players = DATA.players.map((player) => {
     position: Boolean(player.role),
     birth: Boolean(player.birthDate || player.birthYear),
     career: (player.spells || []).filter((spell) => spell.start).length >= 2,
-    statistics: Boolean(stats),
+    statistics: Boolean(stats || overlay),
     portrait: Boolean(portrait?.file),
     honours: (player.honours || []).length > 0,
     officialOverlay: Boolean(overlay),
@@ -66,10 +66,10 @@ const basicRecords = basicPlayers.map((player) => {
     position: Boolean(player.role),
     birth: Boolean(player.birthDate || player.birthYear),
     career: false,
-    statistics: false,
+    statistics: Boolean(STATS.players[player.id] || VERIFIED.players[player.id]),
     portrait: false,
     honours: false,
-    officialOverlay: false,
+    officialOverlay: Boolean(VERIFIED.players[player.id]),
   };
   const club = clubById.get(player.lastClubId);
   return { id: player.id, name: player.name, fields, full: false, level: 'basic', missing: Object.entries(fields).filter(([, value]) => !value).map(([key]) => key), clubCount: 1, club: club?.name || null, league: club?.leagueName || null, sourceType: 'official squad roster' };
@@ -129,6 +129,8 @@ const report = {
     missingBirth: allPlayerRecords.filter((player) => !player.fields.birth).length,
     missingHonours: allPlayerRecords.filter((player) => !player.fields.honours).length,
     withOfficialOverlay: players.filter((player) => player.fields.officialOverlay).length,
+    basicWithStatistics: basicRecords.filter((player) => player.fields.statistics).length,
+    basicWithOfficialOverlay: basicRecords.filter((player) => player.fields.officialOverlay).length,
     missingDatedCareer: allPlayerRecords.filter((player) => !player.fields.career).length,
     coreMissingPortrait: players.filter((player) => !player.fields.portrait).length,
     basicMissingPortrait: basicRecords.length,
@@ -200,6 +202,7 @@ const lines = [
   `- Basic identities missing birth date/year: **${report.players.basicMissingBirth}**`,
   `- Core missing dated career: **${report.players.coreMissingDatedCareer}**`,
   `- Basic identities without a dated career: **${report.players.basicMissingDatedCareer}**`,
+  `- Basic identities with a statistics source: **${report.players.basicWithStatistics}**`,
   `- With official overlay: **${report.players.withOfficialOverlay}**`,
   '',
   '## Club profiles',

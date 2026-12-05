@@ -40,6 +40,8 @@ function escapeXml(value) {
 async function main() {
   await fs.access(DIST);
   execFileSync(process.execPath, ['scripts/build-routes.mjs'], { stdio: 'inherit' });
+  execFileSync(process.execPath, ['scripts/build-layout-index.mjs'], { stdio: 'inherit' });
+  execFileSync(process.execPath, ['scripts/build-player-stats-shards.mjs'], { stdio: 'inherit' });
   const routeData = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/routes.json'), 'utf8'));
   const routes = routeData.routes;
 

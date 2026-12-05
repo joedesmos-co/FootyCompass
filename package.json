@@ -34,7 +34,12 @@
     "build:commercial-safe": "node scripts/build-commercial-safe.mjs",
     "data:layout-index": "node scripts/build-layout-index.mjs",
     "data:stats:all": "node scripts/import-player-stats.mjs --all",
-    "data:stats-shards": "node scripts/build-player-stats-shards.mjs"
+    "data:stats-shards": "node scripts/build-player-stats-shards.mjs",
+    "data:resolve-squads-dob": "node scripts/resolve-squad-players-dob.mjs",
+    "data:generate-enriched-seeds": "node scripts/generate-enriched-squad-seeds.mjs",
+    "data:merge-enriched": "node scripts/merge-enriched-squad.mjs",
+    "data:link-enriched": "node scripts/link-enriched-squad.mjs",
+    "data:current-league": "node scripts/apply-current-league.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",

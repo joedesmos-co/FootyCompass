@@ -32,7 +32,7 @@ for (const [clubId, squad] of Object.entries(SQUADS.clubs || {})) {
       basic += 1;
       missingPortrait += 1;
       missingCareer += 1;
-      missingStats += 1;
+      missingStats += VERIFIED.players?.[entry.playerId] ? 0 : 1;
       continue;
     }
     if (!core) continue;

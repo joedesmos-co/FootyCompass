@@ -12,9 +12,11 @@ const server = await createServer({ server: { middlewareMode: true }, appType: '
 try {
   const mod = await server.ssrLoadModule('/src/lib/playerStats.js');
   const dataset = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
+  const squadProfiles = JSON.parse(fs.readFileSync('src/data/squadProfiles.json', 'utf8'));
   const buckets = new Map();
   let withStats = 0;
-  for (const player of dataset.players) {
+  const allPlayers = [...dataset.players, ...Object.values(squadProfiles.players || {})];
+  for (const player of allPlayers) {
     const stats = mod.getPlayerStats(player.id);
     if (!stats) continue;
     const letter = /^[a-z]/.test(player.id[0]) ? player.id[0] : 'other';

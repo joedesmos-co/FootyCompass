@@ -6,7 +6,7 @@ The site treated a player’s latest recorded season club as if it were a curren
 
 ## Current model
 
-- `src/data/currentSquads.json` contains **dated, official current squads** for **60 clubs**. The career register now holds **956 player profiles**; **740 squad entries (39.3%)** link directly to one.
+- `src/data/currentSquads.json` contains **dated, official current squads** for **60 clubs**. The career register now holds **1,176 core player profiles**; **960 squad entries (51.0%)** link directly to one, and the remaining **924** are labelled basic identities.
 - Every club entry stores a source id, retrieval date, coverage label and the official source URL.
 - A player is shown as current only when the official squad page lists them.
 - `src/lib/squads.js` exposes the current-squad lookup, the player’s verified current club, former players and curated legends.

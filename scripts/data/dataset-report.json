@@ -1,17 +1,17 @@
 {
   "stats": {
-    "players": 956,
-    "clubs": 955,
+    "players": 1176,
+    "clubs": 1057,
     "leagues": 12,
-    "supportedClubs": 274,
-    "playersWithDatedSpells": 920,
-    "playersWithFourPlusClubs": 560,
-    "totalClubSpells": 4252,
+    "supportedClubs": 303,
+    "playersWithDatedSpells": 1054,
+    "playersWithFourPlusClubs": 615,
+    "totalClubSpells": 4847,
     "womenPlayers": 35,
-    "droppedPlayers": 3,
-    "overlappingSpells": 1009,
+    "droppedPlayers": 210,
+    "overlappingSpells": 1114,
     "excludedSpells": 3,
-    "generatedAt": "2026-12-04T14:03:13.587Z",
+    "generatedAt": "2026-12-05T02:16:36.838Z",
     "retrievedAt": "2026-11-29"
   },
   "unresolved": [],
@@ -32,6 +32,1248 @@
       "id": "naomi-girma",
       "name": "Naomi Girma",
       "qid": "Q97735799",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "abdoul-ouattara",
+      "name": "Abdoul Ouattara",
+      "qid": "Q131366878",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "aboubacar-bassinga",
+      "name": "Aboubacar Bassinga",
+      "qid": "Q124179501",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "aboubaka-soumahoro",
+      "name": "Aboubaka Soumahoro",
+      "qid": "Q129007959",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "adam-arvelo",
+      "name": "Adam Arvelo",
+      "qid": "Q134964729",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "adrian-de-la-fuente",
+      "name": "Adrián de la Fuente",
+      "qid": "Q59915026",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "adrian-molina",
+      "name": "Adrián Molina",
+      "qid": "Q140602711",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "adrian-rodriguez",
+      "name": "Adrián Rodríguez",
+      "qid": "Q141777507",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "aisar-ahmed-ahmed",
+      "name": "Aisar Ahmed Ahmed",
+      "qid": "Q116957806",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alassane-diatta",
+      "name": "Alassane Diatta",
+      "qid": "Q137925729",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alberto-moleiro",
+      "name": "Alberto Moleiro",
+      "qid": "Q108108918",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alex-borto",
+      "name": "Alex Borto",
+      "qid": "Q141321320",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alex-calatrava-torrado",
+      "name": "Álex Calatrava Torrado",
+      "qid": "Q118136957",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alex-lebarbier",
+      "name": "Alex Lebarbier",
+      "qid": "Q135901181",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alex-sala",
+      "name": "Álex Sala",
+      "qid": "Q109760874",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alex-scott",
+      "name": "Alex Scott",
+      "qid": "Q106778648",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alex-suarez",
+      "name": "Álex Suárez",
+      "qid": "Q64877117",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alex-toth",
+      "name": "Alex Tóth",
+      "qid": "Q125570083",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alexis-ciria",
+      "name": "Alexis Ciria",
+      "qid": "Q140697773",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alvaro-valles",
+      "name": "Álvaro Valles",
+      "qid": "Q71333269",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "alysson",
+      "name": "Alysson",
+      "qid": "Q127257240",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "andres-antanon",
+      "name": "Andrés Antañón",
+      "qid": "Q135900851",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "andres-campos",
+      "name": "Andrés Campos",
+      "qid": "Q135155621",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "andres-garcia",
+      "name": "Andrés García",
+      "qid": "Q116265572",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "andres-lopez-gallo",
+      "name": "Andrés López Gallo",
+      "qid": "Q110156344",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "andres-rodriguez",
+      "name": "Andrés Rodríguez",
+      "qid": "Q140753334",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "andrey-santos",
+      "name": "Andrey Santos",
+      "qid": "Q106171073",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "angel-fortuno",
+      "name": "Ángel Fortuño",
+      "qid": "Q131319730",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "antonio-silva",
+      "name": "António Silva",
+      "qid": "Q111962649",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "arnau-puigmal",
+      "name": "Arnau Puigmal",
+      "qid": "Q107491244",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "arouna-sangante",
+      "name": "Arouna Sangante",
+      "qid": "Q106860345",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "aurele-amenda",
+      "name": "Aurèle Amenda",
+      "qid": "Q111805882",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "benjamin-fredrick",
+      "name": "Benjamin Fredrick",
+      "qid": "Q118957173",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "bobby-thomas",
+      "name": "Bobby Thomas",
+      "qid": "Q97059250",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "braiden-graham",
+      "name": "Braiden Graham",
+      "qid": "Q123554514",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "brian-farinas",
+      "name": "Brian Fariñas",
+      "qid": "Q122175057",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "brian-madjo",
+      "name": "Brian Madjo",
+      "qid": "Q133462797",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "caleb-kporha",
+      "name": "Caleb Kporha",
+      "qid": "Q131109014",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "callum-olusesi",
+      "name": "Callum Olusesi",
+      "qid": "Q131573499",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "carl-rushworth",
+      "name": "Carl Rushworth",
+      "qid": "Q107985580",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "carlos-espi",
+      "name": "Carlos Espí",
+      "qid": "Q124636010",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "carlos-macia",
+      "name": "Carlos Maciá",
+      "qid": "Q137690915",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "cesar-tarrega",
+      "name": "César Tárrega",
+      "qid": "Q110268348",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "chris-rigg",
+      "name": "Chris Rigg",
+      "qid": "Q116077683",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "cristian-rivero",
+      "name": "Cristian Rivero",
+      "qid": "Q99539115",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "dani-cardenas",
+      "name": "Dani Cárdenas",
+      "qid": "Q98815421",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "dani-martinez",
+      "name": "Dani Martínez",
+      "qid": "Q139785191",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "dani-requena",
+      "name": "Dani Requena",
+      "qid": "Q118903035",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "daniel-luna",
+      "name": "Daniel Luna",
+      "qid": "Q63043278",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "david-lopez",
+      "name": "David López",
+      "qid": "Q124338531",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "davinchi",
+      "name": "Davinchi",
+      "qid": "Q135206724",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "dean-benamar",
+      "name": "Dean Benamar",
+      "qid": "Q137452927",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "dermot-mee",
+      "name": "Dermot Mee",
+      "qid": "Q134080600",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ebrima-tunkara",
+      "name": "Ebrima Tunkara",
+      "qid": "Q134463474",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "eder-aller",
+      "name": "Eder Aller",
+      "qid": "Q136379950",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "elias-romero",
+      "name": "Elías Romero",
+      "qid": "Q141106382",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ellery-balcombe",
+      "name": "Ellery Balcombe",
+      "qid": "Q104761621",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ellis-simms",
+      "name": "Ellis Simms",
+      "qid": "Q105062238",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "emersonn",
+      "name": "Emersonn",
+      "qid": "Q117089936",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "enzo-perez",
+      "name": "Enzo Pérez",
+      "qid": "Q141106548",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "facundo-bernal",
+      "name": "Facundo Bernal",
+      "qid": "Q111070073",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "felix-correia",
+      "name": "Félix Correia",
+      "qid": "Q66058411",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "femi-azeez",
+      "name": "Femi Azeez",
+      "qid": "Q105789835",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "floyd-samba",
+      "name": "Floyd Samba",
+      "qid": "Q139889492",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "fran-gonzalez",
+      "name": "Fran González",
+      "qid": "Q122724434",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "fran-perez",
+      "name": "Fran Pérez",
+      "qid": "Q113690540",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "gabri-valero",
+      "name": "Gabri Valero",
+      "qid": "Q140692650",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "gabriel-slonina",
+      "name": "Gabriel Slonina",
+      "qid": "Q86218147",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "george-king",
+      "name": "George King",
+      "qid": "Q137661948",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "giovanni-bonfanti",
+      "name": "Giovanni Bonfanti",
+      "qid": "Q124167179",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "guille-fernandez",
+      "name": "Guille Fernández",
+      "qid": "Q123053457",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "guillem-victor",
+      "name": "Guillem Víctor",
+      "qid": "Q141496719",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "gustavo-nunes",
+      "name": "Gustavo Nunes",
+      "qid": "Q125179502",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "habib-diarra",
+      "name": "Habib Diarra",
+      "qid": "Q108924143",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "harrison-armstrong",
+      "name": "Harrison Armstrong",
+      "qid": "Q129702132",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "harry-amass",
+      "name": "Harry Amass",
+      "qid": "Q119971486",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "harvey-davies",
+      "name": "Harvey Davies",
+      "qid": "Q115145113",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "hayden-hackney",
+      "name": "Hayden Hackney",
+      "qid": "Q104764328",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "hugo-alvarez",
+      "name": "Hugo Álvarez",
+      "qid": "Q109250855",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "hugo-gonzalez",
+      "name": "Hugo González",
+      "qid": "Q121610335",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ibrahim-osman",
+      "name": "Ibrahim Osman",
+      "qid": "Q117350353",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ibrahima-sow",
+      "name": "Ibrahima Sow",
+      "qid": "Q124052882",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ifeanyi-ndukwe",
+      "name": "Ifeanyi Ndukwe",
+      "qid": "Q135583601",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "iker-cordoba",
+      "name": "Iker Córdoba",
+      "qid": "Q131436813",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "illia-voloshyn",
+      "name": "Illia Voloshyn",
+      "qid": "Q129265429",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "inaki-gonzalez",
+      "name": "Iñaki González",
+      "qid": "Q124295566",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "isaac-romero",
+      "name": "Isaac Romero",
+      "qid": "Q124256126",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ivan-corralejo",
+      "name": "Iván Corralejo",
+      "qid": "Q138451732",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ivan-medina",
+      "name": "Iván Medina",
+      "qid": "Q141593061",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ivan-morante",
+      "name": "Iván Morante",
+      "qid": "Q113147159",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "izan-gonzalez",
+      "name": "Izan González",
+      "qid": "Q137907177",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jack-fletcher",
+      "name": "Jack Fletcher",
+      "qid": "Q129631946",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jack-hinshelwood",
+      "name": "Jack Hinshelwood",
+      "qid": "Q118791841",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jaidon-anthony",
+      "name": "Jaidon Anthony",
+      "qid": "Q103417114",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "james-mcatee",
+      "name": "James McAtee",
+      "qid": "Q108653498",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "james-mcconnell",
+      "name": "James McConnell",
+      "qid": "Q118767830",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "james-wright",
+      "name": "James Wright",
+      "qid": "Q130279495",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jan-paul-van-hecke",
+      "name": "Jan Paul van Hecke",
+      "qid": "Q66828825",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jan-peries",
+      "name": "Jan Peries",
+      "qid": "Q141990130",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jannik-schuster",
+      "name": "Jannik Schuster",
+      "qid": "Q123149162",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "javi-navarro",
+      "name": "Javier Navarro Jiménez",
+      "qid": "Q139374678",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "javier-bonar",
+      "name": "Javier Boñar",
+      "qid": "Q114834222",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jaydan-kamason",
+      "name": "Jaydan Kamason",
+      "qid": "Q134017281",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jaydee-canvot",
+      "name": "Jaydee Canvot",
+      "qid": "Q129404148",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jayden-lienou",
+      "name": "Jayden Lienou",
+      "qid": "Q140047230",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jeremia-recoba",
+      "name": "Jeremía Recoba",
+      "qid": "Q124286804",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jesse-bisiwu",
+      "name": "Jessi Bisiwu",
+      "qid": "Q125822693",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "joao-gomes",
+      "name": "João Victor Gomes da Silva",
+      "qid": "Q103312425",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jocelin-ta-bi",
+      "name": "Jocelin Ta Bi",
+      "qid": "Q137796970",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "john-victor",
+      "name": "John Victor",
+      "qid": "Q66685965",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jordi-pesquer",
+      "name": "Jordi Pesquer",
+      "qid": "Q140960933",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jorge-castillo",
+      "name": "Jorge Castillo",
+      "qid": "Q142063289",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jorge-dominguez",
+      "name": "Jorge Domínguez",
+      "qid": "Q139892525",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jose-angel-carmona",
+      "name": "José Ángel Carmona",
+      "qid": "Q111220958",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "josep-cerda",
+      "name": "Josep Cerdà",
+      "qid": "Q135215984",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "joshua-sonni-lambie",
+      "name": "Joshua Sonni-Lambie",
+      "qid": "Q142063312",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "jozhua-vertrouwd",
+      "name": "Jozhua Vertrouwd",
+      "qid": "Q111609883",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "juan-iglesias",
+      "name": "Juan Iglesias",
+      "qid": "Q104602884",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "julio-diaz",
+      "name": "Julio Díaz",
+      "qid": "Q128123377",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "justin-de-haas",
+      "name": "Justin de Haas",
+      "qid": "Q57457070",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "kasey-mcateer",
+      "name": "Kasey McAteer",
+      "qid": "Q110086287",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "kaye-furo",
+      "name": "Kaye Furo",
+      "qid": "Q121602801",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "kayne-van-oevelen",
+      "name": "Kayne van Oevelen",
+      "qid": "Q122839844",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "kevin",
+      "name": "Kevin",
+      "qid": "Q110056642",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "kevin-schade",
+      "name": "Kevin Schade",
+      "qid": "Q103845834",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "lalo-aguilar",
+      "name": "Lalo Aguilar",
+      "qid": "Q117327682",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "lass-kourouma",
+      "name": "Lass Kourouma",
+      "qid": "Q126595830",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "lewis-koumas",
+      "name": "Lewis Koumas",
+      "qid": "Q118725657",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "logan-evans-costa",
+      "name": "Logan Costa",
+      "qid": "Q110184199",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "loum-tchaouna",
+      "name": "Loum Tchaouna",
+      "qid": "Q108703725",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "luca-gunter",
+      "name": "Luca Gunter",
+      "qid": "Q140472015",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "luca-netz",
+      "name": "Luca Netz",
+      "qid": "Q96678379",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "luis-orejuela",
+      "name": "Luis Orejuela",
+      "qid": "Q139846069",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "luiz-junior",
+      "name": "Luiz Lúcio Reis Júnior",
+      "qid": "Q102410529",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "luke-chambers",
+      "name": "Luke Chambers",
+      "qid": "Q112791108",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "mahdi-nicoll-jazuli",
+      "name": "Mahdi Nicoll-Jazuli",
+      "qid": "Q136678208",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "mamadou-sangare",
+      "name": "Mamadou Sangaré",
+      "qid": "Q99296828",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "manu-bueno",
+      "name": "Manu Bueno",
+      "qid": "Q118744483",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "manu-gonzalez",
+      "name": "Manu González",
+      "qid": "Q140602712",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "manuel-angel",
+      "name": "Manuel Ángel",
+      "qid": "Q119454675",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "marco-esteban",
+      "name": "Marco Esteban",
+      "qid": "Q124300322",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "marcos-navarro",
+      "name": "Marcos Navarro",
+      "qid": "Q121864792",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "mario-martin",
+      "name": "Mario Martín",
+      "qid": "Q115152735",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "marli-salmon",
+      "name": "Marli Salmon",
+      "qid": "Q135615356",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "martin-satriano",
+      "name": "Martín Satriano",
+      "qid": "Q108198513",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "merlin-rohl",
+      "name": "Merlin Röhl",
+      "qid": "Q99752352",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "michael-kayode",
+      "name": "Michael Kayode",
+      "qid": "Q120668096",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "michael-laffey",
+      "name": "Michael Laffey",
+      "qid": "Q142063286",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "miguel-calatayud",
+      "name": "Miguel Calatayud",
+      "qid": "Q139846122",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "miguel-roman",
+      "name": "ayoub koujil koujil",
+      "qid": "Q124377511",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "miguel-sierra",
+      "name": "Miguel Sierra",
+      "qid": "Q137393350",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "modou-keba-cisse",
+      "name": "Modou Kéba Cissé",
+      "qid": "Q132719377",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "murillo",
+      "name": "Murillo",
+      "qid": "Q118220069",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "nacho-perez",
+      "name": "Nacho Pérez",
+      "qid": "Q137655056",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "nehemiah-oriola",
+      "name": "Nehemiah Oriola",
+      "qid": "Q137189904",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "nelson-deossa",
+      "name": "Nelson Deossa",
+      "qid": "Q113330923",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "nico-guillen",
+      "name": "Nico Guillén",
+      "qid": "Q136513524",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "nilson-angulo",
+      "name": "Nilson Angulo",
+      "qid": "Q109301509",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "oleksandr-pyshchur",
+      "name": "Oleksandr Pyshchur",
+      "qid": "Q110897291",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "olutayo-subuloye",
+      "name": "Olutayo Subuloye",
+      "qid": "Q141950721",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "orian-goren",
+      "name": "Orian Goren",
+      "qid": "Q136389010",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "oriol-rey",
+      "name": "Oriol Rey",
+      "qid": "Q105083031",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "oscar-bobb",
+      "name": "Oscar Bobb",
+      "qid": "Q110466658",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "oscar-lopez",
+      "name": "Óscar López",
+      "qid": "Q131227404",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "oscar-valentin",
+      "name": "Óscar Valentín Martín",
+      "qid": "Q56224005",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "pablo-duran",
+      "name": "Pablo Durán",
+      "qid": "Q114906705",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "paco-cortes",
+      "name": "Paco Cortés",
+      "qid": "Q126595833",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "pau-navarro",
+      "name": "Pau Navarro",
+      "qid": "Q123644021",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "pelayo-fernandez",
+      "name": "Pelayo Fernández",
+      "qid": "Q116481497",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "rafa-cruz",
+      "name": "Rafa Cruz",
+      "qid": "Q141106444",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "reggie-watson",
+      "name": "Reggie Watson",
+      "qid": "Q140775528",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "rodrigo-marina",
+      "name": "Rodrigo Marina",
+      "qid": "Q141493536",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "rodrigo-muniz",
+      "name": "Rodrigo Muniz",
+      "qid": "Q97097982",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "rodrigo-riquelme",
+      "name": "Rodrigo Riquelme",
+      "qid": "Q67085348",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "romeo-hueso",
+      "name": "Romeo Hueso",
+      "qid": "Q139694153",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "rory-mahady",
+      "name": "Rory Mahady",
+      "qid": "Q132732272",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ruben-gomez",
+      "name": "Rubén Gómez",
+      "qid": "Q124478799",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "ryan-mcaidoo",
+      "name": "Ryan McAidoo",
+      "qid": "Q136668030",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "saba-sazonov",
+      "name": "Saba Sazonov",
+      "qid": "Q106860450",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "salvi-esquivel",
+      "name": "Salvi Esquivel",
+      "qid": "Q134954030",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "samu-becerra",
+      "name": "Samu Becerra",
+      "qid": "Q136296058",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "samu-rodriguez",
+      "name": "Samu Rodríguez",
+      "qid": "Q140533451",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "sebastian-boselli",
+      "name": "Sebastián Boselli",
+      "qid": "Q116790173",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "sergio-carreira",
+      "name": "Sergio Carreira",
+      "qid": "Q100529585",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "sergio-martinez",
+      "name": "Sergio Martínez",
+      "qid": "Q136025594",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "sergio-mestre",
+      "name": "Sergio Mestre",
+      "qid": "Q131005151",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "sergio-viera",
+      "name": "Sergio Viera",
+      "qid": "Q134513269",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "shea-charles",
+      "name": "Shea Charles",
+      "qid": "Q112214607",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "shea-lacey",
+      "name": "Shea Lacey",
+      "qid": "Q117207006",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "stefanos-tzimas",
+      "name": "Stefanos Tzimas",
+      "qid": "Q115973968",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "stephen-mfuni",
+      "name": "Stephen Mfuni",
+      "qid": "Q134547817",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "steven-hall",
+      "name": "Steven Hall",
+      "qid": "Q110442637",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "teddy-sharman-lowe",
+      "name": "Teddy Sharman-Lowe",
+      "qid": "Q98970365",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "thiago-fernandez",
+      "name": "Thiago Fernández",
+      "qid": "Q125271014",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "trai-hume",
+      "name": "Trai Hume",
+      "qid": "Q110425651",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "tyler-fletcher",
+      "name": "Tyler Fletcher",
+      "qid": "Q137384640",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "tynan-thompson",
+      "name": "Tynan Thompson",
+      "qid": "Q137343216",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "tyrique-george",
+      "name": "Tyrique George",
+      "qid": "Q123002942",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "valentin-gomez",
+      "name": "Valentín Gómez",
+      "qid": "Q111914282",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "valentin-pezzolesi",
+      "name": "Valentín Pezzolesi",
+      "qid": "Q131396231",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "victor-torp",
+      "name": "Victor Torp",
+      "qid": "Q100144433",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "vitor-reis",
+      "name": "Vitor Reis",
+      "qid": "Q120277811",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "vladyslav-krapyvtsov",
+      "name": "Vladyslav Krapyvtsov",
+      "qid": "Q132181636",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "yanis-musuayi",
+      "name": "Yanis Musuayi",
+      "qid": "Q131301989",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "yaser-asprilla",
+      "name": "Yáser Asprilla",
+      "qid": "Q108922253",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "yassine-kechta",
+      "name": "Yassine Kechta",
+      "qid": "Q106860268",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "yoel-lago",
+      "name": "Yoel Lago",
+      "qid": "Q126143747",
+      "reason": "no senior club spells in source"
+    },
+    {
+      "id": "youness-lachhab",
+      "name": "Youness Lachhab",
+      "qid": "Q120482905",
       "reason": "no senior club spells in source"
     }
   ],
@@ -55,7 +1297,7 @@
       "reason": "The early magicJack statement appears to be a franchise-history conflation. The 2011 spell is kept; the 2002–04 record is excluded."
     }
   ],
-  "overlappingSpellCount": 1009,
+  "overlappingSpellCount": 1114,
   "thinPlayers": [
     {
       "id": "carles-puyol",
@@ -551,6 +1793,511 @@
       "id": "yannick-bright",
       "name": "Yannick Bright",
       "spells": 1
+    },
+    {
+      "id": "aaron-hickey",
+      "name": "Aaron Hickey",
+      "spells": 1
+    },
+    {
+      "id": "abdel-abqar",
+      "name": "Abdel Abqar",
+      "spells": 1
+    },
+    {
+      "id": "abel-ruiz",
+      "name": "Abel Ruiz",
+      "spells": 1
+    },
+    {
+      "id": "alejandro-frances",
+      "name": "Alejandro Francés",
+      "spells": 1
+    },
+    {
+      "id": "alex-palmer",
+      "name": "Alex Palmer",
+      "spells": 1
+    },
+    {
+      "id": "angel-arcos",
+      "name": "Ángel Arcos",
+      "spells": 1
+    },
+    {
+      "id": "antoni-milambo",
+      "name": "Antoni Milambo",
+      "spells": 1
+    },
+    {
+      "id": "antoniu-roca",
+      "name": "Antoniu Roca",
+      "spells": 1
+    },
+    {
+      "id": "arnau-martinez",
+      "name": "Arnau Martínez",
+      "spells": 1
+    },
+    {
+      "id": "azor-matusiwa",
+      "name": "Azor Matusiwa",
+      "spells": 1
+    },
+    {
+      "id": "boubacar-kamara",
+      "name": "Boubacar Kamara",
+      "spells": 1
+    },
+    {
+      "id": "brandon-austin",
+      "name": "Brandon Austin",
+      "spells": 1
+    },
+    {
+      "id": "brandon-thomas-asante",
+      "name": "Brandon Thomas-Asante",
+      "spells": 1
+    },
+    {
+      "id": "brenden-aaronson",
+      "name": "Brenden Aaronson",
+      "spells": 1
+    },
+    {
+      "id": "charalampos-kostoulas",
+      "name": "Charalampos Kostoulas",
+      "spells": 1
+    },
+    {
+      "id": "cheick-doucoure",
+      "name": "Cheick Doucouré",
+      "spells": 1
+    },
+    {
+      "id": "chemsdine-talbi",
+      "name": "Chemsdine Talbi",
+      "spells": 1
+    },
+    {
+      "id": "costinha",
+      "name": "Costinha",
+      "spells": 1
+    },
+    {
+      "id": "couhaib-driouech",
+      "name": "Couhaib Driouech",
+      "spells": 1
+    },
+    {
+      "id": "dango-ouattara",
+      "name": "Dango Ouattara",
+      "spells": 1
+    },
+    {
+      "id": "dani-raba",
+      "name": "Dani Raba",
+      "spells": 1
+    },
+    {
+      "id": "dara-o-shea",
+      "name": "Dara O'Shea",
+      "spells": 1
+    },
+    {
+      "id": "dillon-phillips",
+      "name": "Dillon Phillips",
+      "spells": 1
+    },
+    {
+      "id": "edward-cedeno",
+      "name": "Edward Cedeño",
+      "spells": 1
+    },
+    {
+      "id": "eliot-matazo",
+      "name": "Eliot Matazo",
+      "spells": 1
+    },
+    {
+      "id": "enzo-bardeli",
+      "name": "Enzo Bardeli",
+      "spells": 1
+    },
+    {
+      "id": "enzo-le-fee",
+      "name": "Enzo Le Fée",
+      "spells": 1
+    },
+    {
+      "id": "enzo-loiodice",
+      "name": "Enzo Loiodice",
+      "spells": 1
+    },
+    {
+      "id": "ephron-mason-clark",
+      "name": "Ephron Mason-Clark",
+      "spells": 1
+    },
+    {
+      "id": "ethan-pinnock",
+      "name": "Ethan Pinnock",
+      "spells": 1
+    },
+    {
+      "id": "evanilson",
+      "name": "Evanilson",
+      "spells": 1
+    },
+    {
+      "id": "filip-ugrinic",
+      "name": "Filip Ugrinic",
+      "spells": 1
+    },
+    {
+      "id": "francho-serrano",
+      "name": "Francho Serrano",
+      "spells": 1
+    },
+    {
+      "id": "gabriel-gudmundsson",
+      "name": "Gabriel Gudmundsson",
+      "spells": 1
+    },
+    {
+      "id": "giorgi-tsitaishvili",
+      "name": "Giorgi Tsitaishvili",
+      "spells": 1
+    },
+    {
+      "id": "gustavo-hamer",
+      "name": "Gustavo Hamer",
+      "spells": 1
+    },
+    {
+      "id": "hugo-duro",
+      "name": "Hugo Duro",
+      "spells": 1
+    },
+    {
+      "id": "ilia-gruev",
+      "name": "Ilia Gruev",
+      "spells": 1
+    },
+    {
+      "id": "ivan-azon",
+      "name": "Iván Azón",
+      "spells": 1
+    },
+    {
+      "id": "jack-clarke",
+      "name": "Jack Clarke",
+      "spells": 1
+    },
+    {
+      "id": "jack-taylor",
+      "name": "Jack Taylor",
+      "spells": 1
+    },
+    {
+      "id": "jacob-greaves",
+      "name": "Jacob Greaves",
+      "spells": 1
+    },
+    {
+      "id": "jake-o-brien",
+      "name": "Jake O'Brien",
+      "spells": 1
+    },
+    {
+      "id": "james-hill",
+      "name": "James Hill",
+      "spells": 1
+    },
+    {
+      "id": "javi-montero",
+      "name": "Javi Montero",
+      "spells": 1
+    },
+    {
+      "id": "jay-dasilva",
+      "name": "Jay Dasilva",
+      "spells": 1
+    },
+    {
+      "id": "jayden-bogle",
+      "name": "Jayden Bogle",
+      "spells": 1
+    },
+    {
+      "id": "jules-ahoka",
+      "name": "Jules Ahoka",
+      "spells": 1
+    },
+    {
+      "id": "julian-araujo",
+      "name": "Julián Araujo",
+      "spells": 1
+    },
+    {
+      "id": "junior-firpo",
+      "name": "Junior Firpo",
+      "spells": 1
+    },
+    {
+      "id": "justin-kluivert",
+      "name": "Justin Kluivert",
+      "spells": 1
+    },
+    {
+      "id": "kaine-kesler-hayden",
+      "name": "Kaine Kesler-Hayden",
+      "spells": 1
+    },
+    {
+      "id": "kazunari-kita",
+      "name": "Kazunari Kita",
+      "spells": 1
+    },
+    {
+      "id": "kjell-scherpen",
+      "name": "Kjell Scherpen",
+      "spells": 1
+    },
+    {
+      "id": "konstantinos-tzolakis",
+      "name": "Konstantinos Tzolakis",
+      "spells": 1
+    },
+    {
+      "id": "lucas-stassin",
+      "name": "Lucas Stassin",
+      "spells": 1
+    },
+    {
+      "id": "lucien-agoume",
+      "name": "Lucien Agoumé",
+      "spells": 1
+    },
+    {
+      "id": "luke-woolfenden",
+      "name": "Luke Woolfenden",
+      "spells": 1
+    },
+    {
+      "id": "malick-yalcouye",
+      "name": "Malick Yalcouyé",
+      "spells": 1
+    },
+    {
+      "id": "manu-fuster",
+      "name": "Manu Fuster",
+      "spells": 1
+    },
+    {
+      "id": "manu-sanchez",
+      "name": "Manu Sánchez",
+      "spells": 1
+    },
+    {
+      "id": "marcus-tavernier",
+      "name": "Marcus Tavernier",
+      "spells": 1
+    },
+    {
+      "id": "mark-travers",
+      "name": "Mark Travers",
+      "spells": 1
+    },
+    {
+      "id": "max-aarons",
+      "name": "Max Aarons",
+      "spells": 1
+    },
+    {
+      "id": "melvin-bard",
+      "name": "Melvin Bard",
+      "spells": 1
+    },
+    {
+      "id": "michael-svoboda",
+      "name": "Michael Svoboda",
+      "spells": 1
+    },
+    {
+      "id": "miguel-atienza",
+      "name": "Miguel Atienza",
+      "spells": 1
+    },
+    {
+      "id": "miguel-narvaez",
+      "name": "Miguel Narváez",
+      "spells": 1
+    },
+    {
+      "id": "milan-van-ewijk",
+      "name": "Milan van Ewijk",
+      "spells": 1
+    },
+    {
+      "id": "mouctar-diakhaby",
+      "name": "Mouctar Diakhaby",
+      "spells": 1
+    },
+    {
+      "id": "nathan-collins",
+      "name": "Nathan Collins",
+      "spells": 1
+    },
+    {
+      "id": "nicholas-opoku",
+      "name": "Nicholas Opoku",
+      "spells": 1
+    },
+    {
+      "id": "nicolas-dominguez",
+      "name": "Nicolás Domínguez",
+      "spells": 1
+    },
+    {
+      "id": "nicolo-savona",
+      "name": "Nicolò Savona",
+      "spells": 1
+    },
+    {
+      "id": "noah-okafor",
+      "name": "Noah Okafor",
+      "spells": 1
+    },
+    {
+      "id": "noah-sadiki",
+      "name": "Noah Sadiki",
+      "spells": 1
+    },
+    {
+      "id": "obed-vargas",
+      "name": "Obed Vargas",
+      "spells": 1
+    },
+    {
+      "id": "olivier-boscagli",
+      "name": "Olivier Boscagli",
+      "spells": 1
+    },
+    {
+      "id": "omar-alderete",
+      "name": "Omar Alderete",
+      "spells": 1
+    },
+    {
+      "id": "pathe-ciss",
+      "name": "Pathé Ciss",
+      "spells": 1
+    },
+    {
+      "id": "patrick-soko",
+      "name": "Patrick Soko",
+      "spells": 1
+    },
+    {
+      "id": "pepelu",
+      "name": "Pepelu",
+      "spells": 1
+    },
+    {
+      "id": "portu",
+      "name": "Portu",
+      "spells": 1
+    },
+    {
+      "id": "promise-david",
+      "name": "Promise David",
+      "spells": 1
+    },
+    {
+      "id": "randy-nteka",
+      "name": "Randy Nteka",
+      "spells": 1
+    },
+    {
+      "id": "rayan",
+      "name": "Rayan",
+      "spells": 1
+    },
+    {
+      "id": "rayan-ait-nouri",
+      "name": "Rayan Aït-Nouri",
+      "spells": 1
+    },
+    {
+      "id": "reinildo-mandava",
+      "name": "Reinildo Mandava",
+      "spells": 1
+    },
+    {
+      "id": "robin-roefs",
+      "name": "Robin Roefs",
+      "spells": 1
+    },
+    {
+      "id": "ryan-giles",
+      "name": "Ryan Giles",
+      "spells": 1
+    },
+    {
+      "id": "santi-comesana",
+      "name": "Santi Comesaña",
+      "spells": 1
+    },
+    {
+      "id": "sebastian-caceres",
+      "name": "Sebastián Cáceres",
+      "spells": 1
+    },
+    {
+      "id": "sepp-van-den-berg",
+      "name": "Sepp van den Berg",
+      "spells": 1
+    },
+    {
+      "id": "tom-king",
+      "name": "Tom King",
+      "spells": 1
+    },
+    {
+      "id": "valentin-barco",
+      "name": "Valentín Barco",
+      "spells": 1
+    },
+    {
+      "id": "will-hughes",
+      "name": "Will Hughes",
+      "spells": 1
+    },
+    {
+      "id": "zadok-yohanna",
+      "name": "Zadok Yohanna",
+      "spells": 1
+    },
+    {
+      "id": "zaid-romero",
+      "name": "Zaid Romero",
+      "spells": 1
+    },
+    {
+      "id": "zavier-gozo",
+      "name": "Zavier Gozo",
+      "spells": 1
+    },
+    {
+      "id": "zian-flemming",
+      "name": "Zian Flemming",
+      "spells": 1
+    },
+    {
+      "id": "zito-luvumbo",
+      "name": "Zito Luvumbo",
+      "spells": 1
     }
   ],
   "clubsWithOnePlayer": [
@@ -561,14 +2308,6 @@
     {
       "id": "al-mokawloon-al-arab",
       "name": "Al Mokawloon Al Arab SC"
-    },
-    {
-      "id": "rayo-majadahonda",
-      "name": "CF Rayo Majadahonda"
-    },
-    {
-      "id": "leyton-orient",
-      "name": "Leyton Orient"
     },
     {
       "id": "lech-poznan",
@@ -593,10 +2332,6 @@
     {
       "id": "bahia",
       "name": "Bahia"
-    },
-    {
-      "id": "royal-charleroi",
-      "name": "Royal Charleroi"
     },
     {
       "id": "olhanense",
@@ -863,10 +2598,6 @@
       "name": "FC Den Bosch"
     },
     {
-      "id": "ad-fafe",
-      "name": "AD Fafe"
-    },
-    {
       "id": "kjobenhavns-boldklub",
       "name": "Kjøbenhavns Boldklub"
     },
@@ -947,16 +2678,8 @@
       "name": "Audax São Paulo Esporte Clube"
     },
     {
-      "id": "exeter-city",
-      "name": "Exeter City"
-    },
-    {
       "id": "weston-super-mare-a",
       "name": "Weston-super-Mare"
-    },
-    {
-      "id": "aberdeen",
-      "name": "Aberdeen"
     },
     {
       "id": "beerschot",
@@ -1043,10 +2766,6 @@
       "name": "FC Halifax Town"
     },
     {
-      "id": "fleetwood-town",
-      "name": "Fleetwood Town"
-    },
-    {
       "id": "sgs-essen",
       "name": "SGS Essen"
     },
@@ -1123,10 +2842,6 @@
       "name": "Seattle Sounders"
     },
     {
-      "id": "seattle-sounders-q632511",
-      "name": "Seattle Sounders"
-    },
-    {
       "id": "nagoya-grampus",
       "name": "Nagoya Grampus"
     },
@@ -1195,10 +2910,6 @@
       "name": "Carolina Courage"
     },
     {
-      "id": "fsv-frankfurt",
-      "name": "FSV Frankfurt"
-    },
-    {
       "id": "hoffenheim-q15849946",
       "name": "Hoffenheim"
     },
@@ -1212,6 +2923,10 @@
     },
     {
       "id": "brisbane-roar",
+      "name": "Brisbane Roar"
+    },
+    {
+      "id": "brisbane-roar-q839997",
       "name": "Brisbane Roar"
     },
     {
@@ -1291,10 +3006,6 @@
       "name": "FC Aktobe"
     },
     {
-      "id": "c-s-maritimo",
-      "name": "C.S. Marítimo"
-    },
-    {
       "id": "cobreloa",
       "name": "Cobreloa"
     },
@@ -1315,10 +3026,6 @@
       "name": "C.A. Cerro"
     },
     {
-      "id": "club-atletico-velez-sarsfield",
-      "name": "Club Atlético Vélez Sarsfield"
-    },
-    {
       "id": "q8343694",
       "name": "Q8343694"
     },
@@ -1333,10 +3040,6 @@
     {
       "id": "linz",
       "name": "FC Linz"
-    },
-    {
-      "id": "atlas",
-      "name": "Atlas"
     },
     {
       "id": "c-d-guadalajara",
@@ -1365,10 +3068,6 @@
     {
       "id": "canberra-united",
       "name": "Canberra United"
-    },
-    {
-      "id": "cartagena",
-      "name": "FC Cartagena"
     },
     {
       "id": "burgos",
@@ -1407,24 +3106,12 @@
       "name": "Beti Kozkor KE"
     },
     {
-      "id": "royal-excel-mouscron",
-      "name": "Royal Excel Mouscron"
-    },
-    {
       "id": "dinamo-bucharest",
       "name": "FC Dinamo Bucharest"
     },
     {
       "id": "pfc-cska-moscow",
       "name": "PFC CSKA Moscow"
-    },
-    {
-      "id": "barrow-a",
-      "name": "Barrow"
-    },
-    {
-      "id": "chesterfield",
-      "name": "Chesterfield"
     },
     {
       "id": "udc-chantrea",
@@ -1475,10 +3162,6 @@
       "name": "San Marino"
     },
     {
-      "id": "eldense",
-      "name": "CD Eldense"
-    },
-    {
       "id": "football-bourg-en-bresse-peronnas-01",
       "name": "Football Bourg-en-Bresse Péronnas 01"
     },
@@ -1503,10 +3186,6 @@
       "name": "SSV Jeddeloh"
     },
     {
-      "id": "luzern",
-      "name": "FC Luzern"
-    },
-    {
       "id": "gornik-zabrze",
       "name": "Górnik Zabrze"
     },
@@ -1519,16 +3198,8 @@
       "name": "Tianjin Tianhai"
     },
     {
-      "id": "hammarby-fotboll",
-      "name": "Hammarby Fotboll"
-    },
-    {
       "id": "peterborough-united",
       "name": "Peterborough United"
-    },
-    {
-      "id": "sd-beasain",
-      "name": "SD Beasain"
     },
     {
       "id": "roda",
@@ -1603,10 +3274,6 @@
       "name": "Yeovil Town"
     },
     {
-      "id": "lausanne-sport",
-      "name": "FC Lausanne-Sport"
-    },
-    {
       "id": "gnk-dinamo-zagreb-academy",
       "name": "GNK Dinamo Zagreb Academy"
     },
@@ -1641,10 +3308,6 @@
     {
       "id": "wiener-neustadt",
       "name": "SC Wiener Neustadt"
-    },
-    {
-      "id": "bsc-young-boys",
-      "name": "BSC Young Boys"
     },
     {
       "id": "meppen",
@@ -1695,10 +3358,6 @@
       "name": "Leixões"
     },
     {
-      "id": "tromso-il",
-      "name": "Tromsø IL"
-    },
-    {
       "id": "bursaspor",
       "name": "Bursaspor"
     },
@@ -1713,10 +3372,6 @@
     {
       "id": "rodez-af",
       "name": "Rodez AF"
-    },
-    {
-      "id": "usl-dunkerque",
-      "name": "USL Dunkerque"
     },
     {
       "id": "bfc-preussen",
@@ -1753,10 +3408,6 @@
     {
       "id": "linares-deportivo",
       "name": "Linares Deportivo"
-    },
-    {
-      "id": "spvgg-unterhaching",
-      "name": "SpVgg Unterhaching"
     },
     {
       "id": "holstein-kiel",
@@ -1811,10 +3462,6 @@
       "name": "VVV-Venlo"
     },
     {
-      "id": "crewe-alexandra",
-      "name": "Crewe Alexandra"
-    },
-    {
       "id": "pyunik",
       "name": "FC Pyunik"
     },
@@ -1847,24 +3494,12 @@
       "name": "Notts County"
     },
     {
-      "id": "wimbledon",
-      "name": "AFC Wimbledon"
-    },
-    {
       "id": "colchester-united",
       "name": "Colchester United"
     },
     {
       "id": "scunthorpe-united",
       "name": "Scunthorpe United"
-    },
-    {
-      "id": "southend-united",
-      "name": "Southend United"
-    },
-    {
-      "id": "doncaster-rovers",
-      "name": "Doncaster Rovers"
     },
     {
       "id": "oldham-athletic-a",
@@ -1881,10 +3516,6 @@
     {
       "id": "johor-darul-tazim",
       "name": "Johor Darul Ta'zim"
-    },
-    {
-      "id": "cheltenham-town",
-      "name": "Cheltenham Town"
     },
     {
       "id": "sport-club-do-recife",
@@ -1911,14 +3542,6 @@
       "name": "Alfreton Town"
     },
     {
-      "id": "burton-albion",
-      "name": "Burton Albion"
-    },
-    {
-      "id": "bradford-city-a",
-      "name": "Bradford City"
-    },
-    {
       "id": "viking",
       "name": "Viking FK"
     },
@@ -1933,10 +3556,6 @@
     {
       "id": "juniors-oo",
       "name": "FC Juniors OÖ"
-    },
-    {
-      "id": "sociedad-deportiva-ponferradina",
-      "name": "Sociedad Deportiva Ponferradina"
     },
     {
       "id": "jeonbuk-hyundai-motors",
@@ -1987,14 +3606,6 @@
       "name": "Centro Atlético Fénix"
     },
     {
-      "id": "famalicao",
-      "name": "Famalicão"
-    },
-    {
-      "id": "ce-manresa",
-      "name": "CE Manresa"
-    },
-    {
       "id": "g-d-chaves",
       "name": "G.D. Chaves"
     },
@@ -2027,14 +3638,6 @@
       "name": "Blyth Spartans"
     },
     {
-      "id": "motherwell",
-      "name": "Motherwell"
-    },
-    {
-      "id": "msk-zilina",
-      "name": "MŠK Žilina"
-    },
-    {
       "id": "mfk-dubnica",
       "name": "MFK Dubnica"
     },
@@ -2051,16 +3654,8 @@
       "name": "G.D. Estoril Praia"
     },
     {
-      "id": "dagenham-and-redbridge",
-      "name": "Dagenham & Redbridge"
-    },
-    {
       "id": "krasnodar",
       "name": "FC Krasnodar"
-    },
-    {
-      "id": "k-v-c-westerlo",
-      "name": "K.V.C. Westerlo"
     },
     {
       "id": "houston-dynamo",
@@ -2089,10 +3684,6 @@
     {
       "id": "colorado-rapids-2",
       "name": "Colorado Rapids 2"
-    },
-    {
-      "id": "lincoln-city",
-      "name": "Lincoln City"
     },
     {
       "id": "arsenal-kyiv",
@@ -2127,20 +3718,12 @@
       "name": "Welling United"
     },
     {
-      "id": "cambridge-united",
-      "name": "Cambridge United"
-    },
-    {
       "id": "aldershot-town",
       "name": "Aldershot Town"
     },
     {
       "id": "york-city",
       "name": "York City"
-    },
-    {
-      "id": "bury",
-      "name": "Bury"
     },
     {
       "id": "elversberg",
@@ -2167,10 +3750,6 @@
       "name": "HNK Hajduk Split"
     },
     {
-      "id": "plymouth-argyle",
-      "name": "Plymouth Argyle"
-    },
-    {
       "id": "teleoptik",
       "name": "FK Teleoptik"
     },
@@ -2181,10 +3760,6 @@
     {
       "id": "annecy",
       "name": "F.C. Annecy"
-    },
-    {
-      "id": "istres",
-      "name": "FC Istres"
     },
     {
       "id": "tours",
@@ -2239,10 +3814,6 @@
       "name": "FK Jablonec"
     },
     {
-      "id": "ue-figueres",
-      "name": "UE Figueres"
-    },
-    {
       "id": "ue-olot",
       "name": "UE Olot"
     },
@@ -2281,10 +3852,6 @@
     {
       "id": "unione-sportiva-catanzaro",
       "name": "Unione Sportiva Catanzaro"
-    },
-    {
-      "id": "ue-sant-andreu",
-      "name": "UE Sant Andreu"
     },
     {
       "id": "paradou",
@@ -2347,10 +3914,6 @@
       "name": "Vålerenga Fotball"
     },
     {
-      "id": "kilmarnock",
-      "name": "Kilmarnock"
-    },
-    {
       "id": "telstar",
       "name": "SC Telstar"
     },
@@ -2369,10 +3932,6 @@
     {
       "id": "sigma",
       "name": "Sigma"
-    },
-    {
-      "id": "yokohama-f-marinos",
-      "name": "Yokohama F. Marinos"
     },
     {
       "id": "avispa-fukuoka",
@@ -2407,24 +3966,12 @@
       "name": "FC Energie Cottbus"
     },
     {
-      "id": "rochdale-a",
-      "name": "Rochdale"
-    },
-    {
       "id": "worthing",
       "name": "Worthing"
     },
     {
       "id": "greenwich-borough",
       "name": "Greenwich Borough"
-    },
-    {
-      "id": "basingstoke-town",
-      "name": "Basingstoke Town"
-    },
-    {
-      "id": "crawley-town",
-      "name": "Crawley Town"
     },
     {
       "id": "clitheroe",
@@ -2475,16 +4022,356 @@
       "name": "Odense Boldklub"
     },
     {
-      "id": "lorient",
-      "name": "F.C. Lorient"
-    },
-    {
       "id": "karacabey-belediyespor",
       "name": "Karacabey Belediyespor"
     },
     {
       "id": "istanbulspor-a-s",
       "name": "İstanbulspor A.Ş."
+    },
+    {
+      "id": "heart-of-midlothian",
+      "name": "Heart of Midlothian"
+    },
+    {
+      "id": "orgryte-is-fotboll",
+      "name": "Örgryte IS Fotboll"
+    },
+    {
+      "id": "hacken",
+      "name": "BK Häcken"
+    },
+    {
+      "id": "dreams",
+      "name": "Dreams"
+    },
+    {
+      "id": "ue-cornella",
+      "name": "UE Cornellá"
+    },
+    {
+      "id": "ce-lhospitalet",
+      "name": "CE L'Hospitalet"
+    },
+    {
+      "id": "cork-city",
+      "name": "Cork City"
+    },
+    {
+      "id": "kidderminster-harriers",
+      "name": "Kidderminster Harriers"
+    },
+    {
+      "id": "djoliba",
+      "name": "Djoliba AC"
+    },
+    {
+      "id": "mc-algiers",
+      "name": "MC Algiers"
+    },
+    {
+      "id": "al-ahly",
+      "name": "Al Ahly SC"
+    },
+    {
+      "id": "woodford-town",
+      "name": "Woodford Town"
+    },
+    {
+      "id": "ohiggins",
+      "name": "O'Higgins"
+    },
+    {
+      "id": "gateshead",
+      "name": "Gateshead"
+    },
+    {
+      "id": "philadelphia-union",
+      "name": "Philadelphia Union"
+    },
+    {
+      "id": "valerengens",
+      "name": "Vålerengens IF"
+    },
+    {
+      "id": "cska-moscow",
+      "name": "CSKA Moscow"
+    },
+    {
+      "id": "lyngby-boldklub",
+      "name": "Lyngby Boldklub"
+    },
+    {
+      "id": "matsumoto-yamaga",
+      "name": "Matsumoto Yamaga"
+    },
+    {
+      "id": "mito-hollyhock",
+      "name": "Mito HollyHock"
+    },
+    {
+      "id": "braintree-town",
+      "name": "Braintree Town"
+    },
+    {
+      "id": "andorra",
+      "name": "FC Andorra"
+    },
+    {
+      "id": "grays-athletic",
+      "name": "Grays Athletic"
+    },
+    {
+      "id": "cda-navalcarnero",
+      "name": "CDA Navalcarnero"
+    },
+    {
+      "id": "costa-del-este",
+      "name": "Costa del Este"
+    },
+    {
+      "id": "gava",
+      "name": "CF Gavà"
+    },
+    {
+      "id": "forest-green-rovers",
+      "name": "Forest Green Rovers"
+    },
+    {
+      "id": "rco-agde",
+      "name": "RCO Agde"
+    },
+    {
+      "id": "hartlepool-united",
+      "name": "Hartlepool United"
+    },
+    {
+      "id": "halmstads",
+      "name": "Halmstads BK"
+    },
+    {
+      "id": "colo-colo-de-futebol-e-regatas",
+      "name": "Colo Colo de Futebol e Regatas"
+    },
+    {
+      "id": "c-d-santa-clara",
+      "name": "C.D. Santa Clara"
+    },
+    {
+      "id": "q10723787",
+      "name": "Q10723787"
+    },
+    {
+      "id": "denguele",
+      "name": "AS Denguélé"
+    },
+    {
+      "id": "werder-bremen-q97906014",
+      "name": "Werder Bremen"
+    },
+    {
+      "id": "stade-lausanne-ouchy",
+      "name": "FC Stade Lausanne-Ouchy"
+    },
+    {
+      "id": "arouca",
+      "name": "F.C. Arouca"
+    },
+    {
+      "id": "clevedon-united",
+      "name": "Clevedon United"
+    },
+    {
+      "id": "ontinyent",
+      "name": "Ontinyent"
+    },
+    {
+      "id": "union-viera",
+      "name": "CF Unión Viera"
+    },
+    {
+      "id": "gimnastica-arandina",
+      "name": "Gimnástica Arandina"
+    },
+    {
+      "id": "san-fernando",
+      "name": "UD San Fernando"
+    },
+    {
+      "id": "atsv-stadl-paura",
+      "name": "ATSV Stadl-Paura"
+    },
+    {
+      "id": "mattersburg",
+      "name": "SV Mattersburg"
+    },
+    {
+      "id": "vorwarts-steyr",
+      "name": "SK Vorwärts Steyr"
+    },
+    {
+      "id": "ried",
+      "name": "SV Ried"
+    },
+    {
+      "id": "voluntari",
+      "name": "FC Voluntari"
+    },
+    {
+      "id": "viitorul-constanta",
+      "name": "FC Viitorul Constanța"
+    },
+    {
+      "id": "cfr-cluj",
+      "name": "CFR Cluj"
+    },
+    {
+      "id": "pafos",
+      "name": "Pafos"
+    },
+    {
+      "id": "panserraikos",
+      "name": "Panserraikos"
+    },
+    {
+      "id": "deportivo-la-guaira",
+      "name": "Deportivo La Guaira"
+    },
+    {
+      "id": "q25476948",
+      "name": "Q25476948"
+    },
+    {
+      "id": "baztan",
+      "name": "CD Baztán"
+    },
+    {
+      "id": "ecija-balompie",
+      "name": "Écija Balompié"
+    },
+    {
+      "id": "pd-santa-eulalia",
+      "name": "PD Santa Eulalia"
+    },
+    {
+      "id": "emmen",
+      "name": "FC Emmen"
+    },
+    {
+      "id": "wealdstone",
+      "name": "Wealdstone"
+    },
+    {
+      "id": "club-deportivo-universidad-catolica",
+      "name": "Club Deportivo Universidad Católica"
+    },
+    {
+      "id": "shamrock-rovers",
+      "name": "Shamrock Rovers"
+    },
+    {
+      "id": "manacor",
+      "name": "CD Manacor"
+    },
+    {
+      "id": "ifk-malmo-fotboll",
+      "name": "IFK Malmö Fotboll"
+    },
+    {
+      "id": "ifk-berga",
+      "name": "IFK Berga"
+    },
+    {
+      "id": "trelleborgs-ff",
+      "name": "Trelleborgs FF"
+    },
+    {
+      "id": "schwechat",
+      "name": "SV Schwechat"
+    },
+    {
+      "id": "ado-den-haag",
+      "name": "ADO Den Haag"
+    },
+    {
+      "id": "club-de-gimnasia-y-esgrima-la-plata",
+      "name": "Club de Gimnasia y Esgrima La Plata"
+    },
+    {
+      "id": "san-diego-fc",
+      "name": "San Diego FC"
+    },
+    {
+      "id": "real-avila",
+      "name": "Real Ávila"
+    },
+    {
+      "id": "albacete",
+      "name": "CD Albacete"
+    },
+    {
+      "id": "inverness-caledonian-thistle",
+      "name": "Inverness Caledonian Thistle"
+    },
+    {
+      "id": "racing-club-de-montevideo",
+      "name": "Racing Club de Montevideo"
+    },
+    {
+      "id": "liverpool-montevideo",
+      "name": "Liverpool F.C. (Montevideo)"
+    },
+    {
+      "id": "farnborough",
+      "name": "Farnborough"
+    },
+    {
+      "id": "renofa-yamaguchi",
+      "name": "Renofa Yamaguchi"
+    },
+    {
+      "id": "tokushima-vortis",
+      "name": "Tokushima Vortis"
+    },
+    {
+      "id": "montedio-yamagata",
+      "name": "Montedio Yamagata"
+    },
+    {
+      "id": "kv-oostende",
+      "name": "KV Oostende"
+    },
+    {
+      "id": "r-e-virton",
+      "name": "R.E. Virton"
+    },
+    {
+      "id": "stevenage",
+      "name": "Stevenage"
+    },
+    {
+      "id": "quilmes-atletico-club",
+      "name": "Quilmes Atlético Club"
+    },
+    {
+      "id": "hammarby-talang-ff",
+      "name": "Hammarby Talang FF"
+    },
+    {
+      "id": "ik-frej",
+      "name": "IK Frej"
+    },
+    {
+      "id": "godoy-cruz-antonio-tomba",
+      "name": "Godoy Cruz Antonio Tomba"
+    },
+    {
+      "id": "real-salt-lake",
+      "name": "Real Salt Lake"
+    },
+    {
+      "id": "clube-desportivo-primeiro-de-agosto",
+      "name": "Clube Desportivo Primeiro de Agosto"
     }
   ],
   "players": [
@@ -9179,6 +11066,1546 @@
       "name": "Zion Suzuki",
       "spells": 4,
       "role": "GK"
+    },
+    {
+      "id": "aaron-hickey",
+      "qid": "Q64010525",
+      "name": "Aaron Hickey",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "abdel-abqar",
+      "qid": "Q56600183",
+      "name": "Abdel Abqar",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "abdoulaye-faye",
+      "qid": "Q133310422",
+      "name": "Abdoulaye Faye",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "abdul-fatawu-issahaku",
+      "qid": "Q105812639",
+      "name": "Abdul Fatawu Issahaku",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "abel-ruiz",
+      "qid": "Q38103648",
+      "name": "Abel Ruiz",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "adria-pedrosa",
+      "qid": "Q58174944",
+      "name": "Adrià Pedrosa",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "aitor-ruibal",
+      "qid": "Q46748781",
+      "name": "Aitor Ruibal",
+      "spells": 7,
+      "role": "FW"
+    },
+    {
+      "id": "alan-browne",
+      "qid": "Q16229852",
+      "name": "Alan Browne",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "aleix-febas",
+      "qid": "Q20100549",
+      "name": "Aleix Febas",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "alejandro-frances",
+      "qid": "Q83687842",
+      "name": "Alejandro Francés",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "alemao",
+      "qid": "Q47464997",
+      "name": "Alemão",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "alex-millan",
+      "qid": "Q104370131",
+      "name": "Álex Millán",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "alex-palmer",
+      "qid": "Q60733809",
+      "name": "Alex Palmer",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "aliou-dieng",
+      "qid": "Q22958979",
+      "name": "Aliou Dieng",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "alvaro-cortes",
+      "qid": "Q121944083",
+      "name": "Álvaro Cortés",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "amine-adli",
+      "qid": "Q66586702",
+      "name": "Amine Adli",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "andoni-gorosabel",
+      "qid": "Q40958022",
+      "name": "Andoni Gorosabel",
+      "spells": 7,
+      "role": "DF"
+    },
+    {
+      "id": "angel-arcos",
+      "qid": "Q135899779",
+      "name": "Ángel Arcos",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "anis-mehmeti",
+      "qid": "Q101310788",
+      "name": "Anis Mehmeti",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "antoni-milambo",
+      "qid": "Q108067127",
+      "name": "Antoni Milambo",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "antoniu-roca",
+      "qid": "Q122426118",
+      "name": "Antoniu Roca",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "arnau-martinez",
+      "qid": "Q104439000",
+      "name": "Arnau Martínez",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "augusto-batalla",
+      "qid": "Q17622000",
+      "name": "Augusto Batalla",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "azor-matusiwa",
+      "qid": "Q27908084",
+      "name": "Azor Matusiwa",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "bafode-diakite",
+      "qid": "Q59528545",
+      "name": "Bafodé Diakité",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "ben-wilson",
+      "qid": "Q16000020",
+      "name": "Ben Wilson",
+      "spells": 8,
+      "role": "GK"
+    },
+    {
+      "id": "benjamin-lecomte",
+      "qid": "Q2070900",
+      "name": "Benjamin Lecomte",
+      "spells": 4,
+      "role": "GK"
+    },
+    {
+      "id": "boubacar-kamara",
+      "qid": "Q29962926",
+      "name": "Boubacar Kamara",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "brandon-austin",
+      "qid": "Q107316392",
+      "name": "Brandon Austin",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "brandon-thomas-asante",
+      "qid": "Q26251815",
+      "name": "Brandon Thomas-Asante",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "brenden-aaronson",
+      "qid": "Q33129609",
+      "name": "Brenden Aaronson",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "brennan-johnson",
+      "qid": "Q66108160",
+      "name": "Brennan Johnson",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "brian-brobbey",
+      "qid": "Q57456997",
+      "name": "Brian Brobbey",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "brooke-norton-cuffy",
+      "qid": "Q110654763",
+      "name": "Brooke Norton-Cuffy",
+      "spells": 7,
+      "role": "DF"
+    },
+    {
+      "id": "carl-starfelt",
+      "qid": "Q16633442",
+      "name": "Carl Starfelt",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "cedric-kipre",
+      "qid": "Q33129919",
+      "name": "Cédric Kipré",
+      "spells": 5,
+      "role": "DF"
+    },
+    {
+      "id": "chadi-riad",
+      "qid": "Q104784108",
+      "name": "Chadi Riad",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "charalampos-kostoulas",
+      "qid": "Q117360254",
+      "name": "Charalampos Kostoulas",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "cheick-doucoure",
+      "qid": "Q47490408",
+      "name": "Cheick Doucouré",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "chemsdine-talbi",
+      "qid": "Q113510254",
+      "name": "Chemsdine Talbi",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "chidera-ejuke",
+      "qid": "Q37850911",
+      "name": "Chidera Ejuke",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "christian-norgaard",
+      "qid": "Q5109980",
+      "name": "Christian Nørgaard",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "christian-walton",
+      "qid": "Q18387424",
+      "name": "Christian Walton",
+      "spells": 5,
+      "role": "GK"
+    },
+    {
+      "id": "chuba-akpom",
+      "qid": "Q13467456",
+      "name": "Chuba Akpom",
+      "spells": 14,
+      "role": "FW"
+    },
+    {
+      "id": "costinha",
+      "qid": "Q85038325",
+      "name": "Costinha",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "couhaib-driouech",
+      "qid": "Q99485151",
+      "name": "Couhaib Driouech",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "daizen-maeda",
+      "qid": "Q27990906",
+      "name": "Daizen Maeda",
+      "spells": 8,
+      "role": "FW"
+    },
+    {
+      "id": "dan-bentley",
+      "qid": "Q5216541",
+      "name": "Dan Bentley",
+      "spells": 5,
+      "role": "GK"
+    },
+    {
+      "id": "dango-ouattara",
+      "qid": "Q108000402",
+      "name": "Dango Ouattara",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "dani-raba",
+      "qid": "Q42332999",
+      "name": "Dani Raba",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "dani-villahermosa",
+      "qid": "Q112042200",
+      "name": "Dani Villahermosa",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "dara-o-shea",
+      "qid": "Q56331751",
+      "name": "Dara O'Shea",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "darnell-furlong",
+      "qid": "Q19356677",
+      "name": "Darnell Furlong",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "david-button",
+      "qid": "Q1173879",
+      "name": "David Button",
+      "spells": 15,
+      "role": "GK"
+    },
+    {
+      "id": "david-hancko",
+      "qid": "Q23771427",
+      "name": "Dávid Hancko",
+      "spells": 5,
+      "role": "DF"
+    },
+    {
+      "id": "diego-conde",
+      "qid": "Q99508995",
+      "name": "Diego Conde",
+      "spells": 5,
+      "role": "GK"
+    },
+    {
+      "id": "dillon-phillips",
+      "qid": "Q17496506",
+      "name": "Dillon Phillips",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "dimitri-foulquier",
+      "qid": "Q376902",
+      "name": "Dimitri Foulquier",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "dwight-mcneil",
+      "qid": "Q53652291",
+      "name": "Dwight McNeil",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "edward-cedeno",
+      "qid": "Q122971931",
+      "name": "Edward Cedeño",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "eliot-matazo",
+      "qid": "Q98829607",
+      "name": "Eliot Matazo",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "enric-franquesa",
+      "qid": "Q66685099",
+      "name": "Enric Franquesa",
+      "spells": 5,
+      "role": "DF"
+    },
+    {
+      "id": "enzo-bardeli",
+      "qid": "Q111154845",
+      "name": "Enzo Bardeli",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "enzo-le-fee",
+      "qid": "Q64009974",
+      "name": "Enzo Le Fée",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "enzo-loiodice",
+      "qid": "Q52730245",
+      "name": "Enzo Loiodice",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "ephron-mason-clark",
+      "qid": "Q27107132",
+      "name": "Ephron Mason-Clark",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "ethan-pinnock",
+      "qid": "Q36999329",
+      "name": "Ethan Pinnock",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "evanilson",
+      "qid": "Q69975567",
+      "name": "Evanilson",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "evann-guessand",
+      "qid": "Q98593672",
+      "name": "Evann Guessand",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "exequiel-palacios",
+      "qid": "Q19345715",
+      "name": "Exequiel Palacios",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "fabio-carvalho",
+      "qid": "Q104784711",
+      "name": "Fábio Carvalho",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "ferran-jutgla",
+      "qid": "Q110070377",
+      "name": "Ferran Jutglà",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "filip-ugrinic",
+      "qid": "Q27922041",
+      "name": "Filip Ugrinic",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "florian-lejeune",
+      "qid": "Q2070240",
+      "name": "Florian Lejeune",
+      "spells": 7,
+      "role": "DF"
+    },
+    {
+      "id": "fran-beltran",
+      "qid": "Q26475869",
+      "name": "Fran Beltrán",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "francho-serrano",
+      "qid": "Q101073910",
+      "name": "Francho Serrano",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "frank-onyeka",
+      "qid": "Q56292818",
+      "name": "Frank Onyeka",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "freddie-woodman",
+      "qid": "Q20127322",
+      "name": "Freddie Woodman",
+      "spells": 4,
+      "role": "GK"
+    },
+    {
+      "id": "gabriel-gudmundsson",
+      "qid": "Q29318963",
+      "name": "Gabriel Gudmundsson",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "gabriel-suazo",
+      "qid": "Q21044405",
+      "name": "Gabriel Suazo",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "giorgi-tsitaishvili",
+      "qid": "Q55108591",
+      "name": "Giorgi Tsitaishvili",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "granit-xhaka",
+      "qid": "Q514427",
+      "name": "Granit Xhaka",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "gustavo-hamer",
+      "qid": "Q27995477",
+      "name": "Gustavo Hamer",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "hidemasa-morita",
+      "qid": "Q56254739",
+      "name": "Hidemasa Morita",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "hugo-duro",
+      "qid": "Q42332208",
+      "name": "Hugo Duro",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "hugo-larsson",
+      "qid": "Q111586862",
+      "name": "Hugo Larsson",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "hugo-sotelo",
+      "qid": "Q106867353",
+      "name": "Hugo Sotelo",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "ibai-aguirre",
+      "qid": "Q136763194",
+      "name": "Ibai Aguirre",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "ibrahim-sangare",
+      "qid": "Q27832634",
+      "name": "Ibrahim Sangaré",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "ignasi-miquel",
+      "qid": "Q538897",
+      "name": "Ignasi Miquel",
+      "spells": 5,
+      "role": "DF"
+    },
+    {
+      "id": "ilaix-moriba",
+      "qid": "Q65205090",
+      "name": "Ilaix Moriba",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "ilia-gruev",
+      "qid": "Q66433945",
+      "name": "Ilia Gruev",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "illan-meslier",
+      "qid": "Q56249966",
+      "name": "Illan Meslier",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "ismael-gharbi",
+      "qid": "Q107746612",
+      "name": "Ismaël Gharbi",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "ivan-azon",
+      "qid": "Q101420267",
+      "name": "Iván Azón",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "ivan-balliu",
+      "qid": "Q972933",
+      "name": "Iván Balliu",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "ivan-jaime",
+      "qid": "Q56600185",
+      "name": "Iván Jaime",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "jack-butland",
+      "qid": "Q313089",
+      "name": "Jack Butland",
+      "spells": 13,
+      "role": "GK"
+    },
+    {
+      "id": "jack-clarke",
+      "qid": "Q57078908",
+      "name": "Jack Clarke",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "jack-taylor",
+      "qid": "Q27915090",
+      "name": "Jack Taylor",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "jacob-greaves",
+      "qid": "Q66685109",
+      "name": "Jacob Greaves",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "jaden-philogene",
+      "qid": "Q106916429",
+      "name": "Jaden Philogene",
+      "spells": 4,
+      "role": "FW"
+    },
+    {
+      "id": "jake-bidwell",
+      "qid": "Q1678818",
+      "name": "Jake Bidwell",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "jake-o-brien",
+      "qid": "Q110565461",
+      "name": "Jake O'Brien",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "james-hill",
+      "qid": "Q60734582",
+      "name": "James Hill",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "james-trafford",
+      "qid": "Q107985608",
+      "name": "James Trafford",
+      "spells": 6,
+      "role": "GK"
+    },
+    {
+      "id": "jaouen-hadjam",
+      "qid": "Q98561102",
+      "name": "Jaouen Hadjam",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "javi-montero",
+      "qid": "Q58323200",
+      "name": "Javi Montero",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "jay-dasilva",
+      "qid": "Q21572868",
+      "name": "Jay Dasilva",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "jayden-bogle",
+      "qid": "Q56223640",
+      "name": "Jayden Bogle",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "jefte-betancor",
+      "qid": "Q6176406",
+      "name": "Jefté Betancor",
+      "spells": 21,
+      "role": "FW"
+    },
+    {
+      "id": "jens-hjerto-dahl",
+      "qid": "Q119997086",
+      "name": "Jens Hjertø-Dahl",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "joachim-andersen",
+      "qid": "Q15943423",
+      "name": "Joachim Andersen",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "john-egan",
+      "qid": "Q150332",
+      "name": "John Egan",
+      "spells": 6,
+      "role": "DF"
+    },
+    {
+      "id": "jon-aramburu",
+      "qid": "Q113400106",
+      "name": "Jon Aramburu",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "jon-martin",
+      "qid": "Q118876123",
+      "name": "Jon Martín",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "jon-pacheco",
+      "qid": "Q96757612",
+      "name": "Jon Pacheco",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "jonah-kusi-asare",
+      "qid": "Q122227001",
+      "name": "Jonah Kusi-Asare",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "jorgen-strand-larsen",
+      "qid": "Q28933132",
+      "name": "Jørgen Strand Larsen",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "jose-manuel-arias-copete",
+      "qid": "Q107585778",
+      "name": "José Manuel Arias Copete",
+      "spells": 4,
+      "role": "MF"
+    },
+    {
+      "id": "jules-ahoka",
+      "qid": "Q140986989",
+      "name": "Jules Ahoka",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "julian-araujo",
+      "qid": "Q57242266",
+      "name": "Julián Araujo",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "junior-firpo",
+      "qid": "Q48568974",
+      "name": "Junior Firpo",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "justin-kluivert",
+      "qid": "Q26934107",
+      "name": "Justin Kluivert",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "kaine-kesler-hayden",
+      "qid": "Q104733764",
+      "name": "Kaine Kesler-Hayden",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "karl-darlow",
+      "qid": "Q1730695",
+      "name": "Karl Darlow",
+      "spells": 7,
+      "role": "GK"
+    },
+    {
+      "id": "kazunari-kita",
+      "qid": "Q123675383",
+      "name": "Kazunari Kita",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "kenny-tete",
+      "qid": "Q14495103",
+      "name": "Kenny Tete",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "kevin-danso",
+      "qid": "Q28868192",
+      "name": "Kevin Danso",
+      "spells": 10,
+      "role": "DF"
+    },
+    {
+      "id": "kjell-scherpen",
+      "qid": "Q42913004",
+      "name": "Kjell Scherpen",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "konstantinos-tzolakis",
+      "qid": "Q67228775",
+      "name": "Konstantinos Tzolakis",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "kristoffer-ajer",
+      "qid": "Q18157457",
+      "name": "Kristoffer Ajer",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "leif-davis",
+      "qid": "Q60194671",
+      "name": "Leif Davis",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "lewie-coyle",
+      "qid": "Q22003774",
+      "name": "Lewie Coyle",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "lucas-bergstrom",
+      "qid": "Q108044559",
+      "name": "Lucas Bergström",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "lucas-herrington",
+      "qid": "Q133105064",
+      "name": "Lucas Herrington",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "lucas-stassin",
+      "qid": "Q105955387",
+      "name": "Lucas Stassin",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "lucien-agoume",
+      "qid": "Q58494963",
+      "name": "Lucien Agoumé",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "lukas-nmecha",
+      "qid": "Q39082413",
+      "name": "Lukas Nmecha",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "luke-o-nien",
+      "qid": "Q16236417",
+      "name": "Luke O'Nien",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "luke-woolfenden",
+      "qid": "Q35554570",
+      "name": "Luke Woolfenden",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "malick-fofana",
+      "qid": "Q113133054",
+      "name": "Malick Fofana",
+      "spells": 3,
+      "role": "FW"
+    },
+    {
+      "id": "malick-yalcouye",
+      "qid": "Q124734146",
+      "name": "Malick Yalcouyé",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "manu-fuster",
+      "qid": "Q67888419",
+      "name": "Manu Fuster",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "manu-sanchez",
+      "qid": "Q78515852",
+      "name": "Manu Sánchez",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "marash-kumbulla",
+      "qid": "Q37282560",
+      "name": "Marash Kumbulla",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "marcelino-nunez",
+      "qid": "Q87447048",
+      "name": "Marcelino Núñez",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "marcus-bettinelli",
+      "qid": "Q16200385",
+      "name": "Marcus Bettinelli",
+      "spells": 6,
+      "role": "GK"
+    },
+    {
+      "id": "marcus-tavernier",
+      "qid": "Q37996874",
+      "name": "Marcus Tavernier",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "mark-travers",
+      "qid": "Q59913688",
+      "name": "Mark Travers",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "mateu-morey",
+      "qid": "Q42427279",
+      "name": "Mateu Morey",
+      "spells": 3,
+      "role": "DF"
+    },
+    {
+      "id": "matt-grimes",
+      "qid": "Q16236759",
+      "name": "Matt Grimes",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "matt-targett",
+      "qid": "Q18128628",
+      "name": "Matt Targett",
+      "spells": 6,
+      "role": "DF"
+    },
+    {
+      "id": "max-aarons",
+      "qid": "Q56641599",
+      "name": "Max Aarons",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "melker-ellborg",
+      "qid": "Q74222613",
+      "name": "Melker Ellborg",
+      "spells": 4,
+      "role": "GK"
+    },
+    {
+      "id": "melvin-bard",
+      "qid": "Q55865078",
+      "name": "Melvin Bard",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "michael-svoboda",
+      "qid": "Q55813157",
+      "name": "Michael Svoboda",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "michael-zetterer",
+      "qid": "Q17124764",
+      "name": "Michael Zetterer",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "miguel-atienza",
+      "qid": "Q80962810",
+      "name": "Miguel Atienza",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "miguel-narvaez",
+      "qid": "Q120763522",
+      "name": "Miguel Narváez",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "milan-van-ewijk",
+      "qid": "Q66124842",
+      "name": "Milan van Ewijk",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "mouctar-diakhaby",
+      "qid": "Q26897360",
+      "name": "Mouctar Diakhaby",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "nathan-collins",
+      "qid": "Q63067287",
+      "name": "Nathan Collins",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "nicholas-opoku",
+      "qid": "Q42907654",
+      "name": "Nicholas Opoku",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "nicolas-dominguez",
+      "qid": "Q29419531",
+      "name": "Nicolás Domínguez",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "nicolo-savona",
+      "qid": "Q115751484",
+      "name": "Nicolò Savona",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "noah-okafor",
+      "qid": "Q55286732",
+      "name": "Noah Okafor",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "noah-sadiki",
+      "qid": "Q112112992",
+      "name": "Noah Sadiki",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "nordi-mukiele",
+      "qid": "Q20745071",
+      "name": "Nordi Mukiele",
+      "spells": 6,
+      "role": "DF"
+    },
+    {
+      "id": "obed-vargas",
+      "qid": "Q106778770",
+      "name": "Obed Vargas",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "olivier-boscagli",
+      "qid": "Q19968607",
+      "name": "Olivier Boscagli",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "omar-alderete",
+      "qid": "Q41800131",
+      "name": "Omar Alderete",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "orel-mangala",
+      "qid": "Q26838752",
+      "name": "Orel Mangala",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "pablo-fornals",
+      "qid": "Q21027331",
+      "name": "Pablo Fornals",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "pablo-maffeo",
+      "qid": "Q22694710",
+      "name": "Pablo Maffeo",
+      "spells": 8,
+      "role": "DF"
+    },
+    {
+      "id": "paddy-mcnair",
+      "qid": "Q18142105",
+      "name": "Paddy McNair",
+      "spells": 6,
+      "role": "DF"
+    },
+    {
+      "id": "pathe-ciss",
+      "qid": "Q67089591",
+      "name": "Pathé Ciss",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "patrick-soko",
+      "qid": "Q34345393",
+      "name": "Patrick Soko",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "paulo-gazzaniga",
+      "qid": "Q93578",
+      "name": "Paulo Gazzaniga",
+      "spells": 4,
+      "role": "GK"
+    },
+    {
+      "id": "pepelu",
+      "qid": "Q22007369",
+      "name": "Pepelu",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "portu",
+      "qid": "Q15917247",
+      "name": "Portu",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "promise-david",
+      "qid": "Q112988067",
+      "name": "Promise David",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "randy-nteka",
+      "qid": "Q65160117",
+      "name": "Randy Nteka",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "rayan",
+      "qid": "Q115937989",
+      "name": "Rayan",
+      "spells": 1,
+      "role": "FW"
+    },
+    {
+      "id": "rayan-ait-nouri",
+      "qid": "Q50825738",
+      "name": "Rayan Aït-Nouri",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "reinildo-mandava",
+      "qid": "Q24451748",
+      "name": "Reinildo Mandava",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "remi-matthews",
+      "qid": "Q21061926",
+      "name": "Remi Matthews",
+      "spells": 3,
+      "role": "GK"
+    },
+    {
+      "id": "robin-roefs",
+      "qid": "Q122789696",
+      "name": "Robin Roefs",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "roger-brugue",
+      "qid": "Q42379487",
+      "name": "Roger Brugué",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "romaine-mundle",
+      "qid": "Q121032499",
+      "name": "Romaine Mundle",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "ruben-pena",
+      "qid": "Q7376517",
+      "name": "Rubén Peña",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "ryan-christie",
+      "qid": "Q16236700",
+      "name": "Ryan Christie",
+      "spells": 5,
+      "role": "MF"
+    },
+    {
+      "id": "ryan-giles",
+      "qid": "Q59914064",
+      "name": "Ryan Giles",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "ryan-sessegnon",
+      "qid": "Q26250297",
+      "name": "Ryan Sessegnon",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "ryan-yates",
+      "qid": "Q28794002",
+      "name": "Ryan Yates",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "sandro-ramirez",
+      "qid": "Q18112619",
+      "name": "Sandro Ramírez",
+      "spells": 6,
+      "role": "FW"
+    },
+    {
+      "id": "santi-comesana",
+      "qid": "Q26743343",
+      "name": "Santi Comesaña",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "santiago-mourino",
+      "qid": "Q116863669",
+      "name": "Santiago Mouriño",
+      "spells": 4,
+      "role": "DF"
+    },
+    {
+      "id": "sebastian-caceres",
+      "qid": "Q58011140",
+      "name": "Sebastián Cáceres",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "semi-ajayi",
+      "qid": "Q21592164",
+      "name": "Semi Ajayi",
+      "spells": 10,
+      "role": "DF"
+    },
+    {
+      "id": "sepp-van-den-berg",
+      "qid": "Q50398907",
+      "name": "Sepp van den Berg",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "simon-moore",
+      "qid": "Q7519380",
+      "name": "Simon Moore",
+      "spells": 5,
+      "role": "GK"
+    },
+    {
+      "id": "steven-benda",
+      "qid": "Q70276774",
+      "name": "Steven Benda",
+      "spells": 4,
+      "role": "GK"
+    },
+    {
+      "id": "taisei-miyashiro",
+      "qid": "Q52320157",
+      "name": "Taisei Miyashiro",
+      "spells": 5,
+      "role": "FW"
+    },
+    {
+      "id": "taiwo-awoniyi",
+      "qid": "Q20932574",
+      "name": "Taiwo Awoniyi",
+      "spells": 10,
+      "role": "FW"
+    },
+    {
+      "id": "tatsuhiro-sakamoto",
+      "qid": "Q62085112",
+      "name": "Tatsuhiro Sakamoto",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "taylor-harwood-bellis",
+      "qid": "Q68485418",
+      "name": "Taylor Harwood-Bellis",
+      "spells": 2,
+      "role": "DF"
+    },
+    {
+      "id": "thomas-meunier",
+      "qid": "Q2036160",
+      "name": "Thomas Meunier",
+      "spells": 7,
+      "role": "DF"
+    },
+    {
+      "id": "tom-king",
+      "qid": "Q27139397",
+      "name": "Tom King",
+      "spells": 1,
+      "role": "GK"
+    },
+    {
+      "id": "valentin-barco",
+      "qid": "Q107542811",
+      "name": "Valentín Barco",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "walter-benitez",
+      "qid": "Q17064018",
+      "name": "Walter Benítez",
+      "spells": 2,
+      "role": "GK"
+    },
+    {
+      "id": "will-hughes",
+      "qid": "Q133920",
+      "name": "Will Hughes",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "williot-swedberg",
+      "qid": "Q107485012",
+      "name": "Williot Swedberg",
+      "spells": 3,
+      "role": "MF"
+    },
+    {
+      "id": "wilson-isidor",
+      "qid": "Q58484930",
+      "name": "Wilson Isidor",
+      "spells": 2,
+      "role": "FW"
+    },
+    {
+      "id": "yann-gboho",
+      "qid": "Q66107406",
+      "name": "Yann Gboho",
+      "spells": 2,
+      "role": "MF"
+    },
+    {
+      "id": "zadok-yohanna",
+      "qid": "Q135491767",
+      "name": "Zadok Yohanna",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "zaid-romero",
+      "qid": "Q92550871",
+      "name": "Zaid Romero",
+      "spells": 1,
+      "role": "DF"
+    },
+    {
+      "id": "zavier-gozo",
+      "qid": "Q123090257",
+      "name": "Zavier Gozo",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "zian-flemming",
+      "qid": "Q40451970",
+      "name": "Zian Flemming",
+      "spells": 1,
+      "role": "MF"
+    },
+    {
+      "id": "zito-luvumbo",
+      "qid": "Q63398562",
+      "name": "Zito Luvumbo",
+      "spells": 1,
+      "role": "FW"
     }
   ]
 }
