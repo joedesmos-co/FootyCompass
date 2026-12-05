@@ -6,12 +6,13 @@ Build date: 3 December 2026. These are lab measurements from the static producti
 
 | Asset | Raw | Gzip |
 |---|---:|---:|
-| `index-*.js` (shell) | 291.0 KB | 63.1 KB |
+| `index-*.js` (shell) | 327.4 KB | 73.8 KB |
 | `vendor-*.js` (React/router) | 258.0 KB | 82.0 KB |
 | `football-data-*.js` (route snapshot) | 2,573.4 KB | 352.1 KB |
 | `index-*.css` | 24.7 KB | 5.4 KB |
-| `PlayerPage-*.js` (lazy route chunk) | 4,331.5 KB | 290.4 KB |
-| `ClubPage-*.js` (lazy route chunk) | 496.1 KB | 43.2 KB |
+| `PlayerPage-*.js` (lazy route chunk) | 4,332.8 KB | 290.8 KB |
+| `ClubPage-*.js` (lazy route chunk) | 496.3 KB | 43.3 KB |
+| `squadProfiles-*.js` (lazy basic identities) | 1,476.3 KB | 59.5 KB |
 
 The shared football-data chunk is the largest request on most pages. The PlayerPage chunk contains the generated statistical tables and is loaded only on player profiles. The app and vendor chunks are shared across the site.
 
@@ -30,16 +31,30 @@ The player directory now paginates at 60 rows and uses 96px thumbnails. Before t
 
 Measured with Playwright against the local static preview (Chromium, 1440×1000, warm local filesystem, raw transfer sizes):
 
-| Page | DCL | Load | FCP | Requests | Transfer |
+| Page | DCL | Load | FCP | Requests | Compressed transfer |
 |---|---:|---:|---:|---:|---:|
-| Home | ~104 ms | ~105 ms | ~116 ms | 24 | ~4.3 MB |
-| Player directory (first page) | ~38 ms | ~49 ms | ~68 ms | 78 | ~861 KB |
-| Player profile | ~22 ms | ~38 ms | ~52 ms | 27 | ~4.3 MB |
-| Club profile | ~10 ms | ~11 ms | ~40 ms | 34 | ~525 KB |
-| My Club | ~7 ms | ~9 ms | ~32 ms | 17 | ~24 KB |
-| XI builder | ~11 ms | ~22 ms | ~40 ms | 30 | ~54 KB |
-| Club Mastery | ~23 ms | ~28 ms | ~56 ms | 28 | ~83 KB |
-| Sources | ~9 ms | ~10 ms | ~40 ms | 24 | ~11 KB |
+| Home | ~56 ms | ~64 ms | ~60 ms | 25 | ~1.26 MB |
+| Player directory (first page) | ~36 ms | ~43 ms | ~56 ms | 79 | ~374 KB |
+| Player profile | ~33 ms | ~47 ms | ~60 ms | 28 | ~338 KB |
+| Club profile | ~12 ms | ~13 ms | ~36 ms | 35 | ~72 KB |
+| My Club | ~11 ms | ~13 ms | ~32 ms | 17 | ~7 KB |
+| XI builder | ~43 ms | ~52 ms | ~64 ms | 31 | ~16 KB |
+| Club Mastery | ~37 ms | ~41 ms | ~64 ms | 29 | ~26 KB |
+| Sources | ~30 ms | ~31 ms | ~52 ms | 25 | ~4 KB |
+
+Preview now serves gzip-compressed text assets, so the transfer column reflects compressed bytes rather than the uncompressed localhost bundle.
+
+### Throttled mobile cold-cache
+
+Playwright Chromium, Pixel-class viewport, **Fast 3G (1.6 Mbps / 150 ms RTT)** and **4× CPU throttling**:
+
+| Page | FCP | Load | Compressed transfer |
+|---|---:|---:|---:|
+| Home | ~848 ms | ~3.4 s | ~852 KB |
+| Player profile | ~460 ms | ~0.90 s | ~418 KB |
+| Club profile | ~444 ms | ~0.44 s | ~74 KB |
+
+The home page remains the heaviest surface because of editorial photography; below-fold club photography is now lazy-loaded. Player pages no longer download the 1,144 basic squad identities unless the route is a basic identity profile.
 
 Mobile Chromium (Pixel 7 emulation) produced no horizontal overflow on the home, player directory, player profile or XI builder. The same caveats apply: these are local lab measurements, not field data. The preview server does not gzip every response; production gzip/brotli will be materially smaller.
 
@@ -58,15 +73,15 @@ The site is static and CDN-friendly. No application server is required.
 
 | Check | Result |
 |---|---|
-| Prerendered routes | 1,472 (1,280 indexable + 192 noindex) |
-| Indexable routes / sitemap URLs | 1,280 |
+| Prerendered routes | 2,616 (1,215 indexable + 1,401 noindex) |
+| Indexable routes / sitemap URLs | 1,215 |
 | Noindex routes | 39 (`/search`, `/404`, 21 thin club pages, 16 design-lab routes) |
 | Duplicate titles | 0 |
 | Duplicate descriptions | 0 |
 | Missing titles/descriptions/canonicals | 0 |
 | Multiple H1s (after noscript fix) | 0 |
 | Invalid JSON-LD blocks | 0 |
-| Internal links checked | 65,681 |
+| Internal links checked | 116,367 |
 | Missing internal links | 0 |
 | Unique external links checked | 154 |
 | Broken external links | 0 |

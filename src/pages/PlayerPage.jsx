@@ -138,8 +138,28 @@ function extraStatItems(metrics, role) {
 
 export default function PlayerPage() {
   const { id } = useParams();
-  const player = getPlayer(id);
-  if (!player) return <NotFoundPage />;
+  const corePlayer = getPlayer(id);
+  const [basicPlayer, setBasicPlayer] = useState(null);
+  const [loading, setLoading] = useState(!corePlayer);
+
+  useEffect(() => {
+    if (corePlayer) return undefined;
+    let alive = true;
+    import('../lib/squadProfiles.js').then(({ getSquadProfile }) => {
+      if (!alive) return;
+      setBasicPlayer(getSquadProfile(id));
+      setLoading(false);
+    });
+    return () => { alive = false; };
+  }, [corePlayer, id]);
+
+  if (corePlayer) return <PlayerProfile player={corePlayer} />;
+  if (loading) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading squad identity…</p></div></div>;
+  if (!basicPlayer) return <NotFoundPage />;
+  return <PlayerProfile player={basicPlayer} />;
+}
+
+function PlayerProfile({ player }) {
 
   const stats = getPlayerStats(player.id);
   const [tab, setTab] = useState('overview');
@@ -217,6 +237,10 @@ export default function PlayerPage() {
     icon: honourPriority(honour) <= 1 ? 'trophy' : 'medal',
   }));
 
+  const seoTitle = player.profileLevel === 'basic'
+    ? `${player.name} — ${club?.name || 'Squad'} squad identity | FootyCompass`
+    : `${player.name} — profile, career and statistics | FootyCompass`;
+
   const personLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
@@ -227,16 +251,17 @@ export default function PlayerPage() {
     nationality: player.nationalities?.map((name) => ({ '@type': 'Country', name })) || undefined,
     jobTitle: 'Association football player',
     description: careerSentence(player),
-    sameAs: [player.source.wikidata, player.source.wikipedia].filter(Boolean),
+    sameAs: [player.source?.wikidata, player.source?.wikipedia].filter(Boolean),
   };
 
   return (
     <>
       <Seo
-        title={`${player.name} — profile, career and statistics`}
+        title={seoTitle}
         description={`${player.name}: ${[nationality, roleLabel(player.role), clubName, competitionLabel].filter(Boolean).join(', ')}. Sourced career record, season statistics where available, honours and club history.`}
         path={`/players/${player.id}`}
         type="profile"
+        noindex={player.profileLevel === 'basic'}
         jsonLd={personLd}
       />
 
@@ -262,6 +287,7 @@ export default function PlayerPage() {
             <span className={styles.identityGhost} aria-hidden="true">{player.role}</span>
             <div className={styles.identityBody}>
               <h1>{player.name}</h1>
+              {player.profileLevel === 'basic' ? <span className={styles.identityTag}>Squad identity · basic record</span> : null}
               {clubName ? (
                 hasClubProfile(club) ? (
                   <Link to={`/clubs/${club.id}`} className={styles.clubLine}>
@@ -527,7 +553,7 @@ export default function PlayerPage() {
                         <span className={styles.careerNumber}>{String(index + 1).padStart(2, '0')}</span>
                         <ClubMark club={itemClub || { name: spell.clubName }} size={38} />
                         <span className={styles.careerClub}><strong>{spell.clubName}</strong><small>{formatSpellRange(spell)}</small></span>
-                        <span className={styles.careerTag}>{spell.ongoing ? 'Last recorded' : 'Senior spell'}</span>
+                        <span className={styles.careerTag}>{spell.verifiedSquad ? 'Verified squad' : spell.ongoing ? 'Last recorded' : 'Senior spell'}</span>
                       </button>
                     );
                   })}
@@ -536,7 +562,7 @@ export default function PlayerPage() {
                   <div className={styles.spellDetail}>
                     <span className={styles.spellKicker}>Selected spell</span>
                     <strong>{selectedSpell.clubName} · {formatSpellRange(selectedSpell)}</strong>
-                    <p>{selectedSpell.overlapsOtherSpell ? `Source records this spell alongside ${selectedSpell.overlapClubs?.join(', ') || 'another club'}. Treat it as a loan, dual registration or source-precision flag, not a settled transfer story.` : 'A single dated club spell in the source. No transfer fee or registration claim is added.'}{selectedSpell.endInferred ? ' The end date is inferred from the next documented club.' : ''}</p>
+                    <p>{selectedSpell.verifiedSquad ? `Verified current-squad identity from the official roster dated ${selectedSpell.squadAsOf || 'in the source'}. No career start date or transfer claim is added.` : selectedSpell.overlapsOtherSpell ? `Source records this spell alongside ${selectedSpell.overlapClubs?.join(', ') || 'another club'}. Treat it as a loan, dual registration or source-precision flag, not a settled transfer story.` : 'A single dated club spell in the source. No transfer fee or registration claim is added.'}{selectedSpell.endInferred ? ' The end date is inferred from the next documented club.' : ''}</p>
                     {hasClubProfile(getClub(selectedSpell.clubId)) ? <Link to={`/clubs/${selectedSpell.clubId}`} className={styles.textButton}>Open club profile →</Link> : null}
                   </div>
                 ) : null}
@@ -582,7 +608,7 @@ export default function PlayerPage() {
                     <div><span>Career status</span><strong>{player.status === 'active' ? 'Active in source' : player.status === 'retired' ? 'Retired' : 'Status not recorded'}</strong></div>
                     <div><span>Club evidence</span><strong>{currentClub ? `Verified current squad · ${currentClub.asOf}` : stats ? `Latest season ${latestSeason.season} · not verified current` : 'Last recorded club'}</strong></div>
                     {stats?.career.international ? <div><span>International</span><strong>{formatMetric(stats.career.international.apps)} caps · {formatMetric(stats.career.international.goals)} goals</strong></div> : null}
-                    <div className={styles.aboutLinks}><a href={player.source.wikidata} target="_blank" rel="noreferrer">Wikidata record ↗</a><a href={player.source.wikipedia} target="_blank" rel="noreferrer">Wikipedia ↗</a><Link to="/sources">Data sources →</Link><Link to="/contact">Corrections →</Link></div>
+                    <div className={styles.aboutLinks}>{player.source?.wikidata ? <a href={player.source.wikidata} target="_blank" rel="noreferrer">Wikidata record ↗</a> : null}{player.source?.wikipedia ? <a href={player.source.wikipedia} target="_blank" rel="noreferrer">Wikipedia ↗</a> : null}{player.source?.squad ? <a href={player.source.squad} target="_blank" rel="noreferrer">Official squad source ↗</a> : null}<Link to="/sources">Data sources →</Link><Link to="/contact">Corrections →</Link></div>
                   </aside>
                 </div>
               </div>

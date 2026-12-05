@@ -2,6 +2,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import fsp from 'node:fs/promises';
 import path from 'node:path';
+import zlib from 'node:zlib';
 
 const root = path.resolve(process.argv[2] || 'dist');
 const port = Number(process.argv[3] || 4173);
@@ -109,6 +110,12 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'HEAD') {
       res.writeHead(status, headers);
       res.end();
+      return;
+    }
+    const compressible = /^(text\/|application\/(json|xml|javascript|manifest)|image\/svg)/.test(mime);
+    if (compressible && String(req.headers['accept-encoding'] || '').includes('gzip')) {
+      res.writeHead(status, { ...headers, 'Content-Encoding': 'gzip', Vary: 'Accept-Encoding' });
+      fs.createReadStream(filePath).pipe(zlib.createGzip({ level: 6 })).pipe(res);
       return;
     }
     res.writeHead(status, headers);

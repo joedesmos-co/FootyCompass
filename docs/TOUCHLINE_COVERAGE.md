@@ -7,11 +7,13 @@ Starting commit: `cf6c26a`
 
 | Measure | Before | Now |
 |---|---:|---:|
-| Player records | 307 | **956** |
-| Full profiles (identity, career, stats, portrait) | 261 | **581** |
+| Core player records | 307 | **956** |
+| Basic squad identities | 0 | **1,144** |
+| All navigable player records | 307 | **2,100** |
+| Full profiles (identity, career, stats, portrait) | 261 | **601** |
 | With a Wikipedia career table | 287 | **780** |
-| Without a compatible table | 20 | **176** |
-| With a licence-checked portrait | 302 | **750** |
+| Without a compatible table | 20 | **176** (89 with no official overlay either) |
+| With a licence-checked portrait | 302 | **779** |
 | With an official statistical overlay | 121 | **510** |
 | With verified current clubs | 82 | **740** |
 | Season rows | 5,003 | **10,505** |
@@ -24,7 +26,7 @@ The new cohort was resolved from the official current-squad lists, not from an o
 |---|---:|---:|
 | Clubs in the career graph | 543 | **952** |
 | Routable club profiles | 125 | **401** |
-| Indexable club profiles | 125 | **227** |
+| Indexable / substantive club profiles | 125 | **162** |
 | Verified current squads | 60 | **60** |
 | Squad entries | 1,884 | **1,884** |
 | Linked to a full profile | 82 (4.4%) | **740 (39.3%)** |
@@ -37,13 +39,14 @@ The remaining 165 routable club profiles are marked noindex because they do not 
 
 From `qa/profile-completeness.json`:
 
-- **Full player profiles:** 581 / 956.
-- **Partial profiles:** 375.
-- Missing statistics: 176.
-- Missing portrait: 206.
+- **Comprehensive profiles:** 601 / 956 core records.
+- **Basic squad identities:** 1,144, explicitly not comprehensive and noindex.
+- **Partial core profiles:** 355.
+- Missing statistics (no table and no official overlay): **89**.
+- Core missing portrait: 177.
 - Missing birth date/year: 0.
-- Missing honours: 739 (honours are optional for the profile to be substantive).
-- Highest-priority unlinked squad players are listed in `docs/PROFILE_COMPLETENESS.md`.
+- Core missing honours: 739 (honours are optional for the profile to be substantive).
+- Highest-priority basic identities to upgrade are listed in `docs/PROFILE_COMPLETENESS.md`.
 
 ## Statistical scope
 
@@ -56,6 +59,10 @@ From `qa/profile-completeness.json`:
 - Scope mismatches silently combined: **0**.
 - Duplicate season+club rows: **3** flagged, not merged.
 - Unreconciled league vs source-all-club totals: disclosed per season; the profile labels them **Source total · not reconciled**.
+
+## Commercial-safe build test
+
+A commercial-safe build was produced and tested independently: **1,472 routes / 1,211 indexable**, with **509 overlays, 60 official squads and 1,144 basic squad identities withheld**. The safe home page shows the Wikipedia all-competition Messi line (38/30/—), not the official 31/26/17; David Raya falls back to his Wikipedia table with no official minutes or clean sheets; Arsenal has no verified current squad; basic squad URLs return 404. Player profiles, clubs, portraits, Wikipedia statistics, games and the XI builder remain functional.
 
 ## Source status
 
@@ -70,9 +77,10 @@ The safe export withholds all official league/club squads and overlays. This is 
 
 ## Remaining gaps
 
-- 176 players still lack a compatible career table.
-- 206 players lack a free portrait.
-- 176 squad entries remain unlinked; most are youth/reserve players without a validated Wikidata identity.
+- 89 core players still lack both a compatible career table and an official overlay.
+- 177 core players lack a free portrait.
+- All 1,884 squad entries are navigable; 1,144 are basic identities, not comprehensive profiles.
+- 551 clubs remain without a routable profile.
 - Only 60 clubs have a dated official squad.
 - 47 clubs have curated legends.
 - 46 club guides.

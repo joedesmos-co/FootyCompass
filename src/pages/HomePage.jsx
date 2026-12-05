@@ -78,9 +78,9 @@ export default function HomePage() {
         </div>
         <div className={`container ${styles.coverGrid}`}>
           <div className={styles.coverCopy}>
-            <div className={styles.coverKicker}><span>Cover story</span><span>2026 MLS regular season</span></div>
+            <div className={styles.coverKicker}><span>Cover story</span><span>{messiLeague?.competition || 'Career record'}</span></div>
             <h1>{messi?.name?.split(' ').slice(-1)[0] || 'Messi'},<br /><em>{messiLeague?.apps ?? '—'} and {messiLeague?.goals ?? '—'}.</em></h1>
-            <p className={styles.coverDeck}>The regular season on its own scope. The career file keeps league, cup, continental and international records separate — no blended totals, no missing values turned into zero.</p>
+            <p className={styles.coverDeck}>{messiLeague?.competition || 'The career'} on its own scope. The career file keeps league, cup, continental and international records separate — no blended totals, no missing values turned into zero.</p>
             <SearchBar large placeholder="Search players, clubs or guides" />
             <div className={styles.coverActions}>
               <Link to="/players/lionel-messi" className={styles.coverPrimary}>Read the Messi file →</Link>
@@ -107,15 +107,15 @@ export default function HomePage() {
               <div><strong>{messiLeague?.assists ?? '—'}</strong><span>Assists</span></div>
               <div><strong>{goalsPerMatch}</strong><span>Goals / match</span></div>
             </div>
-            <div className={styles.coverScope}><span>Verified scope</span><strong>MLS regular season</strong><span>Official Inter Miami figures · retrieved 3 Dec 2026</span></div>
+            <div className={styles.coverScope}><span>Scope</span><strong>{messiLeague?.competition || 'Career record'}</strong><span>{messiLeague?.source?.name || 'Source not recorded'} · retrieved {messiLeague?.source?.retrievedAt || 'date not recorded'}</span></div>
             <span className={styles.coverCredit}>Portrait from Argentina duty · Hossein Zohrevand / CC BY 4.0</span>
           </aside>
         </div>
         <div className={`container ${styles.coverTicker}`} aria-label="Football records">
           <span className={styles.tickerLabel}>On the record</span>
           <p><b>Messi</b> {messiLeague?.apps} / {messiLeague?.goals} / {messiLeague?.assists} <small>2026 MLS</small></p>
-          <p><b>Haaland</b> {haalandLeague?.apps} / {haalandLeague?.goals} / {haalandLeague?.assists} <small>2026–27 PL</small></p>
-          <p><b>De Bruyne</b> {kdbSeason?.goals} goals · {kdbSeason?.assists} assists <small>2019–20 PL</small></p>
+          {haalandLeague ? <p><b>Haaland</b> {haalandLeague.apps} / {haalandLeague.goals} / {haalandLeague.assists} <small>2026–27 PL</small></p> : null}
+          {kdbSeason ? <p><b>De Bruyne</b> {kdbSeason.goals} goals · {kdbSeason.assists} assists <small>2019–20 PL</small></p> : null}
           <Link to="/explore/players">Open the register →</Link>
           <span className={styles.tickerCredit}>Stadium: Chase Stadium · elisfkc2 / CC BY-SA 2.0</span>
         </div>
@@ -188,7 +188,7 @@ export default function HomePage() {
       <section className={styles.clubFeatureSection}>
         <div className={`container ${styles.clubFeature}`}>
           <div className={styles.clubFeatureImage}>
-            <img src="/images/stadiums/camp-nou-aerial.jpg" alt="Aerial view of Camp Nou" />
+            <img src="/images/stadiums/camp-nou-aerial.jpg" alt="Aerial view of Camp Nou" loading="lazy" decoding="async" />
             <span>Camp Nou · Oh-Barcelona.com / CC BY 2.0</span>
           </div>
           <div className={styles.clubFeatureCopy}>

@@ -10,6 +10,7 @@ import fs from 'node:fs';
 const DATA = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
 const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
 const COVERAGE = JSON.parse(fs.readFileSync('src/data/coverageSummary.json', 'utf8'));
+const SQUAD_PROFILES = JSON.parse(fs.readFileSync('src/data/squadProfiles.json', 'utf8'));
 const profileClubIds = new Set(
   ROUTES.routes.filter((route) => route.type === 'club' && route.indexable !== false).map((route) => route.path.replace('/clubs/', '')),
 );
@@ -31,7 +32,7 @@ const output = {
     sourcedAt: DATA.meta?.retrievedAt || null,
     ...COVERAGE,
   },
-  playerIds: DATA.players.map((player) => player.id),
+  playerIds: [...DATA.players.map((player) => player.id), ...Object.keys(SQUAD_PROFILES.players || {})],
   clubs: DATA.clubs.map((club) => ({
     id: club.id,
     name: club.name,

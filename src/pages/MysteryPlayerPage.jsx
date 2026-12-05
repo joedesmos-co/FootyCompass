@@ -44,6 +44,7 @@ export default function MysteryPlayerPage() {
   const [hintsUsed, setHintsUsed] = useState(0);
   const [hintText, setHintText] = useState([]);
   const [status, setStatus] = useState('playing');
+  const [session, setSession] = useState({ score: 0, rounds: 0 });
   const [feedback, setFeedback] = useState(null);
   const suggestions = getAnswerSuggestions(guess, getMysteryPool(), 5);
   const score = scoreFor(config, revealed, wrong, hintsUsed);
@@ -72,6 +73,7 @@ export default function MysteryPlayerPage() {
       writeJson(STORAGE_KEYS.mysteryStreak, next);
       return next;
     });
+    setSession((previous) => ({ score: previous.score + (won ? score : 0), rounds: previous.rounds + 1 }));
     audio.play(won ? 'correct' : 'wrong');
   }
 
@@ -169,6 +171,8 @@ export default function MysteryPlayerPage() {
                 <div className={styles.dailySummaryRow}><span>Best streak</span><span>{streak.best || 0}</span></div>
                 <div className={styles.dailySummaryRow}><span>Best score</span><span>{streak.bestScore || 0}/100</span></div>
                 <div className={styles.dailySummaryRow}><span>Score potential</span><span>{score}/100</span></div>
+                <div className={styles.dailySummaryRow}><span>Session rounds</span><span>{session.rounds}</span></div>
+                <div className={styles.dailySummaryRow}><span>Session points</span><span>{session.score}</span></div>
               </div>
               <p className={styles.dailyResultNote}>A win extends the streak; a lost round resets it. Stored only in this browser.</p>
             </SideCard>

@@ -28,7 +28,7 @@ Each entry is labelled **verified-official-partial**. Coverage can lag transfers
 
 - **60 clubs** with official, dated squads.
 - **1,884 squad entries** imported.
-- **740 entries** match a FootyCompass player profile and link to it.
+- **740 entries** link to a core FootyCompass profile; **1,144** link to a clearly marked basic squad identity. All 1,884 entries are navigable. (100% navigable; 39.3% core-profile linked.)
 - The remaining official squad entries are displayed without a profile link rather than being forced onto a mismatched player.
 
 ## Legends
@@ -61,7 +61,7 @@ No current squad is inferred from a historical spell. No restricted source is us
 
 ## Limitations
 
-- Coverage is partial: 60 of 401 routable club profiles (227 indexable).
+- Coverage is partial: 60 of 401 routable club profiles (162 indexable/substantive).
 - A club with no entry is labelled unverified, not empty.
 - The pages are snapshots, not live feeds.
 - Some official squad pages do not expose nationality; it is left blank rather than guessed.

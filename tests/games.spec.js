@@ -32,6 +32,8 @@ test.describe('games', () => {
     await page.getByRole('button', { name: 'Submit answer' }).click();
     await expect(page.locator('[class*="resultTitle"]')).toContainText('Career identified');
     await expect(page.getByText(player.name).first()).toBeVisible();
+    await expect(page.getByText('Session rounds')).toBeVisible();
+    await expect(page.getByText('Session points')).toBeVisible();
     const streak = await page.evaluate(() => JSON.parse(localStorage.getItem('footycompass.career-streak.v1') || 'null'));
     expect(streak?.current).toBe(1);
     await page.getByRole('button', { name: 'Play another player' }).click();
@@ -100,6 +102,20 @@ test.describe('games', () => {
     }
     await expect(page.locator('[class*="resultTitle"]')).toContainText('Full marks');
     await expect(page.locator('[class*="resultScore"]')).toContainText('5');
+  });
+
+  test('club mastery missed answer links to the club guide', async ({ page }) => {
+    await page.goto('/play/club-mastery');
+    await waitForApp(page);
+    await page.locator('[class*="setupCard"]').filter({ hasText: 'Arsenal' }).first().click();
+    await page.getByRole('button', { name: /Start Beginner/ }).click();
+    const prompt = await page.locator('[class*="questionPrompt"]').innerText();
+    const options = await page.locator('button[class*="option"]').allInnerTexts();
+    const correct = correctOptionIndex(prompt, options);
+    const wrong = correct >= 0 ? (correct + 1) % options.length : 0;
+    await page.locator('button[class*="option"]').nth(wrong).click();
+    await expect(page.locator('[class*="feedbackTitle"]')).toContainText(/Not quite/i);
+    await expect(page.locator('a[href*="/learn/club-guides/arsenal"]')).toBeVisible();
   });
 
   test('daily challenge completes and persists locally', async ({ page }) => {

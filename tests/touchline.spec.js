@@ -27,6 +27,25 @@ test.describe('Touchline coverage', () => {
     await expect(page.getByText(/Madrid derby/i).first()).toBeVisible();
   });
 
+  test('basic squad identities are navigable but noindex', async ({ page }) => {
+    await page.goto('/players/squad-arsenal-illan-meslier');
+    await waitForApp(page);
+    await expect(page.locator('h1')).toContainText('Illan Meslier');
+    await expect(page.getByText(/Squad identity · basic record/i).first()).toBeVisible();
+    const robots = await page.locator('meta[name="robots"]').getAttribute('content');
+    expect(robots).toContain('noindex');
+  });
+
+  test('commercial-safe data withholds official squads and overlays', () => {
+    const safeSquads = JSON.parse(fs.readFileSync('src/data/commercial/currentSquads.json', 'utf8'));
+    const safeProfiles = JSON.parse(fs.readFileSync('src/data/commercial/squadProfiles.json', 'utf8'));
+    const safeStats = JSON.parse(fs.readFileSync('src/data/commercial/verifiedPlayerStats.json', 'utf8'));
+    expect(Object.keys(safeSquads.clubs)).toHaveLength(0);
+    expect(Object.keys(safeProfiles.players)).toHaveLength(0);
+    const refs = Object.values(safeStats.sources || {}).map((source) => source.name || '');
+    expect(refs.some((name) => /Premier League|La Liga/i.test(name))).toBe(false);
+  });
+
   test('homepage opens with the football cover story', async ({ page }) => {
     await page.goto('/');
     await waitForApp(page);

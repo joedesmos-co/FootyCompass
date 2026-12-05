@@ -72,7 +72,9 @@ export default function ClubPage() {
   const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
   const eras = [...new Set(formerPlayers.map((player) => player.spells.find((spell) => spell.clubId === club.id)?.start?.slice(0, 3) + '0').filter(Boolean))].sort().reverse();
   const guide = getClubGuide(club.id);
-  const indexable = club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5);
+  const hasContext = Boolean(guide) || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) > 0 || Boolean(verifiedSquad?.players?.length);
+  const hasPlace = Boolean(club.stadium || club.city || club.country);
+  const indexable = hasContext && hasPlace && (club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5));
   const honours = club.honours || [];
   const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
   const leagueHonour = honours.find((item) => item.type === 'league');

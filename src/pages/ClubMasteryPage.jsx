@@ -7,6 +7,7 @@ import ClubMark from '../components/ui/ClubMark.jsx';
 import { Button } from '../components/ui/Button.jsx';
 import { createClubMasteryRound, getClubMasteryClubs } from '../lib/games.js';
 import { getClub } from '../lib/football.js';
+import { getClubGuide } from '../content/articles.js';
 import { readJson, writeJson } from '../lib/storage.js';
 import { useGameAudio } from '../lib/useGameAudio.js';
 import styles from '../styles/games.module.css';
@@ -50,6 +51,7 @@ export default function ClubMasteryPage() {
   const [query, setQuery] = useState('');
   const [progress, setProgress] = useState(() => readJson(PROGRESS_KEY, {}));
   const club = getClub(clubId);
+  const clubGuide = club ? getClubGuide(club.id) : null;
   const round = useMemo(() => (clubId ? createClubMasteryRound(clubId, seed, level) : null), [clubId, seed, level]);
   const questions = round ? round.questions : [];
   const question = questions[current] || null;
@@ -254,7 +256,7 @@ export default function ClubMasteryPage() {
                   );
                 })}
               </div>
-              {answer ? <GameFeedback correct={answer.correct} title={answer.correct ? 'Correct' : 'Not quite'}><p>{question.explanation}</p><GameEntityLink entity={question.entity} /></GameFeedback> : null}
+              {answer ? <GameFeedback correct={answer.correct} title={answer.correct ? 'Correct' : 'Not quite'}><p>{question.explanation}</p><GameEntityLink entity={question.entity} />{!answer.correct && clubGuide ? <Link to={clubGuide.href} className={styles.entityLink}>Read the {club.name} guide →</Link> : null}</GameFeedback> : null}
               <div className={styles.questionActions}>
                 <button type="button" className={styles.hintButton} onClick={changeClub}>Change club</button>
                 {answer ? <Button variant="primary" onClick={advance}>{current + 1 >= questions.length ? 'See result' : 'Next question'}</Button> : <span className={styles.dailyCountdown}>Select an option to continue</span>}

@@ -15,6 +15,7 @@ const STATS = JSON.parse(fs.readFileSync('src/data/playerStats.generated.json', 
 const VERIFIED = JSON.parse(fs.readFileSync('src/data/verifiedPlayerStats.json', 'utf8'));
 const PORTRAITS = JSON.parse(fs.readFileSync('src/data/playerPortraits.json', 'utf8'));
 const SQUADS = JSON.parse(fs.readFileSync('src/data/currentSquads.json', 'utf8'));
+const SQUAD_PROFILES = JSON.parse(fs.readFileSync('src/data/squadProfiles.json', 'utf8'));
 const LEGENDS = JSON.parse(fs.readFileSync('src/data/clubLegends.json', 'utf8'));
 const SEASONS = JSON.parse(fs.readFileSync('src/data/clubSeasonCoverage.json', 'utf8'));
 const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
@@ -22,6 +23,8 @@ const STADIUMS = JSON.parse(fs.readFileSync('src/data/stadiumPhotos.json', 'utf8
 
 const clubById = new Map(DATA.clubs.map((club) => [club.id, club]));
 const playerById = new Map(DATA.players.map((player) => [player.id, player]));
+const basicPlayers = Object.values(SQUAD_PROFILES.players || {});
+const allPlayersById = new Map([...DATA.players, ...basicPlayers].map((player) => [player.id, player]));
 const profileClubIds = new Set(
   ROUTES.routes.filter((route) => route.type === 'club' && route.indexable !== false).map((route) => route.path.replace('/clubs/', '')),
 );
@@ -56,13 +59,32 @@ const players = DATA.players.map((player) => {
   return { id: player.id, name: player.name, fields, full, missing: Object.entries(fields).filter(([, value]) => !value).map(([key]) => key), clubCount: player.spells?.length || 0 };
 });
 
+const basicRecords = basicPlayers.map((player) => {
+  const fields = {
+    identity: Boolean(player.name),
+    nationality: Boolean(player.nationality),
+    position: Boolean(player.role),
+    birth: Boolean(player.birthDate || player.birthYear),
+    career: false,
+    statistics: false,
+    portrait: false,
+    honours: false,
+    officialOverlay: false,
+  };
+  const club = clubById.get(player.lastClubId);
+  return { id: player.id, name: player.name, fields, full: false, level: 'basic', missing: Object.entries(fields).filter(([, value]) => !value).map(([key]) => key), clubCount: 1, club: club?.name || null, league: club?.leagueName || null, sourceType: 'official squad roster' };
+});
+const allPlayerRecords = [...players.map((player) => ({ ...player, level: player.full ? 'comprehensive' : 'substantive' })), ...basicRecords];
+
 const playerBacklog = [];
 for (const [clubId, squad] of Object.entries(SQUADS.clubs || {})) {
   const club = clubById.get(clubId);
   for (const entry of squad.players || []) {
-    if (entry.playerId && playerById.has(entry.playerId)) continue;
+    if (!entry.playerId) continue;
+    const profile = allPlayersById.get(entry.playerId);
+    if (!profile || profile.profileLevel !== 'basic') continue;
     const priority = tier(club) + (entry.dateOfBirth ? 15 : 0) + (entry.nationality ? 8 : 0) + (entry.number ? 2 : 0) + Math.min(10, (entry.name || '').length / 3);
-    playerBacklog.push({ clubId, club: club?.name || clubId, league: club?.leagueName || null, name: entry.name, fullName: entry.fullName || null, position: entry.position, nationality: entry.nationality, dateOfBirth: entry.dateOfBirth || null, priority: Math.round(priority) });
+    playerBacklog.push({ clubId, club: club?.name || clubId, league: club?.leagueName || null, name: entry.name, fullName: entry.fullName || null, position: entry.position, nationality: entry.nationality, dateOfBirth: entry.dateOfBirth || null, priority: Math.round(priority), profileId: entry.playerId });
   }
 }
 playerBacklog.sort((a, b) => b.priority - a.priority || a.club.localeCompare(b.club) || a.name.localeCompare(b.name));
@@ -85,7 +107,7 @@ const clubs = DATA.clubs.map((club) => {
     seasonRecords: Boolean(seasons?.seasons),
     stadiumPhoto: Boolean(STADIUMS.clubs?.[club.id] || STADIUMS.venues?.[club.id]),
   };
-  const substantive = fields.identity && fields.route && (fields.squad || fields.seasonRecords || fields.honours) && (fields.stadium || fields.city || fields.country) && (fields.guide || fields.legends || fields.seasonRecords || (club.playerCount || 0) >= 4);
+  const substantive = fields.identity && fields.route && (fields.squad || fields.seasonRecords || fields.honours) && (fields.stadium || fields.city || fields.country) && (fields.guide || fields.legends || fields.seasonRecords || fields.honours || (club.playerCount || 0) >= 4);
   return { id: club.id, name: club.name, playerCount: club.playerCount || 0, league: club.leagueName, fields, substantive, missing: Object.entries(fields).filter(([, value]) => !value).map(([key]) => key) };
 });
 
@@ -95,14 +117,25 @@ const squadEntries = Object.values(SQUADS.clubs || {}).reduce((total, squad) => 
 const report = {
   generatedAt: new Date().toISOString(),
   players: {
-    total: players.length,
+    total: allPlayerRecords.length,
+    core: players.length,
+    basic: basicRecords.length,
+    comprehensive: players.filter((player) => player.full).length,
+    substantive: players.filter((player) => !player.full).length,
     full: players.filter((player) => player.full).length,
-    partial: players.filter((player) => !player.full).length,
-    missingStatistics: players.filter((player) => !player.fields.statistics).length,
-    missingPortrait: players.filter((player) => !player.fields.portrait).length,
-    missingBirth: players.filter((player) => !player.fields.birth).length,
-    missingHonours: players.filter((player) => !player.fields.honours).length,
+    partial: allPlayerRecords.filter((player) => !player.full).length,
+    missingStatistics: players.filter((player) => !player.fields.statistics && !player.fields.officialOverlay).length,
+    missingPortrait: allPlayerRecords.filter((player) => !player.fields.portrait).length,
+    missingBirth: allPlayerRecords.filter((player) => !player.fields.birth).length,
+    missingHonours: allPlayerRecords.filter((player) => !player.fields.honours).length,
     withOfficialOverlay: players.filter((player) => player.fields.officialOverlay).length,
+    missingDatedCareer: allPlayerRecords.filter((player) => !player.fields.career).length,
+    coreMissingPortrait: players.filter((player) => !player.fields.portrait).length,
+    basicMissingPortrait: basicRecords.length,
+    coreMissingBirth: players.filter((player) => !player.fields.birth).length,
+    basicMissingBirth: basicRecords.filter((player) => !player.fields.birth).length,
+    coreMissingDatedCareer: players.filter((player) => !player.fields.career).length,
+    basicMissingDatedCareer: basicRecords.length,
   },
   clubs: {
     total: clubs.length,
@@ -119,16 +152,21 @@ const report = {
     entries: squadEntries,
     linked: linkedSquadEntries,
     linkedPct: squadEntries ? Math.round((linkedSquadEntries / squadEntries) * 1000) / 10 : 0,
+    fullProfileLinks: Object.values(SQUADS.clubs || {}).reduce((total, squad) => total + (squad.players || []).filter((entry) => entry.playerId && playerById.has(entry.playerId)).length, 0),
+    basicProfileLinks: Object.values(SQUADS.clubs || {}).reduce((total, squad) => total + (squad.players || []).filter((entry) => entry.playerId && basicPlayers.some((player) => player.id === entry.playerId)).length, 0),
   },
   playerBacklog: playerBacklog.slice(0, 500),
-  playerGaps: players.filter((player) => !player.full).sort((a, b) => a.missing.length - b.missing.length || a.name.localeCompare(b.name)),
+  playerGaps: allPlayerRecords.filter((player) => !player.full).sort((a, b) => a.missing.length - b.missing.length || a.name.localeCompare(b.name)),
   clubBacklog: clubs.filter((club) => !club.substantive).sort((a, b) => b.playerCount - a.playerCount || a.name.localeCompare(b.name)),
 };
 const summary = {
   generatedAt: report.generatedAt.slice(0, 10),
-  players: report.players.total,
+  players: report.players.core,
+  basicProfiles: report.players.basic,
+  allRecords: report.players.total,
   clubs: report.clubs.total,
   clubProfiles: report.clubs.routed,
+  routableClubs: ROUTES.routes.filter((route) => route.type === 'club').length,
   leagues: DATA.leagues.length,
   clubsWithSquads: report.clubs.withSquad,
   squadEntries: report.squads.entries,
@@ -150,11 +188,18 @@ const lines = [
   '',
   '## Player profiles',
   '',
-  `- Full profiles: **${report.players.full} / ${report.players.total}**`,
-  `- Partial profiles: **${report.players.partial}**`,
+  `- Core records: **${report.players.core}**`,
+  `- Basic squad identities: **${report.players.basic}**`,
+  `- Comprehensive profiles: **${report.players.comprehensive} / ${report.players.core}**`,
+  `- Substantive but partial: **${report.players.substantive}**`,
+  `- All navigable records: **${report.players.total}**`,
   `- Missing statistics: **${report.players.missingStatistics}**`,
-  `- Missing portrait: **${report.players.missingPortrait}**`,
-  `- Missing birth date/year: **${report.players.missingBirth}**`,
+  `- Core missing portrait: **${report.players.coreMissingPortrait}**`,
+  `- Basic identities without a portrait: **${report.players.basicMissingPortrait}**`,
+  `- Core missing birth date/year: **${report.players.coreMissingBirth}**`,
+  `- Basic identities missing birth date/year: **${report.players.basicMissingBirth}**`,
+  `- Core missing dated career: **${report.players.coreMissingDatedCareer}**`,
+  `- Basic identities without a dated career: **${report.players.basicMissingDatedCareer}**`,
   `- With official overlay: **${report.players.withOfficialOverlay}**`,
   '',
   '## Club profiles',
@@ -169,9 +214,10 @@ const lines = [
   '',
   '## Squad linkage',
   '',
-  `- **${report.squads.linked} / ${report.squads.entries}** squad entries link to a full profile (**${report.squads.linkedPct}%**).`,
+  `- **${report.squads.linked} / ${report.squads.entries}** squad entries are navigable (**${report.squads.linkedPct}%**).`,
+  `- **${report.squads.fullProfileLinks}** link to a core profile; **${report.squads.basicProfileLinks}** link to a basic squad identity.`,
   '',
-  '## Highest-priority unlinked squad players',
+  '## Highest-priority basic identities to upgrade',
   '',
   '| Player | Club | League | Position | DOB | Priority |',
   '|---|---|---|---|---|---:|',

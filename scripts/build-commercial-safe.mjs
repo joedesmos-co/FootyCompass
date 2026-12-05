@@ -12,6 +12,9 @@ import { spawnSync } from 'node:child_process';
 const FILES = [
   ['src/data/verifiedPlayerStats.json', 'src/data/commercial/verifiedPlayerStats.json'],
   ['src/data/currentSquads.json', 'src/data/commercial/currentSquads.json'],
+  ['src/data/squadProfiles.json', 'src/data/commercial/squadProfiles.json'],
+  ['src/data/homeSpotlight.json', 'src/data/commercial/homeSpotlight.json'],
+  ['src/data/coverageSummary.json', 'src/data/commercial/coverageSummary.json'],
 ];
 fs.mkdirSync('.cache/commercial-backup', { recursive: true });
 if (!fs.existsSync('src/data/commercial/manifest.json')) {
@@ -22,11 +25,17 @@ for (const [live, safe] of FILES) {
   fs.copyFileSync(live, `.cache/commercial-backup/${live.split('/').pop()}`);
   fs.copyFileSync(safe, live);
 }
+function regenerateRoutes() {
+  spawnSync('node', ['scripts/build-routes.mjs'], { stdio: 'inherit' });
+  spawnSync('node', ['scripts/build-layout-index.mjs'], { stdio: 'inherit' });
+}
 try {
+  regenerateRoutes();
   const result = spawnSync('npm', ['run', 'build'], { stdio: 'inherit' });
   process.exitCode = result.status ?? 1;
 } finally {
   for (const [live] of FILES) {
     fs.copyFileSync(`.cache/commercial-backup/${live.split('/').pop()}`, live);
   }
+  regenerateRoutes();
 }

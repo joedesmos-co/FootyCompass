@@ -29,10 +29,11 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 - [x] Enrich La Liga squad records with full names, birth dates and league ids.
 - [x] Resolve 659 squad players to validated Wikidata identities using exact labels, current-club membership and birth dates.
 - [x] Generate 650 new player seeds and link 659 squad entries.
-- [x] Rebuild the dataset: **956 players, 952 clubs, 401 routable profiles, 227 indexable**; duplicate QID/slug removed.
-- [x] Resolve 659 squad players, adding 650 new profiles; link **740 / 1,884** squad entries (39.3%).
+- [x] Rebuild the dataset: **956 core players + 1,144 basic identities, 952 clubs, 401 routable profiles, 162 indexable/substantive**; duplicate QID/slug removed.
+- [x] Resolve 659 squad players, adding 650 core profiles; link **740 / 1,884** to core profiles.
+- [x] Add **1,144 basic squad identities**, all noindex and clearly labelled; **1,884 / 1,884 (100%)** squad entries are now navigable.
 - [ ] Run a second resolver pass for the 1,142 unresolved squad players (youth/reserve-heavy).
-- [x] Expand club eligibility to 2-player clubs: **401 routable / 227 indexable**; keep thin pages noindex.
+- [x] Expand club eligibility to 2-player clubs: **401 routable / 162 indexable**; keep thin pages noindex.
 - [x] Keep Wikidata ground/city fallback with a source label.
 - [x] Add 6 club guides (Atlético, Villarreal, Lyon, Lille, River Plate, Parma): **46 total**.
 - [ ] Re-run completeness audit and record new counts.
@@ -89,8 +90,8 @@ Campaign: complete football universe, creative overhaul, statistical depth, comm
 
 - [x] Production build: **1,472/1,472 routes, 1,280 indexable**.
 - [x] Static audit: **0 errors, 0 warnings, 65,681 links, 0 missing**, 170 external links, 0 duplicate titles/descriptions.
-- [x] Browser matrix: **425 passed, 25 skipped, 0 failed across 450 cases**.
+- [x] Browser matrix: **440 passed, 25 skipped, 0 failed across 465 cases**.
 - [x] axe-core: 0 violations across 8 surfaces.
-- [x] Data completeness audit: 956 players / 401 club profiles / 740 linked squad entries.
+- [x] Data completeness audit: 956 core players + 1,144 basic identities / 401 routable clubs / 162 indexable; 1,884 squad entries navigable (740 core, 1,144 basic).
 - [ ] Screenshots desktop/mobile.
 - [ ] Report exact evidence and remaining blockers.

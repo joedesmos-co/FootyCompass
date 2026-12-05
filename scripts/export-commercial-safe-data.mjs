@@ -10,6 +10,9 @@ import fs from 'node:fs';
 const ELIGIBILITY = JSON.parse(fs.readFileSync('src/data/sourceEligibility.json', 'utf8'));
 const VERIFIED = JSON.parse(fs.readFileSync('src/data/verifiedPlayerStats.json', 'utf8'));
 const SQUADS = JSON.parse(fs.readFileSync('src/data/currentSquads.json', 'utf8'));
+const SQUAD_PROFILES = JSON.parse(fs.readFileSync('src/data/squadProfiles.json', 'utf8'));
+const GENERATED = JSON.parse(fs.readFileSync('src/data/playerStats.generated.json', 'utf8'));
+const COVERAGE = JSON.parse(fs.readFileSync('src/data/coverageSummary.json', 'utf8'));
 const DIR = 'src/data/commercial';
 fs.mkdirSync(DIR, { recursive: true });
 
@@ -61,6 +64,39 @@ const safeSquads = {
   clubs: {},
 };
 fs.writeFileSync(`${DIR}/currentSquads.json`, `${JSON.stringify(safeSquads, null, 2)}\n`);
+const messiTable = GENERATED.players?.['lionel-messi'];
+const messiSeason = messiTable?.seasons?.find((season) => season.season === '2026') || null;
+const homeSpotlight = messiSeason?.total ? {
+  'lionel-messi': {
+    season: '2026',
+    competition: 'All club competitions',
+    club: 'Inter Miami CF',
+    apps: messiSeason.total.apps,
+    goals: messiSeason.total.goals,
+    assists: null,
+    source: {
+      name: 'English Wikipedia — Lionel Messi career statistics (CC BY-SA 4.0)',
+      url: 'https://en.wikipedia.org/wiki/Lionel_Messi#Career_statistics',
+      retrievedAt: '2026-12-04',
+    },
+  },
+} : {};
+fs.writeFileSync(`${DIR}/homeSpotlight.json`, `${JSON.stringify(homeSpotlight, null, 2)}\n`);
+fs.writeFileSync(`${DIR}/coverageSummary.json`, `${JSON.stringify({
+  ...COVERAGE,
+  basicProfiles: 0,
+  allRecords: COVERAGE.players,
+  clubsWithSquads: 0,
+  squadEntries: 0,
+  linkedSquadEntries: 0,
+  officialOverlays: 0,
+}, null, 2)}\n`);
+
+fs.writeFileSync(`${DIR}/squadProfiles.json`, `${JSON.stringify({
+  ...SQUAD_PROFILES,
+  note: 'Commercial-safe export: basic squad identities withheld with the official squad imports.',
+  players: {},
+}, null, 2)}\n`);
 
 const manifest = {
   generatedAt: new Date().toISOString(),
@@ -70,6 +106,7 @@ const manifest = {
     squadSources: Object.keys(SQUADS.sources || {}).length,
     overlayPlayers: Object.keys(VERIFIED.players || {}).length - Object.keys(players).length,
     squads: Object.keys(SQUADS.clubs || {}).length,
+    basicSquadProfiles: Object.keys(SQUAD_PROFILES.players || {}).length,
   },
   remaining: {
     statSources: Object.keys(sources).length,

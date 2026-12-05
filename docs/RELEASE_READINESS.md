@@ -85,8 +85,8 @@ Full method: `docs/CURRENT_SQUADS.md`.
 
 | Check | Result |
 |---|---|
-| Production build | **562 routes, 523 indexable, 562/562 prerendered** |
-| Full Playwright matrix | **425 passed, 25 skipped, 0 failed across 450 cases and five projects** |
+| Production build | **2,616 routes, 1,215 indexable, 2,616/2,616 prerendered** |
+| Full Playwright matrix | **440 passed, 25 skipped, 0 failed across 465 cases and five projects** |
 | Static site audit | **0 errors, 0 warnings**, 23,449 internal links, 0 missing, 158 external links |
 | Duplicate titles / descriptions | 0 / 0 |
 | JSON-LD errors | 0 |

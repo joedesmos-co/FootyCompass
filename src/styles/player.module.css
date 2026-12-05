@@ -1333,3 +1333,16 @@
 .panel {
   animation: playerPanelIn 0.2s var(--ease, ease-out) both;
 }
+
+.identityTag {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.22rem 0.45rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--slate);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
