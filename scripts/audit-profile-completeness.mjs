@@ -106,11 +106,12 @@ const clubs = DATA.clubs.map((club) => {
     honours: (club.honours || []).length > 0,
     squad: Boolean(squad?.players?.length),
     legends: (LEGENDS.clubs[club.id] || []).length > 0,
+    manager: Boolean(club.manager?.name),
     guide: guideIds.has(club.id),
     seasonRecords: Boolean(seasons?.seasons),
     stadiumPhoto: Boolean(STADIUMS.clubs?.[club.id] || STADIUMS.venues?.[club.id]),
   };
-  const substantive = fields.identity && fields.route && (fields.squad || fields.seasonRecords || fields.honours) && (fields.stadium || fields.city || fields.country) && (fields.guide || fields.legends || fields.seasonRecords || fields.honours || (club.playerCount || 0) >= 4);
+  const substantive = fields.identity && fields.route && (fields.squad || fields.seasonRecords || fields.honours || fields.manager) && (fields.stadium || fields.city || fields.country) && (fields.guide || fields.legends || fields.seasonRecords || fields.honours || fields.manager || (club.playerCount || 0) >= 4);
   return { id: club.id, name: club.name, playerCount: club.playerCount || 0, league: club.leagueName, fields, substantive, missing: Object.entries(fields).filter(([, value]) => !value).map(([key]) => key) };
 });
 

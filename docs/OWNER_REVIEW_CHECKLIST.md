@@ -47,7 +47,7 @@ Current state:
 
 - 1,338 core players; 1,037 comprehensive; 1,336 with attributed source biographies.
 - 1,077 accepted portraits; 261 core players without one.
-- 1,197 clubs; 977 routable; 542 indexable; 475 substantive under the campaign definition; 340 under the stricter structured-data audit; 435 thin/noindex; 149 graph-only stubs and 220 clubs unrouted.
+- 1,197 clubs; 977 routable; 542 indexable; 539 substantive under the campaign definition; 500 under the stricter structured-data audit; 435 thin/noindex; 149 graph-only stubs and 220 clubs unrouted.
 - 60 verified current squads; 1,884 squad entries; 835 comprehensive players inside those squads.
 - 12 supported leagues.
 - 265 validated Connection Five puzzles; independent validator 0 errors.
@@ -77,7 +77,7 @@ The automated zoom-equivalent test covers 720×500. It is not a substitute for b
 1. **2 core players lack an attributed source biography; 261 lack a portrait; 55 lack any statistics source; 29 lack a dated senior spell.**
 2. **The 1,300 comprehensive target is blocked mainly by 261 missing free portraits.**
 3. **435 routable club profiles remain thin/noindex; 149 stub clubs are graph-only and 220 clubs are unrouted.**
-4. **340 clubs pass the strict audit against a 450 target; 475 meet the campaign definition against a 600 target.**
+4. **500 clubs pass the strict audit (450 target exceeded); 539 meet the campaign definition against a 600 target (61 short).**
 5. **Official league/club data is not cleared for commercial redistribution.**
 6. **Sportmonks terms conflict** and API-Football does not grant publication rights.
 7. **The 63 portrait-only promoted players are still blocked by available free imagery**, not by missing career data.

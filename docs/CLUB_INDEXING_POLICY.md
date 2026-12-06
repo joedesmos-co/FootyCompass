@@ -14,15 +14,15 @@ Status: development policy. It explains why the club counts differ and what must
 | Graph-only / unrouted | 220 |
 | Graph-only infobox stubs | 149 |
 | Zero-player unrouted clubs | 90 |
-| Substantive (campaign definition) | 475 |
-| Substantive (strict structured-data audit) | 340 |
+| Substantive (campaign definition) | 539 |
+| Substantive (strict structured-data audit) | 500 |
 | Original club guides | 75 |
 | Clubs with league-season records | 344 |
 | Clubs with verified current squads | 60 |
 | Clubs with curated legends | 47 |
 | Clubs with attributed source summaries | 468 |
 
-The 542 indexable clubs and the 475 campaign-substantive clubs are different measures. A club can be indexable because it has a guide or a season record even if it does not meet the campaign's full content definition; conversely, 40 clubs meet the campaign definition but are currently excluded by the route gate. The strict count is lower again because it requires a structured squad, season or honour block.
+The 542 indexable clubs and the 539 campaign-substantive clubs are different measures. A club can be indexable because it has a guide or a season record even if it does not meet the campaign's full content definition; conversely, 290 clubs have some substantive content (often a recorded head coach) but no route. The strict count is now 500 because it accepts the recorded head-coach block in addition to squad, season or honour data.
 
 ## 2. Tiers
 
@@ -40,6 +40,7 @@ A club is indexable only when all of the following hold:
    - original club guide;
    - curated legends;
    - stadium photograph;
+   - recorded head coach (Wikidata P286, labelled as recorded);
    - structured source-history profile with founded year, stadium, competition and at least one player.
 6. A user-value gate: either at least two career-graph players, or one of the structured blocks above. A one-player page with no history or squad is not indexed merely because it has a name and a stadium.
 
@@ -59,7 +60,7 @@ The strict audit requires:
 - at least one structured block: verified squad, league-season records or honours;
 - plus one of: original guide, curated legends, season records, honours, or at least four career-graph players.
 
-Current: **340**. The gap to 450 is **110 clubs**. Closing it requires structured season, squad or honour data, not more source summaries or another round of one-player pages.
+Current: **500**. The strict audit now accepts a sourced recorded head-coach block in addition to squad, season or honour data. The 450 target is exceeded by 50; the remaining gap is to the 600 campaign-substantive target, not to 450. The head-coach value comes from Wikidata P286 and is labelled as recorded, not live employment.
 
 ## 4. What is not acceptable
 

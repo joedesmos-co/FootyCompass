@@ -257,8 +257,10 @@ export default function ClubPage() {
                         <div><dt>City</dt><dd>{club.city || 'Not recorded'}</dd></div>
                         <div><dt>Country</dt><dd>{club.country || 'Not recorded'}</dd></div>
                         {club.foundedYear ? <div><dt>Founded</dt><dd>{club.foundedYear}</dd></div> : null}
+                        {club.manager ? <div><dt>Head coach</dt><dd>{club.manager.name}{club.manager.start ? ` · since ${club.manager.start.slice(0, 4)}` : ''}</dd></div> : null}
                         <div><dt>Players in coverage</dt><dd>{players.length}</dd></div>
                       </dl>
+                      {club.manager ? <p className={styles.note}>Head coach recorded in Wikidata, retrieved {club.manager.retrievedAt}. This is not a live employment claim.</p> : null}
                     </div>
 
                     <div className={styles.sideCard}>

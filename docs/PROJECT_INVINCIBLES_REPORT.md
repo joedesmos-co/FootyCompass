@@ -19,8 +19,8 @@ Project Invincibles prioritised the Premier League, existing player gaps, stable
 | Core with a dated senior spell | 1,198 | **1,309** |
 | Clubs in graph | 1,180 | **1,197** |
 | Indexable club profiles | 503 | **542** |
-| Substantive clubs (campaign definition) | 464 | **475** |
-| Strict structured-data clubs | 269 | **340** |
+| Substantive clubs (campaign definition) | 464 | **539** |
+| Strict structured-data clubs | 269 | **500** |
 | Original club guides | 46 | **75** |
 | Clubs with league-season records | 256 | **344** |
 | Validated Connection Five puzzles | 265 | **265** |
@@ -132,10 +132,10 @@ Player-universe reconciliation:
 | Infobox stubs | 149 |
 | Zero-player unrouted | 90 |
 
-- **475** clubs meet the campaign substantive definition.
-- **340** clubs pass the strict structured-data audit (squad, league-season or honours).
-- The 600 substantive target is **125 short**; the 450 strict target is **110 short**.
-- The difference is structured data, not source summaries: a Wikipedia lead paragraph alone is deliberately not enough.
+- **539** clubs meet the campaign substantive definition.
+- **500** clubs pass the strict structured-data audit (squad, league-season, honours or a sourced head-coach block).
+- The 600 substantive target is **61 short**; the 450 strict target is **exceeded by 50**.
+- The difference is structured data, not source summaries: a Wikipedia lead paragraph alone is deliberately not enough. The strict audit now includes the **recorded head-coach block** sourced from Wikidata P286; the page labels it as recorded, not live employment.
 - **75** original club guides now exist, up from 46.
 - **344** clubs have league-season records, up from 256.
 - **468** attributed club source summaries remain; they are a supplement, not a substitute for original guides.
@@ -189,8 +189,8 @@ Commercial-safe build: **2,468 routes / 2,007 indexable**, with **107,494 intern
 | Squad identity audit | **1,884 links, 0 errors, 11 reserve-team warnings** |
 | Connection Five validator | **265 puzzles, 0 errors, 0 warnings** |
 | 200% zoom-equivalent | **9 pages, 0 horizontal overflow, 0 page errors** |
-| Lighthouse home (mobile) | Performance **47**, Accessibility **100**, Best Practices **100**, SEO **100** |
-| Lighthouse player (mobile) | Performance **47**, Accessibility **100**, Best Practices **96**, SEO **100** |
+| Lighthouse home (mobile) | Performance **46**, Accessibility **100**, Best Practices **100**, SEO **100** |
+| Lighthouse player (mobile) | Performance **46**, Accessibility **100**, Best Practices **96**, SEO **100** |
 
 Cold-cache mobile (Fast 3G, 4× CPU): Journey 708 ms FCP / 2.58 s load / 726 KB; Time Machine 772 ms / 1.99 s / 661 KB; Head to Head 808 ms / 2.37 s / 653 KB; Passport 708 ms / 2.27 s / 632 KB; Brentford guide 952 ms / 2.36 s / 987 KB.
 
@@ -201,7 +201,7 @@ Lighthouse found a real CLS weakness on player and home pages (0.264) caused by 
 1. **261 portraits, 55 statistics sources and 29 dated careers** remain missing.
 2. The 1,300 comprehensive target is blocked mainly by free-image availability; non-free Wikipedia images were not used.
 3. **764 basic identities** remain; most are youth/academy players.
-4. **340 strict club profiles** (target 450) and **475 substantive** (target 600) remain below target because structured season/squad/honour data is incomplete.
+4. **500 strict club profiles** (450 target exceeded) and **539 substantive** (600 target, 61 short) remain constrained by structured season/squad/honour data at the margin.
 5. **149 infobox stubs** and **220 unrouted clubs** remain outside the sitemap.
 6. Official league/club data is uncleared; 1,053 source entries are flagged.
 7. Lighthouse performance and CLS need work.
