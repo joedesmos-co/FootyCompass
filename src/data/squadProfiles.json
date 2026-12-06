@@ -416,65 +416,6 @@
         "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
       }
     },
-    "squad-bournemouth-djordje-petrovic": {
-      "id": "squad-bournemouth-djordje-petrovic",
-      "qid": null,
-      "name": "Djordje Petrovic",
-      "aliases": [
-        "Djordje Petrovic"
-      ],
-      "description": "Basic squad identity from Bournemouth’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "1999-10-08",
-      "birthYear": 1999,
-      "birthPlace": null,
-      "nationalities": [
-        "Serbia"
-      ],
-      "nationality": "Serbia",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "GK",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q19568",
-          "clubId": "bournemouth",
-          "clubName": "Bournemouth",
-          "clubFullName": "AFC Bournemouth",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "bournemouth",
-      "lastClubQid": "Q19568",
-      "lastClubName": "Bournemouth",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/91/bournemouth/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
     "squad-bournemouth-mack-allan": {
       "id": "squad-bournemouth-mack-allan",
       "qid": null,
@@ -770,65 +711,6 @@
         "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
       }
     },
-    "squad-brentford-jannik-schuster": {
-      "id": "squad-brentford-jannik-schuster",
-      "qid": null,
-      "name": "Jannik Schuster",
-      "aliases": [
-        "Jannik Schuster"
-      ],
-      "description": "Basic squad identity from Brentford’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "2006-05-16",
-      "birthYear": 2006,
-      "birthPlace": null,
-      "nationalities": [
-        "Austria"
-      ],
-      "nationality": "Austria",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "DF",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q19571",
-          "clubId": "brentford",
-          "clubName": "Brentford",
-          "clubFullName": "Brentford F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "brentford",
-      "lastClubQid": "Q19571",
-      "lastClubName": "Brentford",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/94/brentford/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
     "squad-brighton-luka-vuskovic": {
       "id": "squad-brighton-luka-vuskovic",
       "qid": null,
@@ -848,65 +730,6 @@
       "nationalTeamCountry": null,
       "positions": [],
       "role": "DF",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q19453",
-          "clubId": "brighton",
-          "clubName": "Brighton & Hove Albion",
-          "clubFullName": "Brighton & Hove Albion F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "brighton",
-      "lastClubQid": "Q19453",
-      "lastClubName": "Brighton & Hove Albion",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
-    "squad-brighton-jack-hinshelwood": {
-      "id": "squad-brighton-jack-hinshelwood",
-      "qid": null,
-      "name": "Jack Hinshelwood",
-      "aliases": [
-        "Jack Hinshelwood"
-      ],
-      "description": "Basic squad identity from Brighton & Hove Albion’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "2005-04-11",
-      "birthYear": 2005,
-      "birthPlace": null,
-      "nationalities": [
-        "England"
-      ],
-      "nationality": "England",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "MF",
       "heightCm": null,
       "gender": "men",
       "spells": [
@@ -1025,65 +848,6 @@
       "nationalTeamCountry": null,
       "positions": [],
       "role": "MF",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q19453",
-          "clubId": "brighton",
-          "clubName": "Brighton & Hove Albion",
-          "clubFullName": "Brighton & Hove Albion F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "brighton",
-      "lastClubQid": "Q19453",
-      "lastClubName": "Brighton & Hove Albion",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
-    "squad-brighton-stefanos-tzimas": {
-      "id": "squad-brighton-stefanos-tzimas",
-      "qid": null,
-      "name": "Stefanos Tzimas",
-      "aliases": [
-        "Stefanos Tzimas"
-      ],
-      "description": "Basic squad identity from Brighton & Hove Albion’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "2006-01-06",
-      "birthYear": 2006,
-      "birthPlace": null,
-      "nationalities": [
-        "Greece"
-      ],
-      "nationality": "Greece",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "FW",
       "heightCm": null,
       "gender": "men",
       "spells": [
@@ -2068,65 +1832,6 @@
         "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
       }
     },
-    "squad-fulham-gonzalo-garcia": {
-      "id": "squad-fulham-gonzalo-garcia",
-      "qid": null,
-      "name": "Gonzalo García",
-      "aliases": [
-        "Gonzalo García"
-      ],
-      "description": "Basic squad identity from Fulham’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "2004-03-24",
-      "birthYear": 2004,
-      "birthPlace": null,
-      "nationalities": [
-        "Spain"
-      ],
-      "nationality": "Spain",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "FW",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q18708",
-          "clubId": "fulham",
-          "clubName": "Fulham",
-          "clubFullName": "Fulham F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "fulham",
-      "lastClubQid": "Q18708",
-      "lastClubName": "Fulham",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/54/fulham/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
     "squad-fulham-macaulay-zepa": {
       "id": "squad-fulham-macaulay-zepa",
       "qid": null,
@@ -2245,65 +1950,6 @@
         "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
       }
     },
-    "squad-ipswich-town-abdoul-ouattara": {
-      "id": "squad-ipswich-town-abdoul-ouattara",
-      "qid": null,
-      "name": "Abdoul Ouattara",
-      "aliases": [
-        "Abdoul Ouattara"
-      ],
-      "description": "Basic squad identity from Ipswich Town’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "2005-10-22",
-      "birthYear": 2005,
-      "birthPlace": null,
-      "nationalities": [
-        "Cote d’Ivoire"
-      ],
-      "nationality": "Cote d’Ivoire",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "DF",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q9653",
-          "clubId": "ipswich-town",
-          "clubName": "Ipswich Town",
-          "clubFullName": "Ipswich Town F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "ipswich-town",
-      "lastClubQid": "Q9653",
-      "lastClubName": "Ipswich Town",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/40/ipswich-town/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
     "squad-ipswich-town-julio-enciso": {
       "id": "squad-ipswich-town-julio-enciso",
       "qid": null,
@@ -2379,65 +2025,6 @@
         "Portugal"
       ],
       "nationality": "Portugal",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "MF",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q9653",
-          "clubId": "ipswich-town",
-          "clubName": "Ipswich Town",
-          "clubFullName": "Ipswich Town F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "ipswich-town",
-      "lastClubQid": "Q9653",
-      "lastClubName": "Ipswich Town",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/40/ipswich-town/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
-    "squad-ipswich-town-sasa-lukic": {
-      "id": "squad-ipswich-town-sasa-lukic",
-      "qid": null,
-      "name": "Sasa Lukic",
-      "aliases": [
-        "Sasa Lukic"
-      ],
-      "description": "Basic squad identity from Ipswich Town’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "1996-08-13",
-      "birthYear": 1996,
-      "birthPlace": null,
-      "nationalities": [
-        "Serbia"
-      ],
-      "nationality": "Serbia",
       "nationalTeamCountry": null,
       "positions": [],
       "role": "MF",
@@ -44395,65 +43982,6 @@
         "Wales"
       ],
       "nationality": "Wales",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "FW",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q19477",
-          "clubId": "hull-city-a",
-          "clubName": "Hull City",
-          "clubFullName": "Hull City A.F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "hull-city-a",
-      "lastClubQid": "Q19477",
-      "lastClubName": "Hull City",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.premierleague.com/en/clubs/88/hull-city/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
-    "squad-hull-city-a-oliver-mcburnie": {
-      "id": "squad-hull-city-a-oliver-mcburnie",
-      "qid": null,
-      "name": "Oliver McBurnie",
-      "aliases": [
-        "Oliver McBurnie"
-      ],
-      "description": "Basic squad identity from Hull City’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "1996-06-04",
-      "birthYear": 1996,
-      "birthPlace": null,
-      "nationalities": [
-        "Scotland"
-      ],
-      "nationality": "Scotland",
       "nationalTeamCountry": null,
       "positions": [],
       "role": "FW",

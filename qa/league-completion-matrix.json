@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:54:41.698Z",
+  "generatedAt": "2026-12-06T16:25:56.279Z",
   "rows": [
     {
       "leagueId": "la-liga",
@@ -10,13 +10,13 @@
       "indexableClubs": 22,
       "squadClubs": 18,
       "squadEntries": 609,
-      "comprehensive": 191,
-      "partial": 149,
+      "comprehensive": 197,
+      "partial": 143,
       "basic": 269,
-      "missingPortrait": 416,
-      "missingCareer": 280,
+      "missingPortrait": 411,
+      "missingCareer": 277,
       "missingStats": 135,
-      "comprehensivePct": 31.4
+      "comprehensivePct": 32.3
     },
     {
       "leagueId": "premier-league",
@@ -27,13 +27,13 @@
       "indexableClubs": 31,
       "squadClubs": 20,
       "squadEntries": 608,
-      "comprehensive": 430,
-      "partial": 87,
-      "basic": 91,
-      "missingPortrait": 168,
-      "missingCareer": 104,
-      "missingStats": 61,
-      "comprehensivePct": 70.7
+      "comprehensive": 449,
+      "partial": 76,
+      "basic": 83,
+      "missingPortrait": 158,
+      "missingCareer": 83,
+      "missingStats": 60,
+      "comprehensivePct": 73.8
     },
     {
       "leagueId": "bundesliga",
@@ -44,13 +44,13 @@
       "indexableClubs": 21,
       "squadClubs": 9,
       "squadEntries": 291,
-      "comprehensive": 85,
-      "partial": 23,
+      "comprehensive": 87,
+      "partial": 21,
       "basic": 183,
       "missingPortrait": 202,
-      "missingCareer": 187,
+      "missingCareer": 183,
       "missingStats": 187,
-      "comprehensivePct": 29.2
+      "comprehensivePct": 29.9
     },
     {
       "leagueId": "ligue-1",
@@ -65,7 +65,7 @@
       "partial": 10,
       "basic": 195,
       "missingPortrait": 202,
-      "missingCareer": 196,
+      "missingCareer": 195,
       "missingStats": 201,
       "comprehensivePct": 22.9
     },

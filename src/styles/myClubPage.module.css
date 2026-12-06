@@ -813,3 +813,6 @@
     grid-column: 2 / -1;
   }
 }
+
+.pickerHero :global(.eyebrow) { color: #f2b7a7; }
+.pickerHero :global(.eyebrow)::before { background: #f2b7a7; }

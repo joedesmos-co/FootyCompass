@@ -118,6 +118,8 @@ export default function ClubPage() {
   const stadiumPhoto = club.id === 'barcelona'
     ? { file: '/images/stadiums/camp-nou-aerial.jpg', author: 'Oh-Barcelona.com', license: 'CC BY 2.0' }
     : stadiumPhotos.clubs[club.id] || null;
+  const stadiumWebp = stadiumPhoto?.webpFile || stadiumPhoto?.file?.replace(/\.(jpe?g)$/i, '.webp') || null;
+  const stadiumWebp480 = stadiumWebp?.replace(/\.webp$/i, '-480.webp') || null;
 
   useEffect(() => {
     let alive = true;
@@ -191,7 +193,7 @@ export default function ClubPage() {
                 </div>
                 {stadiumPhoto ? (
                   <div className={styles.media}>
-                    <img src={stadiumPhoto.file} alt={`${club.stadium} photograph`} loading="eager" decoding="async" /><span>{club.stadium || stadiumPhoto.venueLabel || 'Home venue'} · {stadiumPhoto.author} / {stadiumPhoto.license}</span>
+                    <picture><source srcSet={`${stadiumWebp480} 480w, ${stadiumWebp} 760w`} sizes="(max-width: 700px) 90vw, 380px" type="image/webp" /><img src={stadiumPhoto.file} alt={`${club.stadium} photograph`} width="760" height="570" loading="eager" fetchPriority="high" decoding="async" /></picture><span>{club.stadium || stadiumPhoto.venueLabel || 'Home venue'} · {stadiumPhoto.author} / {stadiumPhoto.license}</span>
                   </div>
                 ) : null}
               </div>

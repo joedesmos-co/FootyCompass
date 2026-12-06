@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T02:54:29.038Z",
-  "datasetRetrievedAt": "2026-12-05",
+  "generatedAt": "2026-12-06T15:59:06.878Z",
+  "datasetRetrievedAt": "2026-12-06",
   "totals": {
-    "players": 1338,
-    "withStatistics": 1156,
-    "withoutStatistics": 182,
-    "withOfficialOverlay": 802,
-    "withInternational": 645,
-    "seasonRows": 14078,
-    "withAssists": 532,
-    "withMinutes": 674,
+    "players": 1346,
+    "withStatistics": 1167,
+    "withoutStatistics": 179,
+    "withOfficialOverlay": 809,
+    "withInternational": 651,
+    "seasonRows": 14187,
+    "withAssists": 542,
+    "withMinutes": 684,
     "verifiedCurrentPlayers": 1884
   },
   "missing": [
@@ -889,23 +889,8 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "united-harry-maguire",
-      "name": "Harry Maguire",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "united-jaka-bijol",
       "name": "Jaka Bijol",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "palace-dario-osorio",
-      "name": "Darío Osorio",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "united-benjamin-sesko",
-      "name": "Benjamin Sesko",
       "reason": "No compatible career table"
     },
     {
@@ -1863,6 +1848,13 @@
       "latestSeason": "2025",
       "latestSeasonClub": "dinamo-tbilisi-infobox",
       "datasetLastClub": "newcastle-united"
+    },
+    {
+      "id": "palace-dario-osorio",
+      "name": "Darío Osorio",
+      "latestSeason": "2026–27",
+      "latestSeasonClub": "midtjylland-infobox",
+      "datasetLastClub": "crystal-palace"
     }
   ],
   "currentClubMismatches": [
@@ -2207,6 +2199,12 @@
       "name": "Vakhtang Salia",
       "verifiedCurrentClub": "newcastle-united",
       "latestSeasonClub": "dinamo-tbilisi-infobox"
+    },
+    {
+      "id": "palace-dario-osorio",
+      "name": "Darío Osorio",
+      "verifiedCurrentClub": "crystal-palace",
+      "latestSeasonClub": "midtjylland-infobox"
     }
   ],
   "duplicateRows": [],
@@ -2249,6 +2247,16 @@
       "club": "Atlético Huila",
       "competitions": [
         "Categoría Primera B"
+      ]
+    },
+    {
+      "key": "stefanos-tzimas|2024–25|1. FC Nürnberg (loan)",
+      "playerId": "stefanos-tzimas",
+      "name": "Stefanos Tzimas",
+      "season": "2024–25",
+      "club": "1. FC Nürnberg (loan)",
+      "competitions": [
+        "2. Bundesliga"
       ]
     }
   ],
@@ -7175,6 +7183,16 @@
       "source": "pl-squad-brentford-yehor-yarmoliuk"
     },
     {
+      "id": "united-harry-maguire",
+      "name": "Harry Maguire",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 0,
+      "totalApps": 17,
+      "totalGoals": 0,
+      "source": "pl-squad-manchester-united-harry-maguire"
+    },
+    {
       "id": "emmanuel-emegha",
       "name": "Emmanuel Emegha",
       "season": "2026–27",
@@ -7203,6 +7221,56 @@
       "totalApps": 7,
       "totalGoals": 1,
       "source": "pl-squad-everton-charly-alcaraz"
+    },
+    {
+      "id": "palace-dario-osorio",
+      "name": "Darío Osorio",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 1,
+      "totalApps": 11,
+      "totalGoals": 2,
+      "source": "pl-squad-crystal-palace-dario-osorio"
+    },
+    {
+      "id": "djordje-petrovic",
+      "name": "Djordje Petrovic",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 0,
+      "totalApps": 16,
+      "totalGoals": 0,
+      "source": "pl-squad-bournemouth-djordje-petrovic"
+    },
+    {
+      "id": "gonzalo-garcia",
+      "name": "Gonzalo García",
+      "season": "2026–27",
+      "componentApps": 16,
+      "componentGoals": 2,
+      "totalApps": 14,
+      "totalGoals": 2,
+      "source": "pl-squad-fulham-gonzalo-garcia"
+    },
+    {
+      "id": "jack-hinshelwood",
+      "name": "Jack Hinshelwood",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 4,
+      "totalApps": 14,
+      "totalGoals": 4,
+      "source": "pl-squad-brighton-jack-hinshelwood"
+    },
+    {
+      "id": "town-abdoul-ouattara",
+      "name": "Abdoul Ouattara",
+      "season": "2026–27",
+      "componentApps": 15,
+      "componentGoals": 1,
+      "totalApps": 2,
+      "totalGoals": 0,
+      "source": "pl-squad-ipswich-town-abdoul-ouattara"
     }
   ],
   "officialOverlays": [
@@ -13251,6 +13319,14 @@
       "career": []
     },
     {
+      "id": "united-harry-maguire",
+      "name": "Harry Maguire",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
       "id": "emmanuel-emegha",
       "name": "Emmanuel Emegha",
       "seasons": [
@@ -13269,6 +13345,78 @@
     {
       "id": "charly-alcaraz",
       "name": "Charly Alcaraz",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "palace-dario-osorio",
+      "name": "Darío Osorio",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "united-benjamin-sesko",
+      "name": "Benjamin Sesko",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "djordje-petrovic",
+      "name": "Djordje Petrovic",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "gonzalo-garcia",
+      "name": "Gonzalo García",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jack-hinshelwood",
+      "name": "Jack Hinshelwood",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "city-a-oliver-mcburnie",
+      "name": "Oliver McBurnie",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "town-sasa-lukic",
+      "name": "Sasa Lukic",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "jannik-schuster",
+      "name": "Jannik Schuster",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "town-abdoul-ouattara",
+      "name": "Abdoul Ouattara",
       "seasons": [
         "2026–27"
       ],

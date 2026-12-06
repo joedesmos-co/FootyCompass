@@ -85,7 +85,7 @@ for (const player of targets) {
   if (!box) { report.skipped.push({ id: player.id, title, reason: 'no infobox' }); continue; }
   const params = parseParams(box);
   if (player.birthDate) {
-    const match = box.match(/birth date and age\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i) || box.match(/birth date\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i);
+    const match = box.match(/birth date(?: and age)?[^}]*?\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i) || box.match(/birth date\s*\|[^}]*?\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i);
     if (!match || `${match[1]}-${String(match[2]).padStart(2, '0')}-${String(match[3]).padStart(2, '0')}` !== player.birthDate) {
       report.skipped.push({ id: player.id, title, reason: 'birth date mismatch' }); continue;
     }

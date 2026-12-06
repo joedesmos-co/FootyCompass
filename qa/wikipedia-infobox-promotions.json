@@ -1771,6 +1771,94 @@
       "current": "Nottingham Forest",
       "role": "DF",
       "birthDate": "2003-05-15"
+    },
+    {
+      "id": "djordje-petrovic",
+      "qid": "Q98431212",
+      "name": "Djordje Petrovic",
+      "title": "Đorđe Petrović (footballer)",
+      "clubs": 6,
+      "development": 1,
+      "current": "Bournemouth",
+      "role": "GK",
+      "birthDate": "1999-10-08"
+    },
+    {
+      "id": "gonzalo-garcia",
+      "qid": "Q118869601",
+      "name": "Gonzalo García",
+      "title": "Gonzalo García (footballer, born 2004)",
+      "clubs": 2,
+      "development": 1,
+      "current": "Fulham",
+      "role": "FW",
+      "birthDate": "2004-03-24"
+    },
+    {
+      "id": "jack-hinshelwood",
+      "qid": "Q118791841",
+      "name": "Jack Hinshelwood",
+      "title": "Jack Hinshelwood",
+      "clubs": 1,
+      "development": 0,
+      "current": "Brighton & Hove Albion",
+      "role": "MF",
+      "birthDate": "2005-04-11"
+    },
+    {
+      "id": "city-a-oliver-mcburnie",
+      "qid": "Q16239659",
+      "name": "Oliver McBurnie",
+      "title": "Oli McBurnie",
+      "clubs": 10,
+      "development": 0,
+      "current": "Hull City",
+      "role": "FW",
+      "birthDate": "1996-06-04"
+    },
+    {
+      "id": "town-sasa-lukic",
+      "qid": "Q19594166",
+      "name": "Sasa Lukic",
+      "title": "Saša Lukić",
+      "clubs": 6,
+      "development": 0,
+      "current": "Ipswich Town",
+      "role": "MF",
+      "birthDate": "1996-08-13"
+    },
+    {
+      "id": "jannik-schuster",
+      "qid": "Q123149162",
+      "name": "Jannik Schuster",
+      "title": "Jannik Schuster",
+      "clubs": 3,
+      "development": 0,
+      "current": "Brentford",
+      "role": "DF",
+      "birthDate": "2006-05-16"
+    },
+    {
+      "id": "stefanos-tzimas",
+      "qid": "Q115973968",
+      "name": "Stefanos Tzimas",
+      "title": "Stefanos Tzimas",
+      "clubs": 5,
+      "development": 1,
+      "current": "Brighton & Hove Albion",
+      "role": "FW",
+      "birthDate": "2006-01-06"
+    },
+    {
+      "id": "town-abdoul-ouattara",
+      "qid": "Q131366878",
+      "name": "Abdoul Ouattara",
+      "title": "Abdoul Ouattara",
+      "clubs": 2,
+      "development": 1,
+      "current": "Ipswich Town",
+      "role": "DF",
+      "birthDate": "2005-10-22"
     }
   ],
   "skipped": [
@@ -2205,6 +2293,12 @@
       "reason": "birth date mismatch",
       "title": "Luca Netz",
       "birthRaw": ""
+    },
+    {
+      "qid": "Q141950721",
+      "name": "Olutayo Subuloye",
+      "reason": "no dated senior career rows",
+      "title": "Olutayo Subuloye"
     },
     {
       "qid": "Q141950721",
@@ -2809,6 +2903,34 @@
     {
       "id": "borussia-monchengladbach-ii-infobox",
       "name": "Borussia Mönchengladbach II"
+    },
+    {
+      "id": "cukaricki-infobox",
+      "name": "Čukarički"
+    },
+    {
+      "id": "imt-infobox",
+      "name": "IMT"
+    },
+    {
+      "id": "new-england-revolution-ii-do-not-remove-was-an-appearance-in-a-professional-league-infobox",
+      "name": "New England Revolution II<!---DO NOT REMOVE. WAS AN APPEARANCE IN A PROFESSIONAL LEAGUE--->"
+    },
+    {
+      "id": "chester-infobox",
+      "name": "Chester"
+    },
+    {
+      "id": "partizan-infobox",
+      "name": "Partizan"
+    },
+    {
+      "id": "teleoptik-infobox",
+      "name": "Teleoptik"
+    },
+    {
+      "id": "strasbourg-ii-infobox",
+      "name": "Strasbourg II"
     }
   ]
 }

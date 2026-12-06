@@ -7,13 +7,13 @@ Status: development policy. It explains why the club counts differ and what must
 
 | Measure | Clubs |
 |---|---:|
-| Clubs in the career graph | 1,197 |
+| Clubs in the career graph | 1,204 |
 | Routable club profiles | 977 |
 | Indexable club profiles | 542 |
 | Routable but noindex | 435 |
-| Graph-only / unrouted | 220 |
-| Graph-only infobox stubs | 149 |
-| Zero-player unrouted clubs | 90 |
+| Graph-only / unrouted | 227 |
+| Graph-only infobox stubs | 156 |
+| Zero-player unrouted clubs | 92 |
 | Substantive (campaign definition) | 539 |
 | Substantive (strict structured-data audit) | 500 |
 | Original club guides | 75 |
@@ -50,7 +50,7 @@ Current: **542**.
 The identity and location are verified, but the profile lacks enough independent content for search. It remains reachable for career context and is labelled as limited coverage. Current: **435**.
 
 ### Tier C — graph-only, no route
-The club exists only to connect a player's career row to an unknown or unverified club. It has no invented stadium, league or foundation date and is excluded from search. Current: **220**, including **149** infobox stubs.
+The club exists only to connect a player's career row to an unknown or unverified club. It has no invented stadium, league or foundation date and is excluded from search. Current: **227**, including **156** infobox stubs.
 
 ## 3. Strict substantive audit
 

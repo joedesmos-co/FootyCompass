@@ -114,9 +114,7 @@ export default function HomePage() {
       />
 
       <section className={styles.cover}>
-        <div className={styles.coverBackdrop} aria-hidden="true">
-          <img src="/images/stadiums/inter-miami.jpg" alt="" />
-        </div>
+        <div className={styles.coverBackdrop} aria-hidden="true" />
         <div className={`container ${styles.coverGrid}`}>
           <div className={styles.coverCopy}>
             <div className={styles.coverKicker}><span>Cover story</span><span>{messiLeague?.competition || 'Career record'}</span></div>
@@ -158,7 +156,6 @@ export default function HomePage() {
           {haalandLeague ? <p><b>Haaland</b> {haalandLeague.apps} / {haalandLeague.goals} / {haalandLeague.assists} <small>2026–27 PL</small></p> : null}
           {kdbSeason ? <p><b>De Bruyne</b> {kdbSeason.goals} goals · {kdbSeason.assists} assists <small>2019–20 PL</small></p> : null}
           <Link to="/explore/players">Open the register →</Link>
-          <span className={styles.tickerCredit}>Stadium: Chase Stadium · elisfkc2 / CC BY-SA 2.0</span>
         </div>
       </section>
 

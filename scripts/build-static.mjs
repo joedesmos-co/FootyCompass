@@ -39,6 +39,14 @@ function escapeXml(value) {
 
 async function main() {
   await fs.access(DIST);
+  // The prerendered HTML already paints the page. Preloading every page/data
+  // chunk makes the initial route wait on the full football dataset. Keep only
+  // the runtime, vendor and main entry preloads; the router fetches page chunks
+  // on demand.
+  const htmlPath = path.join(DIST, 'index.html');
+  const html = await fs.readFile(htmlPath, 'utf8');
+  const stripped = html.replace(/<link rel="modulepreload"[^>]*>/g, (tag) => (/rolldown-runtime|\/vendor-|\/index-/.test(tag) ? tag : ''));
+  await fs.writeFile(htmlPath, stripped);
   execFileSync(process.execPath, ['scripts/build-routes.mjs'], { stdio: 'inherit' });
   execFileSync(process.execPath, ['scripts/build-layout-index.mjs'], { stdio: 'inherit' });
   execFileSync(process.execPath, ['scripts/build-player-stats-shards.mjs'], { stdio: 'inherit' });
@@ -47,6 +55,7 @@ async function main() {
   execFileSync(process.execPath, ['scripts/build-experience-data.mjs'], { stdio: 'inherit' });
   const routeData = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/routes.json'), 'utf8'));
   const routes = routeData.routes;
+  const portraits = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/playerPortraits.json'), 'utf8'));
 
   // Keep the downloadable dataset identical to the runtime snapshot.
   await fs.mkdir(path.join(DIST, 'data'), { recursive: true });
@@ -78,7 +87,13 @@ async function main() {
       await page.waitForFunction(() => Boolean(document.querySelector('h1')), { timeout: 20000 }).catch(() => {});
       await page.waitForTimeout(30);
       const rawHtml = (await page.content()).replaceAll(`${BASE}/`, '/').replaceAll(BASE, '');
-      const html = route.type === 'design-lab' ? rawHtml.replace(/<link[^>]+rel="modulepreload"[^>]*>/g, '') : rawHtml;
+      // Vite injects modulepreload links for every lazy page/data chunk. The
+      // HTML is already prerendered, so these only delay first paint. Strip them
+      // from every route and let the router fetch the chunks it needs.
+      let html = rawHtml.replace(/<link[^>]+rel="modulepreload"[^>]*>/g, '');
+      const playerId = route.path.match(/^\/players\/([^/]+)$/)?.[1];
+      const portrait = playerId ? portraits.players?.[decodeURIComponent(playerId)] : null;
+      if (portrait?.file) html = html.replace('</head>', `<link rel="preload" as="image" href="${portrait.file}" fetchpriority="high"></head>`);
       const file = routeToFile(route.path);
       await fs.mkdir(path.dirname(file), { recursive: true });
       await fs.writeFile(file, html);

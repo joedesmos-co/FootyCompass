@@ -3,7 +3,7 @@
   "meta": {
     "name": "FootyCompass football data",
     "retrievedAt": "2026-11-29",
-    "generatedAt": "2026-12-05T23:32:35.584Z",
+    "generatedAt": "2026-12-06T15:58:04.102Z",
     "sources": [
       {
         "name": "Wikidata",
@@ -25,8 +25,8 @@
       "No player photographs or club crests are included. Visuals are original FootyCompass graphics."
     ],
     "coverage": {
-      "players": 1338,
-      "clubs": 1197,
+      "players": 1346,
+      "clubs": 1204,
       "leagues": 12,
       "supportedClubs": 274,
       "playersWithDatedSpells": 1054,
@@ -44,7 +44,7 @@
       "duplicateClubFixes": 7,
       "clubCoordinates": 53,
       "prunedEmptyClubs": 2,
-      "infoboxPromotions": 4
+      "infoboxPromotions": 8
     },
     "exclusions": {
       "playersWithoutClubSpells": [
@@ -875,7 +875,15 @@
         "united-benjamin-sesko",
         "united-tynan-thompson",
         "villa-brian-madjo",
-        "forest-luca-netz"
+        "forest-luca-netz",
+        "djordje-petrovic",
+        "gonzalo-garcia",
+        "jack-hinshelwood",
+        "city-a-oliver-mcburnie",
+        "town-sasa-lukic",
+        "jannik-schuster",
+        "stefanos-tzimas",
+        "town-abdoul-ouattara"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q9448",
@@ -1406,7 +1414,10 @@
         "krapyvtsov",
         "a-valles",
         "riquelme",
-        "nico-gonzalez"
+        "nico-gonzalez",
+        "gonzalo-garcia",
+        "city-a-oliver-mcburnie",
+        "town-sasa-lukic"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q324867",
@@ -1686,7 +1697,8 @@
         "aurele-amenda",
         "merlin-rohl",
         "united-jaka-bijol",
-        "forest-luca-netz"
+        "forest-luca-netz",
+        "stefanos-tzimas"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q82595",
@@ -1966,7 +1978,8 @@
         "sazonov",
         "satriano",
         "charly-alcaraz",
-        "united-jaka-bijol"
+        "united-jaka-bijol",
+        "town-sasa-lukic"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q15804",
@@ -2245,7 +2258,9 @@
         "satriano",
         "sven-botman",
         "amar-dedic",
-        "emmanuel-emegha"
+        "emmanuel-emegha",
+        "djordje-petrovic",
+        "town-abdoul-ouattara"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q13394",
@@ -2603,7 +2618,8 @@
         "zavier-gozo",
         "ilia-gruev",
         "kevin-danso",
-        "gabriel-slonina"
+        "gabriel-slonina",
+        "djordje-petrovic"
       ],
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q18543",
@@ -3494,7 +3510,7 @@
       "foundedYear": 1902,
       "website": null,
       "coordinates": null,
-      "playerCount": 99,
+      "playerCount": 100,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q8682",
         "revisionId": null,
@@ -3600,7 +3616,8 @@
         "illia-voloshyn",
         "fran-gonzalez",
         "a-campos",
-        "mario-martin"
+        "mario-martin",
+        "gonzalo-garcia"
       ],
       "honours": [
         {
@@ -4805,7 +4822,7 @@
         "lat": 51.48166666666667,
         "lon": -0.19083333333333333
       },
-      "playerCount": 102,
+      "playerCount": 103,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q9616",
         "revisionId": null,
@@ -4914,7 +4931,8 @@
         "mahdi-nicoll-jazuli",
         "tyrique-george",
         "andrey-santos",
-        "emmanuel-emegha"
+        "emmanuel-emegha",
+        "djordje-petrovic"
       ],
       "honours": [
         {
@@ -9677,7 +9695,7 @@
       "foundedYear": 1949,
       "website": null,
       "coordinates": null,
-      "playerCount": 23,
+      "playerCount": 24,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q11979",
         "revisionId": null,
@@ -9707,7 +9725,8 @@
         "ivan-medina",
         "adam-arvelo",
         "rafa-cruz",
-        "a-valles"
+        "a-valles",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -9861,7 +9880,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 11,
+      "playerCount": 12,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q19607",
         "revisionId": null,
@@ -9879,7 +9898,8 @@
         "william-osula",
         "john-egan",
         "james-mcatee",
-        "united-harry-maguire"
+        "united-harry-maguire",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -12100,7 +12120,7 @@
       "foundedYear": 1912,
       "website": null,
       "coordinates": null,
-      "playerCount": 13,
+      "playerCount": 14,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q18659",
         "revisionId": null,
@@ -12120,7 +12140,8 @@
         "jake-bidwell",
         "matt-grimes",
         "gustavo-nunes",
-        "carl-rushworth"
+        "carl-rushworth",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -12501,7 +12522,7 @@
       "foundedYear": 1909,
       "website": null,
       "coordinates": null,
-      "playerCount": 24,
+      "playerCount": 25,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q8823",
         "revisionId": null,
@@ -12532,7 +12553,8 @@
         "c-espi",
         "ndukwe",
         "thiago",
-        "andres-garcia"
+        "andres-garcia",
+        "town-sasa-lukic"
       ],
       "honours": [],
       "manager": {
@@ -16219,7 +16241,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 46,
+      "playerCount": 47,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q19568",
         "revisionId": null,
@@ -16272,7 +16294,8 @@
         "alex-scott",
         "alex-toth",
         "jaidon-anthony",
-        "riquelme"
+        "riquelme",
+        "djordje-petrovic"
       ],
       "honours": [],
       "manager": {
@@ -16326,7 +16349,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 39,
+      "playerCount": 41,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q18708",
         "revisionId": null,
@@ -16372,7 +16395,9 @@
         "shea-charles",
         "manuel-angel",
         "rodrigo-muniz",
-        "kevin"
+        "kevin",
+        "gonzalo-garcia",
+        "town-sasa-lukic"
       ],
       "honours": [],
       "manager": {
@@ -19415,7 +19440,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 43,
+      "playerCount": 44,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q19571",
         "revisionId": null,
@@ -19465,7 +19490,8 @@
         "jaidon-anthony",
         "gustavo-nunes",
         "kaye-furo",
-        "yehor-yarmoliuk"
+        "yehor-yarmoliuk",
+        "jannik-schuster"
       ],
       "honours": [],
       "manager": {
@@ -19673,7 +19699,7 @@
       "foundedYear": 1901,
       "website": null,
       "coordinates": null,
-      "playerCount": 47,
+      "playerCount": 49,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q19453",
         "revisionId": null,
@@ -19727,7 +19753,9 @@
         "ibrahim-osman",
         "femi-azeez",
         "carl-rushworth",
-        "jan-paul-van-hecke"
+        "jan-paul-van-hecke",
+        "jack-hinshelwood",
+        "stefanos-tzimas"
       ],
       "honours": [],
       "manager": {
@@ -20619,7 +20647,7 @@
       "foundedYear": 1904,
       "website": null,
       "coordinates": null,
-      "playerCount": 30,
+      "playerCount": 31,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q19477",
         "revisionId": null,
@@ -20656,7 +20684,8 @@
         "semi-ajayi",
         "carl-rushworth",
         "lewis-koumas",
-        "united-harry-maguire"
+        "united-harry-maguire",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -24591,7 +24620,7 @@
       "foundedYear": 1900,
       "website": null,
       "coordinates": null,
-      "playerCount": 7,
+      "playerCount": 8,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q15786",
         "revisionId": null,
@@ -24605,7 +24634,8 @@
         "fabian-bredlow",
         "niclas-fullkrug",
         "niklas-stark",
-        "timothy-chandler"
+        "timothy-chandler",
+        "stefanos-tzimas"
       ],
       "honours": [
         {
@@ -25110,7 +25140,7 @@
       "foundedYear": 1947,
       "website": null,
       "coordinates": null,
-      "playerCount": 9,
+      "playerCount": 10,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q1387293",
         "revisionId": null,
@@ -25126,7 +25156,8 @@
         "konrad-laimer",
         "xaver-schlager",
         "mamadou-sangare",
-        "united-benjamin-sesko"
+        "united-benjamin-sesko",
+        "jannik-schuster"
       ],
       "honours": [],
       "manager": {
@@ -27570,7 +27601,7 @@
       "foundedYear": 1906,
       "website": null,
       "coordinates": null,
-      "playerCount": 13,
+      "playerCount": 15,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q126334",
         "revisionId": null,
@@ -27590,7 +27621,9 @@
         "valentin-barco",
         "andrey-santos",
         "habib-diarra",
-        "emmanuel-emegha"
+        "emmanuel-emegha",
+        "djordje-petrovic",
+        "town-abdoul-ouattara"
       ],
       "honours": [
         {
@@ -28093,7 +28126,7 @@
       "foundedYear": 1995,
       "website": null,
       "coordinates": null,
-      "playerCount": 2,
+      "playerCount": 3,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q309095",
         "revisionId": null,
@@ -28102,7 +28135,8 @@
       "metaSource": "wikidata",
       "playerIds": [
         "adam-buksa",
-        "tajon-buchanan"
+        "tajon-buchanan",
+        "djordje-petrovic"
       ],
       "honours": [],
       "manager": {
@@ -28318,7 +28352,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 30,
+      "playerCount": 32,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q9653",
         "revisionId": null,
@@ -28355,7 +28389,9 @@
         "zian-flemming",
         "kasey-mcateer",
         "emersonn",
-        "van-oevelen"
+        "van-oevelen",
+        "town-sasa-lukic",
+        "town-abdoul-ouattara"
       ],
       "honours": [],
       "manager": {
@@ -29769,7 +29805,7 @@
       "foundedYear": 1912,
       "website": null,
       "coordinates": null,
-      "playerCount": 3,
+      "playerCount": 4,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q18523",
         "revisionId": null,
@@ -29779,7 +29815,8 @@
       "playerIds": [
         "antoine-semenyo",
         "ben-white",
-        "karl-darlow"
+        "karl-darlow",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -31310,7 +31347,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 7,
+      "playerCount": 8,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q19442",
         "revisionId": null,
@@ -31324,7 +31361,8 @@
         "david-button",
         "jack-butland",
         "gabriel-slonina",
-        "bobby-thomas"
+        "bobby-thomas",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -31403,7 +31441,7 @@
       "foundedYear": 1926,
       "website": null,
       "coordinates": null,
-      "playerCount": 3,
+      "playerCount": 4,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q204888",
         "revisionId": null,
@@ -31413,7 +31451,8 @@
       "playerIds": [
         "christos-tzolis",
         "giannis-konstantelias",
-        "chuba-akpom"
+        "chuba-akpom",
+        "stefanos-tzimas"
       ],
       "honours": [],
       "manager": {
@@ -32867,7 +32906,7 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 5,
+      "playerCount": 6,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q48925",
         "revisionId": null,
@@ -32879,7 +32918,8 @@
         "fraser-forster",
         "jarell-quansah",
         "ellery-balcombe",
-        "bobby-thomas"
+        "bobby-thomas",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -35771,7 +35811,7 @@
         "lat": 53.80416667,
         "lon": -1.75888889
       },
-      "playerCount": 2,
+      "playerCount": 3,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q48879",
         "revisionId": null,
@@ -35780,7 +35820,8 @@
       "metaSource": "wikidata",
       "playerIds": [
         "jordan-pickford",
-        "john-egan"
+        "john-egan",
+        "city-a-oliver-mcburnie"
       ],
       "honours": [],
       "manager": {
@@ -38947,7 +38988,7 @@
       "foundedYear": 2005,
       "website": null,
       "coordinates": null,
-      "playerCount": 3,
+      "playerCount": 4,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q2768",
         "revisionId": null,
@@ -38957,7 +38998,8 @@
       "playerIds": [
         "ola-aina",
         "sadiq-umar",
-        "sazonov"
+        "sazonov",
+        "town-sasa-lukic"
       ],
       "honours": [
         {
@@ -45447,11 +45489,12 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 3,
+      "playerCount": 4,
       "playerIds": [
         "mamadou-sangare",
         "amar-dedic",
-        "united-benjamin-sesko"
+        "united-benjamin-sesko",
+        "jannik-schuster"
       ],
       "source": {
         "wikipedia": "https://en.wikipedia.org/wiki/Mamadou_Sangar%C3%A9"
@@ -48854,6 +48897,177 @@
       "routable": false,
       "source": {
         "wikipedia": "https://en.wikipedia.org/wiki/Luca_Netz"
+      }
+    },
+    {
+      "id": "cukaricki-infobox",
+      "qid": null,
+      "name": "Čukarički",
+      "fullName": "Čukarički",
+      "shortName": "Čukarički",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 1,
+      "playerIds": [
+        "djordje-petrovic"
+      ],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/%C4%90or%C4%91e_Petrovi%C4%87_(footballer)"
+      }
+    },
+    {
+      "id": "imt-infobox",
+      "qid": null,
+      "name": "IMT",
+      "fullName": "IMT",
+      "shortName": "IMT",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 1,
+      "playerIds": [
+        "djordje-petrovic"
+      ],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/%C4%90or%C4%91e_Petrovi%C4%87_(footballer)"
+      }
+    },
+    {
+      "id": "new-england-revolution-ii-do-not-remove-was-an-appearance-in-a-professional-league-infobox",
+      "qid": null,
+      "name": "New England Revolution II<!---DO NOT REMOVE. WAS AN APPEARANCE IN A PROFESSIONAL LEAGUE--->",
+      "fullName": "New England Revolution II<!---DO NOT REMOVE. WAS AN APPEARANCE IN A PROFESSIONAL LEAGUE--->",
+      "shortName": "New England Revolution II<!---DO NOT REMOVE. WAS AN APPEARANCE IN A PROFESSIONAL LEAGUE--->",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 0,
+      "playerIds": [],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/%C4%90or%C4%91e_Petrovi%C4%87_(footballer)"
+      }
+    },
+    {
+      "id": "chester-infobox",
+      "qid": null,
+      "name": "Chester",
+      "fullName": "Chester",
+      "shortName": "Chester",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 1,
+      "playerIds": [
+        "city-a-oliver-mcburnie"
+      ],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Oli_McBurnie"
+      }
+    },
+    {
+      "id": "partizan-infobox",
+      "qid": null,
+      "name": "Partizan",
+      "fullName": "Partizan",
+      "shortName": "Partizan",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 1,
+      "playerIds": [
+        "town-sasa-lukic"
+      ],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sa%C5%A1a_Luki%C4%87"
+      }
+    },
+    {
+      "id": "teleoptik-infobox",
+      "qid": null,
+      "name": "Teleoptik",
+      "fullName": "Teleoptik",
+      "shortName": "Teleoptik",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 1,
+      "playerIds": [
+        "town-sasa-lukic"
+      ],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sa%C5%A1a_Luki%C4%87"
+      }
+    },
+    {
+      "id": "strasbourg-ii-infobox",
+      "qid": null,
+      "name": "Strasbourg II",
+      "fullName": "Strasbourg II",
+      "shortName": "Strasbourg II",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 0,
+      "playerIds": [],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Abdoul_Ouattara"
       }
     }
   ],
@@ -99240,6 +99454,24 @@
           "college": false,
           "overlapsOtherSpell": false,
           "overlapClubs": []
+        },
+        {
+          "clubQid": "Q105853",
+          "clubId": "karlsruher",
+          "clubName": "Karlsruher SC",
+          "clubFullName": "Karlsruher SC",
+          "start": "2018-01-01",
+          "end": "2021-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox-date-enrichment"
         }
       ],
       "nationalTeamSpells": [],
@@ -99250,8 +99482,8 @@
       "lastClubOngoing": true,
       "lastClubStart": null,
       "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
+      "careerStartYear": 2018,
+      "careerEndYear": 2021,
       "status": "active",
       "honours": [],
       "source": {
@@ -136657,16 +136889,17 @@
           "clubId": "bayern-munich",
           "clubName": "Bayern Munich",
           "clubFullName": "FC Bayern Munich",
-          "start": null,
+          "start": "2021-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -136682,9 +136915,9 @@
       "lastClubQid": "Q15789",
       "lastClubName": "Bayern Munich",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2021-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2021,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -152873,16 +153106,17 @@
           "clubId": "borussia-monchengladbach",
           "clubName": "Borussia Mönchengladbach",
           "clubFullName": "Borussia Mönchengladbach",
-          "start": null,
+          "start": "2016-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -152891,9 +153125,9 @@
       "lastClubQid": "Q101959",
       "lastClubName": "Borussia Mönchengladbach",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2016-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2016,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -157191,16 +157425,17 @@
           "clubId": "werder-bremen",
           "clubName": "Werder Bremen",
           "clubFullName": "SV Werder Bremen",
-          "start": null,
-          "end": "2023-08-31",
-          "startPrecision": null,
-          "endPrecision": 11,
-          "ongoing": false,
+          "start": "2023-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -157208,11 +157443,11 @@
       "lastClubId": "werder-bremen",
       "lastClubQid": "Q51976",
       "lastClubName": "Werder Bremen",
-      "lastClubOngoing": false,
-      "lastClubStart": null,
-      "lastClubEnd": "2023-08-31",
-      "careerStartYear": null,
-      "careerEndYear": 2023,
+      "lastClubOngoing": true,
+      "lastClubStart": "2023-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2023,
+      "careerEndYear": null,
       "status": "unknown",
       "honours": [],
       "source": {
@@ -157852,16 +158087,17 @@
           "clubId": "lille",
           "clubName": "Lille",
           "clubFullName": "Lille OSC",
-          "start": null,
+          "start": "2026-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -157870,9 +158106,9 @@
       "lastClubQid": "Q19516",
       "lastClubName": "Lille",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2026-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2026,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -158693,16 +158929,17 @@
           "clubId": "villarreal",
           "clubName": "Villarreal",
           "clubFullName": "Villarreal CF",
-          "start": null,
+          "start": "2024-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -158711,9 +158948,9 @@
       "lastClubQid": "Q12297",
       "lastClubName": "Villarreal",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2024-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2024,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -171569,16 +171806,17 @@
           "clubId": "crystal-palace",
           "clubName": "Crystal Palace",
           "clubFullName": "Crystal Palace F.C.",
-          "start": null,
+          "start": "2020-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         }
       ],
       "nationalTeamSpells": [
@@ -171596,9 +171834,9 @@
       "lastClubQid": "Q19467",
       "lastClubName": "Crystal Palace",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2020-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2020,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -177479,25 +177717,26 @@
           "clubId": "feyenoord",
           "clubName": "Feyenoord",
           "clubFullName": "Feyenoord Rotterdam",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2021-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q19571",
           "clubId": "brentford",
           "clubName": "Brentford",
           "clubFullName": "Brentford F.C.",
-          "start": null,
+          "start": "2025-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -177506,7 +177745,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -177515,9 +177755,9 @@
       "lastClubQid": "Q19571",
       "lastClubName": "Brentford",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2025-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2021,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -182860,25 +183100,26 @@
           "clubId": "forest-green-rovers",
           "clubName": "Forest Green Rovers",
           "clubFullName": "Forest Green Rovers F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2016-01-01",
+          "end": "2017-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q19580",
           "clubId": "coventry-city",
           "clubName": "Coventry City",
           "clubFullName": "Coventry City F.C.",
-          "start": null,
+          "start": "2026-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -182887,7 +183128,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -182896,9 +183138,9 @@
       "lastClubQid": "Q19580",
       "lastClubName": "Coventry City",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2026-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2016,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -183573,9 +183815,9 @@
           "clubId": "valencia",
           "clubName": "Valencia",
           "clubFullName": "Valencia CF",
-          "start": null,
+          "start": "2025-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -183584,7 +183826,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -183593,9 +183836,9 @@
       "lastClubQid": "Q10333",
       "lastClubName": "Valencia",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2025-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2025,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -184624,25 +184867,26 @@
           "clubId": "feyenoord",
           "clubName": "Feyenoord",
           "clubFullName": "Feyenoord Rotterdam",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2016-01-01",
+          "end": "2018-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q19580",
           "clubId": "coventry-city",
           "clubName": "Coventry City",
           "clubFullName": "Coventry City F.C.",
-          "start": null,
+          "start": "2026-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -184651,7 +184895,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -184660,9 +184905,9 @@
       "lastClubQid": "Q19580",
       "lastClubName": "Coventry City",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2026-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2016,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -185188,32 +185433,34 @@
           "clubId": "toulouse",
           "clubName": "Toulouse",
           "clubFullName": "Toulouse FC",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2016-01-01",
+          "end": "2020-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q11938",
           "clubId": "psv",
           "clubName": "PSV",
           "clubFullName": "PSV Eindhoven",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2020-01-01",
+          "end": "2023-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q298294",
@@ -185236,9 +185483,9 @@
           "clubId": "nottingham-forest",
           "clubName": "Nottingham Forest",
           "clubFullName": "Nottingham Forest F.C.",
-          "start": null,
+          "start": "2023-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -185247,7 +185494,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [
@@ -185265,9 +185513,9 @@
       "lastClubQid": "Q19490",
       "lastClubName": "Nottingham Forest",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2023-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2016,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -188767,9 +189015,9 @@
           "clubId": "fulham",
           "clubName": "Fulham",
           "clubFullName": "Fulham F.C.",
-          "start": null,
+          "start": "2026-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -188778,7 +189026,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -188787,9 +189036,9 @@
       "lastClubQid": "Q18708",
       "lastClubName": "Fulham",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2026-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2026,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -191296,25 +191545,26 @@
           "clubId": "ifk-goteborg",
           "clubName": "IFK Göteborg",
           "clubFullName": "IFK Göteborg",
-          "start": null,
+          "start": "2024-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
-          "ongoing": true,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q19453",
           "clubId": "brighton",
           "clubName": "Brighton & Hove Albion",
           "clubFullName": "Brighton & Hove Albion F.C.",
-          "start": null,
+          "start": "2024-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -191323,7 +191573,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -191332,9 +191583,9 @@
       "lastClubQid": "Q19453",
       "lastClubName": "Brighton & Hove Albion",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2024-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2024,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -192688,25 +192939,26 @@
           "clubId": "lyon",
           "clubName": "Lyon",
           "clubFullName": "Olympique Lyonnais",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2019-01-01",
+          "end": "2021-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q1128631",
           "clubId": "leeds-united",
           "clubName": "Leeds United",
           "clubFullName": "Leeds United F.C.",
-          "start": null,
+          "start": "2026-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -192715,7 +192967,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": true
         }
       ],
       "nationalTeamSpells": [],
@@ -192724,9 +192977,9 @@
       "lastClubQid": "Q1128631",
       "lastClubName": "Leeds United",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2026-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2019,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -192766,25 +193019,26 @@
           "clubId": "schwechat",
           "clubName": "SV Schwechat",
           "clubFullName": "SV Schwechat",
-          "start": null,
+          "start": "2016-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
-          "ongoing": true,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q19453",
           "clubId": "brighton",
           "clubName": "Brighton & Hove Albion",
           "clubFullName": "Brighton & Hove Albion F.C.",
-          "start": null,
+          "start": "2026-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -192793,7 +193047,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -192802,9 +193057,9 @@
       "lastClubQid": "Q19453",
       "lastClubName": "Brighton & Hove Albion",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2026-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2016,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -193453,9 +193708,9 @@
           "clubId": "nottingham-forest",
           "clubName": "Nottingham Forest",
           "clubFullName": "Nottingham Forest F.C.",
-          "start": null,
+          "start": "2023-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -193464,7 +193719,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -193473,9 +193729,9 @@
       "lastClubQid": "Q19490",
       "lastClubName": "Nottingham Forest",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2023-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2023,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -193515,25 +193771,26 @@
           "clubId": "juventus",
           "clubName": "Juventus",
           "clubFullName": "Juventus FC",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2024-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q19490",
           "clubId": "nottingham-forest",
           "clubName": "Nottingham Forest",
           "clubFullName": "Nottingham Forest F.C.",
-          "start": null,
+          "start": "2025-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -193542,7 +193799,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -193551,9 +193809,9 @@
       "lastClubQid": "Q19490",
       "lastClubName": "Nottingham Forest",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2025-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2024,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -194821,25 +195079,26 @@
           "clubId": "atlas",
           "clubName": "Atlas",
           "clubFullName": "Atlas F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2017-01-01",
+          "end": "2018-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": false
         },
         {
           "clubQid": "Q856119",
           "clubId": "leganes",
           "clubName": "Leganés",
           "clubFullName": "CD Leganés",
-          "start": null,
+          "start": "2026-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -194848,7 +195107,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": true
         }
       ],
       "nationalTeamSpells": [],
@@ -194857,9 +195117,9 @@
       "lastClubQid": "Q856119",
       "lastClubName": "Leganés",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2026-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2017,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -196411,41 +196671,43 @@
           "clubId": "shrewsbury-town",
           "clubName": "Shrewsbury Town",
           "clubFullName": "Shrewsbury Town F.C.",
-          "start": null,
+          "start": "2017-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
-          "ongoing": true,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": true
         },
         {
           "clubQid": "Q18507",
           "clubId": "barrow-a",
           "clubName": "Barrow",
           "clubFullName": "Barrow A.F.C.",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
+          "start": "2016-01-01",
+          "end": "2017-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": true
         },
         {
           "clubQid": "Q19490",
           "clubId": "nottingham-forest",
           "clubName": "Nottingham Forest",
           "clubFullName": "Nottingham Forest F.C.",
-          "start": null,
+          "start": "2016-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -196454,7 +196716,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -196463,9 +196726,9 @@
       "lastClubQid": "Q19490",
       "lastClubName": "Nottingham Forest",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2016-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2016,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -198383,25 +198646,26 @@
           "clubId": "stevenage",
           "clubName": "Stevenage",
           "clubFullName": "Stevenage F.C.",
-          "start": null,
+          "start": "2018-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
-          "ongoing": true,
+          "ongoing": false,
           "endInferred": false,
           "likelyYouth": false,
           "college": false,
           "overlapsOtherSpell": false,
-          "overlapClubs": []
+          "overlapClubs": [],
+          "loan": true
         },
         {
           "clubQid": "Q5794",
           "clubId": "everton",
           "clubName": "Everton",
           "clubFullName": "Everton F.C.",
-          "start": null,
+          "start": "2025-01-01",
           "end": null,
-          "startPrecision": null,
+          "startPrecision": 9,
           "endPrecision": null,
           "ongoing": true,
           "endInferred": false,
@@ -198410,7 +198674,8 @@
           "overlapsOtherSpell": false,
           "overlapClubs": [],
           "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
+          "squadAsOf": "2026-12-03",
+          "loan": false
         }
       ],
       "nationalTeamSpells": [],
@@ -198419,9 +198684,9 @@
       "lastClubQid": "Q5794",
       "lastClubName": "Everton",
       "lastClubOngoing": true,
-      "lastClubStart": null,
+      "lastClubStart": "2025-01-01",
       "lastClubEnd": null,
-      "careerStartYear": null,
+      "careerStartYear": 2018,
       "careerEndYear": null,
       "status": "active",
       "honours": [],
@@ -217272,6 +217537,1057 @@
         "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
       },
       "nationalityNote": "Official 2026/27 squad roster."
+    },
+    {
+      "id": "djordje-petrovic",
+      "qid": "Q98431212",
+      "name": "Djordje Petrovic",
+      "aliases": [
+        "Djordje Petrovic",
+        "Djordje Petrovic"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "1999-10-08",
+      "birthYear": 1999,
+      "birthPlace": "Požarevac, Serbia, FR Yugoslavia",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Goalkeeper"
+      ],
+      "role": "GK",
+      "heightCm": 194,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": null,
+          "clubId": "cukaricki-infobox",
+          "clubName": "Čukarički",
+          "clubFullName": "Čukarički",
+          "start": "2018-01-01",
+          "end": "2022-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "imt-infobox",
+          "clubName": "IMT",
+          "clubFullName": "IMT",
+          "start": "2018-01-01",
+          "end": "2019-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q309095",
+          "clubId": "new-england-revolution",
+          "clubName": "New England Revolution",
+          "clubFullName": "New England Revolution",
+          "start": "2022-01-01",
+          "end": "2023-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q9616",
+          "clubId": "chelsea",
+          "clubName": "Chelsea",
+          "clubFullName": "Chelsea F.C.",
+          "start": "2023-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q126334",
+          "clubId": "strasbourg",
+          "clubName": "Strasbourg",
+          "clubFullName": "RC Strasbourg Alsace",
+          "start": "2024-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q19568",
+          "clubId": "bournemouth",
+          "clubName": "Bournemouth",
+          "clubFullName": "AFC Bournemouth",
+          "start": "2025-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [
+        {
+          "name": "Serbia",
+          "start": "2021-01-01",
+          "end": null
+        }
+      ],
+      "development": [
+        {
+          "clubName": "New England Revolution II<!---DO NOT REMOVE. WAS AN APPEARANCE IN A PROFESSIONAL LEAGUE--->",
+          "start": "2022-01-01",
+          "end": null,
+          "type": "reserve"
+        }
+      ],
+      "lastClubId": "bournemouth",
+      "lastClubQid": "Q19568",
+      "lastClubName": "Bournemouth",
+      "lastClubOngoing": true,
+      "lastClubStart": "2025-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2018,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q98431212",
+        "wikipedia": "https://en.wikipedia.org/wiki/%C4%90or%C4%91e_Petrovi%C4%87_(footballer)",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "gonzalo-garcia",
+      "qid": "Q118869601",
+      "name": "Gonzalo García",
+      "aliases": [
+        "Gonzalo García",
+        "Gonzalo García"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "2004-03-24",
+      "birthYear": 2004,
+      "birthPlace": "Madrid, Spain",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Forward"
+      ],
+      "role": "FW",
+      "heightCm": 182,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": "Q8682",
+          "clubId": "real-madrid",
+          "clubName": "Real Madrid",
+          "clubFullName": "Real Madrid Club de Fútbol",
+          "start": "2023-01-01",
+          "end": "2026-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q18708",
+          "clubId": "fulham",
+          "clubName": "Fulham",
+          "clubFullName": "Fulham F.C.",
+          "start": "2026-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [
+        {
+          "name": "Spain U18",
+          "start": "2021-01-01",
+          "end": null
+        },
+        {
+          "name": "Spain",
+          "start": "2026-01-01",
+          "end": null
+        }
+      ],
+      "development": [
+        {
+          "clubName": "Real Madrid",
+          "start": "2022-01-01",
+          "end": "2025-01-01",
+          "type": "reserve"
+        }
+      ],
+      "lastClubId": "fulham",
+      "lastClubQid": "Q18708",
+      "lastClubName": "Fulham",
+      "lastClubOngoing": true,
+      "lastClubStart": "2026-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2023,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q118869601",
+        "wikipedia": "https://en.wikipedia.org/wiki/Gonzalo_Garc%C3%ADa_(footballer%2C_born_2004)",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "jack-hinshelwood",
+      "qid": "Q118791841",
+      "name": "Jack Hinshelwood",
+      "aliases": [
+        "Jack Hinshelwood",
+        "Jack Hinshelwood"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "2005-04-11",
+      "birthYear": 2005,
+      "birthPlace": "Chichester, England",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Midfielder"
+      ],
+      "role": "MF",
+      "heightCm": null,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": "Q19453",
+          "clubId": "brighton",
+          "clubName": "Brighton & Hove Albion",
+          "clubFullName": "Brighton & Hove Albion F.C.",
+          "start": "2023-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [
+        {
+          "name": "England U18",
+          "start": "2023-01-01",
+          "end": null
+        }
+      ],
+      "development": [],
+      "lastClubId": "brighton",
+      "lastClubQid": "Q19453",
+      "lastClubName": "Brighton & Hove Albion",
+      "lastClubOngoing": true,
+      "lastClubStart": "2023-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2023,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q118791841",
+        "wikipedia": "https://en.wikipedia.org/wiki/Jack_Hinshelwood",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "city-a-oliver-mcburnie",
+      "qid": "Q16239659",
+      "name": "Oliver McBurnie",
+      "aliases": [
+        "Oliver McBurnie",
+        "Oliver McBurnie"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "1996-06-04",
+      "birthYear": 1996,
+      "birthPlace": "Leeds, England",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Striker"
+      ],
+      "role": "FW",
+      "heightCm": null,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": "Q48879",
+          "clubId": "bradford-city-a",
+          "clubName": "Bradford City",
+          "clubFullName": "Bradford City A.F.C.",
+          "start": "2013-01-01",
+          "end": "2015-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "chester-infobox",
+          "clubName": "Chester",
+          "clubFullName": "Chester",
+          "start": "2015-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "chester-infobox",
+          "clubName": "Chester",
+          "clubFullName": "Chester",
+          "start": "2015-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q18659",
+          "clubId": "swansea-city-a",
+          "clubName": "Swansea City",
+          "clubFullName": "Swansea City A.F.C.",
+          "start": "2015-01-01",
+          "end": "2019-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q18523",
+          "clubId": "newport-county-a",
+          "clubName": "Newport County",
+          "clubFullName": "Newport County A.F.C.",
+          "start": "2015-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q48925",
+          "clubId": "bristol-rovers",
+          "clubName": "Bristol Rovers",
+          "clubFullName": "Bristol Rovers F.C.",
+          "start": "2016-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q19442",
+          "clubId": "barnsley",
+          "clubName": "Barnsley",
+          "clubFullName": "Barnsley F.C.",
+          "start": "2018-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q19607",
+          "clubId": "sheffield-united",
+          "clubName": "Sheffield United",
+          "clubFullName": "Sheffield United F.C.",
+          "start": "2019-01-01",
+          "end": "2024-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q11979",
+          "clubId": "las-palmas",
+          "clubName": "Las Palmas",
+          "clubFullName": "UD Las Palmas",
+          "start": "2024-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q19477",
+          "clubId": "hull-city-a",
+          "clubName": "Hull City",
+          "clubFullName": "Hull City A.F.C.",
+          "start": "2025-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [
+        {
+          "name": "Scotland",
+          "start": "2018-01-01",
+          "end": null
+        }
+      ],
+      "development": [],
+      "lastClubId": "hull-city-a",
+      "lastClubQid": "Q19477",
+      "lastClubName": "Hull City",
+      "lastClubOngoing": true,
+      "lastClubStart": "2025-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2013,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q16239659",
+        "wikipedia": "https://en.wikipedia.org/wiki/Oli_McBurnie",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "town-sasa-lukic",
+      "qid": "Q19594166",
+      "name": "Sasa Lukic",
+      "aliases": [
+        "Sasa Lukic",
+        "Sasa Lukic"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "1996-08-13",
+      "birthYear": 1996,
+      "birthPlace": "Šabac, Serbia, FR Yugoslavia",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Defensive midfielder"
+      ],
+      "role": "MF",
+      "heightCm": 182,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": null,
+          "clubId": "partizan-infobox",
+          "clubName": "Partizan",
+          "clubFullName": "Partizan",
+          "start": "2013-01-01",
+          "end": "2016-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "teleoptik-infobox",
+          "clubName": "Teleoptik",
+          "clubFullName": "Teleoptik",
+          "start": "2013-01-01",
+          "end": "2015-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q2768",
+          "clubId": "torino",
+          "clubName": "Torino",
+          "clubFullName": "Torino FC",
+          "start": "2016-01-01",
+          "end": "2023-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q8823",
+          "clubId": "levante",
+          "clubName": "Levante",
+          "clubFullName": "Levante UD",
+          "start": "2017-01-01",
+          "end": "2018-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q18708",
+          "clubId": "fulham",
+          "clubName": "Fulham",
+          "clubFullName": "Fulham F.C.",
+          "start": "2023-01-01",
+          "end": "2026-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q9653",
+          "clubId": "ipswich-town",
+          "clubName": "Ipswich Town",
+          "clubFullName": "Ipswich Town F.C.",
+          "start": "2026-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [
+        {
+          "name": "Serbia",
+          "start": "2018-01-01",
+          "end": null
+        }
+      ],
+      "development": [],
+      "lastClubId": "ipswich-town",
+      "lastClubQid": "Q9653",
+      "lastClubName": "Ipswich Town",
+      "lastClubOngoing": true,
+      "lastClubStart": "2026-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2013,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q19594166",
+        "wikipedia": "https://en.wikipedia.org/wiki/Sa%C5%A1a_Luki%C4%87",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "jannik-schuster",
+      "qid": "Q123149162",
+      "name": "Jannik Schuster",
+      "aliases": [
+        "Jannik Schuster",
+        "Jannik Schuster"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "2006-05-16",
+      "birthYear": 2006,
+      "birthPlace": "Hall in Tirol, Austria",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Centre-back"
+      ],
+      "role": "DF",
+      "heightCm": 190,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": "Q1387293",
+          "clubId": "liefering",
+          "clubName": "FC Liefering",
+          "clubFullName": "FC Liefering",
+          "start": "2023-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "red-bull-salzburg-infobox",
+          "clubName": "Red Bull Salzburg",
+          "clubFullName": "Red Bull Salzburg",
+          "start": "2025-01-01",
+          "end": "2026-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q19571",
+          "clubId": "brentford",
+          "clubName": "Brentford",
+          "clubFullName": "Brentford F.C.",
+          "start": "2026-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [
+        {
+          "name": "Austria U16",
+          "start": "2022-01-01",
+          "end": null
+        },
+        {
+          "name": "Austria U18",
+          "start": "2023-01-01",
+          "end": null
+        }
+      ],
+      "development": [],
+      "lastClubId": "brentford",
+      "lastClubQid": "Q19571",
+      "lastClubName": "Brentford",
+      "lastClubOngoing": true,
+      "lastClubStart": "2026-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2023,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q123149162",
+        "wikipedia": "https://en.wikipedia.org/wiki/Jannik_Schuster",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "stefanos-tzimas",
+      "qid": "Q115973968",
+      "name": "Stefanos Tzimas",
+      "aliases": [
+        "Stefanos Tzimas",
+        "Stefanos Tzimas"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "2006-01-06",
+      "birthYear": 2006,
+      "birthPlace": "Thessaloniki, Greece",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Striker"
+      ],
+      "role": "FW",
+      "heightCm": 184,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": "Q204888",
+          "clubId": "paok",
+          "clubName": "PAOK",
+          "clubFullName": "PAOK FC",
+          "start": "2023-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q15786",
+          "clubId": "1-nurnberg",
+          "clubName": "1. FC Nürnberg",
+          "clubFullName": "1. FC Nürnberg",
+          "start": "2024-01-01",
+          "end": "2025-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q15786",
+          "clubId": "1-nurnberg",
+          "clubName": "1. FC Nürnberg",
+          "clubFullName": "1. FC Nürnberg",
+          "start": "2025-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q19453",
+          "clubId": "brighton",
+          "clubName": "Brighton & Hove Albion",
+          "clubFullName": "Brighton & Hove Albion F.C.",
+          "start": "2025-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q15786",
+          "clubId": "1-nurnberg",
+          "clubName": "1. FC Nürnberg",
+          "clubFullName": "1. FC Nürnberg",
+          "start": "2025-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [
+        {
+          "name": "Greece U16",
+          "start": "2022-01-01",
+          "end": null
+        },
+        {
+          "name": "Greece U17",
+          "start": "2021-01-01",
+          "end": "2023-01-01"
+        }
+      ],
+      "development": [
+        {
+          "clubName": "PAOK",
+          "start": "2022-01-01",
+          "end": "2023-01-01",
+          "type": "reserve"
+        }
+      ],
+      "lastClubId": "brighton",
+      "lastClubQid": "Q19453",
+      "lastClubName": "Brighton & Hove Albion",
+      "lastClubOngoing": true,
+      "lastClubStart": "2025-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2023,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q115973968",
+        "wikipedia": "https://en.wikipedia.org/wiki/Stefanos_Tzimas",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "town-abdoul-ouattara",
+      "qid": "Q131366878",
+      "name": "Abdoul Ouattara",
+      "aliases": [
+        "Abdoul Ouattara",
+        "Abdoul Ouattara"
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "2005-10-22",
+      "birthYear": 2005,
+      "birthPlace": "Zoukpangbeu, Ivory Coast",
+      "nationalities": [],
+      "nationality": null,
+      "nationalTeamCountry": null,
+      "positions": [
+        "Full-back, Midfielder"
+      ],
+      "role": "DF",
+      "heightCm": 180,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": "Q126334",
+          "clubId": "strasbourg",
+          "clubName": "Strasbourg",
+          "clubFullName": "RC Strasbourg Alsace",
+          "start": "2024-01-01",
+          "end": "2026-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q9653",
+          "clubId": "ipswich-town",
+          "clubName": "Ipswich Town",
+          "clubFullName": "Ipswich Town F.C.",
+          "start": "2026-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [],
+      "development": [
+        {
+          "clubName": "Strasbourg II",
+          "start": "2022-01-01",
+          "end": "2024-01-01",
+          "type": "reserve"
+        }
+      ],
+      "lastClubId": "ipswich-town",
+      "lastClubQid": "Q9653",
+      "lastClubName": "Ipswich Town",
+      "lastClubOngoing": true,
+      "lastClubStart": "2026-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2024,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q131366878",
+        "wikipedia": "https://en.wikipedia.org/wiki/Abdoul_Ouattara",
+        "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
     }
   ]
 }

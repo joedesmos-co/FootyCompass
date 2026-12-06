@@ -1,29 +1,29 @@
 # Profile completeness
 
-Generated: 2026-12-06T03:54:41.549Z
+Generated: 2026-12-06T15:59:06.357Z
 
 ## Player profiles
 
-- Core records: **1338**
-- Basic squad identities: **764**
-- Comprehensive profiles: **1037 / 1338**
-- Substantive but partial: **301**
+- Core records: **1346**
+- Basic squad identities: **756**
+- Comprehensive profiles: **1060 / 1346**
+- Substantive but partial: **286**
 - All navigable records: **2102**
 - Missing statistics: **55**
-- Core missing portrait: **261**
-- Basic identities without a portrait: **764**
+- Core missing portrait: **254**
+- Basic identities without a portrait: **756**
 - Core missing birth date/year: **0**
 - Basic identities missing birth date/year: **420**
-- Core missing dated career: **29**
-- Basic identities without a dated career: **764**
-- Basic identities with a statistics source: **182**
-- With official overlay: **802**
-- Core players with an attributed source biography: **1336**
-- Core players without a source biography: **2**
+- Core missing dated career: **8**
+- Basic identities without a dated career: **756**
+- Basic identities with a statistics source: **175**
+- With official overlay: **809**
+- Core players with an attributed source biography: **1338**
+- Core players without a source biography: **8**
 
 ## Club profiles
 
-- Substantive club profiles: **500 / 1197**
+- Substantive club profiles: **500 / 1204**
 - Routed/indexable: **542**
 - With verified current squad: **60**
 - With fan guide: **75**
@@ -34,7 +34,7 @@ Generated: 2026-12-06T03:54:41.549Z
 ## Squad linkage
 
 - **1884 / 1884** squad entries are navigable (**100%**).
-- **1120** link to a core profile; **764** link to a basic squad identity.
+- **1128** link to a core profile; **756** link to a basic squad identity.
 
 ## Highest-priority basic identities to upgrade
 
@@ -175,9 +175,9 @@ Generated: 2026-12-06T03:54:41.549Z
 | Elias | portrait, honours |
 | Enzo Loiodice | portrait, honours |
 | Ephron Mason-Clark | portrait, honours |
-| Ethan Pinnock | career, honours |
 | F. Bernal | portrait, honours |
 | Ferenc Puskás | statistics, officialOverlay |
+| Filip Ugrinic | portrait, honours |
 | Fran García | portrait, honours |
 | Fran Pérez | portrait, honours |
 | Francho Serrano | portrait, honours |
@@ -185,9 +185,9 @@ Generated: 2026-12-06T03:54:41.549Z
 | Gerard Martín | portrait, honours |
 | Gheorghe Hagi | statistics, officialOverlay |
 | Giorgi Kochorashvili | portrait, honours |
+| Gonzalo García | nationality, honours |
 | Gorka Carrera | portrait, honours |
 | Guillermo | portrait, honours |
-| Gustavo Hamer | career, honours |
 | Habib Diarra | portrait, honours |
 | Harrison Armstrong | portrait, honours |
 | Honest Ahanor | portrait, honours |
@@ -195,7 +195,6 @@ Generated: 2026-12-06T03:54:41.549Z
 | I. Córdoba | portrait, honours |
 | Ibai Aguirre | portrait, honours |
 | Ibrahim Osman | portrait, honours |
-| Ibrahim Sangaré | career, honours |
 | Iglesias | portrait, honours |
 | Ilyas Chaira | portrait, honours |
 | Iván Azón | portrait, honours |
@@ -205,6 +204,7 @@ Generated: 2026-12-06T03:54:41.549Z
 | J. Boñar | portrait, honours |
 | Jaka Bijol | portrait, honours |
 | Javi Galán | portrait, honours |
+| Javi Montero | career, honours |
 
 ## Club backlog
 
@@ -231,7 +231,9 @@ Generated: 2026-12-06T03:54:41.549Z
 | Vissel Kobe | 5 | J1 League | route, honours, squad, legends, guide, seasonRecords |
 | New York Cosmos | 4 | North American Soccer League | route, stadium, honours, squad, legends, guide, seasonRecords |
 | Newell's Old Boys | 4 | Argentine Primera División | route, city, honours, squad, legends, guide, seasonRecords |
+| PAOK | 4 | Super League Greece | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Red Bull New York | 4 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords |
+| Red Bull Salzburg | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Seattle Reign | 4 | National Women's Soccer League | route, honours, squad, legends, guide, seasonRecords |
 | SK Rapid Wien | 4 | Bundesliga | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Atlético Levante | 3 | Tercera División | route, city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -245,11 +247,10 @@ Generated: 2026-12-06T03:54:41.549Z
 | Minnesota United | 3 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Mirandés | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | N.E.C. | 3 | Eredivisie | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| New England Revolution | 3 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Palermo | 3 | Serie D | route, city, honours, squad, legends, guide, stadiumPhoto |
-| PAOK | 3 | Super League Greece | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Qatar SC | 3 | Qatar Stars League | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Real Unión | 3 | Primera Federación | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Red Bull Salzburg | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Sagan Tosu | 3 | J1 League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Seattle Sounders Women | 3 | USL W-League | route, city, honours, squad, legends, manager, guide, seasonRecords |
 | SK Slavia Prague | 3 | Czech First League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
@@ -289,5 +290,4 @@ Generated: 2026-12-06T03:54:41.549Z
 | Lens | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Lierse S.K. | 2 | Belgian First Division B | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Linfield | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Liverpool F.C. Women | 2 | Women's Super League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 

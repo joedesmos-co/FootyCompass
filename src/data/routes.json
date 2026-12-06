@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T04:14:36.633Z",
+  "generatedAt": "2026-12-06T17:02:04.817Z",
   "dataAsOf": "2026-11-29",
   "total": 3232,
-  "indexable": 2007,
+  "indexable": 2015,
   "routes": [
     {
       "path": "/",
@@ -8371,6 +8371,54 @@
       "type": "player"
     },
     {
+      "path": "/players/djordje-petrovic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gonzalo-garcia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/jack-hinshelwood",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-oliver-mcburnie",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/town-sasa-lukic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/jannik-schuster",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stefanos-tzimas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/town-abdoul-ouattara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
       "path": "/players/squad-arsenal-marcell-washington",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -8420,13 +8468,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-bournemouth-djordje-petrovic",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-bournemouth-mack-allan",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -8462,21 +8503,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-brentford-jannik-schuster",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-brighton-luka-vuskovic",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-brighton-jack-hinshelwood",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -8491,13 +8518,6 @@
     },
     {
       "path": "/players/squad-brighton-younes-ibrahim",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-brighton-stefanos-tzimas",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -8616,13 +8636,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-fulham-gonzalo-garcia",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-fulham-macaulay-zepa",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -8637,13 +8650,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-ipswich-town-abdoul-ouattara",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-ipswich-town-julio-enciso",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -8652,13 +8658,6 @@
     },
     {
       "path": "/players/squad-ipswich-town-florentino",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-ipswich-town-sasa-lukic",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13663,13 +13662,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-hull-city-a-oliver-mcburnie",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-hull-city-a-mohamed-belloumi",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -16772,7 +16764,7 @@
     },
     {
       "path": "/clubs/liefering",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true

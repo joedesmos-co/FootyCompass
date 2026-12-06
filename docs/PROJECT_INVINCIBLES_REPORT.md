@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_CHAMPIONS_REPORT.md`. Retained for history.
+
 # Project Invincibles — completion report
 
 Starting commit: `af81764`  

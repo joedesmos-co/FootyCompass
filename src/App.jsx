@@ -69,7 +69,8 @@ function LabRoute({ children }) {
 }
 
 function PageRoute({ children }) {
-  return <Suspense fallback={<div style={{ minHeight: '60vh' }} />}>{children}</Suspense>;
+  const fallbackHeight = typeof window !== 'undefined' ? window.__FOOTYCOMPASS_INITIAL_MAIN_HEIGHT__ : 0;
+  return <Suspense fallback={<div style={{ minHeight: fallbackHeight ? `${fallbackHeight}px` : '60vh' }} />}>{children}</Suspense>;
 }
 
 function LegacyPlayer() {

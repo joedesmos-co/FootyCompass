@@ -134,7 +134,7 @@ for (const candidate of CANDIDATES.resolved || []) {
   const birthRaw = clean(params.birth_date);
   if (candidate.birthDate) {
     const [year, month, day] = candidate.birthDate.split('-');
-    const match = box.match(/birth date and age\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i) || box.match(/birth date\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i);
+    const match = box.match(/birth date(?: and age)?[^}]*?\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i) || box.match(/birth date\s*\|[^}]*?\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i);
     if (!match && ALLOW_MISSING_INFOBOX_DOB) {
       // The Wikidata entity already matches the official squad DOB exactly.
       // Some infoboxes omit birth_date or use a template the parser cannot read.

@@ -113,7 +113,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **545 passed, 25 skipped, 0 failed** across 570 cases and five projects (4 workers, 4.9 minutes). Production build: **3,232/3,232 routes prerendered, 2,007 indexable**. Static audit: **0 errors, 0 warnings, 141,422 internal links, 0 missing, 228 external links, 0 duplicate titles/descriptions**. axe-core: **0 violations across the production and isolated design-lab surfaces**. The player statistics audit adds **1,156 tables and 14,078 season rows with 0 scope mismatches, 0 duplicate rows and 0 suspicious rows**; the squad identity audit covers **1,884 links with 0 errors and 11 reserve-team warnings**; the Connection Five validator covers **265 puzzles with 0 errors**. The commercial-safe build adds **2,468 routes / 2,007 indexable and 107,494 internal links with 0 errors**. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/site-audit-commercial-safe.json`, `qa/external-link-audit.json`, `qa/player-stats-audit.json`, `qa/squad-identity-audit.json`, `qa/connections-validation.json` and `qa/accessibility-audit.json` for machine-readable evidence.
+Latest full run: **560 passed, 25 skipped, 0 failed** across 585 cases and five projects (4 workers, 5.2 minutes). Production build: **3,232/3,232 routes prerendered, 2,015 indexable**. Static audit: **0 errors, 0 warnings, 141,442 internal links, 0 missing, 228 external links, 0 duplicate titles/descriptions**. axe-core: **0 violations across the production and isolated design-lab surfaces**; Lighthouse accessibility is **100** on home, player, club and My Club. The player statistics audit adds **1,167 tables and 14,187 season rows with 0 scope mismatches, 0 duplicate rows and 0 suspicious rows**; the squad identity audit covers **1,884 links with 0 errors and 11 reserve-team warnings**; the Connection Five validator covers **265 puzzles with 0 errors**. The commercial-safe build adds **2,476 routes / 2,015 indexable and 107,866 internal links with 0 errors**. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/site-audit-commercial-safe.json`, `qa/external-link-audit.json`, `qa/player-stats-audit.json`, `qa/squad-identity-audit.json`, `qa/connections-validation.json` and `qa/accessibility-audit.json` for machine-readable evidence.
 
 Expected skips:
 
@@ -156,3 +156,11 @@ The current screenshots are in `qa/screenshots/`. The build has been inspected d
 - Payment, accounts, advertising or consent flows (not present).
 - Pixel-diff visual regression (screenshots exist; no baseline comparison).
 - Large-scale external link monitoring.
+
+## Performance regression tests
+
+- Initial HTML contains no `rel="modulepreload"` tags.
+- A player profile requests at most one statistics shard.
+- Homepage layout shift is below 0.05 in Chromium.
+
+Lighthouse medians of three runs: home 93, player 92, club 89, players 91, My Club 93, XI 93, Daily 93. CLS is 0 on all seven surfaces. See `docs/PROJECT_CHAMPIONS_REPORT.md` and `qa/lighthouse-*.json`.

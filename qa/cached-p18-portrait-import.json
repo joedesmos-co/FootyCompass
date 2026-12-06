@@ -1,25 +1,13 @@
 {
-  "generatedAt": "2026-12-05T23:33:36.085Z",
+  "generatedAt": "2026-12-06T15:58:35.179Z",
   "candidates": 44,
-  "added": 2,
+  "added": 15,
   "rejected": [
     {
       "id": "michel-platini",
       "name": "Michel Platini",
       "reason": "licence GFDL 1.2",
       "image": "Michel Platini 2010 (cropped).jpg"
-    },
-    {
-      "id": "ayden-heaven",
-      "name": "Ayden Heaven",
-      "reason": "source too small",
-      "image": "Ayden Heaven 2025.png"
-    },
-    {
-      "id": "bart-verbruggen",
-      "name": "Bart Verbruggen",
-      "reason": "source too small",
-      "image": "Bart Verbruggen.png"
     },
     {
       "id": "facundo-mura",
@@ -32,12 +20,6 @@
       "name": "Gerard Martín",
       "reason": "source too small",
       "image": "2025 04 26 Final de la Copa del Rey - 54482387776 - Gerard Martín.jpg"
-    },
-    {
-      "id": "guglielmo-vicario",
-      "name": "Guglielmo Vicario",
-      "reason": "source too small",
-      "image": "Guglielmo Vicario.png"
     },
     {
       "id": "luca-zidane",
@@ -82,76 +64,16 @@
       "image": "UEFA Europa Conference League CSKA Sofia - Roma, 2021-12-09 (Kumbulla).jpg"
     },
     {
-      "id": "marcelino-nunez",
-      "name": "Marcelino Núñez",
-      "reason": "download HTTP 429",
-      "image": "Marcelino Nunez.png"
-    },
-    {
-      "id": "marcus-bettinelli",
-      "name": "Marcus Bettinelli",
-      "reason": "download HTTP 429",
-      "image": "Marcus Bettinelli 12-04-2014 1.jpg"
-    },
-    {
-      "id": "matt-targett",
-      "name": "Matt Targett",
-      "reason": "download HTTP 429",
-      "image": "Matt Targett v Augsburg 2017.jpg"
-    },
-    {
-      "id": "nicolo-savona",
-      "name": "Nicolò Savona",
-      "reason": "download HTTP 429",
-      "image": "Nicolò Savona.jpg"
-    },
-    {
-      "id": "orel-mangala",
-      "name": "Orel Mangala",
-      "reason": "download HTTP 429",
-      "image": "Orel mangala.jpg"
-    },
-    {
-      "id": "pablo-maffeo",
-      "name": "Pablo Maffeo",
-      "reason": "download HTTP 429",
-      "image": "Pablo maffeo.jpg"
-    },
-    {
-      "id": "paulo-gazzaniga",
-      "name": "Paulo Gazzaniga",
-      "reason": "download HTTP 429",
-      "image": "Paulo Gazzaniga - Audi-quattro-Cup (2015).jpg"
-    },
-    {
-      "id": "portu",
-      "name": "Portu",
-      "reason": "download HTTP 429",
-      "image": "Portu RSO.jpg"
-    },
-    {
       "id": "romaine-mundle",
       "name": "Romaine Mundle",
       "reason": "source too small",
       "image": "Romainemundlesafcplayerawards.jpg"
     },
     {
-      "id": "sandro-ramirez",
-      "name": "Sandro Ramírez",
-      "reason": "download HTTP 429",
-      "image": "Sandro Ramirez v Eibar 2014.jpg"
-    },
-    {
       "id": "santi-comesana",
       "name": "Santi Comesaña",
       "reason": "source too small",
       "image": "Real Valladolid - Rayo Vallecano 2019-01-05 47 (cropped) 2.jpg"
-    },
-    {
-      "id": "sepp-van-den-berg",
-      "name": "Sepp van den Berg",
-      "reason": "download HTTP 429",
-      "image": "Sepp van den berg-1545340900 (cropped).jpeg"
     },
     {
       "id": "wilson-isidor",
@@ -170,12 +92,6 @@
       "name": "Zian Flemming",
       "reason": "download HTTP 429",
       "image": "Zian Flemming with a fan.jpg"
-    },
-    {
-      "id": "jaidon-anthony",
-      "name": "Jaidon Anthony",
-      "reason": "download HTTP 429",
-      "image": "Jaidon Anthony 2020.png"
     },
     {
       "id": "ibrahim-osman",
@@ -250,10 +166,16 @@
       "image": "Jaka Bijol.jpg"
     },
     {
-      "id": "forest-luca-netz",
-      "name": "Luca Netz",
+      "id": "djordje-petrovic",
+      "name": "Djordje Petrovic",
       "reason": "download HTTP 429",
-      "image": "2022128153147 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0695 - B70I6806 (cropped).jpg"
+      "image": "Petrovic asse rcsa 2425.jpg"
+    },
+    {
+      "id": "town-sasa-lukic",
+      "name": "Sasa Lukic",
+      "reason": "download HTTP 429",
+      "image": "Saša Lukić with a fan 110502024 (cropped).jpg"
     }
   ]
 }

@@ -26,7 +26,7 @@ import {
   hasVerifiedData,
   per90,
 } from '../lib/playerStatsMeta.js';
-import { loadPlayerStats } from '../lib/playerStatsShards.js';
+import { getCachedPlayerStats, loadPlayerStats } from '../lib/playerStatsShards.js';
 import { loadPlayerExtract } from '../lib/playerExtracts.js';
 import { getPlayerCurrentClub } from '../lib/squads.js';
 import { getClubGuide } from '../content/articles.js';
@@ -161,8 +161,8 @@ export default function PlayerPage() {
   const corePlayer = getPlayer(id);
   const [basicPlayer, setBasicPlayer] = useState(null);
   const [loading, setLoading] = useState(!corePlayer);
-  const [stats, setStats] = useState(null);
-  const [statsLoading, setStatsLoading] = useState(true);
+  const [stats, setStats] = useState(() => getCachedPlayerStats(id));
+  const [statsLoading, setStatsLoading] = useState(() => !getCachedPlayerStats(id));
 
   useEffect(() => {
     if (corePlayer) return undefined;

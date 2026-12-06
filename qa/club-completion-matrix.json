@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:54:41.698Z",
+  "generatedAt": "2026-12-06T16:25:56.278Z",
   "rows": [
     {
       "clubId": "werder-bremen",
@@ -10,7 +10,7 @@
       "partial": 2,
       "basic": 26,
       "missingPortrait": 28,
-      "missingCareer": 27,
+      "missingCareer": 26,
       "missingStats": 27,
       "comprehensivePct": 22.2
     },
@@ -36,7 +36,7 @@
       "partial": 3,
       "basic": 23,
       "missingPortrait": 26,
-      "missingCareer": 24,
+      "missingCareer": 23,
       "missingStats": 23,
       "comprehensivePct": 21.2
     },
@@ -58,26 +58,26 @@
       "club": "VfB Stuttgart",
       "league": "Bundesliga",
       "squad": 33,
-      "comprehensive": 10,
-      "partial": 4,
+      "comprehensive": 11,
+      "partial": 3,
       "basic": 19,
       "missingPortrait": 22,
-      "missingCareer": 20,
+      "missingCareer": 19,
       "missingStats": 19,
-      "comprehensivePct": 30.3
+      "comprehensivePct": 33.3
     },
     {
       "clubId": "bayern-munich",
       "club": "Bayern Munich",
       "league": "Bundesliga",
       "squad": 32,
-      "comprehensive": 16,
-      "partial": 4,
+      "comprehensive": 17,
+      "partial": 3,
       "basic": 12,
       "missingPortrait": 15,
-      "missingCareer": 13,
+      "missingCareer": 12,
       "missingStats": 12,
-      "comprehensivePct": 50
+      "comprehensivePct": 53.1
     },
     {
       "clubId": "bayer-leverkusen",
@@ -136,26 +136,26 @@
       "club": "Las Palmas",
       "league": "La Liga",
       "squad": 38,
-      "comprehensive": 1,
-      "partial": 17,
+      "comprehensive": 2,
+      "partial": 16,
       "basic": 20,
-      "missingPortrait": 37,
+      "missingPortrait": 36,
       "missingCareer": 20,
       "missingStats": 9,
-      "comprehensivePct": 2.6
+      "comprehensivePct": 5.3
     },
     {
       "clubId": "getafe",
       "club": "Getafe",
       "league": "La Liga",
       "squad": 36,
-      "comprehensive": 10,
-      "partial": 11,
+      "comprehensive": 11,
+      "partial": 10,
       "basic": 15,
-      "missingPortrait": 26,
+      "missingPortrait": 25,
       "missingCareer": 16,
       "missingStats": 12,
-      "comprehensivePct": 27.8
+      "comprehensivePct": 30.6
     },
     {
       "clubId": "sevilla",
@@ -214,13 +214,13 @@
       "club": "Girona",
       "league": "La Liga",
       "squad": 34,
-      "comprehensive": 7,
-      "partial": 12,
+      "comprehensive": 9,
+      "partial": 10,
       "basic": 15,
-      "missingPortrait": 27,
+      "missingPortrait": 25,
       "missingCareer": 16,
       "missingStats": 7,
-      "comprehensivePct": 20.6
+      "comprehensivePct": 26.5
     },
     {
       "clubId": "real-betis-balompie",
@@ -253,13 +253,13 @@
       "club": "Valencia",
       "league": "La Liga",
       "squad": 33,
-      "comprehensive": 10,
-      "partial": 12,
+      "comprehensive": 11,
+      "partial": 11,
       "basic": 11,
-      "missingPortrait": 23,
-      "missingCareer": 14,
+      "missingPortrait": 22,
+      "missingCareer": 13,
       "missingStats": 4,
-      "comprehensivePct": 30.3
+      "comprehensivePct": 33.3
     },
     {
       "clubId": "leganes",
@@ -270,7 +270,7 @@
       "partial": 9,
       "basic": 16,
       "missingPortrait": 24,
-      "missingCareer": 19,
+      "missingCareer": 18,
       "missingStats": 7,
       "comprehensivePct": 21.9
     },
@@ -331,13 +331,13 @@
       "club": "Villarreal",
       "league": "La Liga",
       "squad": 31,
-      "comprehensive": 11,
-      "partial": 7,
+      "comprehensive": 12,
+      "partial": 6,
       "basic": 13,
       "missingPortrait": 19,
-      "missingCareer": 14,
+      "missingCareer": 13,
       "missingStats": 8,
-      "comprehensivePct": 35.5
+      "comprehensivePct": 38.7
     },
     {
       "clubId": "celta-vigo",
@@ -413,7 +413,7 @@
       "partial": 1,
       "basic": 23,
       "missingPortrait": 23,
-      "missingCareer": 24,
+      "missingCareer": 23,
       "missingStats": 24,
       "comprehensivePct": 17.2
     },
@@ -487,39 +487,39 @@
       "club": "Crystal Palace",
       "league": "Premier League",
       "squad": 35,
-      "comprehensive": 25,
-      "partial": 6,
+      "comprehensive": 26,
+      "partial": 5,
       "basic": 4,
       "missingPortrait": 9,
-      "missingCareer": 5,
+      "missingCareer": 4,
       "missingStats": 4,
-      "comprehensivePct": 71.4
+      "comprehensivePct": 74.3
     },
     {
       "clubId": "brighton",
       "club": "Brighton & Hove Albion",
       "league": "Premier League",
       "squad": 34,
-      "comprehensive": 20,
+      "comprehensive": 22,
       "partial": 9,
-      "basic": 5,
-      "missingPortrait": 13,
-      "missingCareer": 7,
-      "missingStats": 3,
-      "comprehensivePct": 58.8
+      "basic": 3,
+      "missingPortrait": 12,
+      "missingCareer": 3,
+      "missingStats": 2,
+      "comprehensivePct": 64.7
     },
     {
       "clubId": "hull-city-a",
       "club": "Hull City",
       "league": "Premier League",
       "squad": 34,
-      "comprehensive": 12,
-      "partial": 2,
-      "basic": 20,
-      "missingPortrait": 22,
-      "missingCareer": 20,
+      "comprehensive": 14,
+      "partial": 1,
+      "basic": 19,
+      "missingPortrait": 20,
+      "missingCareer": 19,
       "missingStats": 6,
-      "comprehensivePct": 35.3
+      "comprehensivePct": 41.2
     },
     {
       "clubId": "liverpool",
@@ -604,13 +604,13 @@
       "club": "Fulham",
       "league": "Premier League",
       "squad": 30,
-      "comprehensive": 21,
-      "partial": 2,
-      "basic": 7,
-      "missingPortrait": 8,
-      "missingCareer": 8,
+      "comprehensive": 23,
+      "partial": 1,
+      "basic": 6,
+      "missingPortrait": 7,
+      "missingCareer": 6,
       "missingStats": 5,
-      "comprehensivePct": 70
+      "comprehensivePct": 76.7
     },
     {
       "clubId": "newcastle-united",
@@ -644,10 +644,10 @@
       "league": "Premier League",
       "squad": 29,
       "comprehensive": 23,
-      "partial": 1,
-      "basic": 5,
+      "partial": 2,
+      "basic": 4,
       "missingPortrait": 6,
-      "missingCareer": 5,
+      "missingCareer": 4,
       "missingStats": 2,
       "comprehensivePct": 79.3
     },
@@ -656,65 +656,65 @@
       "club": "Brentford",
       "league": "Premier League",
       "squad": 29,
-      "comprehensive": 23,
-      "partial": 4,
-      "basic": 2,
-      "missingPortrait": 5,
-      "missingCareer": 3,
+      "comprehensive": 26,
+      "partial": 2,
+      "basic": 1,
+      "missingPortrait": 3,
+      "missingCareer": 1,
       "missingStats": 2,
-      "comprehensivePct": 79.3
+      "comprehensivePct": 89.7
     },
     {
       "clubId": "coventry-city",
       "club": "Coventry City",
       "league": "Premier League",
       "squad": 29,
-      "comprehensive": 19,
-      "partial": 9,
+      "comprehensive": 21,
+      "partial": 7,
       "basic": 1,
       "missingPortrait": 7,
-      "missingCareer": 3,
+      "missingCareer": 1,
       "missingStats": 1,
-      "comprehensivePct": 65.5
+      "comprehensivePct": 72.4
     },
     {
       "clubId": "ipswich-town",
       "club": "Ipswich Town",
       "league": "Premier League",
       "squad": 29,
-      "comprehensive": 19,
-      "partial": 3,
-      "basic": 7,
-      "missingPortrait": 10,
-      "missingCareer": 7,
+      "comprehensive": 20,
+      "partial": 4,
+      "basic": 5,
+      "missingPortrait": 9,
+      "missingCareer": 5,
       "missingStats": 1,
-      "comprehensivePct": 65.5
+      "comprehensivePct": 69
     },
     {
       "clubId": "leeds-united",
       "club": "Leeds United",
       "league": "Premier League",
       "squad": 29,
-      "comprehensive": 18,
-      "partial": 5,
+      "comprehensive": 19,
+      "partial": 4,
       "basic": 6,
       "missingPortrait": 10,
-      "missingCareer": 7,
+      "missingCareer": 6,
       "missingStats": 6,
-      "comprehensivePct": 62.1
+      "comprehensivePct": 65.5
     },
     {
       "clubId": "manchester-city",
       "club": "Manchester City",
       "league": "Premier League",
       "squad": 28,
-      "comprehensive": 22,
-      "partial": 4,
+      "comprehensive": 23,
+      "partial": 3,
       "basic": 2,
-      "missingPortrait": 6,
+      "missingPortrait": 5,
       "missingCareer": 2,
       "missingStats": 2,
-      "comprehensivePct": 78.6
+      "comprehensivePct": 82.1
     },
     {
       "clubId": "everton",
@@ -725,7 +725,7 @@
       "partial": 5,
       "basic": 4,
       "missingPortrait": 9,
-      "missingCareer": 5,
+      "missingCareer": 4,
       "missingStats": 4,
       "comprehensivePct": 64
     },
@@ -734,13 +734,13 @@
       "club": "Nottingham Forest",
       "league": "Premier League",
       "squad": 24,
-      "comprehensive": 19,
-      "partial": 5,
+      "comprehensive": 23,
+      "partial": 1,
       "basic": 0,
-      "missingPortrait": 3,
-      "missingCareer": 4,
+      "missingPortrait": 1,
+      "missingCareer": 0,
       "missingStats": 0,
-      "comprehensivePct": 79.2
+      "comprehensivePct": 95.8
     },
     {
       "clubId": "juventus",

@@ -45,19 +45,19 @@ It is not a claim that the whole page is cleared: Wikipedia text remains CC BY-S
 
 | Field | Previous checkpoint (`4580830`) | Current checkpoint |
 |---|---:|---:|
-| Core players | 1,176 | 1,338 |
-| Identity | 1,176 | 1,338 |
-| Nationality | 1,171 | 1,338 |
-| Position | 1,176 | 1,338 |
-| Birth date/year | 1,176 | 1,338 |
-| At least one dated senior spell | 1,054 | 1,309 |
-| Statistics table or overlay | 1,086 | 1,283 |
-| Accepted portrait | 953 | 1,077 |
-| Attributed source biography | 741 | 1,336 |
+| Core players | 1,176 | 1,346 |
+| Identity | 1,176 | 1,346 |
+| Nationality | 1,171 | 1,346 |
+| Position | 1,176 | 1,346 |
+| Birth date/year | 1,176 | 1,346 |
+| At least one dated senior spell | 1,054 | 1,338 |
+| Statistics table or overlay | 1,086 | 1,291 |
+| Accepted portrait | 953 | 1,092 |
+| Attributed source biography | 741 | 1,338 |
 | Honours recorded | 218 | 218 |
-| Official overlay | 689 | 802 |
-| Basic identities | 924 | 764 |
-| Comprehensive (current definition) | 824 | 1,037 |
+| Official overlay | 689 | 809 |
+| Basic identities | 924 | 756 |
+| Comprehensive (current definition) | 824 | 1,060 |
 
 The previous checkpoint has been recalculated from its committed data using the current one-spell definition. Its old published figure of 747 used a two-spell career rule and is not comparable.
 
@@ -66,16 +66,16 @@ The previous checkpoint has been recalculated from its committed data using the 
 | Change | Players |
 |---|---:|
 | Previous core | 1,176 |
-| Wikipedia infobox promotions | +161 |
+| Wikipedia infobox promotions | +169 |
 | Manual Antonín Kinský record | +1 |
-| Current core | **1,338** |
+| Current core | **1,346** |
 
 | Change | Players |
 |---|---:|
 | Previous basic identities | 924 |
-| Promoted to core | -162 |
+| Promoted to core | -170 |
 | New basic identities created for namesake fixes (Nicolas Pépé, Zico Buurmeester) | +2 |
-| Current basic identities | **764** |
+| Current basic identities | **756** |
 
 Total navigable records: **2,102** (previous 2,100; +2 new basic identities).
 
@@ -85,15 +85,15 @@ The two new basic identities are intentional. Pepe (Villarreal) and Zico (Legan�
 
 - Previous published comprehensive: **747**.
 - Previous checkpoint under the current one-spell rule: **824** (+77 from classification alone).
-- Current comprehensive: **1,037**.
-- Comparable new-data gain: **213** comprehensive profiles.
-- Gain versus the old published figure: **290**, but only the 213 figure is a like-for-like data improvement.
+- Current comprehensive: **1,060**.
+- Comparable new-data gain: **236** comprehensive profiles.
+- Gain versus the old published figure: **313**, but only the 236 figure is a like-for-like data improvement.
 
 The main current constraints are portrait availability and source depth, not the classification rule.
 
 ## 5. Commercial-safe coverage
 
-The development build currently has **1,037** comprehensive profiles. Removing review-status official overlays and official squads leaves **967** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
+The development build currently has **1,060** comprehensive profiles. Removing review-status official overlays and official squads leaves **989** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
 
 The safe build still contains Wikipedia/Wikidata/OpenFootball content and per-file Commons images. It does not contain official squad imports or official overlay source references.
 
