@@ -1,0 +1,107 @@
+# Stable profile definitions and coverage
+
+Generated: 2026-12-05  
+Status: development checkpoint. These definitions replace the informal labels used in earlier campaign reports.
+
+## 1. Definitions
+
+### Identity record
+A named player or club with a source link or Wikidata QID. An identity record does not imply a complete career, statistics or a portrait.
+
+### Basic identity
+A current-squad identity imported from an official roster. It normally has a club, position and nationality, but no dated senior career, no independent statistics table and no accepted portrait. A basic identity may carry an official season overlay where one was mapped.
+
+### Substantive profile
+A core player or club record with enough independent content to be useful without pretending to be complete.
+
+- Player substantive: identity + at least one dated senior spell or a documented career context.
+- Club substantive (campaign definition): identity + route + recorded location + at least one of: verified squad, league-season records, honours, original guide, curated legends, stadium photograph, or a structured source-history profile with founded year, stadium, competition and at least one player.
+
+The stricter club audit additionally requires a structured squad, league-season or honour block rather than only a source-history profile.
+
+### Comprehensive profile
+A core player record with all of:
+
+1. Verified identity (QID or validated source identity).
+2. Nationality.
+3. Position.
+4. Birth date or birth year.
+5. At least one dated senior spell.
+6. A statistics table or a mapped official overlay.
+7. An accepted portrait.
+
+Biography and honours are **not** required for the comprehensive label; they are reported separately as field coverage. One dated senior spell is sufficient. A one-club career is legitimate.
+
+### Commercially eligible comprehensive profile
+A comprehensive profile whose statistics, career data, club context and portrait use only cleared sources. It excludes:
+
+- review-status official league/club overlays;
+- official current-squad imports without written redistribution permission;
+- any image without an accepted per-file licence.
+
+It is not a claim that the whole page is cleared: Wikipedia text remains CC BY-SA, and personality/trademark rights remain separate.
+
+## 2. Field-level coverage
+
+| Field | Previous checkpoint (`4580830`) | Current checkpoint |
+|---|---:|---:|
+| Core players | 1,176 | 1,338 |
+| Identity | 1,176 | 1,338 |
+| Nationality | 1,171 | 1,338 |
+| Position | 1,176 | 1,338 |
+| Birth date/year | 1,176 | 1,338 |
+| At least one dated senior spell | 1,054 | 1,309 |
+| Statistics table or overlay | 1,086 | 1,283 |
+| Accepted portrait | 953 | 1,077 |
+| Attributed source biography | 741 | 1,336 |
+| Honours recorded | 218 | 218 |
+| Official overlay | 689 | 802 |
+| Basic identities | 924 | 764 |
+| Comprehensive (current definition) | 824 | 1,037 |
+
+The previous checkpoint has been recalculated from its committed data using the current one-spell definition. Its old published figure of 747 used a two-spell career rule and is not comparable.
+
+## 3. Reconciliation of the player universe
+
+| Change | Players |
+|---|---:|
+| Previous core | 1,176 |
+| Wikipedia infobox promotions | +161 |
+| Manual Antonín Kinský record | +1 |
+| Current core | **1,338** |
+
+| Change | Players |
+|---|---:|
+| Previous basic identities | 924 |
+| Promoted to core | -162 |
+| New basic identities created for namesake fixes (Nicolas Pépé, Zico Buurmeester) | +2 |
+| Current basic identities | **764** |
+
+Total navigable records: **2,102** (previous 2,100; +2 new basic identities).
+
+The two new basic identities are intentional. Pepe (Villarreal) and Zico (Leganés) were previously linked to retired namesakes. They are now separate current-player records; the retired Pepe and Zico remain core records.
+
+## 4. Data versus classification
+
+- Previous published comprehensive: **747**.
+- Previous checkpoint under the current one-spell rule: **824** (+77 from classification alone).
+- Current comprehensive: **1,037**.
+- Comparable new-data gain: **213** comprehensive profiles.
+- Gain versus the old published figure: **290**, but only the 213 figure is a like-for-like data improvement.
+
+The main current constraints are portrait availability and source depth, not the classification rule.
+
+## 5. Commercial-safe coverage
+
+The development build currently has **1,037** comprehensive profiles. Removing review-status official overlays and official squads leaves **967** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
+
+The safe build still contains Wikipedia/Wikidata/OpenFootball content and per-file Commons images. It does not contain official squad imports or official overlay source references.
+
+## 6. Rules for future reports
+
+1. Report the definition next to the number.
+2. Never compare a one-spell count with a two-spell count without recalculating.
+3. Report field coverage separately from the composite label.
+4. Keep development and commercial-safe comprehensive counts separate.
+5. A navigable identity is not a complete profile.
+6. A portrait must pass identity and licence review; namesake and non-portrait images are rejected.

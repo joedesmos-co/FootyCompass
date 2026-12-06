@@ -1,13 +1,25 @@
 {
-  "generatedAt": "2026-12-05T20:02:27.238Z",
-  "candidates": 66,
-  "added": 0,
+  "generatedAt": "2026-12-05T23:33:36.085Z",
+  "candidates": 44,
+  "added": 2,
   "rejected": [
+    {
+      "id": "michel-platini",
+      "name": "Michel Platini",
+      "reason": "licence GFDL 1.2",
+      "image": "Michel Platini 2010 (cropped).jpg"
+    },
     {
       "id": "ayden-heaven",
       "name": "Ayden Heaven",
       "reason": "source too small",
       "image": "Ayden Heaven 2025.png"
+    },
+    {
+      "id": "bart-verbruggen",
+      "name": "Bart Verbruggen",
+      "reason": "source too small",
+      "image": "Bart Verbruggen.png"
     },
     {
       "id": "facundo-mura",
@@ -16,16 +28,16 @@
       "image": "Facundo Mura.jpg"
     },
     {
+      "id": "gerard-martin",
+      "name": "Gerard Martín",
+      "reason": "source too small",
+      "image": "2025 04 26 Final de la Copa del Rey - 54482387776 - Gerard Martín.jpg"
+    },
+    {
       "id": "guglielmo-vicario",
       "name": "Guglielmo Vicario",
       "reason": "source too small",
       "image": "Guglielmo Vicario.png"
-    },
-    {
-      "id": "joao-pedro",
-      "name": "João Pedro",
-      "reason": "source too small",
-      "image": "João Pedro, 2025 FIFA Club World Cup final (54654843615).jpg"
     },
     {
       "id": "luca-zidane",
@@ -46,100 +58,10 @@
       "image": "Wales-Switzerland match at Euro 2020 in Baku (cropped).jpg"
     },
     {
-      "id": "nikola-katic",
-      "name": "Nikola Katić",
-      "reason": "download HTTP 429",
-      "image": "SM-Rangers18 (16).jpg"
-    },
-    {
-      "id": "nikola-milenkovic",
-      "name": "Nikola Milenković",
-      "reason": "download HTTP 429",
-      "image": "Nikola Milenković 2018.jpg"
-    },
-    {
-      "id": "ozan-kabak",
-      "name": "Ozan Kabak",
-      "reason": "download HTTP 429",
-      "image": "Ozan kabak.jpg"
-    },
-    {
-      "id": "raul-de-tomas",
-      "name": "Raúl de Tomás",
-      "reason": "download HTTP 429",
-      "image": "Raul de Tomas 2019.png"
-    },
-    {
       "id": "stole-dimitrievski",
       "name": "Stole Dimitrievski",
       "reason": "source too small",
       "image": "Real Valladolid - Rayo Vallecano 2019-01-05 51 (cropped).jpg"
-    },
-    {
-      "id": "teddy-boulhendi",
-      "name": "Teddy Boulhendi",
-      "reason": "download HTTP 429",
-      "image": "Boulhendi asse ogcn 2425.png"
-    },
-    {
-      "id": "timothy-chandler",
-      "name": "Timothy Chandler",
-      "reason": "download HTTP 429",
-      "image": "2022128151252 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0380 - B70I6491 (Timothy Chandler cropped).jpg"
-    },
-    {
-      "id": "tobias-sippel",
-      "name": "Tobias Sippel",
-      "reason": "download HTTP 429",
-      "image": "Tobias Sippel1112.jpg"
-    },
-    {
-      "id": "vladyslav-vanat",
-      "name": "Vladyslav Vanat",
-      "reason": "download HTTP 429",
-      "image": "Владислав Ванат. 1 вересня 2024 року — 1555370 (cropped).jpg"
-    },
-    {
-      "id": "andoni-gorosabel",
-      "name": "Andoni Gorosabel",
-      "reason": "download HTTP 429",
-      "image": "Gorosabel.jpg"
-    },
-    {
-      "id": "chidera-ejuke",
-      "name": "Chidera Ejuke",
-      "reason": "download HTTP 429",
-      "image": "Chidera Ejuke in 2021.jpg"
-    },
-    {
-      "id": "christian-walton",
-      "name": "Christian Walton",
-      "reason": "download HTTP 429",
-      "image": "Christian Walton 121223.jpg"
-    },
-    {
-      "id": "dan-bentley",
-      "name": "Dan Bentley",
-      "reason": "download HTTP 429",
-      "image": "Daniel Bentley 28-01-2017 1.jpg"
-    },
-    {
-      "id": "dara-o-shea",
-      "name": "Dara O'Shea",
-      "reason": "download HTTP 429",
-      "image": "Dara Oshea 2020.jpg"
-    },
-    {
-      "id": "david-button",
-      "name": "David Button",
-      "reason": "download HTTP 429",
-      "image": "David Button Spurs 2010 (cropped).jpg"
-    },
-    {
-      "id": "david-hancko",
-      "name": "Dávid Hancko",
-      "reason": "download HTTP 429",
-      "image": "Dávid Hancko.jpg"
     },
     {
       "id": "fran-beltran",
@@ -148,46 +70,10 @@
       "image": "“Siempre hay que soñar y vuestras gestas nos hacen ir soñando, soñando, soñando…” 01 (cropped).jpg"
     },
     {
-      "id": "hugo-sotelo",
-      "name": "Hugo Sotelo",
-      "reason": "download HTTP 429",
-      "image": "Hugo Sotelo (cropped).png"
-    },
-    {
-      "id": "james-hill",
-      "name": "James Hill",
-      "reason": "download HTTP 429",
-      "image": "James Hill 2022.jpg"
-    },
-    {
-      "id": "jon-aramburu",
-      "name": "Jon Aramburu",
-      "reason": "download HTTP 429",
-      "image": "Jon Mikel Aranburu.jpg"
-    },
-    {
-      "id": "jon-martin",
-      "name": "Jon Martín",
-      "reason": "download HTTP 429",
-      "image": "Jon Martin Vicente.jpg"
-    },
-    {
-      "id": "jon-pacheco",
-      "name": "Jon Pacheco",
-      "reason": "download HTTP 429",
-      "image": "J pacheco.jpg"
-    },
-    {
       "id": "julian-araujo",
       "name": "Julián Araujo",
       "reason": "licence Attribution",
       "image": "D'esquerra a dreta, Julián Araujo i Marc Casadó, jugadors del FCBarcelona durant la gira de pretemporada a EUA. (05-08-2024) (cropped2).jpg"
-    },
-    {
-      "id": "kaine-kesler-hayden",
-      "name": "Kaine Kesler-Hayden",
-      "reason": "download HTTP 429",
-      "image": "Kaide Kesler Hayden.png"
     },
     {
       "id": "marash-kumbulla",
@@ -262,12 +148,6 @@
       "image": "Real Valladolid - Rayo Vallecano 2019-01-05 47 (cropped) 2.jpg"
     },
     {
-      "id": "sebastian-caceres",
-      "name": "Sebastián Cáceres",
-      "reason": "download HTTP 429",
-      "image": "Sebastián Cáceres.jpg"
-    },
-    {
       "id": "sepp-van-den-berg",
       "name": "Sepp van den Berg",
       "reason": "download HTTP 429",
@@ -292,12 +172,6 @@
       "image": "Zian Flemming with a fan.jpg"
     },
     {
-      "id": "alex-toth",
-      "name": "Alex Tóth",
-      "reason": "licence Attribution",
-      "image": "Tothtur.jpg"
-    },
-    {
       "id": "jaidon-anthony",
       "name": "Jaidon Anthony",
       "reason": "download HTTP 429",
@@ -316,12 +190,6 @@
       "image": "Doncaster Rovers v Harrogate Town (25th January 2025) 013.jpg"
     },
     {
-      "id": "jaydee-canvot",
-      "name": "Jaydee Canvot",
-      "reason": "download HTTP 429",
-      "image": "Canvot asse tfc 2425.png"
-    },
-    {
       "id": "rodrigo-muniz",
       "name": "Rodrigo Muniz",
       "reason": "download HTTP 429",
@@ -334,40 +202,10 @@
       "image": "Lewis Koumas.png"
     },
     {
-      "id": "trai-hume",
-      "name": "Trai Hume",
-      "reason": "source too small",
-      "image": "Traihumesafcawards.jpg"
-    },
-    {
-      "id": "chris-rigg",
-      "name": "Chris Rigg",
-      "reason": "source too small",
-      "image": "Chrisriggsafcplayerawards.jpg"
-    },
-    {
       "id": "habib-diarra",
       "name": "Habib Diarra",
       "reason": "download HTTP 429",
       "image": "Habib Diarra France v Senegal 16 June 2026-477.jpg"
-    },
-    {
-      "id": "costa",
-      "name": "Costa",
-      "reason": "download HTTP 429",
-      "image": "Logan Costa.jpg"
-    },
-    {
-      "id": "c-rivero",
-      "name": "C.rivero",
-      "reason": "download HTTP 429",
-      "image": "Cristian Rivero 2021.png"
-    },
-    {
-      "id": "sazonov",
-      "name": "Sazonov",
-      "reason": "download HTTP 429",
-      "image": "Saba Sazonov 2022.jpg"
     },
     {
       "id": "boselli",
@@ -398,6 +236,24 @@
       "name": "Riquelme",
       "reason": "download HTTP 429",
       "image": "Rodrigo Riquelme 2020.png"
+    },
+    {
+      "id": "charly-alcaraz",
+      "name": "Charly Alcaraz",
+      "reason": "source too small",
+      "image": "Charly Alcaraz (cropped).jpg"
+    },
+    {
+      "id": "united-jaka-bijol",
+      "name": "Jaka Bijol",
+      "reason": "download HTTP 429",
+      "image": "Jaka Bijol.jpg"
+    },
+    {
+      "id": "forest-luca-netz",
+      "name": "Luca Netz",
+      "reason": "download HTTP 429",
+      "image": "2022128153147 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0695 - B70I6806 (cropped).jpg"
     }
   ]
 }

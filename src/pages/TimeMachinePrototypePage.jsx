@@ -7,6 +7,7 @@ import useDesignLabReady from '../design-lab/useDesignLabReady.js';
 import { getClubGuide } from '../content/articles.js';
 import { timeMachineClubs, loadTimeMachineClub } from '../lib/experienceData.js';
 import clubExtractIndex from '../data/clubExtractIndex.json';
+import featuredSeasons from '../data/featuredSeasons.json';
 import { loadClubExtract } from '../lib/clubExtracts.js';
 import styles from '../styles/timeMachine.module.css';
 
@@ -99,6 +100,14 @@ export default function TimeMachinePrototypePage() {
     setParams(next, { replace: true });
     setSeasonLabel(label);
   }
+  function chooseFeatured(item) {
+    const next = new URLSearchParams(params);
+    next.set('club', item.clubId);
+    next.set('season', item.season);
+    setParams(next, { replace: true });
+    setClubId(item.clubId);
+    setSeasonLabel(item.season);
+  }
 
   return (
     <div className={styles.page}>
@@ -123,6 +132,11 @@ export default function TimeMachinePrototypePage() {
             </div>
             <span className={styles.controlNote}>{seasons.length} mapped seasons · OpenFootball CC0</span>
           </div>
+        </section>
+
+        <section className={styles.featured} aria-label="Featured historical seasons">
+          <div className={styles.featuredHead}><div><span className={styles.kicker}>Deep dives</span><h2>Seasons that changed the story.</h2></div><p>Curated demonstrations. Match records come from OpenFootball; the context is original copy with sources listed in the data file.</p></div>
+          <div className={styles.featuredGrid}>{featuredSeasons.seasons.map((item) => <button key={item.id} type="button" className={item.clubId === clubId && item.season === season?.season ? styles.featuredCardActive : styles.featuredCard} onClick={() => chooseFeatured(item)}><span className={styles.featuredKicker}>{item.clubName} · {item.season}</span><strong>{item.title}</strong><small>{item.manager} · {item.achievement}</small><p>{item.summary}</p><span className={styles.featuredAction}>{item.clubId === clubId && item.season === season?.season ? 'Viewing this season' : 'Open this season →'}</span></button>)}</div>
         </section>
 
         {club && season ? (

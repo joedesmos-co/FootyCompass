@@ -125,7 +125,7 @@ for (const a of players) {
         b: { id: b.id, name: b.name, nationality: b.nationality, role: b.role, portrait: BOOLEAN_PORTRAIT(b.id), clubs: [...new Set((b.spells || []).map((spell) => spell.clubName))].slice(0, 6) },
         options,
         correctId: bridge.candidate.id,
-        explanation: `${bridge.candidate.name} ${bridge.label} with ${a.name} (${bridge.aLink}) and ${b.name} (${bridge.bLink}).`,
+        explanation: bridge.type === 'teammate' ? `${bridge.candidate.name} played with ${a.name} at ${bridge.aLink} and with ${b.name} at ${bridge.bLink}. ${a.name} and ${b.name} never overlapped at the same club.` : bridge.type === 'international' ? `${bridge.candidate.name} shared a senior national-team squad with ${a.name} and ${b.name}. The link is international, not a club-teammate claim.` : `${bridge.candidate.name} represented ${bridge.aLink} with ${a.name} and ${bridge.bLink} with ${b.name}. This is a shared former-club link, not a claim that all three were teammates at the same time.`,
       });
       if (puzzles.length >= 300) break;
     }
@@ -139,5 +139,9 @@ function BOOLEAN_PORTRAIT(id) {
   return PORTRAITS.players?.[id]?.file || null;
 }
 
-fs.writeFileSync(OUT, `${JSON.stringify({ generatedAt: new Date().toISOString(), note: 'Validated two-step teammate connections. A and B never overlapped; the bridge overlapped with both. Each distractor does not connect both.', puzzles }, null, 2)}\n`);
+const ranked = [...puzzles].sort((a, b) => ((byId.get(b.correctId)?.honours || []).length - (byId.get(a.correctId)?.honours || []).length) || a.id.localeCompare(b.id));
+ranked.forEach((puzzle, index) => {
+  puzzle.difficulty = index < ranked.length / 3 ? 'easy' : index < (ranked.length * 2) / 3 ? 'normal' : 'hard';
+});
+fs.writeFileSync(OUT, `${JSON.stringify({ generatedAt: new Date().toISOString(), note: 'Validated two-step connections. A and B never overlapped; the bridge overlapped with both. Each distractor does not connect both. Difficulty is relative within this pool.', puzzles }, null, 2)}\n`);
 console.log({ puzzles: puzzles.length, sample: puzzles.slice(0, 3).map((puzzle) => `${puzzle.a.name} ↔ ${puzzle.b.name} via ${puzzle.options.find((option) => option.correct)?.name}`) });

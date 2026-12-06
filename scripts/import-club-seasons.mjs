@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 
 const DATASET = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
-const SEASONS = ['2025-26', '2024-25', '2023-24', '2022-23', '2021-22', '2020-21', '2019-20', '2018-19', '2017-18', '2016-17'];
+const SEASONS = ['2025-26', '2024-25', '2023-24', '2022-23', '2021-22', '2020-21', '2019-20', '2018-19', '2017-18', '2016-17', '2015-16', '2014-15', '2013-14', '2012-13', '2011-12', '2010-11'];
 const LEAGUES = [
   { code: 'en.1', id: 'premier-league', name: 'Premier League' },
   { code: 'es.1', id: 'la-liga', name: 'La Liga' },
@@ -25,6 +25,16 @@ const LEAGUES = [
   { code: 'de.2', id: '2-bundesliga', name: '2. Bundesliga' },
   { code: 'it.2', id: 'serie-b', name: 'Serie B' },
   { code: 'fr.2', id: 'ligue-2', name: 'Ligue 2' },
+  { code: 'at.1', id: 'austrian-bundesliga', name: 'Austrian Bundesliga' },
+  { code: 'be.1', id: 'belgian-pro-league', name: 'Belgian Pro League' },
+  { code: 'gr.1', id: 'super-league-greece', name: 'Super League Greece' },
+  { code: 'en.3', id: 'efl-league-one', name: 'EFL League One' },
+  { code: 'en.4', id: 'efl-league-two', name: 'EFL League Two' },
+  { code: 'at.2', id: 'austrian-2-liga', name: 'Austrian 2. Liga' },
+  { code: 'au.1', id: 'a-league', name: 'A-League' },
+  { code: 'dz.1', id: 'algerian-ligue-1', name: 'Algerian Ligue 1' },
+  { code: 'eg.1', id: 'egyptian-premier-league', name: 'Egyptian Premier League' },
+  { code: 'ma.1', id: 'botola-pro', name: 'Botola Pro' },
 ];
 
 // Published points deductions that are not present in the match files. The

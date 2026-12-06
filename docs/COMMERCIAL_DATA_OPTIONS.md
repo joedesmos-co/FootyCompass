@@ -16,7 +16,7 @@ Status: **commercial release remains blocked**; no provider was purchased and no
 | Bundesliga / Ligue 1 / Serie A pages | 21 squads | **Review; no written redistribution permission** |
 | Official club pages | Inter Miami and selected basic identities | **Review; no written redistribution permission** |
 
-The audit currently flags **1,053 source entries** for review: 993 official statistical or squad sources and 60 official squad sources. The commercial-safe build removes those imports, not just the labels. The private-beta snapshot retains **788 official overlays**, **1,145 Wikipedia career tables**, **1,036 accepted portraits**, **782 basic squad identities** and **60 dated squads**.
+The audit currently flags **1,053 source entries** for review: 993 official statistical or squad sources and 60 official squad sources. The commercial-safe build removes those imports, not just the labels. The private-beta snapshot retains **802 official overlays**, **1,156 Wikipedia career tables**, **1,077 accepted portraits**, **764 basic squad identities** and **60 dated squads**.
 
 ## Provider comparison
 
@@ -141,9 +141,9 @@ Sportmonks Growth is the closest functional replacement for the current 12-leagu
 
 The current safe build is produced from the same code and data, with every review-status import removed. It proves the site can still function without official league/club material:
 
-- **2,421 routes / 1,921 indexable**.
-- Withheld: **983 overlay records, 60 official squads, 782 basic identities and 993 official stat sources**.
-- Retained: **1,320 core profiles, 1,036 portraits, 1,145 Wikipedia career tables, 825 player source biographies and 468 club source summaries**.
+- **2,468 routes / 2,007 indexable**.
+- Withheld: **983 overlay records, 60 official squads, 764 basic identities and 993 official stat sources**.
+- Retained: **1,338 core profiles, 1,077 portraits, 1,156 Wikipedia career tables, 1,336 player source biographies and 468 club source summaries**.
 
 - Core profiles, Wikipedia career tables, portraits, clubs, games and the XI builder remain.
 - Official overlays, current squads and basic identities are withheld.

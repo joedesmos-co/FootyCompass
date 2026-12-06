@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T22:03:19.225Z",
+  "generatedAt": "2026-12-06T02:54:29.038Z",
   "datasetRetrievedAt": "2026-12-05",
   "totals": {
-    "players": 1320,
-    "withStatistics": 1145,
-    "withoutStatistics": 175,
-    "withOfficialOverlay": 788,
-    "withInternational": 642,
-    "seasonRows": 13990,
-    "withAssists": 524,
-    "withMinutes": 666,
+    "players": 1338,
+    "withStatistics": 1156,
+    "withoutStatistics": 182,
+    "withOfficialOverlay": 802,
+    "withInternational": 645,
+    "seasonRows": 14078,
+    "withAssists": 532,
+    "withMinutes": 674,
     "verifiedCurrentPlayers": 1884
   },
   "missing": [
@@ -886,6 +886,41 @@
     {
       "id": "morante",
       "name": "Morante",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "united-harry-maguire",
+      "name": "Harry Maguire",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "united-jaka-bijol",
+      "name": "Jaka Bijol",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "palace-dario-osorio",
+      "name": "Darío Osorio",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "united-benjamin-sesko",
+      "name": "Benjamin Sesko",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "united-tynan-thompson",
+      "name": "Tynan Thompson",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "villa-brian-madjo",
+      "name": "Brian Madjo",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "forest-luca-netz",
+      "name": "Luca Netz",
       "reason": "No compatible career table"
     }
   ],
@@ -1821,6 +1856,13 @@
       "latestSeason": "2026–27",
       "latestSeasonClub": "fluminense",
       "datasetLastClub": "betis-infobox"
+    },
+    {
+      "id": "united-vakhtang-salia",
+      "name": "Vakhtang Salia",
+      "latestSeason": "2025",
+      "latestSeasonClub": "dinamo-tbilisi-infobox",
+      "datasetLastClub": "newcastle-united"
     }
   ],
   "currentClubMismatches": [
@@ -2159,6 +2201,12 @@
       "name": "N. Deossa",
       "verifiedCurrentClub": "real-betis-balompie",
       "latestSeasonClub": "betis-infobox"
+    },
+    {
+      "id": "united-vakhtang-salia",
+      "name": "Vakhtang Salia",
+      "verifiedCurrentClub": "newcastle-united",
+      "latestSeasonClub": "dinamo-tbilisi-infobox"
     }
   ],
   "duplicateRows": [],
@@ -7095,6 +7143,66 @@
       "totalApps": 10,
       "totalGoals": 0,
       "source": "pl-squad-tottenham-hotspur-antonin-kinsky"
+    },
+    {
+      "id": "sven-botman",
+      "name": "Sven Botman",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 1,
+      "totalApps": 8,
+      "totalGoals": 1,
+      "source": "pl-squad-newcastle-united-sven-botman"
+    },
+    {
+      "id": "nico-gonzalez",
+      "name": "Nico González",
+      "season": "2026–27",
+      "componentApps": 11,
+      "componentGoals": 0,
+      "totalApps": 10,
+      "totalGoals": 0,
+      "source": "pl-squad-newcastle-united-nico-gonzalez"
+    },
+    {
+      "id": "yehor-yarmoliuk",
+      "name": "Yehor Yarmolyuk",
+      "season": "2026–27",
+      "componentApps": 12,
+      "componentGoals": 1,
+      "totalApps": 8,
+      "totalGoals": 1,
+      "source": "pl-squad-brentford-yehor-yarmoliuk"
+    },
+    {
+      "id": "emmanuel-emegha",
+      "name": "Emmanuel Emegha",
+      "season": "2026–27",
+      "componentApps": 5,
+      "componentGoals": 3,
+      "totalApps": 6,
+      "totalGoals": 4,
+      "source": "pl-squad-chelsea-emmanuel-emegha"
+    },
+    {
+      "id": "vitalii-mykolenko",
+      "name": "Vitalii Mykolenko",
+      "season": "2026–27",
+      "componentApps": 14,
+      "componentGoals": 0,
+      "totalApps": 7,
+      "totalGoals": 0,
+      "source": "pl-squad-everton-vitalii-mykolenko"
+    },
+    {
+      "id": "charly-alcaraz",
+      "name": "Charly Alcaraz",
+      "season": "2026–27",
+      "componentApps": 10,
+      "componentGoals": 1,
+      "totalApps": 7,
+      "totalGoals": 1,
+      "source": "pl-squad-everton-charly-alcaraz"
     }
   ],
   "officialOverlays": [
@@ -13097,6 +13205,70 @@
     {
       "id": "antonin-kinsky",
       "name": "Antonín Kinský",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "sven-botman",
+      "name": "Sven Botman",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "amar-dedic",
+      "name": "Amar Dedić",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "nico-gonzalez",
+      "name": "Nico González",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "lukas-hornicek",
+      "name": "Lukáš Horníček",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "yehor-yarmoliuk",
+      "name": "Yehor Yarmolyuk",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "emmanuel-emegha",
+      "name": "Emmanuel Emegha",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "vitalii-mykolenko",
+      "name": "Vitalii Mykolenko",
+      "seasons": [
+        "2026–27"
+      ],
+      "career": []
+    },
+    {
+      "id": "charly-alcaraz",
+      "name": "Charly Alcaraz",
       "seasons": [
         "2026–27"
       ],

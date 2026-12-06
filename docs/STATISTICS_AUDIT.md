@@ -1,29 +1,29 @@
 # Player statistics audit
 
-Generated: 2026-12-05T22:03:19.225Z
+Generated: 2026-12-06T02:54:29.038Z
 
 ## Totals
 
-- Players: **1320**
-- With statistics: **1145**
-- Without statistics: **175**
-- With official verification overlay: **788**
-- With international totals: **642**
-- Season rows: **13990**
-- Players with verified assists in an overlay: **524**
-- Players with verified minutes in an overlay: **666**
+- Players: **1338**
+- With statistics: **1156**
+- Without statistics: **182**
+- With official verification overlay: **802**
+- With international totals: **645**
+- Season rows: **14078**
+- Players with verified assists in an overlay: **532**
+- Players with verified minutes in an overlay: **674**
 - Verified current players in imported squads: **1884**
 
 ## Findings
 
-- Missing statistics: 175
+- Missing statistics: 182
 - Scope mismatches (sum of components vs source total): 0
-- Latest-season club vs dataset last-club differences: 133
-- Verified current club vs latest-season club differences: 56
+- Latest-season club vs dataset last-club differences: 134
+- Verified current club vs latest-season club differences: 57
 - Duplicate season+club keys: 0
 - Same season+club split across competitions (quarantined as separate rows): 4
 - Suspicious rows (goals with zero appearances): 0
-- Verified league overlays that no longer sum to the source all-club total: 489
+- Verified league overlays that no longer sum to the source all-club total: 495
 
 The scope mismatches are expected where the source table has extra competition columns and is labelled “source total only”. They are not silently combined. An overlay mismatch means the official league row is newer than the source’s all-club row; the profile labels that all-club row as an unreconciled source total. The latest-club differences can reflect a later move, a source ordering difference or an incomplete career row. The profile labels the latest-season club separately and never calls it current.
 
@@ -696,6 +696,14 @@ The scope mismatches are expected where the source table has extra competition c
 - Riquelme: seasons 2026–27; career scopes none
 - N. Deossa: seasons 2026–27; career scopes none
 - Antonín Kinský: seasons 2026–27; career scopes none
+- Sven Botman: seasons 2026–27; career scopes none
+- Amar Dedić: seasons 2026–27; career scopes none
+- Nico González: seasons 2026–27; career scopes none
+- Lukáš Horníček: seasons 2026–27; career scopes none
+- Yehor Yarmolyuk: seasons 2026–27; career scopes none
+- Emmanuel Emegha: seasons 2026–27; career scopes none
+- Vitalii Mykolenko: seasons 2026–27; career scopes none
+- Charly Alcaraz: seasons 2026–27; career scopes none
 
 ## Limitations
 

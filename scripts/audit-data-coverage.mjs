@@ -7,7 +7,7 @@ const stadiums = JSON.parse(fs.readFileSync('src/data/stadiumPhotos.json', 'utf8
 const clubSeasons = JSON.parse(fs.readFileSync('src/data/clubSeasons.json', 'utf8'));
 const clubSeasonCoverage = JSON.parse(fs.readFileSync('src/data/clubSeasonCoverage.json', 'utf8'));
 const routes = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8')).routes;
-const articleSource = fs.readFileSync('src/content/articles.js', 'utf8') + fs.readFileSync('src/content/expansionGuides.js', 'utf8') + fs.readFileSync('src/content/betaGuides.js', 'utf8');
+const articleSource = fs.readFileSync('src/content/articles.js', 'utf8') + fs.readFileSync('src/content/expansionGuides.js', 'utf8') + fs.readFileSync('src/content/betaGuides.js', 'utf8') + fs.readFileSync('src/content/invinciblesGuides.js', 'utf8');
 
 const profileClubIds = new Set(routes.filter((route) => /^\/clubs\/[^/]+$/.test(route.path) && route.indexable !== false).map((route) => route.path.split('/')[2]));
 const leagueIds = new Set(routes.filter((route) => /^\/leagues\/[^/]+$/.test(route.path)).map((route) => route.path.split('/')[2]));

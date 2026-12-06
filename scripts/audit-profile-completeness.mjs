@@ -30,7 +30,7 @@ const profileClubIds = new Set(
   ROUTES.routes.filter((route) => route.type === 'club' && route.indexable !== false).map((route) => route.path.replace('/clubs/', '')),
 );
 const guideIds = new Set();
-for (const file of ['src/content/articles.js', 'src/content/expansionGuides.js', 'src/content/betaGuides.js', 'src/content/touchlineGuides.js']) {
+for (const file of ['src/content/articles.js', 'src/content/expansionGuides.js', 'src/content/betaGuides.js', 'src/content/touchlineGuides.js', 'src/content/invinciblesGuides.js']) {
   const text = fs.readFileSync(file, 'utf8');
   for (const match of text.matchAll(/clubId:\s*'([^']+)'/g)) guideIds.add(match[1]);
 }

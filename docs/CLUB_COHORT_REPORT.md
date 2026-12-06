@@ -1,16 +1,16 @@
 # Club cohort completion
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 
-Senior = aged 22 or older on the verified roster date. Youth = 21 or younger, or no verified birth date is available in the source. A player is comprehensive when the core record has a dated senior spell, a statistics source and an accepted portrait. Commercial eligibility excludes players whose only statistics are the review-status official overlay.
+Senior = aged 22 or older on the verified roster date, or already has a dated non-youth senior spell. Youth = younger and no dated senior spell. A player is comprehensive when the core record has a dated senior spell, a statistics source and an accepted portrait. Commercial eligibility excludes players whose only statistics are the review-status official overlay.
 
 | Club | League | Roster date | Senior | Youth | Senior comprehensive | Senior partial | Senior basic | Youth basic | Missing portrait | Missing stats | Missing biography | Commercial eligible | Senior % |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Tottenham Hotspur | Premier League | 2026-12-03 | 25 | 6 | 25 | 0 | 0 | 2 | 1 | 0 | 3 | 21 | 100% |
-| Arsenal | Premier League | 2026-12-03 | 22 | 10 | 22 | 0 | 0 | 6 | 2 | 0 | 2 | 20 | 100% |
-| Manchester City | Premier League | 2026-12-03 | 20 | 8 | 19 | 1 | 0 | 2 | 4 | 0 | 4 | 17 | 95% |
-| Liverpool | Premier League | 2026-12-03 | 25 | 9 | 23 | 1 | 1 | 3 | 4 | 0 | 6 | 21 | 92% |
-| Newcastle United | Premier League | 2026-12-03 | 19 | 11 | 15 | 0 | 4 | 5 | 1 | 0 | 5 | 12 | 78.9% |
-| Brentford | Premier League | 2026-12-03 | 22 | 7 | 15 | 6 | 1 | 2 | 4 | 1 | 4 | 13 | 68.2% |
+| Tottenham Hotspur | Premier League | 2026-12-03 | 29 | 2 | 28 | 1 | 0 | 2 | 1 | 0 | 0 | 24 | 96.6% |
+| Arsenal | Premier League | 2026-12-03 | 26 | 6 | 24 | 2 | 0 | 6 | 2 | 0 | 0 | 22 | 92.3% |
+| Manchester City | Premier League | 2026-12-03 | 26 | 2 | 22 | 4 | 0 | 2 | 4 | 0 | 0 | 20 | 84.6% |
+| Liverpool | Premier League | 2026-12-03 | 32 | 2 | 27 | 5 | 0 | 2 | 5 | 0 | 0 | 23 | 84.4% |
+| Newcastle United | Premier League | 2026-12-03 | 26 | 4 | 23 | 3 | 0 | 4 | 3 | 0 | 0 | 19 | 88.5% |
+| Brentford | Premier League | 2026-12-03 | 26 | 3 | 23 | 3 | 0 | 2 | 3 | 1 | 0 | 21 | 88.5% |
 
 No club is declared complete unless every senior entry is a core profile with a dated career, a compatible statistics table and an accepted portrait. Youth and reserve entries are reported separately and are not used to inflate senior completion.

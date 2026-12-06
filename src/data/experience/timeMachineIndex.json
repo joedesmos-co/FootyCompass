@@ -1,173 +1,173 @@
 {
-  "generatedAt": "2026-12-05T22:03:33.359Z",
+  "generatedAt": "2026-12-06T03:41:34.349Z",
   "clubs": {
     "arsenal": {
       "id": "arsenal",
       "name": "Arsenal",
       "leagueName": "Premier League",
       "country": "England",
-      "seasons": 10
+      "seasons": 16
     },
     "manchester-city": {
       "id": "manchester-city",
       "name": "Manchester City",
       "leagueName": "Premier League",
       "country": "England",
-      "seasons": 10
+      "seasons": 16
     },
     "manchester-united": {
       "id": "manchester-united",
       "name": "Manchester United",
       "leagueName": "Premier League",
       "country": "England",
-      "seasons": 10
+      "seasons": 16
     },
     "aston-villa": {
       "id": "aston-villa",
       "name": "Aston Villa",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "liverpool": {
       "id": "liverpool",
       "name": "Liverpool",
       "leagueName": "Premier League",
       "country": "England",
-      "seasons": 10
+      "seasons": 16
     },
     "bournemouth": {
       "id": "bournemouth",
       "name": "Bournemouth",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "brighton": {
       "id": "brighton",
       "name": "Brighton & Hove Albion",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 9
+      "seasons": 15
     },
     "chelsea": {
       "id": "chelsea",
       "name": "Chelsea",
       "leagueName": "Premier League",
       "country": "England",
-      "seasons": 10
+      "seasons": 16
     },
     "fulham": {
       "id": "fulham",
       "name": "Fulham",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "sunderland": {
       "id": "sunderland",
       "name": "Sunderland",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 5
+      "seasons": 14
     },
     "brentford": {
       "id": "brentford",
       "name": "Brentford",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "everton": {
       "id": "everton",
       "name": "Everton",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "newcastle-united": {
       "id": "newcastle-united",
       "name": "Newcastle United",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 9
+      "seasons": 15
     },
     "leeds-united": {
       "id": "leeds-united",
       "name": "Leeds United",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "nottingham-forest": {
       "id": "nottingham-forest",
       "name": "Nottingham Forest",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "tottenham-hotspur": {
       "id": "tottenham-hotspur",
       "name": "Tottenham Hotspur",
       "leagueName": "Premier League",
       "country": "England",
-      "seasons": 10
+      "seasons": 16
     },
     "crystal-palace": {
       "id": "crystal-palace",
       "name": "Crystal Palace",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "west-ham-united": {
       "id": "west-ham-united",
       "name": "West Ham United",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "burnley": {
       "id": "burnley",
       "name": "Burnley",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "barcelona": {
       "id": "barcelona",
       "name": "Barcelona",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "real-madrid": {
       "id": "real-madrid",
       "name": "Real Madrid",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "villarreal": {
       "id": "villarreal",
       "name": "Villarreal",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "atletico-madrid": {
       "id": "atletico-madrid",
       "name": "Atlético Madrid",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "real-betis-balompie": {
       "id": "real-betis-balompie",
       "name": "Real Betis Balompié",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "celta-vigo": {
       "id": "celta-vigo",
@@ -181,21 +181,21 @@
       "name": "Getafe",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "valencia": {
       "id": "valencia",
       "name": "Valencia",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "athletic-club": {
       "id": "athletic-club",
       "name": "Athletic Club",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "espanyol-de-barcelona": {
       "id": "espanyol-de-barcelona",
@@ -209,7 +209,7 @@
       "name": "Sevilla",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 10
+      "seasons": 14
     },
     "alaves": {
       "id": "alaves",
@@ -223,63 +223,63 @@
       "name": "Elche",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 8
+      "seasons": 12
     },
     "mallorca": {
       "id": "mallorca",
       "name": "Mallorca",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 9
+      "seasons": 13
     },
     "levante": {
       "id": "levante",
       "name": "Levante",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 8
+      "seasons": 12
     },
     "girona": {
       "id": "girona",
       "name": "Girona",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 9
+      "seasons": 13
     },
     "real-oviedo": {
       "id": "real-oviedo",
       "name": "Real Oviedo",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 7
+      "seasons": 8
     },
     "bayern-munich": {
       "id": "bayern-munich",
       "name": "Bayern Munich",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "borussia-dortmund": {
       "id": "borussia-dortmund",
       "name": "Borussia Dortmund",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "rb-leipzig": {
       "id": "rb-leipzig",
       "name": "RB Leipzig",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 12
     },
     "vfb-stuttgart": {
       "id": "vfb-stuttgart",
       "name": "VfB Stuttgart",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "hoffenheim-q15849946": {
       "id": "hoffenheim-q15849946",
@@ -293,49 +293,49 @@
       "name": "Bayer Leverkusen",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "freiburg": {
       "id": "freiburg",
       "name": "Freiburg",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "eintracht-frankfurt": {
       "id": "eintracht-frankfurt",
       "name": "Eintracht Frankfurt",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 15
     },
     "augsburg": {
       "id": "augsburg",
       "name": "Augsburg",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 15
     },
     "mainz": {
       "id": "mainz",
       "name": "Mainz 05",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "union-berlin": {
       "id": "union-berlin",
       "name": "Union Berlin",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 14
     },
     "hamburger-sv": {
       "id": "hamburger-sv",
       "name": "Hamburger SV",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "borussia-monchengladbach": {
       "id": "borussia-monchengladbach",
@@ -349,133 +349,133 @@
       "name": "1. FC Köln",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "werder-bremen": {
       "id": "werder-bremen",
       "name": "Werder Bremen",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "wolfsburg-q285131": {
       "id": "wolfsburg-q285131",
       "name": "Wolfsburg (women)",
       "leagueName": "Frauen-Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "1-heidenheim-1846": {
       "id": "1-heidenheim-1846",
       "name": "1. FC Heidenheim 1846",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 12
     },
     "inter-milan": {
       "id": "inter-milan",
       "name": "Inter Milan",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "roma": {
       "id": "roma",
       "name": "Roma",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "napoli": {
       "id": "napoli",
       "name": "Napoli",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "ac-milan": {
       "id": "ac-milan",
       "name": "AC Milan",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "juventus": {
       "id": "juventus",
       "name": "Juventus",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "como": {
       "id": "como",
       "name": "Como",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 2
+      "seasons": 3
     },
     "atalanta": {
       "id": "atalanta",
       "name": "Atalanta",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "lazio": {
       "id": "lazio",
       "name": "Lazio",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "udinese": {
       "id": "udinese",
       "name": "Udinese",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "sassuolo": {
       "id": "sassuolo",
       "name": "Sassuolo",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "torino": {
       "id": "torino",
       "name": "Torino",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "cagliari": {
       "id": "cagliari",
       "name": "Cagliari",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 9
+      "seasons": 12
     },
     "parma": {
       "id": "parma",
       "name": "Parma",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 6
+      "seasons": 8
     },
     "fiorentina": {
       "id": "fiorentina",
       "name": "Fiorentina",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "genoa": {
       "id": "genoa",
       "name": "Genoa",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 9
+      "seasons": 12
     },
     "lecce": {
       "id": "lecce",
@@ -496,7 +496,7 @@
       "name": "Verona",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "pisa-infobox": {
       "id": "pisa-infobox",
@@ -510,35 +510,35 @@
       "name": "Paris Saint-Germain",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "marseille": {
       "id": "marseille",
       "name": "Marseille",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "lille": {
       "id": "lille",
       "name": "Lille",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "lyon": {
       "id": "lyon",
       "name": "Lyon",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "monaco": {
       "id": "monaco",
       "name": "Monaco",
       "leagueName": "Ligue 1",
       "country": "Monaco",
-      "seasons": 10
+      "seasons": 12
     },
     "strasbourg": {
       "id": "strasbourg",
@@ -552,28 +552,28 @@
       "name": "Toulouse",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 9
+      "seasons": 11
     },
     "paris-fc": {
       "id": "paris-fc",
       "name": "Paris FC",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 6
+      "seasons": 7
     },
     "brest": {
       "id": "brest",
       "name": "Brest",
       "leagueName": "Ligue 2",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "angers": {
       "id": "angers",
       "name": "Angers",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 9
+      "seasons": 11
     },
     "le-havre": {
       "id": "le-havre",
@@ -587,28 +587,28 @@
       "name": "Auxerre",
       "leagueName": "Ligue 2",
       "country": "France",
-      "seasons": 8
+      "seasons": 10
     },
     "nice": {
       "id": "nice",
       "name": "Nice",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "nantes": {
       "id": "nantes",
       "name": "Nantes",
       "leagueName": "Ligue 2",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "metz": {
       "id": "metz",
       "name": "Metz",
       "leagueName": "Ligue 2",
       "country": "France",
-      "seasons": 9
+      "seasons": 11
     },
     "psv": {
       "id": "psv",
@@ -825,168 +825,168 @@
       "name": "Coventry City",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 6
+      "seasons": 14
     },
     "ipswich-town": {
       "id": "ipswich-town",
       "name": "Ipswich Town",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 4
+      "seasons": 12
     },
     "millwall": {
       "id": "millwall",
       "name": "Millwall",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "southampton": {
       "id": "southampton",
       "name": "Southampton",
       "leagueName": "Premier League",
       "country": "England",
-      "seasons": 10
+      "seasons": 16
     },
     "middlesbrough": {
       "id": "middlesbrough",
       "name": "Middlesbrough",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 9
+      "seasons": 15
     },
     "hull-city-a": {
       "id": "hull-city-a",
       "name": "Hull City",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 15
     },
     "derby-county": {
       "id": "derby-county",
       "name": "Derby County",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 6
+      "seasons": 12
     },
     "norwich-city": {
       "id": "norwich-city",
       "name": "Norwich City",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "birmingham-city": {
       "id": "birmingham-city",
       "name": "Birmingham City",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 7
+      "seasons": 14
     },
     "swansea-city-a": {
       "id": "swansea-city-a",
       "name": "Swansea City",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "sheffield-united": {
       "id": "sheffield-united",
       "name": "Sheffield United",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "bristol-city": {
       "id": "bristol-city",
       "name": "Bristol City",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "preston-north-end": {
       "id": "preston-north-end",
       "name": "Preston North End",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "watford": {
       "id": "watford",
       "name": "Watford",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "portsmouth": {
       "id": "portsmouth",
       "name": "Portsmouth",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 2
+      "seasons": 11
     },
     "queens-park-rangers": {
       "id": "queens-park-rangers",
       "name": "Queens Park Rangers",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "stoke-city": {
       "id": "stoke-city",
       "name": "Stoke City",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "charlton-athletic": {
       "id": "charlton-athletic",
       "name": "Charlton Athletic",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 2
+      "seasons": 11
     },
     "leicester-city": {
       "id": "leicester-city",
       "name": "Leicester City",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "blackburn-rovers": {
       "id": "blackburn-rovers",
       "name": "Blackburn Rovers",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 8
+      "seasons": 14
     },
     "west-bromwich-albion": {
       "id": "west-bromwich-albion",
       "name": "West Bromwich Albion",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 10
+      "seasons": 16
     },
     "oxford-united": {
       "id": "oxford-united",
       "name": "Oxford United",
       "leagueName": "EFL League One",
       "country": "United Kingdom",
-      "seasons": 2
+      "seasons": 11
     },
     "sheffield-wednesday": {
       "id": "sheffield-wednesday",
       "name": "Sheffield Wednesday",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
-      "seasons": 6
+      "seasons": 12
     },
     "racing-santander-infobox": {
       "id": "racing-santander-infobox",
       "name": "Racing Santander",
       "leagueName": null,
       "country": null,
-      "seasons": 3
+      "seasons": 5
     },
     "burgos": {
       "id": "burgos",
@@ -1000,28 +1000,28 @@
       "name": "Real Valladolid",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 8
+      "seasons": 12
     },
     "cordoba": {
       "id": "cordoba",
       "name": "Córdoba",
       "leagueName": "Segunda División B",
       "country": "Spain",
-      "seasons": 5
+      "seasons": 9
     },
     "sporting-de-gijon": {
       "id": "sporting-de-gijon",
       "name": "Sporting de Gijón",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 7
+      "seasons": 11
     },
     "las-palmas": {
       "id": "las-palmas",
       "name": "Las Palmas",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 8
+      "seasons": 12
     },
     "castellon": {
       "id": "castellon",
@@ -1035,7 +1035,7 @@
       "name": "Málaga",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 7
+      "seasons": 11
     },
     "andorra-infobox": {
       "id": "andorra-infobox",
@@ -1049,98 +1049,98 @@
       "name": "Albacete",
       "leagueName": null,
       "country": null,
-      "seasons": 6
+      "seasons": 8
     },
     "leganes": {
       "id": "leganes",
       "name": "Leganés",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 7
+      "seasons": 9
     },
     "sd-eibar": {
       "id": "sd-eibar",
       "name": "SD Eibar",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 7
+      "seasons": 10
     },
     "granada": {
       "id": "granada",
       "name": "Granada",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 9
+      "seasons": 13
     },
     "mirandes": {
       "id": "mirandes",
       "name": "CD Mirandés",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 5
+      "seasons": 9
     },
     "real-zaragoza": {
       "id": "real-zaragoza",
       "name": "Real Zaragoza",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 7
+      "seasons": 11
     },
     "paderborn-07": {
       "id": "paderborn-07",
       "name": "SC Paderborn 07",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 8
+      "seasons": 12
     },
     "schalke-04": {
       "id": "schalke-04",
       "name": "Schalke 04",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "hannover-96": {
       "id": "hannover-96",
       "name": "Hannover 96",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "1-kaiserslautern": {
       "id": "1-kaiserslautern",
       "name": "1. FC Kaiserslautern",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 6
+      "seasons": 12
     },
     "karlsruher": {
       "id": "karlsruher",
       "name": "Karlsruher SC",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 8
+      "seasons": 11
     },
     "darmstadt-98": {
       "id": "darmstadt-98",
       "name": "SV Darmstadt 98",
       "leagueName": "2. Fußball-Bundesliga Süd",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 12
     },
     "hertha-bsc": {
       "id": "hertha-bsc",
       "name": "Hertha BSC",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 15
     },
     "arminia-bielefeld": {
       "id": "arminia-bielefeld",
       "name": "Arminia Bielefeld",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 8
+      "seasons": 10
     },
     "preu-en-munster": {
       "id": "preu-en-munster",
@@ -1161,35 +1161,35 @@
       "name": "1. FC Nürnberg",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 16
     },
     "vfl-bochum": {
       "id": "vfl-bochum",
       "name": "VfL Bochum",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 6
+      "seasons": 10
     },
     "fortuna-dusseldorf": {
       "id": "fortuna-dusseldorf",
       "name": "Fortuna Düsseldorf",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 14
     },
     "spvgg-greuther-furth": {
       "id": "spvgg-greuther-furth",
       "name": "SpVgg Greuther Fürth",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 9
+      "seasons": 13
     },
     "dynamo-dresden": {
       "id": "dynamo-dresden",
       "name": "Dynamo Dresden",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 6
+      "seasons": 8
     },
     "venezia": {
       "id": "venezia",
@@ -1210,7 +1210,7 @@
       "name": "Frosinone",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 8
+      "seasons": 10
     },
     "palermo": {
       "id": "palermo",
@@ -1224,42 +1224,42 @@
       "name": "Modena",
       "leagueName": "Serie B",
       "country": "Italy",
-      "seasons": 2
+      "seasons": 5
     },
     "padova": {
       "id": "padova",
       "name": "Calcio Padova",
       "leagueName": "Serie B",
       "country": "Italy",
-      "seasons": 2
+      "seasons": 3
     },
     "empoli": {
       "id": "empoli",
       "name": "Empoli",
       "leagueName": "Serie B",
       "country": "Italy",
-      "seasons": 10
+      "seasons": 13
     },
     "spezia": {
       "id": "spezia",
       "name": "Spezia",
       "leagueName": "Serie B",
       "country": "Italy",
-      "seasons": 9
+      "seasons": 12
     },
     "sampdoria": {
       "id": "sampdoria",
       "name": "Sampdoria",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 6
+      "seasons": 9
     },
     "saint-etienne": {
       "id": "saint-etienne",
       "name": "Saint-Étienne",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 8
+      "seasons": 10
     },
     "le-mans": {
       "id": "le-mans",
@@ -1280,7 +1280,7 @@
       "name": "Reims",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "rodez-af": {
       "id": "rodez-af",
@@ -1308,7 +1308,7 @@
       "name": "Clermont Foot 63",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 10
+      "seasons": 12
     },
     "us-boulogne": {
       "id": "us-boulogne",
@@ -1322,14 +1322,469 @@
       "name": "Stade Lavallois",
       "leagueName": "Ligue 2",
       "country": "France",
-      "seasons": 3
+      "seasons": 5
     },
     "bastia": {
       "id": "bastia",
       "name": "SC Bastia",
       "leagueName": "Ligue 1",
       "country": "France",
+      "seasons": 5
+    },
+    "red-bull-salzburg": {
+      "id": "red-bull-salzburg",
+      "name": "RB Salzburg",
+      "leagueName": "Bundesliga",
+      "country": "Austria",
+      "seasons": 16
+    },
+    "rapid-wien-infobox": {
+      "id": "rapid-wien-infobox",
+      "name": "Rapid Wien",
+      "leagueName": null,
+      "country": null,
+      "seasons": 16
+    },
+    "sturm-graz-infobox": {
+      "id": "sturm-graz-infobox",
+      "name": "Sturm Graz",
+      "leagueName": null,
+      "country": null,
+      "seasons": 16
+    },
+    "wolfsberger-ac-infobox": {
+      "id": "wolfsberger-ac-infobox",
+      "name": "Wolfsberger AC",
+      "leagueName": null,
+      "country": null,
+      "seasons": 14
+    },
+    "austria-wien-infobox": {
+      "id": "austria-wien-infobox",
+      "name": "Austria Wien",
+      "leagueName": null,
+      "country": null,
+      "seasons": 16
+    },
+    "lask-infobox": {
+      "id": "lask-infobox",
+      "name": "LASK",
+      "leagueName": null,
+      "country": null,
+      "seasons": 9
+    },
+    "tsv-hartberg-infobox": {
+      "id": "tsv-hartberg-infobox",
+      "name": "TSV Hartberg",
+      "leagueName": null,
+      "country": null,
+      "seasons": 14
+    },
+    "ried": {
+      "id": "ried",
+      "name": "SV Ried",
+      "leagueName": "Austrian Football Second League",
+      "country": "Austria",
+      "seasons": 15
+    },
+    "grazer-ak-infobox": {
+      "id": "grazer-ak-infobox",
+      "name": "Grazer AK",
+      "leagueName": null,
+      "country": null,
+      "seasons": 4
+    },
+    "kaa-gent": {
+      "id": "kaa-gent",
+      "name": "KAA Gent",
+      "leagueName": "Belgian Pro League",
+      "country": "Belgium",
+      "seasons": 5
+    },
+    "zulte-waregem-infobox": {
+      "id": "zulte-waregem-infobox",
+      "name": "Zulte Waregem",
+      "leagueName": null,
+      "country": null,
+      "seasons": 4
+    },
+    "standard-liege": {
+      "id": "standard-liege",
+      "name": "Standard Liège",
+      "leagueName": "Belgian Pro League",
+      "country": "Belgium",
+      "seasons": 5
+    },
+    "royal-antwerp": {
+      "id": "royal-antwerp",
+      "name": "Royal Antwerp",
+      "leagueName": "Belgian Pro League",
+      "country": "Belgium",
+      "seasons": 5
+    },
+    "panathinaikos": {
+      "id": "panathinaikos",
+      "name": "Panathinaikos",
+      "leagueName": "Super League Greece",
+      "country": "Greece",
+      "seasons": 5
+    },
+    "panetolikos": {
+      "id": "panetolikos",
+      "name": "Panetolikos",
+      "leagueName": "Super League Greece",
+      "country": "Greece",
+      "seasons": 5
+    },
+    "panserraikos": {
+      "id": "panserraikos",
+      "name": "Panserraikos",
+      "leagueName": "Super League Greece",
+      "country": "Greece",
+      "seasons": 2
+    },
+    "cardiff-city": {
+      "id": "cardiff-city",
+      "name": "Cardiff City",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "seasons": 14
+    },
+    "stockport-county": {
+      "id": "stockport-county",
+      "name": "Stockport County",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
       "seasons": 3
+    },
+    "bolton-wanderers": {
+      "id": "bolton-wanderers",
+      "name": "Bolton Wanderers",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "luton-town": {
+      "id": "luton-town",
+      "name": "Luton Town",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "wigan-athletic": {
+      "id": "wigan-athletic",
+      "name": "Wigan Athletic",
+      "leagueName": "EFL Championship",
+      "country": "United Kingdom",
+      "seasons": 12
+    },
+    "huddersfield-town-a": {
+      "id": "huddersfield-town-a",
+      "name": "Huddersfield Town",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "seasons": 15
+    },
+    "bradford-city-a": {
+      "id": "bradford-city-a",
+      "name": "Bradford City",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "wycombe-wanderers": {
+      "id": "wycombe-wanderers",
+      "name": "Wycombe Wanderers",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "wimbledon": {
+      "id": "wimbledon",
+      "name": "AFC Wimbledon",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "barnsley": {
+      "id": "barnsley",
+      "name": "Barnsley",
+      "leagueName": "EFL Championship",
+      "country": "United Kingdom",
+      "seasons": 12
+    },
+    "rotherham-united": {
+      "id": "rotherham-united",
+      "name": "Rotherham United",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 13
+    },
+    "lincoln-city": {
+      "id": "lincoln-city",
+      "name": "Lincoln City",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 6
+    },
+    "peterborough-united": {
+      "id": "peterborough-united",
+      "name": "Peterborough United",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 12
+    },
+    "stevenage": {
+      "id": "stevenage",
+      "name": "Stevenage",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "blackpool": {
+      "id": "blackpool",
+      "name": "Blackpool",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 13
+    },
+    "reading": {
+      "id": "reading",
+      "name": "Reading",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 13
+    },
+    "exeter-city": {
+      "id": "exeter-city",
+      "name": "Exeter City",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "plymouth-argyle": {
+      "id": "plymouth-argyle",
+      "name": "Plymouth Argyle",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 12
+    },
+    "leyton-orient": {
+      "id": "leyton-orient",
+      "name": "Leyton Orient",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "doncaster-rovers": {
+      "id": "doncaster-rovers",
+      "name": "Doncaster Rovers",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "northampton-town": {
+      "id": "northampton-town",
+      "name": "Northampton Town",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "burton-albion": {
+      "id": "burton-albion",
+      "name": "Burton Albion",
+      "leagueName": "EFL Championship",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "walsall": {
+      "id": "walsall",
+      "name": "Walsall",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "milton-keynes-dons": {
+      "id": "milton-keynes-dons",
+      "name": "Milton Keynes Dons",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "gillingham": {
+      "id": "gillingham",
+      "name": "Gillingham",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "notts-county": {
+      "id": "notts-county",
+      "name": "Notts County",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 9
+    },
+    "crewe-alexandra": {
+      "id": "crewe-alexandra",
+      "name": "Crewe Alexandra",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "bristol-rovers": {
+      "id": "bristol-rovers",
+      "name": "Bristol Rovers",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "swindon-town": {
+      "id": "swindon-town",
+      "name": "Swindon Town",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "chesterfield": {
+      "id": "chesterfield",
+      "name": "Chesterfield",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 8
+    },
+    "fleetwood-town": {
+      "id": "fleetwood-town",
+      "name": "Fleetwood Town",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 9
+    },
+    "bromley-infobox": {
+      "id": "bromley-infobox",
+      "name": "Bromley",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "barrow-a": {
+      "id": "barrow-a",
+      "name": "Barrow",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 3
+    },
+    "cambridge-united": {
+      "id": "cambridge-united",
+      "name": "Cambridge United",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 7
+    },
+    "grimsby-town": {
+      "id": "grimsby-town",
+      "name": "Grimsby Town",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 5
+    },
+    "colchester-united": {
+      "id": "colchester-united",
+      "name": "Colchester United",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "barnet": {
+      "id": "barnet",
+      "name": "Barnet",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 5
+    },
+    "accrington-stanley": {
+      "id": "accrington-stanley",
+      "name": "Accrington Stanley",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "tranmere-rovers": {
+      "id": "tranmere-rovers",
+      "name": "Tranmere Rovers",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "oldham-athletic-a": {
+      "id": "oldham-athletic-a",
+      "name": "Oldham Athletic",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "newport-county-a": {
+      "id": "newport-county-a",
+      "name": "Newport County",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 8
+    },
+    "shrewsbury-town": {
+      "id": "shrewsbury-town",
+      "name": "Shrewsbury Town",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 11
+    },
+    "harrogate-town-a": {
+      "id": "harrogate-town-a",
+      "name": "Harrogate Town",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 3
+    },
+    "cheltenham-town": {
+      "id": "cheltenham-town",
+      "name": "Cheltenham Town",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "crawley-town": {
+      "id": "crawley-town",
+      "name": "Crawley Town",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "admira-wacker": {
+      "id": "admira-wacker",
+      "name": "Admira Wacker",
+      "leagueName": "Bundesliga",
+      "country": "Austria",
+      "seasons": 12
+    },
+    "floridsdorfer": {
+      "id": "floridsdorfer",
+      "name": "Floridsdorfer AC",
+      "leagueName": "Austrian Regional League",
+      "country": "Austria",
+      "seasons": 9
+    },
+    "austria-wien-ii-infobox": {
+      "id": "austria-wien-ii-infobox",
+      "name": "Austria Wien II",
+      "leagueName": null,
+      "country": null,
+      "seasons": 4
+    },
+    "liefering-infobox": {
+      "id": "liefering-infobox",
+      "name": "Liefering",
+      "leagueName": null,
+      "country": null,
+      "seasons": 10
     },
     "boavista": {
       "id": "boavista",
@@ -1394,27 +1849,6 @@
       "country": "Turkey",
       "seasons": 1
     },
-    "luton-town": {
-      "id": "luton-town",
-      "name": "Luton Town",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "seasons": 6
-    },
-    "plymouth-argyle": {
-      "id": "plymouth-argyle",
-      "name": "Plymouth Argyle",
-      "leagueName": "EFL League One",
-      "country": "United Kingdom",
-      "seasons": 2
-    },
-    "cardiff-city": {
-      "id": "cardiff-city",
-      "name": "Cardiff City",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "seasons": 7
-    },
     "eldense": {
       "id": "eldense",
       "name": "CD Eldense",
@@ -1441,13 +1875,97 @@
       "name": "Brescia",
       "leagueName": "Serie A",
       "country": "Italy",
-      "seasons": 6
+      "seasons": 9
     },
     "martigues": {
       "id": "martigues",
       "name": "FC Martigues",
       "leagueName": "Ligue 2",
       "country": "France",
+      "seasons": 1
+    },
+    "carlisle-united": {
+      "id": "carlisle-united",
+      "name": "Carlisle United",
+      "leagueName": "National League",
+      "country": "United Kingdom",
+      "seasons": 10
+    },
+    "melbourne-city": {
+      "id": "melbourne-city",
+      "name": "Melbourne City",
+      "leagueName": "A-League Men",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "western-sydney-wanderers-q7988367": {
+      "id": "western-sydney-wanderers-q7988367",
+      "name": "Western Sydney Wanderers (women)",
+      "leagueName": "A-League Women",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "melbourne-victory": {
+      "id": "melbourne-victory",
+      "name": "Melbourne Victory",
+      "leagueName": "A-League Men",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "adelaide-united": {
+      "id": "adelaide-united",
+      "name": "Adelaide United",
+      "leagueName": "A-League Men",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "sydney-q15649515": {
+      "id": "sydney-q15649515",
+      "name": "Sydney (women)",
+      "leagueName": "A-League Women",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "central-coast-mariners": {
+      "id": "central-coast-mariners",
+      "name": "Central Coast Mariners",
+      "leagueName": "A-League Men",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "brisbane-roar-q839997": {
+      "id": "brisbane-roar-q839997",
+      "name": "Brisbane Roar",
+      "leagueName": "A-League Men",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "perth-glory": {
+      "id": "perth-glory",
+      "name": "Perth Glory",
+      "leagueName": "A-League Women",
+      "country": "Australia",
+      "seasons": 2
+    },
+    "paradou": {
+      "id": "paradou",
+      "name": "Paradou AC",
+      "leagueName": "Algerian Ligue Professionnelle 2",
+      "country": "Algeria",
+      "seasons": 1
+    },
+    "al-ahly": {
+      "id": "al-ahly",
+      "name": "Al Ahly SC",
+      "leagueName": "Egyptian Premier League",
+      "country": "Egypt",
+      "seasons": 1
+    },
+    "fus-de-rabat": {
+      "id": "fus-de-rabat",
+      "name": "FUS de Rabat",
+      "leagueName": "Botola Pro 1",
+      "country": "Morocco",
       "seasons": 1
     },
     "sbv-vitesse": {
@@ -1457,26 +1975,12 @@
       "country": "Netherlands",
       "seasons": 1
     },
-    "huddersfield-town-a": {
-      "id": "huddersfield-town-a",
-      "name": "Huddersfield Town",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "seasons": 7
-    },
-    "rotherham-united": {
-      "id": "rotherham-united",
-      "name": "Rotherham United",
-      "leagueName": "EFL League One",
-      "country": "United Kingdom",
-      "seasons": 4
-    },
     "st-pauli": {
       "id": "st-pauli",
       "name": "St. Pauli",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 8
+      "seasons": 13
     },
     "wehen-wiesbaden": {
       "id": "wehen-wiesbaden",
@@ -1497,7 +2001,7 @@
       "name": "Rennes",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 7
+      "seasons": 9
     },
     "az-alkmaar": {
       "id": "az-alkmaar",
@@ -1541,75 +2045,40 @@
       "country": "Portugal",
       "seasons": 5
     },
-    "reading": {
-      "id": "reading",
-      "name": "Reading",
-      "leagueName": "EFL League One",
-      "country": "United Kingdom",
-      "seasons": 5
-    },
-    "wigan-athletic": {
-      "id": "wigan-athletic",
-      "name": "Wigan Athletic",
-      "leagueName": "EFL Championship",
-      "country": "United Kingdom",
-      "seasons": 3
-    },
-    "blackpool": {
-      "id": "blackpool",
-      "name": "Blackpool",
-      "leagueName": "EFL League One",
-      "country": "United Kingdom",
-      "seasons": 2
-    },
     "sandhausen": {
       "id": "sandhausen",
       "name": "SV Sandhausen",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 7
+      "seasons": 11
     },
     "girondins-de-bordeaux": {
       "id": "girondins-de-bordeaux",
       "name": "FC Girondins de Bordeaux",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 6
-    },
-    "peterborough-united": {
-      "id": "peterborough-united",
-      "name": "Peterborough United",
-      "leagueName": "EFL League One",
-      "country": "United Kingdom",
-      "seasons": 1
-    },
-    "barnsley": {
-      "id": "barnsley",
-      "name": "Barnsley",
-      "leagueName": "EFL Championship",
-      "country": "United Kingdom",
-      "seasons": 3
+      "seasons": 8
     },
     "ingolstadt-04": {
       "id": "ingolstadt-04",
       "name": "FC Ingolstadt 04",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 4
+      "seasons": 8
     },
     "nimes-olympique": {
       "id": "nimes-olympique",
       "name": "Nîmes Olympique",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 5
+      "seasons": 7
     },
     "dijon-fco": {
       "id": "dijon-fco",
       "name": "Dijon FCO",
       "leagueName": "Ligue 2",
       "country": "France",
-      "seasons": 5
+      "seasons": 7
     },
     "vvv-venlo-q24689": {
       "id": "vvv-venlo-q24689",
@@ -1632,19 +2101,12 @@
       "country": "Turkey",
       "seasons": 3
     },
-    "wycombe-wanderers": {
-      "id": "wycombe-wanderers",
-      "name": "Wycombe Wanderers",
-      "leagueName": "EFL League One",
-      "country": "United Kingdom",
-      "seasons": 1
-    },
     "rayo-vallecano": {
       "id": "rayo-vallecano",
       "name": "Rayo Vallecano",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 5
+      "seasons": 9
     },
     "fuenlabrada": {
       "id": "fuenlabrada",
@@ -1658,14 +2120,14 @@
       "name": "AD Alcorcón",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 5
+      "seasons": 9
     },
     "ce-sabadell": {
       "id": "ce-sabadell",
       "name": "CE Sabadell",
       "leagueName": null,
       "country": "Spain",
-      "seasons": 1
+      "seasons": 4
     },
     "logrones": {
       "id": "logrones",
@@ -1700,41 +2162,90 @@
       "name": "Valenciennes",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 5
+      "seasons": 7
     },
     "lb-chateauroux": {
       "id": "lb-chateauroux",
       "name": "LB Châteauroux",
       "leagueName": "Ligue 3",
       "country": "France",
-      "seasons": 4
+      "seasons": 5
+    },
+    "kv-oostende": {
+      "id": "kv-oostende",
+      "name": "KV Oostende",
+      "leagueName": "Belgian Pro League",
+      "country": "Belgium",
+      "seasons": 3
+    },
+    "royal-excel-mouscron": {
+      "id": "royal-excel-mouscron",
+      "name": "Royal Excel Mouscron",
+      "leagueName": "Belgian First Division B",
+      "country": "Belgium",
+      "seasons": 3
+    },
+    "rochdale-a": {
+      "id": "rochdale-a",
+      "name": "Rochdale",
+      "leagueName": "National League",
+      "country": "United Kingdom",
+      "seasons": 9
+    },
+    "forest-green-rovers": {
+      "id": "forest-green-rovers",
+      "name": "Forest Green Rovers",
+      "leagueName": "National League",
+      "country": "United Kingdom",
+      "seasons": 3
+    },
+    "scunthorpe-united": {
+      "id": "scunthorpe-united",
+      "name": "Scunthorpe United",
+      "leagueName": "EFL League One",
+      "country": "United Kingdom",
+      "seasons": 9
+    },
+    "southend-united": {
+      "id": "southend-united",
+      "name": "Southend United",
+      "leagueName": "National League",
+      "country": "United Kingdom",
+      "seasons": 9
+    },
+    "juniors-oo": {
+      "id": "juniors-oo",
+      "name": "FC Juniors OÖ",
+      "leagueName": "Austrian Football Second League",
+      "country": "Austria",
+      "seasons": 3
     },
     "real-sociedad": {
       "id": "real-sociedad",
       "name": "Real Sociedad",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 4
+      "seasons": 8
     },
     "hoffenheim": {
       "id": "hoffenheim",
       "name": "Hoffenheim",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 4
+      "seasons": 10
+    },
+    "mattersburg": {
+      "id": "mattersburg",
+      "name": "SV Mattersburg",
+      "leagueName": "Bundesliga",
+      "country": "Austria",
+      "seasons": 10
     },
     "bursaspor": {
       "id": "bursaspor",
       "name": "Bursaspor",
       "leagueName": "Süper Lig",
       "country": "Turkey",
-      "seasons": 1
-    },
-    "bolton-wanderers": {
-      "id": "bolton-wanderers",
-      "name": "Bolton Wanderers",
-      "leagueName": "EFL League One",
-      "country": "United Kingdom",
       "seasons": 1
     },
     "rayo-majadahonda-infobox": {
@@ -1749,49 +2260,154 @@
       "name": "Gimnàstic de Tarragona",
       "leagueName": "Primera Federación",
       "country": "Spain",
-      "seasons": 3
+      "seasons": 4
     },
     "msv-duisburg": {
       "id": "msv-duisburg",
       "name": "MSV Duisburg",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 2
+      "seasons": 4
+    },
+    "bury": {
+      "id": "bury",
+      "name": "Bury",
+      "leagueName": "Northern Premier League",
+      "country": "United Kingdom",
+      "seasons": 7
+    },
+    "yeovil-town": {
+      "id": "yeovil-town",
+      "name": "Yeovil Town",
+      "leagueName": "National League South",
+      "country": "United Kingdom",
+      "seasons": 7
     },
     "novara": {
       "id": "novara",
       "name": "Novara",
       "leagueName": "Serie D",
       "country": "Italy",
-      "seasons": 2
+      "seasons": 4
     },
     "ternana": {
       "id": "ternana",
       "name": "Ternana",
       "leagueName": "Serie B",
       "country": "Italy",
-      "seasons": 2
+      "seasons": 5
     },
     "tours": {
       "id": "tours",
       "name": "Tours",
       "leagueName": "Ligue 3",
       "country": "France",
-      "seasons": 2
+      "seasons": 4
     },
     "tsv-1860-munchen": {
       "id": "tsv-1860-munchen",
       "name": "TSV 1860 München",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 1
+      "seasons": 5
     },
     "vicenza": {
       "id": "vicenza",
       "name": "Vicenza",
       "leagueName": "Serie C",
       "country": "Italy",
-      "seasons": 1
+      "seasons": 3
+    },
+    "lask-linz": {
+      "id": "lask-linz",
+      "name": "LASK Linz",
+      "leagueName": "Bundesliga",
+      "country": "Austria",
+      "seasons": 5
+    },
+    "fsv-frankfurt": {
+      "id": "fsv-frankfurt",
+      "name": "FSV Frankfurt",
+      "leagueName": "2. Bundesliga",
+      "country": "Germany",
+      "seasons": 4
+    },
+    "grodig": {
+      "id": "grodig",
+      "name": "SV Grödig",
+      "leagueName": "Regionalliga Salzburg",
+      "country": "Austria",
+      "seasons": 6
+    },
+    "hartlepool-united": {
+      "id": "hartlepool-united",
+      "name": "Hartlepool United",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 6
+    },
+    "dagenham-and-redbridge": {
+      "id": "dagenham-and-redbridge",
+      "name": "Dagenham & Redbridge",
+      "leagueName": "National League",
+      "country": "United Kingdom",
+      "seasons": 6
+    },
+    "york-city": {
+      "id": "york-city",
+      "name": "York City",
+      "leagueName": "EFL League Two",
+      "country": "United Kingdom",
+      "seasons": 4
+    },
+    "recreativo-de-huelva": {
+      "id": "recreativo-de-huelva",
+      "name": "Recreativo de Huelva",
+      "leagueName": "Segunda División B",
+      "country": "Spain",
+      "seasons": 3
+    },
+    "real-murcia": {
+      "id": "real-murcia",
+      "name": "Real Murcia",
+      "leagueName": "Primera Federación",
+      "country": "Spain",
+      "seasons": 2
+    },
+    "hercules": {
+      "id": "hercules",
+      "name": "Hércules",
+      "leagueName": "LaLiga 2",
+      "country": "Spain",
+      "seasons": 2
+    },
+    "energie-cottbus": {
+      "id": "energie-cottbus",
+      "name": "FC Energie Cottbus",
+      "leagueName": "3. Liga",
+      "country": "Germany",
+      "seasons": 2
+    },
+    "torquay-united": {
+      "id": "torquay-united",
+      "name": "Torquay United",
+      "leagueName": "National League",
+      "country": "United Kingdom",
+      "seasons": 4
+    },
+    "aldershot-town": {
+      "id": "aldershot-town",
+      "name": "Aldershot Town",
+      "leagueName": "National League",
+      "country": "United Kingdom",
+      "seasons": 3
+    },
+    "hereford-united": {
+      "id": "hereford-united",
+      "name": "Hereford United",
+      "leagueName": null,
+      "country": "United Kingdom",
+      "seasons": 2
     }
   }
 }

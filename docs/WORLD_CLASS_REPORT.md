@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_INVINCIBLES_REPORT.md`. This file records the previous World Class checkpoint and is retained for history.
+
 # Project World Class — final campaign report
 
 Campaign start: `193edd1`

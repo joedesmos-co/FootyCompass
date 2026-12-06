@@ -45,10 +45,10 @@ Check specifically:
 
 Current state:
 
-- 1,320 core players; 943 comprehensive; 825 with attributed source biographies.
-- 1,036 accepted portraits; 284 core players without one.
-- 1,180 clubs; 977 routable; 503 indexable; 464 substantive under the campaign definition; 269 under the stricter structured-data audit; 474 thin/noindex; 132 graph-only stubs and 203 clubs unrouted.
-- 60 verified current squads; 1,884 squad entries; 742 comprehensive players inside those squads.
+- 1,338 core players; 1,037 comprehensive; 1,336 with attributed source biographies.
+- 1,077 accepted portraits; 261 core players without one.
+- 1,197 clubs; 977 routable; 542 indexable; 475 substantive under the campaign definition; 340 under the stricter structured-data audit; 435 thin/noindex; 149 graph-only stubs and 220 clubs unrouted.
+- 60 verified current squads; 1,884 squad entries; 835 comprehensive players inside those squads.
 - 12 supported leagues.
 - 265 validated Connection Five puzzles; independent validator 0 errors.
 
@@ -74,15 +74,16 @@ The automated zoom-equivalent test covers 720×500. It is not a substitute for b
 
 ## 6. Remaining blockers
 
-1. **495 core players lack an attributed source biography.**
-2. **284 core players lack a portrait.**
-3. **54 core players lack both a career table and an official overlay.**
-4. **474 routable club profiles remain thin/noindex; 132 stub clubs are graph-only and 203 clubs are unrouted.**
+1. **2 core players lack an attributed source biography; 261 lack a portrait; 55 lack any statistics source; 29 lack a dated senior spell.**
+2. **The 1,300 comprehensive target is blocked mainly by 261 missing free portraits.**
+3. **435 routable club profiles remain thin/noindex; 149 stub clubs are graph-only and 220 clubs are unrouted.**
+4. **340 clubs pass the strict audit against a 450 target; 475 meet the campaign definition against a 600 target.**
 5. **Official league/club data is not cleared for commercial redistribution.**
 6. **Sportmonks terms conflict** and API-Football does not grant publication rights.
 7. **The 63 portrait-only promoted players are still blocked by available free imagery**, not by missing career data.
-8. Owner review of the three visual directions and five experiences is pending.
-9. No claim of owner acceptance or launch readiness.
+8. **Lighthouse performance is 47 on home and player pages**, with CLS 0.264; manual screen-reader and field Core Web Vitals work remain.
+9. Owner review of the three visual directions and five experiences is pending.
+10. No claim of owner acceptance or launch readiness.
 
 ## 7. Approval language
 

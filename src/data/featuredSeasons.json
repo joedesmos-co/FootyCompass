@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-05",
+  "note": "Curated historical season demonstrations. Match records come from OpenFootball CC0; the historical context is original FootyCompass copy checked against the listed sources.",
+  "seasons": [
+    {
+      "id": "leicester-2015-16",
+      "clubId": "leicester-city",
+      "clubName": "Leicester City",
+      "season": "2015-16",
+      "title": "The 5,000-1 title",
+      "manager": "Claudio Ranieri",
+      "summary": "Leicester began the season as relegation candidates and finished it as champions, losing only three league matches. Jamie Vardy scored 24 league goals, Riyad Mahrez was named PFA Players' Player of the Year and N'Golo Kanté anchored the midfield.",
+      "achievement": "Premier League title; Champions League qualification",
+      "keyPlayerIds": ["jamie-vardy", "riyad-mahrez", "ngolo-kante"],
+      "sources": [
+        { "label": "2015–16 Leicester City F.C. season — Wikipedia", "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season" },
+        { "label": "2015–16 Premier League — Wikipedia", "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League" }
+      ]
+    },
+    {
+      "id": "barcelona-2014-15",
+      "clubId": "barcelona",
+      "clubName": "Barcelona",
+      "season": "2014-15",
+      "title": "The MSN treble",
+      "manager": "Luis Enrique",
+      "summary": "Barcelona won La Liga with 94 points, then added the Copa del Rey and the Champions League. Lionel Messi, Luis Suárez and Neymar formed the MSN front three, and the side beat Juventus 3–1 in the Champions League final.",
+      "achievement": "La Liga, Copa del Rey and Champions League treble",
+      "keyPlayerIds": ["lionel-messi", "luis-suarez", "neymar", "andres-iniesta"],
+      "sources": [
+        { "label": "2014–15 FC Barcelona season — Wikipedia", "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_FC_Barcelona_season" },
+        { "label": "2015 UEFA Champions League final — Wikipedia", "url": "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final" }
+      ]
+    },
+    {
+      "id": "atletico-2013-14",
+      "clubId": "atletico-madrid",
+      "clubName": "Atlético Madrid",
+      "season": "2013-14",
+      "title": "Simeone’s break in the duopoly",
+      "manager": "Diego Simeone",
+      "summary": "Atlético took the La Liga title with 90 points, breaking the Barcelona–Real Madrid hold on the competition. Diego Godín’s header at Camp Nou secured the draw that clinched the title, and the team reached the Champions League final.",
+      "achievement": "La Liga title; Champions League final",
+      "keyPlayerIds": ["diego-godin", "koke", "thibaut-courtois"],
+      "sources": [
+        { "label": "2013–14 Atlético Madrid season — Wikipedia", "url": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Atl%C3%A9tico_Madrid_season" },
+        { "label": "2014 UEFA Champions League final — Wikipedia", "url": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final" }
+      ]
+    },
+    {
+      "id": "manchester-city-2011-12",
+      "clubId": "manchester-city",
+      "clubName": "Manchester City",
+      "season": "2011-12",
+      "title": "93:20",
+      "manager": "Roberto Mancini",
+      "summary": "City won the title on goal difference from Manchester United. Sergio Agüero’s stoppage-time goal against Queens Park Rangers turned a 2–1 deficit into a 3–2 win and the club’s first league title since 1968.",
+      "achievement": "Premier League title",
+      "keyPlayerIds": ["sergio-aguero", "david-silva", "vincent-kompany", "yaya-toure"],
+      "sources": [
+        { "label": "2011–12 Manchester City F.C. season — Wikipedia", "url": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Manchester_City_F.C._season" },
+        { "label": "2011–12 Premier League — Wikipedia", "url": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Premier_League" }
+      ]
+    }
+  ]
+}

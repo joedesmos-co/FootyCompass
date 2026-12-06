@@ -21,6 +21,7 @@ const CACHE_DIR = '.cache/wikipedia-raw';
 const REPORT_FILE = 'qa/wikipedia-infobox-promotions.json';
 const UA = 'FootyCompassPlayerHistory/1.0 (Wikipedia infobox career import)';
 const RETRIEVED_AT = new Date().toISOString().slice(0, 10);
+const ALLOW_MISSING_INFOBOX_DOB = process.argv.includes('--allow-missing-infobox-dob');
 
 const DATA = JSON.parse(fs.readFileSync(DATASET_FILE, 'utf8'));
 const SQUADS = JSON.parse(fs.readFileSync(SQUADS_FILE, 'utf8'));
@@ -134,7 +135,10 @@ for (const candidate of CANDIDATES.resolved || []) {
   if (candidate.birthDate) {
     const [year, month, day] = candidate.birthDate.split('-');
     const match = box.match(/birth date and age\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i) || box.match(/birth date\s*\|\s*(\d{4})\s*\|\s*(\d{1,2})\s*\|\s*(\d{1,2})/i);
-    if (!match || Number(match[1]) !== Number(year) || Number(match[2]) !== Number(month) || Number(match[3]) !== Number(day)) {
+    if (!match && ALLOW_MISSING_INFOBOX_DOB) {
+      // The Wikidata entity already matches the official squad DOB exactly.
+      // Some infoboxes omit birth_date or use a template the parser cannot read.
+    } else if (!match || Number(match[1]) !== Number(year) || Number(match[2]) !== Number(month) || Number(match[3]) !== Number(day)) {
       report.skipped.push({ qid: candidate.qid, name: candidate.name, reason: 'birth date mismatch', title, birthRaw });
       continue;
     }

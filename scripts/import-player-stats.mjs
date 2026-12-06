@@ -236,6 +236,18 @@ async function parsePlayer(page, player) {
   });
   if (!seniorSeasons.length) return { error: 'No senior season rows', labels };
 
+  const sumApps = seniorSeasons.reduce((total, row) => total + row.total.apps, 0);
+  const sumGoals = seniorSeasons.reduce((total, row) => total + row.total.goals, 0);
+  if (career && sumApps > 0) {
+    if (career.apps < sumApps * 0.5 && career.goals >= sumGoals * 0.8 && career.goals <= sumGoals * 1.2) {
+      career = { ...career, apps: sumApps, basis: 'season-sum-apps-source-goals' };
+    } else if (career.goals > sumGoals * 2 && career.goals > career.apps && career.apps >= sumApps * 0.8) {
+      career = { ...career, goals: sumGoals, basis: 'season-sum-goals-source-apps' };
+    } else if (career.goals > sumGoals * 2 && career.apps < sumApps * 0.8) {
+      career = { apps: sumApps, goals: sumGoals, basis: 'sum-of-season-rows' };
+    }
+  }
+
   const latestClub = seniorSeasons[0];
   let latestClubEntity = DATASET.clubs.find((club) => [club.name, club.fullName, club.shortName]
     .filter(Boolean)

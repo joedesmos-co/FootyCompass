@@ -75,3 +75,22 @@
 .footer a { color: #a53d24; }
 @media (max-width: 900px) { .hero, .panels { grid-template-columns: 1fr; } .scoreboard { grid-template-columns: repeat(3, minmax(0, 1fr)); min-width: 0; } }
 @media (max-width: 600px) { .headerMeta { display: none; } .scoreboard { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sectionHead { flex-direction: column; align-items: start; } .playerRow { grid-template-columns: 1.8rem minmax(0, 1fr) auto; } .playerStat { grid-column: 2; } .playerArrow { grid-row: 1 / span 2; grid-column: 3; } }
+
+.featured { padding: 1.2rem 0; border-bottom: 1px solid #c9bea4; }
+.featuredHead { display: flex; justify-content: space-between; align-items: end; gap: 1.2rem; margin-bottom: 0.7rem; }
+.featuredHead h2 { margin: 0.2rem 0 0; font-family: var(--font-condensed); font-size: clamp(1.8rem, 3.4vw, 2.8rem); line-height: 0.9; text-transform: uppercase; }
+.featuredHead p { max-width: 27rem; margin: 0; color: #6d6757; font-size: 0.68rem; line-height: 1.5; }
+.featuredGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.45rem; }
+.featuredCard, .featuredCardActive { display: block; padding: 0.7rem; border: 1px solid #c9bea4; background: #fbf7ea; color: #1c211b; font: inherit; text-align: left; cursor: pointer; }
+.featuredCard:hover { border-color: #1c211b; }
+.featuredCardActive { border-color: #1c211b; background: #1c211b; color: #f3ecd9; }
+.featuredKicker { display: block; color: #a53d24; font-size: 0.5rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.featuredCardActive .featuredKicker { color: #e39b80; }
+.featuredCard strong, .featuredCardActive strong { display: block; margin: 0.15rem 0; font-family: var(--font-condensed); font-size: 1.25rem; line-height: 0.95; text-transform: uppercase; }
+.featuredCard small, .featuredCardActive small { display: block; color: #6d6757; font-size: 0.52rem; }
+.featuredCardActive small { color: #cfc6b2; }
+.featuredCard p, .featuredCardActive p { margin: 0.35rem 0; color: #6d6757; font-size: 0.62rem; line-height: 1.45; }
+.featuredCardActive p { color: #e5ddca; }
+.featuredAction { display: block; margin-top: 0.35rem; color: #a53d24; font-size: 0.52rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; }
+.featuredCardActive .featuredAction { color: #f3ecd9; }
+@media (max-width: 700px) { .featuredHead { flex-direction: column; align-items: start; } .featuredGrid { grid-template-columns: 1fr; } }

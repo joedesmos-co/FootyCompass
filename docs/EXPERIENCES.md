@@ -26,6 +26,7 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 ## Football Time Machine
 
 - Club and season selectors over the existing OpenFootball club-season files, plus a season rail and earlier/later controls that keep the URL shareable.
+- Four featured deep dives: Leicester City 2015–16, Barcelona 2014–15, Atlético Madrid 2013–14 and Manchester City 2011–12. Each links to the verified season record, manager, achievement and key players; match records remain OpenFootball CC0.
 - League record: matches, wins/draws/losses, goals for/against, points and deductions.
 - Positions are labelled **calculated final**, **calculated partial** or not recorded; they are not presented as official tables.
 - Players in coverage whose documented spells overlap the season. The screen says explicitly that this is **not a confirmed starting XI**.
@@ -54,7 +55,8 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 ## Connection Five
 
 - Expanded from 24 to **265 validated puzzles**: 93 teammate, 166 former-club and 6 national-team connections.
-- Difficulty: Easy (120), Normal (49), Hard (96).
+- Difficulty is assigned relative to the current pool (89 Easy, 88 Normal, 88 Hard), not by an absolute claim about obscureness.
+- Difficulty: Easy (89), Normal (88), Hard (88), assigned relative to the bridge’s profile in the current pool.
 - An independent validator rechecks every correct bridge, every distractor and every direct connection against the current player graph; the latest run has 0 errors.
 - Each puzzle has one correct bridge and three checked distractors that do not connect both targets through any supported relation.
 - Former-club puzzles explicitly say “not necessarily at the same time”; they are not presented as teammate claims.
@@ -83,7 +85,8 @@ Status: **isolated, noindex prototypes**. None is in the primary navigation; non
 Desktop and mobile captures:
 
 - `qa/screenshots/experiences/journey-desktop.png`, `journey-mobile.png`, `journey-desktop-full.png`, `journey-cluster-open.png`
-- `qa/screenshots/experiences/time-machine-desktop.png`, `time-machine-mobile.png`, `time-machine-desktop-full.png`
+- `qa/screenshots/experiences/time-machine-desktop.png`, `time-machine-mobile.png`, `time-machine-desktop-full.png`, `time-machine-featured.png`, `time-machine-featured-mobile.png`
+- `qa/screenshots/experiences/club-guide-brentford-desktop.png`, `club-guide-brentford-mobile.png`
 - `qa/screenshots/experiences/head-to-head-desktop.png`, `head-to-head-mobile.png`, `head-to-head-desktop-full.png`
 - `qa/screenshots/experiences/passport-desktop.png`, `passport-mobile.png`, `passport-desktop-full.png`
 - `qa/screenshots/experiences/connections-desktop.png`, `connections-mobile.png`, `connections-desktop-full.png`
@@ -98,9 +101,9 @@ Local cold-cache mobile measurements (Fast 3G, 4× CPU):
 
 | Prototype | FCP | Load | Transfer |
 |---|---:|---:|---:|
-| Football Journey | 736 ms | 2.67 s | 739 KB |
-| Football Time Machine | 892 ms | 2.15 s | 673 KB |
-| Head to Head | 780 ms | 2.37 s | 650 KB |
-| Football Passport | 716 ms | 2.29 s | 631 KB |
+| Football Journey | 708 ms | 2.58 s | 726 KB |
+| Football Time Machine | 772 ms | 1.99 s | 661 KB |
+| Head to Head | 808 ms | 2.37 s | 653 KB |
+| Football Passport | 708 ms | 2.27 s | 632 KB |
 
 These are local lab numbers, not field data.

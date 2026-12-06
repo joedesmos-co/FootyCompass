@@ -44,7 +44,8 @@ for (const clubId of CLUBS) {
     const basic = BASIC.players?.[entry.playerId] || null;
     const birth = core?.birthDate || birthFor(entry, basic);
     const age = ageOn(rosterDate, birth);
-    const isYouth = age != null && age <= 21;
+    const seniorSpell = (core?.spells || []).some((spell) => spell.start && !spell.likelyYouth && !spell.college);
+    const isYouth = age != null ? age < 22 && !seniorSpell : !seniorSpell;
     if (isYouth) counts.youth += 1; else counts.senior += 1;
     if (!core) {
       if (isYouth) counts.youthBasic += 1; else counts.seniorBasic += 1;
@@ -72,7 +73,7 @@ const lines = [
   '',
   `Generated: ${new Date().toISOString().slice(0, 10)}`,
   '',
-  'Senior = aged 22 or older on the verified roster date. Youth = 21 or younger, or no verified birth date is available in the source. A player is comprehensive when the core record has a dated senior spell, a statistics source and an accepted portrait. Commercial eligibility excludes players whose only statistics are the review-status official overlay.',
+  'Senior = aged 22 or older on the verified roster date, or already has a dated non-youth senior spell. Youth = younger and no dated senior spell. A player is comprehensive when the core record has a dated senior spell, a statistics source and an accepted portrait. Commercial eligibility excludes players whose only statistics are the review-status official overlay.',
   '',
   '| Club | League | Roster date | Senior | Youth | Senior comprehensive | Senior partial | Senior basic | Youth basic | Missing portrait | Missing stats | Missing biography | Commercial eligible | Senior % |',
   '|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',

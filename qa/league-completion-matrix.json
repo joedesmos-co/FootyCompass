@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:42:41.846Z",
+  "generatedAt": "2026-12-06T02:54:28.647Z",
   "rows": [
     {
       "leagueId": "la-liga",
@@ -10,13 +10,13 @@
       "indexableClubs": 22,
       "squadClubs": 18,
       "squadEntries": 609,
-      "comprehensive": 166,
-      "partial": 174,
+      "comprehensive": 191,
+      "partial": 149,
       "basic": 269,
-      "missingPortrait": 429,
-      "missingCareer": 315,
+      "missingPortrait": 416,
+      "missingCareer": 280,
       "missingStats": 135,
-      "comprehensivePct": 27.3
+      "comprehensivePct": 31.4
     },
     {
       "leagueId": "premier-league",
@@ -24,16 +24,16 @@
       "country": "England",
       "clubsInGraph": 31,
       "routableClubs": 31,
-      "indexableClubs": 30,
+      "indexableClubs": 31,
       "squadClubs": 20,
       "squadEntries": 608,
-      "comprehensive": 370,
-      "partial": 129,
-      "basic": 109,
-      "missingPortrait": 190,
-      "missingCareer": 173,
-      "missingStats": 64,
-      "comprehensivePct": 60.9
+      "comprehensive": 430,
+      "partial": 87,
+      "basic": 91,
+      "missingPortrait": 168,
+      "missingCareer": 104,
+      "missingStats": 61,
+      "comprehensivePct": 70.7
     },
     {
       "leagueId": "bundesliga",
@@ -44,13 +44,13 @@
       "indexableClubs": 21,
       "squadClubs": 9,
       "squadEntries": 291,
-      "comprehensive": 80,
-      "partial": 28,
+      "comprehensive": 85,
+      "partial": 23,
       "basic": 183,
-      "missingPortrait": 206,
-      "missingCareer": 190,
+      "missingPortrait": 202,
+      "missingCareer": 187,
       "missingStats": 187,
-      "comprehensivePct": 27.5
+      "comprehensivePct": 29.2
     },
     {
       "leagueId": "ligue-1",
@@ -58,16 +58,16 @@
       "country": "France",
       "clubsInGraph": 22,
       "routableClubs": 22,
-      "indexableClubs": 20,
+      "indexableClubs": 21,
       "squadClubs": 9,
       "squadEntries": 266,
-      "comprehensive": 59,
-      "partial": 12,
+      "comprehensive": 61,
+      "partial": 10,
       "basic": 195,
-      "missingPortrait": 203,
-      "missingCareer": 199,
+      "missingPortrait": 202,
+      "missingCareer": 196,
       "missingStats": 201,
-      "comprehensivePct": 22.2
+      "comprehensivePct": 22.9
     },
     {
       "leagueId": "serie-a",
@@ -78,13 +78,13 @@
       "indexableClubs": 23,
       "squadClubs": 3,
       "squadEntries": 80,
-      "comprehensive": 53,
-      "partial": 4,
+      "comprehensive": 54,
+      "partial": 3,
       "basic": 23,
-      "missingPortrait": 27,
+      "missingPortrait": 26,
       "missingCareer": 23,
       "missingStats": 23,
-      "comprehensivePct": 66.3
+      "comprehensivePct": 67.5
     },
     {
       "leagueId": "mls",
