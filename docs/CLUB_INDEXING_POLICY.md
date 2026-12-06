@@ -16,7 +16,7 @@ Status: development policy. It explains why the club counts differ and what must
 | Zero-player unrouted clubs | 92 |
 | Substantive (campaign definition) | 539 |
 | Substantive (strict structured-data audit) | 500 |
-| Original club guides | 75 |
+| Original club guides | 79 |
 | Clubs with league-season records | 344 |
 | Clubs with verified current squads | 60 |
 | Clubs with curated legends | 47 |

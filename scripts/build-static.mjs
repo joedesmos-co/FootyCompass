@@ -84,6 +84,8 @@ async function main() {
     try {
       const response = await page.goto(`${BASE}${route.path}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
       await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true, { timeout: 45000 });
+      const expectedCanonical = `${SITE}${route.path === '/' ? '/' : route.path}`;
+      await page.waitForFunction((expected) => document.querySelector('link[rel="canonical"]')?.href === expected, expectedCanonical, { timeout: 45000 }).catch(() => {});
       await page.waitForFunction(() => Boolean(document.querySelector('h1')), { timeout: 20000 }).catch(() => {});
       await page.waitForTimeout(30);
       const rawHtml = (await page.content()).replaceAll(`${BASE}/`, '/').replaceAll(BASE, '');

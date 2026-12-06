@@ -1,13 +1,13 @@
 # Profile completeness
 
-Generated: 2026-12-06T15:59:06.357Z
+Generated: 2026-12-06T21:27:24.855Z
 
 ## Player profiles
 
 - Core records: **1346**
 - Basic squad identities: **756**
-- Comprehensive profiles: **1060 / 1346**
-- Substantive but partial: **286**
+- Comprehensive profiles: **1064 / 1346**
+- Substantive but partial: **282**
 - All navigable records: **2102**
 - Missing statistics: **55**
 - Core missing portrait: **254**
@@ -26,7 +26,7 @@ Generated: 2026-12-06T15:59:06.357Z
 - Substantive club profiles: **500 / 1204**
 - Routed/indexable: **542**
 - With verified current squad: **60**
-- With fan guide: **75**
+- With fan guide: **79**
 - With curated legends: **47**
 - With league-season records: **344**
 - With recorded stadium: **889**
@@ -185,7 +185,6 @@ Generated: 2026-12-06T15:59:06.357Z
 | Gerard Martín | portrait, honours |
 | Gheorghe Hagi | statistics, officialOverlay |
 | Giorgi Kochorashvili | portrait, honours |
-| Gonzalo García | nationality, honours |
 | Gorka Carrera | portrait, honours |
 | Guillermo | portrait, honours |
 | Habib Diarra | portrait, honours |
@@ -205,6 +204,7 @@ Generated: 2026-12-06T15:59:06.357Z
 | Jaka Bijol | portrait, honours |
 | Javi Galán | portrait, honours |
 | Javi Montero | career, honours |
+| Javi Puado | portrait, honours |
 
 ## Club backlog
 

@@ -141,7 +141,7 @@ Sportmonks Growth is the closest functional replacement for the current 12-leagu
 
 The current safe build is produced from the same code and data, with every review-status import removed. It proves the site can still function without official league/club material:
 
-- **2,476 routes / 2,015 indexable**.
+- **2,480 routes / 2,019 indexable**.
 - Withheld: **983 overlay records, 60 official squads, 756 basic identities and 993 official stat sources**.
 - Retained: **1,346 core profiles, 1,092 portraits, 1,167 Wikipedia career tables, 1,338 player source biographies and 468 club source summaries**.
 

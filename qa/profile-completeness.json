@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T15:59:06.357Z",
+  "generatedAt": "2026-12-06T21:27:24.855Z",
   "players": {
     "total": 2102,
     "core": 1346,
     "basic": 756,
-    "comprehensive": 1060,
-    "substantive": 286,
-    "full": 1060,
-    "partial": 1042,
+    "comprehensive": 1064,
+    "substantive": 282,
+    "full": 1064,
+    "partial": 1038,
     "missingStatistics": 55,
     "missingPortrait": 1010,
     "missingBirth": 420,
@@ -30,7 +30,7 @@
     "substantive": 500,
     "routed": 542,
     "withSquad": 60,
-    "withGuide": 75,
+    "withGuide": 79,
     "withLegends": 47,
     "withSeasonRecords": 344,
     "withStadium": 889
@@ -7427,29 +7427,6 @@
       "level": "substantive"
     },
     {
-      "id": "gonzalo-garcia",
-      "name": "Gonzalo García",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "gorka-carrera",
       "name": "Gorka Carrera",
       "fields": {
@@ -9060,29 +9037,6 @@
       "level": "substantive"
     },
     {
-      "id": "city-a-oliver-mcburnie",
-      "name": "Oliver McBurnie",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "honours"
-      ],
-      "clubCount": 10,
-      "level": "substantive"
-    },
-    {
       "id": "orejuela",
       "name": "Orejuela",
       "fields": {
@@ -10003,6 +9957,30 @@
       "level": "substantive"
     },
     {
+      "id": "town-abdoul-ouattara",
+      "name": "Abdoul Ouattara",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": true,
+        "biography": false
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "biography"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
       "id": "alexis-ciria",
       "name": "Alexis Ciria",
       "fields": {
@@ -10387,6 +10365,30 @@
       "level": "substantive"
     },
     {
+      "id": "djordje-petrovic",
+      "name": "Djordje Petrovic",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": true,
+        "biography": false
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "biography"
+      ],
+      "clubCount": 6,
+      "level": "substantive"
+    },
+    {
       "id": "edward-cedeno",
       "name": "Edward Cedeño",
       "fields": {
@@ -10747,30 +10749,6 @@
       "level": "substantive"
     },
     {
-      "id": "jack-hinshelwood",
-      "name": "Jack Hinshelwood",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": false
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "honours",
-        "biography"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "jack-porter",
       "name": "Jack Porter",
       "fields": {
@@ -10912,30 +10890,6 @@
         "officialOverlay"
       ],
       "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "jannik-schuster",
-      "name": "Jannik Schuster",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": false
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "honours",
-        "biography"
-      ],
-      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -11707,6 +11661,30 @@
       "level": "substantive"
     },
     {
+      "id": "town-sasa-lukic",
+      "name": "Sasa Lukic",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": true,
+        "biography": false
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "biography"
+      ],
+      "clubCount": 6,
+      "level": "substantive"
+    },
+    {
       "id": "steven-hall",
       "name": "Steven Hall",
       "fields": {
@@ -11997,31 +11975,6 @@
       "club": "Valencia",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "town-abdoul-ouattara",
-      "name": "Abdoul Ouattara",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": false
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "portrait",
-        "honours",
-        "biography"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
     },
     {
       "id": "adam-arvelo",
@@ -13594,31 +13547,6 @@
       "club": "Getafe",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "djordje-petrovic",
-      "name": "Djordje Petrovic",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": false
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "portrait",
-        "honours",
-        "biography"
-      ],
-      "clubCount": 6,
-      "level": "substantive"
     },
     {
       "id": "squad-barcelona-dominik-livakovic",
@@ -16522,31 +16450,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "town-sasa-lukic",
-      "name": "Sasa Lukic",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": false
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "portrait",
-        "honours",
-        "biography"
-      ],
-      "clubCount": 6,
-      "level": "substantive"
-    },
-    {
       "id": "sean-dulic",
       "name": "Sean Dulic",
       "fields": {
@@ -16735,6 +16638,31 @@
       "club": "Ipswich Town",
       "league": "Premier League",
       "sourceType": "official squad roster"
+    },
+    {
+      "id": "stefanos-tzimas",
+      "name": "Stefanos Tzimas",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": false
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay",
+        "biography"
+      ],
+      "clubCount": 5,
+      "level": "substantive"
     },
     {
       "id": "squad-leganes-suleiman-el-haddadi-mohamed",
@@ -17630,32 +17558,6 @@
       "club": "Hull City",
       "league": "Premier League",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "stefanos-tzimas",
-      "name": "Stefanos Tzimas",
-      "fields": {
-        "identity": true,
-        "nationality": false,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": false
-      },
-      "full": false,
-      "missing": [
-        "nationality",
-        "portrait",
-        "honours",
-        "officialOverlay",
-        "biography"
-      ],
-      "clubCount": 5,
-      "level": "substantive"
     },
     {
       "id": "squad-hull-city-a-tim-iroegbunam",

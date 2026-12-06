@@ -19,7 +19,10 @@ async function preloadInitialRoute() {
     if (path.startsWith('/players/')) {
       const playerId = decodeURIComponent(path.split('/')[2] || '');
       const page = await import('./pages/PlayerPage.jsx');
-      if (playerId) await import('./lib/playerStatsShards.js').then((module) => module.preloadPlayerStats(playerId));
+      if (playerId) {
+        await import('./lib/playerProfileData.js').then((module) => module.preloadPlayerProfile(playerId));
+        await import('./lib/playerStatsShards.js').then((module) => module.preloadPlayerStats(playerId));
+      }
       return page;
     }
     if (path.startsWith('/clubs/')) return await import('./pages/ClubPage.jsx');
@@ -61,7 +64,23 @@ function start() {
   });
 }
 
-// Let the prerendered cover, text and fonts paint before loading the route
-// module and its data. Hydration then replaces matching content, not a fallback.
-if (document.readyState === 'complete') setTimeout(start, 0);
-else window.addEventListener('load', () => setTimeout(start, 0), { once: true });
+// Let the prerendered page paint for two frames, then hydrate. Waiting for
+// every image/font made interactive controls unresponsive for too long.
+const scheduleStart = () => requestAnimationFrame(() => requestAnimationFrame(start));
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scheduleStart, { once: true });
+else scheduleStart();
+
+// Never let a pre-hydration click silently do nothing.
+const hydrationStatus = document.getElementById('hydration-status');
+document.addEventListener('click', (event) => {
+  if (window.__FOOTYCOMPASS_READY__ === true) return;
+  const control = event.target.closest('button, [role="tab"], input, select');
+  if (!control) return;
+  event.preventDefault();
+  event.stopPropagation();
+  if (hydrationStatus) {
+    hydrationStatus.textContent = 'Loading interactive controls…';
+    hydrationStatus.dataset.visible = 'true';
+    window.setTimeout(() => { hydrationStatus.dataset.visible = 'false'; }, 2500);
+  }
+}, true);

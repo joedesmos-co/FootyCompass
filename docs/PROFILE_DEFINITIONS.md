@@ -57,7 +57,7 @@ It is not a claim that the whole page is cleared: Wikipedia text remains CC BY-S
 | Honours recorded | 218 | 218 |
 | Official overlay | 689 | 809 |
 | Basic identities | 924 | 756 |
-| Comprehensive (current definition) | 824 | 1,060 |
+| Comprehensive (current definition) | 824 | 1,064 |
 
 The previous checkpoint has been recalculated from its committed data using the current one-spell definition. Its old published figure of 747 used a two-spell career rule and is not comparable.
 
@@ -85,15 +85,15 @@ The two new basic identities are intentional. Pepe (Villarreal) and Zico (Legan√
 
 - Previous published comprehensive: **747**.
 - Previous checkpoint under the current one-spell rule: **824** (+77 from classification alone).
-- Current comprehensive: **1,060**.
-- Comparable new-data gain: **236** comprehensive profiles.
-- Gain versus the old published figure: **313**, but only the 236 figure is a like-for-like data improvement.
+- Current comprehensive: **1,064**.
+- Comparable new-data gain: **240** comprehensive profiles.
+- Gain versus the old published figure: **317**, but only the 240 figure is a like-for-like data improvement.
 
 The main current constraints are portrait availability and source depth, not the classification rule.
 
 ## 5. Commercial-safe coverage
 
-The development build currently has **1,060** comprehensive profiles. Removing review-status official overlays and official squads leaves **989** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
+The development build currently has **1,064** comprehensive profiles. Removing review-status official overlays and official squads leaves **993** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
 
 The safe build still contains Wikipedia/Wikidata/OpenFootball content and per-file Commons images. It does not contain official squad imports or official overlay source references.
 

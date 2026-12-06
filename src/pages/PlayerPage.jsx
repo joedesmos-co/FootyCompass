@@ -5,19 +5,20 @@ import ClubMark from '../components/ui/ClubMark.jsx';
 import CountryFlag from '../components/ui/CountryFlag.jsx';
 import PlayerMark from '../components/ui/PlayerMark.jsx';
 import CareerChart from '../components/football/CareerChart.jsx';
-import NotFoundPage from './NotFoundPage.jsx';
-import playerPortraits from '../data/playerPortraits.json';
 import { getClubColors } from '../data/brand.js';
 import {
   formatSpellRange,
   getAge,
   getClub,
   getClubPlayers,
-  getPlayer,
+  getClubGuide,
   getPlayerNationality,
+  getPlayerPortrait,
+  getPlayerCurrentClub,
   hasClubProfile,
   roleLabel,
-} from '../lib/football.js';
+  setPlayerProfile,
+} from '../lib/playerProfileContext.js';
 import {
   formatMetric,
   getScope,
@@ -27,9 +28,8 @@ import {
   per90,
 } from '../lib/playerStatsMeta.js';
 import { getCachedPlayerStats, loadPlayerStats } from '../lib/playerStatsShards.js';
+import { getCachedPlayerProfile, loadPlayerProfile } from '../lib/playerProfileData.js';
 import { loadPlayerExtract } from '../lib/playerExtracts.js';
-import { getPlayerCurrentClub } from '../lib/squads.js';
-import { getClubGuide } from '../content/articles.js';
 import styles from '../styles/player.module.css';
 
 const TABS = [
@@ -158,18 +158,17 @@ function extraStatItems(metrics, role) {
 
 export default function PlayerPage() {
   const { id } = useParams();
-  const corePlayer = getPlayer(id);
-  const [basicPlayer, setBasicPlayer] = useState(null);
-  const [loading, setLoading] = useState(!corePlayer);
+  const [profile, setProfile] = useState(() => getCachedPlayerProfile(id));
+  const [loading, setLoading] = useState(() => !getCachedPlayerProfile(id));
   const [stats, setStats] = useState(() => getCachedPlayerStats(id));
   const [statsLoading, setStatsLoading] = useState(() => !getCachedPlayerStats(id));
 
   useEffect(() => {
-    if (corePlayer) return undefined;
     let alive = true;
-    import('../lib/squadProfiles.js').then(({ getSquadProfile }) => {
+    if (!getCachedPlayerProfile(id)) setLoading(true);
+    loadPlayerProfile(id).then((value) => {
       if (!alive) return;
-      setBasicPlayer(getSquadProfile(id));
+      setProfile(value);
       setLoading(false);
     });
     return () => { alive = false; };
@@ -177,7 +176,7 @@ export default function PlayerPage() {
 
   useEffect(() => {
     let alive = true;
-    setStatsLoading(true);
+    if (!getCachedPlayerStats(id)) setStatsLoading(true);
     loadPlayerStats(id).then((value) => {
       if (!alive) return;
       setStats(value);
@@ -186,10 +185,10 @@ export default function PlayerPage() {
     return () => { alive = false; };
   }, [id]);
 
-  if (loading || statsLoading) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading player record…</p></div></div>;
-  if (corePlayer) return <PlayerProfile player={corePlayer} stats={stats} />;
-  if (!basicPlayer) return <NotFoundPage />;
-  return <PlayerProfile player={basicPlayer} stats={stats} />;
+  if (loading || !profile) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading player record…</p></div></div>;
+  setPlayerProfile(profile);
+  if (statsLoading) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading player record…</p></div></div>;
+  return <PlayerProfile player={profile.player} stats={stats} />;
 }
 
 function PlayerProfile({ player, stats }) {
@@ -217,7 +216,7 @@ function PlayerProfile({ player, stats }) {
   const clubColors = getClubColors(club || player.id);
   const clubName = currentClub?.club?.fullName || currentClub?.club?.name || club?.fullName || club?.name || stats?.latestSeason?.club || player.lastClubName;
   const clubStatusLabel = currentClub ? `Current club · verified squad, ${currentClub.asOf}` : stats ? 'Latest season club · not verified current' : 'Last recorded club · not verified current';
-  const portrait = playerPortraits.players[player.id];
+  const portrait = getPlayerPortrait();
   const competitionLabel = currentClub?.club?.leagueName || stats?.latestSeason?.competition || leagueLabel(club);
   const nationality = getPlayerNationality(player);
   const age = getAge(player);

@@ -14,7 +14,7 @@ export default function SearchBar({ large = false, placeholder = 'Search players
   }
 
   return (
-    <form className={`${styles.searchBar} ${large ? styles.searchBarLarge : ''}`} role="search" onSubmit={submit}>
+    <form className={`${styles.searchBar} ${large ? styles.searchBarLarge : ''}`} role="search" action="/search" method="get" onSubmit={submit}>
       <label htmlFor={id} className="sr-only">
         Search FootyCompass
       </label>

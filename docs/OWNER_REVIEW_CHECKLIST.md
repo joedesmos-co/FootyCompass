@@ -45,7 +45,7 @@ Check specifically:
 
 Current state:
 
-- 1,346 core players; 1,060 comprehensive; 1,338 with attributed source biographies.
+- 1,346 core players; 1,064 comprehensive; 1,338 with attributed source biographies.
 - 1,092 accepted portraits; 254 core players without one.
 - 1,204 clubs; 977 routable; 542 indexable; 539 substantive under the campaign definition; 500 under the stricter structured-data audit; 435 thin/noindex; 156 graph-only stubs and 227 clubs unrouted.
 - 60 verified current squads; 1,884 squad entries; 862 comprehensive players inside those squads.

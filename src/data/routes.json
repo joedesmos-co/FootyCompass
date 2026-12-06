@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T17:02:04.817Z",
+  "generatedAt": "2026-12-06T21:56:39.086Z",
   "dataAsOf": "2026-11-29",
-  "total": 3232,
-  "indexable": 2015,
+  "total": 3236,
+  "indexable": 2019,
   "routes": [
     {
       "path": "/",
@@ -21067,6 +21067,30 @@
     },
     {
       "path": "/learn/club-guides/saint-etienne",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/leicester-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/rennes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/nice",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/stuttgart",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "article"

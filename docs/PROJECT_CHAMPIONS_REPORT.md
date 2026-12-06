@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_INFINITY_REPORT.md`. Retained for history.
+
 # Project Champions — completion report
 
 Starting commit: `ebc4c81`

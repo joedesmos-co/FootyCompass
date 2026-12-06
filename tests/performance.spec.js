@@ -31,3 +31,31 @@ test('homepage hydration preserves layout stability', async ({ page }) => {
   const cls = await page.evaluate(() => window.__footyCls);
   expect(cls).toBeLessThan(0.05);
 });
+
+
+test('pre-hydration controls explain the wait instead of ignoring input', async ({ page }) => {
+  await page.goto('/');
+  await waitForApp(page);
+  await page.evaluate(() => { window.__FOOTYCOMPASS_READY__ = false; });
+  await page.getByRole('button', { name: /Search FootyCompass/i }).click();
+  await expect(page.locator('#hydration-status')).toContainText(/Loading interactive controls/i);
+  await page.evaluate(() => { window.__FOOTYCOMPASS_READY__ = true; });
+});
+
+
+test('throttled first-paint interaction gives immediate feedback', async ({ page, context, browserName }) => {
+  test.skip(browserName !== 'chromium', 'CDP throttling is Chromium-only');
+  const client = await context.newCDPSession(page);
+  await client.send('Network.enable');
+  await client.send('Network.setCacheDisabled', { cacheDisabled: true });
+  await client.send('Network.emulateNetworkConditions', {
+    offline: false,
+    latency: 150,
+    downloadThroughput: (1.6 * 1024 * 1024) / 8,
+    uploadThroughput: (750 * 1024) / 8,
+  });
+  await client.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  await page.getByRole('button', { name: /Search FootyCompass/i }).click();
+  await expect(page.getByRole('dialog').or(page.locator('#hydration-status'))).toBeVisible({ timeout: 5000 });
+});

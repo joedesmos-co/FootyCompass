@@ -257,3 +257,24 @@ p {
     scroll-behavior: auto !important;
   }
 }
+
+#hydration-status {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  z-index: 200;
+  transform: translateX(-50%);
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 6px 24px rgba(21, 28, 24, 0.18);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 140ms ease;
+}
+
+#hydration-status[data-visible="true"] { opacity: 1; }
