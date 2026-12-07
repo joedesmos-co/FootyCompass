@@ -43,21 +43,21 @@ It is not a claim that the whole page is cleared: Wikipedia text remains CC BY-S
 
 ## 2. Field-level coverage
 
-| Field | Previous checkpoint (`4580830`) | Current checkpoint |
-|---|---:|---:|
-| Core players | 1,176 | 1,346 |
-| Identity | 1,176 | 1,346 |
-| Nationality | 1,171 | 1,346 |
-| Position | 1,176 | 1,346 |
-| Birth date/year | 1,176 | 1,346 |
-| At least one dated senior spell | 1,054 | 1,338 |
-| Statistics table or overlay | 1,086 | 1,291 |
-| Accepted portrait | 953 | 1,092 |
-| Attributed source biography | 741 | 1,338 |
-| Honours recorded | 218 | 218 |
-| Official overlay | 689 | 809 |
-| Basic identities | 924 | 756 |
-| Comprehensive (current definition) | 824 | 1,064 |
+| Field | Previous checkpoint (`4580830`) | Previous Project Infinity | Current Project Club Legends |
+|---|---:|---:|---:|
+| Core players | 1,176 | 1,346 | **1,616** |
+| Identity | 1,176 | 1,346 | **1,616** |
+| Nationality | 1,171 | 1,346 | **1,616** |
+| Position | 1,176 | 1,346 | **1,616** |
+| Birth date/year | 1,176 | 1,346 | **1,616** |
+| At least one dated senior spell | 1,054 | 1,338 | **1,616** |
+| Statistics table or overlay | 1,086 | 1,291 | **1,533** |
+| Accepted portrait | 953 | 1,092 | **1,214** |
+| Attributed source biography | 741 | 1,338 | **1,614** |
+| Honours recorded | 218 | 218 | **218** |
+| Official overlay | 689 | 809 | **842** |
+| Basic identities | 924 | 756 | **486** |
+| Comprehensive (current definition) | 824 | 1,064 | **1,181** |
 
 The previous checkpoint has been recalculated from its committed data using the current one-spell definition. Its old published figure of 747 used a two-spell career rule and is not comparable.
 
@@ -65,35 +65,33 @@ The previous checkpoint has been recalculated from its committed data using the 
 
 | Change | Players |
 |---|---:|
-| Previous core | 1,176 |
-| Wikipedia infobox promotions | +169 |
-| Manual Antonín Kinský record | +1 |
-| Current core | **1,346** |
+| Previous core at Project Infinity | 1,346 |
+| Project Club Legends infobox promotions | +270 |
+| Current core | **1,616** |
 
 | Change | Players |
 |---|---:|
-| Previous basic identities | 924 |
-| Promoted to core | -170 |
-| New basic identities created for namesake fixes (Nicolas Pépé, Zico Buurmeester) | +2 |
-| Current basic identities | **756** |
+| Previous basic identities | 756 |
+| Promoted to core | -270 |
+| Current basic identities | **486** |
 
-Total navigable records: **2,102** (previous 2,100; +2 new basic identities).
+Total navigable records remain **2,102** (1,616 core + 486 basic).
 
-The two new basic identities are intentional. Pepe (Villarreal) and Zico (Leganés) were previously linked to retired namesakes. They are now separate current-player records; the retired Pepe and Zico remain core records.
+The two namesake-fix basic identities from the previous checkpoint (Pepe at Villarreal, Zico at Leganés) remain separate current-player records. They are not affected by this campaign.
 
 ## 4. Data versus classification
 
 - Previous published comprehensive: **747**.
-- Previous checkpoint under the current one-spell rule: **824** (+77 from classification alone).
-- Current comprehensive: **1,064**.
-- Comparable new-data gain: **240** comprehensive profiles.
-- Gain versus the old published figure: **317**, but only the 240 figure is a like-for-like data improvement.
+- Project Infinity under the current one-spell rule: **1,064**.
+- Current comprehensive: **1,181**.
+- Comparable new-data gain this campaign: **117** comprehensive profiles.
+- Gain versus the old published figure: **434**, but only the 117 figure is a like-for-like campaign improvement.
 
 The main current constraints are portrait availability and source depth, not the classification rule.
 
 ## 5. Commercial-safe coverage
 
-The development build currently has **1,064** comprehensive profiles. Removing review-status official overlays and official squads leaves **993** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
+The development build currently has **1,181** comprehensive profiles. Removing review-status official overlays and official squads leaves **1,095** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
 
 The safe build still contains Wikipedia/Wikidata/OpenFootball content and per-file Commons images. It does not contain official squad imports or official overlay source references.
 

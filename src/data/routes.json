@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T21:56:39.086Z",
+  "generatedAt": "2026-12-07T00:15:00.977Z",
   "dataAsOf": "2026-11-29",
-  "total": 3236,
-  "indexable": 2019,
+  "total": 3282,
+  "indexable": 2562,
   "routes": [
     {
       "path": "/",
@@ -8419,6 +8419,1626 @@
       "type": "player"
     },
     {
+      "path": "/players/junior-r",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/a-diatta",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/felix",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/pelayo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alejandro-balde",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/madrid-marc-cucurella",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/madrid-alvaro-carreras",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/nicolas-pepe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ruben-vargas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sociedad-job-ochieng",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sociedad-arsen-zakharyan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/palmas-marvin-park",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/luis-rioja",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/naim-garcia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/arnau-tenas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/adrian-fuentes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/justin-kalumba",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/christantus-uche",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vallecano-isi-palazon",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vallecano-sergio-camello",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vallecano-mujaid-sadick",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vallecano-jorge-de-frutos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vallecano-emil-audero",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sergi-puig",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-jannis-bartl",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-jonas-urbig",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-cassiano-kiala",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-erblin-osmani",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-bara-sapoko-ndiaye",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-david-santos-daiber",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-maycon-cardozo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-bastian-assomo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/munich-tim-binder",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-waldemar-anton",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-joane-gadou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-kaua-prates",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-filippo-mane",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-luca-reggiani",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-felix-nmecha",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-konstantinos-karetsas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-justin-lerma",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-mussa-kaba",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-samuele-inacio",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dortmund-mathis-albert",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-marius-funk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-dennis-seimen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-stefan-drljaca",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-ramon-hendriks",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-josha-vagnoman",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-luca-jaquez",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-leonidas-stergiou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-lorenz-assignon",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-dan-axel-zagadou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-finn-jeltsch",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-dominik-nothnagel",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-nikolas-nartey",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-jarzinho-malanga",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-yanik-spalt",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-dzenan-pejcinovic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/stuttgart-jamie-leweling",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lukas-petersson",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/robin-hranac",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/valentin-gendrey",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/albian-hajdari",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mats-rots",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leon-avdullahu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/luis-engelns",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/nathan-de-cat",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/wouter-burger",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bambase-conte",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alexander-prass",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/cajetan-lenz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/max-moerstedt",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/adam-hlozek",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/fisnik-asllani",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/adam-daghim",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/tim-lemperle",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-janis-blaswich",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-facundo-medina",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-loic-bade",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-tim-oermann",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-ibrahim-maza",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-afonso-moreira",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-martin-terrier",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-victor-boniface",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-eliesse-ben-seghir",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-christian-kofane",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/leverkusen-montrell-culbreath",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-kaua-santos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-elias-baum",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-nnamdi-collins",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-oscar-hojlund",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-fares-chaibi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-raphael-onyedika",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-jeremiaha-maluze",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-younes-ebnoutalib",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-malik-pimpong",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/frankfurt-jessic-ngankam",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-daniel-batz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-fabio-chiarodia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-kevin-diks",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-daiki-hashioka",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-kevin-stoger",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-enzo-leopold",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-franck-honorat",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-jens-castrop",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-nicolas-kuhn",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-robin-hack",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-wael-mohya",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-zento-uno",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-isac-lidberg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/monchengladbach-iaia-manco-danfa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-markus-kolke",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-amos-pieper",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-mick-schmetgens",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-ramiz-hamouda",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-jens-stage",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-ludovit-reis",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-eren-dinkci",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-dariusz-stalmach",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-skelly-alvero",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-youri-regeer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-justin-njinmah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-marco-grull",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/bremen-kenny-quetant",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/hasan-kurucay",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/timo-becker",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/tomas-kalas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/anton-donkor",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/vitalie-becker",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mertcan-ayhan",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ron-schallenberg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/satoshi-tanaka",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/janik-bachmann",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/soufiane-el-faouzi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/adil-aouchiche",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/junior-dina-ebimbe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/max-gruger",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/emil-hojlund",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/kenan-karaman",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/junior-adamu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/zaid-tchibara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-pietro-terracciano",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-davide-bartesaghi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-sankhoun-diawara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-matteo-gabbia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-alphadjo-cisse",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-christian-comotto",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-francesco-camarda",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-ivan-provedel",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-petar-sucic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-andy-diouf",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-ange-yoan-bonny",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/milan-pio-esposito",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/timothy-weah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ulisses-garcia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/kelyann-bezahaf",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/tochukwu-nnadi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/himad-abdelli",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/nouhoum-kamissoko",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/neal-maupay",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/faris-moumbagna",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alexi-koum",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/nicolas-lemaitre",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/anthony-rouault",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/adrien-thomasson",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mahdi-camara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/henrick-do-marcolino",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/arnaud-nordin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/berke-ozer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/romain-perraud",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/tiago-santos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/calvin-verdonk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/isaac-cossier",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/maxima-goffi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/hakon-haraldsson",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/osame-sahraoui",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ngal-ayel-mukau",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/basar-onal",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/dilane-bakwa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gaetan-perrin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/hamza-igamane",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/soriba-diaoune",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/justin-bengui",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lassine-diarra",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/zachary-athekame",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/felix-bacher",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ruben-kluivert",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/clinton-mata",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/steeve-kango",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mads-bidstrup",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/khalis-merah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/tyler-morton",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/noah-nartey",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ernest-nuamah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/julien-duranville",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/adil-hamdani",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/remi-himbert",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/guillaume-restes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mathys-niflore",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/rasmus-nicolaisen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/david-odogu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ismail-diallo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alexis-vossah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/niko-sigur",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/abu-francis",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/rafik-messali",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/niklas-schmidt",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/santiago-hidalgo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sion-oppong",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mathis-amougou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/casper-tengstedt",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/ilyas-azizi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/yehvann-diouf",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mohamed-abdelmonem",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/niels-nkounkou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/youssouf-ndayishimiye",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/hamza-koutoune",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/hicham-boudaoui",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/laurent-abergel",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/issiaga-camara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/nathan-ngoumou",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/alidu-seidu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/salis-abdul-samed",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/sofiane-diop",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/elye-wahi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/isak-jansson",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/melvin-zinga",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/oumar-pona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/carlens-arcus",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/joseph-kalulu",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/jordan-lefort",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/emmanuel-biumla",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lilian-raolisoa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/louis-mouton",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/yassin-belkhdim",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/marius-louer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/anthony-bermont",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/usman-simbakoli",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/prosper-peter",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/harouna-djibirin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/jim-allevinah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/philipp-kohn",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/christian-mawissa",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/flavio-nazinho",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/lamine-camara",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/pape-cabral",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mathys-detourbet",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/matthis-abline",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/mika-biereth",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/paris-brunner",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/gleison-bremer",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/andrea-cambiaso",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/edon-zhegrova",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-oscar-zambrano",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-elliot-stroud",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-darko-gyabi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-matt-crooks",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-kieran-dowell",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-regan-slater",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-lucas-gourna-douath",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-abdulkadir-omur",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-christos-mouzakitis",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-tim-iroegbunam",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-sorba-thomas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-mohamed-belloumi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-joe-gelhardt",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-ilyas-ansah",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-robinio-vaz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
+      "path": "/players/city-a-mohamed-ali-cho",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
       "path": "/players/squad-arsenal-marcell-washington",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -8867,13 +10487,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-barcelona-alejandro-balde",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-barcelona-wojciech-szczesny",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -8951,20 +10564,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-real-madrid-marc-cucurella",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-real-madrid-alvaro-carreras",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-real-madrid-bernardo-mota-veiga-de-carvalho-e-silva",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -8994,20 +10593,6 @@
     },
     {
       "path": "/players/squad-real-madrid-mario-rivas",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-villarreal-luiz-lucio-reis-junior",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-villarreal-alassane-diatta",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -9245,13 +10830,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-sevilla-ruben-vargas",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-sevilla-arouna-sangante",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -9274,13 +10852,6 @@
     },
     {
       "path": "/players/squad-sevilla-isaac-romero",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-sevilla-felix-alexandre-andrade-sanches-correia",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -9371,28 +10942,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-real-sociedad-job-ochieng",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-real-sociedad-arsen-zakharyan",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-real-sociedad-luka-sucic",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-las-palmas-marvin-park",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -9533,13 +11083,6 @@
     },
     {
       "path": "/players/squad-valencia-javi-guerra",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-valencia-luis-rioja",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -9777,13 +11320,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-leganes-naim-garcia",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-leganes-dani-rodriguez",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -9973,13 +11509,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-mallorca-arnau-tenas",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-mallorca-antonio-sanchez",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -10001,13 +11530,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-mallorca-adrian-fuentes",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-mallorca-antonio-raillo",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -10016,13 +11538,6 @@
     },
     {
       "path": "/players/squad-mallorca-ivan-cuellar-sacristan",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-mallorca-justin-kalumba",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -10190,13 +11705,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-getafe-christantus-uche",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-getafe-jean-valou",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -10295,49 +11803,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-rayo-vallecano-isi-palazon",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rayo-vallecano-sergio-camello",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rayo-vallecano-mujaid-sadick",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-rayo-vallecano-alvaro-garcia",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rayo-vallecano-jorge-de-frutos",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rayo-vallecano-pelayo-fernandez",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rayo-vallecano-emil-audero",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -10387,13 +11853,6 @@
     },
     {
       "path": "/players/squad-rayo-vallecano-gnangoro-bouare-samake",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-girona-sergi-puig",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -10736,21 +12195,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-bayern-munich-jannis-bartl",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-bayern-munich-david-podar-stiube",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayern-munich-jonas-urbig",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -10771,112 +12216,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-bayern-munich-cassiano-kiala",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayern-munich-erblin-osmani",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayern-munich-bara-sapoko-ndiaye",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayern-munich-david-santos-daiber",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayern-munich-maycon-cardozo",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayern-munich-bastian-assomo",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayern-munich-tim-binder",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-borussia-dortmund-alexander-meyer",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-waldemar-anton",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-joane-gadou",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-kaua-prates",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-filippo-mane",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-luca-reggiani",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-felix-nmecha",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-konstantinos-karetsas",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-justin-lerma",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -10890,98 +12230,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-borussia-dortmund-mussa-kaba",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-borussia-dortmund-fabio-silva",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-samuele-inacio",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-dortmund-mathis-albert",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-marius-funk",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-dennis-seimen",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-stefan-drljaca",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-ramon-hendriks",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-josha-vagnoman",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-luca-jaquez",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-leonidas-stergiou",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-lorenz-assignon",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-dan-axel-zagadou",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-finn-jeltsch",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -10995,35 +12244,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-vfb-stuttgart-dominik-nothnagel",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-nikolas-nartey",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-vfb-stuttgart-ertugrul-yigit",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-jarzinho-malanga",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-yanik-spalt",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11037,35 +12258,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-vfb-stuttgart-dzenan-pejcinovic",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-vfb-stuttgart-jamie-leweling",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-lukas-petersson",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-hoffenheim-luca-philipp",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-robin-hranac",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11079,20 +12272,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-hoffenheim-valentin-gendrey",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-albian-hajdari",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-hoffenheim-natnael-abraha",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -11100,63 +12279,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-hoffenheim-mats-rots",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-hoffenheim-tristan-spranger",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-leon-avdullahu",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-luis-engelns",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-nathan-de-cat",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-wouter-burger",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-bambase-conte",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-alexander-prass",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-cajetan-lenz",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11198,41 +12321,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-hoffenheim-max-moerstedt",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-adam-hlozek",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-fisnik-asllani",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-adam-daghim",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hoffenheim-tim-lemperle",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-hoffenheim-jykese-fields",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -11241,34 +12329,6 @@
     },
     {
       "path": "/players/squad-hoffenheim-lion-wagenbach",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-janis-blaswich",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-facundo-medina",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-loic-bade",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-tim-oermann",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11289,13 +12349,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-bayer-leverkusen-ibrahim-maza",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-bayer-leverkusen-kenan-doganay",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -11310,49 +12363,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-bayer-leverkusen-afonso-moreira",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-martin-terrier",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-victor-boniface",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-eliesse-ben-seghir",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-christian-kofane",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-bayer-leverkusen-dustin-buck",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-bayer-leverkusen-montrell-culbreath",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11380,20 +12391,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-eintracht-frankfurt-kaua-santos",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-eintracht-frankfurt-elias-baum",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-eintracht-frankfurt-otavio",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -11408,28 +12405,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-eintracht-frankfurt-nnamdi-collins",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-eintracht-frankfurt-julian-etse",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-eintracht-frankfurt-oscar-hojlund",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-eintracht-frankfurt-fares-chaibi",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11450,49 +12426,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-eintracht-frankfurt-raphael-onyedika",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-eintracht-frankfurt-jeremiaha-maluze",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-eintracht-frankfurt-younes-ebnoutalib",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-eintracht-frankfurt-ayoube-amaimouni-echghouyab",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-eintracht-frankfurt-malik-pimpong",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-eintracht-frankfurt-jessic-ngankam",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-daniel-batz",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11506,28 +12440,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-borussia-monchengladbach-fabio-chiarodia",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-kevin-diks",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-borussia-monchengladbach-jan-leszczynski",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-daiki-hashioka",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11548,49 +12461,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-borussia-monchengladbach-kevin-stoger",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-enzo-leopold",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-franck-honorat",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-borussia-monchengladbach-philipp-sander",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-jens-castrop",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-nicolas-kuhn",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-robin-hack",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11611,27 +12482,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-borussia-monchengladbach-wael-mohya",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-zento-uno",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-borussia-monchengladbach-isac-lidberg",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-borussia-monchengladbach-shuto-machino",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -11646,21 +12496,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-borussia-monchengladbach-iaia-manco-danfa",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-werder-bremen-karl-hein",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-markus-kolke",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11681,13 +12517,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-werder-bremen-amos-pieper",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-werder-bremen-arthur",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -11696,13 +12525,6 @@
     },
     {
       "path": "/players/squad-werder-bremen-moussa-ndiaye",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-mick-schmetgens",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11723,49 +12545,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-werder-bremen-ramiz-hamouda",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-jens-stage",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-ludovit-reis",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-eren-dinkci",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-werder-bremen-chuki",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-dariusz-stalmach",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-skelly-alvero",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11786,35 +12566,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-werder-bremen-youri-regeer",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-werder-bremen-keke-topp",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-justin-njinmah",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-marco-grull",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-werder-bremen-kenny-quetant",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11849,98 +12601,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-schalke-04-hasan-kurucay",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-timo-becker",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-schalke-04-adrian-gantenbein",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-tomas-kalas",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-anton-donkor",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-vitalie-becker",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-mertcan-ayhan",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-ron-schallenberg",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-satoshi-tanaka",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-janik-bachmann",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-soufiane-el-faouzi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-adil-aouchiche",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-junior-dina-ebimbe",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-max-gruger",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -11982,27 +12643,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-schalke-04-emil-hojlund",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-kenan-karaman",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-schalke-04-junior-adamu",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-schalke-04-jean-paul-ndiaye",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12010,42 +12650,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-schalke-04-zaid-tchibara",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-ac-milan-pietro-terracciano",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-ac-milan-davide-bartesaghi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-ac-milan-sankhoun-diawara",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-ac-milan-pervis-estupinan",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-ac-milan-matteo-gabbia",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12066,34 +12671,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-ac-milan-alphadjo-cisse",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-ac-milan-christian-comotto",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-ac-milan-francesco-camarda",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-inter-milan-ivan-provedel",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-inter-milan-yann-aurel-bisseck",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12108,35 +12685,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-inter-milan-petar-sucic",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-inter-milan-luis-henrique-tomaz-de-lima",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-inter-milan-andy-diouf",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-inter-milan-ange-yoan-bonny",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-inter-milan-pio-esposito",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12185,20 +12734,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-marseille-timothy-weah",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-marseille-ulisses-garcia",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-marseille-mohamed-lamine-baradji",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12220,13 +12755,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-marseille-kelyann-bezahaf",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-marseille-hilan-hamzaoui-slimani",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12241,35 +12769,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-marseille-tochukwu-nnadi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-marseille-himad-abdelli",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-marseille-nouhoum-kamissoko",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-marseille-tadjidine-mmadi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-marseille-neal-maupay",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12283,21 +12783,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-marseille-faris-moumbagna",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-marseille-antoine-valero",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-marseille-alexi-koum",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12353,13 +12839,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-rennes-nicolas-lemaitre",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-rennes-kilian-belazzoug",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12389,13 +12868,6 @@
     },
     {
       "path": "/players/squad-rennes-mahamadou-nagida",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rennes-anthony-rouault",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12437,27 +12909,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-rennes-adrien-thomasson",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rennes-mahdi-camara",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-rennes-henrick-do-marcolino",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-rennes-ayanda-sishuba",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12493,21 +12944,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-rennes-arnaud-nordin",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-rennes-issa-soumare",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-berke-ozer",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12542,42 +12979,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-lille-romain-perraud",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-tiago-santos",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-lille-tanguy-kouassi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-calvin-verdonk",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-isaac-cossier",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-maxima-goffi",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12591,56 +12993,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-lille-hakon-haraldsson",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-osame-sahraoui",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-lille-maurits-kjaergaard",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-ngal-ayel-mukau",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-basar-onal",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-dilane-bakwa",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-gaetan-perrin",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lille-hamza-igamane",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12654,21 +13007,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-lille-soriba-diaoune",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-lille-yeli-traore",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-justin-bengui",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12696,20 +13035,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-lyon-lassine-diarra",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-zachary-athekame",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-lyon-abner-vinicius",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12718,34 +13043,6 @@
     },
     {
       "path": "/players/squad-lyon-moussa-niakhate",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-felix-bacher",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-ruben-kluivert",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-clinton-mata",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-steeve-kango",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12766,27 +13063,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-lyon-mads-bidstrup",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-khalis-merah",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-tyler-morton",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-lyon-cluver-sambi-mbungu",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12795,27 +13071,6 @@
     },
     {
       "path": "/players/squad-lyon-tiago-goncalves",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-noah-nartey",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-ernest-nuamah",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-julien-duranville",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12836,20 +13091,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-lyon-adil-hamdani",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-lyon-remi-himbert",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-toulouse-theo-collin",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12857,28 +13098,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-toulouse-guillaume-restes",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-toulouse-naime-said-mchindra",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-mathys-niflore",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-rasmus-nicolaisen",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12899,28 +13119,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-toulouse-david-odogu",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-toulouse-gaetan-bakhouche",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-ismail-diallo",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-alexis-vossah",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12934,28 +13133,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-toulouse-niko-sigur",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-toulouse-aron-donnum",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-abu-francis",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-rafik-messali",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -12969,28 +13147,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-toulouse-niklas-schmidt",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-toulouse-julian-vignolo",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-santiago-hidalgo",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-sion-oppong",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13004,27 +13161,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-toulouse-mathis-amougou",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-casper-tengstedt",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-toulouse-ilyas-azizi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-toulouse-aymen-amaaouch",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -13032,28 +13168,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-nice-yehvann-diouf",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-nice-martin-ponsot",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-mohamed-abdelmonem",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-niels-nkounkou",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13074,48 +13189,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-nice-youssouf-ndayishimiye",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-hamza-koutoune",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-hicham-boudaoui",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-laurent-abergel",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-issiaga-camara",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-nathan-ngoumou",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-nice-nassim-laarej",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -13124,13 +13197,6 @@
     },
     {
       "path": "/players/squad-nice-junior-mandza",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-alidu-seidu",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13158,35 +13224,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-nice-salis-abdul-samed",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-nice-mohammed-amoura",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-sofiane-diop",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-elye-wahi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-nice-isak-jansson",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13200,28 +13238,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-angers-melvin-zinga",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-oumar-pona",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-angers-ianis-sacko",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-carlens-arcus",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13235,63 +13252,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-angers-joseph-kalulu",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-jordan-lefort",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-emmanuel-biumla",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-lilian-raolisoa",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-louis-mouton",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-angers-branco-van-den-boomen",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-yassin-belkhdim",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-marius-louer",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-anthony-bermont",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13319,42 +13280,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-angers-usman-simbakoli",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-prosper-peter",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-harouna-djibirin",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-angers-jim-allevinah",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-angers-mamadou-diallo",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-monaco-philipp-kohn",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13376,20 +13302,6 @@
     },
     {
       "path": "/players/squad-monaco-vanderson",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-monaco-christian-mawissa",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-monaco-flavio-nazinho",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13424,21 +13336,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-monaco-lamine-camara",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-monaco-stanis-idumbo",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-monaco-pape-cabral",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13480,34 +13378,6 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-monaco-mathys-detourbet",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-monaco-matthis-abline",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-monaco-mika-biereth",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-monaco-paris-brunner",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-inter-miami-lovend-s-delinois",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -13529,28 +13399,7 @@
       "indexable": false
     },
     {
-      "path": "/players/squad-juventus-gleison-bremer",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-juventus-andrea-cambiaso",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
       "path": "/players/squad-juventus-juan-david-cabal",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-juventus-edon-zhegrova",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13579,125 +13428,6 @@
     },
     {
       "path": "/players/squad-hull-city-a-nobel-mendy",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-oscar-zambrano",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-elliot-stroud",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-darko-gyabi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-matt-crooks",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-kieran-dowell",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-regan-slater",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-lucas-gourna-douath",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-abdulkadir-omur",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-christos-mouzakitis",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-tim-iroegbunam",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-sorba-thomas",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-mohamed-belloumi",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-joe-gelhardt",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-ilyas-ansah",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-robinio-vaz",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-hull-city-a-mohamed-ali-cho",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/nicolas-pepe",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -13778,7 +13508,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/red-bull-salzburg",
@@ -13845,7 +13575,7 @@
     },
     {
       "path": "/clubs/basel",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -13953,7 +13683,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/znicz-pruszkow",
@@ -14069,7 +13799,7 @@
     },
     {
       "path": "/clubs/groningen",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -14093,7 +13823,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/emirates-club",
@@ -14149,7 +13879,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/rb-leipzig",
@@ -14167,7 +13897,7 @@
     },
     {
       "path": "/clubs/metz",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -14247,7 +13977,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/lille",
@@ -14303,7 +14033,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/corinthians",
@@ -14366,14 +14096,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/u-d-leiria",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/rio-ave",
@@ -14387,7 +14117,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/lokomotiv-moscow",
@@ -14429,7 +14159,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/argentinos-juniors",
@@ -14450,7 +14180,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/psv",
@@ -14478,7 +14208,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/fluminense",
@@ -14531,24 +14261,24 @@
     },
     {
       "path": "/clubs/olympiacos",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/mogi-mirim-esporte-clube",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/associacao-desportiva-sao-caetano",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/aek-athens",
@@ -14583,7 +14313,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/kabuscorp",
@@ -14597,7 +14327,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/cannes",
@@ -14618,7 +14348,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/la-galaxy",
@@ -14639,7 +14369,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/swansea-city-a",
@@ -14695,14 +14425,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/los-angeles-aztecs",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/tsv-1861-nordlingen",
@@ -14758,7 +14488,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/brescia",
@@ -14779,14 +14509,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sydney",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/padova",
@@ -14828,7 +14558,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/dynamo-kyiv",
@@ -14877,14 +14607,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/qatar",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/en-avant-de-guingamp",
@@ -14905,14 +14635,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/le-mans",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/cf-montreal",
@@ -14926,7 +14656,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/levallois",
@@ -14947,7 +14677,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/invincible-eleven",
@@ -14961,7 +14691,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/al-jazira-club",
@@ -14975,7 +14705,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/metalurh-donetsk",
@@ -14989,7 +14719,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/asec-mimosas",
@@ -15017,7 +14747,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/u-i-tomar",
@@ -15045,7 +14775,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/club-atletico-river-plate",
@@ -15073,7 +14803,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sporting-de-gijon",
@@ -15087,11 +14817,11 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sd-eibar",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -15108,14 +14838,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/us-boulogne",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/fenerbahce-istanbul",
@@ -15129,7 +14859,7 @@
       "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/pedrabranca-futebol-clube",
@@ -15178,14 +14908,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/millonarios",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/club-atletico-huracan",
@@ -15220,14 +14950,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/kashima-antlers",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/brondby",
@@ -15241,7 +14971,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/gladsaxe-hero",
@@ -15346,7 +15076,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/auxerre",
@@ -15493,35 +15223,35 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/tyreso-ff",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/western-new-york-flash",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/orlando-pride",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/washington-freedom",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/magicjack",
@@ -15535,7 +15265,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/lyon-feminin",
@@ -15549,21 +15279,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sydney-q15649515",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/seattle-sounders-women",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/chicago-stars",
@@ -15577,7 +15307,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/gotham",
@@ -15605,7 +15335,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/barcelona-femeni",
@@ -15626,7 +15356,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/manchester-city-w",
@@ -15640,14 +15370,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sunderland-a-women",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/everton-women",
@@ -15675,7 +15405,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/philadelphia-charge",
@@ -15724,7 +15454,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/vitoria-guimaraes",
@@ -15784,7 +15514,7 @@
     },
     {
       "path": "/clubs/saint-etienne",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -15864,7 +15594,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/brighton",
@@ -15882,7 +15612,7 @@
     },
     {
       "path": "/clubs/empoli",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -15906,7 +15636,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/besiktas",
@@ -15920,14 +15650,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/instituto-atletico-central-cordoba",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/wolves",
@@ -15959,7 +15689,7 @@
     },
     {
       "path": "/clubs/brest",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -15983,7 +15713,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/panathinaikos",
@@ -16032,14 +15762,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/kashiwa-reysol",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/fcsb",
@@ -16085,7 +15815,7 @@
     },
     {
       "path": "/clubs/genoa",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -16102,21 +15832,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/miami-fusion",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/deportivo-independiente-medellin",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/colorado-rapids",
@@ -16151,7 +15881,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/figueirense-futebol-clube",
@@ -16169,7 +15899,7 @@
     },
     {
       "path": "/clubs/le-havre",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -16179,7 +15909,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/al-shamal-sports-club",
@@ -16221,7 +15951,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/kkpk-medyk-konin",
@@ -16256,7 +15986,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/rivers-angels",
@@ -16288,10 +16018,10 @@
     },
     {
       "path": "/clubs/brommapojkarna",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/st-pauli",
@@ -16347,7 +16077,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/al-diriyah-club",
@@ -16407,7 +16137,7 @@
     },
     {
       "path": "/clubs/copenhagen",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -16417,7 +16147,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/kaa-gent",
@@ -16452,7 +16182,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/atletico-nacional",
@@ -16473,32 +16203,32 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/melbourne-victory",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/san-antonio-thunder",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/seattle-sounders",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/midtjylland",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -16508,14 +16238,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/nagoya-grampus",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/middlesbrough",
@@ -16540,7 +16270,7 @@
     },
     {
       "path": "/clubs/rangers",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -16585,7 +16315,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/grc-groningen",
@@ -16634,7 +16364,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/west-coast",
@@ -16648,14 +16378,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/vancouver-whitecaps-q3567798",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/1-ffc-frankfurt",
@@ -16676,14 +16406,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/hoffenheim-q15849946",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": true
+      "indexable": false
     },
     {
       "path": "/clubs/djurgardens-dam",
@@ -16694,7 +16424,7 @@
     },
     {
       "path": "/clubs/1-nurnberg",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -16760,7 +16490,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/liefering",
@@ -16788,7 +16518,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/nordsj-lland",
@@ -16844,7 +16574,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/queens-park",
@@ -16893,7 +16623,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/baniyas",
@@ -16907,7 +16637,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/us-marocaine-casablanca",
@@ -16918,7 +16648,7 @@
     },
     {
       "path": "/clubs/angers",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -16935,14 +16665,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/recreativo-de-huelva",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/real-oviedo",
@@ -16977,7 +16707,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/venezia",
@@ -17005,7 +16735,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/c-s-maritimo",
@@ -17047,14 +16777,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/kitchee",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/c-a-cerro",
@@ -17089,14 +16819,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/san-diego-sockers",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/atlante",
@@ -17159,7 +16889,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/standard-liege",
@@ -17173,7 +16903,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/central-coast-mariners",
@@ -17219,7 +16949,7 @@
     },
     {
       "path": "/clubs/mirandes",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -17278,14 +17008,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/new-england-revolution",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/wycombe-wanderers",
@@ -17299,7 +17029,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/milton-keynes-dons",
@@ -17341,7 +17071,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/dinamo-bucharest",
@@ -17355,7 +17085,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/barrow-a",
@@ -17369,7 +17099,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/chesterfield",
@@ -17404,7 +17134,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/bodo-glimt",
@@ -17425,21 +17155,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sfax-railways-sports",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/js-kairouan",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/club-africain",
@@ -17460,7 +17190,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/castellon",
@@ -17523,7 +17253,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/eldense",
@@ -17537,7 +17267,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/football-bourg-en-bresse-peronnas-01",
@@ -17558,21 +17288,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/nk-lokomotiva",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/hnk-rijeka",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/boavista",
@@ -17618,7 +17348,7 @@
     },
     {
       "path": "/clubs/mainz",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -17635,11 +17365,11 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/fortuna-dusseldorf",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -17663,7 +17393,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/augsburg",
@@ -17677,14 +17407,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/n-e-c",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/zenit-saint-petersburg",
@@ -17733,7 +17463,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/ajaccio",
@@ -17747,7 +17477,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/roda",
@@ -17768,7 +17498,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/p-v-oyonnax",
@@ -17796,14 +17526,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/us-livorno-1915",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/modena",
@@ -17849,7 +17579,7 @@
     },
     {
       "path": "/clubs/1-koln",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -17873,14 +17603,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/paok",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/darmstadt-98",
@@ -17908,7 +17638,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/watford",
@@ -17985,7 +17715,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/southport",
@@ -18034,14 +17764,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/servette",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/bsc-young-boys",
@@ -18055,7 +17785,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/tsv-havelse",
@@ -18076,14 +17806,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/vfr-neumunster",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/javor-ivanjica",
@@ -18111,7 +17841,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/teplice",
@@ -18146,14 +17876,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/slavia-prague",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/bristol-rovers",
@@ -18195,7 +17925,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/freiburg",
@@ -18223,14 +17953,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/usl-dunkerque",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/hallescher",
@@ -18300,21 +18030,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/linares-deportivo",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/spvgg-unterhaching",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/holstein-kiel",
@@ -18356,7 +18086,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/iberia-1999",
@@ -18433,14 +18163,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sonderjyske-fodbold",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/crewe-alexandra",
@@ -18496,21 +18226,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/racing-club-de-ferrol",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/u-s-avellino-1912",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/rapido-bahia",
@@ -18636,7 +18366,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/cheltenham-town",
@@ -18650,7 +18380,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/academia-cali",
@@ -18748,7 +18478,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/juniors-oo",
@@ -18759,7 +18489,7 @@
     },
     {
       "path": "/clubs/hertha-bsc",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -18769,14 +18499,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/jeonbuk-hyundai-motors",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/beijing-guoan",
@@ -18790,14 +18520,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/vegalta-sendai",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/esbjerg-fb",
@@ -18846,7 +18576,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/abo-ifk",
@@ -18867,7 +18597,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/winterthur",
@@ -18902,21 +18632,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/guaratingueta-futebol",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/ferroviario-atletico-clube",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/atletico-clube-goianiense",
@@ -18937,7 +18667,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/az-alkmaar",
@@ -18958,7 +18688,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/blyth-spartans-a",
@@ -18986,7 +18716,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/slovan-liberec",
@@ -19063,14 +18793,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/k-v-c-westerlo",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/hannover-96",
@@ -19084,7 +18814,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/renate",
@@ -19112,7 +18842,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/cs-st-hubert",
@@ -19161,7 +18891,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/fus-de-rabat",
@@ -19175,7 +18905,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/guangzhou",
@@ -19196,14 +18926,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/welling-united",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/cambridge-united",
@@ -19224,7 +18954,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/bury",
@@ -19238,7 +18968,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/zurich",
@@ -19259,14 +18989,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/preu-en-munster",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/nk-neretvanac-opuzen",
@@ -19280,14 +19010,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/hnk-hajduk-split",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/plymouth-argyle",
@@ -19329,14 +19059,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/tours",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/grenoble-foot-38",
@@ -19350,7 +19080,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/c-d-mafra",
@@ -19420,7 +19150,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/jablonec",
@@ -19434,7 +19164,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/ue-olot",
@@ -19469,14 +19199,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/talleres-de-cordoba",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/utrecht",
@@ -19504,21 +19234,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/ue-sant-andreu",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/paradou",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/rsc-internacional",
@@ -19553,7 +19283,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/1-heidenheim-1846",
@@ -19574,7 +19304,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/eintracht-05-trier",
@@ -19588,7 +19318,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/atlanta-united-2",
@@ -19623,7 +19353,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/kilmarnock",
@@ -19644,14 +19374,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/logrones",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/amiens",
@@ -19679,7 +19409,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/avispa-fukuoka",
@@ -19714,21 +19444,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/north-texas",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/sportkring-beveren",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/energie-cottbus",
@@ -19833,21 +19563,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/urawa-red-diamonds",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/monagas-sport-club",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/atletico-venezuela",
@@ -19882,14 +19612,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/inverness-caledonian-thistle",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/heart-of-midlothian",
@@ -19910,7 +19640,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/harrogate-town-a",
@@ -19994,14 +19724,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/shamrock-rovers",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/stevenage",
@@ -20015,7 +19745,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/q10723787",
@@ -20071,7 +19801,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/mito-hollyhock",
@@ -20092,7 +19822,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/hartlepool-united",
@@ -20141,14 +19871,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/r-e-virton",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/club-de-gimnasia-y-esgrima-la-plata",
@@ -20169,14 +19899,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/racing-club-de-montevideo",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/colo-colo-de-futebol-e-regatas",
@@ -20211,7 +19941,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/q25476948",
@@ -20288,7 +20018,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/ried",
@@ -20323,21 +20053,21 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/panserraikos",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/renofa-yamaguchi",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/tokushima-vortis",
@@ -20379,7 +20109,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/al-ahly",
@@ -20393,14 +20123,14 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/albacete",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/gava",
@@ -21091,6 +20821,282 @@
     },
     {
       "path": "/learn/club-guides/stuttgart",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/getafe",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/espanyol",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/rb-leipzig",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/hoffenheim",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/borussia-monchengladbach",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/southampton",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/burnley",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/blackburn-rovers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/strasbourg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/rb-salzburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/real-zaragoza",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/norwich-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/swansea-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/middlesbrough",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/anderlecht",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/club-brugge",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/genk",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/sheffield-united",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/preston-north-end",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/derby-county",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/west-bromwich-albion",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/wolfsburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/nantes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/reims",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/bordeaux",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/udinese",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/real-valladolid",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/angers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/real-oviedo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/lens",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/malaga",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/olympiacos",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/dinamo-zagreb",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/sao-paulo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/inter-miami",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/toulouse",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/freiburg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/nurnberg",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/koln",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/mainz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/hertha-bsc",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/basel",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/twente",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/levante",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/las-palmas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/alaves",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "article"

@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-06T23:42:23.382Z",
+  "url": "/clubs/barcelona",
+  "rows": [
+    {
+      "run": 1,
+      "performance": 96,
+      "accessibility": 100,
+      "lcp": 2779.5825999999997,
+      "cls": 0,
+      "bytes": 449888
+    },
+    {
+      "run": 2,
+      "performance": 99,
+      "accessibility": 100,
+      "lcp": 2028.3259500000004,
+      "cls": 0,
+      "bytes": 449888
+    },
+    {
+      "run": 3,
+      "performance": 99,
+      "accessibility": 100,
+      "lcp": 2033.79735,
+      "cls": 0,
+      "bytes": 449888
+    }
+  ],
+  "median": {
+    "performance": 99,
+    "accessibility": 100,
+    "lcp": 2033.79735,
+    "cls": 0,
+    "bytes": 449888
+  }
+}

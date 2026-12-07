@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "note": "Editorial legends selections. A player is included for a documented reason, not a computed rating. Clubs without a curated list show an honest 'not yet curated' state.",
+  "note": "Curated legends selections with club-specific factual reasons. Expansion groups are limited to supported leagues and at least four players with 50+ recorded club appearances; selection is by recorded appearances, not an invented rating.",
   "clubs": {
     "arsenal": [
       {
@@ -823,6 +823,1460 @@
         "playerId": "raphinha",
         "reason": "The Brazilian winger whose Leeds form earned the Barcelona move."
       }
+    ],
+    "inter-miami": [
+      {
+        "playerId": "lionel-messi",
+        "reason": "Recorded 126 appearances and 107 goals for Inter Miami in the season tables (2023–2026).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "luis-suarez",
+        "reason": "Recorded 121 appearances and 59 goals for Inter Miami in the season tables (2024–2026).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "sergio-busquets",
+        "reason": "Recorded 116 appearances and 1 goals for Inter Miami in the season tables (2023–2025).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jordi-alba",
+        "reason": "Recorded 103 appearances and 15 goals for Inter Miami in the season tables (2023–2025).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "telasco-segovia",
+        "reason": "Recorded 92 appearances and 17 goals for Inter Miami in the season tables (2025–2026).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "red-bull-salzburg": [
+      {
+        "playerId": "takumi-minamino",
+        "reason": "Recorded 199 appearances and 64 goals for RB Salzburg in the season tables (2014–15–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "maximilian-wober",
+        "reason": "Recorded 125 appearances and 9 goals for RB Salzburg in the season tables (2019–20–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "alexander-schlager",
+        "reason": "Recorded 111 appearances and 0 goals for RB Salzburg in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "noah-okafor",
+        "reason": "Recorded 110 appearances and 34 goals for RB Salzburg in the season tables (2019–20–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "amar-dedic",
+        "reason": "Recorded 95 appearances and 8 goals for RB Salzburg in the season tables (2020–21–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "werder-bremen": [
+      {
+        "playerId": "marco-friedl",
+        "reason": "Recorded 240 appearances and 8 goals for Werder Bremen in the season tables (2017–18–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "niclas-fullkrug",
+        "reason": "Recorded 163 appearances and 73 goals for Werder Bremen in the season tables (2011–12–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "miroslav-klose",
+        "reason": "Recorded 132 appearances and 63 goals for Werder Bremen in the season tables (2004–05–2006–07).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "mitchell-weiser",
+        "reason": "Recorded 129 appearances and 14 goals for Werder Bremen in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "michael-zetterer",
+        "reason": "Recorded 110 appearances and 0 goals for Werder Bremen in the season tables (2014–15–2025–26).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "wolfsburg": [
+      {
+        "playerId": "ewa-pajor",
+        "reason": "Recorded 196 appearances and 135 goals for Wolfsburg in the season tables (2015–16–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "edin-dzeko",
+        "reason": "Recorded 142 appearances and 85 goals for Wolfsburg in the season tables (2007–08–2010–11).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "maxence-lacroix",
+        "reason": "Recorded 130 appearances and 7 goals for Wolfsburg in the season tables (2020–21–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "caroline-graham-hansen",
+        "reason": "Recorded 127 appearances and 49 goals for Wolfsburg in the season tables (2014–15–2018–19).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "lena-oberdorf",
+        "reason": "Recorded 112 appearances and 24 goals for Wolfsburg in the season tables (2019–20–2023–24).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "villarreal": [
+      {
+        "playerId": "gerard-moreno",
+        "reason": "Recorded 335 appearances and 132 goals for Villarreal in the season tables (2012–13–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "santi-cazorla",
+        "reason": "Recorded 334 appearances and 57 goals for Villarreal in the season tables (2003–04–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "samuel-chukwueze",
+        "reason": "Recorded 207 appearances and 37 goals for Villarreal in the season tables (2018–19–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "juan-foyth",
+        "reason": "Recorded 159 appearances and 5 goals for Villarreal in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "alex-baena",
+        "reason": "Recorded 148 appearances and 26 goals for Villarreal in the season tables (2019–20–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "groningen": [
+      {
+        "playerId": "ronald-koeman",
+        "reason": "Recorded 98 appearances and 34 goals for Groningen in the season tables (1980–81–1982–83).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jorgen-strand-larsen",
+        "reason": "Recorded 71 appearances and 27 goals for Groningen in the season tables (2020–21–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ritsu-doan",
+        "reason": "Recorded 66 appearances and 16 goals for Groningen in the season tables (2017–18–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "virgil-van-dijk",
+        "reason": "Recorded 66 appearances and 7 goals for Groningen in the season tables (2010–11–2012–13).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "arjen-robben",
+        "reason": "Recorded 59 appearances and 12 goals for Groningen in the season tables (2000–01–2020–21).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "sao-paulo": [
+      {
+        "playerId": "cafu",
+        "reason": "Recorded 272 appearances and 38 goals for São Paulo in the season tables (1989–1994).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "kaka",
+        "reason": "Recorded 149 appearances and 50 goals for São Paulo in the season tables (2001–2014).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "casemiro",
+        "reason": "Recorded 111 appearances and 11 goals for São Paulo in the season tables (2010–2013).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "dani-alves",
+        "reason": "Recorded 95 appearances and 10 goals for São Paulo in the season tables (2019–2021).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "eder-militao",
+        "reason": "Recorded 57 appearances and 4 goals for São Paulo in the season tables (2017–2018).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "internacional": [
+      {
+        "playerId": "johnny-cardoso",
+        "reason": "Recorded 144 appearances and 7 goals for Internacional in the season tables (2019–2023).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "alisson-becker",
+        "reason": "Recorded 101 appearances and 0 goals for Internacional in the season tables (2013–2016).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "recoba",
+        "reason": "Recorded 74 appearances and 14 goals for Internacional in the season tables (2023–2025).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "alemao",
+        "reason": "Recorded 71 appearances and 14 goals for Internacional in the season tables (2022–2023).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "diego-forlan",
+        "reason": "Recorded 55 appearances and 22 goals for Internacional in the season tables (2012–2013).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "udinese": [
+      {
+        "playerId": "rodrigo-de-paul",
+        "reason": "Recorded 184 appearances and 34 goals for Udinese in the season tables (2016–17–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "alexis-sanchez",
+        "reason": "Recorded 126 appearances and 21 goals for Udinese in the season tables (2008–09–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "juan-musso",
+        "reason": "Recorded 104 appearances and 0 goals for Udinese in the season tables (2018–19–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "bruno-fernandes",
+        "reason": "Recorded 95 appearances and 11 goals for Udinese in the season tables (2013–14–2015–16).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "destiny-udogie",
+        "reason": "Recorded 71 appearances and 8 goals for Udinese in the season tables (2021–22–2022–23).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "las-palmas": [
+      {
+        "playerId": "enzo-loiodice",
+        "reason": "Recorded 170 appearances and 6 goals for Las Palmas in the season tables (2020–21–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "a-moleiro",
+        "reason": "Recorded 151 appearances and 13 goals for Las Palmas in the season tables (2019–20–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "a-valles",
+        "reason": "Recorded 138 appearances and 0 goals for Las Palmas in the season tables (2019–20–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jese-rodriguez",
+        "reason": "Recorded 93 appearances and 22 goals for Las Palmas in the season tables (2016–17–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "sandro-ramirez",
+        "reason": "Recorded 81 appearances and 17 goals for Las Palmas in the season tables (2022–23–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "aston-villa": [
+      {
+        "playerId": "john-mcginn",
+        "reason": "Recorded 350 appearances and 43 goals for Aston Villa in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ezri-konsa",
+        "reason": "Recorded 286 appearances and 12 goals for Aston Villa in the season tables (2019–20–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ollie-watkins",
+        "reason": "Recorded 278 appearances and 108 goals for Aston Villa in the season tables (2020–21–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "emiliano-martinez",
+        "reason": "Recorded 256 appearances and 0 goals for Aston Villa in the season tables (2020–21–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "matty-cash",
+        "reason": "Recorded 243 appearances and 13 goals for Aston Villa in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "burnley": [
+      {
+        "playerId": "james-tarkowski",
+        "reason": "Recorded 219 appearances and 7 goals for Burnley in the season tables (2015–16–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "tom-heaton",
+        "reason": "Recorded 200 appearances and 0 goals for Burnley in the season tables (2013–14–2018–19).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "chris-wood",
+        "reason": "Recorded 165 appearances and 53 goals for Burnley in the season tables (2017–18–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "nick-pope",
+        "reason": "Recorded 155 appearances and 0 goals for Burnley in the season tables (2016–17–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "dwight-mcneil",
+        "reason": "Recorded 147 appearances and 7 goals for Burnley in the season tables (2017–18–2021–22).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "palmeiras": [
+      {
+        "playerId": "roberto-carlos",
+        "reason": "Recorded 162 appearances and 16 goals for Palmeiras in the season tables (1993–1995).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "rivaldo",
+        "reason": "Recorded 112 appearances and 67 goals for Palmeiras in the season tables (1994–1996).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "allan",
+        "reason": "Recorded 96 appearances and 9 goals for Palmeiras in the season tables (2025–2026).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "gabriel-jesus",
+        "reason": "Recorded 83 appearances and 28 goals for Palmeiras in the season tables (2015–2016).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "endrick",
+        "reason": "Recorded 82 appearances and 21 goals for Palmeiras in the season tables (2022–2024).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "la-galaxy": [
+      {
+        "playerId": "landon-donovan",
+        "reason": "Recorded 317 appearances and 141 goals for LA Galaxy in the season tables (2005–2016).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "david-beckham",
+        "reason": "Recorded 124 appearances and 20 goals for LA Galaxy in the season tables (2007–2012).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "julian-araujo",
+        "reason": "Recorded 110 appearances and 2 goals for LA Galaxy in the season tables (2018–2022).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ashley-cole",
+        "reason": "Recorded 94 appearances and 3 goals for LA Galaxy in the season tables (2016–2018).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "javier-hernandez",
+        "reason": "Recorded 82 appearances and 39 goals for LA Galaxy in the season tables (2020–2023).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "levante": [
+      {
+        "playerId": "jefferson-lerma",
+        "reason": "Recorded 93 appearances and 3 goals for Levante in the season tables (2015–16–2017–18).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "c-espi",
+        "reason": "Recorded 81 appearances and 24 goals for Levante in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "pepelu",
+        "reason": "Recorded 78 appearances and 1 goals for Levante in the season tables (2015–16–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "borja-mayoral",
+        "reason": "Recorded 69 appearances and 14 goals for Levante in the season tables (2018–19–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "giorgi-kochorashvili",
+        "reason": "Recorded 66 appearances and 9 goals for Levante in the season tables (2019–20–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "borussia-monchengladbach": [
+      {
+        "playerId": "nico-elvedi",
+        "reason": "Recorded 364 appearances and 19 goals for Borussia Mönchengladbach in the season tables (2015–16–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "florian-neuhaus",
+        "reason": "Recorded 242 appearances and 26 goals for Borussia Mönchengladbach in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jonas-hofmann",
+        "reason": "Recorded 214 appearances and 48 goals for Borussia Mönchengladbach in the season tables (2015–16–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "lothar-matthaus",
+        "reason": "Recorded 200 appearances and 51 goals for Borussia Mönchengladbach in the season tables (1979–80–1983–84).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "joe-scally",
+        "reason": "Recorded 190 appearances and 9 goals for Borussia Mönchengladbach in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "espanyol-de-barcelona": [
+      {
+        "playerId": "lionel-messi",
+        "reason": "Recorded 778 appearances and 672 goals for RCD Espanyol de Barcelona in the season tables (2004–05–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "xavi",
+        "reason": "Recorded 767 appearances and 85 goals for RCD Espanyol de Barcelona in the season tables (1998–99–2014–15).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "sergio-busquets",
+        "reason": "Recorded 722 appearances and 18 goals for RCD Espanyol de Barcelona in the season tables (2008–09–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "andres-iniesta",
+        "reason": "Recorded 674 appearances and 57 goals for RCD Espanyol de Barcelona in the season tables (2002–03–2017–18).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "gerard-pique",
+        "reason": "Recorded 616 appearances and 53 goals for RCD Espanyol de Barcelona in the season tables (2008–09–2022–23).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "mallorca": [
+      {
+        "playerId": "martin-valjent",
+        "reason": "Recorded 289 appearances and 4 goals for Mallorca in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "abdon-prats",
+        "reason": "Recorded 288 appearances and 59 goals for Mallorca in the season tables (2011–12–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "samuel-etoo",
+        "reason": "Recorded 152 appearances and 64 goals for Mallorca in the season tables (2000–01–2003–04).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "manu-morlanes",
+        "reason": "Recorded 116 appearances and 4 goals for Mallorca in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "lee-kang-in",
+        "reason": "Recorded 73 appearances and 7 goals for Mallorca in the season tables (2021–22–2022–23).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "bournemouth": [
+      {
+        "playerId": "adam-smith",
+        "reason": "Recorded 431 appearances and 6 goals for Bournemouth in the season tables (2010–11–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "lewis-cook",
+        "reason": "Recorded 292 appearances and 4 goals for Bournemouth in the season tables (2016–17–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "dominic-solanke",
+        "reason": "Recorded 216 appearances and 77 goals for Bournemouth in the season tables (2018–19–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ryan-christie",
+        "reason": "Recorded 192 appearances and 13 goals for Bournemouth in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "david-brooks",
+        "reason": "Recorded 189 appearances and 24 goals for Bournemouth in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "fulham": [
+      {
+        "playerId": "antonee-robinson",
+        "reason": "Recorded 224 appearances and 4 goals for Fulham in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "harrison-reed",
+        "reason": "Recorded 212 appearances and 5 goals for Fulham in the season tables (2019–20–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "harry-wilson",
+        "reason": "Recorded 187 appearances and 36 goals for Fulham in the season tables (2021–22–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ryan-sessegnon",
+        "reason": "Recorded 179 appearances and 33 goals for Fulham in the season tables (2016–17–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "bernd-leno",
+        "reason": "Recorded 169 appearances and 0 goals for Fulham in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "montpellier-herault-sport-club": [
+      {
+        "playerId": "benjamin-lecomte",
+        "reason": "Recorded 161 appearances and 0 goals for Montpellier Hérault Sport Club in the season tables (2017–18–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "morgan-sanson",
+        "reason": "Recorded 106 appearances and 13 goals for Montpellier Hérault Sport Club in the season tables (2013–14–2016–17).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "carlos-valderrama",
+        "reason": "Recorded 91 appearances and 5 goals for Montpellier Hérault Sport Club in the season tables (1988–89–1990–91).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "olivier-giroud",
+        "reason": "Recorded 85 appearances and 39 goals for Montpellier Hérault Sport Club in the season tables (2010–11–2011–12).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "nordi-mukiele",
+        "reason": "Recorded 56 appearances and 0 goals for Montpellier Hérault Sport Club in the season tables (2016–17–2017–18).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "rennes": [
+      {
+        "playerId": "adrien-truffert",
+        "reason": "Recorded 191 appearances and 9 goals for Rennes in the season tables (2020–21–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "benjamin-andre",
+        "reason": "Recorded 184 appearances and 10 goals for Rennes in the season tables (2014–15–2018–19).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "arnaud-kalimuendo",
+        "reason": "Recorded 112 appearances and 40 goals for Rennes in the season tables (2022–23–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ludovic-blas",
+        "reason": "Recorded 108 appearances and 18 goals for Rennes in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "amine-gouiri",
+        "reason": "Recorded 103 appearances and 31 goals for Rennes in the season tables (2022–23–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "vfb-stuttgart": [
+      {
+        "playerId": "sven-ulreich",
+        "reason": "Recorded 293 appearances and 0 goals for VfB Stuttgart in the season tables (2006–07–2014–15).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "atakan-karazor",
+        "reason": "Recorded 240 appearances and 7 goals for VfB Stuttgart in the season tables (2019–20–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "chris-fuhrich",
+        "reason": "Recorded 215 appearances and 30 goals for VfB Stuttgart in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jurgen-klinsmann",
+        "reason": "Recorded 186 appearances and 94 goals for VfB Stuttgart in the season tables (1984–85–1988–89).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "angelo-stiller",
+        "reason": "Recorded 144 appearances and 7 goals for VfB Stuttgart in the season tables (2023–24–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "nice": [
+      {
+        "playerId": "melvin-bard",
+        "reason": "Recorded 193 appearances and 7 goals for Nice in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "walter-benitez",
+        "reason": "Recorded 188 appearances and 0 goals for Nice in the season tables (2016–17–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "khephren-thuram",
+        "reason": "Recorded 167 appearances and 9 goals for Nice in the season tables (2019–20–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "evann-guessand",
+        "reason": "Recorded 133 appearances and 30 goals for Nice in the season tables (2018–19–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jonathan-clauss",
+        "reason": "Recorded 91 appearances and 6 goals for Nice in the season tables (2024–25–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "brentford": [
+      {
+        "playerId": "mathias-jensen",
+        "reason": "Recorded 284 appearances and 17 goals for Brentford in the season tables (2019–20–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "sergi-canos",
+        "reason": "Recorded 249 appearances and 36 goals for Brentford in the season tables (2015–16–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "bryan-mbeumo",
+        "reason": "Recorded 242 appearances and 70 goals for Brentford in the season tables (2019–20–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ethan-pinnock",
+        "reason": "Recorded 216 appearances and 12 goals for Brentford in the season tables (2019–20–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "christian-norgaard",
+        "reason": "Recorded 196 appearances and 13 goals for Brentford in the season tables (2019–20–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "coventry-city": [
+      {
+        "playerId": "josh-eccles",
+        "reason": "Recorded 198 appearances and 9 goals for Coventry City in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "milan-van-ewijk",
+        "reason": "Recorded 154 appearances and 4 goals for Coventry City in the season tables (2023–24–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ellis-simms",
+        "reason": "Recorded 151 appearances and 41 goals for Coventry City in the season tables (2023–24–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "gustavo-hamer",
+        "reason": "Recorded 142 appearances and 19 goals for Coventry City in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jay-dasilva",
+        "reason": "Recorded 133 appearances and 1 goals for Coventry City in the season tables (2023–24–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "brighton": [
+      {
+        "playerId": "lewis-dunk",
+        "reason": "Recorded 534 appearances and 33 goals for Brighton & Hove Albion in the season tables (2009–10–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "danny-welbeck",
+        "reason": "Recorded 201 appearances and 51 goals for Brighton & Hove Albion in the season tables (2020–21–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "kaoru-mitoma",
+        "reason": "Recorded 135 appearances and 27 goals for Brighton & Hove Albion in the season tables (2022–23–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jan-paul-van-hecke",
+        "reason": "Recorded 131 appearances and 4 goals for Brighton & Hove Albion in the season tables (2022–23–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "bart-verbruggen",
+        "reason": "Recorded 123 appearances and 0 goals for Brighton & Hove Albion in the season tables (2023–24–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "wolves": [
+      {
+        "playerId": "rayan-ait-nouri",
+        "reason": "Recorded 133 appearances and 11 goals for Wolves in the season tables (2021–22–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "joao-gomes",
+        "reason": "Recorded 130 appearances and 8 goals for Wolves in the season tables (2022–23–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "morgan-gibbs-white",
+        "reason": "Recorded 88 appearances and 3 goals for Wolves in the season tables (2016–17–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "diogo-jota",
+        "reason": "Recorded 85 appearances and 26 goals for Wolves in the season tables (2018–19–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "matheus-cunha",
+        "reason": "Recorded 72 appearances and 31 goals for Wolves in the season tables (2023–24–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "hoffenheim": [
+      {
+        "playerId": "oliver-baumann",
+        "reason": "Recorded 450 appearances and 0 goals for Hoffenheim in the season tables (2014–15–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "andrej-kramaric",
+        "reason": "Recorded 372 appearances and 160 goals for Hoffenheim in the season tables (2015–16–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "roberto-firmino",
+        "reason": "Recorded 153 appearances and 49 goals for Hoffenheim in the season tables (2010–11–2014–15).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "grischa-promel",
+        "reason": "Recorded 112 appearances and 19 goals for Hoffenheim in the season tables (2014–15–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ozan-kabak",
+        "reason": "Recorded 101 appearances and 13 goals for Hoffenheim in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "celta-vigo": [
+      {
+        "playerId": "iago-aspas",
+        "reason": "Recorded 588 appearances and 224 goals for Celta Vigo in the season tables (2007–08–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "fran-beltran",
+        "reason": "Recorded 263 appearances and 8 goals for Celta Vigo in the season tables (2018–19–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "oscar-mingueza",
+        "reason": "Recorded 147 appearances and 7 goals for Celta Vigo in the season tables (2022–23–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "williot-swedberg",
+        "reason": "Recorded 123 appearances and 22 goals for Celta Vigo in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ilaix-moriba",
+        "reason": "Recorded 99 appearances and 4 goals for Celta Vigo in the season tables (2024–25–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "hull-city-a": [
+      {
+        "playerId": "lewie-coyle",
+        "reason": "Recorded 237 appearances and 4 goals for Hull City in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jacob-greaves",
+        "reason": "Recorded 177 appearances and 6 goals for Hull City in the season tables (2020–21–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "keane-lewis-potter",
+        "reason": "Recorded 122 appearances and 30 goals for Hull City in the season tables (2018–19–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "andy-robertson",
+        "reason": "Recorded 115 appearances and 5 goals for Hull City in the season tables (2014–15–2016–17).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ryan-giles",
+        "reason": "Recorded 78 appearances and 0 goals for Hull City in the season tables (2023–24–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "eintracht-frankfurt": [
+      {
+        "playerId": "daichi-kamada",
+        "reason": "Recorded 179 appearances and 40 goals for Eintracht Frankfurt in the season tables (2017–18–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ansgar-knauff",
+        "reason": "Recorded 178 appearances and 25 goals for Eintracht Frankfurt in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "mario-gotze",
+        "reason": "Recorded 162 appearances and 13 goals for Eintracht Frankfurt in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "robin-koch",
+        "reason": "Recorded 136 appearances and 12 goals for Eintracht Frankfurt in the season tables (2023–24–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "hugo-larsson",
+        "reason": "Recorded 119 appearances and 9 goals for Eintracht Frankfurt in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "genoa": [
+      {
+        "playerId": "josep-martinez",
+        "reason": "Recorded 68 appearances and 0 goals for Genoa in the season tables (2022–23–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "cristian-romero",
+        "reason": "Recorded 60 appearances and 3 goals for Genoa in the season tables (2018–19–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jeff-ekhator",
+        "reason": "Recorded 57 appearances and 5 goals for Genoa in the season tables (2024–25–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "koni-de-winter",
+        "reason": "Recorded 57 appearances and 3 goals for Genoa in the season tables (2023–24–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ionut-radu",
+        "reason": "Recorded 52 appearances and 0 goals for Genoa in the season tables (2018–19–2019–20).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "getafe": [
+      {
+        "playerId": "david-soria",
+        "reason": "Recorded 316 appearances and 0 goals for Getafe in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "borja-mayoral",
+        "reason": "Recorded 131 appearances and 44 goals for Getafe in the season tables (2021–22–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "enes-unal",
+        "reason": "Recorded 109 appearances and 36 goals for Getafe in the season tables (2020–21–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "omar-alderete",
+        "reason": "Recorded 99 appearances and 2 goals for Getafe in the season tables (2022–23–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "iglesias",
+        "reason": "Recorded 95 appearances and 1 goals for Getafe in the season tables (2020–21–2023–24).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "crystal-palace": [
+      {
+        "playerId": "jean-philippe-mateta",
+        "reason": "Recorded 210 appearances and 65 goals for Crystal Palace in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "marc-guehi",
+        "reason": "Recorded 188 appearances and 11 goals for Crystal Palace in the season tables (2021–22–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "will-hughes",
+        "reason": "Recorded 179 appearances and 2 goals for Crystal Palace in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "eberechi-eze",
+        "reason": "Recorded 169 appearances and 40 goals for Crystal Palace in the season tables (2020–21–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "chris-richards",
+        "reason": "Recorded 141 appearances and 5 goals for Crystal Palace in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "sturm-graz": [
+      {
+        "playerId": "marco-bizot",
+        "reason": "Recorded 164 appearances and 0 goals for SK Sturm Graz in the season tables (2017–18–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "teun-koopmeiners",
+        "reason": "Recorded 154 appearances and 43 goals for SK Sturm Graz in the season tables (2017–18–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "david-affengruber",
+        "reason": "Recorded 125 appearances and 10 goals for SK Sturm Graz in the season tables (2021–22–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "nemanja-gudelj",
+        "reason": "Recorded 89 appearances and 19 goals for SK Sturm Graz in the season tables (2013–14–2014–15).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "mathew-ryan",
+        "reason": "Recorded 64 appearances and 0 goals for SK Sturm Graz in the season tables (2022–23–2023–24).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "cruz-azul": [
+      {
+        "playerId": "marco-bizot",
+        "reason": "Recorded 164 appearances and 0 goals for Cruz Azul in the season tables (2017–18–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "teun-koopmeiners",
+        "reason": "Recorded 154 appearances and 43 goals for Cruz Azul in the season tables (2017–18–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "santiago-gimenez",
+        "reason": "Recorded 105 appearances and 21 goals for Cruz Azul in the season tables (2017–18–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "nemanja-gudelj",
+        "reason": "Recorded 89 appearances and 19 goals for Cruz Azul in the season tables (2013–14–2014–15).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "mathew-ryan",
+        "reason": "Recorded 64 appearances and 0 goals for Cruz Azul in the season tables (2022–23–2023–24).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "rayo-vallecano": [
+      {
+        "playerId": "oscar-v",
+        "reason": "Recorded 286 appearances and 5 goals for Rayo Vallecano in the season tables (2019–20–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "santi-comesana",
+        "reason": "Recorded 219 appearances and 13 goals for Rayo Vallecano in the season tables (2016–17–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "pathe-ciss",
+        "reason": "Recorded 191 appearances and 11 goals for Rayo Vallecano in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "florian-lejeune",
+        "reason": "Recorded 176 appearances and 12 goals for Rayo Vallecano in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ivan-balliu",
+        "reason": "Recorded 174 appearances and 1 goals for Rayo Vallecano in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "middlesbrough": [
+      {
+        "playerId": "paddy-mcnair",
+        "reason": "Recorded 219 appearances and 14 goals for Middlesbrough in the season tables (2018–19–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "marcus-tavernier",
+        "reason": "Recorded 157 appearances and 19 goals for Middlesbrough in the season tables (2016–17–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "hayden-hackney",
+        "reason": "Recorded 154 appearances and 16 goals for Middlesbrough in the season tables (2020–21–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jason-steele",
+        "reason": "Recorded 142 appearances and 0 goals for Middlesbrough in the season tables (2010–11–2013–14).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "chuba-akpom",
+        "reason": "Recorded 82 appearances and 34 goals for Middlesbrough in the season tables (2020–21–2022–23).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "rangers": [
+      {
+        "playerId": "jack-butland",
+        "reason": "Recorded 155 appearances and 0 goals for Rangers in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "eberechi-eze",
+        "reason": "Recorded 112 appearances and 20 goals for Rangers in the season tables (2016–17–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "paul-gascoigne",
+        "reason": "Recorded 104 appearances and 39 goals for Rangers in the season tables (1995–96–1997–98).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "darnell-furlong",
+        "reason": "Recorded 72 appearances and 2 goals for Rangers in the season tables (2014–15–2018–19).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "calvin-bassey",
+        "reason": "Recorded 65 appearances and 1 goals for Rangers in the season tables (2020–21–2021–22).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "nottingham-forest": [
+      {
+        "playerId": "ryan-yates",
+        "reason": "Recorded 282 appearances and 25 goals for Nottingham Forest in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "morgan-gibbs-white",
+        "reason": "Recorded 182 appearances and 39 goals for Nottingham Forest in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "neco-williams",
+        "reason": "Recorded 169 appearances and 5 goals for Nottingham Forest in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "matty-cash",
+        "reason": "Recorded 141 appearances and 13 goals for Nottingham Forest in the season tables (2016–17–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "brice-samba",
+        "reason": "Recorded 134 appearances and 0 goals for Nottingham Forest in the season tables (2019–20–2021–22).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "girona": [
+      {
+        "playerId": "cristhian-stuani",
+        "reason": "Recorded 315 appearances and 147 goals for Girona in the season tables (2017–18–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "arnau-martinez",
+        "reason": "Recorded 200 appearances and 11 goals for Girona in the season tables (2020–21–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "portu",
+        "reason": "Recorded 199 appearances and 38 goals for Girona in the season tables (2016–17–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "aleix-garcia",
+        "reason": "Recorded 172 appearances and 8 goals for Girona in the season tables (2017–18–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "paulo-gazzaniga",
+        "reason": "Recorded 156 appearances and 0 goals for Girona in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "real-betis-balompie": [
+      {
+        "playerId": "marc-bartra",
+        "reason": "Recorded 232 appearances and 16 goals for Real Betis Balompié in the season tables (2017–18–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "aitor-ruibal",
+        "reason": "Recorded 219 appearances and 16 goals for Real Betis Balompié in the season tables (2017–18–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "borja-iglesias",
+        "reason": "Recorded 181 appearances and 52 goals for Real Betis Balompié in the season tables (2019–20–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "aissa-mandi",
+        "reason": "Recorded 173 appearances and 8 goals for Real Betis Balompié in the season tables (2016–17–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "guido-rodriguez",
+        "reason": "Recorded 173 appearances and 8 goals for Real Betis Balompié in the season tables (2019–20–2023–24).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "reims": [
+      {
+        "playerId": "raymond-kopa",
+        "reason": "Recorded 472 appearances and 101 goals for Reims in the season tables (1951–52–1968–69).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "aissa-mandi",
+        "reason": "Recorded 170 appearances and 14 goals for Reims in the season tables (2009–10–2015–16).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "just-fontaine",
+        "reason": "Recorded 152 appearances and 145 goals for Reims in the season tables (1956–57–1961–62).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "keito-nakamura",
+        "reason": "Recorded 97 appearances and 30 goals for Reims in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "boulaye-dia",
+        "reason": "Recorded 94 appearances and 30 goals for Reims in the season tables (2018–19–2020–21).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "toulouse": [
+      {
+        "playerId": "ibrahim-sangare",
+        "reason": "Recorded 102 appearances and 2 goals for Toulouse in the season tables (2016–17–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "gabriel-suazo",
+        "reason": "Recorded 96 appearances and 3 goals for Toulouse in the season tables (2022–23–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "bafode-diakite",
+        "reason": "Recorded 92 appearances and 10 goals for Toulouse in the season tables (2018–19–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "amine-adli",
+        "reason": "Recorded 73 appearances and 13 goals for Toulouse in the season tables (2017–18–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "costa",
+        "reason": "Recorded 58 appearances and 4 goals for Toulouse in the season tables (2021–22–2024–25).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "angers": [
+      {
+        "playerId": "jack-butland",
+        "reason": "Recorded 155 appearances and 0 goals for Angers in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "eberechi-eze",
+        "reason": "Recorded 112 appearances and 20 goals for Angers in the season tables (2016–17–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "paul-gascoigne",
+        "reason": "Recorded 104 appearances and 39 goals for Angers in the season tables (1995–96–1997–98).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "darnell-furlong",
+        "reason": "Recorded 72 appearances and 2 goals for Angers in the season tables (2014–15–2018–19).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "calvin-bassey",
+        "reason": "Recorded 65 appearances and 1 goals for Angers in the season tables (2020–21–2021–22).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "strasbourg": [
+      {
+        "playerId": "matz-sels",
+        "reason": "Recorded 176 appearances and 0 goals for Strasbourg in the season tables (2018–19–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "habib-diarra",
+        "reason": "Recorded 99 appearances and 10 goals for Strasbourg in the season tables (2021–22–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "town-abdoul-ouattara",
+        "reason": "Recorded 84 appearances and 7 goals for Strasbourg in the season tables (2021–22–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "emmanuel-emegha",
+        "reason": "Recorded 78 appearances and 31 goals for Strasbourg in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "diego-moreira",
+        "reason": "Recorded 76 appearances and 7 goals for Strasbourg in the season tables (2024–25–2025–26).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "ipswich-town": [
+      {
+        "playerId": "luke-woolfenden",
+        "reason": "Recorded 215 appearances and 5 goals for Ipswich Town in the season tables (2017–18–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "leif-davis",
+        "reason": "Recorded 175 appearances and 11 goals for Ipswich Town in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "christian-walton",
+        "reason": "Recorded 135 appearances and 0 goals for Ipswich Town in the season tables (2021–22–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jack-taylor",
+        "reason": "Recorded 117 appearances and 9 goals for Ipswich Town in the season tables (2023–24–2025–26).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "dara-o-shea",
+        "reason": "Recorded 98 appearances and 2 goals for Ipswich Town in the season tables (2024–25–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "sunderland": [
+      {
+        "playerId": "luke-o-nien",
+        "reason": "Recorded 335 appearances and 23 goals for Sunderland in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "trai-hume",
+        "reason": "Recorded 184 appearances and 8 goals for Sunderland in the season tables (2021–22–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jack-clarke",
+        "reason": "Recorded 114 appearances and 28 goals for Sunderland in the season tables (2021–22–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "beth-mead",
+        "reason": "Recorded 109 appearances and 89 goals for Sunderland in the season tables (2011–12–2016).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "chris-rigg",
+        "reason": "Recorded 104 appearances and 8 goals for Sunderland in the season tables (2022–23–2026–27).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "mainz": [
+      {
+        "playerId": "jonathan-burkardt",
+        "reason": "Recorded 148 appearances and 46 goals for Mainz 05 in the season tables (2018–19–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "loris-karius",
+        "reason": "Recorded 123 appearances and 0 goals for Mainz 05 in the season tables (2011–12–2015–16).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "jean-philippe-mateta",
+        "reason": "Recorded 71 appearances and 27 goals for Mainz 05 in the season tables (2018–19–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "anton-stach",
+        "reason": "Recorded 68 appearances and 2 goals for Mainz 05 in the season tables (2021–22–2023–24).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "watford": [
+      {
+        "playerId": "kiko-femenia",
+        "reason": "Recorded 151 appearances and 2 goals for Watford in the season tables (2017–18–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ismaila-sarr",
+        "reason": "Recorded 131 appearances and 34 goals for Watford in the season tables (2019–20–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "will-hughes",
+        "reason": "Recorded 118 appearances and 8 goals for Watford in the season tables (2017–18–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "joao-pedro",
+        "reason": "Recorded 109 appearances and 24 goals for Watford in the season tables (2019–20–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "asprilla",
+        "reason": "Recorded 86 appearances and 7 goals for Watford in the season tables (2022–23–2023–24).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "freiburg": [
+      {
+        "playerId": "oliver-baumann",
+        "reason": "Recorded 169 appearances and 0 goals for Freiburg in the season tables (2009–10–2013–14).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "ritsu-doan",
+        "reason": "Recorded 123 appearances and 26 goals for Freiburg in the season tables (2022–23–2024–25).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "mark-flekken",
+        "reason": "Recorded 100 appearances and 0 goals for Freiburg in the season tables (2018–19–2022–23).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "robin-koch",
+        "reason": "Recorded 87 appearances and 5 goals for Freiburg in the season tables (2017–18–2019–20).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "nico-schlotterbeck",
+        "reason": "Recorded 81 appearances and 6 goals for Freiburg in the season tables (2018–19–2021–22).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "az-alkmaar": [
+      {
+        "playerId": "marco-bizot",
+        "reason": "Recorded 164 appearances and 0 goals for AZ Alkmaar in the season tables (2017–18–2020–21).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "teun-koopmeiners",
+        "reason": "Recorded 154 appearances and 43 goals for AZ Alkmaar in the season tables (2017–18–2021–22).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "nemanja-gudelj",
+        "reason": "Recorded 89 appearances and 19 goals for AZ Alkmaar in the season tables (2013–14–2014–15).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "mathew-ryan",
+        "reason": "Recorded 64 appearances and 0 goals for AZ Alkmaar in the season tables (2022–23–2023–24).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "milos-kerkez",
+        "reason": "Recorded 57 appearances and 5 goals for AZ Alkmaar in the season tables (2021–22–2022–23).",
+        "basis": "recorded appearances"
+      }
+    ],
+    "arsenal-kyiv": [
+      {
+        "playerId": "dennis-bergkamp",
+        "reason": "Recorded 423 appearances and 120 goals for FC Arsenal Kyiv in the season tables (1995–96–2005–06).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "patrick-vieira",
+        "reason": "Recorded 405 appearances and 33 goals for FC Arsenal Kyiv in the season tables (1996–97–2004–05).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "thierry-henry",
+        "reason": "Recorded 370 appearances and 226 goals for FC Arsenal Kyiv in the season tables (1999–2000–2006–07).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "bukayo-saka",
+        "reason": "Recorded 323 appearances and 85 goals for FC Arsenal Kyiv in the season tables (2018–19–2026–27).",
+        "basis": "recorded appearances"
+      },
+      {
+        "playerId": "cesc-fabregas",
+        "reason": "Recorded 303 appearances and 57 goals for FC Arsenal Kyiv in the season tables (2003–04–2010–11).",
+        "basis": "recorded appearances"
+      }
     ]
-  }
+  },
+  "generatedAt": "2026-12-06T23:01:23.815Z"
 }

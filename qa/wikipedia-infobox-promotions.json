@@ -1,1913 +1,2724 @@
 {
-  "generatedAt": "2026-12-05T19:41:26.396Z",
+  "generatedAt": "2026-12-06T23:07:32.776Z",
   "promoted": [
     {
-      "id": "marli-salmon",
-      "qid": "Q135615356",
-      "name": "Marli Salmon",
-      "title": "Marli Salmon",
+      "id": "munich-jannis-bartl",
+      "qid": "Q137509520",
+      "name": "Jannis Bärtl",
+      "title": "Jannis Bärtl",
       "clubs": 1,
-      "development": 0,
-      "current": "Arsenal",
-      "role": "DF",
-      "birthDate": "2009-08-29"
-    },
-    {
-      "id": "james-wright",
-      "qid": "Q130279495",
-      "name": "James Wright",
-      "title": "James Wright (footballer)",
-      "clubs": 2,
-      "development": 0,
-      "current": "Aston Villa",
-      "role": "GK",
-      "birthDate": "2004-12-02"
-    },
-    {
-      "id": "modou-keba-cisse",
-      "qid": "Q132719377",
-      "name": "Modou Kéba Cissé",
-      "title": "Modou Kéba Cissé",
-      "clubs": 3,
-      "development": 0,
-      "current": "Aston Villa",
-      "role": "DF",
-      "birthDate": "2005-08-04"
-    },
-    {
-      "id": "joao-gomes",
-      "qid": "Q103312425",
-      "name": "João Victor Gomes da Silva",
-      "title": "João Gomes (footballer, born 2001)",
-      "clubs": 3,
-      "development": 0,
-      "current": "Aston Villa",
-      "role": "MF",
-      "birthDate": "2001-02-12"
-    },
-    {
-      "id": "alysson",
-      "qid": "Q127257240",
-      "name": "Alysson",
-      "title": "Alysson (footballer, born 2006)",
-      "clubs": 2,
-      "development": 0,
-      "current": "Aston Villa",
-      "role": "FW",
-      "birthDate": "2006-05-05"
-    },
-    {
-      "id": "antonio-silva",
-      "qid": "Q111962649",
-      "name": "António Silva",
-      "title": "António Silva (footballer)",
-      "clubs": 2,
       "development": 1,
-      "current": "Bournemouth",
-      "role": "DF",
-      "birthDate": "2003-10-30"
-    },
-    {
-      "id": "alex-scott",
-      "qid": "Q106778648",
-      "name": "Alex Scott",
-      "title": "Alex Scott (footballer, born 2003)",
-      "clubs": 3,
-      "development": 0,
-      "current": "Bournemouth",
-      "role": "MF",
-      "birthDate": "2003-08-21"
-    },
-    {
-      "id": "alex-toth",
-      "qid": "Q125570083",
-      "name": "Alex Tóth",
-      "title": "Alex Tóth",
-      "clubs": 3,
-      "development": 0,
-      "current": "Bournemouth",
-      "role": "MF",
-      "birthDate": "2005-10-23"
-    },
-    {
-      "id": "ellery-balcombe",
-      "qid": "Q104761621",
-      "name": "Ellery Balcombe",
-      "title": "Ellery Balcombe",
-      "clubs": 10,
-      "development": 0,
-      "current": "Brentford",
+      "current": "Bayern Munich",
       "role": "GK",
-      "birthDate": "1999-10-15"
+      "birthDate": "2006-06-24"
     },
     {
-      "id": "michael-kayode",
-      "qid": "Q120668096",
-      "name": "Michael Kayode",
-      "title": "Michael Kayode",
-      "clubs": 4,
-      "development": 0,
-      "current": "Brentford",
-      "role": "DF",
-      "birthDate": "2004-07-10"
-    },
-    {
-      "id": "benjamin-fredrick",
-      "qid": "Q118957173",
-      "name": "Benjamin Fredrick",
-      "title": "Benjamin Fredrick",
-      "clubs": 5,
-      "development": 0,
-      "current": "Brentford",
-      "role": "DF",
-      "birthDate": "2005-05-28"
-    },
-    {
-      "id": "kevin-schade",
-      "qid": "Q103845834",
-      "name": "Kevin Schade",
-      "title": "Kevin Schade",
-      "clubs": 3,
-      "development": 1,
-      "current": "Brentford",
-      "role": "FW",
-      "birthDate": "2001-11-27"
-    },
-    {
-      "id": "mamadou-sangare",
-      "qid": "Q99296828",
-      "name": "Mamadou Sangaré",
-      "title": "Mamadou Sangaré",
-      "clubs": 8,
-      "development": 0,
-      "current": "Brentford",
-      "role": "MF",
-      "birthDate": "2002-06-26"
-    },
-    {
-      "id": "jaidon-anthony",
-      "qid": "Q103417114",
-      "name": "Jaidon Anthony",
-      "title": "Jaidon Anthony",
-      "clubs": 6,
-      "development": 0,
-      "current": "Brentford",
-      "role": "MF",
-      "birthDate": "1999-12-01"
-    },
-    {
-      "id": "gustavo-nunes",
-      "qid": "Q125179502",
-      "name": "Gustavo Nunes",
-      "title": "Gustavo Nunes",
-      "clubs": 3,
-      "development": 0,
-      "current": "Brentford",
-      "role": "FW",
-      "birthDate": "2005-11-20"
-    },
-    {
-      "id": "kaye-furo",
-      "qid": "Q121602801",
-      "name": "Kaye Furo",
-      "title": "Kaye Furo",
-      "clubs": 3,
-      "development": 0,
-      "current": "Brentford",
-      "role": "FW",
-      "birthDate": "2007-02-06"
-    },
-    {
-      "id": "steven-hall",
-      "qid": "Q110442637",
-      "name": "Steven Hall",
-      "title": "Steven Hall (soccer)",
-      "clubs": 3,
-      "development": 0,
-      "current": "Brighton & Hove Albion",
-      "role": "GK",
-      "birthDate": "2005-01-16"
-    },
-    {
-      "id": "nehemiah-oriola",
-      "qid": "Q137189904",
-      "name": "Nehemiah Oriola",
-      "title": "Nehemiah Oriola",
-      "clubs": 1,
-      "development": 0,
-      "current": "Brighton & Hove Albion",
-      "role": "MF",
-      "birthDate": "2007-06-11"
-    },
-    {
-      "id": "ibrahim-osman",
-      "qid": "Q117350353",
-      "name": "Ibrahim Osman",
-      "title": "Ibrahim Osman (footballer, born 2004)",
-      "clubs": 5,
-      "development": 0,
-      "current": "Brighton & Hove Albion",
-      "role": "FW",
-      "birthDate": "2004-11-29"
-    },
-    {
-      "id": "femi-azeez",
-      "qid": "Q105789835",
-      "name": "Femi Azeez",
-      "title": "Femi Azeez",
-      "clubs": 7,
-      "development": 0,
-      "current": "Brighton & Hove Albion",
-      "role": "FW",
-      "birthDate": "2001-06-05"
-    },
-    {
-      "id": "teddy-sharman-lowe",
-      "qid": "Q98970365",
-      "name": "Teddy Sharman-Lowe",
-      "title": "Teddy Sharman-Lowe",
-      "clubs": 6,
-      "development": 0,
-      "current": "Chelsea",
-      "role": "GK",
-      "birthDate": "2003-03-30"
-    },
-    {
-      "id": "gabriel-slonina",
-      "qid": "Q86218147",
-      "name": "Gabriel Slonina",
-      "title": "Gabriel Slonina",
-      "clubs": 5,
-      "development": 0,
-      "current": "Chelsea",
-      "role": "GK",
-      "birthDate": "2004-05-15"
-    },
-    {
-      "id": "reggie-watson",
-      "qid": "Q140775528",
-      "name": "Reggie Watson",
-      "title": "Reggie Watson",
-      "clubs": 1,
-      "development": 0,
-      "current": "Chelsea",
-      "role": "MF",
-      "birthDate": "2010-01-26"
-    },
-    {
-      "id": "mahdi-nicoll-jazuli",
-      "qid": "Q136678208",
-      "name": "Mahdi Nicoll-Jazuli",
-      "title": "Mahdi Nicoll-Jazuli",
-      "clubs": 1,
-      "development": 0,
-      "current": "Chelsea",
-      "role": "MF",
-      "birthDate": "2010-01-06"
-    },
-    {
-      "id": "carl-rushworth",
-      "qid": "Q107985580",
-      "name": "Carl Rushworth",
-      "title": "Carl Rushworth",
-      "clubs": 8,
-      "development": 0,
-      "current": "Coventry City",
-      "role": "GK",
-      "birthDate": "2001-07-02"
-    },
-    {
-      "id": "bobby-thomas",
-      "qid": "Q97059250",
-      "name": "Bobby Thomas",
-      "title": "Bobby Thomas (footballer)",
-      "clubs": 6,
-      "development": 0,
-      "current": "Coventry City",
-      "role": "DF",
-      "birthDate": "2001-01-30"
-    },
-    {
-      "id": "stephen-mfuni",
-      "qid": "Q134547817",
-      "name": "Stephen Mfuni",
-      "title": "Stephen Mfuni",
-      "clubs": 3,
-      "development": 0,
-      "current": "Coventry City",
-      "role": "DF",
-      "birthDate": "2008-02-12"
-    },
-    {
-      "id": "aurele-amenda",
-      "qid": "Q111805882",
-      "name": "Aurèle Amenda",
-      "title": "Aurèle Amenda",
+      "id": "munich-jonas-urbig",
+      "qid": "Q116752839",
+      "name": "Jonas Urbig",
+      "title": "Jonas Urbig",
       "clubs": 4,
       "development": 1,
-      "current": "Coventry City",
-      "role": "DF",
-      "birthDate": "2003-07-31"
+      "current": "Bayern Munich",
+      "role": "GK",
+      "birthDate": "2003-08-08"
     },
     {
-      "id": "victor-torp",
-      "qid": "Q100144433",
-      "name": "Victor Torp",
-      "title": "Victor Torp",
-      "clubs": 7,
-      "development": 0,
-      "current": "Coventry City",
-      "role": "MF",
-      "birthDate": "1999-07-30"
-    },
-    {
-      "id": "ellis-simms",
-      "qid": "Q105062238",
-      "name": "Ellis Simms",
-      "title": "Ellis Simms",
-      "clubs": 5,
-      "development": 0,
-      "current": "Coventry City",
-      "role": "FW",
-      "birthDate": "2001-01-05"
-    },
-    {
-      "id": "loum-tchaouna",
-      "qid": "Q108703725",
-      "name": "Loum Tchaouna",
-      "title": "Loum Tchaouna",
-      "clubs": 6,
+      "id": "munich-cassiano-kiala",
+      "qid": "Q134462732",
+      "name": "Cassiano Kiala",
+      "title": "Cassiano Kiala",
+      "clubs": 1,
       "development": 1,
-      "current": "Coventry City",
-      "role": "MF",
-      "birthDate": "2003-09-08"
+      "current": "Bayern Munich",
+      "role": "DF",
+      "birthDate": "2009-01-11"
     },
     {
-      "id": "jaydee-canvot",
-      "qid": "Q129404148",
-      "name": "Jaydee Canvot",
-      "title": "Jaydee Canvot",
-      "clubs": 2,
+      "id": "munich-erblin-osmani",
+      "qid": "Q138752701",
+      "name": "Erblin Osmani",
+      "title": "Erblin Osmani",
+      "clubs": 1,
       "development": 1,
-      "current": "Crystal Palace",
-      "role": "DF",
-      "birthDate": "2006-07-29"
+      "current": "Bayern Munich",
+      "role": "MF",
+      "birthDate": "2009-05-19"
     },
     {
-      "id": "caleb-kporha",
-      "qid": "Q131109014",
-      "name": "Caleb Kporha",
-      "title": "Caleb Kporha",
-      "clubs": 1,
-      "development": 0,
-      "current": "Crystal Palace",
-      "role": "DF",
-      "birthDate": "2006-07-15"
-    },
-    {
-      "id": "dean-benamar",
-      "qid": "Q137452927",
-      "name": "Dean Benamar",
-      "title": "Dean Benamar",
-      "clubs": 1,
-      "development": 0,
-      "current": "Crystal Palace",
-      "role": "DF",
-      "birthDate": "2008-05-31"
-    },
-    {
-      "id": "george-king",
-      "qid": "Q137661948",
-      "name": "George King",
-      "title": "George King (footballer, born 2007)",
-      "clubs": 1,
-      "development": 0,
-      "current": "Crystal Palace",
-      "role": "DF",
-      "birthDate": "2007-03-20"
-    },
-    {
-      "id": "hayden-hackney",
-      "qid": "Q104764328",
-      "name": "Hayden Hackney",
-      "title": "Hayden Hackney",
+      "id": "munich-bara-sapoko-ndiaye",
+      "qid": "Q137733792",
+      "name": "Bara Sapoko Ndiaye",
+      "title": "Bara Sapoko Ndiaye",
       "clubs": 3,
       "development": 0,
-      "current": "Everton",
+      "current": "Bayern Munich",
       "role": "MF",
-      "birthDate": "2002-06-26"
+      "birthDate": "2007-12-31"
     },
     {
-      "id": "merlin-rohl",
-      "qid": "Q99752352",
-      "name": "Merlin Röhl",
-      "title": "Merlin Röhl",
+      "id": "munich-david-santos-daiber",
+      "qid": "Q134713602",
+      "name": "David Santos Daiber",
+      "title": "David Santos Daiber",
+      "clubs": 1,
+      "development": 1,
+      "current": "Bayern Munich",
+      "role": "MF",
+      "birthDate": "2007-01-10"
+    },
+    {
+      "id": "munich-maycon-cardozo",
+      "qid": "Q135728711",
+      "name": "Maycon Cardozo",
+      "title": "Maycon Cardozo",
+      "clubs": 1,
+      "development": 1,
+      "current": "Bayern Munich",
+      "role": "MF",
+      "birthDate": "2008-10-10"
+    },
+    {
+      "id": "munich-bastian-assomo",
+      "qid": "Q139562854",
+      "name": "Bastian Assomo",
+      "title": "Bastian Assomo",
+      "clubs": 1,
+      "development": 1,
+      "current": "Bayern Munich",
+      "role": "FW",
+      "birthDate": "2010-01-03"
+    },
+    {
+      "id": "munich-tim-binder",
+      "qid": "Q137473617",
+      "name": "Tim Binder",
+      "title": "Tim Binder",
+      "clubs": 1,
+      "development": 1,
+      "current": "Bayern Munich",
+      "role": "DF",
+      "birthDate": "2007-01-30"
+    },
+    {
+      "id": "dortmund-waldemar-anton",
+      "qid": "Q23559699",
+      "name": "Waldemar Anton",
+      "title": "Waldemar Anton",
+      "clubs": 3,
+      "development": 1,
+      "current": "Borussia Dortmund",
+      "role": "DF",
+      "birthDate": "1996-07-20"
+    },
+    {
+      "id": "dortmund-joane-gadou",
+      "qid": "Q118441569",
+      "name": "Joane Gadou",
+      "title": "Joane Gadou",
+      "clubs": 3,
+      "development": 0,
+      "current": "Borussia Dortmund",
+      "role": "DF",
+      "birthDate": "2007-01-17"
+    },
+    {
+      "id": "dortmund-kaua-prates",
+      "qid": "Q134086937",
+      "name": "Kauã Prates",
+      "title": "Kauã Prates",
+      "clubs": 2,
+      "development": 0,
+      "current": "Borussia Dortmund",
+      "role": "DF",
+      "birthDate": "2008-08-12"
+    },
+    {
+      "id": "dortmund-filippo-mane",
+      "qid": "Q124694195",
+      "name": "Filippo Mane",
+      "title": "Filippo Mane",
+      "clubs": 1,
+      "development": 1,
+      "current": "Borussia Dortmund",
+      "role": "DF",
+      "birthDate": "2005-03-08"
+    },
+    {
+      "id": "dortmund-luca-reggiani",
+      "qid": "Q134546606",
+      "name": "Luca Reggiani",
+      "title": "Luca Reggiani",
+      "clubs": 1,
+      "development": 1,
+      "current": "Borussia Dortmund",
+      "role": "DF",
+      "birthDate": "2008-01-09"
+    },
+    {
+      "id": "dortmund-felix-nmecha",
+      "qid": "Q60889488",
+      "name": "Felix Nmecha",
+      "title": "Felix Nmecha",
+      "clubs": 3,
+      "development": 0,
+      "current": "Borussia Dortmund",
+      "role": "MF",
+      "birthDate": "2000-10-10"
+    },
+    {
+      "id": "dortmund-konstantinos-karetsas",
+      "qid": "Q121422699",
+      "name": "Konstantinos Karetsas",
+      "title": "Konstantinos Karetsas",
+      "clubs": 3,
+      "development": 0,
+      "current": "Borussia Dortmund",
+      "role": "MF",
+      "birthDate": "2007-11-19"
+    },
+    {
+      "id": "dortmund-justin-lerma",
+      "qid": "Q125476516",
+      "name": "Justin Lerma",
+      "title": "Justin Lerma",
+      "clubs": 2,
+      "development": 0,
+      "current": "Borussia Dortmund",
+      "role": "MF",
+      "birthDate": "2008-05-05"
+    },
+    {
+      "id": "dortmund-mussa-kaba",
+      "qid": "Q137395975",
+      "name": "Mussa Kaba",
+      "title": "Mussa Kaba",
+      "clubs": 1,
+      "development": 1,
+      "current": "Borussia Dortmund",
+      "role": "MF",
+      "birthDate": "2008-11-17"
+    },
+    {
+      "id": "dortmund-samuele-inacio",
+      "qid": "Q130316575",
+      "name": "Samuele Inácio",
+      "title": "Samuele Inácio",
+      "clubs": 1,
+      "development": 1,
+      "current": "Borussia Dortmund",
+      "role": "MF",
+      "birthDate": "2008-04-02"
+    },
+    {
+      "id": "dortmund-mathis-albert",
+      "qid": "Q130316017",
+      "name": "Mathis Albert",
+      "title": "Mathis Albert",
+      "clubs": 1,
+      "development": 1,
+      "current": "Borussia Dortmund",
+      "role": "MF",
+      "birthDate": "2009-05-21"
+    },
+    {
+      "id": "stuttgart-marius-funk",
+      "qid": "Q20743348",
+      "name": "Marius Funk",
+      "title": "Marius Funk",
       "clubs": 4,
       "development": 2,
-      "current": "Everton",
-      "role": "DF",
-      "birthDate": "2002-07-05"
+      "current": "VfB Stuttgart",
+      "role": "GK",
+      "birthDate": "1996-01-01"
     },
     {
-      "id": "harrison-armstrong",
-      "qid": "Q129702132",
-      "name": "Harrison Armstrong",
-      "title": "Harrison Armstrong (footballer)",
-      "clubs": 3,
-      "development": 0,
-      "current": "Everton",
-      "role": "MF",
-      "birthDate": "2007-01-19"
-    },
-    {
-      "id": "tyrique-george",
-      "qid": "Q123002942",
-      "name": "Tyrique George",
-      "title": "Tyrique George",
-      "clubs": 3,
-      "development": 0,
-      "current": "Everton",
-      "role": "FW",
-      "birthDate": "2006-02-04"
-    },
-    {
-      "id": "braiden-graham",
-      "qid": "Q123554514",
-      "name": "Braiden Graham",
-      "title": "Braiden Graham",
-      "clubs": 2,
-      "development": 0,
-      "current": "Everton",
-      "role": "FW",
-      "birthDate": "2007-11-07"
-    },
-    {
-      "id": "oscar-bobb",
-      "qid": "Q110466658",
-      "name": "Oscar Bobb",
-      "title": "Oscar Bobb",
-      "clubs": 2,
-      "development": 0,
-      "current": "Fulham",
-      "role": "FW",
-      "birthDate": "2003-07-12"
-    },
-    {
-      "id": "shea-charles",
-      "qid": "Q112214607",
-      "name": "Shea Charles",
-      "title": "Shea Charles",
-      "clubs": 4,
-      "development": 0,
-      "current": "Fulham",
-      "role": "MF",
-      "birthDate": "2003-11-05"
-    },
-    {
-      "id": "manuel-angel",
-      "qid": "Q119454675",
-      "name": "Manuel Ángel",
-      "title": "Manuel Ángel",
+      "id": "stuttgart-dennis-seimen",
+      "qid": "Q114825196",
+      "name": "Dennis Seimen",
+      "title": "Dennis Seimen",
       "clubs": 2,
       "development": 1,
-      "current": "Fulham",
-      "role": "MF",
-      "birthDate": "2004-03-15"
-    },
-    {
-      "id": "rodrigo-muniz",
-      "qid": "Q97097982",
-      "name": "Rodrigo Muniz",
-      "title": "Rodrigo Muniz (Brazilian footballer)",
-      "clubs": 4,
-      "development": 0,
-      "current": "Fulham",
-      "role": "FW",
-      "birthDate": "2001-05-04"
-    },
-    {
-      "id": "kevin",
-      "qid": "Q110056642",
-      "name": "Kevin",
-      "title": "Kevin (footballer, born 2003)",
-      "clubs": 4,
-      "development": 0,
-      "current": "Fulham",
-      "role": "FW",
-      "birthDate": "2003-01-04"
-    },
-    {
-      "id": "kasey-mcateer",
-      "qid": "Q110086287",
-      "name": "Kasey McAteer",
-      "title": "Kasey McAteer",
-      "clubs": 4,
-      "development": 0,
-      "current": "Ipswich Town",
-      "role": "MF",
-      "birthDate": "2001-11-22"
-    },
-    {
-      "id": "emersonn",
-      "qid": "Q117089936",
-      "name": "Emersonn",
-      "title": "Emersonn",
-      "clubs": 4,
-      "development": 0,
-      "current": "Ipswich Town",
-      "role": "FW",
-      "birthDate": "2004-07-16"
-    },
-    {
-      "id": "jayden-lienou",
-      "qid": "Q140047230",
-      "name": "Jayden Lienou",
-      "title": "Jayden Lienou",
-      "clubs": 1,
-      "development": 0,
-      "current": "Leeds United",
-      "role": "DF",
-      "birthDate": "2008-04-08"
-    },
-    {
-      "id": "harvey-davies",
-      "qid": "Q115145113",
-      "name": "Harvey Davies",
-      "title": "Harvey Davies",
-      "clubs": 3,
-      "development": 0,
-      "current": "Liverpool",
+      "current": "VfB Stuttgart",
       "role": "GK",
-      "birthDate": "2003-09-03"
+      "birthDate": "2005-12-01"
     },
     {
-      "id": "luke-chambers",
-      "qid": "Q112791108",
-      "name": "Luke Chambers",
-      "title": "Luke Chambers (footballer, born 2004)",
-      "clubs": 5,
-      "development": 0,
-      "current": "Liverpool",
-      "role": "DF",
-      "birthDate": "2004-06-24"
-    },
-    {
-      "id": "james-mcconnell",
-      "qid": "Q118767830",
-      "name": "James McConnell",
-      "title": "James McConnell (footballer, born 2004)",
-      "clubs": 2,
-      "development": 0,
-      "current": "Liverpool",
-      "role": "MF",
-      "birthDate": "2004-09-13"
-    },
-    {
-      "id": "lewis-koumas",
-      "qid": "Q118725657",
-      "name": "Lewis Koumas",
-      "title": "Lewis Koumas",
-      "clubs": 4,
-      "development": 0,
-      "current": "Liverpool",
-      "role": "FW",
-      "birthDate": "2005-09-19"
-    },
-    {
-      "id": "vitor-reis",
-      "qid": "Q120277811",
-      "name": "Vitor Reis",
-      "title": "Vitor Reis",
-      "clubs": 3,
-      "development": 0,
-      "current": "Manchester City",
-      "role": "DF",
-      "birthDate": "2006-01-12"
-    },
-    {
-      "id": "floyd-samba",
-      "qid": "Q139889492",
-      "name": "Floyd Samba",
-      "title": "Floyd Samba",
+      "id": "stuttgart-stefan-drljaca",
+      "qid": "Q104520730",
+      "name": "Stefan Drljača",
+      "title": "Stefan Drljača",
       "clubs": 1,
-      "development": 0,
-      "current": "Manchester City",
-      "role": "MF",
-      "birthDate": "2009-01-15"
-    },
-    {
-      "id": "ryan-mcaidoo",
-      "qid": "Q136668030",
-      "name": "Ryan McAidoo",
-      "title": "Ryan McAidoo",
-      "clubs": 1,
-      "development": 0,
-      "current": "Manchester City",
-      "role": "FW",
-      "birthDate": "2008-06-24"
-    },
-    {
-      "id": "dermot-mee",
-      "qid": "Q134080600",
-      "name": "Dermot Mee",
-      "title": "Dermot Mee",
-      "clubs": 5,
-      "development": 0,
-      "current": "Manchester United",
+      "development": 3,
+      "current": "Dynamo Dresden",
       "role": "GK",
-      "birthDate": "2002-11-20"
+      "birthDate": "1999-04-20"
     },
     {
-      "id": "harry-amass",
-      "qid": "Q119971486",
-      "name": "Harry Amass",
-      "title": "Harry Amass",
-      "clubs": 3,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "DF",
-      "birthDate": "2007-03-16"
-    },
-    {
-      "id": "jaydan-kamason",
-      "qid": "Q134017281",
-      "name": "Jaydan Kamason",
-      "title": "Jaydan Kamason",
-      "clubs": 1,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "DF",
-      "birthDate": "2006-12-08"
-    },
-    {
-      "id": "andrey-santos",
-      "qid": "Q106171073",
-      "name": "Andrey Santos",
-      "title": "Andrey Santos",
-      "clubs": 7,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "MF",
-      "birthDate": "2004-05-03"
-    },
-    {
-      "id": "jack-fletcher",
-      "qid": "Q129631946",
-      "name": "Jack Fletcher",
-      "title": "Jack Fletcher (footballer, born 2007)",
-      "clubs": 1,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "MF",
-      "birthDate": "2007-03-19"
-    },
-    {
-      "id": "tyler-fletcher",
-      "qid": "Q137384640",
-      "name": "Tyler Fletcher",
-      "title": "Tyler Fletcher",
-      "clubs": 1,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "MF",
-      "birthDate": "2007-03-19"
-    },
-    {
-      "id": "shea-lacey",
-      "qid": "Q117207006",
-      "name": "Shea Lacey",
-      "title": "Shea Lacey",
-      "clubs": 1,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "MF",
-      "birthDate": "2007-04-14"
-    },
-    {
-      "id": "john-victor",
-      "qid": "Q66685965",
-      "name": "John Victor",
-      "title": "John Victor (Brazilian footballer)",
+      "id": "stuttgart-ramon-hendriks",
+      "qid": "Q56306162",
+      "name": "Ramon Hendriks",
+      "title": "Ramon Hendriks",
       "clubs": 6,
       "development": 0,
-      "current": "Nottingham Forest",
-      "role": "GK",
-      "birthDate": "1996-02-13"
-    },
-    {
-      "id": "murillo",
-      "qid": "Q118220069",
-      "name": "Murillo",
-      "title": "Murillo (footballer)",
-      "clubs": 2,
-      "development": 0,
-      "current": "Nottingham Forest",
+      "current": "VfB Stuttgart",
       "role": "DF",
-      "birthDate": "2002-07-04"
+      "birthDate": "2001-07-18"
     },
     {
-      "id": "james-mcatee",
-      "qid": "Q108653498",
-      "name": "James McAtee",
-      "title": "James McAtee",
-      "clubs": 3,
-      "development": 0,
-      "current": "Nottingham Forest",
-      "role": "MF",
-      "birthDate": "2002-10-18"
-    },
-    {
-      "id": "trai-hume",
-      "qid": "Q110425651",
-      "name": "Trai Hume",
-      "title": "Trai Hume",
-      "clubs": 3,
-      "development": 0,
-      "current": "Sunderland",
-      "role": "DF",
-      "birthDate": "2002-03-18"
-    },
-    {
-      "id": "chris-rigg",
-      "qid": "Q116077683",
-      "name": "Chris Rigg",
-      "title": "Chris Rigg",
-      "clubs": 1,
-      "development": 0,
-      "current": "Sunderland",
-      "role": "MF",
-      "birthDate": "2007-06-18"
-    },
-    {
-      "id": "habib-diarra",
-      "qid": "Q108924143",
-      "name": "Habib Diarra",
-      "title": "Habib Diarra",
+      "id": "stuttgart-josha-vagnoman",
+      "qid": "Q50384596",
+      "name": "Josha Vagnoman",
+      "title": "Josha Vagnoman",
       "clubs": 2,
       "development": 1,
-      "current": "Sunderland",
-      "role": "MF",
-      "birthDate": "2004-01-03"
+      "current": "VfB Stuttgart",
+      "role": "DF",
+      "birthDate": "2000-12-11"
     },
     {
-      "id": "nilson-angulo",
-      "qid": "Q109301509",
-      "name": "Nilson Angulo",
-      "title": "Nilson Angulo",
+      "id": "stuttgart-luca-jaquez",
+      "qid": "Q122160785",
+      "name": "Luca Jaquez",
+      "title": "Luca Jaquez",
+      "clubs": 2,
+      "development": 1,
+      "current": "VfB Stuttgart",
+      "role": "DF",
+      "birthDate": "2003-06-02"
+    },
+    {
+      "id": "stuttgart-leonidas-stergiou",
+      "qid": "Q64009619",
+      "name": "Leonidas Stergiou",
+      "title": "Leonidas Stergiou",
       "clubs": 4,
-      "development": 0,
-      "current": "Sunderland",
-      "role": "MF",
-      "birthDate": "2003-06-19"
+      "development": 2,
+      "current": "VfB Stuttgart",
+      "role": "DF",
+      "birthDate": "2002-03-03"
     },
     {
-      "id": "jocelin-ta-bi",
-      "qid": "Q137796970",
-      "name": "Jocelin Ta Bi",
-      "title": "Jocelin Ta Bi",
+      "id": "stuttgart-lorenz-assignon",
+      "qid": "Q108199499",
+      "name": "Lorenz Assignon",
+      "title": "Lorenz Assignon",
+      "clubs": 4,
+      "development": 1,
+      "current": "VfB Stuttgart",
+      "role": "DF",
+      "birthDate": "2000-06-22"
+    },
+    {
+      "id": "stuttgart-dan-axel-zagadou",
+      "qid": "Q30131952",
+      "name": "Dan-Axel Zagadou",
+      "title": "Dan-Axel Zagadou",
+      "clubs": 2,
+      "development": 3,
+      "current": "VfB Stuttgart",
+      "role": "DF",
+      "birthDate": "1999-06-03"
+    },
+    {
+      "id": "stuttgart-finn-jeltsch",
+      "qid": "Q118859259",
+      "name": "Finn Jeltsch",
+      "title": "Finn Jeltsch",
+      "clubs": 2,
+      "development": 0,
+      "current": "VfB Stuttgart",
+      "role": "DF",
+      "birthDate": "2006-07-17"
+    },
+    {
+      "id": "stuttgart-dominik-nothnagel",
+      "qid": "Q14863318",
+      "name": "Dominik Nothnagel",
+      "title": "Dominik Nothnagel",
+      "clubs": 3,
+      "development": 2,
+      "current": "FSV Frankfurt",
+      "role": "MF",
+      "birthDate": "1994-12-28"
+    },
+    {
+      "id": "stuttgart-nikolas-nartey",
+      "qid": "Q43780652",
+      "name": "Nikolas Nartey",
+      "title": "Nikolas Nartey",
+      "clubs": 4,
+      "development": 2,
+      "current": "VfB Stuttgart",
+      "role": "MF",
+      "birthDate": "2000-02-22"
+    },
+    {
+      "id": "stuttgart-jarzinho-malanga",
+      "qid": "Q118611564",
+      "name": "Jarzinho Malanga",
+      "title": "Jarzinho Malanga",
+      "clubs": 2,
+      "development": 1,
+      "current": "VfB Stuttgart",
+      "role": "MF",
+      "birthDate": "2006-07-10"
+    },
+    {
+      "id": "stuttgart-yanik-spalt",
+      "qid": "Q136384878",
+      "name": "Yanik Spalt",
+      "title": "Yanik Spalt",
+      "clubs": 1,
+      "development": 1,
+      "current": "VfB Stuttgart",
+      "role": "DF",
+      "birthDate": "2007-09-03"
+    },
+    {
+      "id": "stuttgart-dzenan-pejcinovic",
+      "qid": "Q114868096",
+      "name": "Dženan Pejčinović",
+      "title": "Dženan Pejčinović",
       "clubs": 3,
       "development": 0,
-      "current": "Sunderland",
+      "current": "VfB Stuttgart",
       "role": "FW",
-      "birthDate": "2005-02-09"
+      "birthDate": "2005-02-15"
     },
     {
-      "id": "jan-paul-van-hecke",
-      "qid": "Q66828825",
-      "name": "Jan Paul van Hecke",
-      "title": "Jan Paul van Hecke",
-      "clubs": 5,
+      "id": "stuttgart-jamie-leweling",
+      "qid": "Q65964628",
+      "name": "Jamie Leweling",
+      "title": "Jamie Leweling",
+      "clubs": 4,
       "development": 0,
-      "current": "Tottenham Hotspur",
+      "current": "VfB Stuttgart",
       "role": "DF",
-      "birthDate": "2000-06-08"
+      "birthDate": "2001-02-26"
     },
     {
-      "id": "callum-olusesi",
-      "qid": "Q131573499",
-      "name": "Callum Olusesi",
-      "title": "Callum Olusesi",
+      "id": "lukas-petersson",
+      "qid": "Q124670649",
+      "name": "Lúkas Petersson",
+      "title": "Lúkas Petersson",
       "clubs": 1,
+      "development": 1,
+      "current": "TSG Hoffenheim",
+      "role": "GK",
+      "birthDate": "2004-02-09"
+    },
+    {
+      "id": "robin-hranac",
+      "qid": "Q107647351",
+      "name": "Robin Hranáč",
+      "title": "Robin Hranáč",
+      "clubs": 4,
+      "development": 1,
+      "current": "TSG Hoffenheim",
+      "role": "DF",
+      "birthDate": "2000-01-29"
+    },
+    {
+      "id": "valentin-gendrey",
+      "qid": "Q60050172",
+      "name": "Valentin Gendrey",
+      "title": "Valentin Gendrey",
+      "clubs": 3,
+      "development": 1,
+      "current": "TSG Hoffenheim",
+      "role": "DF",
+      "birthDate": "2000-06-21"
+    },
+    {
+      "id": "albian-hajdari",
+      "qid": "Q99694316",
+      "name": "Albian Hajdari",
+      "title": "Albian Hajdari",
+      "clubs": 6,
+      "development": 2,
+      "current": "TSG Hoffenheim",
+      "role": "DF",
+      "birthDate": "2003-05-18"
+    },
+    {
+      "id": "mats-rots",
+      "qid": "Q121746385",
+      "name": "Mats Rots",
+      "title": "Mats Rots",
+      "clubs": 3,
       "development": 0,
-      "current": "Tottenham Hotspur",
+      "current": "TSG Hoffenheim",
+      "role": "DF",
+      "birthDate": "2006-03-11"
+    },
+    {
+      "id": "leon-avdullahu",
+      "qid": "Q123575103",
+      "name": "Leon Avdullahu",
+      "title": "Leon Avdullahu",
+      "clubs": 2,
+      "development": 1,
+      "current": "TSG Hoffenheim",
+      "role": "MF",
+      "birthDate": "2004-02-23"
+    },
+    {
+      "id": "luis-engelns",
+      "qid": "Q135875446",
+      "name": "Luis Engelns",
+      "title": "Luis Engelns",
+      "clubs": 1,
+      "development": 2,
+      "current": "SC Paderborn",
       "role": "MF",
       "birthDate": "2007-03-11"
     },
     {
-      "id": "brian",
-      "qid": "Q122175057",
-      "name": "Brian Fariñas",
-      "title": "Brian Fariñas",
-      "clubs": 1,
+      "id": "nathan-de-cat",
+      "qid": "Q124416502",
+      "name": "Nathan De Cat",
+      "title": "Nathan De Cat",
+      "clubs": 3,
+      "development": 0,
+      "current": "TSG Hoffenheim",
+      "role": "MF",
+      "birthDate": "2008-07-19"
+    },
+    {
+      "id": "wouter-burger",
+      "qid": "Q53998229",
+      "name": "Wouter Burger",
+      "title": "Wouter Burger",
+      "clubs": 6,
+      "development": 0,
+      "current": "TSG Hoffenheim",
+      "role": "MF",
+      "birthDate": "2001-02-16"
+    },
+    {
+      "id": "bambase-conte",
+      "qid": "Q123409527",
+      "name": "Bambasé Conté",
+      "title": "Bambasé Conté",
+      "clubs": 3,
       "development": 1,
-      "current": "Barcelona",
+      "current": "SV Elversberg",
+      "role": "MF",
+      "birthDate": "2003-07-07"
+    },
+    {
+      "id": "alexander-prass",
+      "qid": "Q62006510",
+      "name": "Alexander Prass",
+      "title": "Alexander Prass",
+      "clubs": 3,
+      "development": 0,
+      "current": "TSG Hoffenheim",
       "role": "DF",
-      "birthDate": "2006-02-09"
+      "birthDate": "2001-05-26"
     },
     {
-      "id": "bisiwu",
-      "qid": "Q125822693",
-      "name": "Jessi Bisiwu",
-      "title": "Jesse Bisiwu",
-      "clubs": 1,
-      "development": 1,
-      "current": "Club NXT",
-      "role": "FW",
-      "birthDate": "2008-01-22"
-    },
-    {
-      "id": "guillem-victor",
-      "qid": "Q141496719",
-      "name": "Guillem Víctor",
-      "title": "Guillem Víctor",
-      "clubs": 1,
-      "development": 1,
-      "current": "Barcelona",
-      "role": "DF",
-      "birthDate": "2007-05-03"
-    },
-    {
-      "id": "c-espi",
-      "qid": "Q124636010",
-      "name": "Carlos Espí",
-      "title": "Carlos Espí",
-      "clubs": 2,
-      "development": 2,
-      "current": "Real Madrid",
-      "role": "FW",
-      "birthDate": "2005-07-24"
-    },
-    {
-      "id": "mestre",
-      "qid": "Q131005151",
-      "name": "Sergio Mestre",
-      "title": "Sergio Mestre (footballer)",
-      "clubs": 1,
-      "development": 2,
-      "current": "Real Madrid",
-      "role": "GK",
-      "birthDate": "2005-02-13"
-    },
-    {
-      "id": "javi-navarro",
-      "qid": "Q139374678",
-      "name": "Javier Navarro Jiménez",
-      "title": "Javi Navarro (footballer, born 2007)",
+      "id": "cajetan-lenz",
+      "qid": "Q135678341",
+      "name": "Cajetan Lenz",
+      "title": "Cajetan Lenz",
       "clubs": 2,
       "development": 1,
-      "current": "Real Madrid",
-      "role": "GK",
-      "birthDate": "2007-01-25"
+      "current": "TSG Hoffenheim",
+      "role": "MF",
+      "birthDate": "2006-06-16"
     },
     {
-      "id": "alexis-ciria",
-      "qid": "Q140697773",
-      "name": "Alexis Ciria",
-      "title": "Alexis Ciria",
+      "id": "max-moerstedt",
+      "qid": "Q113510031",
+      "name": "Max Moerstedt",
+      "title": "Max Moerstedt",
       "clubs": 1,
-      "development": 2,
-      "current": "Real Madrid",
+      "development": 1,
+      "current": "TSG Hoffenheim",
       "role": "FW",
-      "birthDate": "2008-01-04"
+      "birthDate": "2006-01-15"
     },
     {
-      "id": "gabri-valero",
-      "qid": "Q140692650",
-      "name": "Gabri Valero",
-      "title": "Gabri Valero",
+      "id": "adam-hlozek",
+      "qid": "Q59782306",
+      "name": "Adam Hložek",
+      "title": "Adam Hložek",
+      "clubs": 3,
+      "development": 0,
+      "current": "TSG Hoffenheim",
+      "role": "MF",
+      "birthDate": "2002-07-25"
+    },
+    {
+      "id": "fisnik-asllani",
+      "qid": "Q109653419",
+      "name": "Fisnik Asllani",
+      "title": "Fisnik Asllani",
+      "clubs": 3,
+      "development": 1,
+      "current": "SV Elversberg",
+      "role": "FW",
+      "birthDate": "2002-08-08"
+    },
+    {
+      "id": "adam-daghim",
+      "qid": "Q112970825",
+      "name": "Adam Daghim",
+      "title": "Adam Daghim",
+      "clubs": 5,
+      "development": 0,
+      "current": "TSG Hoffenheim",
+      "role": "FW",
+      "birthDate": "2005-09-28"
+    },
+    {
+      "id": "tim-lemperle",
+      "qid": "Q96678433",
+      "name": "Tim Lemperle",
+      "title": "Tim Lemperle",
+      "clubs": 3,
+      "development": 1,
+      "current": "TSG Hoffenheim",
+      "role": "FW",
+      "birthDate": "2002-02-05"
+    },
+    {
+      "id": "leverkusen-janis-blaswich",
+      "qid": "Q20435757",
+      "name": "Janis Blaswich",
+      "title": "Janis Blaswich",
+      "clubs": 7,
+      "development": 1,
+      "current": "Bayer Leverkusen",
+      "role": "GK",
+      "birthDate": "1991-05-02"
+    },
+    {
+      "id": "leverkusen-facundo-medina",
+      "qid": "Q28056787",
+      "name": "Facundo Medina",
+      "title": "Facundo Medina",
+      "clubs": 5,
+      "development": 0,
+      "current": "Bayer Leverkusen",
+      "role": "DF",
+      "birthDate": "1999-05-28"
+    },
+    {
+      "id": "leverkusen-loic-bade",
+      "qid": "Q81741599",
+      "name": "Loïc Badé",
+      "title": "Loïc Badé",
+      "clubs": 7,
+      "development": 1,
+      "current": "Bayer Leverkusen",
+      "role": "DF",
+      "birthDate": "2000-04-11"
+    },
+    {
+      "id": "leverkusen-tim-oermann",
+      "qid": "Q114035712",
+      "name": "Tim Oermann",
+      "title": "Tim Oermann",
+      "clubs": 4,
+      "development": 0,
+      "current": "Bayer Leverkusen",
+      "role": "DF",
+      "birthDate": "2003-10-06"
+    },
+    {
+      "id": "leverkusen-ibrahim-maza",
+      "qid": "Q118118504",
+      "name": "Ibrahim Maza",
+      "title": "Ibrahim Maza",
+      "clubs": 2,
+      "development": 1,
+      "current": "Bayer Leverkusen",
+      "role": "MF",
+      "birthDate": "2005-11-24"
+    },
+    {
+      "id": "leverkusen-afonso-moreira",
+      "qid": "Q121423143",
+      "name": "Afonso Moreira",
+      "title": "Afonso Moreira",
+      "clubs": 4,
+      "development": 1,
+      "current": "Bayer Leverkusen",
+      "role": "MF",
+      "birthDate": "2005-03-19"
+    },
+    {
+      "id": "leverkusen-martin-terrier",
+      "qid": "Q27978968",
+      "name": "Martin Terrier",
+      "title": "Martin Terrier",
+      "clubs": 5,
+      "development": 2,
+      "current": "Bayer Leverkusen",
+      "role": "FW",
+      "birthDate": "1997-03-04"
+    },
+    {
+      "id": "leverkusen-victor-boniface",
+      "qid": "Q61968862",
+      "name": "Victor Boniface",
+      "title": "Victor Boniface",
+      "clubs": 4,
+      "development": 0,
+      "current": "Bayer Leverkusen",
+      "role": "FW",
+      "birthDate": "2000-12-23"
+    },
+    {
+      "id": "leverkusen-eliesse-ben-seghir",
+      "qid": "Q113506942",
+      "name": "Eliesse Ben Seghir",
+      "title": "Eliesse Ben Seghir",
+      "clubs": 2,
+      "development": 0,
+      "current": "Bayer Leverkusen",
+      "role": "MF",
+      "birthDate": "2005-02-16"
+    },
+    {
+      "id": "leverkusen-christian-kofane",
+      "qid": "Q131740042",
+      "name": "Christian Kofane",
+      "title": "Christian Kofane",
+      "clubs": 2,
+      "development": 0,
+      "current": "Bayer Leverkusen",
+      "role": "FW",
+      "birthDate": "2006-07-26"
+    },
+    {
+      "id": "leverkusen-montrell-culbreath",
+      "qid": "Q137507166",
+      "name": "Montrell Culbreath",
+      "title": "Montrell Culbreath",
       "clubs": 1,
       "development": 0,
-      "current": "Real Madrid",
-      "role": "FW",
-      "birthDate": "2007-08-03"
+      "current": "Bayer Leverkusen",
+      "role": "DF",
+      "birthDate": "2007-08-29"
     },
     {
-      "id": "sergio",
-      "qid": "Q136025594",
-      "name": "Sergio Martínez",
-      "title": "Sergio Martínez (Spanish footballer)",
+      "id": "frankfurt-kaua-santos",
+      "qid": "Q124249434",
+      "name": "Kauã Santos",
+      "title": "Kauã Santos",
+      "clubs": 1,
+      "development": 1,
+      "current": "Eintracht Frankfurt",
+      "role": "GK",
+      "birthDate": "2003-04-11"
+    },
+    {
+      "id": "frankfurt-elias-baum",
+      "qid": "Q123390886",
+      "name": "Elias Baum",
+      "title": "Elias Baum",
+      "clubs": 2,
+      "development": 1,
+      "current": "Eintracht Frankfurt",
+      "role": "DF",
+      "birthDate": "2005-10-26"
+    },
+    {
+      "id": "frankfurt-nnamdi-collins",
+      "qid": "Q106367360",
+      "name": "Nnamdi Collins",
+      "title": "Nnamdi Collins",
       "clubs": 1,
       "development": 2,
-      "current": "Racing Santander",
-      "role": "MF",
-      "birthDate": "2007-05-15"
+      "current": "Eintracht Frankfurt",
+      "role": "DF",
+      "birthDate": "2004-01-10"
     },
     {
-      "id": "illia-voloshyn",
-      "qid": "Q129265429",
-      "name": "Illia Voloshyn",
-      "title": "Illia Voloshyn",
+      "id": "frankfurt-oscar-hojlund",
+      "qid": "Q120804891",
+      "name": "Oscar Højlund",
+      "title": "Oscar Højlund",
+      "clubs": 2,
+      "development": 0,
+      "current": "Eintracht Frankfurt",
+      "role": "MF",
+      "birthDate": "2005-01-04"
+    },
+    {
+      "id": "frankfurt-fares-chaibi",
+      "qid": "Q113474248",
+      "name": "Farès Chaïbi",
+      "title": "Farès Chaïbi",
+      "clubs": 2,
+      "development": 1,
+      "current": "Eintracht Frankfurt",
+      "role": "MF",
+      "birthDate": "2002-11-28"
+    },
+    {
+      "id": "frankfurt-raphael-onyedika",
+      "qid": "Q107985602",
+      "name": "Raphael Onyedika",
+      "title": "Raphael Onyedika",
+      "clubs": 4,
+      "development": 0,
+      "current": "Eintracht Frankfurt",
+      "role": "MF",
+      "birthDate": "2001-04-19"
+    },
+    {
+      "id": "frankfurt-jeremiaha-maluze",
+      "qid": "Q141217815",
+      "name": "Jeremiaha Maluze",
+      "title": "Jeremiaha Maluze",
+      "clubs": 4,
+      "development": 1,
+      "current": "Eintracht Frankfurt",
+      "role": "DF",
+      "birthDate": "2004-11-11"
+    },
+    {
+      "id": "frankfurt-younes-ebnoutalib",
+      "qid": "Q136388604",
+      "name": "Younes Ebnoutalib",
+      "title": "Younes Ebnoutalib",
+      "clubs": 5,
+      "development": 0,
+      "current": "Eintracht Frankfurt",
+      "role": "FW",
+      "birthDate": "2003-09-13"
+    },
+    {
+      "id": "frankfurt-malik-pimpong",
+      "qid": "Q140435636",
+      "name": "Malik Pimpong",
+      "title": "Malik Pimpong",
+      "clubs": 1,
+      "development": 1,
+      "current": "Eintracht Frankfurt",
+      "role": "FW",
+      "birthDate": "2008-01-01"
+    },
+    {
+      "id": "frankfurt-jessic-ngankam",
+      "qid": "Q94579243",
+      "name": "Jessic Ngankam",
+      "title": "Jessic Ngankam",
+      "clubs": 8,
+      "development": 2,
+      "current": "Eintracht Frankfurt",
+      "role": "FW",
+      "birthDate": "2000-07-20"
+    },
+    {
+      "id": "monchengladbach-daniel-batz",
+      "qid": "Q1160026",
+      "name": "Daniel Batz",
+      "title": "Daniel Batz",
+      "clubs": 7,
+      "development": 2,
+      "current": "Borussia Mönchengladbach",
+      "role": "GK",
+      "birthDate": "1991-01-12"
+    },
+    {
+      "id": "monchengladbach-fabio-chiarodia",
+      "qid": "Q110043588",
+      "name": "Fabio Chiarodia",
+      "title": "Fabio Chiarodia",
+      "clubs": 2,
+      "development": 2,
+      "current": "Borussia Mönchengladbach",
+      "role": "DF",
+      "birthDate": "2005-06-05"
+    },
+    {
+      "id": "monchengladbach-kevin-diks",
+      "qid": "Q17602824",
+      "name": "Kevin Diks",
+      "title": "Kevin Diks",
+      "clubs": 8,
+      "development": 2,
+      "current": "Borussia Mönchengladbach",
+      "role": "DF",
+      "birthDate": "1996-10-06"
+    },
+    {
+      "id": "monchengladbach-daiki-hashioka",
+      "qid": "Q39117170",
+      "name": "Daiki Hashioka",
+      "title": "Daiki Hashioka",
+      "clubs": 7,
+      "development": 0,
+      "current": "Borussia Mönchengladbach",
+      "role": "DF",
+      "birthDate": "1999-05-17"
+    },
+    {
+      "id": "monchengladbach-kevin-stoger",
+      "qid": "Q86523",
+      "name": "Kevin Stöger",
+      "title": "Kevin Stöger",
+      "clubs": 8,
+      "development": 2,
+      "current": "Borussia Mönchengladbach",
+      "role": "MF",
+      "birthDate": "1993-08-27"
+    },
+    {
+      "id": "monchengladbach-enzo-leopold",
+      "qid": "Q111955261",
+      "name": "Enzo Leopold",
+      "title": "Enzo Leopold",
+      "clubs": 2,
+      "development": 1,
+      "current": "Borussia Mönchengladbach",
+      "role": "MF",
+      "birthDate": "2000-07-23"
+    },
+    {
+      "id": "monchengladbach-franck-honorat",
+      "qid": "Q15146137",
+      "name": "Franck Honorat",
+      "title": "Franck Honorat",
+      "clubs": 7,
+      "development": 2,
+      "current": "Borussia Mönchengladbach",
+      "role": "MF",
+      "birthDate": "1996-08-11"
+    },
+    {
+      "id": "monchengladbach-jens-castrop",
+      "qid": "Q98829565",
+      "name": "Jens Castrop",
+      "title": "Jens Castrop",
+      "clubs": 3,
+      "development": 2,
+      "current": "Borussia Mönchengladbach",
+      "role": "DF",
+      "birthDate": "2003-07-29"
+    },
+    {
+      "id": "monchengladbach-nicolas-kuhn",
+      "qid": "Q50822050",
+      "name": "Nicolas Kühn",
+      "title": "Nicolas Kühn",
+      "clubs": 7,
+      "development": 2,
+      "current": "Borussia Mönchengladbach",
+      "role": "FW",
+      "birthDate": "2000-01-01"
+    },
+    {
+      "id": "monchengladbach-robin-hack",
+      "qid": "Q41487752",
+      "name": "Robin Hack",
+      "title": "Robin Hack",
+      "clubs": 4,
+      "development": 1,
+      "current": "Borussia Mönchengladbach",
+      "role": "FW",
+      "birthDate": "1998-08-27"
+    },
+    {
+      "id": "monchengladbach-wael-mohya",
+      "qid": "Q135879349",
+      "name": "Wael Mohya",
+      "title": "Wael Mohya",
       "clubs": 1,
       "development": 0,
-      "current": "Real Madrid",
-      "role": "GK",
-      "birthDate": "2007-01-15"
+      "current": "Borussia Mönchengladbach",
+      "role": "MF",
+      "birthDate": "2008-12-31"
     },
     {
-      "id": "costa",
-      "qid": "Q110184199",
-      "name": "Logan Costa",
-      "title": "Logan Costa",
-      "clubs": 3,
+      "id": "monchengladbach-zento-uno",
+      "qid": "Q110403334",
+      "name": "Zento Uno",
+      "title": "Zento Uno",
+      "clubs": 4,
+      "development": 0,
+      "current": "Borussia Mönchengladbach",
+      "role": "MF",
+      "birthDate": "2003-11-20"
+    },
+    {
+      "id": "monchengladbach-isac-lidberg",
+      "qid": "Q21860037",
+      "name": "Isac Lidberg",
+      "title": "Isac Lidberg",
+      "clubs": 12,
+      "development": 0,
+      "current": "Borussia Mönchengladbach",
+      "role": "FW",
+      "birthDate": "1998-09-08"
+    },
+    {
+      "id": "monchengladbach-iaia-manco-danfa",
+      "qid": "Q141321235",
+      "name": "Iaia Manco Danfa",
+      "title": "Iaia Manco Danfa",
+      "clubs": 1,
+      "development": 1,
+      "current": "Borussia Mönchengladbach",
+      "role": "FW",
+      "birthDate": "2007-04-06"
+    },
+    {
+      "id": "bremen-markus-kolke",
+      "qid": "Q15834084",
+      "name": "Markus Kolke",
+      "title": "Markus Kolke",
+      "clubs": 5,
       "development": 2,
-      "current": "Villarreal",
-      "role": "DF",
-      "birthDate": "2001-04-01"
-    },
-    {
-      "id": "a-moleiro",
-      "qid": "Q108108918",
-      "name": "Alberto Moleiro",
-      "title": "Alberto Moleiro",
-      "clubs": 3,
-      "development": 1,
-      "current": "Villarreal",
-      "role": "MF",
-      "birthDate": "2003-09-30"
-    },
-    {
-      "id": "macia",
-      "qid": "Q137690915",
-      "name": "Carlos Maciá",
-      "title": "Carlos Maciá",
-      "clubs": 1,
-      "development": 1,
-      "current": "Villarreal",
-      "role": "MF",
-      "birthDate": "2008-09-01"
-    },
-    {
-      "id": "esquivel",
-      "qid": "Q134954030",
-      "name": "Salvi Esquivel",
-      "title": "Salvi Esquivel",
-      "clubs": 1,
-      "development": 1,
-      "current": "Atlético Madrid",
+      "current": "Werder Bremen",
       "role": "GK",
-      "birthDate": "2005-09-30"
+      "birthDate": "1990-08-18"
     },
     {
-      "id": "dominguez",
-      "qid": "Q139892525",
-      "name": "Jorge Domínguez",
-      "title": "Jorge Domínguez (footballer, born 2009)",
+      "id": "bremen-amos-pieper",
+      "qid": "Q61640976",
+      "name": "Amos Pieper",
+      "title": "Amos Pieper",
+      "clubs": 2,
+      "development": 1,
+      "current": "Werder Bremen",
+      "role": "DF",
+      "birthDate": "1998-01-17"
+    },
+    {
+      "id": "bremen-mick-schmetgens",
+      "qid": "Q135393092",
+      "name": "Mick Schmetgens",
+      "title": "Mick Schmetgens",
       "clubs": 1,
       "development": 1,
-      "current": "Atlético Madrid",
+      "current": "Werder Bremen",
       "role": "DF",
-      "birthDate": "2009-12-21"
+      "birthDate": "2007-09-09"
     },
     {
-      "id": "d-martinez",
-      "qid": "Q139785191",
-      "name": "Dani Martínez",
-      "title": "Dani Martínez",
+      "id": "bremen-ramiz-hamouda",
+      "qid": "Q134083835",
+      "name": "Ramiz Hamouda",
+      "title": "Ramiz Hamouda",
       "clubs": 1,
       "development": 1,
-      "current": "Atlético Madrid",
+      "current": "Birmingham Legion",
       "role": "DF",
-      "birthDate": "2004-05-05"
+      "birthDate": "2008-05-26"
     },
     {
-      "id": "iglesias",
-      "qid": "Q104602884",
-      "name": "Juan Iglesias",
-      "title": "Juan Iglesias",
-      "clubs": 3,
+      "id": "bremen-jens-stage",
+      "qid": "Q24901052",
+      "name": "Jens Stage",
+      "title": "Jens Stage",
+      "clubs": 4,
+      "development": 0,
+      "current": "Werder Bremen",
+      "role": "MF",
+      "birthDate": "1996-11-08"
+    },
+    {
+      "id": "bremen-ludovit-reis",
+      "qid": "Q41779982",
+      "name": "Ludovit Reis",
+      "title": "Ludovit Reis",
+      "clubs": 6,
+      "development": 1,
+      "current": "Werder Bremen",
+      "role": "MF",
+      "birthDate": "2000-06-01"
+    },
+    {
+      "id": "bremen-eren-dinkci",
+      "qid": "Q98169045",
+      "name": "Eren Dinkçi",
+      "title": "Eren Dinkçi",
+      "clubs": 5,
+      "development": 2,
+      "current": "Werder Bremen",
+      "role": "MF",
+      "birthDate": "2001-12-13"
+    },
+    {
+      "id": "bremen-dariusz-stalmach",
+      "qid": "Q110890452",
+      "name": "Dariusz Stalmach",
+      "title": "Dariusz Stalmach",
+      "clubs": 4,
+      "development": 2,
+      "current": "Werder Bremen",
+      "role": "MF",
+      "birthDate": "2005-12-08"
+    },
+    {
+      "id": "bremen-skelly-alvero",
+      "qid": "Q114842149",
+      "name": "Skelly Alvero",
+      "title": "Skelly Alvero",
+      "clubs": 5,
+      "development": 2,
+      "current": "Werder Bremen",
+      "role": "MF",
+      "birthDate": "2002-05-04"
+    },
+    {
+      "id": "bremen-youri-regeer",
+      "qid": "Q86072107",
+      "name": "Youri Regeer",
+      "title": "Youri Regeer",
+      "clubs": 5,
+      "development": 0,
+      "current": "Werder Bremen",
+      "role": "DF",
+      "birthDate": "2003-08-18"
+    },
+    {
+      "id": "bremen-justin-njinmah",
+      "qid": "Q110610689",
+      "name": "Justin Njinmah",
+      "title": "Justin Njinmah",
+      "clubs": 2,
       "development": 3,
-      "current": "Sevilla",
-      "role": "DF",
-      "birthDate": "1998-07-03"
-    },
-    {
-      "id": "julio-diaz",
-      "qid": "Q128123377",
-      "name": "Julio Díaz",
-      "title": "Julio Díaz (footballer, born 2005)",
-      "clubs": 2,
-      "development": 1,
-      "current": "Sevilla",
-      "role": "DF",
-      "birthDate": "2005-01-10"
-    },
-    {
-      "id": "fran-gonzalez",
-      "qid": "Q122724434",
-      "name": "Fran González",
-      "title": "Fran González (footballer, born 2005)",
-      "clubs": 3,
-      "development": 1,
-      "current": "Sevilla",
-      "role": "GK",
-      "birthDate": "2005-06-24"
-    },
-    {
-      "id": "carmona",
-      "qid": "Q111220958",
-      "name": "José Ángel Carmona",
-      "title": "José Ángel Carmona",
-      "clubs": 3,
-      "development": 1,
-      "current": "Sevilla",
-      "role": "DF",
-      "birthDate": "2002-01-29"
-    },
-    {
-      "id": "nico-guillen",
-      "qid": "Q136513524",
-      "name": "Nico Guillén",
-      "title": "Nico Guillén",
-      "clubs": 1,
-      "development": 1,
-      "current": "Sevilla",
-      "role": "MF",
-      "birthDate": "2008-01-30"
-    },
-    {
-      "id": "miguel-sierra",
-      "qid": "Q137393350",
-      "name": "Miguel Sierra",
-      "title": "Miguel Sierra (footballer)",
-      "clubs": 2,
-      "development": 1,
-      "current": "Sevilla",
+      "current": "Werder Bremen",
       "role": "FW",
-      "birthDate": "2004-07-14"
+      "birthDate": "2000-11-15"
     },
     {
-      "id": "ibra",
-      "qid": "Q124052882",
-      "name": "Ibrahima Sow",
-      "title": "Ibrahima Sow",
-      "clubs": 1,
-      "development": 1,
-      "current": "Sevilla",
-      "role": "FW",
-      "birthDate": "2007-01-26"
-    },
-    {
-      "id": "lebarbier",
-      "qid": "Q135901181",
-      "name": "Alex Lebarbier",
-      "title": "Alex Lebarbier",
-      "clubs": 1,
-      "development": 1,
-      "current": "Real Sociedad",
-      "role": "MF",
-      "birthDate": "2004-08-23"
-    },
-    {
-      "id": "recoba",
-      "qid": "Q124286804",
-      "name": "Jeremía Recoba",
-      "title": "Jeremía Recoba",
-      "clubs": 2,
+      "id": "bremen-marco-grull",
+      "qid": "Q61869848",
+      "name": "Marco Grüll",
+      "title": "Marco Grüll",
+      "clubs": 5,
       "development": 0,
-      "current": "Las Palmas",
-      "role": "MF",
-      "birthDate": "2003-10-08"
-    },
-    {
-      "id": "bonfanti",
-      "qid": "Q124167179",
-      "name": "Giovanni Bonfanti",
-      "title": "Giovanni Bonfanti",
-      "clubs": 6,
-      "development": 1,
-      "current": "Las Palmas",
-      "role": "DF",
-      "birthDate": "2003-01-17"
-    },
-    {
-      "id": "andres-rodriguez",
-      "qid": "Q140753334",
-      "name": "Andrés Rodríguez",
-      "title": "Andrés Rodríguez (footballer)",
-      "clubs": 6,
-      "development": 1,
-      "current": "Las Palmas",
-      "role": "DF",
-      "birthDate": "2002-05-31"
-    },
-    {
-      "id": "bassinga",
-      "qid": "Q124179501",
-      "name": "Aboubacar Bassinga",
-      "title": "Aboubacar Bassinga",
-      "clubs": 4,
-      "development": 1,
-      "current": "Las Palmas",
-      "role": "MF",
-      "birthDate": "2005-07-13"
-    },
-    {
-      "id": "elias",
-      "qid": "Q141106382",
-      "name": "Elías Romero",
-      "title": "Elías Romero (footballer, born 2004)",
-      "clubs": 2,
-      "development": 1,
-      "current": "Las Palmas",
+      "current": "Werder Bremen",
       "role": "FW",
-      "birthDate": "2004-05-11"
+      "birthDate": "1998-07-06"
     },
     {
-      "id": "ivan-medina",
-      "qid": "Q141593061",
-      "name": "Iván Medina",
-      "title": "Iván Medina",
-      "clubs": 1,
-      "development": 1,
-      "current": "Las Palmas",
-      "role": "MF",
-      "birthDate": "2004-03-03"
-    },
-    {
-      "id": "adam-arvelo",
-      "qid": "Q134964729",
-      "name": "Adam Arvelo",
-      "title": "Adam Arvelo",
+      "id": "bremen-kenny-quetant",
+      "qid": "Q137970998",
+      "name": "Kenny Quetant",
+      "title": "Kenny Quetant",
       "clubs": 2,
-      "development": 1,
-      "current": "Las Palmas",
+      "development": 2,
+      "current": "Werder Bremen",
       "role": "FW",
-      "birthDate": "2005-05-31"
+      "birthDate": "2006-07-17"
     },
     {
-      "id": "rafa-cruz",
-      "qid": "Q141106444",
-      "name": "Rafa Cruz",
-      "title": "Rafa Cruz",
-      "clubs": 1,
+      "id": "hasan-kurucay",
+      "qid": "Q47003664",
+      "name": "Hasan Kuruçay",
+      "title": "Hasan Kuruçay",
+      "clubs": 11,
       "development": 0,
-      "current": "Las Palmas",
-      "role": "FW",
-      "birthDate": "2009-10-24"
-    },
-    {
-      "id": "tarrega",
-      "qid": "Q110268348",
-      "name": "César Tárrega",
-      "title": "César Tárrega",
-      "clubs": 2,
-      "development": 1,
-      "current": "Valencia",
+      "current": "Schalke 04",
       "role": "DF",
-      "birthDate": "2002-02-26"
+      "birthDate": "1997-08-31"
     },
     {
-      "id": "de-haas",
-      "qid": "Q57457070",
-      "name": "Justin de Haas",
-      "title": "Justin de Haas",
+      "id": "timo-becker",
+      "qid": "Q77080530",
+      "name": "Timo Becker",
+      "title": "Timo Becker",
       "clubs": 5,
       "development": 1,
-      "current": "Valencia",
+      "current": "Schalke 04",
       "role": "DF",
-      "birthDate": "2000-02-01"
+      "birthDate": "1997-03-25"
     },
     {
-      "id": "c-rivero",
-      "qid": "Q99539115",
-      "name": "Cristian Rivero",
-      "title": "Cristian Rivero (footballer)",
-      "clubs": 3,
-      "development": 1,
-      "current": "Valencia",
-      "role": "GK",
-      "birthDate": "1998-03-21"
-    },
-    {
-      "id": "van-oevelen",
-      "qid": "Q122839844",
-      "name": "Kayne van Oevelen",
-      "title": "Kayne van Oevelen",
-      "clubs": 4,
-      "development": 0,
-      "current": "Valencia",
-      "role": "GK",
-      "birthDate": "2003-08-07"
-    },
-    {
-      "id": "i-cordoba",
-      "qid": "Q131436813",
-      "name": "Iker Córdoba",
-      "title": "Iker Córdoba",
-      "clubs": 2,
-      "development": 1,
-      "current": "Valencia",
-      "role": "DF",
-      "birthDate": "2005-11-11"
-    },
-    {
-      "id": "ndukwe",
-      "qid": "Q135583601",
-      "name": "Ifeanyi Ndukwe",
-      "title": "Ifeanyi Ndukwe",
-      "clubs": 3,
-      "development": 1,
-      "current": "Levante",
-      "role": "DF",
-      "birthDate": "2008-03-03"
-    },
-    {
-      "id": "thiago",
-      "qid": "Q125271014",
-      "name": "Thiago Fernández",
-      "title": "Thiago Fernández",
-      "clubs": 4,
-      "development": 0,
-      "current": "Levante",
-      "role": "FW",
-      "birthDate": "2004-04-03"
-    },
-    {
-      "id": "lalo",
-      "qid": "Q117327682",
-      "name": "Lalo Aguilar",
-      "title": "Lalo Aguilar",
-      "clubs": 3,
-      "development": 2,
-      "current": "Leganés",
-      "role": "DF",
-      "birthDate": "2002-06-11"
-    },
-    {
-      "id": "a-campos",
-      "qid": "Q135155621",
-      "name": "Andrés Campos",
-      "title": "Andrés Campos (footballer)",
-      "clubs": 4,
-      "development": 1,
-      "current": "Leganés",
-      "role": "FW",
-      "birthDate": "2002-05-14"
-    },
-    {
-      "id": "guillermo",
-      "qid": "Q123053457",
-      "name": "Guille Fernández",
-      "title": "Guille Fernández (footballer, born 2008)",
-      "clubs": 1,
-      "development": 1,
-      "current": "Mallorca",
-      "role": "MF",
-      "birthDate": "2008-06-18"
-    },
-    {
-      "id": "david-lopez",
-      "qid": "Q124338531",
-      "name": "David López",
-      "title": "David López (footballer, born 2003)",
-      "clubs": 3,
-      "development": 1,
-      "current": "Mallorca",
-      "role": "DF",
-      "birthDate": "2003-02-03"
-    },
-    {
-      "id": "alex-sala",
-      "qid": "Q109760874",
-      "name": "Álex Sala",
-      "title": "Álex Sala",
-      "clubs": 7,
-      "development": 2,
-      "current": "Mallorca",
-      "role": "MF",
-      "birthDate": "2001-04-09"
-    },
-    {
-      "id": "arnau",
-      "qid": "Q107491244",
-      "name": "Arnau Puigmal",
-      "title": "Arnau Puigmal",
-      "clubs": 4,
-      "development": 0,
-      "current": "Mallorca",
-      "role": "MF",
-      "birthDate": "2001-01-10"
-    },
-    {
-      "id": "josep-cerda",
-      "qid": "Q135215984",
-      "name": "Josep Cerdà",
-      "title": "Josep Cerdà",
-      "clubs": 4,
-      "development": 1,
-      "current": "Mallorca",
-      "role": "FW",
-      "birthDate": "2003-02-04"
-    },
-    {
-      "id": "soumahoro",
-      "qid": "Q129007959",
-      "name": "Aboubaka Soumahoro",
-      "title": "Aboubaka Soumahoro",
-      "clubs": 4,
-      "development": 2,
-      "current": "Mallorca",
-      "role": "DF",
-      "birthDate": "2005-02-04"
-    },
-    {
-      "id": "orejuela",
-      "qid": "Q139846069",
-      "name": "Luis Orejuela",
-      "title": "Luis Orejuela",
-      "clubs": 1,
-      "development": 1,
-      "current": "Mallorca",
-      "role": "DF",
-      "birthDate": "2007-08-11"
-    },
-    {
-      "id": "calatayud",
-      "qid": "Q139846122",
-      "name": "Miguel Calatayud",
-      "title": "Miguel Calatayud",
-      "clubs": 1,
-      "development": 1,
-      "current": "Mallorca",
-      "role": "DF",
-      "birthDate": "2006-04-26"
-    },
-    {
-      "id": "m-roman",
-      "qid": "Q124377511",
-      "name": "ayoub koujil koujil",
-      "title": "Miguel Román (footballer)",
-      "clubs": 2,
-      "development": 1,
-      "current": "Celta",
-      "role": "MF",
-      "birthDate": "2002-12-26"
-    },
-    {
-      "id": "davinchi",
-      "qid": "Q135206724",
-      "name": "Davinchi",
-      "title": "Davinchi",
-      "clubs": 2,
-      "development": 1,
-      "current": "Getafe",
-      "role": "DF",
-      "birthDate": "2007-10-16"
-    },
-    {
-      "id": "sazonov",
-      "qid": "Q106860450",
-      "name": "Saba Sazonov",
-      "title": "Saba Sazonov",
-      "clubs": 7,
-      "development": 0,
-      "current": "Getafe",
-      "role": "DF",
-      "birthDate": "2002-02-01"
-    },
-    {
-      "id": "mario-martin",
-      "qid": "Q115152735",
-      "name": "Mario Martín",
-      "title": "Mario Martín",
-      "clubs": 4,
-      "development": 1,
-      "current": "Getafe",
-      "role": "MF",
-      "birthDate": "2004-03-05"
-    },
-    {
-      "id": "satriano",
-      "qid": "Q108198513",
-      "name": "Martín Satriano",
-      "title": "Martín Satriano",
+      "id": "tomas-kalas",
+      "qid": "Q862539",
+      "name": "Tomáš Kalas",
+      "title": "Tomáš Kalas",
       "clubs": 10,
-      "development": 0,
-      "current": "Getafe",
-      "role": "FW",
-      "birthDate": "2001-02-20"
-    },
-    {
-      "id": "boselli",
-      "qid": "Q116790173",
-      "name": "Sebastián Boselli",
-      "title": "Sebastián Boselli",
-      "clubs": 5,
-      "development": 0,
-      "current": "Getafe",
-      "role": "DF",
-      "birthDate": "2003-12-04"
-    },
-    {
-      "id": "andres-garcia",
-      "qid": "Q116265572",
-      "name": "Andrés García",
-      "title": "Andrés García (footballer, born 2003)",
-      "clubs": 3,
       "development": 1,
-      "current": "Getafe",
+      "current": "Schalke 04",
       "role": "DF",
-      "birthDate": "2003-02-07"
+      "birthDate": "1993-05-15"
     },
     {
-      "id": "o-lopez",
-      "qid": "Q131227404",
-      "name": "Óscar López",
-      "title": "Óscar López (footballer, born 2006)",
+      "id": "anton-donkor",
+      "qid": "Q55820143",
+      "name": "Anton Donkor",
+      "title": "Anton Donkor",
+      "clubs": 5,
+      "development": 3,
+      "current": "Schalke 04",
+      "role": "DF",
+      "birthDate": "1997-11-11"
+    },
+    {
+      "id": "vitalie-becker",
+      "qid": "Q135554272",
+      "name": "Vitalie Becker",
+      "title": "Vitalie Becker",
       "clubs": 1,
-      "development": 2,
-      "current": "Getafe",
-      "role": "MF",
-      "birthDate": "2006-08-13"
-    },
-    {
-      "id": "fran-perez",
-      "qid": "Q113690540",
-      "name": "Fran Pérez",
-      "title": "Fran Pérez (footballer, born 2002)",
-      "clubs": 2,
       "development": 1,
-      "current": "Rayo Vallecano",
-      "role": "FW",
-      "birthDate": "2002-09-09"
-    },
-    {
-      "id": "oscar-v",
-      "qid": "Q56224005",
-      "name": "Óscar Valentín Martín",
-      "title": "Óscar Valentín",
-      "clubs": 5,
-      "development": 1,
-      "current": "Rayo Majadahonda",
-      "role": "MF",
-      "birthDate": "1994-08-20"
-    },
-    {
-      "id": "jozhua-v",
-      "qid": "Q111609883",
-      "name": "Jozhua Vertrouwd",
-      "title": "Jozhua Vertrouwd",
-      "clubs": 3,
-      "development": 0,
-      "current": "Jong Utrecht",
+      "current": "Schalke 04",
       "role": "DF",
-      "birthDate": "2004-08-21"
+      "birthDate": "2005-03-03"
     },
     {
-      "id": "j-bonar",
-      "qid": "Q114834222",
-      "name": "Javier Boñar",
-      "title": "Javier Boñar",
-      "clubs": 2,
-      "development": 1,
-      "current": "Girona",
-      "role": "DF",
-      "birthDate": "2005-06-03"
-    },
-    {
-      "id": "morante",
-      "qid": "Q113147159",
-      "name": "Iván Morante",
-      "title": "Iván Morante",
-      "clubs": 4,
-      "development": 2,
-      "current": "Girona",
-      "role": "MF",
-      "birthDate": "2001-01-15"
-    },
-    {
-      "id": "pyshchur",
-      "qid": "Q110897291",
-      "name": "Oleksandr Pyshchur",
-      "title": "Oleksandr Pyshchur (footballer, born 2005)",
-      "clubs": 4,
-      "development": 2,
-      "current": "Girona",
-      "role": "FW",
-      "birthDate": "2005-01-24"
-    },
-    {
-      "id": "asprilla",
-      "qid": "Q108922253",
-      "name": "Yáser Asprilla",
-      "title": "Yáser Asprilla",
-      "clubs": 4,
-      "development": 0,
-      "current": "Girona",
-      "role": "MF",
-      "birthDate": "2003-11-19"
-    },
-    {
-      "id": "izan",
-      "qid": "Q137907177",
-      "name": "Izan González",
-      "title": "Izan González",
-      "clubs": 5,
-      "development": 1,
-      "current": "Girona",
-      "role": "MF",
-      "birthDate": "2004-11-05"
-    },
-    {
-      "id": "krapyvtsov",
-      "qid": "Q132181636",
-      "name": "Vladyslav Krapyvtsov",
-      "title": "Vladyslav Krapyvtsov",
+      "id": "mertcan-ayhan",
+      "qid": "Q135563356",
+      "name": "Mertcan Ayhan",
+      "title": "Mertcan Ayhan",
       "clubs": 1,
-      "development": 0,
-      "current": "Girona",
-      "role": "GK",
-      "birthDate": "2005-06-25"
+      "development": 1,
+      "current": "Schalke 04",
+      "role": "DF",
+      "birthDate": "2006-09-08"
     },
     {
-      "id": "a-valles",
-      "qid": "Q71333269",
-      "name": "Álvaro Valles",
-      "title": "Álvaro Valles",
+      "id": "ron-schallenberg",
+      "qid": "Q97344688",
+      "name": "Ron Schallenberg",
+      "title": "Ron Schallenberg",
+      "clubs": 3,
+      "development": 1,
+      "current": "Schalke 04",
+      "role": "MF",
+      "birthDate": "1998-10-06"
+    },
+    {
+      "id": "satoshi-tanaka",
+      "qid": "Q77670479",
+      "name": "Satoshi Tanaka",
+      "title": "Satoshi Tanaka",
+      "clubs": 5,
+      "development": 0,
+      "current": "Schalke 04",
+      "role": "MF",
+      "birthDate": "2002-08-13"
+    },
+    {
+      "id": "janik-bachmann",
+      "qid": "Q40785106",
+      "name": "Janik Bachmann",
+      "title": "Janik Bachmann",
+      "clubs": 6,
+      "development": 2,
+      "current": "Schalke 04",
+      "role": "MF",
+      "birthDate": "1996-05-06"
+    },
+    {
+      "id": "soufiane-el-faouzi",
+      "qid": "Q128523160",
+      "name": "Soufiane El-Faouzi",
+      "title": "Soufiane El-Faouzi",
       "clubs": 3,
       "development": 2,
-      "current": "Betis",
-      "role": "GK",
-      "birthDate": "1997-07-25"
-    },
-    {
-      "id": "f-bernal",
-      "qid": "Q111070073",
-      "name": "Facundo Bernal",
-      "title": "Facundo Bernal",
-      "clubs": 3,
-      "development": 0,
-      "current": "Betis",
+      "current": "Schalke 04",
       "role": "MF",
-      "birthDate": "2003-08-21"
-    },
-    {
-      "id": "v-gomez",
-      "qid": "Q111914282",
-      "name": "Valentín Gómez",
-      "title": "Valentín Gómez",
-      "clubs": 2,
-      "development": 0,
-      "current": "Betis",
-      "role": "DF",
-      "birthDate": "2003-06-26"
-    },
-    {
-      "id": "riquelme",
-      "qid": "Q67085348",
-      "name": "Rodrigo Riquelme",
-      "title": "Rodrigo Riquelme (footballer, born 2000)",
-      "clubs": 5,
-      "development": 1,
-      "current": "Betis",
-      "role": "MF",
-      "birthDate": "2000-04-02"
-    },
-    {
-      "id": "n-deossa",
-      "qid": "Q113330923",
-      "name": "Nelson Deossa",
-      "title": "Nelson Deossa",
-      "clubs": 7,
-      "development": 0,
-      "current": "Betis",
-      "role": "MF",
-      "birthDate": "2000-02-06"
-    },
-    {
-      "id": "vitezslav-jaros",
-      "qid": "Q112503285",
-      "name": "Vítězslav Jaros",
-      "title": "Vítězslav Jaroš",
-      "clubs": 6,
-      "development": 0,
-      "current": "Liverpool",
-      "role": "GK",
-      "birthDate": "2001-07-23"
-    },
-    {
-      "id": "sven-botman",
-      "qid": "Q56183905",
-      "name": "Sven Botman",
-      "title": "Sven Botman",
-      "clubs": 4,
-      "development": 0,
-      "current": "Newcastle United",
-      "role": "DF",
-      "birthDate": "2000-01-12"
-    },
-    {
-      "id": "amar-dedic",
-      "qid": "Q65948595",
-      "name": "Amar Dedić",
-      "title": "Amar Dedić",
-      "clubs": 6,
-      "development": 0,
-      "current": "Newcastle United",
-      "role": "DF",
-      "birthDate": "2002-08-18"
-    },
-    {
-      "id": "nico-gonzalez",
-      "qid": "Q106625792",
-      "name": "Nico González",
-      "title": "Nico González (footballer, born 2002)",
-      "clubs": 5,
-      "development": 1,
-      "current": "Newcastle United",
-      "role": "MF",
-      "birthDate": "2002-01-03"
-    },
-    {
-      "id": "lukas-hornicek",
-      "qid": "Q100271491",
-      "name": "Lukáš Horníček",
-      "title": "Lukáš Horníček",
-      "clubs": 2,
-      "development": 1,
-      "current": "Newcastle United",
-      "role": "GK",
       "birthDate": "2002-07-13"
     },
     {
-      "id": "yehor-yarmoliuk",
-      "qid": "Q97630957",
-      "name": "Yehor Yarmolyuk",
-      "title": "Yehor Yarmolyuk",
-      "clubs": 2,
-      "development": 0,
-      "current": "Brentford",
+      "id": "adil-aouchiche",
+      "qid": "Q63636233",
+      "name": "Adil Aouchiche",
+      "title": "Adil Aouchiche",
+      "clubs": 7,
+      "development": 1,
+      "current": "Schalke 04",
       "role": "MF",
-      "birthDate": "2004-03-01"
+      "birthDate": "2002-07-15"
     },
     {
-      "id": "united-harry-maguire",
-      "qid": "Q165772",
-      "name": "Harry Maguire",
-      "title": "Harry Maguire",
-      "clubs": 5,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "DF",
-      "birthDate": "1993-03-05"
+      "id": "junior-dina-ebimbe",
+      "qid": "Q65951999",
+      "name": "Junior Dina Ebimbe",
+      "title": "Junior Dina Ebimbe",
+      "clubs": 7,
+      "development": 1,
+      "current": "Schalke 04",
+      "role": "MF",
+      "birthDate": "2000-11-21"
     },
     {
-      "id": "emmanuel-emegha",
-      "qid": "Q99352518",
-      "name": "Emmanuel Emegha",
-      "title": "Emmanuel Emegha",
-      "clubs": 6,
-      "development": 0,
-      "current": "Chelsea",
-      "role": "FW",
-      "birthDate": "2003-02-03"
-    },
-    {
-      "id": "vitalii-mykolenko",
-      "qid": "Q37875995",
-      "name": "Vitalii Mykolenko",
-      "title": "Vitaliy Mykolenko",
-      "clubs": 2,
-      "development": 0,
-      "current": "Everton",
-      "role": "DF",
-      "birthDate": "1999-05-29"
-    },
-    {
-      "id": "wellity-lucky",
-      "qid": "Q118727330",
-      "name": "Wellity Lucky",
-      "title": "Wellity Lucky",
+      "id": "max-gruger",
+      "qid": "Q130381655",
+      "name": "Max Grüger",
+      "title": "Max Grüger",
       "clubs": 1,
-      "development": 0,
-      "current": "Liverpool",
-      "role": "DF",
-      "birthDate": "2006-01-12"
-    },
-    {
-      "id": "charly-alcaraz",
-      "qid": "Q88130791",
-      "name": "Charly Alcaraz",
-      "title": "Charly Alcaraz",
-      "clubs": 6,
-      "development": 0,
-      "current": "Everton",
+      "development": 1,
+      "current": "Schalke 04",
       "role": "MF",
-      "birthDate": "2002-11-30"
+      "birthDate": "2005-05-24"
     },
     {
-      "id": "united-vakhtang-salia",
-      "qid": "Q125338651",
-      "name": "Vakhtang Salia",
-      "title": "Vakhtang Salia",
-      "clubs": 3,
-      "development": 0,
-      "current": "Newcastle United",
-      "role": "MF",
-      "birthDate": "2007-08-30"
-    },
-    {
-      "id": "united-jaka-bijol",
-      "qid": "Q47088780",
-      "name": "Jaka Bijol",
-      "title": "Jaka Bijol",
-      "clubs": 5,
-      "development": 0,
-      "current": "Leeds United",
-      "role": "DF",
-      "birthDate": "1999-02-05"
-    },
-    {
-      "id": "palace-dario-osorio",
-      "qid": "Q110805295",
-      "name": "Darío Osorio",
-      "title": "Darío Osorio",
-      "clubs": 3,
-      "development": 0,
-      "current": "Crystal Palace",
-      "role": "FW",
-      "birthDate": "2004-01-24"
-    },
-    {
-      "id": "united-benjamin-sesko",
-      "qid": "Q65950315",
-      "name": "Benjamin Sesko",
-      "title": "Benjamin Šeško",
-      "clubs": 4,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "FW",
-      "birthDate": "2003-05-31"
-    },
-    {
-      "id": "united-tynan-thompson",
-      "qid": "Q137343216",
-      "name": "Tynan Thompson",
-      "title": "Tynan Thompson",
-      "clubs": 1,
-      "development": 0,
-      "current": "Manchester United",
-      "role": "FW",
-      "birthDate": "2008-04-17"
-    },
-    {
-      "id": "villa-brian-madjo",
-      "qid": "Q133462797",
-      "name": "Brian Madjo",
-      "title": "Brian Madjo",
+      "id": "emil-hojlund",
+      "qid": "Q120802868",
+      "name": "Emil Højlund",
+      "title": "Emil Højlund",
       "clubs": 2,
       "development": 1,
-      "current": "Aston Villa",
+      "current": "Schalke 04",
       "role": "FW",
-      "birthDate": "2009-01-12"
+      "birthDate": "2005-01-04"
     },
     {
-      "id": "forest-luca-netz",
-      "qid": "Q96678379",
-      "name": "Luca Netz",
-      "title": "Luca Netz",
-      "clubs": 3,
+      "id": "kenan-karaman",
+      "qid": "Q15901932",
+      "name": "Kenan Karaman",
+      "title": "Kenan Karaman",
+      "clubs": 5,
       "development": 2,
-      "current": "Nottingham Forest",
-      "role": "DF",
-      "birthDate": "2003-05-15"
+      "current": "Schalke 04",
+      "role": "FW",
+      "birthDate": "1994-03-05"
     },
     {
-      "id": "djordje-petrovic",
-      "qid": "Q98431212",
-      "name": "Djordje Petrovic",
-      "title": "Đorđe Petrović (footballer)",
+      "id": "junior-adamu",
+      "qid": "Q58170823",
+      "name": "Junior Adamu",
+      "title": "Junior Adamu",
       "clubs": 6,
       "development": 1,
-      "current": "Bournemouth",
-      "role": "GK",
-      "birthDate": "1999-10-08"
+      "current": "Schalke 04",
+      "role": "FW",
+      "birthDate": "2001-06-06"
     },
     {
-      "id": "gonzalo-garcia",
-      "qid": "Q118869601",
-      "name": "Gonzalo García",
-      "title": "Gonzalo García (footballer, born 2004)",
+      "id": "zaid-tchibara",
+      "qid": "Q132480889",
+      "name": "Zaid Tchibara",
+      "title": "Zaid Tchibara",
+      "clubs": 1,
+      "development": 1,
+      "current": "Schalke 04",
+      "role": "FW",
+      "birthDate": "2006-02-21"
+    },
+    {
+      "id": "milan-pietro-terracciano",
+      "qid": "Q4201935",
+      "name": "Pietro Terracciano",
+      "title": "Pietro Terracciano",
+      "clubs": 9,
+      "development": 0,
+      "current": "AC Milan",
+      "role": "GK",
+      "birthDate": "1990-03-08"
+    },
+    {
+      "id": "milan-davide-bartesaghi",
+      "qid": "Q122789756",
+      "name": "Davide Bartesaghi",
+      "title": "Davide Bartesaghi",
+      "clubs": 2,
+      "development": 0,
+      "current": "AC Milan",
+      "role": "DF",
+      "birthDate": "2005-12-29"
+    },
+    {
+      "id": "milan-sankhoun-diawara",
+      "qid": "Q139829416",
+      "name": "Sankhoun Diawara",
+      "title": "Sankhoun Diawara",
       "clubs": 2,
       "development": 1,
-      "current": "Fulham",
-      "role": "FW",
-      "birthDate": "2004-03-24"
+      "current": "AC Milan",
+      "role": "DF",
+      "birthDate": "2006-01-13"
     },
     {
-      "id": "jack-hinshelwood",
-      "qid": "Q118791841",
-      "name": "Jack Hinshelwood",
-      "title": "Jack Hinshelwood",
-      "clubs": 1,
+      "id": "milan-matteo-gabbia",
+      "qid": "Q37893002",
+      "name": "Matteo Gabbia",
+      "title": "Matteo Gabbia",
+      "clubs": 3,
       "development": 0,
-      "current": "Brighton & Hove Albion",
-      "role": "MF",
-      "birthDate": "2005-04-11"
+      "current": "AC Milan",
+      "role": "DF",
+      "birthDate": "1999-10-21"
     },
     {
-      "id": "city-a-oliver-mcburnie",
-      "qid": "Q16239659",
-      "name": "Oliver McBurnie",
-      "title": "Oli McBurnie",
+      "id": "milan-alphadjo-cisse",
+      "qid": "Q124880786",
+      "name": "Alphadjo Cisse",
+      "title": "Alphadjo Cisse",
+      "clubs": 3,
+      "development": 0,
+      "current": "AC Milan",
+      "role": "MF",
+      "birthDate": "2006-10-22"
+    },
+    {
+      "id": "milan-christian-comotto",
+      "qid": "Q135528882",
+      "name": "Christian Comotto",
+      "title": "Christian Comotto",
+      "clubs": 3,
+      "development": 0,
+      "current": "AC Milan",
+      "role": "MF",
+      "birthDate": "2008-04-25"
+    },
+    {
+      "id": "milan-francesco-camarda",
+      "qid": "Q117263625",
+      "name": "Francesco Camarda",
+      "title": "Francesco Camarda",
+      "clubs": 3,
+      "development": 0,
+      "current": "AC Milan",
+      "role": "FW",
+      "birthDate": "2008-03-10"
+    },
+    {
+      "id": "milan-ivan-provedel",
+      "qid": "Q18600395",
+      "name": "Ivan Provedel",
+      "title": "Ivan Provedel",
       "clubs": 10,
       "development": 0,
-      "current": "Hull City",
-      "role": "FW",
-      "birthDate": "1996-06-04"
+      "current": "Inter Milan",
+      "role": "GK",
+      "birthDate": "1994-03-17"
     },
     {
-      "id": "town-sasa-lukic",
-      "qid": "Q19594166",
-      "name": "Sasa Lukic",
-      "title": "Saša Lukić",
-      "clubs": 6,
-      "development": 0,
-      "current": "Ipswich Town",
-      "role": "MF",
-      "birthDate": "1996-08-13"
-    },
-    {
-      "id": "jannik-schuster",
-      "qid": "Q123149162",
-      "name": "Jannik Schuster",
-      "title": "Jannik Schuster",
+      "id": "milan-petar-sucic",
+      "qid": "Q120907522",
+      "name": "Petar Sučić",
+      "title": "Petar Sučić",
       "clubs": 3,
       "development": 0,
-      "current": "Brentford",
+      "current": "Inter Milan",
+      "role": "MF",
+      "birthDate": "2003-10-25"
+    },
+    {
+      "id": "milan-andy-diouf",
+      "qid": "Q106776925",
+      "name": "Andy Diouf",
+      "title": "Andy Diouf",
+      "clubs": 5,
+      "development": 1,
+      "current": "Inter Milan",
+      "role": "DF",
+      "birthDate": "2003-05-17"
+    },
+    {
+      "id": "milan-ange-yoan-bonny",
+      "qid": "Q101067809",
+      "name": "Ange-Yoan Bonny",
+      "title": "Ange-Yoan Bonny",
+      "clubs": 3,
+      "development": 1,
+      "current": "Inter Milan",
+      "role": "FW",
+      "birthDate": "2003-10-25"
+    },
+    {
+      "id": "milan-pio-esposito",
+      "qid": "Q119237165",
+      "name": "Pio Esposito",
+      "title": "Pio Esposito",
+      "clubs": 2,
+      "development": 0,
+      "current": "Inter Milan",
+      "role": "FW",
+      "birthDate": "2005-06-28"
+    },
+    {
+      "id": "timothy-weah",
+      "qid": "Q31871265",
+      "name": "Timothy Weah",
+      "title": "Timothy Weah",
+      "clubs": 6,
+      "development": 1,
+      "current": "Marseille",
+      "role": "DF",
+      "birthDate": "2000-02-22"
+    },
+    {
+      "id": "ulisses-garcia",
+      "qid": "Q17579981",
+      "name": "Ulisses Garcia",
+      "title": "Ulisses Garcia",
+      "clubs": 6,
+      "development": 3,
+      "current": "Marseille",
+      "role": "DF",
+      "birthDate": "1996-01-11"
+    },
+    {
+      "id": "kelyann-bezahaf",
+      "qid": "Q141922559",
+      "name": "Kelyann Bezahaf",
+      "title": "Kelyann Bezahaf",
+      "clubs": 1,
+      "development": 1,
+      "current": "Marseille",
       "role": "DF",
       "birthDate": "2006-05-16"
     },
     {
-      "id": "stefanos-tzimas",
-      "qid": "Q115973968",
-      "name": "Stefanos Tzimas",
-      "title": "Stefanos Tzimas",
-      "clubs": 5,
+      "id": "tochukwu-nnadi",
+      "qid": "Q119855051",
+      "name": "Tochukwu Nnadi",
+      "title": "Tochukwu Nnadi",
+      "clubs": 3,
       "development": 1,
-      "current": "Brighton & Hove Albion",
-      "role": "FW",
-      "birthDate": "2006-01-06"
+      "current": "Marseille",
+      "role": "MF",
+      "birthDate": "2003-06-30"
     },
     {
-      "id": "town-abdoul-ouattara",
-      "qid": "Q131366878",
-      "name": "Abdoul Ouattara",
-      "title": "Abdoul Ouattara",
+      "id": "himad-abdelli",
+      "qid": "Q58303150",
+      "name": "Himad Abdelli",
+      "title": "Himad Abdelli",
+      "clubs": 3,
+      "development": 1,
+      "current": "Marseille",
+      "role": "MF",
+      "birthDate": "1999-11-17"
+    },
+    {
+      "id": "nouhoum-kamissoko",
+      "qid": "Q139749196",
+      "name": "Nouhoum Kamissoko",
+      "title": "Nouhoum Kamissoko",
+      "clubs": 2,
+      "development": 2,
+      "current": "Marseille",
+      "role": "MF",
+      "birthDate": "2004-12-27"
+    },
+    {
+      "id": "neal-maupay",
+      "qid": "Q1101455",
+      "name": "Neal Maupay",
+      "title": "Neal Maupay",
+      "clubs": 10,
+      "development": 2,
+      "current": "Marseille",
+      "role": "FW",
+      "birthDate": "1996-08-14"
+    },
+    {
+      "id": "faris-moumbagna",
+      "qid": "Q55820199",
+      "name": "Faris Moumbagna",
+      "title": "Faris Moumbagna",
+      "clubs": 6,
+      "development": 0,
+      "current": "Marseille",
+      "role": "FW",
+      "birthDate": "2000-07-01"
+    },
+    {
+      "id": "alexi-koum",
+      "qid": "Q131439429",
+      "name": "Alexi Koum",
+      "title": "Alexi Koum",
+      "clubs": 2,
+      "development": 2,
+      "current": "Marseille",
+      "role": "DF",
+      "birthDate": "2006-02-05"
+    },
+    {
+      "id": "nicolas-lemaitre",
+      "qid": "Q49030166",
+      "name": "Nicolas Lemaître",
+      "title": "Nicolas Lemaître",
+      "clubs": 5,
+      "development": 1,
+      "current": "Rennes",
+      "role": "GK",
+      "birthDate": "1997-01-12"
+    },
+    {
+      "id": "anthony-rouault",
+      "qid": "Q69949474",
+      "name": "Anthony Rouault",
+      "title": "Anthony Rouault",
+      "clubs": 4,
+      "development": 1,
+      "current": "Rennes",
+      "role": "DF",
+      "birthDate": "2001-05-29"
+    },
+    {
+      "id": "adrien-thomasson",
+      "qid": "Q18938815",
+      "name": "Adrien Thomasson",
+      "title": "Adrien Thomasson",
+      "clubs": 6,
+      "development": 1,
+      "current": "Rennes",
+      "role": "MF",
+      "birthDate": "1993-12-10"
+    },
+    {
+      "id": "mahdi-camara",
+      "qid": "Q56064757",
+      "name": "Mahdi Camara",
+      "title": "Mahdi Camara",
+      "clubs": 5,
+      "development": 1,
+      "current": "Rennes",
+      "role": "MF",
+      "birthDate": "1998-06-30"
+    },
+    {
+      "id": "henrick-do-marcolino",
+      "qid": "Q138428379",
+      "name": "Henrick Do Marcolino",
+      "title": "Henrick Do Marcolino",
+      "clubs": 1,
+      "development": 1,
+      "current": "Rennes",
+      "role": "MF",
+      "birthDate": "2006-03-21"
+    },
+    {
+      "id": "arnaud-nordin",
+      "qid": "Q27049316",
+      "name": "Arnaud Nordin",
+      "title": "Arnaud Nordin",
+      "clubs": 6,
+      "development": 2,
+      "current": "Rennes",
+      "role": "FW",
+      "birthDate": "1998-06-17"
+    },
+    {
+      "id": "berke-ozer",
+      "qid": "Q30111941",
+      "name": "Berke Özer",
+      "title": "Berke Özer",
+      "clubs": 7,
+      "development": 0,
+      "current": "Lille",
+      "role": "GK",
+      "birthDate": "2000-05-25"
+    },
+    {
+      "id": "romain-perraud",
+      "qid": "Q28962661",
+      "name": "Romain Perraud",
+      "title": "Romain Perraud",
+      "clubs": 7,
+      "development": 1,
+      "current": "Lille",
+      "role": "DF",
+      "birthDate": "1997-09-22"
+    },
+    {
+      "id": "tiago-santos",
+      "qid": "Q113955589",
+      "name": "Tiago Santos",
+      "title": "Tiago Santos",
+      "clubs": 2,
+      "development": 0,
+      "current": "Lille",
+      "role": "DF",
+      "birthDate": "2002-07-23"
+    },
+    {
+      "id": "calvin-verdonk",
+      "qid": "Q19509874",
+      "name": "Calvin Verdonk",
+      "title": "Calvin Verdonk",
+      "clubs": 8,
+      "development": 0,
+      "current": "Lille",
+      "role": "DF",
+      "birthDate": "1997-04-26"
+    },
+    {
+      "id": "isaac-cossier",
+      "qid": "Q140596530",
+      "name": "Isaac Cossier",
+      "title": "Isaac Cossier",
       "clubs": 2,
       "development": 1,
-      "current": "Ipswich Town",
+      "current": "Lille",
       "role": "DF",
-      "birthDate": "2005-10-22"
+      "birthDate": "2006-11-30"
+    },
+    {
+      "id": "maxima-goffi",
+      "qid": "Q136654507",
+      "name": "Maxima Goffi",
+      "title": "Maxima Goffi",
+      "clubs": 1,
+      "development": 1,
+      "current": "Lille",
+      "role": "DF",
+      "birthDate": "2008-01-23"
+    },
+    {
+      "id": "hakon-haraldsson",
+      "qid": "Q108542081",
+      "name": "Hákon Haraldsson",
+      "title": "Hákon Haraldsson",
+      "clubs": 3,
+      "development": 0,
+      "current": "Lille",
+      "role": "MF",
+      "birthDate": "2003-04-10"
+    },
+    {
+      "id": "osame-sahraoui",
+      "qid": "Q96679651",
+      "name": "Osame Sahraoui",
+      "title": "Osame Sahraoui",
+      "clubs": 3,
+      "development": 0,
+      "current": "Lille",
+      "role": "FW",
+      "birthDate": "2001-06-11"
+    },
+    {
+      "id": "ngal-ayel-mukau",
+      "qid": "Q116151074",
+      "name": "Ngal'ayel Mukau",
+      "title": "Ngal'ayel Mukau",
+      "clubs": 2,
+      "development": 0,
+      "current": "Lille",
+      "role": "MF",
+      "birthDate": "2004-11-03"
+    },
+    {
+      "id": "basar-onal",
+      "qid": "Q112731441",
+      "name": "Başar Önal",
+      "title": "Başar Önal",
+      "clubs": 3,
+      "development": 0,
+      "current": "Lille",
+      "role": "MF",
+      "birthDate": "2004-07-06"
+    },
+    {
+      "id": "dilane-bakwa",
+      "qid": "Q99672568",
+      "name": "Dilane Bakwa",
+      "title": "Dilane Bakwa",
+      "clubs": 4,
+      "development": 1,
+      "current": "Lille",
+      "role": "FW",
+      "birthDate": "2002-08-26"
+    },
+    {
+      "id": "gaetan-perrin",
+      "qid": "Q23762797",
+      "name": "Gaëtan Perrin",
+      "title": "Gaëtan Perrin",
+      "clubs": 6,
+      "development": 1,
+      "current": "Lille",
+      "role": "MF",
+      "birthDate": "1996-06-07"
+    },
+    {
+      "id": "hamza-igamane",
+      "qid": "Q119960944",
+      "name": "Hamza Igamane",
+      "title": "Hamza Igamane",
+      "clubs": 3,
+      "development": 0,
+      "current": "Lille",
+      "role": "FW",
+      "birthDate": "2002-11-02"
+    },
+    {
+      "id": "soriba-diaoune",
+      "qid": "Q136204055",
+      "name": "Soriba Diaoune",
+      "title": "Soriba Diaoune",
+      "clubs": 1,
+      "development": 1,
+      "current": "Lille",
+      "role": "FW",
+      "birthDate": "2007-08-14"
+    },
+    {
+      "id": "justin-bengui",
+      "qid": "Q108187044",
+      "name": "Justin Bengui",
+      "title": "Justin Bengui",
+      "clubs": 3,
+      "development": 1,
+      "current": "Lyon",
+      "role": "GK",
+      "birthDate": "2005-07-09"
+    },
+    {
+      "id": "lassine-diarra",
+      "qid": "Q127789124",
+      "name": "Lassine Diarra",
+      "title": "Lassine Diarra",
+      "clubs": 3,
+      "development": 2,
+      "current": "Lyon",
+      "role": "GK",
+      "birthDate": "2002-11-11"
+    },
+    {
+      "id": "zachary-athekame",
+      "qid": "Q130315786",
+      "name": "Zachary Athekame",
+      "title": "Zachary Athekame",
+      "clubs": 5,
+      "development": 0,
+      "current": "Lyon",
+      "role": "MF",
+      "birthDate": "2004-12-13"
+    },
+    {
+      "id": "felix-bacher",
+      "qid": "Q55846973",
+      "name": "Felix Bacher",
+      "title": "Felix Bacher",
+      "clubs": 4,
+      "development": 2,
+      "current": "Lyon",
+      "role": "DF",
+      "birthDate": "2000-10-25"
+    },
+    {
+      "id": "ruben-kluivert",
+      "qid": "Q83779164",
+      "name": "Ruben Kluivert",
+      "title": "Ruben Kluivert",
+      "clubs": 5,
+      "development": 0,
+      "current": "Lyon",
+      "role": "DF",
+      "birthDate": "2001-05-21"
+    },
+    {
+      "id": "clinton-mata",
+      "qid": "Q18637707",
+      "name": "Clinton Mata",
+      "title": "Clinton Mata",
+      "clubs": 5,
+      "development": 0,
+      "current": "Lyon",
+      "role": "DF",
+      "birthDate": "1992-11-07"
+    },
+    {
+      "id": "steeve-kango",
+      "qid": "Q138653383",
+      "name": "Steeve Kango",
+      "title": "Steeve Kango",
+      "clubs": 1,
+      "development": 1,
+      "current": "Lyon",
+      "role": "DF",
+      "birthDate": "2006-12-09"
+    },
+    {
+      "id": "mads-bidstrup",
+      "qid": "Q66433337",
+      "name": "Mads Bidstrup",
+      "title": "Mads Bidstrup",
+      "clubs": 5,
+      "development": 0,
+      "current": "Lyon",
+      "role": "MF",
+      "birthDate": "2001-02-25"
+    },
+    {
+      "id": "khalis-merah",
+      "qid": "Q135514874",
+      "name": "Khalis Merah",
+      "title": "Khalis Merah",
+      "clubs": 1,
+      "development": 1,
+      "current": "Lyon",
+      "role": "MF",
+      "birthDate": "2007-02-24"
+    },
+    {
+      "id": "tyler-morton",
+      "qid": "Q108653507",
+      "name": "Tyler Morton",
+      "title": "Tyler Morton",
+      "clubs": 4,
+      "development": 0,
+      "current": "Lyon",
+      "role": "MF",
+      "birthDate": "2002-10-31"
+    },
+    {
+      "id": "noah-nartey",
+      "qid": "Q124980282",
+      "name": "Noah Nartey",
+      "title": "Noah Nartey",
+      "clubs": 2,
+      "development": 0,
+      "current": "Lyon",
+      "role": "MF",
+      "birthDate": "2005-10-05"
+    },
+    {
+      "id": "ernest-nuamah",
+      "qid": "Q111584129",
+      "name": "Ernest Nuamah",
+      "title": "Ernest Nuamah",
+      "clubs": 4,
+      "development": 0,
+      "current": "Lyon",
+      "role": "FW",
+      "birthDate": "2003-11-01"
+    },
+    {
+      "id": "julien-duranville",
+      "qid": "Q112112991",
+      "name": "Julien Duranville",
+      "title": "Julien Duranville",
+      "clubs": 5,
+      "development": 1,
+      "current": "Lyon",
+      "role": "FW",
+      "birthDate": "2006-05-05"
+    },
+    {
+      "id": "adil-hamdani",
+      "qid": "Q136935093",
+      "name": "Adil Hamdani",
+      "title": "Adil Hamdani",
+      "clubs": 1,
+      "development": 1,
+      "current": "Lyon",
+      "role": "FW",
+      "birthDate": "2009-01-21"
+    },
+    {
+      "id": "remi-himbert",
+      "qid": "Q134608562",
+      "name": "Rémi Himbert",
+      "title": "Rémi Himbert",
+      "clubs": 1,
+      "development": 1,
+      "current": "Lyon",
+      "role": "FW",
+      "birthDate": "2008-02-29"
+    },
+    {
+      "id": "guillaume-restes",
+      "qid": "Q121423825",
+      "name": "Guillaume Restes",
+      "title": "Guillaume Restes",
+      "clubs": 1,
+      "development": 1,
+      "current": "Toulouse",
+      "role": "GK",
+      "birthDate": "2005-03-11"
+    },
+    {
+      "id": "mathys-niflore",
+      "qid": "Q118900557",
+      "name": "Mathys Niflore",
+      "title": "Mathys Niflore",
+      "clubs": 2,
+      "development": 1,
+      "current": "Toulouse",
+      "role": "GK",
+      "birthDate": "2007-03-02"
+    },
+    {
+      "id": "rasmus-nicolaisen",
+      "qid": "Q30513763",
+      "name": "Rasmus Nicolaisen",
+      "title": "Rasmus Nicolaisen",
+      "clubs": 3,
+      "development": 0,
+      "current": "Toulouse",
+      "role": "DF",
+      "birthDate": "1997-03-16"
+    },
+    {
+      "id": "david-odogu",
+      "qid": "Q118874365",
+      "name": "David Odogu",
+      "title": "David Odogu",
+      "clubs": 4,
+      "development": 0,
+      "current": "Toulouse",
+      "role": "DF",
+      "birthDate": "2006-06-03"
+    },
+    {
+      "id": "ismail-diallo",
+      "qid": "Q140855625",
+      "name": "Ismaïl Diallo",
+      "title": "Ismaïl Diallo",
+      "clubs": 3,
+      "development": 0,
+      "current": "Toulouse",
+      "role": "DF",
+      "birthDate": "2003-08-23"
+    },
+    {
+      "id": "alexis-vossah",
+      "qid": "Q135935620",
+      "name": "Alexis Vossah",
+      "title": "Alexis Vossah",
+      "clubs": 1,
+      "development": 1,
+      "current": "Toulouse",
+      "role": "MF",
+      "birthDate": "2008-03-11"
+    },
+    {
+      "id": "niko-sigur",
+      "qid": "Q117830854",
+      "name": "Niko Sigur",
+      "title": "Niko Sigur",
+      "clubs": 2,
+      "development": 0,
+      "current": "Toulouse",
+      "role": "DF",
+      "birthDate": "2003-09-09"
+    },
+    {
+      "id": "abu-francis",
+      "qid": "Q65559585",
+      "name": "Abu Francis",
+      "title": "Abu Francis",
+      "clubs": 3,
+      "development": 0,
+      "current": "Toulouse",
+      "role": "MF",
+      "birthDate": "2001-04-27"
+    },
+    {
+      "id": "rafik-messali",
+      "qid": "Q132126910",
+      "name": "Rafik Messali",
+      "title": "Rafik Messali",
+      "clubs": 1,
+      "development": 1,
+      "current": "Toulouse",
+      "role": "DF",
+      "birthDate": "2003-04-28"
+    },
+    {
+      "id": "niklas-schmidt",
+      "qid": "Q26838064",
+      "name": "Niklas Schmidt",
+      "title": "Niklas Schmidt",
+      "clubs": 5,
+      "development": 1,
+      "current": "Toulouse",
+      "role": "MF",
+      "birthDate": "1998-03-01"
+    },
+    {
+      "id": "santiago-hidalgo",
+      "qid": "Q114356315",
+      "name": "Santiago Hidalgo",
+      "title": "Santiago Hidalgo",
+      "clubs": 2,
+      "development": 0,
+      "current": "Toulouse",
+      "role": "FW",
+      "birthDate": "2005-02-17"
+    },
+    {
+      "id": "sion-oppong",
+      "qid": "Q136497613",
+      "name": "Sion Oppong",
+      "title": "Sion Oppong",
+      "clubs": 4,
+      "development": 0,
+      "current": "Toulouse",
+      "role": "FW",
+      "birthDate": "2007-09-25"
+    },
+    {
+      "id": "mathis-amougou",
+      "qid": "Q123458677",
+      "name": "Mathis Amougou",
+      "title": "Mathis Amougou",
+      "clubs": 4,
+      "development": 1,
+      "current": "Toulouse",
+      "role": "MF",
+      "birthDate": "2006-01-18"
+    },
+    {
+      "id": "casper-tengstedt",
+      "qid": "Q99345848",
+      "name": "Casper Tengstedt",
+      "title": "Casper Tengstedt",
+      "clubs": 8,
+      "development": 2,
+      "current": "Toulouse",
+      "role": "FW",
+      "birthDate": "2000-06-01"
+    },
+    {
+      "id": "ilyas-azizi",
+      "qid": "Q134570389",
+      "name": "Ilyas Azizi",
+      "title": "Ilyas Azizi",
+      "clubs": 1,
+      "development": 1,
+      "current": "Toulouse",
+      "role": "MF",
+      "birthDate": "2008-04-13"
+    },
+    {
+      "id": "yehvann-diouf",
+      "qid": "Q64010489",
+      "name": "Yehvann Diouf",
+      "title": "Yehvann Diouf",
+      "clubs": 3,
+      "development": 2,
+      "current": "Nice",
+      "role": "GK",
+      "birthDate": "1999-11-16"
+    },
+    {
+      "id": "mohamed-abdelmonem",
+      "qid": "Q110244202",
+      "name": "Mohamed Abdelmonem",
+      "title": "Mohamed Abdelmonem",
+      "clubs": 4,
+      "development": 0,
+      "current": "Nice",
+      "role": "DF",
+      "birthDate": "1999-02-01"
+    },
+    {
+      "id": "niels-nkounkou",
+      "qid": "Q98937031",
+      "name": "Niels Nkounkou",
+      "title": "Niels Nkounkou",
+      "clubs": 8,
+      "development": 1,
+      "current": "Nice",
+      "role": "DF",
+      "birthDate": "2000-11-01"
+    },
+    {
+      "id": "youssouf-ndayishimiye",
+      "qid": "Q39301940",
+      "name": "Youssouf Ndayishimiye",
+      "title": "Youssouf Ndayishimiye",
+      "clubs": 4,
+      "development": 0,
+      "current": "Nice",
+      "role": "DF",
+      "birthDate": "1998-10-27"
+    },
+    {
+      "id": "hamza-koutoune",
+      "qid": "Q118608206",
+      "name": "Hamza Koutoune",
+      "title": "Hamza Koutoune",
+      "clubs": 1,
+      "development": 0,
+      "current": "Nice",
+      "role": "DF",
+      "birthDate": "2006-09-17"
+    },
+    {
+      "id": "hicham-boudaoui",
+      "qid": "Q59306433",
+      "name": "Hicham Boudaoui",
+      "title": "Hicham Boudaoui",
+      "clubs": 2,
+      "development": 1,
+      "current": "Nice",
+      "role": "MF",
+      "birthDate": "1999-09-23"
+    },
+    {
+      "id": "laurent-abergel",
+      "qid": "Q15627798",
+      "name": "Laurent Abergel",
+      "title": "Laurent Abergel",
+      "clubs": 6,
+      "development": 2,
+      "current": "Nice",
+      "role": "MF",
+      "birthDate": "1993-02-01"
+    },
+    {
+      "id": "issiaga-camara",
+      "qid": "Q127427234",
+      "name": "Issiaga Camara",
+      "title": "Issiaga Camara",
+      "clubs": 3,
+      "development": 0,
+      "current": "Nice",
+      "role": "MF",
+      "birthDate": "2005-02-02"
+    },
+    {
+      "id": "nathan-ngoumou",
+      "qid": "Q64746308",
+      "name": "Nathan Ngoumou",
+      "title": "Nathan Ngoumou",
+      "clubs": 3,
+      "development": 1,
+      "current": "Nice",
+      "role": "MF",
+      "birthDate": "2000-03-14"
+    },
+    {
+      "id": "alidu-seidu",
+      "qid": "Q102426988",
+      "name": "Alidu Seidu",
+      "title": "Alidu Seidu",
+      "clubs": 3,
+      "development": 1,
+      "current": "Nice",
+      "role": "DF",
+      "birthDate": "2000-06-04"
+    },
+    {
+      "id": "salis-abdul-samed",
+      "qid": "Q68110291",
+      "name": "Salis Abdul Samed",
+      "title": "Salis Abdul Samed",
+      "clubs": 5,
+      "development": 1,
+      "current": "Nice",
+      "role": "MF",
+      "birthDate": "2000-03-26"
+    },
+    {
+      "id": "sofiane-diop",
+      "qid": "Q56033749",
+      "name": "Sofiane Diop",
+      "title": "Sofiane Diop",
+      "clubs": 3,
+      "development": 2,
+      "current": "Nice",
+      "role": "FW",
+      "birthDate": "2000-06-09"
+    },
+    {
+      "id": "elye-wahi",
+      "qid": "Q104215027",
+      "name": "Elye Wahi",
+      "title": "Elye Wahi",
+      "clubs": 5,
+      "development": 1,
+      "current": "Nice",
+      "role": "FW",
+      "birthDate": "2003-01-02"
+    },
+    {
+      "id": "isak-jansson",
+      "qid": "Q76623256",
+      "name": "Isak Jansson",
+      "title": "Isak Jansson",
+      "clubs": 6,
+      "development": 0,
+      "current": "Nice",
+      "role": "FW",
+      "birthDate": "2002-01-31"
+    },
+    {
+      "id": "melvin-zinga",
+      "qid": "Q74046843",
+      "name": "Melvin Zinga",
+      "title": "Melvin Zinga",
+      "clubs": 1,
+      "development": 2,
+      "current": "Angers",
+      "role": "GK",
+      "birthDate": "2002-03-16"
+    },
+    {
+      "id": "oumar-pona",
+      "qid": "Q139374674",
+      "name": "Oumar Pona",
+      "title": "Oumar Pona",
+      "clubs": 1,
+      "development": 1,
+      "current": "Angers",
+      "role": "GK",
+      "birthDate": "2006-06-21"
+    },
+    {
+      "id": "carlens-arcus",
+      "qid": "Q20740578",
+      "name": "Carlens Arcus",
+      "title": "Carlens Arcus",
+      "clubs": 9,
+      "development": 3,
+      "current": "Angers",
+      "role": "DF",
+      "birthDate": "1996-06-28"
+    },
+    {
+      "id": "joseph-kalulu",
+      "qid": "Q129176441",
+      "name": "Joseph Kalulu",
+      "title": "Joseph Kalulu",
+      "clubs": 3,
+      "development": 1,
+      "current": "Angers",
+      "role": "DF",
+      "birthDate": "2004-11-29"
+    },
+    {
+      "id": "jordan-lefort",
+      "qid": "Q21621807",
+      "name": "Jordan Lefort",
+      "title": "Jordan Lefort",
+      "clubs": 6,
+      "development": 1,
+      "current": "Angers",
+      "role": "DF",
+      "birthDate": "1993-08-09"
+    },
+    {
+      "id": "emmanuel-biumla",
+      "qid": "Q124077727",
+      "name": "Emmanuel Biumla",
+      "title": "Emmanuel Biumla",
+      "clubs": 2,
+      "development": 2,
+      "current": "Angers",
+      "role": "DF",
+      "birthDate": "2005-05-08"
+    },
+    {
+      "id": "lilian-raolisoa",
+      "qid": "Q116645455",
+      "name": "Lilian Raolisoa",
+      "title": "Lilian Raolisoa",
+      "clubs": 1,
+      "development": 1,
+      "current": "Angers",
+      "role": "DF",
+      "birthDate": "2000-06-16"
+    },
+    {
+      "id": "louis-mouton",
+      "qid": "Q113543717",
+      "name": "Louis Mouton",
+      "title": "Louis Mouton",
+      "clubs": 3,
+      "development": 1,
+      "current": "Angers",
+      "role": "MF",
+      "birthDate": "2002-06-03"
+    },
+    {
+      "id": "yassin-belkhdim",
+      "qid": "Q125728886",
+      "name": "Yassin Belkhdim",
+      "title": "Yassin Belkhdim",
+      "clubs": 2,
+      "development": 1,
+      "current": "Angers",
+      "role": "MF",
+      "birthDate": "2002-02-14"
+    },
+    {
+      "id": "marius-louer",
+      "qid": "Q135401352",
+      "name": "Marius Louër",
+      "title": "Marius Louër",
+      "clubs": 1,
+      "development": 1,
+      "current": "Angers",
+      "role": "DF",
+      "birthDate": "2007-03-11"
+    },
+    {
+      "id": "anthony-bermont",
+      "qid": "Q135401604",
+      "name": "Anthony Bermont",
+      "title": "Anthony Bermont",
+      "clubs": 3,
+      "development": 1,
+      "current": "Angers",
+      "role": "FW",
+      "birthDate": "2005-02-10"
+    },
+    {
+      "id": "usman-simbakoli",
+      "qid": "Q97346997",
+      "name": "Usman Simbakoli",
+      "title": "Usman Simbakoli",
+      "clubs": 6,
+      "development": 1,
+      "current": "Angers",
+      "role": "FW",
+      "birthDate": "2001-12-12"
+    },
+    {
+      "id": "prosper-peter",
+      "qid": "Q134211972",
+      "name": "Prosper Peter",
+      "title": "Prosper Peter",
+      "clubs": 1,
+      "development": 1,
+      "current": "Angers",
+      "role": "FW",
+      "birthDate": "2007-08-09"
+    },
+    {
+      "id": "harouna-djibirin",
+      "qid": "Q136747725",
+      "name": "Harouna Djibirin",
+      "title": "Harouna Djibirin",
+      "clubs": 1,
+      "development": 1,
+      "current": "Angers",
+      "role": "FW",
+      "birthDate": "2006-11-05"
+    },
+    {
+      "id": "jim-allevinah",
+      "qid": "Q62467948",
+      "name": "Jim Allevinah",
+      "title": "Jim Allevinah",
+      "clubs": 7,
+      "development": 0,
+      "current": "Angers",
+      "role": "FW",
+      "birthDate": "1995-02-27"
+    },
+    {
+      "id": "philipp-kohn",
+      "qid": "Q56612830",
+      "name": "Philipp Köhn",
+      "title": "Philipp Köhn",
+      "clubs": 5,
+      "development": 0,
+      "current": "Monaco",
+      "role": "GK",
+      "birthDate": "1998-04-02"
+    },
+    {
+      "id": "christian-mawissa",
+      "qid": "Q112206567",
+      "name": "Christian Mawissa",
+      "title": "Christian Mawissa",
+      "clubs": 2,
+      "development": 1,
+      "current": "Monaco",
+      "role": "DF",
+      "birthDate": "2005-04-18"
+    },
+    {
+      "id": "flavio-nazinho",
+      "qid": "Q109719273",
+      "name": "Flávio Nazinho",
+      "title": "Flávio Nazinho",
+      "clubs": 4,
+      "development": 1,
+      "current": "Monaco",
+      "role": "DF",
+      "birthDate": "2003-07-20"
+    },
+    {
+      "id": "lamine-camara",
+      "qid": "Q116896436",
+      "name": "Lamine Camara",
+      "title": "Lamine Camara",
+      "clubs": 3,
+      "development": 1,
+      "current": "Monaco",
+      "role": "MF",
+      "birthDate": "2004-01-01"
+    },
+    {
+      "id": "pape-cabral",
+      "qid": "Q136387531",
+      "name": "Pape Cabral",
+      "title": "Pape Cabral",
+      "clubs": 1,
+      "development": 0,
+      "current": "Monaco",
+      "role": "MF",
+      "birthDate": "2007-01-20"
+    },
+    {
+      "id": "mathys-detourbet",
+      "qid": "Q134543047",
+      "name": "Mathys Detourbet",
+      "title": "Mathys Detourbet",
+      "clubs": 3,
+      "development": 1,
+      "current": "Monaco",
+      "role": "FW",
+      "birthDate": "2007-04-29"
+    },
+    {
+      "id": "matthis-abline",
+      "qid": "Q106621865",
+      "name": "Matthis Abline",
+      "title": "Matthis Abline",
+      "clubs": 6,
+      "development": 1,
+      "current": "Monaco",
+      "role": "FW",
+      "birthDate": "2003-03-28"
+    },
+    {
+      "id": "mika-biereth",
+      "qid": "Q113382994",
+      "name": "Mika Biereth",
+      "title": "Mika Biereth",
+      "clubs": 6,
+      "development": 0,
+      "current": "Monaco",
+      "role": "FW",
+      "birthDate": "2003-02-08"
+    },
+    {
+      "id": "paris-brunner",
+      "qid": "Q114876723",
+      "name": "Paris Brunner",
+      "title": "Paris Brunner",
+      "clubs": 2,
+      "development": 1,
+      "current": "Monaco",
+      "role": "FW",
+      "birthDate": "2006-02-15"
+    },
+    {
+      "id": "gleison-bremer",
+      "qid": "Q38693097",
+      "name": "Gleison Bremer",
+      "title": "Gleison Bremer",
+      "clubs": 3,
+      "development": 0,
+      "current": "Juventus",
+      "role": "DF",
+      "birthDate": "1997-03-18"
+    },
+    {
+      "id": "andrea-cambiaso",
+      "qid": "Q69656941",
+      "name": "Andrea Cambiaso",
+      "title": "Andrea Cambiaso",
+      "clubs": 7,
+      "development": 0,
+      "current": "Juventus",
+      "role": "DF",
+      "birthDate": "2000-02-20"
+    },
+    {
+      "id": "edon-zhegrova",
+      "qid": "Q42303600",
+      "name": "Edon Zhegrova",
+      "title": "Edon Zhegrova",
+      "clubs": 4,
+      "development": 0,
+      "current": "Juventus",
+      "role": "FW",
+      "birthDate": "1999-03-31"
+    },
+    {
+      "id": "city-a-oscar-zambrano",
+      "qid": "Q113467730",
+      "name": "Óscar Zambrano",
+      "title": "Óscar Zambrano",
+      "clubs": 4,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "2004-04-20"
+    },
+    {
+      "id": "city-a-elliot-stroud",
+      "qid": "Q117789805",
+      "name": "Elliot Stroud",
+      "title": "Elliot Stroud",
+      "clubs": 3,
+      "development": 0,
+      "current": "Hull City",
+      "role": "DF",
+      "birthDate": "2002-06-22"
+    },
+    {
+      "id": "city-a-darko-gyabi",
+      "qid": "Q112801051",
+      "name": "Darko Gyabi",
+      "title": "Darko Gyabi",
+      "clubs": 4,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "2004-02-18"
+    },
+    {
+      "id": "city-a-matt-crooks",
+      "qid": "Q17496496",
+      "name": "Matt Crooks",
+      "title": "Matt Crooks",
+      "clubs": 13,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "1994-01-20"
+    },
+    {
+      "id": "city-a-kieran-dowell",
+      "qid": "Q18627270",
+      "name": "Kieran Dowell",
+      "title": "Kieran Dowell",
+      "clubs": 9,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "1997-10-10"
+    },
+    {
+      "id": "city-a-regan-slater",
+      "qid": "Q48545157",
+      "name": "Regan Slater",
+      "title": "Regan Slater",
+      "clubs": 5,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "1999-09-11"
+    },
+    {
+      "id": "city-a-lucas-gourna-douath",
+      "qid": "Q97349304",
+      "name": "Lucas Gourna-Douath",
+      "title": "Lucas Gourna-Douath",
+      "clubs": 6,
+      "development": 1,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "2003-08-05"
+    },
+    {
+      "id": "city-a-abdulkadir-omur",
+      "qid": "Q27832286",
+      "name": "Abdülkadir Ömür",
+      "title": "Abdülkadir Ömür",
+      "clubs": 4,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "1999-06-25"
+    },
+    {
+      "id": "city-a-christos-mouzakitis",
+      "qid": "Q126031006",
+      "name": "Christos Mouzakitis",
+      "title": "Christos Mouzakitis",
+      "clubs": 2,
+      "development": 1,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "2006-12-25"
+    },
+    {
+      "id": "city-a-tim-iroegbunam",
+      "qid": "Q111027477",
+      "name": "Tim Iroegbunam",
+      "title": "Tim Iroegbunam",
+      "clubs": 4,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "2003-06-30"
+    },
+    {
+      "id": "city-a-sorba-thomas",
+      "qid": "Q105482087",
+      "name": "Sorba Thomas",
+      "title": "Sorba Thomas",
+      "clubs": 7,
+      "development": 0,
+      "current": "Hull City",
+      "role": "FW",
+      "birthDate": "1999-01-25"
+    },
+    {
+      "id": "city-a-mohamed-belloumi",
+      "qid": "Q107294602",
+      "name": "Mohamed Belloumi",
+      "title": "Mohamed Belloumi",
+      "clubs": 3,
+      "development": 0,
+      "current": "Hull City",
+      "role": "FW",
+      "birthDate": "2002-06-01"
+    },
+    {
+      "id": "city-a-joe-gelhardt",
+      "qid": "Q62209358",
+      "name": "Joe Gelhardt",
+      "title": "Joe Gelhardt",
+      "clubs": 6,
+      "development": 0,
+      "current": "Hull City",
+      "role": "MF",
+      "birthDate": "2002-05-04"
+    },
+    {
+      "id": "city-a-ilyas-ansah",
+      "qid": "Q124260632",
+      "name": "Ilyas Ansah",
+      "title": "Ilyas Ansah",
+      "clubs": 3,
+      "development": 1,
+      "current": "Hull City",
+      "role": "FW",
+      "birthDate": "2004-11-08"
+    },
+    {
+      "id": "city-a-robinio-vaz",
+      "qid": "Q131826846",
+      "name": "Robinio Vaz",
+      "title": "Robinio Vaz",
+      "clubs": 3,
+      "development": 2,
+      "current": "Hull City",
+      "role": "FW",
+      "birthDate": "2007-02-17"
+    },
+    {
+      "id": "city-a-mohamed-ali-cho",
+      "qid": "Q98777530",
+      "name": "Mohamed-Ali Cho",
+      "title": "Mohamed-Ali Cho",
+      "clubs": 4,
+      "development": 1,
+      "current": "Hull City",
+      "role": "FW",
+      "birthDate": "2004-01-19"
     }
   ],
   "skipped": [
     {
-      "qid": "Q133462797",
-      "name": "Brian Madjo",
-      "reason": "birth date mismatch",
-      "title": "Brian Madjo",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q123149162",
-      "name": "Jannik Schuster",
-      "reason": "birth date mismatch",
-      "title": "Jannik Schuster",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q118791841",
-      "name": "Jack Hinshelwood",
-      "reason": "birth date mismatch",
-      "title": "Jack Hinshelwood",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q115973968",
-      "name": "Stefanos Tzimas",
-      "reason": "birth date mismatch",
-      "title": "Stefanos Tzimas",
-      "birthRaw": ""
-    },
-    {
       "qid": "Q141950721",
       "name": "Olutayo Subuloye",
-      "reason": "birth date mismatch",
-      "title": "Olutayo Subuloye",
-      "birthRaw": ""
+      "reason": "no dated senior career rows",
+      "title": "Olutayo Subuloye"
     },
     {
       "qid": "Q141321320",
       "name": "Alex Borto",
       "reason": "no enwiki title"
-    },
-    {
-      "qid": "Q131366878",
-      "name": "Abdoul Ouattara",
-      "reason": "birth date mismatch",
-      "title": "Abdoul Ouattara",
-      "birthRaw": ""
     },
     {
       "qid": "Q132732272",
@@ -1923,20 +2734,6 @@
       "qid": "Q142063312",
       "name": "Joshua Sonni-Lambie",
       "reason": "no enwiki title"
-    },
-    {
-      "qid": "Q137343216",
-      "name": "Tynan Thompson",
-      "reason": "birth date mismatch",
-      "title": "Tynan Thompson",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q96678379",
-      "name": "Luca Netz",
-      "reason": "birth date mismatch",
-      "title": "Luca Netz",
-      "birthRaw": ""
     },
     {
       "qid": "Q140472015",
@@ -1966,20 +2763,6 @@
       "name": "Jordi Pesquer",
       "reason": "only reserve spells",
       "title": "Jordi Pesquer"
-    },
-    {
-      "qid": "Q102410529",
-      "name": "Luiz Lúcio Reis Júnior",
-      "reason": "birth date mismatch",
-      "title": "Luiz Júnior (footballer, born 2001)",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q137925729",
-      "name": "Alassane Diatta",
-      "reason": "birth date mismatch",
-      "title": "Alassane Diatta",
-      "birthRaw": ""
     },
     {
       "qid": "Q123644021",
@@ -2028,13 +2811,6 @@
       "name": "Isaac Romero",
       "reason": "no dated senior career rows",
       "title": "Isaac Romero"
-    },
-    {
-      "qid": "Q66058411",
-      "name": "Félix Correia",
-      "reason": "birth date mismatch",
-      "title": "Félix Correia",
-      "birthRaw": ""
     },
     {
       "qid": "Q64877117",
@@ -2150,9 +2926,8 @@
     {
       "qid": "Q114906705",
       "name": "Pablo Durán",
-      "reason": "birth date mismatch",
-      "title": "Pablo Durán",
-      "birthRaw": ""
+      "reason": "no current squad spell",
+      "title": "Pablo Durán"
     },
     {
       "qid": "Q121610335",
@@ -2187,13 +2962,6 @@
       "title": "Daniel Cárdenas"
     },
     {
-      "qid": "Q116481497",
-      "name": "Pelayo Fernández",
-      "reason": "birth date mismatch",
-      "title": "Pelayo Fernández",
-      "birthRaw": ""
-    },
-    {
       "qid": "Q136296058",
       "name": "Samu Becerra",
       "reason": "no dated senior career rows",
@@ -2223,9 +2991,8 @@
     {
       "qid": "Q138451732",
       "name": "Iván Corralejo",
-      "reason": "birth date mismatch",
-      "title": "Iván Corralejo",
-      "birthRaw": ""
+      "reason": "no current squad spell",
+      "title": "Iván Corralejo"
     },
     {
       "qid": "Q116957806",
@@ -2260,677 +3027,1198 @@
       "squadClub": "Real Oviedo"
     },
     {
-      "qid": "Q65950315",
-      "name": "Benjamin Sesko",
-      "reason": "birth date mismatch",
-      "title": "Benjamin Šeško",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q137343216",
-      "name": "Tynan Thompson",
-      "reason": "birth date mismatch",
-      "title": "Tynan Thompson",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q141950721",
-      "name": "Olutayo Subuloye",
-      "reason": "birth date mismatch",
-      "title": "Olutayo Subuloye",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q133462797",
-      "name": "Brian Madjo",
-      "reason": "birth date mismatch",
-      "title": "Brian Madjo",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q96678379",
-      "name": "Luca Netz",
-      "reason": "birth date mismatch",
-      "title": "Luca Netz",
-      "birthRaw": ""
-    },
-    {
-      "qid": "Q141950721",
-      "name": "Olutayo Subuloye",
+      "qid": "Q116849701",
+      "name": "Arnau Ortiz",
       "reason": "no dated senior career rows",
-      "title": "Olutayo Subuloye"
+      "title": "Arnau Ortiz"
     },
     {
-      "qid": "Q141950721",
-      "name": "Olutayo Subuloye",
+      "qid": "Q113894431",
+      "name": "Kike Salas",
       "reason": "no dated senior career rows",
-      "title": "Olutayo Subuloye"
+      "title": "Kike Salas"
+    },
+    {
+      "qid": "Q20492591",
+      "name": "A. Remiro",
+      "reason": "no dated senior career rows",
+      "title": "Álex Remiro"
+    },
+    {
+      "qid": "Q64745093",
+      "name": "Kirian",
+      "reason": "no dated senior career rows",
+      "title": "Kirian Rodríguez"
+    },
+    {
+      "qid": "Q15396247",
+      "name": "Gayà",
+      "reason": "no dated senior career rows",
+      "title": "José Gayà"
+    },
+    {
+      "qid": "Q125564706",
+      "name": "Cabello",
+      "reason": "no dated senior career rows",
+      "title": "Jorge Cabello"
+    },
+    {
+      "qid": "Q124432224",
+      "name": "Etta Eyong",
+      "reason": "no dated senior career rows",
+      "title": "Karl Etta Eyong"
+    },
+    {
+      "qid": "Q104330537",
+      "name": "Zico Buurmeester",
+      "reason": "no dated senior career rows",
+      "title": "Zico Buurmeester"
+    },
+    {
+      "qid": "Q19664487",
+      "name": "Pere Milla",
+      "reason": "no dated senior career rows",
+      "title": "Pere Milla"
+    },
+    {
+      "qid": "Q21039370",
+      "name": "A. Raillo",
+      "reason": "no dated senior career rows",
+      "title": "Antonio Raíllo"
+    },
+    {
+      "qid": "Q116872162",
+      "name": "Javi Rueda",
+      "reason": "no dated senior career rows",
+      "title": "Javi Rueda"
+    },
+    {
+      "qid": "Q16235660",
+      "name": "Alex Moreno",
+      "reason": "no dated senior career rows",
+      "title": "Àlex Moreno"
+    },
+    {
+      "qid": "Q26708753",
+      "name": "Marc Roca",
+      "reason": "no dated senior career rows",
+      "title": "Marc Roca"
+    },
+    {
+      "qid": "Q26704541",
+      "name": "Jacobo Glez.",
+      "reason": "no current squad spell",
+      "title": "Jacobo González"
+    },
+    {
+      "qid": "Q126090567",
+      "name": "Pablo S.",
+      "reason": "no dated senior career rows",
+      "title": "Pablo Sáenz"
+    },
+    {
+      "qid": "Q134722733",
+      "name": "Enzo dos Santos",
+      "reason": "birth date mismatch",
+      "title": "Enzo dos Santos",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q96793422",
+      "name": "Tiago Tomás",
+      "reason": "no dated senior career rows",
+      "title": "Tiago Tomás"
+    },
+    {
+      "qid": "Q20631116",
+      "name": "Klaus Gjasula",
+      "reason": "no dated senior career rows",
+      "title": "Klaus Gjasula"
+    },
+    {
+      "qid": "Q140472795",
+      "name": "Jykese Fields",
+      "reason": "birth date mismatch",
+      "title": "Jykese Fields",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q107723576",
+      "name": "Noah Atubolu",
+      "reason": "birth date mismatch",
+      "title": "Noah Atubolu",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q139762960",
+      "name": "Niko Iličević",
+      "reason": "birth date mismatch",
+      "title": "Niko Iličević",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q141321234",
+      "name": "Fritz Fleck",
+      "reason": "birth date mismatch",
+      "title": "Fritz Fleck",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q141321232",
+      "name": "Mathieu Nguefack",
+      "reason": "birth date mismatch",
+      "title": "Mathieu Nguefack",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q134442870",
+      "name": "Stefan Smarkalev",
+      "reason": "no dated senior career rows",
+      "title": "Stefan Smarkalev"
+    },
+    {
+      "qid": "Q109925006",
+      "name": "Keke Topp",
+      "reason": "birth date mismatch",
+      "title": "Keke Topp",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q135393007",
+      "name": "Salim Musah",
+      "reason": "birth date mismatch",
+      "title": "Salim Musah",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q113371053",
+      "name": "Adrian Gantenbein",
+      "reason": "no dated senior career rows",
+      "title": "Adrian Gantenbein"
+    },
+    {
+      "qid": "Q45162869",
+      "name": "Bryan Lasme",
+      "reason": "no dated senior career rows",
+      "title": "Bryan Lasme"
+    },
+    {
+      "qid": "Q110137666",
+      "name": "Filippo Terracciano",
+      "reason": "birth date mismatch",
+      "title": "Filippo Terracciano",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q111476586",
+      "name": "Jelle Van Neck",
+      "reason": "birth date mismatch",
+      "title": "Jelle Van Neck",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q136709731",
+      "name": "Tadjidine Mmadi",
+      "reason": "birth date mismatch",
+      "title": "Tadjidine Mmadi",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q142063342",
+      "name": "Arthur Bar",
+      "reason": "current club mismatch",
+      "title": "Arthur Bar",
+      "currentName": "PSG",
+      "squadClub": "Paris Saint-Germain"
+    },
+    {
+      "qid": "Q99396781",
+      "name": "Charlie Cresswell",
+      "reason": "birth date mismatch",
+      "title": "Charlie Cresswell",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q105426428",
+      "name": "Quentin Merlin",
+      "reason": "birth date mismatch",
+      "title": "Quentin Merlin",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q120835128",
+      "name": "Ayanda Sishuba",
+      "reason": "birth date mismatch",
+      "title": "Ayanda Sishuba",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q110186586",
+      "name": "Eliezer Mayenda",
+      "reason": "birth date mismatch",
+      "title": "Eliezer Mayenda",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q112194550",
+      "name": "Zoumana Diallo",
+      "reason": "birth date mismatch",
+      "title": "Zoumana Diallo",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q17579882",
+      "name": "Haris Belkebla",
+      "reason": "birth date mismatch",
+      "title": "Haris Belkebla",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q114650493",
+      "name": "Stanis Idumbo",
+      "reason": "birth date mismatch",
+      "title": "Stanis Idumbo",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q113506899",
+      "name": "Edan Diop",
+      "reason": "birth date mismatch",
+      "title": "Edan Diop",
+      "birthRaw": ""
+    },
+    {
+      "qid": "Q141441283",
+      "name": "Anis Soubeir",
+      "reason": "birth date mismatch",
+      "title": "Anis Soubeir",
+      "birthRaw": ""
     }
   ],
   "stubs": [
     {
-      "id": "lask-amateur-oo-infobox",
-      "name": "LASK Amateur OÖ"
+      "id": "bayern-munich-ii-infobox",
+      "name": "Bayern Munich II"
     },
     {
-      "id": "lask-infobox",
-      "name": "LASK"
+      "id": "1-fc-koln-ii-infobox",
+      "name": "1. FC Köln II"
     },
     {
-      "id": "guernsey-infobox",
-      "name": "Guernsey"
+      "id": "jahn-regensburg-infobox",
+      "name": "Jahn Regensburg"
     },
     {
-      "id": "ferencvaros-infobox",
-      "name": "Ferencváros"
+      "id": "greuther-furth-infobox",
+      "name": "Greuther Fürth"
     },
     {
-      "id": "soroksar-infobox",
-      "name": "Soroksár"
+      "id": "gambinos-stars-infobox",
+      "name": "Gambinos Stars"
     },
     {
-      "id": "boreham-wood-infobox",
-      "name": "Boreham Wood"
+      "id": "hannover-96-ii-infobox",
+      "name": "Hannover 96 II"
     },
     {
-      "id": "viborg-ff-infobox",
-      "name": "Viborg FF"
+      "id": "cruzeiro-infobox",
+      "name": "Cruzeiro"
     },
     {
-      "id": "bromley-infobox",
-      "name": "Bromley"
+      "id": "borussia-dortmund-ii-infobox",
+      "name": "Borussia Dortmund II"
     },
     {
-      "id": "gozzano-infobox",
-      "name": "Gozzano"
+      "id": "vfb-stuttgart-ii-infobox",
+      "name": "VfB Stuttgart II"
     },
     {
-      "id": "abs-infobox",
-      "name": "ABS"
+      "id": "greuther-furth-ii-infobox",
+      "name": "Greuther Fürth II"
     },
     {
-      "id": "nasarawa-united-infobox",
-      "name": "Nasarawa United"
+      "id": "energie-cottbus-infobox",
+      "name": "Energie Cottbus"
     },
     {
-      "id": "dender-eh-infobox",
-      "name": "Dender EH"
+      "id": "paderborn-07-infobox",
+      "name": "Paderborn 07"
     },
     {
-      "id": "sc-freiburg-ii-infobox",
-      "name": "SC Freiburg II"
+      "id": "tsg-hoffenheim-ii-infobox",
+      "name": "TSG Hoffenheim II"
     },
     {
-      "id": "red-bull-salzburg-infobox",
-      "name": "Red Bull Salzburg"
+      "id": "vitesse-infobox",
+      "name": "Vitesse"
     },
     {
-      "id": "grazer-ak-infobox",
-      "name": "Grazer AK"
+      "id": "luzern-u21-infobox",
+      "name": "Luzern U21"
     },
     {
-      "id": "zulte-waregem-infobox",
-      "name": "Zulte Waregem"
+      "id": "st-gallen-ii-infobox",
+      "name": "St. Gallen II"
     },
     {
-      "id": "tsv-hartberg-infobox",
-      "name": "TSV Hartberg"
+      "id": "st-gallen-infobox",
+      "name": "St. Gallen"
     },
     {
-      "id": "rapid-wien-infobox",
-      "name": "Rapid Wien"
+      "id": "1-fc-heidenheim-infobox",
+      "name": "1. FC Heidenheim"
     },
     {
-      "id": "lens-infobox",
-      "name": "Lens"
+      "id": "bastia-infobox",
+      "name": "Bastia"
     },
     {
-      "id": "weymouth-infobox",
-      "name": "Weymouth"
+      "id": "hansa-rostock-infobox",
+      "name": "Hansa Rostock"
     },
     {
-      "id": "club-nxt-infobox",
-      "name": "Club NXT"
+      "id": "tsg-hoffenheim-infobox",
+      "name": "TSG Hoffenheim"
     },
     {
-      "id": "club-brugge-infobox",
-      "name": "Club Brugge"
+      "id": "viktoria-plzen-infobox",
+      "name": "Viktoria Plzeň"
     },
     {
-      "id": "adelaide-united-npl-infobox",
-      "name": "Adelaide United NPL"
+      "id": "viktoria-plzen-b-infobox",
+      "name": "Viktoria Plzeň B"
     },
     {
-      "id": "nordsj-lland-infobox",
-      "name": "Nordsjælland"
+      "id": "liptovsky-mikulas-infobox",
+      "name": "Liptovský Mikuláš"
     },
     {
-      "id": "northwood-infobox",
-      "name": "Northwood"
+      "id": "pardubice-infobox",
+      "name": "Pardubice"
     },
     {
-      "id": "hanwell-town-infobox",
-      "name": "Hanwell Town"
+      "id": "amiens-ii-infobox",
+      "name": "Amiens II"
     },
     {
-      "id": "bracknell-town-infobox",
-      "name": "Bracknell Town"
+      "id": "amiens-infobox",
+      "name": "Amiens"
     },
     {
-      "id": "havant-waterlooville-infobox",
-      "name": "Havant & Waterlooville"
+      "id": "basel-u21-infobox",
+      "name": "Basel U21"
     },
     {
-      "id": "eupen-infobox",
-      "name": "Eupen"
+      "id": "basel-infobox",
+      "name": "Basel"
     },
     {
-      "id": "kendal-town-infobox",
-      "name": "Kendal Town"
+      "id": "lugano-infobox",
+      "name": "Lugano"
     },
     {
-      "id": "young-boys-u21-infobox",
-      "name": "Young Boys U21"
+      "id": "sc-paderborn-ii-infobox",
+      "name": "SC Paderborn II"
     },
     {
-      "id": "young-boys-infobox",
-      "name": "Young Boys"
+      "id": "sc-paderborn-infobox",
+      "name": "SC Paderborn"
     },
     {
-      "id": "midtjylland-infobox",
-      "name": "Midtjylland"
+      "id": "excelsior-infobox",
+      "name": "Excelsior"
     },
     {
-      "id": "fredericia-infobox",
-      "name": "Fredericia"
+      "id": "vfl-bochum-ii-infobox",
+      "name": "VfL Bochum II"
     },
     {
-      "id": "lyngby-infobox",
-      "name": "Lyngby"
+      "id": "sparta-prague-infobox",
+      "name": "Sparta Prague"
     },
     {
-      "id": "kortrijk-infobox",
-      "name": "Kortrijk"
+      "id": "agf-infobox",
+      "name": "AGF"
     },
     {
-      "id": "sarpsborg-08-infobox",
-      "name": "Sarpsborg 08"
+      "id": "talleres-infobox",
+      "name": "Talleres"
     },
     {
-      "id": "rennes-ii-infobox",
-      "name": "Rennes II"
+      "id": "le-havre-ii-infobox",
+      "name": "Le Havre II"
     },
     {
-      "id": "dijon-infobox",
-      "name": "Dijon"
+      "id": "bodo-glimt-infobox",
+      "name": "Bodø/Glimt"
     },
     {
-      "id": "salernitana-infobox",
-      "name": "Salernitana"
+      "id": "union-sg-infobox",
+      "name": "Union SG"
     },
     {
-      "id": "fc-ingolstadt-infobox",
-      "name": "FC Ingolstadt"
+      "id": "eintracht-frankfurt-ii-infobox",
+      "name": "Eintracht Frankfurt II"
     },
     {
-      "id": "fc-ingolstadt-ii-infobox",
-      "name": "FC Ingolstadt II"
+      "id": "copenhagen-infobox",
+      "name": "Copenhagen"
     },
     {
-      "id": "linfield-infobox",
-      "name": "Linfield"
+      "id": "sv-19-straelen-infobox",
+      "name": "SV 19 Straelen"
     },
     {
-      "id": "desportivo-brasil-infobox",
-      "name": "Desportivo Brasil"
+      "id": "mulheimer-fc-97-infobox",
+      "name": "Mülheimer FC 97"
     },
     {
-      "id": "shakhtar-donetsk-infobox",
-      "name": "Shakhtar Donetsk"
+      "id": "fc-rot-wei-erfurt-infobox",
+      "name": "FC Rot-Weiß Erfurt"
     },
     {
-      "id": "athletico-paranaense-infobox",
-      "name": "Athletico Paranaense"
+      "id": "rot-weiss-frankfurt-infobox",
+      "name": "Rot-Weiss Frankfurt"
     },
     {
-      "id": "goztepe-infobox",
-      "name": "Göztepe"
+      "id": "perugia-infobox",
+      "name": "Perugia"
     },
     {
-      "id": "trafford-infobox",
-      "name": "Trafford"
+      "id": "fc-gie-en-infobox",
+      "name": "FC Gießen"
     },
     {
-      "id": "runcorn-linnets-infobox",
-      "name": "Runcorn Linnets"
+      "id": "wolfsberger-infobox",
+      "name": "Wolfsberger"
     },
     {
-      "id": "witton-albion-infobox",
-      "name": "Witton Albion"
+      "id": "1-fc-nurnberg-ii-infobox",
+      "name": "1. FC Nürnberg II"
     },
     {
-      "id": "altrincham-infobox",
-      "name": "Altrincham"
+      "id": "1-fc-saarbrucken-infobox",
+      "name": "1. FC Saarbrücken"
     },
     {
-      "id": "vasco-da-gama-infobox",
-      "name": "Vasco da Gama"
+      "id": "werder-bremen-ii-infobox",
+      "name": "Werder Bremen II"
     },
     {
-      "id": "portuguesa-santista-infobox",
-      "name": "Portuguesa Santista"
+      "id": "vitesse-ii-infobox",
+      "name": "Vitesse II"
     },
     {
-      "id": "valladolid-infobox",
-      "name": "Valladolid"
+      "id": "sint-truiden-infobox",
+      "name": "Sint-Truiden"
     },
     {
-      "id": "botafogo-infobox",
-      "name": "Botafogo"
+      "id": "slavia-prague-infobox",
+      "name": "Slavia Prague"
     },
     {
-      "id": "ballymena-united-infobox",
-      "name": "Ballymena United"
+      "id": "gent-infobox",
+      "name": "Gent"
     },
     {
-      "id": "ldu-quito-infobox",
-      "name": "LDU Quito"
+      "id": "1-fc-kaiserslautern-ii-infobox",
+      "name": "1. FC Kaiserslautern II"
     },
     {
-      "id": "anderlecht-infobox",
-      "name": "Anderlecht"
+      "id": "sochaux-infobox",
+      "name": "Sochaux"
     },
     {
-      "id": "rsca-futures-infobox",
-      "name": "RSCA Futures"
+      "id": "clermont-infobox",
+      "name": "Clermont"
     },
     {
-      "id": "maccabi-netanya-infobox",
-      "name": "Maccabi Netanya"
+      "id": "erzgebirge-aue-infobox",
+      "name": "Erzgebirge Aue"
     },
     {
-      "id": "hapoel-petah-tikva-infobox",
-      "name": "Hapoel Petah Tikva"
+      "id": "1899-hoffenheim-ii-infobox",
+      "name": "1899 Hoffenheim II"
     },
     {
-      "id": "nac-infobox",
-      "name": "NAC"
+      "id": "machida-zelvia-infobox",
+      "name": "Machida Zelvia"
     },
     {
-      "id": "alzira-b-infobox",
-      "name": "Alzira B"
+      "id": "shimizu-s-pulse-infobox",
+      "name": "Shimizu S-Pulse"
     },
     {
-      "id": "racing-b-infobox",
-      "name": "Racing B"
+      "id": "hammarby-if-infobox",
+      "name": "Hammarby IF"
     },
     {
-      "id": "racing-santander-infobox",
-      "name": "Racing Santander"
+      "id": "enskede-ik-infobox",
+      "name": "Enskede IK"
     },
     {
-      "id": "valladolid-b-infobox",
-      "name": "Valladolid B"
+      "id": "atvidabergs-ff-infobox",
+      "name": "Åtvidabergs FF"
     },
     {
-      "id": "logrones-b-infobox",
-      "name": "Logroñés B"
+      "id": "start-infobox",
+      "name": "Start"
     },
     {
-      "id": "logrones-infobox",
-      "name": "Logroñés"
+      "id": "jerv-infobox",
+      "name": "Jerv"
     },
     {
-      "id": "aviles-industrial-infobox",
-      "name": "Avilés Industrial"
+      "id": "hamkam-infobox",
+      "name": "HamKam"
     },
     {
-      "id": "pontedera-infobox",
-      "name": "Pontedera"
+      "id": "brommapojkarna-infobox",
+      "name": "Brommapojkarna"
     },
     {
-      "id": "atalanta-u23-infobox",
-      "name": "Atalanta U23"
+      "id": "gefle-infobox",
+      "name": "Gefle"
     },
     {
-      "id": "pisa-infobox",
-      "name": "Pisa"
+      "id": "go-ahead-eagles-infobox",
+      "name": "Go Ahead Eagles"
     },
     {
-      "id": "pisa-was-on-atalanta-squad-in-two-august-2025-games-so-there-are-two-separate-loans-not-the-same-loan-extended-infobox",
-      "name": "Pisa<!-- Was on Atalanta squad in two August 2025 games, so there are two separate loans, not the same loan extended.-->"
+      "id": "darmstadt-98-infobox",
+      "name": "Darmstadt 98"
     },
     {
-      "id": "cartagena-b-infobox",
-      "name": "Cartagena B"
+      "id": "viktoria-aschaffenburg-infobox",
+      "name": "Viktoria Aschaffenburg"
     },
     {
-      "id": "racing-murcia-infobox",
-      "name": "Racing Murcia"
+      "id": "waldhof-mannheim-infobox",
+      "name": "Waldhof Mannheim"
     },
     {
-      "id": "yeclano-infobox",
-      "name": "Yeclano"
+      "id": "wehen-wiesbaden-ii-infobox",
+      "name": "Wehen Wiesbaden II"
     },
     {
-      "id": "alcoyano-infobox",
-      "name": "Alcoyano"
+      "id": "wehen-wiesbaden-infobox",
+      "name": "Wehen Wiesbaden"
     },
     {
-      "id": "teruel-infobox",
-      "name": "Teruel"
+      "id": "birmingham-legion-infobox",
+      "name": "Birmingham Legion"
     },
     {
-      "id": "mirandes-infobox",
-      "name": "Mirandés"
+      "id": "brabrand-infobox",
+      "name": "Brabrand"
     },
     {
-      "id": "ceuta-infobox",
-      "name": "Ceuta"
+      "id": "jong-groningen-infobox",
+      "name": "Jong Groningen"
     },
     {
-      "id": "unionistas-infobox",
-      "name": "Unionistas"
+      "id": "gornik-zabrze-ii-infobox",
+      "name": "Górnik Zabrze II"
     },
     {
-      "id": "jong-az-infobox",
-      "name": "Jong AZ"
+      "id": "milan-futuro-infobox",
+      "name": "Milan Futuro"
     },
     {
-      "id": "jong-psv-infobox",
-      "name": "Jong PSV"
+      "id": "1-fc-magdeburg-infobox",
+      "name": "1. FC Magdeburg"
     },
     {
-      "id": "dinamo-zagreb-ii-infobox",
-      "name": "Dinamo Zagreb II"
+      "id": "1-fc-magdeburg-ii-infobox",
+      "name": "1. FC Magdeburg II"
     },
     {
-      "id": "lokomotiva-zagreb-infobox",
-      "name": "Lokomotiva Zagreb"
+      "id": "sochaux-ii-infobox",
+      "name": "Sochaux II"
     },
     {
-      "id": "alcorcon-infobox",
-      "name": "Alcorcón"
+      "id": "lyon-ii-infobox",
+      "name": "Lyon II"
     },
     {
-      "id": "albacete-infobox",
-      "name": "Albacete"
+      "id": "holstein-kiel-ii-infobox",
+      "name": "Holstein Kiel II"
     },
     {
-      "id": "jong-volendam-infobox",
-      "name": "Jong Volendam"
+      "id": "sc-pfarrwerfen-infobox",
+      "name": "SC Pfarrwerfen"
     },
     {
-      "id": "volendam-infobox",
-      "name": "Volendam"
+      "id": "tsv-st-johann-infobox",
+      "name": "TSV St. Johann"
     },
     {
-      "id": "austria-wien-ii-infobox",
-      "name": "Austria Wien II"
+      "id": "ob-infobox",
+      "name": "OB"
     },
     {
-      "id": "austria-wien-infobox",
-      "name": "Austria Wien"
+      "id": "n-stved-infobox",
+      "name": "Næstved"
     },
     {
-      "id": "velez-sarsfield-infobox",
-      "name": "Vélez Sarsfield"
+      "id": "anadolu-selcukspor-infobox",
+      "name": "Anadolu Selçukspor"
     },
     {
-      "id": "oviedo-infobox",
-      "name": "Oviedo"
+      "id": "marienlyst-infobox",
+      "name": "Marienlyst"
     },
     {
-      "id": "hospitalet-infobox",
-      "name": "Hospitalet"
+      "id": "floro-infobox",
+      "name": "Florø"
     },
     {
-      "id": "sabadell-infobox",
-      "name": "Sabadell"
+      "id": "strommen-infobox",
+      "name": "Strømmen"
     },
     {
-      "id": "almeria-infobox",
-      "name": "Almería"
+      "id": "eintracht-braunschweig-infobox",
+      "name": "Eintracht Braunschweig"
     },
     {
-      "id": "olot-infobox",
-      "name": "Olot"
+      "id": "oh-leuven-infobox",
+      "name": "OH Leuven"
     },
     {
-      "id": "ponferradina-infobox",
-      "name": "Ponferradina"
+      "id": "rot-weiss-essen-infobox",
+      "name": "Rot-Weiss Essen"
     },
     {
-      "id": "andorra-infobox",
-      "name": "Andorra"
+      "id": "schalke-04-ii-infobox",
+      "name": "Schalke 04 II"
     },
     {
-      "id": "paris-fc-ii-infobox",
-      "name": "Paris FC II"
+      "id": "sigma-olomouc-infobox",
+      "name": "Sigma Olomouc"
     },
     {
-      "id": "hamburger-sv-ii-infobox",
-      "name": "Hamburger SV II"
+      "id": "vfl-wolfsburg-ii-infobox",
+      "name": "VfL Wolfsburg II"
     },
     {
-      "id": "pontevedra-infobox",
-      "name": "Pontevedra"
+      "id": "hansa-rostock-ii-infobox",
+      "name": "Hansa Rostock II"
     },
     {
-      "id": "celta-b-infobox",
-      "name": "Celta B"
+      "id": "carl-zeiss-jena-infobox",
+      "name": "Carl Zeiss Jena"
     },
     {
-      "id": "celta-infobox",
-      "name": "Celta"
+      "id": "sc-verl-infobox",
+      "name": "SC Verl"
     },
     {
-      "id": "recreativo-b-infobox",
-      "name": "Recreativo B"
+      "id": "sanfrecce-hiroshima-infobox",
+      "name": "Sanfrecce Hiroshima"
     },
     {
-      "id": "recreativo-infobox",
-      "name": "Recreativo"
+      "id": "sportfreunde-siegen-infobox",
+      "name": "Sportfreunde Siegen"
     },
     {
-      "id": "zenit-2-saint-petersburg-infobox",
-      "name": "Zenit-2 Saint Petersburg"
+      "id": "fortuna-dusseldorf-ii-infobox",
+      "name": "Fortuna Düsseldorf II"
     },
     {
-      "id": "zenit-saint-petersburg-infobox",
-      "name": "Zenit Saint Petersburg"
+      "id": "lorient-b-infobox",
+      "name": "Lorient B"
     },
     {
-      "id": "dynamo-moscow-infobox",
-      "name": "Dynamo Moscow"
+      "id": "lorient-infobox",
+      "name": "Lorient"
     },
     {
-      "id": "dynamo-2-moscow-infobox",
-      "name": "Dynamo-2 Moscow"
+      "id": "nocerina-infobox",
+      "name": "Nocerina"
     },
     {
-      "id": "defensor-sporting-infobox",
-      "name": "Defensor Sporting"
+      "id": "milazzo-infobox",
+      "name": "Milazzo"
     },
     {
-      "id": "river-plate-infobox",
-      "name": "River Plate"
+      "id": "catania-infobox",
+      "name": "Catania"
     },
     {
-      "id": "estudiantes-infobox",
-      "name": "Estudiantes"
+      "id": "avellino-infobox",
+      "name": "Avellino"
     },
     {
-      "id": "rayo-majadahonda-infobox",
-      "name": "Rayo Majadahonda"
+      "id": "troyes-ii-infobox",
+      "name": "Troyes II"
     },
     {
-      "id": "alcobendas-infobox",
-      "name": "Alcobendas"
+      "id": "troyes-infobox",
+      "name": "Troyes"
     },
     {
-      "id": "jong-utrecht-infobox",
-      "name": "Jong Utrecht"
+      "id": "lucchese-infobox",
+      "name": "Lucchese"
     },
     {
-      "id": "ibiza-infobox",
-      "name": "Ibiza"
+      "id": "hellas-verona-infobox",
+      "name": "Hellas Verona"
     },
     {
-      "id": "munkach-mukachevo-infobox",
-      "name": "Munkach Mukachevo"
+      "id": "catanzaro-infobox",
+      "name": "Catanzaro"
     },
     {
-      "id": "puskas-akademia-ii-infobox",
-      "name": "Puskás Akadémia II"
+      "id": "chievo-infobox",
+      "name": "Chievo"
     },
     {
-      "id": "kisvarda-u19-infobox",
-      "name": "Kisvárda U19"
+      "id": "pro-vercelli-infobox",
+      "name": "Pro Vercelli"
     },
     {
-      "id": "gyirmot-infobox",
-      "name": "Gyirmót"
+      "id": "juve-stabia-infobox",
+      "name": "Juve Stabia"
     },
     {
-      "id": "gyor-infobox",
-      "name": "Győr"
+      "id": "chateauroux-ii-infobox",
+      "name": "Châteauroux II"
     },
     {
-      "id": "envigado-infobox",
-      "name": "Envigado"
+      "id": "chateauroux-infobox",
+      "name": "Châteauroux"
     },
     {
-      "id": "costa-brava-b-infobox",
-      "name": "Costa Brava B"
+      "id": "grasshoppers-ii-infobox",
+      "name": "Grasshoppers II"
     },
     {
-      "id": "cornella-infobox",
-      "name": "Cornellà"
+      "id": "grasshoppers-infobox",
+      "name": "Grasshoppers"
     },
     {
-      "id": "l-escala-infobox",
-      "name": "L'Escala"
+      "id": "nurnberg-infobox",
+      "name": "Nürnberg"
     },
     {
-      "id": "europa-infobox",
-      "name": "Europa"
+      "id": "young-boys-ii-infobox",
+      "name": "Young Boys II"
     },
     {
-      "id": "betis-b-infobox",
-      "name": "Betis B"
+      "id": "botev-plovdiv-ii-infobox",
+      "name": "Botev Plovdiv II"
     },
     {
-      "id": "gerena-infobox",
-      "name": "Gerena"
+      "id": "botev-plovdiv-infobox",
+      "name": "Botev Plovdiv"
     },
     {
-      "id": "betis-infobox",
-      "name": "Betis"
+      "id": "marseille-ii-infobox",
+      "name": "Marseille II"
     },
     {
-      "id": "junior-infobox",
-      "name": "Junior"
+      "id": "nice-ii-infobox",
+      "name": "Nice II"
     },
     {
-      "id": "pachuca-infobox",
-      "name": "Pachuca"
+      "id": "saint-etienne-ii-infobox",
+      "name": "Saint-Étienne II"
     },
     {
-      "id": "st-patrick-s-athletic-infobox",
-      "name": "St Patrick's Athletic"
+      "id": "bethlehem-steel-infobox",
+      "name": "Bethlehem Steel"
     },
     {
-      "id": "sturm-graz-infobox",
-      "name": "Sturm Graz"
+      "id": "kristiansund-infobox",
+      "name": "Kristiansund"
     },
     {
-      "id": "jong-ajax-infobox",
-      "name": "Jong Ajax"
+      "id": "sonderjyske-infobox",
+      "name": "SønderjyskE"
     },
     {
-      "id": "liefering-infobox",
-      "name": "Liefering"
+      "id": "reims-ii-infobox",
+      "name": "Reims II"
     },
     {
-      "id": "wolfsberger-ac-infobox",
-      "name": "Wolfsberger AC"
+      "id": "quevilly-rouen-infobox",
+      "name": "Quevilly-Rouen"
     },
     {
-      "id": "braga-b-infobox",
-      "name": "Braga B"
+      "id": "toulouse-ii-infobox",
+      "name": "Toulouse II"
     },
     {
-      "id": "braga-infobox",
-      "name": "Braga"
+      "id": "evian-infobox",
+      "name": "Evian"
     },
     {
-      "id": "dnipro-1-infobox",
-      "name": "Dnipro-1"
+      "id": "evian-ii-infobox",
+      "name": "Evian II"
     },
     {
-      "id": "jong-sparta-infobox",
-      "name": "Jong Sparta"
+      "id": "vannes-infobox",
+      "name": "Vannes"
     },
     {
-      "id": "antwerp-infobox",
-      "name": "Antwerp"
+      "id": "laval-infobox",
+      "name": "Laval"
     },
     {
-      "id": "dynamo-kyiv-infobox",
-      "name": "Dynamo Kyiv"
+      "id": "nancy-infobox",
+      "name": "Nancy"
     },
     {
-      "id": "dinamo-2-tbilisi-infobox",
-      "name": "Dinamo-2 Tbilisi"
+      "id": "nancy-b-infobox",
+      "name": "Nancy B"
     },
     {
-      "id": "dinamo-tbilisi-infobox",
-      "name": "Dinamo Tbilisi"
+      "id": "montpellier-infobox",
+      "name": "Montpellier"
     },
     {
-      "id": "rudar-velenje-infobox",
-      "name": "Rudar Velenje"
+      "id": "alt-nordu-infobox",
+      "name": "Altınordu"
     },
     {
-      "id": "universidad-de-chile-infobox",
-      "name": "Universidad de Chile"
+      "id": "fenerbahce-infobox",
+      "name": "Fenerbahçe"
     },
     {
-      "id": "hertha-bsc-ii-infobox",
-      "name": "Hertha BSC II"
+      "id": "westerlo-infobox",
+      "name": "Westerlo"
     },
     {
-      "id": "borussia-monchengladbach-ii-infobox",
-      "name": "Borussia Mönchengladbach II"
+      "id": "portimonense-infobox",
+      "name": "Portimonense"
     },
     {
-      "id": "cukaricki-infobox",
-      "name": "Čukarički"
+      "id": "eyupspor-infobox",
+      "name": "Eyüpspor"
     },
     {
-      "id": "imt-infobox",
-      "name": "IMT"
+      "id": "umraniyespor-infobox",
+      "name": "Ümraniyespor"
     },
     {
-      "id": "new-england-revolution-ii-do-not-remove-was-an-appearance-in-a-professional-league-infobox",
-      "name": "New England Revolution II<!---DO NOT REMOVE. WAS AN APPEARANCE IN A PROFESSIONAL LEAGUE--->"
+      "id": "estoril-infobox",
+      "name": "Estoril"
     },
     {
-      "id": "chester-infobox",
-      "name": "Chester"
+      "id": "pec-zwolle-infobox",
+      "name": "PEC Zwolle"
     },
     {
-      "id": "partizan-infobox",
-      "name": "Partizan"
+      "id": "nec-infobox",
+      "name": "NEC"
     },
     {
-      "id": "teleoptik-infobox",
-      "name": "Teleoptik"
+      "id": "lille-ii-infobox",
+      "name": "Lille II"
     },
     {
-      "id": "strasbourg-ii-infobox",
-      "name": "Strasbourg II"
+      "id": "ia-infobox",
+      "name": "ÍA"
+    },
+    {
+      "id": "valerenga-infobox",
+      "name": "Vålerenga"
+    },
+    {
+      "id": "mechelen-infobox",
+      "name": "Mechelen"
+    },
+    {
+      "id": "de-graafschap-infobox",
+      "name": "De Graafschap"
+    },
+    {
+      "id": "bordeaux-b-infobox",
+      "name": "Bordeaux B"
+    },
+    {
+      "id": "bordeaux-infobox",
+      "name": "Bordeaux"
+    },
+    {
+      "id": "krasnodar-infobox",
+      "name": "Krasnodar"
+    },
+    {
+      "id": "as-far-infobox",
+      "name": "AS FAR"
+    },
+    {
+      "id": "jedinstvo-ub-infobox",
+      "name": "Jedinstvo Ub"
+    },
+    {
+      "id": "lakika-fc-infobox",
+      "name": "Lakika FC"
+    },
+    {
+      "id": "chateauroux-b-infobox",
+      "name": "Châteauroux B"
+    },
+    {
+      "id": "neuchatel-xamax-infobox",
+      "name": "Neuchâtel Xamax"
+    },
+    {
+      "id": "wacker-innsbruck-ii-infobox",
+      "name": "Wacker Innsbruck II"
+    },
+    {
+      "id": "wacker-innsbruck-infobox",
+      "name": "Wacker Innsbruck"
+    },
+    {
+      "id": "wsg-tirol-infobox",
+      "name": "WSG Tirol"
+    },
+    {
+      "id": "dordrecht-infobox",
+      "name": "Dordrecht"
+    },
+    {
+      "id": "casa-pia-infobox",
+      "name": "Casa Pia"
+    },
+    {
+      "id": "charleroi-infobox",
+      "name": "Charleroi"
+    },
+    {
+      "id": "brondby-infobox",
+      "name": "Brøndby"
+    },
+    {
+      "id": "dunkerque-infobox",
+      "name": "Dunkerque"
+    },
+    {
+      "id": "paris-13-atletico-infobox",
+      "name": "Paris 13 Atletico"
+    },
+    {
+      "id": "hajduk-split-infobox",
+      "name": "Hajduk Split"
+    },
+    {
+      "id": "cercle-brugge-infobox",
+      "name": "Cercle Brugge"
+    },
+    {
+      "id": "independiente-infobox",
+      "name": "Independiente"
+    },
+    {
+      "id": "viggbyholms-ik-infobox",
+      "name": "Viggbyholms IK"
+    },
+    {
+      "id": "fc-stockholm-infobox",
+      "name": "FC Stockholm"
+    },
+    {
+      "id": "horsens-infobox",
+      "name": "Horsens"
+    },
+    {
+      "id": "rosenborg-infobox",
+      "name": "Rosenborg"
+    },
+    {
+      "id": "al-ahly-infobox",
+      "name": "Al Ahly"
+    },
+    {
+      "id": "smouha-infobox",
+      "name": "Smouha"
+    },
+    {
+      "id": "future-infobox",
+      "name": "Future"
+    },
+    {
+      "id": "aigle-noir-infobox",
+      "name": "Aigle Noir"
+    },
+    {
+      "id": "yeni-malatyaspor-infobox",
+      "name": "Yeni Malatyaspor"
+    },
+    {
+      "id": "istanbul-basaksehir-infobox",
+      "name": "İstanbul Başakşehir"
+    },
+    {
+      "id": "ajaccio-b-infobox",
+      "name": "Ajaccio B"
+    },
+    {
+      "id": "ajaccio-infobox",
+      "name": "Ajaccio"
+    },
+    {
+      "id": "clermont-ii-infobox",
+      "name": "Clermont II"
+    },
+    {
+      "id": "jmg-academy-infobox",
+      "name": "JMG Academy"
+    },
+    {
+      "id": "montpellier-ii-infobox",
+      "name": "Montpellier II"
+    },
+    {
+      "id": "skene-if-infobox",
+      "name": "Skene IF"
+    },
+    {
+      "id": "kalmar-ff-infobox",
+      "name": "Kalmar FF"
+    },
+    {
+      "id": "cartagena-infobox",
+      "name": "Cartagena"
+    },
+    {
+      "id": "racing-ch-infobox",
+      "name": "Racing CH"
+    },
+    {
+      "id": "club-sportif-saint-louis-infobox",
+      "name": "Club Sportif Saint-Louis"
+    },
+    {
+      "id": "troyes-b-infobox",
+      "name": "Troyes B"
+    },
+    {
+      "id": "saint-priest-infobox",
+      "name": "Saint Priest"
+    },
+    {
+      "id": "pau-b-infobox",
+      "name": "Pau B"
+    },
+    {
+      "id": "pau-infobox",
+      "name": "Pau"
+    },
+    {
+      "id": "amiens-b-infobox",
+      "name": "Amiens B"
+    },
+    {
+      "id": "us-quevilly-infobox",
+      "name": "US Quevilly"
+    },
+    {
+      "id": "fc-mantois-infobox",
+      "name": "FC Mantois"
+    },
+    {
+      "id": "lens-ii-infobox",
+      "name": "Lens II"
+    },
+    {
+      "id": "annecy-infobox",
+      "name": "Annecy"
+    },
+    {
+      "id": "etoile-carouge-infobox",
+      "name": "Étoile Carouge"
+    },
+    {
+      "id": "agen-infobox",
+      "name": "Agen"
+    },
+    {
+      "id": "marmande-infobox",
+      "name": "Marmande"
+    },
+    {
+      "id": "bayonne-infobox",
+      "name": "Bayonne"
+    },
+    {
+      "id": "le-puy-infobox",
+      "name": "Le Puy"
+    },
+    {
+      "id": "kas-mpasa-infobox",
+      "name": "Kasımpaşa"
+    },
+    {
+      "id": "fc-wil-infobox",
+      "name": "FC Wil"
+    },
+    {
+      "id": "generation-foot-infobox",
+      "name": "Génération Foot"
+    },
+    {
+      "id": "rkc-waalwijk-infobox",
+      "name": "RKC Waalwijk"
+    },
+    {
+      "id": "albissola-infobox",
+      "name": "Albissola"
+    },
+    {
+      "id": "savona-infobox",
+      "name": "Savona"
+    },
+    {
+      "id": "alessandria-infobox",
+      "name": "Alessandria"
+    },
+    {
+      "id": "bologna-infobox",
+      "name": "Bologna"
+    },
+    {
+      "id": "l-d-u-quito-infobox",
+      "name": "L.D.U. Quito"
+    },
+    {
+      "id": "nk-maribor-infobox",
+      "name": "NK Maribor"
+    },
+    {
+      "id": "ik-oddevold-infobox",
+      "name": "IK Oddevold"
+    },
+    {
+      "id": "mjallby-aif-infobox",
+      "name": "Mjällby AIF"
+    },
+    {
+      "id": "radcliffe-borough-infobox",
+      "name": "Radcliffe Borough"
+    },
+    {
+      "id": "caykur-rizespor-infobox",
+      "name": "Çaykur Rizespor"
+    },
+    {
+      "id": "cheshunt-infobox",
+      "name": "Cheshunt"
+    },
+    {
+      "id": "mc-oran-infobox",
+      "name": "MC Oran"
+    },
+    {
+      "id": "farense-infobox",
+      "name": "Farense"
+    },
+    {
+      "id": "sochaux-b-infobox",
+      "name": "Sochaux B"
     }
   ]
 }

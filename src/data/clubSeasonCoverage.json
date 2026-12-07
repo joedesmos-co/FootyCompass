@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:25:53.158Z",
+  "generatedAt": "2026-12-06T23:27:37.817Z",
   "source": {
     "name": "OpenFootball football.json",
     "license": "CC0 1.0 / public domain"
@@ -119,6 +119,12 @@
       "firstSeason": "2010-11",
       "lastSeason": "2025-26"
     },
+    "wolves": {
+      "seasons": 14,
+      "completeSeasons": 13,
+      "firstSeason": "2010-11",
+      "lastSeason": "2025-26"
+    },
     "barcelona": {
       "seasons": 14,
       "completeSeasons": 12,
@@ -174,9 +180,9 @@
       "lastSeason": "2025-26"
     },
     "espanyol-de-barcelona": {
-      "seasons": 4,
-      "completeSeasons": 2,
-      "firstSeason": "2021-22",
+      "seasons": 13,
+      "completeSeasons": 11,
+      "firstSeason": "2012-13",
       "lastSeason": "2025-26"
     },
     "sevilla": {
@@ -186,9 +192,9 @@
       "lastSeason": "2025-26"
     },
     "alaves": {
-      "seasons": 5,
-      "completeSeasons": 3,
-      "firstSeason": "2020-21",
+      "seasons": 12,
+      "completeSeasons": 10,
+      "firstSeason": "2013-14",
       "lastSeason": "2025-26"
     },
     "elche": {
@@ -245,7 +251,7 @@
       "firstSeason": "2010-11",
       "lastSeason": "2025-26"
     },
-    "hoffenheim-q15849946": {
+    "tsg-hoffenheim-infobox": {
       "seasons": 6,
       "completeSeasons": 5,
       "firstSeason": "2020-21",
@@ -468,9 +474,9 @@
       "lastSeason": "2025-26"
     },
     "strasbourg": {
-      "seasons": 3,
-      "completeSeasons": 2,
-      "firstSeason": "2023-24",
+      "seasons": 10,
+      "completeSeasons": 8,
+      "firstSeason": "2016-17",
       "lastSeason": "2025-26"
     },
     "toulouse": {
@@ -539,6 +545,12 @@
       "firstSeason": "2018-19",
       "lastSeason": "2025-26"
     },
+    "nec-infobox": {
+      "seasons": 3,
+      "completeSeasons": 2,
+      "firstSeason": "2023-24",
+      "lastSeason": "2025-26"
+    },
     "ajax": {
       "seasons": 8,
       "completeSeasons": 6,
@@ -569,7 +581,19 @@
       "firstSeason": "2019-20",
       "lastSeason": "2025-26"
     },
-    "volendam-infobox": {
+    "go-ahead-eagles-infobox": {
+      "seasons": 5,
+      "completeSeasons": 4,
+      "firstSeason": "2021-22",
+      "lastSeason": "2025-26"
+    },
+    "pec-zwolle-infobox": {
+      "seasons": 7,
+      "completeSeasons": 5,
+      "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
+    "volendam": {
       "seasons": 3,
       "completeSeasons": 2,
       "firstSeason": "2022-23",
@@ -605,9 +629,21 @@
       "firstSeason": "2019-20",
       "lastSeason": "2025-26"
     },
+    "gil-vicente-infobox": {
+      "seasons": 7,
+      "completeSeasons": 6,
+      "firstSeason": "2019-20",
+      "lastSeason": "2025-26"
+    },
     "vitoria-guimaraes": {
       "seasons": 8,
       "completeSeasons": 7,
+      "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
+    "c-d-santa-clara": {
+      "seasons": 7,
+      "completeSeasons": 6,
       "firstSeason": "2018-19",
       "lastSeason": "2025-26"
     },
@@ -615,6 +651,12 @@
       "seasons": 7,
       "completeSeasons": 6,
       "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
+    "casa-pia-infobox": {
+      "seasons": 4,
+      "completeSeasons": 3,
+      "firstSeason": "2022-23",
       "lastSeason": "2025-26"
     },
     "heart-of-midlothian": {
@@ -677,6 +719,12 @@
       "firstSeason": "2018-19",
       "lastSeason": "2025-26"
     },
+    "fenerbahce-infobox": {
+      "seasons": 5,
+      "completeSeasons": 2,
+      "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
     "trabzonspor": {
       "seasons": 5,
       "completeSeasons": 2,
@@ -705,6 +753,24 @@
       "seasons": 5,
       "completeSeasons": 2,
       "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
+    "istanbul-basaksehir-f-k": {
+      "seasons": 5,
+      "completeSeasons": 2,
+      "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
+    "caykur-rizespor-infobox": {
+      "seasons": 5,
+      "completeSeasons": 2,
+      "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
+    "eyupspor-infobox": {
+      "seasons": 2,
+      "completeSeasons": 0,
+      "firstSeason": "2024-25",
       "lastSeason": "2025-26"
     },
     "coventry-city": {
@@ -845,9 +911,15 @@
       "firstSeason": "2010-11",
       "lastSeason": "2025-26"
     },
-    "racing-santander-infobox": {
+    "racing-de-santander": {
       "seasons": 5,
       "completeSeasons": 3,
+      "firstSeason": "2012-13",
+      "lastSeason": "2025-26"
+    },
+    "deportivo-la-coruna-infobox": {
+      "seasons": 10,
+      "completeSeasons": 8,
       "firstSeason": "2012-13",
       "lastSeason": "2025-26"
     },
@@ -881,6 +953,12 @@
       "firstSeason": "2012-13",
       "lastSeason": "2025-26"
     },
+    "cadiz-infobox": {
+      "seasons": 10,
+      "completeSeasons": 8,
+      "firstSeason": "2016-17",
+      "lastSeason": "2025-26"
+    },
     "castellon": {
       "seasons": 3,
       "completeSeasons": 1,
@@ -893,16 +971,10 @@
       "firstSeason": "2012-13",
       "lastSeason": "2025-26"
     },
-    "andorra-infobox": {
+    "andorra": {
       "seasons": 1,
       "completeSeasons": 0,
       "firstSeason": "2025-26",
-      "lastSeason": "2025-26"
-    },
-    "albacete-infobox": {
-      "seasons": 8,
-      "completeSeasons": 6,
-      "firstSeason": "2014-15",
       "lastSeason": "2025-26"
     },
     "leganes": {
@@ -1013,6 +1085,12 @@
       "firstSeason": "2012-13",
       "lastSeason": "2025-26"
     },
+    "eintracht-braunschweig-infobox": {
+      "seasons": 11,
+      "completeSeasons": 10,
+      "firstSeason": "2012-13",
+      "lastSeason": "2025-26"
+    },
     "spvgg-greuther-furth": {
       "seasons": 13,
       "completeSeasons": 12,
@@ -1023,6 +1101,12 @@
       "seasons": 8,
       "completeSeasons": 7,
       "firstSeason": "2012-13",
+      "lastSeason": "2025-26"
+    },
+    "1-fc-magdeburg-infobox": {
+      "seasons": 5,
+      "completeSeasons": 4,
+      "firstSeason": "2018-19",
       "lastSeason": "2025-26"
     },
     "venezia": {
@@ -1055,6 +1139,12 @@
       "firstSeason": "2013-14",
       "lastSeason": "2025-26"
     },
+    "juve-stabia-infobox": {
+      "seasons": 4,
+      "completeSeasons": 0,
+      "firstSeason": "2013-14",
+      "lastSeason": "2025-26"
+    },
     "padova": {
       "seasons": 3,
       "completeSeasons": 0,
@@ -1083,6 +1173,12 @@
       "seasons": 10,
       "completeSeasons": 8,
       "firstSeason": "2014-15",
+      "lastSeason": "2025-26"
+    },
+    "pau-infobox": {
+      "seasons": 3,
+      "completeSeasons": 2,
+      "firstSeason": "2020-21",
       "lastSeason": "2025-26"
     },
     "le-mans": {
@@ -1151,28 +1247,10 @@
       "firstSeason": "2010-11",
       "lastSeason": "2025-26"
     },
-    "rapid-wien-infobox": {
-      "seasons": 16,
-      "completeSeasons": 0,
-      "firstSeason": "2010-11",
-      "lastSeason": "2025-26"
-    },
-    "sturm-graz-infobox": {
-      "seasons": 16,
-      "completeSeasons": 0,
-      "firstSeason": "2010-11",
-      "lastSeason": "2025-26"
-    },
-    "wolfsberger-ac-infobox": {
+    "wolfsberger-infobox": {
       "seasons": 14,
       "completeSeasons": 0,
       "firstSeason": "2012-13",
-      "lastSeason": "2025-26"
-    },
-    "austria-wien-infobox": {
-      "seasons": 16,
-      "completeSeasons": 0,
-      "firstSeason": "2010-11",
       "lastSeason": "2025-26"
     },
     "lask-infobox": {
@@ -1193,10 +1271,22 @@
       "firstSeason": "2010-11",
       "lastSeason": "2025-26"
     },
+    "wsg-tirol-infobox": {
+      "seasons": 7,
+      "completeSeasons": 0,
+      "firstSeason": "2019-20",
+      "lastSeason": "2025-26"
+    },
     "grazer-ak-infobox": {
       "seasons": 4,
       "completeSeasons": 2,
       "firstSeason": "2019-20",
+      "lastSeason": "2025-26"
+    },
+    "r-anderlecht": {
+      "seasons": 5,
+      "completeSeasons": 0,
+      "firstSeason": "2018-19",
       "lastSeason": "2025-26"
     },
     "kaa-gent": {
@@ -1212,6 +1302,12 @@
       "lastSeason": "2025-26"
     },
     "standard-liege": {
+      "seasons": 5,
+      "completeSeasons": 0,
+      "firstSeason": "2018-19",
+      "lastSeason": "2025-26"
+    },
+    "cercle-brugge-k": {
       "seasons": 5,
       "completeSeasons": 0,
       "firstSeason": "2018-19",
@@ -1523,17 +1619,23 @@
       "firstSeason": "2014-15",
       "lastSeason": "2025-26"
     },
-    "austria-wien-ii-infobox": {
-      "seasons": 4,
-      "completeSeasons": 3,
-      "firstSeason": "2018-19",
-      "lastSeason": "2025-26"
-    },
-    "liefering-infobox": {
+    "liefering": {
       "seasons": 10,
       "completeSeasons": 4,
       "firstSeason": "2013-14",
       "lastSeason": "2025-26"
+    },
+    "rkc-waalwijk-infobox": {
+      "seasons": 6,
+      "completeSeasons": 5,
+      "firstSeason": "2019-20",
+      "lastSeason": "2024-25"
+    },
+    "farense-infobox": {
+      "seasons": 3,
+      "completeSeasons": 3,
+      "firstSeason": "2020-21",
+      "lastSeason": "2024-25"
     },
     "boavista": {
       "seasons": 7,
@@ -1595,6 +1697,12 @@
       "firstSeason": "2024-25",
       "lastSeason": "2024-25"
     },
+    "c-d-tenerife": {
+      "seasons": 9,
+      "completeSeasons": 8,
+      "firstSeason": "2013-14",
+      "lastSeason": "2024-25"
+    },
     "racing-club-de-ferrol": {
       "seasons": 1,
       "completeSeasons": 0,
@@ -1605,6 +1713,12 @@
       "seasons": 2,
       "completeSeasons": 1,
       "firstSeason": "2020-21",
+      "lastSeason": "2024-25"
+    },
+    "jahn-regensburg-infobox": {
+      "seasons": 8,
+      "completeSeasons": 8,
+      "firstSeason": "2012-13",
       "lastSeason": "2024-25"
     },
     "brescia": {
@@ -1679,7 +1793,19 @@
       "firstSeason": "2024-25",
       "lastSeason": "2024-25"
     },
+    "mc-oran-infobox": {
+      "seasons": 1,
+      "completeSeasons": 0,
+      "firstSeason": "2024-25",
+      "lastSeason": "2024-25"
+    },
     "al-ahly": {
+      "seasons": 1,
+      "completeSeasons": 0,
+      "firstSeason": "2024-25",
+      "lastSeason": "2024-25"
+    },
+    "future-infobox": {
       "seasons": 1,
       "completeSeasons": 0,
       "firstSeason": "2024-25",
@@ -1697,6 +1823,12 @@
       "firstSeason": "2023-24",
       "lastSeason": "2023-24"
     },
+    "portimonense-infobox": {
+      "seasons": 6,
+      "completeSeasons": 6,
+      "firstSeason": "2018-19",
+      "lastSeason": "2023-24"
+    },
     "st-pauli": {
       "seasons": 13,
       "completeSeasons": 13,
@@ -1709,11 +1841,23 @@
       "firstSeason": "2019-20",
       "lastSeason": "2023-24"
     },
+    "hansa-rostock-infobox": {
+      "seasons": 3,
+      "completeSeasons": 3,
+      "firstSeason": "2021-22",
+      "lastSeason": "2023-24"
+    },
     "osnabruck": {
       "seasons": 3,
       "completeSeasons": 3,
       "firstSeason": "2019-20",
       "lastSeason": "2023-24"
+    },
+    "r-c-lens": {
+      "seasons": 9,
+      "completeSeasons": 8,
+      "firstSeason": "2014-15",
+      "lastSeason": "2022-23"
     },
     "rennes": {
       "seasons": 9,
@@ -1731,6 +1875,12 @@
       "seasons": 4,
       "completeSeasons": 3,
       "firstSeason": "2019-20",
+      "lastSeason": "2022-23"
+    },
+    "vitesse-infobox": {
+      "seasons": 5,
+      "completeSeasons": 4,
+      "firstSeason": "2018-19",
       "lastSeason": "2022-23"
     },
     "emmen": {
@@ -1757,6 +1907,12 @@
       "firstSeason": "2018-19",
       "lastSeason": "2022-23"
     },
+    "c-s-maritimo": {
+      "seasons": 5,
+      "completeSeasons": 5,
+      "firstSeason": "2018-19",
+      "lastSeason": "2022-23"
+    },
     "sandhausen": {
       "seasons": 11,
       "completeSeasons": 11,
@@ -1767,6 +1923,12 @@
       "seasons": 8,
       "completeSeasons": 7,
       "firstSeason": "2014-15",
+      "lastSeason": "2021-22"
+    },
+    "erzgebirge-aue-infobox": {
+      "seasons": 9,
+      "completeSeasons": 9,
+      "firstSeason": "2012-13",
       "lastSeason": "2021-22"
     },
     "ingolstadt-04": {
@@ -1794,6 +1956,12 @@
       "lastSeason": "2020-21"
     },
     "ado-den-haag": {
+      "seasons": 3,
+      "completeSeasons": 2,
+      "firstSeason": "2018-19",
+      "lastSeason": "2020-21"
+    },
+    "yeni-malatyaspor-infobox": {
       "seasons": 3,
       "completeSeasons": 2,
       "firstSeason": "2018-19",
@@ -1853,6 +2021,12 @@
       "firstSeason": "2019-20",
       "lastSeason": "2020-21"
     },
+    "sochaux-infobox": {
+      "seasons": 7,
+      "completeSeasons": 6,
+      "firstSeason": "2014-15",
+      "lastSeason": "2020-21"
+    },
     "valenciennes": {
       "seasons": 7,
       "completeSeasons": 6,
@@ -1901,7 +2075,19 @@
       "firstSeason": "2010-11",
       "lastSeason": "2020-21"
     },
+    "wacker-innsbruck-infobox": {
+      "seasons": 11,
+      "completeSeasons": 2,
+      "firstSeason": "2010-11",
+      "lastSeason": "2020-21"
+    },
     "juniors-oo": {
+      "seasons": 3,
+      "completeSeasons": 3,
+      "firstSeason": "2018-19",
+      "lastSeason": "2020-21"
+    },
+    "vorwarts-steyr": {
       "seasons": 3,
       "completeSeasons": 3,
       "firstSeason": "2018-19",
@@ -1925,13 +2111,19 @@
       "firstSeason": "2010-11",
       "lastSeason": "2019-20"
     },
+    "de-graafschap-infobox": {
+      "seasons": 1,
+      "completeSeasons": 1,
+      "firstSeason": "2018-19",
+      "lastSeason": "2018-19"
+    },
     "bursaspor": {
       "seasons": 1,
       "completeSeasons": 1,
       "firstSeason": "2018-19",
       "lastSeason": "2018-19"
     },
-    "rayo-majadahonda-infobox": {
+    "rayo-majadahonda": {
       "seasons": 1,
       "completeSeasons": 1,
       "firstSeason": "2018-19",
@@ -1965,6 +2157,12 @@
       "seasons": 4,
       "completeSeasons": 0,
       "firstSeason": "2013-14",
+      "lastSeason": "2017-18"
+    },
+    "pro-vercelli-infobox": {
+      "seasons": 4,
+      "completeSeasons": 0,
+      "firstSeason": "2014-15",
       "lastSeason": "2017-18"
     },
     "ternana": {
@@ -2033,6 +2231,18 @@
       "firstSeason": "2012-13",
       "lastSeason": "2014-15"
     },
+    "avellino-infobox": {
+      "seasons": 2,
+      "completeSeasons": 0,
+      "firstSeason": "2013-14",
+      "lastSeason": "2014-15"
+    },
+    "catania-infobox": {
+      "seasons": 2,
+      "completeSeasons": 1,
+      "firstSeason": "2013-14",
+      "lastSeason": "2014-15"
+    },
     "real-murcia": {
       "seasons": 2,
       "completeSeasons": 2,
@@ -2056,6 +2266,12 @@
       "completeSeasons": 4,
       "firstSeason": "2010-11",
       "lastSeason": "2013-14"
+    },
+    "c-d-guadalajara": {
+      "seasons": 1,
+      "completeSeasons": 1,
+      "firstSeason": "2012-13",
+      "lastSeason": "2012-13"
     },
     "aldershot-town": {
       "seasons": 3,

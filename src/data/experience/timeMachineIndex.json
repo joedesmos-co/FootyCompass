@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:56:38.592Z",
+  "generatedAt": "2026-12-07T00:14:59.861Z",
   "clubs": {
     "arsenal": {
       "id": "arsenal",
@@ -134,6 +134,13 @@
       "country": "United Kingdom",
       "seasons": 16
     },
+    "wolves": {
+      "id": "wolves",
+      "name": "Wolves",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "seasons": 14
+    },
     "barcelona": {
       "id": "barcelona",
       "name": "Barcelona",
@@ -202,7 +209,7 @@
       "name": "RCD Espanyol de Barcelona",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 4
+      "seasons": 13
     },
     "sevilla": {
       "id": "sevilla",
@@ -216,7 +223,7 @@
       "name": "Alavés",
       "leagueName": "La Liga",
       "country": "Spain",
-      "seasons": 5
+      "seasons": 12
     },
     "elche": {
       "id": "elche",
@@ -281,11 +288,11 @@
       "country": "Germany",
       "seasons": 16
     },
-    "hoffenheim-q15849946": {
-      "id": "hoffenheim-q15849946",
-      "name": "Hoffenheim (women)",
-      "leagueName": "Frauen-Bundesliga",
-      "country": "Germany",
+    "tsg-hoffenheim-infobox": {
+      "id": "tsg-hoffenheim-infobox",
+      "name": "TSG Hoffenheim",
+      "leagueName": null,
+      "country": null,
       "seasons": 6
     },
     "bayer-leverkusen": {
@@ -545,7 +552,7 @@
       "name": "Strasbourg",
       "leagueName": "Ligue 1",
       "country": "France",
-      "seasons": 3
+      "seasons": 10
     },
     "toulouse": {
       "id": "toulouse",
@@ -624,6 +631,13 @@
       "country": "Netherlands",
       "seasons": 8
     },
+    "nec-infobox": {
+      "id": "nec-infobox",
+      "name": "NEC",
+      "leagueName": null,
+      "country": null,
+      "seasons": 3
+    },
     "ajax": {
       "id": "ajax",
       "name": "Ajax",
@@ -659,11 +673,25 @@
       "country": "Netherlands",
       "seasons": 7
     },
-    "volendam-infobox": {
-      "id": "volendam-infobox",
-      "name": "Volendam",
+    "go-ahead-eagles-infobox": {
+      "id": "go-ahead-eagles-infobox",
+      "name": "Go Ahead Eagles",
       "leagueName": null,
       "country": null,
+      "seasons": 5
+    },
+    "pec-zwolle-infobox": {
+      "id": "pec-zwolle-infobox",
+      "name": "PEC Zwolle",
+      "leagueName": null,
+      "country": null,
+      "seasons": 7
+    },
+    "volendam": {
+      "id": "volendam",
+      "name": "FC Volendam",
+      "leagueName": "Eerste Divisie",
+      "country": "Netherlands",
       "seasons": 3
     },
     "nac-breda": {
@@ -701,6 +729,13 @@
       "country": "Portugal",
       "seasons": 7
     },
+    "gil-vicente-infobox": {
+      "id": "gil-vicente-infobox",
+      "name": "Gil Vicente",
+      "leagueName": null,
+      "country": null,
+      "seasons": 7
+    },
     "vitoria-guimaraes": {
       "id": "vitoria-guimaraes",
       "name": "Vitória de Guimarães",
@@ -708,12 +743,26 @@
       "country": "Portugal",
       "seasons": 8
     },
+    "c-d-santa-clara": {
+      "id": "c-d-santa-clara",
+      "name": "C.D. Santa Clara",
+      "leagueName": "Primeira Liga",
+      "country": "Portugal",
+      "seasons": 7
+    },
     "rio-ave": {
       "id": "rio-ave",
       "name": "Rio Ave",
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "seasons": 7
+    },
+    "casa-pia-infobox": {
+      "id": "casa-pia-infobox",
+      "name": "Casa Pia",
+      "leagueName": null,
+      "country": null,
+      "seasons": 4
     },
     "heart-of-midlothian": {
       "id": "heart-of-midlothian",
@@ -785,6 +834,13 @@
       "country": "Turkey",
       "seasons": 5
     },
+    "fenerbahce-infobox": {
+      "id": "fenerbahce-infobox",
+      "name": "Fenerbahçe",
+      "leagueName": null,
+      "country": null,
+      "seasons": 5
+    },
     "trabzonspor": {
       "id": "trabzonspor",
       "name": "Trabzonspor",
@@ -819,6 +875,27 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "seasons": 5
+    },
+    "istanbul-basaksehir-f-k": {
+      "id": "istanbul-basaksehir-f-k",
+      "name": "İstanbul Başakşehir F.K.",
+      "leagueName": "Süper Lig",
+      "country": "Turkey",
+      "seasons": 5
+    },
+    "caykur-rizespor-infobox": {
+      "id": "caykur-rizespor-infobox",
+      "name": "Çaykur Rizespor",
+      "leagueName": null,
+      "country": null,
+      "seasons": 5
+    },
+    "eyupspor-infobox": {
+      "id": "eyupspor-infobox",
+      "name": "Eyüpspor",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
     },
     "coventry-city": {
       "id": "coventry-city",
@@ -981,12 +1058,19 @@
       "country": "United Kingdom",
       "seasons": 12
     },
-    "racing-santander-infobox": {
-      "id": "racing-santander-infobox",
-      "name": "Racing Santander",
+    "racing-de-santander": {
+      "id": "racing-de-santander",
+      "name": "Racing de Santander",
+      "leagueName": "Segunda División B",
+      "country": "Spain",
+      "seasons": 5
+    },
+    "deportivo-la-coruna-infobox": {
+      "id": "deportivo-la-coruna-infobox",
+      "name": "Deportivo La Coruña",
       "leagueName": null,
       "country": null,
-      "seasons": 5
+      "seasons": 10
     },
     "burgos": {
       "id": "burgos",
@@ -1023,6 +1107,13 @@
       "country": "Spain",
       "seasons": 12
     },
+    "cadiz-infobox": {
+      "id": "cadiz-infobox",
+      "name": "Cádiz",
+      "leagueName": null,
+      "country": null,
+      "seasons": 10
+    },
     "castellon": {
       "id": "castellon",
       "name": "CD Castellón",
@@ -1037,19 +1128,12 @@
       "country": "Spain",
       "seasons": 11
     },
-    "andorra-infobox": {
-      "id": "andorra-infobox",
-      "name": "Andorra",
-      "leagueName": null,
-      "country": null,
+    "andorra": {
+      "id": "andorra",
+      "name": "FC Andorra",
+      "leagueName": "Primera Catalana",
+      "country": "Andorra",
       "seasons": 1
-    },
-    "albacete-infobox": {
-      "id": "albacete-infobox",
-      "name": "Albacete",
-      "leagueName": null,
-      "country": null,
-      "seasons": 8
     },
     "leganes": {
       "id": "leganes",
@@ -1177,6 +1261,13 @@
       "country": "Germany",
       "seasons": 14
     },
+    "eintracht-braunschweig-infobox": {
+      "id": "eintracht-braunschweig-infobox",
+      "name": "Eintracht Braunschweig",
+      "leagueName": null,
+      "country": null,
+      "seasons": 11
+    },
     "spvgg-greuther-furth": {
       "id": "spvgg-greuther-furth",
       "name": "SpVgg Greuther Fürth",
@@ -1190,6 +1281,13 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "seasons": 8
+    },
+    "1-fc-magdeburg-infobox": {
+      "id": "1-fc-magdeburg-infobox",
+      "name": "1. FC Magdeburg",
+      "leagueName": null,
+      "country": null,
+      "seasons": 5
     },
     "venezia": {
       "id": "venezia",
@@ -1226,6 +1324,13 @@
       "country": "Italy",
       "seasons": 5
     },
+    "juve-stabia-infobox": {
+      "id": "juve-stabia-infobox",
+      "name": "Juve Stabia",
+      "leagueName": null,
+      "country": null,
+      "seasons": 4
+    },
     "padova": {
       "id": "padova",
       "name": "Calcio Padova",
@@ -1260,6 +1365,13 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "seasons": 10
+    },
+    "pau-infobox": {
+      "id": "pau-infobox",
+      "name": "Pau",
+      "leagueName": null,
+      "country": null,
+      "seasons": 3
     },
     "le-mans": {
       "id": "le-mans",
@@ -1338,33 +1450,12 @@
       "country": "Austria",
       "seasons": 16
     },
-    "rapid-wien-infobox": {
-      "id": "rapid-wien-infobox",
-      "name": "Rapid Wien",
-      "leagueName": null,
-      "country": null,
-      "seasons": 16
-    },
-    "sturm-graz-infobox": {
-      "id": "sturm-graz-infobox",
-      "name": "Sturm Graz",
-      "leagueName": null,
-      "country": null,
-      "seasons": 16
-    },
-    "wolfsberger-ac-infobox": {
-      "id": "wolfsberger-ac-infobox",
-      "name": "Wolfsberger AC",
+    "wolfsberger-infobox": {
+      "id": "wolfsberger-infobox",
+      "name": "Wolfsberger",
       "leagueName": null,
       "country": null,
       "seasons": 14
-    },
-    "austria-wien-infobox": {
-      "id": "austria-wien-infobox",
-      "name": "Austria Wien",
-      "leagueName": null,
-      "country": null,
-      "seasons": 16
     },
     "lask-infobox": {
       "id": "lask-infobox",
@@ -1387,12 +1478,26 @@
       "country": "Austria",
       "seasons": 15
     },
+    "wsg-tirol-infobox": {
+      "id": "wsg-tirol-infobox",
+      "name": "WSG Tirol",
+      "leagueName": null,
+      "country": null,
+      "seasons": 7
+    },
     "grazer-ak-infobox": {
       "id": "grazer-ak-infobox",
       "name": "Grazer AK",
       "leagueName": null,
       "country": null,
       "seasons": 4
+    },
+    "r-anderlecht": {
+      "id": "r-anderlecht",
+      "name": "R.S.C. Anderlecht",
+      "leagueName": "Belgian Pro League",
+      "country": "Belgium",
+      "seasons": 5
     },
     "kaa-gent": {
       "id": "kaa-gent",
@@ -1411,6 +1516,13 @@
     "standard-liege": {
       "id": "standard-liege",
       "name": "Standard Liège",
+      "leagueName": "Belgian Pro League",
+      "country": "Belgium",
+      "seasons": 5
+    },
+    "cercle-brugge-k": {
+      "id": "cercle-brugge-k",
+      "name": "Cercle Brugge K.S.V.",
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "seasons": 5
@@ -1772,19 +1884,26 @@
       "country": "Austria",
       "seasons": 9
     },
-    "austria-wien-ii-infobox": {
-      "id": "austria-wien-ii-infobox",
-      "name": "Austria Wien II",
-      "leagueName": null,
-      "country": null,
-      "seasons": 4
-    },
-    "liefering-infobox": {
-      "id": "liefering-infobox",
-      "name": "Liefering",
-      "leagueName": null,
-      "country": null,
+    "liefering": {
+      "id": "liefering",
+      "name": "FC Liefering",
+      "leagueName": "Austrian Football Second League",
+      "country": "Austria",
       "seasons": 10
+    },
+    "rkc-waalwijk-infobox": {
+      "id": "rkc-waalwijk-infobox",
+      "name": "RKC Waalwijk",
+      "leagueName": null,
+      "country": null,
+      "seasons": 6
+    },
+    "farense-infobox": {
+      "id": "farense-infobox",
+      "name": "Farense",
+      "leagueName": null,
+      "country": null,
+      "seasons": 3
     },
     "boavista": {
       "id": "boavista",
@@ -1856,6 +1975,13 @@
       "country": "Spain",
       "seasons": 1
     },
+    "c-d-tenerife": {
+      "id": "c-d-tenerife",
+      "name": "C.D. Tenerife",
+      "leagueName": "LaLiga 2",
+      "country": "Spain",
+      "seasons": 9
+    },
     "racing-club-de-ferrol": {
       "id": "racing-club-de-ferrol",
       "name": "Racing Club de Ferrol",
@@ -1869,6 +1995,13 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "seasons": 2
+    },
+    "jahn-regensburg-infobox": {
+      "id": "jahn-regensburg-infobox",
+      "name": "Jahn Regensburg",
+      "leagueName": null,
+      "country": null,
+      "seasons": 8
     },
     "brescia": {
       "id": "brescia",
@@ -1954,11 +2087,25 @@
       "country": "Algeria",
       "seasons": 1
     },
+    "mc-oran-infobox": {
+      "id": "mc-oran-infobox",
+      "name": "MC Oran",
+      "leagueName": null,
+      "country": null,
+      "seasons": 1
+    },
     "al-ahly": {
       "id": "al-ahly",
       "name": "Al Ahly SC",
       "leagueName": "Egyptian Premier League",
       "country": "Egypt",
+      "seasons": 1
+    },
+    "future-infobox": {
+      "id": "future-infobox",
+      "name": "Future",
+      "leagueName": null,
+      "country": null,
       "seasons": 1
     },
     "fus-de-rabat": {
@@ -1975,6 +2122,13 @@
       "country": "Netherlands",
       "seasons": 1
     },
+    "portimonense-infobox": {
+      "id": "portimonense-infobox",
+      "name": "Portimonense",
+      "leagueName": null,
+      "country": null,
+      "seasons": 6
+    },
     "st-pauli": {
       "id": "st-pauli",
       "name": "St. Pauli",
@@ -1989,12 +2143,26 @@
       "country": "Germany",
       "seasons": 2
     },
+    "hansa-rostock-infobox": {
+      "id": "hansa-rostock-infobox",
+      "name": "Hansa Rostock",
+      "leagueName": null,
+      "country": null,
+      "seasons": 3
+    },
     "osnabruck": {
       "id": "osnabruck",
       "name": "VfL Osnabrück",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "seasons": 3
+    },
+    "r-c-lens": {
+      "id": "r-c-lens",
+      "name": "R.C. Lens",
+      "leagueName": "Ligue 2",
+      "country": "France",
+      "seasons": 9
     },
     "rennes": {
       "id": "rennes",
@@ -2016,6 +2184,13 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "seasons": 4
+    },
+    "vitesse-infobox": {
+      "id": "vitesse-infobox",
+      "name": "Vitesse",
+      "leagueName": null,
+      "country": null,
+      "seasons": 5
     },
     "emmen": {
       "id": "emmen",
@@ -2045,6 +2220,13 @@
       "country": "Portugal",
       "seasons": 5
     },
+    "c-s-maritimo": {
+      "id": "c-s-maritimo",
+      "name": "C.S. Marítimo",
+      "leagueName": "Primeira Liga",
+      "country": "Portugal",
+      "seasons": 5
+    },
     "sandhausen": {
       "id": "sandhausen",
       "name": "SV Sandhausen",
@@ -2058,6 +2240,13 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "seasons": 8
+    },
+    "erzgebirge-aue-infobox": {
+      "id": "erzgebirge-aue-infobox",
+      "name": "Erzgebirge Aue",
+      "leagueName": null,
+      "country": null,
+      "seasons": 9
     },
     "ingolstadt-04": {
       "id": "ingolstadt-04",
@@ -2092,6 +2281,13 @@
       "name": "ADO Den Haag",
       "leagueName": "Eredivisie",
       "country": "Netherlands",
+      "seasons": 3
+    },
+    "yeni-malatyaspor-infobox": {
+      "id": "yeni-malatyaspor-infobox",
+      "name": "Yeni Malatyaspor",
+      "leagueName": null,
+      "country": null,
       "seasons": 3
     },
     "mke-ankaragucu": {
@@ -2157,6 +2353,13 @@
       "country": "Italy",
       "seasons": 2
     },
+    "sochaux-infobox": {
+      "id": "sochaux-infobox",
+      "name": "Sochaux",
+      "leagueName": null,
+      "country": null,
+      "seasons": 7
+    },
     "valenciennes": {
       "id": "valenciennes",
       "name": "Valenciennes",
@@ -2213,10 +2416,24 @@
       "country": "United Kingdom",
       "seasons": 9
     },
+    "wacker-innsbruck-infobox": {
+      "id": "wacker-innsbruck-infobox",
+      "name": "Wacker Innsbruck",
+      "leagueName": null,
+      "country": null,
+      "seasons": 11
+    },
     "juniors-oo": {
       "id": "juniors-oo",
       "name": "FC Juniors OÖ",
       "leagueName": "Austrian Football Second League",
+      "country": "Austria",
+      "seasons": 3
+    },
+    "vorwarts-steyr": {
+      "id": "vorwarts-steyr",
+      "name": "SK Vorwärts Steyr",
+      "leagueName": "Austrian Regional League",
       "country": "Austria",
       "seasons": 3
     },
@@ -2241,6 +2458,13 @@
       "country": "Austria",
       "seasons": 10
     },
+    "de-graafschap-infobox": {
+      "id": "de-graafschap-infobox",
+      "name": "De Graafschap",
+      "leagueName": null,
+      "country": null,
+      "seasons": 1
+    },
     "bursaspor": {
       "id": "bursaspor",
       "name": "Bursaspor",
@@ -2248,11 +2472,11 @@
       "country": "Turkey",
       "seasons": 1
     },
-    "rayo-majadahonda-infobox": {
-      "id": "rayo-majadahonda-infobox",
-      "name": "Rayo Majadahonda",
-      "leagueName": null,
-      "country": null,
+    "rayo-majadahonda": {
+      "id": "rayo-majadahonda",
+      "name": "CF Rayo Majadahonda",
+      "leagueName": "Primera Federación",
+      "country": "Spain",
       "seasons": 1
     },
     "gimnastic-de-tarragona": {
@@ -2288,6 +2512,13 @@
       "name": "Novara",
       "leagueName": "Serie D",
       "country": "Italy",
+      "seasons": 4
+    },
+    "pro-vercelli-infobox": {
+      "id": "pro-vercelli-infobox",
+      "name": "Pro Vercelli",
+      "leagueName": null,
+      "country": null,
       "seasons": 4
     },
     "ternana": {
@@ -2367,6 +2598,20 @@
       "country": "Spain",
       "seasons": 3
     },
+    "avellino-infobox": {
+      "id": "avellino-infobox",
+      "name": "Avellino",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "catania-infobox": {
+      "id": "catania-infobox",
+      "name": "Catania",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
     "real-murcia": {
       "id": "real-murcia",
       "name": "Real Murcia",
@@ -2394,6 +2639,13 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "seasons": 4
+    },
+    "c-d-guadalajara": {
+      "id": "c-d-guadalajara",
+      "name": "C.D. Guadalajara",
+      "leagueName": "Liga MX",
+      "country": "Mexico",
+      "seasons": 1
     },
     "aldershot-town": {
       "id": "aldershot-town",

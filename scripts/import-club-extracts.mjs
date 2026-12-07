@@ -42,8 +42,8 @@ console.log('clubs with enwiki', candidates.length);
 let cache = {};
 if (fs.existsSync(CACHE)) { try { cache = JSON.parse(fs.readFileSync(CACHE, 'utf8')); } catch { cache = {}; } }
 const extracted = { ...(cache.extracted || {}) };
-const rejected = { ...(cache.rejected || {}) };
-for (const batch of chunks(candidates.filter((item) => !extracted[item.id] && !rejected[item.id]), 40)) {
+const rejected = {};
+for (const batch of chunks(candidates.filter((item) => !extracted[item.id] && !rejected[item.id]), 20)) {
   const url = new URL('https://en.wikipedia.org/w/api.php');
   url.searchParams.set('action', 'query');
   url.searchParams.set('format', 'json');
@@ -51,6 +51,7 @@ for (const batch of chunks(candidates.filter((item) => !extracted[item.id] && !r
   url.searchParams.set('exintro', '1');
   url.searchParams.set('explaintext', '1');
   url.searchParams.set('exchars', '1800');
+  url.searchParams.set('exlimit', 'max');
   url.searchParams.set('redirects', '1');
   url.searchParams.set('inprop', 'url');
   url.searchParams.set('titles', batch.map((item) => item.title).join('|'));

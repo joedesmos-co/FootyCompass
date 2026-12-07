@@ -25,7 +25,12 @@ async function preloadInitialRoute() {
       }
       return page;
     }
-    if (path.startsWith('/clubs/')) return await import('./pages/ClubPage.jsx');
+    if (path.startsWith('/clubs/')) {
+      const clubId = decodeURIComponent(path.split('/')[2] || '');
+      const page = await import('./pages/ClubPage.jsx');
+      if (clubId) await import('./lib/clubProfileData.js').then((module) => module.preloadClubProfile(clubId));
+      return page;
+    }
     if (path === '/explore/players') return await import('./pages/PlayersPage.jsx');
     if (path === '/explore/clubs') return await import('./pages/ClubsPage.jsx');
     if (path === '/explore/leagues' || path.startsWith('/leagues/')) return await import('./pages/LeaguePage.jsx');

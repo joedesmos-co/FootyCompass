@@ -1,0 +1,172 @@
+{
+  "generatedAt": "2026-12-06T23:44:03.818Z",
+  "total": 15,
+  "covered": 15,
+  "rows": [
+    {
+      "id": "leicester-2015-16",
+      "clubId": "leicester-city",
+      "season": "2015-16",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "barcelona-2014-15",
+      "clubId": "barcelona",
+      "season": "2014-15",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/es.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "atletico-2013-14",
+      "clubId": "atletico-madrid",
+      "season": "2013-14",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2013-14/es.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "manchester-city-2011-12",
+      "clubId": "manchester-city",
+      "season": "2011-12",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2011-12/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "chelsea-2016-17",
+      "clubId": "chelsea",
+      "season": "2016-17",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "manchester-city-2017-18",
+      "clubId": "manchester-city",
+      "season": "2017-18",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "liverpool-2019-20",
+      "clubId": "liverpool",
+      "season": "2019-20",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "barcelona-2015-16",
+      "clubId": "barcelona",
+      "season": "2015-16",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/es.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "real-madrid-2016-17",
+      "clubId": "real-madrid",
+      "season": "2016-17",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2016-17/es.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "atletico-2020-21",
+      "clubId": "atletico-madrid",
+      "season": "2020-21",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2020-21/es.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "bayern-2019-20",
+      "clubId": "bayern-munich",
+      "season": "2019-20",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2019-20/de.1.json",
+      "seasonComplete": true,
+      "matches": 34,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "psg-2015-16",
+      "clubId": "paris-saint-germain",
+      "season": "2015-16",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2015-16/fr.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "juventus-2013-14",
+      "clubId": "juventus",
+      "season": "2013-14",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2013-14/it.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "dortmund-2011-12",
+      "clubId": "borussia-dortmund",
+      "season": "2011-12",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2011-12/de.1.json",
+      "seasonComplete": true,
+      "matches": 34,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "ajax-2018-19",
+      "clubId": "ajax",
+      "season": "2018-19",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/nl.1.json",
+      "seasonComplete": true,
+      "matches": 34,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    }
+  ]
+}

@@ -59,3 +59,18 @@ test('throttled first-paint interaction gives immediate feedback', async ({ page
   await page.getByRole('button', { name: /Search FootyCompass/i }).click();
   await expect(page.getByRole('dialog').or(page.locator('#hydration-status'))).toBeVisible({ timeout: 5000 });
 });
+
+test('a club profile loads one club shard and not the full football graph', async ({ page }) => {
+  const clubShards = [];
+  const fullGraphRequests = [];
+  page.on('request', (request) => {
+    const url = new URL(request.url());
+    if (url.pathname.startsWith('/data/profiles/clubs/')) clubShards.push(url.pathname);
+    if (url.pathname === '/data/football.json' || url.pathname.includes('football-data')) fullGraphRequests.push(url.pathname);
+  });
+  await page.goto('/clubs/barcelona');
+  await waitForApp(page);
+  await expect(page.getByRole('heading', { level: 1, name: /Barcelona/i })).toBeVisible();
+  expect(new Set(clubShards).size).toBeLessThanOrEqual(1);
+  expect(fullGraphRequests).toHaveLength(0);
+});

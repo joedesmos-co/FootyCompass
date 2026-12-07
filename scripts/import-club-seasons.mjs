@@ -77,7 +77,7 @@ for (const club of DATASET.clubs) {
 const ALIASES = {
   'manchester united': 'manchester-united',
   'manchester city': 'manchester-city',
-  'wolverhampton wanderers': 'wolverhampton-wanderers',
+  'wolverhampton wanderers': 'wolves',
   'brighton hove albion': 'brighton',
   'newcastle united': 'newcastle-united',
   'nottingham forest': 'nottingham-forest',
@@ -121,8 +121,34 @@ const ALIASES = {
   'stade rennais': 'rennes',
   'stade de reims': 'reims',
   'paris fc': 'paris-fc',
+  'ac ajaccio': 'ajaccio',
+  'ac perugia calcio': 'perugia',
+  'as nancy lorraine': 'nancy-lorraine',
+  'bologna fc': 'bologna-1909',
+  'bologna fc 1909': 'bologna-1909',
+  'cd alaves': 'alaves',
+  'cd guadalajara': 'c-d-guadalajara',
+  'cd santa clara': 'c-d-santa-clara',
+  'cd tenerife': 'c-d-tenerife',
+  'cf estrela da amadora': 'estrela-da-amadora',
+  'cs maritimo': 'c-s-maritimo',
+  'cercle brugge': 'cercle-brugge-k',
+  'club brugge kv': 'club-brugge-k-v',
+  'espanyol barcelona': 'espanyol-de-barcelona',
+  'fc annecy': 'annecy',
+  'fc arouca': 'arouca',
+  'fc crotone': 'crotone',
+  'fc lorient': 'lorient',
+  'pacos de ferreira': 'pacos-de-ferreira',
+  'rc lens': 'r-c-lens',
+  'rc strasbourg': 'strasbourg',
+  'rsc anderlecht': 'r-anderlecht',
+  'vorwarts steyr': 'vorwarts-steyr',
+  'wolverhampton wanderers fc': 'wolves',
+  'istanbul basaksehir': 'istanbul-basaksehir-f-k',
 };
 function resolveClub(teamName) {
+  if (/\b(b|ii|reserves?|u19|u21)$/i.test(String(teamName).trim())) return null;
   const key = normalize(teamName);
   if (ALIASES[key]) return DATASET.clubs.find((club) => club.id === ALIASES[key]) || null;
   return clubByKey.get(key) || null;

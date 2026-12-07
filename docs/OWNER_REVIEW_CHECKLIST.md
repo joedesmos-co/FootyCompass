@@ -2,7 +2,7 @@
 
 Campaign start: `193edd1`
 
-Previous committed checkpoint: `4580830`
+Previous committed checkpoint: `4bb5c10`
 
 Ending commit: recorded in the final campaign report  
 Status: **development checkpoint**; no owner approval, commercial clearance or launch readiness is claimed.
@@ -45,10 +45,10 @@ Check specifically:
 
 Current state:
 
-- 1,346 core players; 1,064 comprehensive; 1,338 with attributed source biographies.
-- 1,092 accepted portraits; 254 core players without one.
-- 1,204 clubs; 977 routable; 542 indexable; 539 substantive under the campaign definition; 500 under the stricter structured-data audit; 435 thin/noindex; 156 graph-only stubs and 227 clubs unrouted.
-- 60 verified current squads; 1,884 squad entries; 862 comprehensive players inside those squads.
+- 1,616 core players; 1,181 comprehensive; 1,614 with attributed source biographies.
+- 1,214 accepted portraits; 402 core players without one.
+- 1,397 clubs; 977 routable; 769 indexable; 764 substantive under the campaign definition; 688 under the stricter structured-data audit; 208 thin/noindex; 351 clubs without a verified QID and 420 clubs unrouted.
+- 60 verified current squads; 1,884 squad entries; 979 comprehensive players inside those squads.
 - 12 supported leagues.
 - 265 validated Connection Five puzzles; independent validator 0 errors.
 
@@ -74,14 +74,14 @@ The automated zoom-equivalent test covers 720×500. It is not a substitute for b
 
 ## 6. Remaining blockers
 
-1. **8 core players lack an attributed source biography; 254 lack a portrait; 55 lack any statistics source; 8 lack a dated senior spell.**
-2. **The 1,300 comprehensive target is blocked mainly by 254 missing free portraits.**
-3. **435 routable club profiles remain thin/noindex; 156 stub clubs are graph-only and 227 clubs are unrouted.**
-4. **500 clubs pass the strict audit (450 target exceeded); 539 meet the campaign definition against a 600 target (61 short).**
+1. **2 core players lack an attributed source biography; 402 lack a portrait; 83 lack any statistics source; 0 lack a dated senior spell.**
+2. **The 1,300 comprehensive target is blocked mainly by 402 missing free portraits.**
+3. **208 routable club profiles remain thin/noindex; 351 clubs lack a verified QID and 420 clubs are unrouted.**
+4. **688 clubs pass the strict audit (62 short of 750); 764 meet the campaign definition (target met).**
 5. **Official league/club data is not cleared for commercial redistribution.**
 6. **Sportmonks terms conflict** and API-Football does not grant publication rights.
-7. **The 63 portrait-only promoted players are still blocked by available free imagery**, not by missing career data.
-8. **Lighthouse performance is 93 home, 92 player and 89 club**; CLS is 0 on the tested surfaces. Manual screen-reader and field Core Web Vitals work remain.
+7. **Newly promoted players remain blocked mainly by available free imagery**, not by missing career data.
+8. **Local Lighthouse performance is 99 home, 100 player and 99 club**, with CLS 0 and 2.03 s club LCP; manual screen-reader and field Core Web Vitals work remain.
 9. Owner review of the three visual directions and five experiences is pending.
 10. No claim of owner acceptance or launch readiness.
 

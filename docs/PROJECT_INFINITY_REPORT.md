@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_CLUB_LEGENDS_REPORT.md`. Retained for history.
+
 # Project Infinity — completion report
 
 Starting commit: `22f3b7f`

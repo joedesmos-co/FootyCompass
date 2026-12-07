@@ -2,25 +2,35 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
-import PlayerPortrait from '../components/ui/PlayerPortrait.jsx';
-import stadiumPhotos from '../data/stadiumPhotos.json';
+import PlayerMark from '../components/ui/PlayerMark.jsx';
 import { getClubColors, getClubCode } from '../data/brand.js';
-import clubSeasons from '../data/clubSeasons.json';
-import clubSeasonCoverage from '../data/clubSeasonCoverage.json';
-import clubExtractIndex from '../data/clubExtractIndex.json';
 import { loadClubExtract } from '../lib/clubExtracts.js';
-import NotFoundPage from './NotFoundPage.jsx';
-import {
-  formatSpellRange,
-  getClub,
-  getClubPlayers,
-  getLeague,
-  roleLabel,
-} from '../lib/football.js';
-import { getClubGuide, clubGuides, rivalries } from '../content/articles.js';
-import { getFormerPlayers, getLegendsForClub, getSquadSource, getVerifiedSquad, squadCoverageLabel } from '../lib/squads.js';
+import { getCachedClubProfile, loadClubProfile } from '../lib/clubProfileData.js';
 import { getMyClubId, setMyClubId } from '../lib/myClub.js';
 import styles from '../styles/club.module.css';
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+function roleLabel(role) {
+  return { GK: 'Goalkeeper', DF: 'Defender', MF: 'Midfielder', FW: 'Forward' }[role] || 'Footballer';
+}
+
+function formatSpellRange(spell) {
+  if (!spell?.start) return spell?.end ? `– ${spell.end.slice(0, 4)}` : 'Dates not recorded';
+  const start = spell.startPrecision <= 9 ? spell.start.slice(0, 4) : `${MONTHS[Number(spell.start.slice(5, 7)) - 1]} ${spell.start.slice(0, 4)}`;
+  if (spell.ongoing) return `${start} – open-ended`;
+  if (!spell.end) return start;
+  const end = spell.endPrecision <= 9 ? spell.end.slice(0, 4) : `${MONTHS[Number(spell.end.slice(5, 7)) - 1]} ${spell.end.slice(0, 4)}`;
+  return start === end ? start : `${start} – ${end}`;
+}
+
+function ClubPortrait({ player, club, size = 'sm' }) {
+  const portrait = player?.portrait;
+  if (!portrait?.file) return <PlayerMark player={player} club={club} size={size === 'xs' ? 'sm' : size} />;
+  const thumbFile = portrait.file.replace('/images/players/', '/images/players/thumbs/').replace(/\.(png|jpe?g|webp)$/i, '.jpg');
+  const src = size === 'sm' || size === 'xs' ? thumbFile : portrait.file;
+  return <img className={styles.clubPortrait} src={src} alt={`${player.name} portrait`} loading="lazy" decoding="async" width={portrait.thumbWidth || undefined} height={portrait.thumbHeight || undefined} />;
+}
 
 const TABS = [
   { id: 'overview', label: 'Overview' },
@@ -52,35 +62,48 @@ function uniqueSeasons(honours) {
 
 export default function ClubPage() {
   const { id } = useParams();
-  const [searchParams] = useSearchParams();
-  const club = getClub(id);
-  if (!club) return <NotFoundPage />;
+  const [profile, setProfile] = useState(() => getCachedClubProfile(id));
+  const [loading, setLoading] = useState(() => !getCachedClubProfile(id));
 
+  useEffect(() => {
+    let alive = true;
+    if (!getCachedClubProfile(id)) setLoading(true);
+    loadClubProfile(id).then((value) => {
+      if (!alive) return;
+      setProfile(value);
+      setLoading(false);
+    });
+    return () => { alive = false; };
+  }, [id]);
+
+  if (loading || !profile) {
+    return (
+      <>
+        <Seo title="Club profile — FootyCompass" description="Club identity, players, honours and historical records." path={`/clubs/${id}`} noindex />
+        <div className={styles.page}><div className="container"><p className={styles.note}>Loading club record…</p></div></div>
+      </>
+    );
+  }
+  return <ClubProfileView profile={profile} />;
+}
+
+function ClubProfileView({ profile }) {
+  const [searchParams] = useSearchParams();
+  const { club, league, players, formerPlayers, currentSquad, legends, guide, guideCount, seasonRecords, seasonTotals, stadiumPhoto, stadiumWebp, stadiumWebp480, hasSourceHistory, indexable, roles } = profile;
+  const verifiedSquad = currentSquad;
+  const squadSource = currentSquad?.source || null;
+  const currentPlayers = currentSquad?.players || [];
   const initialTab = TABS.some((item) => item.id === searchParams.get('tab')) ? searchParams.get('tab') : 'overview';
   const [tab, setTab] = useState(initialTab);
   const [query, setQuery] = useState('');
   const [role, setRole] = useState('');
   const [era, setEra] = useState('');
   const [nationality, setNationality] = useState('');
-  const [squadView, setSquadView] = useState(() => (getVerifiedSquad(club.id) ? 'current' : 'former'));
+  const [squadView, setSquadView] = useState(() => (verifiedSquad ? 'current' : 'former'));
   const [isMyClub, setIsMyClub] = useState(() => getMyClubId() === club.id);
-  const league = getLeague(club.leagueId);
-  const players = getClubPlayers(club);
-  const verifiedSquad = getVerifiedSquad(club.id);
-  const squadSource = getSquadSource(club.id);
-  const formerPlayers = getFormerPlayers(club);
-  const legends = getLegendsForClub(club.id);
-  const currentPlayers = verifiedSquad?.players || [];
-  const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
-  const eras = [...new Set(formerPlayers.map((player) => player.spells.find((spell) => spell.clubId === club.id)?.start?.slice(0, 3) + '0').filter(Boolean))].sort().reverse();
-  const guide = getClubGuide(club.id);
   const [sourceHistory, setSourceHistory] = useState(null);
-  const sourceHistoryIndex = clubExtractIndex.clubs?.[club.id] || null;
-  const hasSourceHistory = Boolean(sourceHistoryIndex && sourceHistoryIndex.length >= 260);
-  const hasContext = Boolean(guide) || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) > 0 || Boolean(verifiedSquad?.players?.length);
-  const hasPlace = Boolean(club.stadium || club.city || club.country);
-  const structuredSourceHistory = Boolean(hasSourceHistory && club.playerCount >= 1 && club.foundedYear && club.stadium && club.leagueName);
-  const indexable = hasPlace && (hasContext && (club.playerCount >= 4 || Boolean(guide) || (club.playerCount >= 3 && (Boolean(rivalries[club.id]?.length) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 5)) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)) || structuredSourceHistory);
+  const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
+  const eras = [...new Set(formerPlayers.map((player) => player.spell?.start?.slice(0, 3) + '0').filter(Boolean))].sort().reverse();
   const honours = club.honours || [];
   const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
   const leagueHonour = honours.find((item) => item.type === 'league');
@@ -92,7 +115,7 @@ export default function ClubPage() {
       if (role && player.role !== role) return false;
       if (nationality && player.nationality !== nationality) return false;
       if (era) {
-        const start = player.spells.find((spell) => spell.clubId === club.id)?.start?.slice(0, 3) + '0';
+        const start = player.spell?.start?.slice(0, 3) + '0';
         if (start !== era) return false;
       }
       if (!q) return true;
@@ -107,30 +130,20 @@ export default function ClubPage() {
       return `${player.name} ${player.nationality || ''} ${roleLabel(player.position)}`.toLowerCase().includes(q);
     });
   }, [currentPlayers, query, role]);
-  const roleCounts = players.reduce((counts, player) => {
-    counts[player.role] = (counts[player.role] || 0) + 1;
-    return counts;
-  }, {});
-  const seasonRecords = clubSeasons.clubs[club.id]?.seasons || [];
-  const seasonTotals = clubSeasons.clubs[club.id]?.totals || null;
+  const roleCounts = roles || {};
   const clubColors = getClubColors(club);
   const clubCode = getClubCode(club);
-  const stadiumPhoto = club.id === 'barcelona'
-    ? { file: '/images/stadiums/camp-nou-aerial.jpg', author: 'Oh-Barcelona.com', license: 'CC BY 2.0' }
-    : stadiumPhotos.clubs[club.id] || null;
-  const stadiumWebp = stadiumPhoto?.webpFile || stadiumPhoto?.file?.replace(/\.(jpe?g)$/i, '.webp') || null;
-  const stadiumWebp480 = stadiumWebp?.replace(/\.webp$/i, '-480.webp') || null;
 
   useEffect(() => {
     let alive = true;
     setSourceHistory(null);
-    if (sourceHistoryIndex) loadClubExtract(club.id).then((value) => { if (alive) setSourceHistory(value); }).catch(() => {});
+    if (hasSourceHistory) loadClubExtract(club.id).then((value) => { if (alive) setSourceHistory(value); }).catch(() => {});
     return () => { alive = false; };
-  }, [club.id, sourceHistoryIndex]);
+  }, [club.id, hasSourceHistory]);
 
   useEffect(() => {
     setIsMyClub(getMyClubId() === club.id);
-    setSquadView(getVerifiedSquad(club.id) ? 'current' : 'former');
+    setSquadView(verifiedSquad ? 'current' : 'former');
     setQuery('');
     setRole('');
     setEra('');
@@ -237,10 +250,10 @@ export default function ClubPage() {
                     <div className={styles.sectionHead + ' ' + styles.sectionSpaced}><h2>Recorded players</h2><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>Current, former and legends →</button></div>
                     <div className={styles.playerPreview}>
                       {players.slice(0, 6).map((player) => {
-                        const spell = player.spells.find((item) => item.clubId === club.id);
+                        const spell = player.spell;
                         return (
                           <Link key={player.id} to={`/players/${player.id}`} className={styles.playerRow}>
-                            <PlayerPortrait player={player} club={club} size="xs" />
+                            <ClubPortrait player={player} club={club} size="xs" />
                             <span><strong>{player.name}</strong><small>{roleLabel(player.role)} · {formatSpellRange(spell)}</small></span>
                             <span aria-hidden="true">→</span>
                           </Link>
@@ -256,6 +269,7 @@ export default function ClubPage() {
                       <dl className={styles.factList}>
                         <div><dt>League</dt><dd>{league ? <Link to={`/leagues/${league.id}`}>{league.name}</Link> : club.leagueName || 'Not recorded'}</dd></div>
                         <div><dt>Stadium</dt><dd>{club.stadium || 'Not recorded'}</dd></div>
+                        {club.capacity ? <div><dt>Capacity</dt><dd>{club.capacity.toLocaleString('en-GB')}</dd></div> : null}
                         <div><dt>City</dt><dd>{club.city || 'Not recorded'}</dd></div>
                         <div><dt>Country</dt><dd>{club.country || 'Not recorded'}</dd></div>
                         {club.foundedYear ? <div><dt>Founded</dt><dd>{club.foundedYear}</dd></div> : null}
@@ -302,7 +316,7 @@ export default function ClubPage() {
                       <div className={styles.squadSource}>
                         {verifiedSquad ? (
                           <>
-                            <strong>{squadCoverageLabel(club.id)}</strong>
+                            <strong>Verified squad · {currentPlayers.length} players · as of {verifiedSquad.asOf}</strong>
                             <span>{squadSource ? <>Source: <a href={squadSource.url} target="_blank" rel="noreferrer">{squadSource.name} ↗</a> · retrieved {squadSource.retrievedAt}</> : 'Official club/league squad page.'}</span>
                           </>
                         ) : (
@@ -337,7 +351,7 @@ export default function ClubPage() {
                       </div>
                       <div className={styles.squadList}>
                         {filteredPlayers.map((player) => {
-                          const spell = player.spells.find((item) => item.clubId === club.id);
+                          const spell = player.spell;
                           return <Link key={player.id} to={`/players/${player.id}`} className={styles.squadRow}><span><strong>{player.name}</strong><small>{roleLabel(player.role)} · {player.nationality}</small></span><span>{formatSpellRange(spell)}</span><span aria-hidden="true">→</span></Link>;
                         })}
                       </div>
@@ -347,10 +361,10 @@ export default function ClubPage() {
                     <>
                       {legends.length ? (
                         <div className={styles.legendList}>
-                          {legends.map(({ player, reason }) => (
+                          {legends.map((player) => (
                             <Link key={player.id} to={`/players/${player.id}`} className={styles.legendRow}>
-                              <PlayerPortrait player={player} size="sm" />
-                              <span><strong>{player.name}</strong><small>{reason}</small></span>
+                              <ClubPortrait player={player} club={club} size="sm" />
+                              <span><strong>{player.name}</strong><small>{player.reason}</small></span>
                               <span>{roleLabel(player.role)}</span>
                             </Link>
                           ))}
@@ -436,7 +450,7 @@ export default function ClubPage() {
                   ) : (
                     <div className={styles.guideLayout}>
                       <div className={styles.guideBody}><section><h3>No dedicated guide yet</h3><p>We have not written a club-specific fan guide for {club.name}. We would rather leave the space honest than publish generic stadium-and-pub copy.</p><p>Start with the squad and the honours list, then use the statistics tab for the match-derived league record.</p></section></div>
-                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Start here</span><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all {clubGuides.length} club guides →</Link></div></aside>
+                      <aside className={styles.side}><div className={styles.sideCard}><span className={styles.kicker}>Start here</span><button type="button" className={styles.textButton} onClick={() => setTab('squad')}>View the coverage squad →</button><button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open statistics →</button><Link to="/learn/club-guides" className={styles.sideLink}>Browse all {guideCount} club guides →</Link></div></aside>
                     </div>
                   )}
                 </div>

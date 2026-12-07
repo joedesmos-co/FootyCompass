@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-06T23:43:33.027Z",
+  "surfaces": {
+    "home": {
+      "route": "/",
+      "rows": [
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 903,
+          "cls": 0,
+          "bytes": 1256584
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 903,
+          "cls": 0,
+          "bytes": 1256584
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 903,
+          "cls": 0,
+          "bytes": 1256584
+        }
+      ],
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "lcp": 903,
+        "cls": 0,
+        "bytes": 1256584
+      }
+    },
+    "player": {
+      "route": "/players/lionel-messi",
+      "rows": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 1730,
+          "cls": 0,
+          "bytes": 394832
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 2178,
+          "cls": 0,
+          "bytes": 394832
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 1729,
+          "cls": 0,
+          "bytes": 394832
+        }
+      ],
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "lcp": 1730,
+        "cls": 0,
+        "bytes": 394832
+      }
+    },
+    "club": {
+      "route": "/clubs/barcelona",
+      "rows": [
+        {
+          "performance": 96,
+          "accessibility": 100,
+          "lcp": 2780,
+          "cls": 0,
+          "bytes": 449888
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 2028,
+          "cls": 0,
+          "bytes": 449888
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 2034,
+          "cls": 0,
+          "bytes": 449888
+        }
+      ],
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "lcp": 2034,
+        "cls": 0,
+        "bytes": 449888
+      }
+    }
+  }
+}

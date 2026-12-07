@@ -1,40 +1,40 @@
 # Profile completeness
 
-Generated: 2026-12-06T21:27:24.855Z
+Generated: 2026-12-06T23:31:46.826Z
 
 ## Player profiles
 
-- Core records: **1346**
-- Basic squad identities: **756**
-- Comprehensive profiles: **1064 / 1346**
-- Substantive but partial: **282**
+- Core records: **1616**
+- Basic squad identities: **486**
+- Comprehensive profiles: **1181 / 1616**
+- Substantive but partial: **435**
 - All navigable records: **2102**
-- Missing statistics: **55**
-- Core missing portrait: **254**
-- Basic identities without a portrait: **756**
+- Missing statistics: **83**
+- Core missing portrait: **402**
+- Basic identities without a portrait: **486**
 - Core missing birth date/year: **0**
-- Basic identities missing birth date/year: **420**
-- Core missing dated career: **8**
-- Basic identities without a dated career: **756**
-- Basic identities with a statistics source: **175**
-- With official overlay: **809**
-- Core players with an attributed source biography: **1338**
-- Core players without a source biography: **8**
+- Basic identities missing birth date/year: **174**
+- Core missing dated career: **0**
+- Basic identities without a dated career: **486**
+- Basic identities with a statistics source: **142**
+- With official overlay: **842**
+- Core players with an attributed source biography: **1614**
+- Core players without a source biography: **2**
 
 ## Club profiles
 
-- Substantive club profiles: **500 / 1204**
-- Routed/indexable: **542**
+- Substantive club profiles: **688 / 1397**
+- Routed/indexable: **769**
 - With verified current squad: **60**
-- With fan guide: **79**
-- With curated legends: **47**
-- With league-season records: **344**
+- With fan guide: **125**
+- With curated legends: **101**
+- With league-season records: **380**
 - With recorded stadium: **889**
 
 ## Squad linkage
 
 - **1884 / 1884** squad entries are navigable (**100%**).
-- **1128** link to a core profile; **756** link to a basic squad identity.
+- **1398** link to a core profile; **486** link to a basic squad identity.
 
 ## Highest-priority basic identities to upgrade
 
@@ -72,17 +72,14 @@ Generated: 2026-12-06T21:27:24.855Z
 | Marc Santos | Levante | La Liga | DF | 2010-11-09 | 129 |
 | Nacho Perez (Nacho Pérez) | Levante | La Liga | DF | 2008-08-29 | 129 |
 | Yanis Musuayi | Levante | La Liga | FW | 2007-06-26 | 129 |
-| Arnau Tenas | Mallorca | La Liga | GK | 2001-05-30 | 129 |
 | Adrián Molina | Rayo Vallecano | La Liga | GK | 2005-07-22 | 129 |
 | De Las Sias (Marco de Las Sias) | Rayo Vallecano | La Liga | DF | 2005-12-29 | 129 |
-| Emil Audero | Rayo Vallecano | La Liga | GK | 1997-01-18 | 129 |
 | A. Santiago (Alejandro Santiago Vargas) | RCD Espanyol de Barcelona | La Liga | MF | 2007-05-26 | 129 |
 | Àngel Fortuño (Ángel Fortuño) | RCD Espanyol de Barcelona | La Liga | GK | 2001-10-05 | 129 |
 | G. Moscardo (Gabriel Silva Moscardo de Salles) | RCD Espanyol de Barcelona | La Liga | MF | 2005-09-28 | 129 |
 | Á. De Pablo (Álvaro de Pablo) | Real Betis Balompié | La Liga | GK | 2002-08-07 | 129 |
 | Borja Alonso | Real Betis Balompié | La Liga | FW | 2004-04-22 | 129 |
 | I. Corralejo (Iván Corralejo) | Real Betis Balompié | La Liga | MF | 2007-05-01 | 129 |
-| Á. Carreras (Álvaro Carreras) | Real Madrid | La Liga | DF | 2003-03-23 | 129 |
 | Mario Rivas | Real Madrid | La Liga | DF | 2007-03-16 | 129 |
 | Yan Diomande | Real Madrid | La Liga | FW | 2006-11-14 | 129 |
 | A. J. Morales (José Luis Morales) | Real Oviedo | La Liga | FW | 1987-07-23 | 129 |
@@ -97,7 +94,6 @@ Generated: 2026-12-06T21:27:24.855Z
 | Manuel Ángel (Manuel Ángel Castillo) | Sevilla | La Liga | DF | 2008-06-13 | 129 |
 | Rafa Romero (Rafael Romero) | Sevilla | La Liga | GK | 2003-08-07 | 129 |
 | Javi Guerra | Valencia | La Liga | MF | 2003-05-13 | 129 |
-| Nicolas Pépé | Villarreal | La Liga | MF | 1995-05-29 | 129 |
 | Pau Navarro | Villarreal | La Liga | DF | 2005-04-25 | 129 |
 | Renato Veiga (Renato Palma Veiga) | Villarreal | La Liga | DF | 2003-07-29 | 129 |
 | Ruben Gomez (Rubén Gómez) | Villarreal | La Liga | GK | 2002-01-24 | 129 |
@@ -120,6 +116,10 @@ Generated: 2026-12-06T21:27:24.855Z
 | Yoel Lago | Celta Vigo | La Liga | DF | 2004-03-25 | 128 |
 | B. Gassama (Bafode Gassama) | Getafe | La Liga | DF | 2008-01-25 | 128 |
 | Danfakha (Ibrahima Danfakha) | Getafe | La Liga | FW | 2008-12-11 | 128 |
+| Ibra Drj (Ebrahima Drammeh) | Getafe | La Liga | FW | 2007-01-06 | 128 |
+| M. Achraf (Moha Achraf) | Getafe | La Liga | FW | 2006-07-28 | 128 |
+| Arango Jr (Juan Arango) | Girona | La Liga | FW | 2006-06-27 | 128 |
+| B. Danso (Jordi Danso) | Girona | La Liga | GK | 2007-04-23 | 128 |
 
 ## Player gaps
 
@@ -127,9 +127,9 @@ Generated: 2026-12-06T21:27:24.855Z
 |---|---|
 | A. Campos | portrait, honours |
 | A. Moleiro | portrait, honours |
-| Á.valles | portrait, honours |
 | Aarón Escandell | portrait, honours |
 | Abdón Prats | portrait, honours |
+| Abdoul Ouattara | portrait, honours |
 | Abdoulaye Faye | portrait, honours |
 | Abdul Mumin | portrait, honours |
 | Aitor Fraga | portrait, honours |
@@ -145,30 +145,35 @@ Generated: 2026-12-06T21:27:24.855Z
 | Alysson | portrait, honours |
 | Amandine Henry | statistics, officialOverlay |
 | Andres Rodriguez | portrait, honours |
+| Ángel Arcos | portrait, honours |
 | Antoniu Roca | portrait, honours |
 | Arnau Martínez | portrait, honours |
 | Asisat Oshoala | statistics, officialOverlay |
 | Asprilla | portrait, honours |
 | Aurèle Amenda | portrait, honours |
+| Axel Tape | portrait, honours |
 | Bassinga | portrait, honours |
 | Birgit Prinz | statistics, officialOverlay |
 | Bonfanti | portrait, honours |
-| Boselli | portrait, honours |
 | Brian | portrait, honours |
 | Bryan Zaragoza | portrait, honours |
 | C. Espí | portrait, honours |
 | Calatayud | portrait, honours |
+| Camello | portrait, honours |
 | Carl Rushworth | portrait, honours |
 | Carli Lloyd | statistics, officialOverlay |
 | Carlos Romero | portrait, honours |
 | Carmona | portrait, honours |
 | Charly Alcaraz | portrait, honours |
 | Chema Andrés | portrait, honours |
+| Christos Mouzakitis | portrait, honours |
 | Costinha | portrait, honours |
 | D. Martínez | portrait, honours |
 | Dani Díaz | portrait, honours |
+| Dani Raba | portrait, honours |
 | Dani Villahermosa | portrait, honours |
 | Davinchi | portrait, honours |
+| De Frutos | portrait, honours |
 | De Haas | portrait, honours |
 | Domínguez | portrait, honours |
 | Edu Expósito | portrait, honours |
@@ -176,118 +181,113 @@ Generated: 2026-12-06T21:27:24.855Z
 | Enzo Loiodice | portrait, honours |
 | Ephron Mason-Clark | portrait, honours |
 | F. Bernal | portrait, honours |
+| Félix Correia | portrait, honours |
 | Ferenc Puskás | statistics, officialOverlay |
 | Filip Ugrinic | portrait, honours |
+| Fran Beltrán | portrait, honours |
 | Fran García | portrait, honours |
-| Fran Pérez | portrait, honours |
 | Francho Serrano | portrait, honours |
+| Fuentes | portrait, honours |
 | Geovany Quenda | portrait, honours |
 | Gerard Martín | portrait, honours |
 | Gheorghe Hagi | statistics, officialOverlay |
 | Giorgi Kochorashvili | portrait, honours |
 | Gorka Carrera | portrait, honours |
 | Guillermo | portrait, honours |
-| Habib Diarra | portrait, honours |
 | Harrison Armstrong | portrait, honours |
 | Honest Ahanor | portrait, honours |
 | Hugo Duro | portrait, honours |
 | I. Córdoba | portrait, honours |
 | Ibai Aguirre | portrait, honours |
-| Ibrahim Osman | portrait, honours |
 | Iglesias | portrait, honours |
+| Ilyas Ansah | portrait, honours |
 | Ilyas Chaira | portrait, honours |
 | Iván Azón | portrait, honours |
 | Iván Jaime | portrait, honours |
 | Ivan Medina | portrait, honours |
-| Izan | portrait, honours |
-| J. Boñar | portrait, honours |
-| Jaka Bijol | portrait, honours |
-| Javi Galán | portrait, honours |
-| Javi Montero | career, honours |
-| Javi Puado | portrait, honours |
 
 ## Club backlog
 
 | Club | Players | League | Missing fields |
 |---|---:|---|---|
+| TSG Hoffenheim | 17 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | CD Berio FT | 15 | Primera Federación | route, city, stadium, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| R.S.C. Anderlecht | 13 | Belgian Pro League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Olympiacos | 9 | Super League Greece | route, city, honours, squad, legends, guide, seasonRecords |
-| Royale Union Saint-Gilloise | 8 | Belgian First Division B | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Unión Deportiva Almería | 8 | LaLiga 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| IF Brommapojkarna | 7 | Allsvenskan | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| RC Celta Fortuna | 7 | Segunda División B | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Sint-Truidense V.V. | 7 | Belgian Pro League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Malmö FF | 6 | Allsvenskan | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Portland Thorns | 6 | National Women's Soccer League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Western New York Flash | 6 | National Women's Soccer League | route, stadium, honours, squad, legends, guide, seasonRecords |
-| Betis | 5 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Betis | 6 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Hansa Rostock | 6 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | CD Baskonia | 5 | Tercera Federación | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Kawasaki Frontale | 5 | J1 League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| New York City | 5 | Major League Soccer | route, honours, squad, legends, guide, seasonRecords |
-| Orlando City SC | 5 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords |
-| Racing de Santander | 5 | Segunda División B | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Sociedad Deportiva Huesca | 5 | La Liga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Vissel Kobe | 5 | J1 League | route, honours, squad, legends, guide, seasonRecords |
-| New York Cosmos | 4 | North American Soccer League | route, stadium, honours, squad, legends, guide, seasonRecords |
-| Newell's Old Boys | 4 | Argentine Primera División | route, city, honours, squad, legends, guide, seasonRecords |
-| PAOK | 4 | Super League Greece | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Red Bull New York | 4 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords |
-| Red Bull Salzburg | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Seattle Reign | 4 | National Women's Soccer League | route, honours, squad, legends, guide, seasonRecords |
-| SK Rapid Wien | 4 | Bundesliga | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Greuther Fürth | 5 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Milan Futuro | 5 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Troyes | 5 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Clermont | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Dijon | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Ponferradina | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| SC Paderborn | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Valladolid | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Vitesse | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Young Boys | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| AGF | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Atlético Levante | 3 | Tercera División | route, city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | CF Fuenlabrada | 3 | LaLiga 2 | route, city, honours, squad, legends, guide, stadiumPhoto |
-| FK Partizan | 3 | Serbian SuperLiga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Independiente del Valle | 3 | Ecuador Serie A | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Kashima Antlers | 3 | J1 League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Le Mans | 3 | Ligue 3 | route, city, honours, squad, legends, guide, stadiumPhoto |
-| Melbourne Victory | 3 | A-League Men | route, city, honours, squad, legends, guide, stadiumPhoto |
-| Millonarios | 3 | Categoría Primera A | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Minnesota United | 3 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Mirandés | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| N.E.C. | 3 | Eredivisie | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| New England Revolution | 3 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Palermo | 3 | Serie D | route, city, honours, squad, legends, guide, stadiumPhoto |
-| Qatar SC | 3 | Qatar Stars League | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Real Unión | 3 | Primera Federación | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Sagan Tosu | 3 | J1 League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Seattle Sounders Women | 3 | USL W-League | route, city, honours, squad, legends, manager, guide, seasonRecords |
-| SK Slavia Prague | 3 | Czech First League | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Sociedad Deportiva Ponferradina | 3 | LaLiga 2 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Stade Malherbe Caen | 3 | Ligue 1 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Sydney (women) | 3 | A-League Women | route, city, honours, squad, legends, manager, guide |
-| U.S. Salernitana 1919 | 3 | Serie B | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Valladolid | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Châteauroux | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Jong Ajax | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Jong Utrecht | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Qatar SC | 3 | Qatar Stars League | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| RSCA Futures | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Seattle Sounders Women | 3 | USL W-League | city, honours, squad, legends, manager, guide, seasonRecords |
+| Sochaux | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| 1. FC Heidenheim | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | 1. FFC Frankfurt | 2 | Frauen-Bundesliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | AD Fafe | 2 | Segunda Divisão | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Al-Shabab | 2 | Saudi Pro League | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Albacete | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Almería | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Ascoli Calcio 1898 | 2 | Serie B | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Atlanta Beat | 2 | Women's Professional Soccer | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Atlético Celaya | 2 | — | league, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Bordeaux | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Boreham Wood | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Bromley | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | CE Manresa | 2 | Primera Catalana | city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| CF Rayo Majadahonda | 2 | Primera Federación | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Club Atlético Rosario Central | 2 | Argentine Primera División | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Ceuta | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Club Deportivo Badajoz | 2 | Tercera División | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Club NXT | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Club Universidad de Chile | 2 | Chilean Primera División | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Cremonese | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | CSKA Moscow | 2 | — | league, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Danubio | 2 | Uruguayan Primera División | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Defensor Sporting | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Dynamo Moscow | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Dynamo-2 Moscow | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Eintracht Braunschweig | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Estoril | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Estudiantes | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| FC Dallas | 2 | Major League Soccer | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | FC Gold Pride | 2 | Women's Professional Soccer | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| FC Istres | 2 | Championnat National 1 | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| FC Horsens | 2 | — | league, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| FC Ingolstadt | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Metalurh Donetsk | 2 | Premier League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | FC Rosengård | 2 | Damallsvenskan | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| FC Volendam | 2 | Eerste Divisie | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| FSV Frankfurt | 2 | 2. Bundesliga | route, founded, honours, squad, legends, guide, stadiumPhoto |
-| Gamba Osaka | 2 | J1 League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| IFK Göteborg | 2 | Allsvenskan | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| FK Teleoptik | 2 | Serbian First League | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Fredericia | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Gil Vicente | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| HamKam | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Hospitalet | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Jong AZ | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Jong Genk | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Jong Volendam | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| K.V.C. Westerlo | 2 | Belgian Pro League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Lens | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Lierse S.K. | 2 | Belgian First Division B | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
+| Kortrijk | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Linfield | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Montpellier | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Murcia | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| NAC | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Nancy | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| NEC | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Novara | 2 | Serie D | route, city, honours, squad, legends, guide, stadiumPhoto |
+| Orléans | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Paris Saint-Germain Féminine | 2 | Première Ligue | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Pau | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Phoenix Rising | 2 | USL Championship | honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Pisa | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| RSC Internacional | 2 | — | route, league, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Sabadell | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Salernitana | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| San Antonio | 2 | USL Championship | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| SFC Opava | 2 | Czech FNL | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 
