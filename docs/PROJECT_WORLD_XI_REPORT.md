@@ -6,7 +6,11 @@ Ending commit: the commit containing this report
 
 **Prototype:** `/design-lab/flair`
 
-Status: **working isolated experiment**. No merge, push, production deployment, purchase, provider contact, owner acceptance or commercial clearance.
+Status: **working isolated experiment, deployed to the public-beta site**. No purchase, provider contact, owner acceptance or commercial clearance.
+
+Live prototype: `https://footycompass.com/design-lab/flair/`  
+Deployed commit: `1569cea`  
+Cloudflare Pages project: `footycompass`
 
 ## 1. Scalable Flair coverage
 
@@ -148,7 +152,8 @@ The commercial-safe build is revalidated:
 | Duplicate titles/descriptions | **0 / 0** |
 | Flair browser suite | **25 passed** across five projects; **25/25 also pass against the commercial-safe build** |
 | Flair accessibility (axe) | **0 violations** on home, directory, player, clubs, club file, Career, Connection, XI and My Club |
-| Flair Lighthouse (mobile emulation) | **98 median performance, 100 accessibility, 2.42 s LCP, 0.00013 CLS, 364 KiB** |
+| Flair Lighthouse (local) | **98 median performance, 100 accessibility, 2.42 s LCP, 0.00013 CLS, 364 KiB** |
+| Flair Lighthouse (live) | **99 performance, 100 accessibility, 1.9–2.1 s LCP, 0 CLS, 374 KiB** |
 | Production home/player/club Lighthouse | **100 / 99 / 99**, CLS 0 |
 | 200% zoom-equivalent | **10 pages, 0 overflow, 0 page errors** |
 | Statistics audit | **1,402 tables; 16,113 season rows; 0 scope mismatches; 0 duplicates; 0 suspicious** |
