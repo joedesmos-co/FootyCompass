@@ -2,15 +2,10 @@ import { Link } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import SearchBar from '../components/ui/SearchBar.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
-import PlayerPortrait from '../components/ui/PlayerPortrait.jsx';
-import { findConnection, getClub, getClubPlayers, getClubProfileClubs, getDatasetStats, getLeagueClubs, getLeaguePlayers, getPlayer, leagues, players } from '../lib/football.js';
-import homeSpotlight from '../data/homeSpotlight.json';
-import coverage from '../data/coverageSummary.json';
-import MyClubCard from '../components/football/MyClubCard.jsx';
+import PlayerMark from '../components/ui/PlayerMark.jsx';
+import MyClubHomeCard from '../components/football/MyClubHomeCard.jsx';
+import home from '../data/homePageData.json';
 import { getFormation } from '../lib/formations.js';
-import { getLegendsForClub, getVerifiedSquad } from '../lib/squads.js';
-import { getUtcDateKey } from '../lib/games.js';
-import { clubGuides, historyFeatures, beginnerGuides } from '../content/articles.js';
 import styles from '../styles/home.module.css';
 
 function MiniPitch() {
@@ -24,78 +19,33 @@ function MiniPitch() {
 }
 
 export default function HomePage() {
-  const stats = getDatasetStats();
-  const messi = getPlayer('lionel-messi');
-  const messiLeague = homeSpotlight['lionel-messi'];
-  const haalandLeague = homeSpotlight['erling-haaland'];
-  const kdbSeason = homeSpotlight['kevin-de-bruyne'];
-  const barcelona = getClub('barcelona');
-  const barcelonaPlayers = barcelona ? getClubPlayers(barcelona).length : 0;
-  const guide = clubGuides.find((item) => item.clubId === 'barcelona') || clubGuides[0];
-  const history = historyFeatures[0];
-  const beginner = beginnerGuides[0];
-  const highlights = [guide, history, beginner].filter(Boolean);
+  const stats = home.stats;
+  const coverage = home.coverage;
+  const messi = home.messi;
+  const messiLeague = home.messiLeague;
+  const haalandLeague = home.haalandLeague;
+  const kdbSeason = home.kdbSeason;
+  const barcelona = home.barcelona;
+  const barcelonaPlayers = barcelona?.playerCount || 0;
+  const guide = barcelona?.guide || null;
+  const highlights = home.highlights;
   const goalsPerMatch = messiLeague?.apps ? (messiLeague.goals / messiLeague.apps).toFixed(2) : '—';
-  const decorated = [...players]
-    .map((player) => ({ player, total: (player.honours || []).reduce((sum, honour) => sum + (honour.count || 1), 0) }))
-    .sort((a, b) => b.total - a.total || a.player.name.localeCompare(b.player.name))[0];
-  const longest = [...players]
-    .map((player) => {
-      const senior = (player.spells || []).filter((spell) => spell.start && !spell.likelyYouth && (!player.birthYear || Number(spell.start.slice(0, 4)) >= player.birthYear + 15));
-      if (!senior.length) return null;
-      const first = Number(senior[0].start.slice(0, 4));
-      const open = senior.some((spell) => spell.ongoing);
-      const last = open ? new Date().getFullYear() : Math.max(...senior.map((spell) => Number((spell.end || spell.start || '').slice(0, 4)) || first));
-      return { player, first, last, span: last - first, firstClub: senior[0].clubName, open };
-    })
-    .filter(Boolean)
-    .sort((a, b) => b.span - a.span || a.player.name.localeCompare(b.player.name))[0];
-  const deepestClub = [...getClubProfileClubs()].sort((a, b) => (b.playerCount || 0) - (a.playerCount || 0) || a.name.localeCompare(b.name))[0];
-  const dailyKey = getUtcDateKey();
+  const decorated = home.decorated;
+  const longest = home.longest;
+  const deepestClub = home.deepestClub;
+  const dailyKey = new Date().toISOString().slice(0, 10);
   const dailySeed = [...dailyKey].reduce((total, char) => total + char.charCodeAt(0), 0);
-  const dailyPool = [
-    'erling-haaland', 'lamine-yamal', 'marta', 'bukayo-saka', 'jude-bellingham',
-    'aitana-bonmati', 'kylian-mbappe', 'mohamed-salah', 'sam-kerr', 'pedri',
-    'vinicius-junior', 'william-saliba', 'david-raya', 'harry-kane',
-  ].map(getPlayer).filter((player) => player && player.spells?.length >= 2);
-  const dailyPlayer = dailyPool.length ? dailyPool[dailySeed % dailyPool.length] : null;
-  const connectionPairs = [
-    ['lionel-messi', 'cristiano-ronaldo'],
-    ['lionel-messi', 'erling-haaland'],
-    ['lionel-messi', 'mohamed-salah'],
-    ['lamine-yamal', 'kylian-mbappe'],
-    ['bukayo-saka', 'jude-bellingham'],
-    ['marta', 'sam-kerr'],
-  ];
-  const dailyConnection = connectionPairs
-    .map((_, offset) => connectionPairs[(dailySeed + offset) % connectionPairs.length])
-    .map(([a, b]) => findConnection(a, b))
-    .find((result) => result?.type === 'two-step') || null;
-  const squadClubs = getClubProfileClubs().filter((club) => getVerifiedSquad(club.id));
-  const dailyClub = squadClubs.length ? squadClubs[dailySeed % squadClubs.length] : null;
-  const dailyLegends = dailyClub ? getLegendsForClub(dailyClub.id).slice(0, 1) : [];
-  const leagueAtlas = ['premier-league', 'la-liga', 'bundesliga', 'ligue-1', 'serie-a', 'mls']
-    .map((id) => {
-      const league = leagues.find((item) => item.id === id);
-      if (!league) return null;
-      const leagueClubs = getLeagueClubs(league);
-      return {
-        id: league.id,
-        name: league.name,
-        country: league.country,
-        clubs: leagueClubs.length,
-        squads: leagueClubs.filter((club) => getVerifiedSquad(club.id)).length,
-        players: getLeaguePlayers(league).length,
-      };
-    })
-    .filter(Boolean);
+  const dailyPlayer = home.dailyPlayers.length ? home.dailyPlayers[dailySeed % home.dailyPlayers.length] : null;
+  const dailyConnection = home.dailyConnections.length ? home.dailyConnections[dailySeed % home.dailyConnections.length] : null;
+  const dailyClub = home.dailyClubs.length ? home.dailyClubs[dailySeed % home.dailyClubs.length] : null;
+  const leagueAtlas = home.leagueAtlas;
   const paths = [
     { label: 'Players', to: '/explore/players', meta: `${stats.players} careers`, copy: 'Browse sourced careers, clubs and positions.' },
     { label: 'Clubs', to: '/explore/clubs', meta: `${stats.clubs} profiles`, copy: 'Identity, grounds, honours and the players in coverage.' },
     { label: 'Leagues', to: '/explore/leagues', meta: `${stats.leagues} competitions`, copy: 'Clubs, players and recorded title history.' },
     { label: 'Games', to: '/play', meta: '4 games', copy: 'Daily questions, career guessing and club mastery.' },
     { label: 'Tools', to: '/tools', meta: '2 builders', copy: 'Build a starting XI or a dream team on a real pitch.' },
-    { label: 'Learn', to: '/learn', meta: `${clubGuides.length + historyFeatures.length + beginnerGuides.length} guides`, copy: 'Club stories, football history and beginner explainers.' },
+    { label: 'Learn', to: '/learn', meta: `${home.guideCount + home.historyCount + home.beginnerCount} guides`, copy: 'Club stories, football history and beginner explainers.' },
   ];
 
   return (
@@ -161,7 +111,7 @@ export default function HomePage() {
 
       <section className={styles.myClubSection}>
         <div className="container">
-          <MyClubCard />
+          <MyClubHomeCard clubs={home.myClubs} />
         </div>
       </section>
 
@@ -174,12 +124,12 @@ export default function HomePage() {
           <div className={styles.dailyGrid}>
             {dailyPlayer ? (
               <Link to={`/players/${dailyPlayer.id}`} className={styles.dailyPlayer}>
-                <div className={styles.dailyPortrait}><PlayerPortrait player={dailyPlayer} size="profile" /></div>
+                <div className={styles.dailyPortrait}>dailyPlayer.portrait ? <img src={dailyPlayer.portrait.file} alt={`${dailyPlayer.name} portrait`} loading="lazy" decoding="async" width="220" height="260" /> : <PlayerMark player={dailyPlayer} size="lg" /></div>
                 <div className={styles.dailyCopy}>
                   <span className={styles.dailyLabel}>Player to follow</span>
                   <h3>{dailyPlayer.name}</h3>
                   <p>{dailyPlayer.nationality} · {dailyPlayer.role} · {dailyPlayer.spells.length} documented clubs</p>
-                  <div className={styles.dailyPath}>{dailyPlayer.spells.slice(-4).map((spell) => <span key={`${spell.clubId}-${spell.start}`}>{spell.clubName}</span>)}</div>
+                  <div className={styles.dailyPath}>{dailyPlayer.spells.map((spell) => <span key={`${spell.clubName}-${spell.start}`}>{spell.clubName}</span>)}</div>
                   <strong>Open the career file →</strong>
                 </div>
               </Link>
@@ -196,8 +146,8 @@ export default function HomePage() {
               <Link to={`/clubs/${dailyClub.id}`} className={styles.dailyClub}>
                 <div className={styles.dailyClubTop}><ClubMark club={dailyClub} size={56} /><span className={styles.dailyLabel}>Club to explore</span></div>
                 <h3>{dailyClub.name}</h3>
-                <p>{getVerifiedSquad(dailyClub.id)?.players.length || 0} verified current players · {dailyClub.playerCount} in career coverage</p>
-                {dailyLegends[0]?.player ? <div className={styles.dailyLegend}><span>Legend file</span><strong>{dailyLegends[0].player.name}</strong></div> : null}
+                <p>{dailyClub.squadCount || 0} verified current players · {dailyClub.playerCount} in career coverage</p>
+                {dailyClub.legendName ? <div className={styles.dailyLegend}><span>Legend file</span><strong>{dailyClub.legendName}</strong></div> : null}
                 <strong>Open the clubhouse →</strong>
               </Link>
             ) : null}
@@ -230,19 +180,19 @@ export default function HomePage() {
           </div>
           <div className={styles.recordGrid}>
             {decorated ? (
-              <Link to={`/players/${decorated.player.id}`} className={styles.recordCard}>
+              <Link to={`/players/${decorated.id}`} className={styles.recordCard}>
                 <span className={styles.recordNumber}>01</span>
                 <span className={styles.recordLabel}>Most decorated in coverage</span>
-                <strong>{decorated.player.name}</strong>
+                <strong>{decorated.name}</strong>
                 <p>{decorated.total} recorded honour{decorated.total === 1 ? '' : 's'} in the dataset. Counts are the source’s own rows, not a claim to a complete medal cabinet.</p>
                 <span className={styles.recordLink}>Open profile →</span>
               </Link>
             ) : null}
             {longest ? (
-              <Link to={`/players/${longest.player.id}`} className={styles.recordCard}>
+              <Link to={`/players/${longest.id}`} className={styles.recordCard}>
                 <span className={styles.recordNumber}>02</span>
                 <span className={styles.recordLabel}>Longest dated career</span>
-                <strong>{longest.player.name}</strong>
+                <strong>{longest.name}</strong>
                 <p>{longest.first}–{longest.open ? 'present' : longest.last}. {longest.span} recorded years across a senior career that starts with {longest.firstClub}.</p>
                 <span className={styles.recordLink}>Read the career →</span>
               </Link>
@@ -294,7 +244,7 @@ export default function HomePage() {
               <div><dt>League</dt><dd>La Liga</dd></div>
               <div><dt>Ground</dt><dd>Camp Nou</dd></div>
               <div><dt>Players in coverage</dt><dd>{barcelonaPlayers}</dd></div>
-              <div><dt>Recorded honours</dt><dd>{barcelona?.honours?.length || 0} competitions</dd></div>
+              <div><dt>Recorded honours</dt><dd>{barcelona?.honours || 0} competitions</dd></div>
             </dl>
             <Link to="/clubs/barcelona" className={styles.darkLink}>Read the club profile →</Link>
           </div>

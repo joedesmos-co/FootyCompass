@@ -13,6 +13,8 @@ const DIFFICULTIES = {
   normal: { label: 'Normal', points: 150, copy: 'A mix of famous and deeper career links.' },
   hard: { label: 'Hard', points: 200, copy: 'Less decorated bridges and more obscure paths.' },
 };
+const MODES = { rising: 'Rising', easy: 'Easy', normal: 'Normal', hard: 'Hard' };
+const RISING_PLAN = ['easy', 'easy', 'normal', 'normal', 'hard'];
 const TYPE_LABEL = { teammate: 'Teammate connection', club: 'Former-club connection', international: 'National-team connection' };
 
 function shuffle(values, seed) {
@@ -39,9 +41,27 @@ function PlayerSide({ player, side }) {
 export default function ConnectionsPrototypePage() {
   useDesignLabReady();
   const [seed, setSeed] = useState(17);
-  const [difficulty, setDifficulty] = useState('normal');
-  const pool = useMemo(() => puzzlesData.puzzles.filter((puzzle) => difficulty === 'all' || puzzle.difficulty === difficulty), [difficulty]);
-  const rounds = useMemo(() => shuffle(pool, seed).slice(0, ROUNDS), [pool, seed]);
+  const [difficulty, setDifficulty] = useState('rising');
+  const pool = useMemo(() => puzzlesData.puzzles, []);
+  const rounds = useMemo(() => {
+    if (difficulty !== 'rising') return shuffle(pool.filter((puzzle) => puzzle.difficulty === difficulty), seed).slice(0, ROUNDS);
+    const byDifficulty = new Map();
+    for (const puzzle of pool) {
+      if (!byDifficulty.has(puzzle.difficulty)) byDifficulty.set(puzzle.difficulty, []);
+      byDifficulty.get(puzzle.difficulty).push(puzzle);
+    }
+    const selected = [];
+    const used = new Set();
+    for (const tier of RISING_PLAN) {
+      const candidate = shuffle(byDifficulty.get(tier) || [], seed + selected.length * 17).find((puzzle) => !used.has(puzzle.id));
+      if (candidate) { selected.push(candidate); used.add(candidate.id); }
+    }
+    for (const puzzle of shuffle(pool, seed)) {
+      if (selected.length >= ROUNDS) break;
+      if (!used.has(puzzle.id)) { selected.push(puzzle); used.add(puzzle.id); }
+    }
+    return selected;
+  }, [pool, seed, difficulty]);
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState(null);
   const [results, setResults] = useState([]);
@@ -54,7 +74,7 @@ export default function ConnectionsPrototypePage() {
     if (choice) return;
     const correct = id === round.correctId;
     const streak = results.filter((result) => result.correct).length;
-    const points = correct ? DIFFICULTIES[difficulty].points + streak * 25 : 0;
+    const points = correct ? (DIFFICULTIES[round.difficulty]?.points || 150) + streak * 25 : 0;
     setChoice(id);
     setResults((previous) => [...previous, { roundId: round.id, correct, points }]);
   }
@@ -73,8 +93,8 @@ export default function ConnectionsPrototypePage() {
     setFinished(false);
   }
 
-  const maxScore = ROUNDS * DIFFICULTIES[difficulty].points + 100;
-  const shareText = `FootyCompass · Connection Five\n${score}/${maxScore} · ${DIFFICULTIES[difficulty].label}\n${results.map((result) => result.correct ? '●' : '○').join('')}\nfootycompass.com/design-lab/connections`;
+  const maxScore = rounds.reduce((total, puzzle) => total + (DIFFICULTIES[puzzle.difficulty]?.points || 150), 0) + 250;
+  const shareText = `FootyCompass · Connection Five\n${score}/${maxScore} · ${MODES[difficulty]}\n${results.map((result) => result.correct ? '●' : '○').join('')}\nfootycompass.com/design-lab/connections`;
 
   return (
     <div className={styles.page}>
@@ -91,8 +111,8 @@ export default function ConnectionsPrototypePage() {
               <span className={styles.kicker}>Connection Five · round {index + 1} of {ROUNDS}</span>
               <h1>Football is a web.<br /><em>Find the link.</em></h1>
               <p>Two careers that never overlapped. One player who connects both. Pick the bridge; every connection is checked against documented club, teammate or national-team spells.</p>
-              <div className={styles.difficultyRow} role="group" aria-label="Difficulty">{Object.entries(DIFFICULTIES).map(([key, item]) => <button key={key} type="button" className={difficulty === key ? styles.difficultyActive : styles.difficultyButton} onClick={() => { setDifficulty(key); setSeed((value) => value + 7); setIndex(0); setChoice(null); setResults([]); setFinished(false); }} aria-pressed={difficulty === key}>{item.label}<small>{item.copy}</small></button>)}</div>
-              <div className={styles.scoreBar}><div><span>Score</span><strong>{score}</strong></div><div><span>Round</span><strong>{String(index + 1).padStart(2, '0')} / 05</strong></div><div><span>Correct</span><strong>{results.filter((result) => result.correct).length}</strong></div><div><span>Difficulty</span><strong>{DIFFICULTIES[difficulty].label}</strong></div></div>
+              <div className={styles.difficultyRow} role="group" aria-label="Difficulty"><button type="button" className={difficulty === 'rising' ? styles.difficultyActive : styles.difficultyButton} onClick={() => { setDifficulty('rising'); setSeed((value) => value + 7); setIndex(0); setChoice(null); setResults([]); setFinished(false); }} aria-pressed={difficulty === 'rising'}>Rising<small>Two easy, two normal, one hard. The run gets harder.</small></button>{Object.entries(DIFFICULTIES).map(([key, item]) => <button key={key} type="button" className={difficulty === key ? styles.difficultyActive : styles.difficultyButton} onClick={() => { setDifficulty(key); setSeed((value) => value + 7); setIndex(0); setChoice(null); setResults([]); setFinished(false); }} aria-pressed={difficulty === key}>{item.label}<small>{item.copy}</small></button>)}</div>
+              <div className={styles.scoreBar}><div><span>Score</span><strong>{score}</strong></div><div><span>Round</span><strong>{String(index + 1).padStart(2, '0')} / 05</strong></div><div><span>Correct</span><strong>{results.filter((result) => result.correct).length}</strong></div><div><span>Mode</span><strong>{MODES[difficulty]}</strong></div></div>
               <div className={styles.roundTrail} aria-label="Connection run">
                 {Array.from({ length: ROUNDS }).map((_, roundIndex) => {
                   const result = results[roundIndex];
@@ -109,7 +129,7 @@ export default function ConnectionsPrototypePage() {
             </section>
 
             <section className={styles.answerSection}>
-              <div className={styles.answerHead}><span className={styles.kicker}>Who connects both? · {TYPE_LABEL[round.connectionType] || 'Connection'}</span><span>{choice ? 'Answer locked' : 'One correct bridge'}</span></div>
+              <div className={styles.answerHead}><span className={styles.kicker}>Who connects both? · {TYPE_LABEL[round.connectionType] || 'Connection'} · {DIFFICULTIES[round.difficulty]?.label || 'Normal'}</span><span>{choice ? 'Answer locked' : 'One correct bridge'}</span></div>
               <div className={styles.options}>
                 {round.options.map((option) => (
                   <button key={option.id} type="button" className={`${styles.option} ${choice ? (option.correct ? styles.optionCorrect : option.id === choice ? styles.optionWrong : styles.optionDim) : ''}`} onClick={() => choose(option.id)} disabled={Boolean(choice)}>
@@ -133,7 +153,7 @@ export default function ConnectionsPrototypePage() {
           <section className={styles.result}>
             <span className={styles.kicker}>Full time · connection five</span>
             <h1>{score >= 400 ? 'The web is yours.' : score >= 200 ? 'A useful map.' : 'The connections held.'}</h1>
-            <p>{score} of {maxScore} points on {DIFFICULTIES[difficulty].label}. {results.filter((result) => result.correct).length} of 5 bridges identified from documented career links.</p>
+            <p>{score} of {maxScore} points on {MODES[difficulty]}. {results.filter((result) => result.correct).length} of 5 bridges identified from documented career links.</p>
             <div className={styles.resultScore}><strong>{score}</strong><span>/ {maxScore}</span></div>
             <div className={styles.typeBreakdown}>{['teammate', 'club', 'international'].map((type) => { const typeRounds = results.map((result, resultIndex) => ({ result, puzzle: rounds.find((item) => item.id === result.roundId) || rounds[resultIndex] })).filter((item) => item.puzzle?.connectionType === type); return <div key={type}><span>{TYPE_LABEL[type]}</span><strong>{typeRounds.filter((item) => item.result.correct).length}/{typeRounds.length}</strong></div>; })}</div>
             <div className={styles.resultGrid}>{results.map((result, resultIndex) => { const puzzle = rounds.find((item) => item.id === result.roundId); return <div key={result.roundId}><span>{String(resultIndex + 1).padStart(2, '0')}</span><strong>{puzzle?.a.name} ↔ {puzzle?.b.name}</strong><small>{puzzle?.options.find((option) => option.correct)?.name}</small><b>{result.correct ? '●' : '○'}</b></div>; })}</div>

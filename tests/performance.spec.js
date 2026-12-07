@@ -74,3 +74,15 @@ test('a club profile loads one club shard and not the full football graph', asyn
   expect(new Set(clubShards).size).toBeLessThanOrEqual(1);
   expect(fullGraphRequests).toHaveLength(0);
 });
+
+test('the home page does not download the full football graph', async ({ page }) => {
+  const fullGraphRequests = [];
+  page.on('request', (request) => {
+    const url = new URL(request.url());
+    if (url.pathname === '/data/football.json' || url.pathname.includes('football-data')) fullGraphRequests.push(url.pathname);
+  });
+  await page.goto('/');
+  await waitForApp(page);
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  expect(fullGraphRequests).toHaveLength(0);
+});

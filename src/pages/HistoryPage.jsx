@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
 import { historyFeatures } from '../content/articles.js';
+import worldCupFinals from '../data/worldCupFinals.json';
 import styles from '../styles/learn.module.css';
 
 export default function HistoryPage() {
@@ -37,6 +38,25 @@ export default function HistoryPage() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+      <section className={styles.worldCupSection}>
+        <div className="container">
+          <div className={styles.worldCupHead}>
+            <div><span className="eyebrow">Alternative archive · CC0</span><h2>Every World Cup final.</h2></div>
+            <p>Final results and hosts from OpenFootball’s public-domain World Cup dataset. Shoot-outs are separated from the match score. This is a results archive, not a claim to complete player statistics.</p>
+          </div>
+          <div className={styles.worldCupGrid}>
+            {worldCupFinals.finals.map((final) => (
+              <article key={final.year} className={styles.worldCupRow}>
+                <span className={styles.worldCupYear}>{final.year}</span>
+                <div><strong>{final.winner}</strong><span>beat {final.runnerUp}</span></div>
+                <b>{final.score}</b>
+                <small>{final.host}{final.note ? ` · ${final.note}` : ''}</small>
+              </article>
+            ))}
+          </div>
+          <p className={styles.worldCupNote}>Source: <a href={worldCupFinals.source.url} target="_blank" rel="noreferrer">OpenFootball World Cup</a> · {worldCupFinals.source.license} · retrieved {worldCupFinals.source.retrievedAt}. No match event or player-stat claim is made.</p>
         </div>
       </section>
     </>

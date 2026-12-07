@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_ELITE_REPORT.md`. Retained for history.
+
 # Project Golden Generation — campaign report
 
 Starting commit: `09d55ea`

@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "FootyCompass — a premium, interactive football discovery site.",
+  "description": "FootyCompass \u2014 a premium, interactive football discovery site.",
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/build-static.mjs",
@@ -39,7 +39,9 @@
     "data:generate-enriched-seeds": "node scripts/generate-enriched-squad-seeds.mjs",
     "data:merge-enriched": "node scripts/merge-enriched-squad.mjs",
     "data:link-enriched": "node scripts/link-enriched-squad.mjs",
-    "data:current-league": "node scripts/apply-current-league.mjs"
+    "data:current-league": "node scripts/apply-current-league.mjs",
+    "data:audit-stat-fields": "node scripts/audit-stat-fields.mjs",
+    "data:home": "node scripts/build-home-data.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",

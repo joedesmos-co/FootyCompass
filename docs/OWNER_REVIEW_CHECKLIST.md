@@ -81,7 +81,7 @@ The automated zoom-equivalent test covers 720×500. It is not a substitute for b
 5. **Official league/club data is not cleared for commercial redistribution.**
 6. **Sportmonks terms conflict** and API-Football does not grant publication rights.
 7. **Newly promoted players remain blocked mainly by available free imagery**, not by missing career data.
-8. **Local Lighthouse performance is 99 home, 100 player and 99 club**, with CLS 0 and 2.03 s club LCP; manual screen-reader and field Core Web Vitals work remain.
+8. **Local Lighthouse performance is 100 home, 99 player and 99 club**, with CLS 0 and 1.96 s club LCP. Home transfer is now ~371 KiB with no full-graph request; manual screen-reader and field Core Web Vitals work remain.
 9. Owner review of the three visual directions and five experiences is pending.
 10. No claim of owner acceptance or launch readiness.
 

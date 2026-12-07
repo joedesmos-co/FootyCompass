@@ -156,7 +156,7 @@ test.describe('campaign additions', () => {
   test('connection five supports difficulty levels and scoring', async ({ page }) => {
     await page.goto('/design-lab/connections');
     await waitForApp(page);
-    await page.getByRole('button', { name: /Hard/i }).click();
+    await page.getByRole('button', { name: /^Hard/i }).click();
     await expect(page.getByText(/Less decorated bridges/i).first()).toBeVisible();
     const options = page.locator('section[class*="answerSection"] button[class*="option"]');
     await expect(options).toHaveCount(4);
@@ -199,4 +199,18 @@ test('Head to Head renders the visual comparison and position note', async ({ pa
   await waitForApp(page);
   await expect(page.locator('[aria-label="Visual comparison"]')).toBeVisible();
   await expect(page.getByRole('table')).toBeVisible();
+});
+
+test('the history hub includes the CC0 World Cup finals archive', async ({ page }) => {
+  await page.goto('/learn/history');
+  await waitForApp(page);
+  await expect(page.getByRole('heading', { name: /Every World Cup final/i })).toBeVisible();
+  await expect(page.getByText('2022').first()).toBeVisible();
+  await expect(page.getByText(/OpenFootball World Cup/i).first()).toBeVisible();
+});
+
+test('Connection Five starts with the Rising mode selected', async ({ page }) => {
+  await page.goto('/design-lab/connections');
+  await waitForApp(page);
+  await expect(page.getByRole('button', { name: /Rising/i })).toHaveAttribute('aria-pressed', 'true');
 });

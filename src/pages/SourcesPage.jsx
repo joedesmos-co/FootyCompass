@@ -15,7 +15,7 @@ const SOURCES = [
     name: 'Wikipedia (English)',
     url: 'https://en.wikipedia.org/',
     licence: 'CC BY-SA 4.0',
-    use: 'Career-statistics tables for 780 players, used for appearances and goals with the source revision recorded. No Wikipedia article text is copied into FootyCompass.',
+    use: 'Career-statistics tables for 1,388 players, used for appearances and goals with the source revision recorded. A further 229 players have no usable standard table; their missing values are not treated as zero.',
   },
   {
     name: 'Premier League official statistics and squads',
@@ -39,13 +39,19 @@ const SOURCES = [
     name: 'OpenFootball club-season files',
     url: 'https://github.com/openfootball/football.json',
     licence: 'CC0 1.0',
-    use: 'League match records for 130 clubs across 2016–17 to 2025–26. Positions are calculated from those files and labelled where a source season is partial.',
+    use: 'League match records for 423 clubs across 2010–11 to 2025–26 and 32 competition codes. Positions are calculated from those files and labelled where a source season is partial.',
+  },
+  {
+    name: 'OpenFootball World Cup files',
+    url: 'https://github.com/openfootball/worldcup',
+    licence: 'CC0 1.0',
+    use: 'Historical World Cup hosts, final results and match records. The History hub shows the 22 finals from 1930–2022; no player-stat claim is derived from this dataset.',
   },
   {
     name: 'Wikimedia Commons photography',
     url: 'https://commons.wikimedia.org/',
     licence: 'CC0 / CC BY / CC BY-SA',
-    use: `${coverage.portraits} licence-checked player portraits and 79 stadium/venue photographs, with author, source and licence recorded in the asset manifest. No official club crests are used.`,
+    use: `${coverage.portraits} licence-checked player portraits and 80 stadium/venue photographs, with author, source and licence recorded in the asset manifest. No official club crests are used.`,
   },
   {
     name: 'Archivo, Instrument Sans, Newsreader, Barlow Condensed',
