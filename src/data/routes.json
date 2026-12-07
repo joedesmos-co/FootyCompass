@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T16:40:49.822Z",
+  "generatedAt": "2026-12-07T21:43:49.571Z",
   "dataAsOf": "2026-11-29",
-  "total": 3347,
+  "total": 3343,
   "indexable": 2617,
   "routes": [
     {
@@ -189,90 +189,6 @@
       "indexable": false
     },
     {
-      "path": "/design-lab/flair",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/players",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/players/lionel-messi",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/players/cristiano-ronaldo",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/players/asisat-oshoala",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/clubs/barcelona",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/clubs/arsenal",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/clubs/athletic-club",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/arcade",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/career",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/my-club",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
-      "path": "/design-lab/flair/xi",
-      "priority": 0.01,
-      "changefreq": "yearly",
-      "type": "design-lab",
-      "indexable": false
-    },
-    {
       "path": "/design-lab/matchday",
       "priority": 0.01,
       "changefreq": "yearly",
@@ -393,6 +309,62 @@
     },
     {
       "path": "/design-lab/culture-proof",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/players",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/clubs",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/arcade",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/career",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/connections",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/my-club",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/xi",
       "priority": 0.01,
       "changefreq": "yearly",
       "type": "design-lab",

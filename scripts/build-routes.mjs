@@ -9,7 +9,6 @@ const clubSeasonCoverage = JSON.parse(await fs.readFile(path.join(ROOT, 'src/dat
 const squadProfiles = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/squadProfiles.json'), 'utf8'));
 const currentSquads = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/currentSquads.json'), 'utf8'));
 const clubExtracts = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/clubExtracts.json'), 'utf8'));
-const flairPlayerIds = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/flairPlayerIds.json'), 'utf8'));
 const squadClubIds = new Set(Object.keys(currentSquads.clubs || {}));
 
 const staticRoutes = [
@@ -43,16 +42,6 @@ const staticRoutes = [
   { path: '/404', priority: 0.01, changefreq: 'yearly', type: 'error', indexable: false },
   { path: '/design-lab', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/review', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair/players', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  ...flairPlayerIds.map((id) => ({ path: `/design-lab/flair/players/${id}`, priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false })),
-  { path: '/design-lab/flair/clubs/barcelona', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair/clubs/arsenal', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair/clubs/athletic-club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair/arcade', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair/career', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair/my-club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
-  { path: '/design-lab/flair/xi', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/matchday', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/matchday/player', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/matchday/club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
@@ -71,6 +60,14 @@ const staticRoutes = [
   { path: '/design-lab/broadcast', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/collection', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/culture-proof', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair/players', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair/clubs', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair/arcade', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair/career', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair/connections', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair/my-club', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
+  { path: '/design-lab/flair/xi', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/connections', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/journey', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },
   { path: '/design-lab/time-machine', priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false },

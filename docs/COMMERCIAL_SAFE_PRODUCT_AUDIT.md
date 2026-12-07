@@ -18,8 +18,8 @@ This audit evaluates the commercial-safe website as a product, not just as a sou
 | Original guides | 177 | 177 |
 | Season-record clubs | 423 | 423 |
 | Time Machine deep dives | 25 | 25 |
-| Routes / indexable | 3,347 / 2,617 | **2,862 / 2,617** |
-| Internal links | 147,555 | **125,125** |
+| Routes / indexable | 3,343 / 2,617 | **2,858 / 2,617** |
+| Internal links | 147,548 | **125,118** |
 | Errors / warnings | 0 / 0 | **0 / 0** |
 
 ## 2. What remains fully functional

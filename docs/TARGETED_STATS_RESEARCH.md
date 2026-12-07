@@ -27,6 +27,17 @@ A fallback parser now recognises **Playing statistics**, alternative table capti
 
 Source: English Wikipedia career-statistics tables, CC BY-SA 4.0, already cached during the earlier import work. The parser records the heading used and the retrieved date.
 
+### Independent cross-check
+
+`qa/alternative-career-tables-crosscheck.json` compares each imported career-total row with the sum of the parsed season rows.
+
+- **Zico:** source total 700 appearances / 469 goals; parsed season sum 649 / 469. The 51-appearance difference is retained and labelled. The profile uses the source’s own total row, not an invented sum.
+- **Adrien Thomasson:** 482 / 76 total vs 458 / 74 parsed season sum.
+- **Matthis Abline:** 172 / 41 total vs 169 / 39 parsed season sum.
+- The other 11 records reconcile exactly.
+
+The differences are not hidden or “fixed”; they remain a visible source limitation.
+
 ## Investigated but unresolved
 
 | Player | Specific reason |

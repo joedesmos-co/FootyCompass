@@ -17,7 +17,7 @@ test('Flair home and player atlas open a real player file', async ({ page }) => 
 });
 
 test('Flair club file exposes squad, history and honours tabs', async ({ page }) => {
-  await page.goto('/design-lab/flair/clubs/barcelona');
+  await page.goto('/design-lab/flair/clubs?id=barcelona');
   await waitForApp(page);
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Barcelona');
   await page.getByRole('tab', { name: /players/i }).click();

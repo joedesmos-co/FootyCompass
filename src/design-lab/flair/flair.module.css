@@ -68,7 +68,7 @@
 .sectionHead p { max-width: 44ch; margin: 0; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
 .clubGrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1px; background: var(--line); }
 .clubCard { background: var(--paper); padding: 1rem; display: grid; gap: 0.35rem; text-decoration: none; position: relative; overflow: hidden; border-top: 6px solid var(--club); }
-.clubCode { position: absolute; right: -0.2rem; top: 0.2rem; font-family: 'Barlow Condensed', sans-serif; font-size: 4rem; color: rgba(18,19,15,0.12); line-height: 1; }
+.clubCode { position: absolute; right: -0.2rem; top: 0.2rem; font-family: 'Barlow Condensed', sans-serif; font-size: 4rem; color: #6e675b; line-height: 1; }
 .clubCard h3 { margin: 0.4rem 0 0; font-size: 1.15rem; }
 .clubCard p, .clubCard small { margin: 0; color: var(--muted); font-size: 0.7rem; }
 .clubCard b { margin-top: 0.4rem; font-size: 0.7rem; }
@@ -262,4 +262,28 @@
   .seasonTable > div span:last-child { display: none; }
   .resultScore { font-size: 4rem; }
   .pitchSlot { width: 3rem; height: 3rem; }
+}
+
+.connectionBoard { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; align-items: center; margin: 1rem 0; }
+.connectionPlayer { background: var(--paper-2); border: 1px solid var(--line); padding: 0.8rem; display: grid; gap: 0.25rem; }
+.connectionPortrait { aspect-ratio: 4/5; max-height: 14rem; overflow: hidden; background: var(--paper); display: grid; place-items: center; }
+.connectionPortrait img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.connectionPortrait span { font-family: 'Barlow Condensed', sans-serif; font-size: 4rem; color: var(--red); text-transform: uppercase; }
+.connectionPlayer > strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; line-height: 0.9; text-transform: uppercase; }
+.connectionPlayer > small { color: var(--muted); font-size: 0.68rem; }
+.clubChips { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.clubChips span { font-size: 0.58rem; border: 1px solid var(--line); padding: 0.12rem 0.3rem; }
+.bridge { width: 5rem; height: 5rem; border-radius: 50%; background: var(--ink); color: var(--lime); display: grid; place-items: center; align-content: center; gap: 0.1rem; text-align: center; }
+.bridge span { font-family: 'Barlow Condensed', sans-serif; font-size: 2rem; line-height: 0.8; }
+.bridge small { font-size: 0.45rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--paper); max-width: 4rem; }
+.connectionOptions { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.connectionOption { background: var(--paper); border: 0; padding: 0.8rem; display: flex; justify-content: space-between; align-items: center; gap: 0.4rem; font: inherit; font-size: 0.8rem; text-align: left; cursor: pointer; }
+.connectionOption b { color: var(--muted); }
+.connectionCorrect { background: #dff0b8; }
+.connectionWrong { background: #e8c9c2; }
+.connectionOption:disabled { cursor: default; }
+@media (max-width: 760px) {
+  .connectionBoard { grid-template-columns: 1fr; }
+  .bridge { width: 100%; height: 3rem; border-radius: 0; }
+  .connectionOptions { grid-template-columns: 1fr; }
 }
