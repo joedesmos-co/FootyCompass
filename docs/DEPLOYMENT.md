@@ -38,3 +38,4 @@ Flair is deployed under `/design-lab/flair` and remains noindex. It is available
 ## Release log
 
 - `1a2150dc` — Unified Flair discovery, profiles, stats tabs and native Connection Five. Commercial-safe build, 2,863 routes.
+- `7746357c` — Production deployment of the commercial-safe World XI build. 2,863 routes / 2,617 indexable. Live check: 98 performance / 100 accessibility / 2.3 s LCP.
