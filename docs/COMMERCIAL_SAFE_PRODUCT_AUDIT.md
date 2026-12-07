@@ -19,7 +19,7 @@ This audit evaluates the commercial-safe website as a product, not just as a sou
 | Season-record clubs | 423 | 423 |
 | Time Machine deep dives | 25 | 25 |
 | Routes / indexable | 3,335 / 2,617 | **2,850 / 2,617** |
-| Internal links | 147,384 | **124,960** |
+| Internal links | 147,384 | **124,973** |
 | Errors / warnings | 0 / 0 | **0 / 0** |
 
 ## 2. What remains fully functional
@@ -44,9 +44,10 @@ This audit evaluates the commercial-safe website as a product, not just as a sou
 
 ### Official current-season statistics
 
-- 843 official overlay records are removed; only one non-official/safe overlay remains.
+- 843 official overlay records are removed. The single retained overlay record is **Lionel Messi’s Wikipedia-derived all-club and international snapshot**, marked `verified: false`; it is not an official league source.
 - Development comprehensive falls from 1,192 to 1,105. The 87-player difference is mostly players whose only statistics source was an official overlay.
-- Latest-season league assists, minutes, starts, cards and goalkeeper metrics largely disappear.
+- Field-level safe coverage: appearances **1,388**, goals **1,388**, assists **0**, minutes **0**, starts **0**, yellow cards **0**, red cards **0**. International appearances/goals remain **694**. See `docs/STAT_FIELD_COVERAGE_SPLITS.md`.
+- Latest-season league assists, minutes, starts, cards and goalkeeper metrics disappear.
 - Head to Head still works for career and international scopes; the “latest season” official overlay section becomes sparse or unavailable.
 
 ### Games

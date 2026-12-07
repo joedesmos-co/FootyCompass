@@ -50,6 +50,9 @@ Current state:
 - 1,398 clubs; 977 routable; 771 indexable; 766 substantive under the campaign definition; 690 under the stricter structured-data audit; 206 thin/noindex; 352 clubs without a verified QID and 421 clubs unrouted.
 - 60 verified current squads; 1,884 squad entries; 979 comprehensive players inside those squads.
 - 12 supported leagues.
+- 308 of 485 basic identities now meet the separate age-appropriate youth/academy profile definition; 174 still lack birth dates. See `docs/YOUTH_PROFILE_COMPLETENESS.md`.
+- Field-level statistics splits and the commercial-safe loss of assists/minutes/starts/cards are recorded in `docs/STAT_FIELD_COVERAGE_SPLITS.md`.
+- `/design-lab/review` now includes working links to all five games, Time Machine, Head to Head, Journey, Passport, My Club, XI Builder and a commercial-safe capability panel.
 - 265 validated Connection Five puzzles; independent validator 0 errors.
 
 ## 4. Commercial decision

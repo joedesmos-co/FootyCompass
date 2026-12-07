@@ -41,7 +41,9 @@
     "data:link-enriched": "node scripts/link-enriched-squad.mjs",
     "data:current-league": "node scripts/apply-current-league.mjs",
     "data:audit-stat-fields": "node scripts/audit-stat-fields.mjs",
-    "data:home": "node scripts/build-home-data.mjs"
+    "data:home": "node scripts/build-home-data.mjs",
+    "data:audit-youth": "node scripts/audit-youth-profiles.mjs",
+    "data:audit-stat-splits": "node scripts/audit-stat-fields-splits.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",

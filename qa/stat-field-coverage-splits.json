@@ -1,0 +1,213 @@
+{
+  "generatedAt": "2026-12-07T11:16:40.777Z",
+  "players": 1617,
+  "overall": {
+    "dev": {
+      "appearances": 1534,
+      "goals": 1479,
+      "assists": 641,
+      "minutes": 842,
+      "starts": 811,
+      "yellowCards": 740,
+      "redCards": 527,
+      "internationalApps": 694,
+      "internationalGoals": 694
+    },
+    "safe": {
+      "appearances": 1388,
+      "goals": 1388,
+      "assists": 0,
+      "minutes": 0,
+      "starts": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "internationalApps": 694,
+      "internationalGoals": 694
+    }
+  },
+  "byActivity": {
+    "Retired": {
+      "players": 783,
+      "dev": {
+        "appearances": 751,
+        "goals": 731,
+        "assists": 313,
+        "minutes": 412,
+        "starts": 398,
+        "yellowCards": 357,
+        "redCards": 256,
+        "internationalApps": 405,
+        "internationalGoals": 405
+      },
+      "safe": {
+        "appearances": 688,
+        "goals": 688,
+        "assists": 0,
+        "minutes": 0,
+        "starts": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "internationalApps": 405,
+        "internationalGoals": 405
+      }
+    },
+    "Active": {
+      "players": 796,
+      "dev": {
+        "appearances": 746,
+        "goals": 711,
+        "assists": 317,
+        "minutes": 416,
+        "starts": 399,
+        "yellowCards": 370,
+        "redCards": 260,
+        "internationalApps": 265,
+        "internationalGoals": 265
+      },
+      "safe": {
+        "appearances": 664,
+        "goals": 664,
+        "assists": 0,
+        "minutes": 0,
+        "starts": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "internationalApps": 265,
+        "internationalGoals": 265
+      }
+    },
+    "Unknown": {
+      "players": 38,
+      "dev": {
+        "appearances": 37,
+        "goals": 37,
+        "assists": 11,
+        "minutes": 14,
+        "starts": 14,
+        "yellowCards": 13,
+        "redCards": 11,
+        "internationalApps": 24,
+        "internationalGoals": 24
+      },
+      "safe": {
+        "appearances": 36,
+        "goals": 36,
+        "assists": 0,
+        "minutes": 0,
+        "starts": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "internationalApps": 24,
+        "internationalGoals": 24
+      }
+    }
+  },
+  "byPosition": {
+    "FW": {
+      "players": 447,
+      "dev": {
+        "appearances": 423,
+        "goals": 416,
+        "assists": 204,
+        "minutes": 241,
+        "starts": 230,
+        "yellowCards": 216,
+        "redCards": 159,
+        "internationalApps": 224,
+        "internationalGoals": 224
+      },
+      "safe": {
+        "appearances": 385,
+        "goals": 385,
+        "assists": 0,
+        "minutes": 0,
+        "starts": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "internationalApps": 224,
+        "internationalGoals": 224
+      }
+    },
+    "MF": {
+      "players": 538,
+      "dev": {
+        "appearances": 514,
+        "goals": 496,
+        "assists": 237,
+        "minutes": 305,
+        "starts": 294,
+        "yellowCards": 269,
+        "redCards": 188,
+        "internationalApps": 233,
+        "internationalGoals": 233
+      },
+      "safe": {
+        "appearances": 459,
+        "goals": 459,
+        "assists": 0,
+        "minutes": 0,
+        "starts": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "internationalApps": 233,
+        "internationalGoals": 233
+      }
+    },
+    "DF": {
+      "players": 467,
+      "dev": {
+        "appearances": 443,
+        "goals": 421,
+        "assists": 173,
+        "minutes": 249,
+        "starts": 241,
+        "yellowCards": 223,
+        "redCards": 153,
+        "internationalApps": 194,
+        "internationalGoals": 194
+      },
+      "safe": {
+        "appearances": 400,
+        "goals": 400,
+        "assists": 0,
+        "minutes": 0,
+        "starts": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "internationalApps": 194,
+        "internationalGoals": 194
+      }
+    },
+    "GK": {
+      "players": 165,
+      "dev": {
+        "appearances": 154,
+        "goals": 146,
+        "assists": 27,
+        "minutes": 47,
+        "starts": 46,
+        "yellowCards": 32,
+        "redCards": 27,
+        "internationalApps": 43,
+        "internationalGoals": 43
+      },
+      "safe": {
+        "appearances": 144,
+        "goals": 144,
+        "assists": 0,
+        "minutes": 0,
+        "starts": 0,
+        "yellowCards": 0,
+        "redCards": 0,
+        "internationalApps": 43,
+        "internationalGoals": 43
+      }
+    }
+  },
+  "goalkeeperEligible": {
+    "players": 165,
+    "cleanSheets": 27,
+    "saves": 0,
+    "goalsConceded": 46
+  }
+}

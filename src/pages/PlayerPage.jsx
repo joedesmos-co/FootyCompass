@@ -220,10 +220,19 @@ function PlayerProfile({ player, stats }) {
   const competitionLabel = currentClub?.club?.leagueName || stats?.latestSeason?.competition || leagueLabel(club);
   const nationality = getPlayerNationality(player);
   const age = getAge(player);
+  const basicAgeGroup = age == null ? null : age <= 16 ? 'U16' : age <= 17 ? 'U17' : age <= 18 ? 'U18' : age <= 19 ? 'U19' : age <= 21 ? 'U21' : null;
   const height = player.heightCm;
   const careerStart = player.spells[0]?.start?.slice(0, 4);
   const careerEnd = player.spells.find((spell) => spell.ongoing) ? 'present' : player.spells[player.spells.length - 1]?.end?.slice(0, 4);
   const selectedSpell = player.spells[selectedSpellIndex] || player.spells[0] || null;
+  const datedSpells = (player.spells || []).filter((spell) => spell.start);
+  const firstSpell = datedSpells[0] || null;
+  const lastSpell = datedSpells[datedSpells.length - 1] || null;
+  const longestSpell = [...datedSpells].sort((a, b) => {
+    const span = (spell) => Number((spell.end || '2026').slice(0, 4)) - Number(spell.start.slice(0, 4));
+    return span(b) - span(a);
+  })[0] || null;
+  const careerStops = [...new Map([firstSpell, longestSpell, lastSpell].filter(Boolean).map((spell) => [spell.clubId, spell])).values()];
   const selectedSeason = stats?.seasons?.find((season) => String(season.id) === String(seasonId)) || latestSeason;
   const effectiveScope = getSeasonScope(selectedSeason, scope) ? scope : selectedSeason ? stats.defaultScope : 'league';
   const selectedMetrics = getSeasonScope(selectedSeason, effectiveScope);
@@ -328,7 +337,7 @@ function PlayerProfile({ player, stats }) {
             <span className={styles.identityGhost} aria-hidden="true">{player.role}</span>
             <div className={styles.identityBody}>
               <h1>{player.name}</h1>
-              {player.profileLevel === 'basic' ? <span className={styles.identityTag}>Squad identity · basic record</span> : null}
+              {player.profileLevel === 'basic' ? <span className={styles.identityTag}>{basicAgeGroup ? `Academy / squad identity · ${basicAgeGroup}` : 'Squad identity · basic record'}</span> : null}
               {clubName ? (
                 hasClubProfile(club) ? (
                   <Link to={`/clubs/${club.id}`} className={styles.clubLine}>
@@ -352,6 +361,7 @@ function PlayerProfile({ player, stats }) {
                 {age ? <span>{age} years</span> : null}
                 {height ? <><span className={styles.metaDot} aria-hidden="true" /><span>{height} cm</span></> : null}
               </div>
+              {careerStops.length >= 2 ? <div className={styles.careerRibbon} aria-label="Career path snapshot">{careerStops.map((spell, index) => <div key={`${spell.clubId}-${index}`} className={styles.ribbonStop}><ClubMark club={getClub(spell.clubId) || { name: spell.clubName }} size={24} /><span><strong>{spell.clubName}</strong><small>{spell.start?.slice(0, 4)}{spell.end ? `–${spell.end.slice(2, 4)}` : spell.ongoing ? '–now' : ''}</small></span>{index < careerStops.length - 1 ? <b aria-hidden="true">→</b> : null}</div>)}</div> : null}
               <div className={styles.actions}>
                 <button type="button" className={styles.action} onClick={() => setTab('career')}>Career history</button>
                 <button type="button" className={styles.action} onClick={() => setTab('statistics')}>View statistics</button>

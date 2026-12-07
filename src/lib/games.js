@@ -370,21 +370,22 @@ export function createMysteryRound(player, seed = 1) {
   const stats = PLAYER_STATS[player.id];
   const career = stats?.career;
   const countries = uniqueBy(clubs.map((spell) => getClub(spell.clubId)?.country).filter(Boolean), (country) => country);
-  const clues = [
-    `I represented ${getPlayerNationality(player)}.`,
-    `I played as a ${roleLabel(player.role).toLowerCase()}.`,
-    player.birthYear ? `I was born in ${player.birthYear}.` : 'My birth year is not recorded in our source.',
-    player.birthPlace ? `I was born in ${player.birthPlace}.` : null,
-    first ? `One of my first recorded clubs was ${first.clubName}.` : 'My first club is not recorded.',
-    middle.length ? `I also had documented spells at ${middle.map((spell) => spell.clubName).join(' and ')}.` : 'My career includes several clubs.',
-    countries.length >= 2 ? `I played club football in ${countries.slice(0, 3).join(', ')}.` : null,
-    career?.apps ? `My sourced career record is ${career.apps.toLocaleString('en-GB')} appearances and ${career.goals.toLocaleString('en-GB')} goals.` : null,
-    last ? `The last club recorded in my career is ${last.clubName}.` : 'My last club is not recorded.',
-  ].filter(Boolean);
+  const clueEntries = [
+    { category: 'Profile', text: `I represented ${getPlayerNationality(player)}.` },
+    { category: 'Profile', text: `I played as a ${roleLabel(player.role).toLowerCase()}.` },
+    { category: 'Profile', text: player.birthYear ? `I was born in ${player.birthYear}.` : 'My birth year is not recorded in our source.' },
+    { category: 'Profile', text: player.birthPlace ? `I was born in ${player.birthPlace}.` : null },
+    { category: 'Career', text: first ? `One of my first recorded clubs was ${first.clubName}.` : 'My first club is not recorded.' },
+    { category: 'Career', text: middle.length ? `I also had documented spells at ${middle.map((spell) => spell.clubName).join(' and ')}.` : 'My career includes several clubs.' },
+    { category: 'Career', text: countries.length >= 2 ? `I played club football in ${countries.slice(0, 3).join(', ')}.` : null },
+    { category: 'Record', text: career?.apps ? `My sourced career record is ${career.apps.toLocaleString('en-GB')} appearances and ${career.goals.toLocaleString('en-GB')} goals.` : null },
+    { category: 'Career', text: last ? `The last club recorded in my career is ${last.clubName}.` : 'My last club is not recorded.' },
+  ].filter((entry) => entry.text);
   return {
     playerId: player.id,
     answer: player.name,
-    clues,
+    clues: clueEntries.map((entry) => entry.text),
+    clueCategories: clueEntries.map((entry) => entry.category),
     hints: {
       nationality: getPlayerNationality(player),
       position: roleLabel(player.role),

@@ -179,7 +179,8 @@ test.describe('campaign additions', () => {
 test('the visual review compares the three isolated directions', async ({ page }) => {
   await page.goto('/design-lab/review');
   await waitForApp(page);
-  await expect(page.getByRole('heading', { level: 1 })).toContainText(/Three ways to feel football/i);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(/Football is not/i);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(/a dashboard/i);
   await expect(page.getByRole('link', { name: /Open Broadcast/i }).first()).toBeVisible();
   await expect(page.getByRole('link', { name: /Open Collection/i }).first()).toBeVisible();
   await expect(page.getByRole('link', { name: /Open Culture/i }).first()).toBeVisible();

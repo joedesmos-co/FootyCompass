@@ -38,7 +38,7 @@ export default function MysteryPlayerPage() {
   const round = useMemo(() => createRandomMysteryRound(seed, difficulty, recentRef.current), [seed, difficulty]);
   const player = getPlayer(round.playerId);
   const config = DIFFICULTIES[difficulty];
-  const [revealed, setRevealed] = useState(config.initial);
+  const [visible, setVisible] = useState(() => new Set(Array.from({ length: config.initial }, (_, index) => index)));
   const [guess, setGuess] = useState('');
   const [wrong, setWrong] = useState(0);
   const [hintsUsed, setHintsUsed] = useState(0);
@@ -48,13 +48,14 @@ export default function MysteryPlayerPage() {
   const [session, setSession] = useState({ score: 0, rounds: 0 });
   const [feedback, setFeedback] = useState(null);
   const suggestions = getAnswerSuggestions(guess, getMysteryPool(), 5);
+  const revealed = visible.size;
   const score = scoreFor(config, revealed, wrong, hintsUsed);
   const hiddenClues = Math.max(0, round.clues.length - revealed);
 
   function reset(nextDifficulty = difficulty) {
     setDifficulty(nextDifficulty);
     setSeed(Date.now());
-    setRevealed(DIFFICULTIES[nextDifficulty].initial);
+    setVisible(new Set(Array.from({ length: DIFFICULTIES[nextDifficulty].initial }, (_, index) => index)));
     setGuess('');
     setWrong(0);
     setHintsUsed(0);
@@ -116,9 +117,11 @@ export default function MysteryPlayerPage() {
     }
   }
 
-  function revealClue() {
-    if (revealed >= round.clues.length || status !== 'playing') return;
-    setRevealed((count) => count + 1);
+  function revealClue(index = null) {
+    if (status !== 'playing') return;
+    const next = index ?? round.clues.findIndex((_, clueIndex) => !visible.has(clueIndex));
+    if (next < 0 || visible.has(next)) return;
+    setVisible((current) => new Set([...current, next]));
     audio.play('reveal');
     setFeedback(null);
   }
@@ -200,14 +203,22 @@ export default function MysteryPlayerPage() {
           <div className={styles.questionMeta}><span>The clues</span><span>{revealed} visible · {hiddenClues} hidden</span></div>
           <div className={styles.clueList} style={{ marginTop: '0.8rem' }}>
             {round.clues.map((clue, index) => (
-              <div key={clue} className={`${styles.clueRow} ${index >= revealed ? styles.clueMuted : ''}`} style={{ gridTemplateColumns: '32px minmax(0, 1fr)' }}>
+              <div key={clue} className={`${styles.clueRow} ${!visible.has(index) ? styles.clueMuted : ''}`} style={{ gridTemplateColumns: '32px minmax(0, 1fr)' }}>
                 <span className={styles.clueIndex}>{String(index + 1).padStart(2, '0')}</span>
-                <span className={styles.clueClub}>{index < revealed ? clue : 'Locked clue — reveal to read it.'}</span>
+                <span className={styles.clueClub}>{visible.has(index) ? clue : 'Locked clue — reveal to read it.'}</span>
               </div>
             ))}
           </div>
+          <div className={styles.clueCategories}>
+            {['Profile', 'Career', 'Record'].map((category) => {
+              const next = round.clues.findIndex((_, index) => !visible.has(index) && round.clueCategories?.[index] === category);
+              const total = (round.clueCategories || []).filter((item) => item === category).length;
+              const shown = (round.clueCategories || []).filter((item, index) => item === category && visible.has(index)).length;
+              return <button key={category} type="button" className={styles.clueCategory} disabled={next < 0 || status !== 'playing'} onClick={() => revealClue(next)}><span>{category}</span><strong>{shown}/{total}</strong><small>{next < 0 ? 'Complete' : `Reveal −${config.revealCost}`}</small></button>;
+            })}
+          </div>
           <div className={styles.hintRow}>
-            <button type="button" className={styles.hintButton} disabled={revealed >= round.clues.length || status !== 'playing'} onClick={revealClue}>
+            <button type="button" className={styles.hintButton} disabled={revealed >= round.clues.length || status !== 'playing'} onClick={() => revealClue()}>
               {revealed >= round.clues.length ? 'All clues revealed' : `Reveal another clue (−${config.revealCost})`}
             </button>
           </div>

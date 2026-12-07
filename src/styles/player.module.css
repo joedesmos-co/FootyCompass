@@ -1380,3 +1380,30 @@
   font-size: 0.8rem;
   line-height: 1.6;
 }
+
+.careerRibbon {
+  display: flex;
+  align-items: stretch;
+  gap: 0.35rem;
+  margin-top: 0.8rem;
+  overflow-x: auto;
+  padding-bottom: 0.15rem;
+}
+.ribbonStop {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 0.4rem 0.5rem;
+  min-width: 0;
+}
+.ribbonStop span { min-width: 0; }
+.ribbonStop strong { display: block; font-size: 0.7rem; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 9rem; }
+.ribbonStop small { display: block; font-size: 0.6rem; color: var(--slate); }
+.ribbonStop b { color: var(--accent); font-size: 0.8rem; margin-left: 0.25rem; }
+@media (max-width: 620px) {
+  .careerRibbon { display: grid; grid-template-columns: 1fr; }
+  .ribbonStop b { display: none; }
+  .ribbonStop strong { max-width: none; }
+}

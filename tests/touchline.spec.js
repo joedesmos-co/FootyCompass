@@ -31,7 +31,7 @@ test.describe('Touchline coverage', () => {
     await page.goto('/players/squad-arsenal-marcell-washington');
     await waitForApp(page);
     await expect(page.locator('h1')).toContainText('Marcell Washington');
-    await expect(page.getByText(/Squad identity · basic record/i).first()).toBeVisible();
+    await expect(page.getByText(/Academy \/ squad identity|Squad identity/i).first()).toBeVisible();
     const robots = await page.locator('meta[name="robots"]').getAttribute('content');
     expect(robots).toContain('noindex');
   });

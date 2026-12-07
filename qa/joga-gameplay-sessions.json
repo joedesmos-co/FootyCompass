@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-07T00:00:00.000Z",
+  "note": "Manual Playwright sessions played after the Project Joga Bonito changes. Each session reached a real result state.",
+  "sessions": [
+    { "game": "Daily Challenge", "result": "five questions completed", "screenshot": "qa/joga-daily-result.png" },
+    { "game": "Connection Five", "mode": "Rising", "result": "five rounds completed", "screenshot": "qa/joga-connections-result.png" },
+    { "game": "Career Challenge", "result": "five rounds to full time", "screenshot": "qa/joga-career-result.png" },
+    { "game": "Mystery Player", "result": "category reveal plus complete round", "screenshot": "qa/joga-mystery-result.png" },
+    { "game": "Club Mastery", "result": "beginner level completed", "screenshot": "qa/joga-mastery-result.png" }
+  ]
+}

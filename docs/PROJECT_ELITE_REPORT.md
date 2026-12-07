@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_JOGA_BONITO_REPORT.md`. Retained for history.
+
 # Project Elite — campaign report
 
 Starting commit: `d63de11`

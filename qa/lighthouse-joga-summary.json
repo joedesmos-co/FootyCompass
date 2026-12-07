@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-07T13:03:59.678Z",
+  "surfaces": {
+    "home": {
+      "rows": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 1067,
+          "cls": 0,
+          "bytes": 379474
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 906,
+          "cls": 0,
+          "bytes": 379474
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 905,
+          "cls": 0,
+          "bytes": 379474
+        }
+      ],
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "lcp": 906,
+        "cls": 0,
+        "bytes": 379474
+      }
+    },
+    "player": {
+      "rows": [
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 1657,
+          "cls": 0,
+          "bytes": 394777
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 1662,
+          "cls": 0,
+          "bytes": 394777
+        },
+        {
+          "performance": 97,
+          "accessibility": 100,
+          "lcp": 1656,
+          "cls": 0,
+          "bytes": 394777
+        }
+      ],
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "lcp": 1657,
+        "cls": 0,
+        "bytes": 394777
+      }
+    },
+    "club": {
+      "rows": [
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 1961,
+          "cls": 0,
+          "bytes": 449289
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 1963,
+          "cls": 0,
+          "bytes": 449289
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 1957,
+          "cls": 0,
+          "bytes": 449289
+        }
+      ],
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "lcp": 1961,
+        "cls": 0,
+        "bytes": 449289
+      }
+    }
+  }
+}

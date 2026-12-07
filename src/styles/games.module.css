@@ -1345,3 +1345,11 @@
 .dailyTypeGrid > div { border: 1px solid var(--line, #d6d1c4); border-radius: 0.45rem; padding: 0.5rem 0.6rem; display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.7rem; background: var(--surface, #f7f4ea); }
 .dailyTypeGrid span { color: var(--slate, #667066); }
 .dailyTypeGrid strong { color: var(--ink, #172019); font-variant-numeric: tabular-nums; }
+
+.clueCategories { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; margin-top: 0.8rem; }
+.clueCategory { border: 1px solid var(--line, #d6d1c4); border-radius: 0.45rem; padding: 0.55rem 0.6rem; background: var(--surface, #f7f4ea); text-align: left; display: grid; gap: 0.1rem; }
+.clueCategory span { font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate, #667066); }
+.clueCategory strong { font-size: 0.9rem; color: var(--ink, #172019); }
+.clueCategory small { font-size: 0.64rem; color: var(--accent, #3f6b2e); }
+.clueCategory:disabled { opacity: 0.48; }
+@media (max-width: 560px) { .clueCategories { grid-template-columns: 1fr; } }

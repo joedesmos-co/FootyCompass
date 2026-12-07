@@ -80,6 +80,12 @@ Total navigable records remain **2,102** (1,617 core + 485 basic).
 
 The two namesake-fix basic identities from the previous checkpoint (Pepe at Villarreal, Zico at Leganés) remain separate current-player records. They are not affected by this campaign.
 
+### Youth and academy measurement
+
+A separate age-appropriate definition is recorded in `docs/YOUTH_PROFILE_COMPLETENESS.md`. It does not require a senior career. It measures name/id, birth date, nationality, position, club, roster source and roster date. **308 of 485** basic identities meet it; **174** still lack a birth date.
+
+This youth measure is never added to the comprehensive count and never substitutes for a senior career record.
+
 ## 4. Data versus classification
 
 - Previous published comprehensive: **747**.
