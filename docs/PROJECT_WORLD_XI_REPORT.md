@@ -35,7 +35,19 @@ The Flair routes use query parameters for entity selection:
 
 This keeps seven Flair routes instead of thousands of duplicate prerenders. All routes remain noindex and isolated.
 
-## 2. Performance architecture
+## 2. Professional profile architecture
+
+Flair player files now use the same tabs and scope language across the representative audit set:
+
+- Overview with identity, latest/last club, career totals and related players.
+- Statistics with season-by-season all-club rows, assists/minutes and international totals where recorded.
+- Career chronology.
+- Honours.
+- Attributed source biography.
+
+The audit covers Messi, Ronaldo, Pelé, Zico, Puskás, Haaland, Salah, David Raya, Buffon, Marta, a youth basic identity and a lesser-known current professional. Missing statistics, portraits and biographies are explicit. `qa/flair-profile-representativeness.json` records the field-level result.
+
+## 3. Performance architecture
 
 The Flair home no longer imports the full football graph, squads, articles bundle or portrait manifest.
 
@@ -48,7 +60,7 @@ The Flair home no longer imports the full football graph, squads, articles bundl
 
 Performance measured below.
 
-## 3. Football-information improvements
+## 4. Football-information improvements
 
 - **14 missing statistics records resolved** from cached alternative Wikipedia tables.
 - Missing-statistics backlog: **83 → 69**.
@@ -69,13 +81,13 @@ Within-source consistency check against parsed season sums (not independent veri
 
 The differences are visible in `qa/alternative-career-tables-crosscheck.json`; the profile never silently substitutes the season sum for the source total. No independent reusable dataset was available for an external cross-check.
 
-## 4. Six unresolved priority records
+## 5. Six unresolved priority records
 
 Pelé, Ferenc Puskás, Gheorghe Hagi, Mia Hamm, Hope Solo and Birgit Prinz remain missing. The specific reasons are documented in `docs/TARGETED_STATS_RESEARCH.md`: no compatible club career table, incompatible historical competition conventions, missing statistics headings or separate/incomplete club and national-team records.
 
 No totals were invented.
 
-## 5. Unified discovery routes
+## 6. Unified discovery routes
 
 Flair now has working, consistent navigation and Flair-native routes for:
 
@@ -95,7 +107,7 @@ Flair now has working, consistent navigation and Flair-native routes for:
 
 No discovery card sends the visitor into an unrelated visual system.
 
-## 6. Gameplay and interactive craftsmanship
+## 7. Gameplay and interactive craftsmanship
 
 - Career Challenge remains the flagship: three file-access modes, progressive club reveals, scoring costs, hints, wrong-answer comparison, player debrief, run strip, final share/replay, optional sound and reduced motion.
 - Connection Five is now a **Flair-native visual game** with portrait-led player sides, club chips, a bridge marker, connection-type label, visual options, feedback and final score. It uses the existing validated 265 puzzles.
@@ -103,7 +115,7 @@ No discovery card sends the visitor into an unrelated visual system.
 - Time Machine, Head to Head, Journey and Passport are linked through the arcade/discovery hub.
 - No new standalone prototype was created.
 
-## 7. Desktop and mobile evidence
+## 8. Desktop and mobile evidence
 
 - `qa/flair-home.png`
 - `qa/flair-home-mobile.png`
@@ -128,7 +140,7 @@ No discovery card sends the visitor into an unrelated visual system.
 - `qa/flair-xi.png`
 - `qa/flair-xi-mobile.png`
 
-## 8. Commercial-safe functionality
+## 9. Commercial-safe functionality
 
 Flair uses only production shards and openly sourced player/club records. The commercial-safe build withholds official squads and overlays, so Flair club pages show the unverified current-squad state and player pages lose official current-season fields.
 
@@ -143,16 +155,16 @@ The commercial-safe build is revalidated:
 - Flair club shards show the unverified current-squad state. Flair player stats shards contain only the retained Wikipedia tables; no official overlay fields leak into the safe Flair player or club templates.
 - Career Challenge uses the retained career index; Connection Five uses validated career overlaps already present in the open dataset.
 
-## 9. Performance and QA
+## 10. Performance and QA
 
 | Check | Result |
 |---|---|
 | Production build | **3,348 routes; 2,617 indexable** |
 | Static audit | **0 errors, 0 warnings; 147,690 internal links; 0 missing; 430 external** |
 | Duplicate titles/descriptions | **0 / 0** |
-| Flair browser suite | **25 passed** across five projects; **25/25 also pass against the commercial-safe build** |
+| Flair browser suite | **30 passed** across five projects |
 | Flair accessibility (axe) | **0 violations** on home, directory, player, clubs, club file, Career, Connection, XI and My Club |
-| Flair Lighthouse (local) | **98 median performance, 100 accessibility, 2.42 s LCP, 0.00013 CLS, 364 KiB** |
+| Flair Lighthouse (local) | **99 median performance, 100 accessibility, 1.95 s LCP, 0.00013 CLS, 365 KiB** |
 | Flair Lighthouse (live) | **99 performance, 100 accessibility, 1.9–2.1 s LCP, 0 CLS, 374 KiB** |
 | Production home/player/club Lighthouse | **100 / 99 / 99**, CLS 0 |
 | 200% zoom-equivalent | **10 pages, 0 overflow, 0 page errors** |
@@ -162,9 +174,9 @@ The commercial-safe build is revalidated:
 
 The Flair target is met: performance above 90, accessibility at 100, LCP below 2.5 s and CLS below 0.1. The production routes retain their entity-specific shard loading.
 
-The full regression matrix had **621 passed, 27 skipped, 2 Chromium-only timeouts** in its last complete run; both timeouts passed individually. The final Flair suite adds **25 passed** cases.
+The full regression matrix had **621 passed, 27 skipped, 2 Chromium-only timeouts** in its last complete run; both timeouts passed individually. The final Flair suite adds **30 passed** cases.
 
-## 10. Remaining limitations
+## 11. Remaining limitations
 
 - The player atlas index is 448 KiB; only the directory route loads it.
 - Home and profile routes are lightweight, but Flair remains a design-lab experiment, not a production launch.

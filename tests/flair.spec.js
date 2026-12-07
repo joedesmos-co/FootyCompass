@@ -58,3 +58,13 @@ test('Flair discovery routes are working', async ({ page }) => {
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   }
 });
+
+test('Flair player file exposes statistics and source biography tabs', async ({ page }) => {
+  await page.goto('/design-lab/flair/players?id=zico');
+  await waitForApp(page);
+  await page.getByRole('tab', { name: /statistics/i }).click();
+  await expect(page.getByText(/Read the scope/i)).toBeVisible();
+  await expect(page.getByText(/700/).first()).toBeVisible();
+  await page.getByRole('tab', { name: /about/i }).click();
+  await expect(page.getByText(/Source biography/i).first()).toBeVisible();
+});
