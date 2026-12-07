@@ -34,3 +34,7 @@ The owner has authorised push and deployment for validated checkpoints. The live
 ## Flair
 
 Flair is deployed under `/design-lab/flair` and remains noindex. It is available for owner testing but is not the production visual system.
+
+## Release log
+
+- `1a2150dc` — Unified Flair discovery, profiles, stats tabs and native Connection Five. Commercial-safe build, 2,863 routes.
