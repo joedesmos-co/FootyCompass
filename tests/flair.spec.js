@@ -50,3 +50,11 @@ test('Flair XI and My Club are interactive', async ({ page }) => {
   await page.locator('[class*="pickCard"]').first().click();
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
 });
+
+test('Flair discovery routes are working', async ({ page }) => {
+  for (const path of ['/design-lab/flair/leagues', '/design-lab/flair/leagues?id=premier-league', '/design-lab/flair/time-machine', '/design-lab/flair/head-to-head', '/design-lab/flair/journey', '/design-lab/flair/passport']) {
+    await page.goto(path);
+    await waitForApp(page);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  }
+});

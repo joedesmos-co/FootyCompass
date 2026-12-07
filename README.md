@@ -163,8 +163,8 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the data flow and rendering
 
 - New work lives on `footycompass-rebirth`.
 - `master`, `footycompass-v2` and the backup tags are untouched.
-- The previous production website remains the live deployment; this branch has **not** been merged or deployed.
-- Do not merge, force-push or deploy without explicit approval.
+- The commercial-safe build is deployed to `https://footycompass.com` via Cloudflare Pages. See `docs/DEPLOYMENT.md` for release and rollback steps.
+- Push validated checkpoints and deploy only the commercial-safe build. Never deploy review-status official squads or overlays.
 - The fully audited data scope is intentionally smaller than the old auto-generated dataset. That is a deliberate quality decision, not an unfinished import.
 
 ## Known limits

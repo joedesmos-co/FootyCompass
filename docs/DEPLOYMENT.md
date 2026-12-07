@@ -1,0 +1,36 @@
+# Deployment runbook
+
+## Live product
+
+- Domain: `https://footycompass.com`
+- Preview domain: `https://footybrain.pages.dev`
+- Cloudflare Pages project: `footycompass`
+- Production branch: `master`
+- Source branch: `footycompass-redesign`
+
+## Policy
+
+The owner has authorised push and deployment for validated checkpoints. The live site is public beta.
+
+**Only deploy the commercial-safe build.** Development data contains review-status official squads and overlays whose redistribution rights are not cleared.
+
+## Release steps
+
+1. Run the production build and full browser/static/accessibility checks.
+2. Run `node scripts/export-commercial-safe-data.mjs`.
+3. Build and audit the commercial-safe dist.
+4. Confirm no official squads, overlays, provider strings or `squad-*` routes leak.
+5. Commit source changes and push `footycompass-redesign`.
+6. Deploy the safe dist:
+   `npx wrangler pages deploy dist --project-name footycompass --branch master --commit-dirty=true`
+7. Verify `/`, `/design-lab/flair` and representative player/club/game/gate routes on `https://footycompass.com`.
+8. Keep the previous Cloudflare Pages deployment as the rollback point.
+
+## Rollback
+
+- Cloudflare Pages retains deployment history; promote the previous deployment.
+- Source rollback is a normal `git revert` on a new commit. Do not force-push shared branches.
+
+## Flair
+
+Flair is deployed under `/design-lab/flair` and remains noindex. It is available for owner testing but is not the production visual system.

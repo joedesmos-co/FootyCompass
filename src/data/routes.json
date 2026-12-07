@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T21:43:49.571Z",
+  "generatedAt": "2026-12-07T22:52:00.158Z",
   "dataAsOf": "2026-11-29",
-  "total": 3343,
+  "total": 3348,
   "indexable": 2617,
   "routes": [
     {
@@ -351,6 +351,41 @@
     },
     {
       "path": "/design-lab/flair/connections",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/leagues",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/time-machine",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/head-to-head",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/journey",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/passport",
       "priority": 0.01,
       "changefreq": "yearly",
       "type": "design-lab",

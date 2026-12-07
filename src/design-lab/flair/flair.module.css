@@ -287,3 +287,11 @@
   .bridge { width: 100%; height: 3rem; border-radius: 0; }
   .connectionOptions { grid-template-columns: 1fr; }
 }
+
+.hubGrid { display: grid; grid-template-columns: repeat(auto-fit,minmax(14rem,1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.hubCard { background: var(--paper); padding: 0.9rem; display: grid; gap: 0.3rem; text-decoration: none; }
+.hubCard > span { font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); }
+.hubCard strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; line-height: 0.95; text-transform: uppercase; }
+.hubCard p, .hubCard small { margin: 0; color: var(--muted); font-size: 0.7rem; line-height: 1.4; }
+.hubCard small { font-size: 0.62rem; }
+.hubCard b { margin-top: 0.35rem; font-size: 0.7rem; }

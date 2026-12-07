@@ -12,8 +12,13 @@ const Clubs = lazy(() => import('./FlairClubs.jsx'));
 const Arcade = lazy(() => import('./FlairArcade.jsx'));
 const Career = lazy(() => import('./FlairCareer.jsx'));
 const Connection = lazy(() => import('./FlairConnection.jsx'));
+const Leagues = lazy(() => import('./FlairLeagues.jsx'));
+const TimeMachine = lazy(() => import('./FlairTimeMachine.jsx'));
+const HeadToHead = lazy(() => import('./FlairHeadToHead.jsx'));
+const Journey = lazy(() => import('./FlairJourney.jsx'));
+const Passport = lazy(() => import('./FlairPassport.jsx'));
 
-const NAV = [['Home', ''], ['Players', 'players'], ['Clubs', 'clubs'], ['Arcade', 'arcade'], ['My Club', 'my-club']];
+const NAV = [['Home', ''], ['Players', 'players'], ['Clubs', 'clubs'], ['Leagues', 'leagues'], ['Arcade', 'arcade'], ['Time Machine', 'time-machine'], ['Head to Head', 'head-to-head'], ['Journey', 'journey'], ['Passport', 'passport'], ['My Club', 'my-club']];
 
 function useView() {
   const [params] = useSearchParams();
@@ -49,10 +54,15 @@ export default function FlairApp() {
     clubs: [id ? 'Flair club file' : 'Flair Club Files — the football universe', 'Routable clubs with identity, legends, seasons, honours and supporter guides.'],
     arcade: ['Flair Arcade — play the record', 'Five football games built from the real FootyCompass record.'],
     connections: ['Flair Connection Five — two careers, one bridge', 'A visual five-round connection game using validated teammate overlaps.'],
+    leagues: [id ? 'Flair league file' : 'Flair League Atlas — supported competitions', 'Leagues, clubs, recorded careers and historical coverage.'],
+    'time-machine': ['Flair Time Machine — historical club seasons', 'Season records, players in coverage, honours and context.'],
+    'head-to-head': ['Flair Head to Head — compatible comparisons', 'Career and international records without invented ratings.'],
+    journey: ['Flair Football Journey — one career, every stop', 'A visual chronology of documented club spells.'],
+    passport: ['Flair Football Passport — local discoveries', 'Local milestones for players, clubs and games. No account.'],
     career: ['Flair Career Challenge — five progressive careers', 'A five-round career guessing game with club reveals, score decisions and player debriefs.'],
     'my-club': ['Flair My Club — a local football clubhouse', 'Pick a club for legends, guide, history, games and XI building.'],
     xi: ['Flair XI — a working tactics board', 'Pick a formation and eleven real footballers on a working pitch.'],
   };
   const [title, description] = titles[view] || titles.home;
-  return <div className={styles.page}><Seo title={title} description={description} path={`/design-lab/flair${view === 'home' ? '' : `/${view}`}`} noindex /><Nav view={view} /><main><Suspense fallback={<div className={styles.loading}>Loading the football universe…</div>}>{view === 'players' ? <Players /> : view === 'clubs' ? <Clubs /> : view === 'arcade' ? <Arcade view="arcade" /> : view === 'connections' ? <Connection /> : view === 'career' ? <Career /> : view === 'my-club' ? <Arcade view="my-club" /> : view === 'xi' ? <Arcade view="xi" /> : <Home />}</Suspense></main><footer className={styles.footer}><span>FootyCompass Flair · isolated working experiment</span><span>Real record · no invented ratings</span><Link to="/design-lab/review">Review hub ↗</Link></footer></div>;
+  return <div className={styles.page}><Seo title={title} description={description} path={`/design-lab/flair${view === 'home' ? '' : `/${view}`}`} noindex /><Nav view={view} /><main><Suspense fallback={<div className={styles.loading}>Loading the football universe…</div>}>{view === 'players' ? <Players /> : view === 'clubs' ? <Clubs /> : view === 'arcade' ? <Arcade view="arcade" /> : view === 'connections' ? <Connection /> : view === 'leagues' ? <Leagues /> : view === 'time-machine' ? <TimeMachine /> : view === 'head-to-head' ? <HeadToHead /> : view === 'journey' ? <Journey /> : view === 'passport' ? <Passport /> : view === 'career' ? <Career /> : view === 'my-club' ? <Arcade view="my-club" /> : view === 'xi' ? <Arcade view="xi" /> : <Home />}</Suspense></main><footer className={styles.footer}><span>FootyCompass Flair · isolated working experiment</span><span>Real record · no invented ratings</span><Link to="/design-lab/review">Review hub ↗</Link></footer></div>;
 }
