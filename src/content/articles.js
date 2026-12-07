@@ -4,6 +4,7 @@ import { touchlineClubGuides } from './touchlineGuides.js';
 import { invinciblesClubGuides } from './invinciblesGuides.js';
 import { infinityClubGuides } from './infinityGuides.js';
 import { legendsClubGuides } from './legendsGuides.js';
+import { goldenClubGuides } from './goldenGuides.js';
 
 // Editorial content for FootyCompass.
 // All articles are original copy. Factual claims are checked against the
@@ -1459,6 +1460,7 @@ clubGuides.push(...touchlineClubGuides);
 clubGuides.push(...invinciblesClubGuides);
 clubGuides.push(...infinityClubGuides);
 clubGuides.push(...legendsClubGuides);
+clubGuides.push(...goldenClubGuides);
 
 export const allArticles = [...clubGuides, ...historyFeatures, ...beginnerGuides];
 

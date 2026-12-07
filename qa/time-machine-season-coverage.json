@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T23:44:03.818Z",
-  "total": 15,
-  "covered": 15,
+  "generatedAt": "2026-12-07T01:17:49.633Z",
+  "total": 25,
+  "covered": 25,
   "rows": [
     {
       "id": "leicester-2015-16",
@@ -165,6 +165,116 @@
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/nl.1.json",
       "seasonComplete": true,
       "matches": 34,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "manchester-city-2013-14",
+      "clubId": "manchester-city",
+      "season": "2013-14",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2013-14/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "chelsea-2014-15",
+      "clubId": "chelsea",
+      "season": "2014-15",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "bayern-2012-13",
+      "clubId": "bayern-munich",
+      "season": "2012-13",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json",
+      "seasonComplete": true,
+      "matches": 34,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "dortmund-2012-13",
+      "clubId": "borussia-dortmund",
+      "season": "2012-13",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/de.1.json",
+      "seasonComplete": true,
+      "matches": 34,
+      "position": 2,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "barcelona-2012-13",
+      "clubId": "barcelona",
+      "season": "2012-13",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2012-13/es.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "real-madrid-2013-14",
+      "clubId": "real-madrid",
+      "season": "2013-14",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2013-14/es.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 3,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "juventus-2014-15",
+      "clubId": "juventus",
+      "season": "2014-15",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2014-15/it.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "psg-2017-18",
+      "clubId": "paris-saint-germain",
+      "season": "2017-18",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2017-18/fr.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 1,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "liverpool-2018-19",
+      "clubId": "liverpool",
+      "season": "2018-19",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2018-19/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
+      "position": 2,
+      "positionBasis": "calculated-final"
+    },
+    {
+      "id": "manchester-city-2022-23",
+      "clubId": "manchester-city",
+      "season": "2022-23",
+      "covered": true,
+      "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2022-23/en.1.json",
+      "seasonComplete": true,
+      "matches": 38,
       "position": 1,
       "positionBasis": "calculated-final"
     }

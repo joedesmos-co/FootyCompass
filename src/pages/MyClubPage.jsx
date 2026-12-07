@@ -10,6 +10,7 @@ import { readJson, STORAGE_KEYS } from '../lib/storage.js';
 import { getClubGuide, rivalries } from '../content/articles.js';
 import clubKnowledge from '../data/clubKnowledge.json';
 import clubSeasons from '../data/clubSeasons.json';
+import featuredSeasons from '../data/featuredSeasons.json';
 import { getAccessibleInk, getClubColors } from '../data/brand.js';
 import styles from '../styles/myClubPage.module.css';
 
@@ -56,6 +57,7 @@ export default function MyClubPage() {
   const clubInk = clubColors ? getAccessibleInk(clubColors.primary) : '#ffffff';
   const dossier = club ? clubKnowledge.clubs?.[club.id] || null : null;
   const seasonRows = club ? (clubSeasons.clubs[club.id]?.seasons || []).slice(0, 3) : [];
+  const timeMachineSeason = club ? featuredSeasons.seasons.find((season) => season.clubId === club.id) : null;
   const honours = club ? [...(club.honours || [])].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 4) : [];
   const clubRivalries = club ? (rivalries[club.id] || []).slice(0, 2) : [];
   const nextMastery = (() => {
@@ -227,6 +229,7 @@ export default function MyClubPage() {
               {(seasonRows.length || honours.length) ? (
                 <section className={styles.panel + ' ' + styles.widePanel} aria-labelledby="history-heading">
                   <div className={styles.panelHead}><div><span className="eyebrow">Club history</span><h2 id="history-heading">Recent seasons and the trophy cabinet</h2></div>{guide ? <Link to={guide.href}>Full guide →</Link> : null}</div>
+                  {timeMachineSeason ? <div className={styles.nextChallenge}><span>Time Machine</span><strong>{timeMachineSeason.season} · {timeMachineSeason.title}</strong><Link to={`/design-lab/time-machine?club=${club.id}&season=${timeMachineSeason.season}`}>Open the historical deep dive →</Link></div> : null}
                   <div className={styles.historyGrid}>
                     <div className={styles.historyBlock}>
                       <span>Recent league record</span>

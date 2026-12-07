@@ -1,6 +1,6 @@
 # Premier League senior squad completion
 
-Generated: 2026-12-06
+Generated: 2026-12-07
 
 Senior = aged 22 or older on the verified roster date, or already has a dated non-youth senior spell. Youth = younger and no dated senior spell. Comprehensive = core identity + dated career + statistics source + accepted portrait. “Commercial eligible” excludes players whose only statistics are the official overlay.
 

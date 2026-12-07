@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:14:59.861Z",
+  "generatedAt": "2026-12-07T01:57:17.885Z",
   "clubs": {
     "arsenal": {
       "id": "arsenal",
@@ -1175,7 +1175,7 @@
       "name": "SC Paderborn 07",
       "leagueName": "Bundesliga",
       "country": "Germany",
-      "seasons": 12
+      "seasons": 14
     },
     "schalke-04": {
       "id": "schalke-04",
@@ -1196,14 +1196,14 @@
       "name": "1. FC Kaiserslautern",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 12
+      "seasons": 15
     },
     "karlsruher": {
       "id": "karlsruher",
       "name": "Karlsruher SC",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 11
+      "seasons": 13
     },
     "darmstadt-98": {
       "id": "darmstadt-98",
@@ -1224,21 +1224,21 @@
       "name": "Arminia Bielefeld",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 10
+      "seasons": 11
     },
     "preu-en-munster": {
       "id": "preu-en-munster",
       "name": "SC Preußen Münster",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 2
+      "seasons": 8
     },
     "holstein-kiel": {
       "id": "holstein-kiel",
       "name": "Holstein Kiel",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 9
+      "seasons": 12
     },
     "1-nurnberg": {
       "id": "1-nurnberg",
@@ -1266,7 +1266,7 @@
       "name": "Eintracht Braunschweig",
       "leagueName": null,
       "country": null,
-      "seasons": 11
+      "seasons": 13
     },
     "spvgg-greuther-furth": {
       "id": "spvgg-greuther-furth",
@@ -1280,14 +1280,14 @@
       "name": "Dynamo Dresden",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 8
+      "seasons": 11
     },
     "1-fc-magdeburg-infobox": {
       "id": "1-fc-magdeburg-infobox",
       "name": "1. FC Magdeburg",
       "leagueName": null,
       "country": null,
-      "seasons": 5
+      "seasons": 10
     },
     "venezia": {
       "id": "venezia",
@@ -2001,7 +2001,7 @@
       "name": "Jahn Regensburg",
       "leagueName": null,
       "country": null,
-      "seasons": 8
+      "seasons": 10
     },
     "brescia": {
       "id": "brescia",
@@ -2141,21 +2141,21 @@
       "name": "SV Wehen Wiesbaden",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 2
+      "seasons": 8
     },
     "hansa-rostock-infobox": {
       "id": "hansa-rostock-infobox",
       "name": "Hansa Rostock",
       "leagueName": null,
       "country": null,
-      "seasons": 3
+      "seasons": 10
     },
     "osnabruck": {
       "id": "osnabruck",
       "name": "VfL Osnabrück",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 3
+      "seasons": 8
     },
     "r-c-lens": {
       "id": "r-c-lens",
@@ -2246,14 +2246,14 @@
       "name": "Erzgebirge Aue",
       "leagueName": null,
       "country": null,
-      "seasons": 9
+      "seasons": 10
     },
     "ingolstadt-04": {
       "id": "ingolstadt-04",
       "name": "FC Ingolstadt 04",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 8
+      "seasons": 10
     },
     "nimes-olympique": {
       "id": "nimes-olympique",
@@ -2337,7 +2337,7 @@
       "name": "Würzburger Kickers",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "seasons": 2
+      "seasons": 6
     },
     "reggina-1914": {
       "id": "reggina-1914",
@@ -2437,6 +2437,209 @@
       "country": "Austria",
       "seasons": 3
     },
+    "tsv-1860-munchen": {
+      "id": "tsv-1860-munchen",
+      "name": "TSV 1860 München",
+      "leagueName": "3. Liga",
+      "country": "Germany",
+      "seasons": 8
+    },
+    "1-fc-saarbrucken-infobox": {
+      "id": "1-fc-saarbrucken-infobox",
+      "name": "1. FC Saarbrücken",
+      "leagueName": null,
+      "country": null,
+      "seasons": 1
+    },
+    "sc-verl-infobox": {
+      "id": "sc-verl-infobox",
+      "name": "SC Verl",
+      "leagueName": null,
+      "country": null,
+      "seasons": 1
+    },
+    "waldhof-mannheim-infobox": {
+      "id": "waldhof-mannheim-infobox",
+      "name": "Waldhof Mannheim",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "hallescher": {
+      "id": "hallescher",
+      "name": "Hallescher",
+      "leagueName": "3. Liga",
+      "country": "Germany",
+      "seasons": 7
+    },
+    "msv-duisburg": {
+      "id": "msv-duisburg",
+      "name": "MSV Duisburg",
+      "leagueName": "2. Bundesliga",
+      "country": "Germany",
+      "seasons": 8
+    },
+    "meppen": {
+      "id": "meppen",
+      "name": "SV Meppen",
+      "leagueName": "Regionalliga",
+      "country": "Germany",
+      "seasons": 4
+    },
+    "lubeck": {
+      "id": "lubeck",
+      "name": "VfB Lübeck",
+      "leagueName": "3. Liga",
+      "country": "Germany",
+      "seasons": 1
+    },
+    "spvgg-unterhaching": {
+      "id": "spvgg-unterhaching",
+      "name": "SpVgg Unterhaching",
+      "leagueName": "3. Liga",
+      "country": "Germany",
+      "seasons": 5
+    },
+    "bsc-young-boys": {
+      "id": "bsc-young-boys",
+      "name": "BSC Young Boys",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "seasons": 4
+    },
+    "servette": {
+      "id": "servette",
+      "name": "Servette",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "seasons": 2
+    },
+    "lugano-infobox": {
+      "id": "lugano-infobox",
+      "name": "Lugano",
+      "leagueName": null,
+      "country": null,
+      "seasons": 3
+    },
+    "luzern": {
+      "id": "luzern",
+      "name": "FC Luzern",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "seasons": 4
+    },
+    "lausanne-sport": {
+      "id": "lausanne-sport",
+      "name": "FC Lausanne-Sport",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "seasons": 2
+    },
+    "st-gallen": {
+      "id": "st-gallen",
+      "name": "FC St. Gallen",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "seasons": 4
+    },
+    "zurich": {
+      "id": "zurich",
+      "name": "FC Zürich",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "seasons": 4
+    },
+    "sion": {
+      "id": "sion",
+      "name": "FC Sion",
+      "leagueName": "Challenge League",
+      "country": "Switzerland",
+      "seasons": 4
+    },
+    "stade-lausanne-ouchy": {
+      "id": "stade-lausanne-ouchy",
+      "name": "FC Stade Lausanne-Ouchy",
+      "leagueName": "Promotion League",
+      "country": "Switzerland",
+      "seasons": 2
+    },
+    "winterthur": {
+      "id": "winterthur",
+      "name": "FC Winterthur",
+      "leagueName": "Challenge League",
+      "country": "Switzerland",
+      "seasons": 2
+    },
+    "wil-1900": {
+      "id": "wil-1900",
+      "name": "FC Wil 1900",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "seasons": 2
+    },
+    "jablonec": {
+      "id": "jablonec",
+      "name": "FK Jablonec",
+      "leagueName": "Czech First League",
+      "country": "Czech Republic",
+      "seasons": 2
+    },
+    "viktoria-plzen": {
+      "id": "viktoria-plzen",
+      "name": "FC Viktoria Plzeň",
+      "leagueName": "Czech First League",
+      "country": "Czech Republic",
+      "seasons": 2
+    },
+    "slovan-liberec": {
+      "id": "slovan-liberec",
+      "name": "FC Slovan Liberec",
+      "leagueName": "Czech First League",
+      "country": "Czech Republic",
+      "seasons": 2
+    },
+    "fk-pardubice": {
+      "id": "fk-pardubice",
+      "name": "FK Pardubice",
+      "leagueName": null,
+      "country": null,
+      "seasons": 1
+    },
+    "sigma-olomouc-infobox": {
+      "id": "sigma-olomouc-infobox",
+      "name": "Sigma Olomouc",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "teplice": {
+      "id": "teplice",
+      "name": "FK Teplice",
+      "leagueName": "Czech First League",
+      "country": "Czech Republic",
+      "seasons": 2
+    },
+    "sfc-opava": {
+      "id": "sfc-opava",
+      "name": "SFC Opava",
+      "leagueName": "Czech FNL",
+      "country": "Czech Republic",
+      "seasons": 2
+    },
+    "mtk-budapest": {
+      "id": "mtk-budapest",
+      "name": "MTK Budapest",
+      "leagueName": "Nemzeti Bajnokság I",
+      "country": "Hungary",
+      "seasons": 2
+    },
+    "rubin-kazan": {
+      "id": "rubin-kazan",
+      "name": "Rubin Kazan",
+      "leagueName": "Russian Premier League",
+      "country": "Russia",
+      "seasons": 3
+    },
     "real-sociedad": {
       "id": "real-sociedad",
       "name": "Real Sociedad",
@@ -2457,6 +2660,97 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "seasons": 10
+    },
+    "chemnitzer": {
+      "id": "chemnitzer",
+      "name": "Chemnitzer",
+      "leagueName": "Regionalliga Nordost",
+      "country": "Germany",
+      "seasons": 5
+    },
+    "carl-zeiss-jena-infobox": {
+      "id": "carl-zeiss-jena-infobox",
+      "name": "Carl Zeiss Jena",
+      "leagueName": null,
+      "country": null,
+      "seasons": 3
+    },
+    "boca-juniors": {
+      "id": "boca-juniors",
+      "name": "Boca Juniors",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "seasons": 2
+    },
+    "river-plate-infobox": {
+      "id": "river-plate-infobox",
+      "name": "River Plate",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "velez-sarsfield-infobox": {
+      "id": "velez-sarsfield-infobox",
+      "name": "Vélez Sarsfield",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "racing-club": {
+      "id": "racing-club",
+      "name": "Racing Club",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "seasons": 2
+    },
+    "argentinos-juniors": {
+      "id": "argentinos-juniors",
+      "name": "Argentinos Juniors",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "seasons": 2
+    },
+    "defensa-y-justicia": {
+      "id": "defensa-y-justicia",
+      "name": "Defensa y Justicia",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "seasons": 2
+    },
+    "newells-old-boys": {
+      "id": "newells-old-boys",
+      "name": "Newell's Old Boys",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "seasons": 2
+    },
+    "talleres-de-cordoba": {
+      "id": "talleres-de-cordoba",
+      "name": "Talleres de Córdoba",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "seasons": 2
+    },
+    "estudiantes-infobox": {
+      "id": "estudiantes-infobox",
+      "name": "Estudiantes",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "independiente-infobox": {
+      "id": "independiente-infobox",
+      "name": "Independiente",
+      "leagueName": null,
+      "country": null,
+      "seasons": 2
+    },
+    "gimnasia-de-la-plata": {
+      "id": "gimnasia-de-la-plata",
+      "name": "Gimnasia de la plata",
+      "leagueName": null,
+      "country": "Colombia",
+      "seasons": 2
     },
     "de-graafschap-infobox": {
       "id": "de-graafschap-infobox",
@@ -2486,13 +2780,6 @@
       "country": "Spain",
       "seasons": 4
     },
-    "msv-duisburg": {
-      "id": "msv-duisburg",
-      "name": "MSV Duisburg",
-      "leagueName": "2. Bundesliga",
-      "country": "Germany",
-      "seasons": 4
-    },
     "bury": {
       "id": "bury",
       "name": "Bury",
@@ -2506,6 +2793,20 @@
       "leagueName": "National League South",
       "country": "United Kingdom",
       "seasons": 7
+    },
+    "energie-cottbus": {
+      "id": "energie-cottbus",
+      "name": "FC Energie Cottbus",
+      "leagueName": "3. Liga",
+      "country": "Germany",
+      "seasons": 5
+    },
+    "anzhi-makhachkala": {
+      "id": "anzhi-makhachkala",
+      "name": "FC Anzhi Makhachkala",
+      "leagueName": "Russian Second League",
+      "country": "Russia",
+      "seasons": 1
     },
     "novara": {
       "id": "novara",
@@ -2535,12 +2836,12 @@
       "country": "France",
       "seasons": 4
     },
-    "tsv-1860-munchen": {
-      "id": "tsv-1860-munchen",
-      "name": "TSV 1860 München",
-      "leagueName": "3. Liga",
-      "country": "Germany",
-      "seasons": 5
+    "fc-rot-wei-erfurt-infobox": {
+      "id": "fc-rot-wei-erfurt-infobox",
+      "name": "FC Rot-Weiß Erfurt",
+      "leagueName": null,
+      "country": null,
+      "seasons": 4
     },
     "vicenza": {
       "id": "vicenza",
@@ -2561,7 +2862,7 @@
       "name": "FSV Frankfurt",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
-      "seasons": 4
+      "seasons": 5
     },
     "grodig": {
       "id": "grodig",
@@ -2590,6 +2891,13 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "seasons": 4
+    },
+    "stuttgarter-kickers": {
+      "id": "stuttgarter-kickers",
+      "name": "Stuttgarter Kickers",
+      "leagueName": "Fußball-Regionalliga Südwest",
+      "country": "Germany",
+      "seasons": 2
     },
     "recreativo-de-huelva": {
       "id": "recreativo-de-huelva",
@@ -2624,13 +2932,6 @@
       "name": "Hércules",
       "leagueName": "LaLiga 2",
       "country": "Spain",
-      "seasons": 2
-    },
-    "energie-cottbus": {
-      "id": "energie-cottbus",
-      "name": "FC Energie Cottbus",
-      "leagueName": "3. Liga",
-      "country": "Germany",
       "seasons": 2
     },
     "torquay-united": {

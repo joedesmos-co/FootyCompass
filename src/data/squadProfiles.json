@@ -17321,66 +17321,6 @@
         "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
       }
     },
-    "squad-real-oviedo-jacobo-gonzalez": {
-      "id": "squad-real-oviedo-jacobo-gonzalez",
-      "qid": null,
-      "name": "Jacobo González",
-      "aliases": [
-        "Jacobo Glez.",
-        "Jacobo González"
-      ],
-      "description": "Basic squad identity from Real Oviedo’s official roster. Not a comprehensive career profile.",
-      "profileLevel": "basic",
-      "birthDate": "1997-03-25",
-      "birthYear": 1997,
-      "birthPlace": null,
-      "nationalities": [
-        "Spain"
-      ],
-      "nationality": "Spain",
-      "nationalTeamCountry": null,
-      "positions": [],
-      "role": "MF",
-      "heightCm": null,
-      "gender": "men",
-      "spells": [
-        {
-          "clubQid": "Q271574",
-          "clubId": "real-oviedo",
-          "clubName": "Real Oviedo",
-          "clubFullName": "Real Oviedo",
-          "start": null,
-          "end": null,
-          "startPrecision": null,
-          "endPrecision": null,
-          "ongoing": true,
-          "endInferred": false,
-          "likelyYouth": false,
-          "college": false,
-          "overlapsOtherSpell": false,
-          "overlapClubs": [],
-          "verifiedSquad": true,
-          "squadAsOf": "2026-12-03"
-        }
-      ],
-      "nationalTeamSpells": [],
-      "development": [],
-      "lastClubId": "real-oviedo",
-      "lastClubQid": "Q271574",
-      "lastClubName": "Real Oviedo",
-      "lastClubOngoing": true,
-      "lastClubStart": null,
-      "lastClubEnd": null,
-      "careerStartYear": null,
-      "careerEndYear": null,
-      "status": "squad-only",
-      "honours": [],
-      "source": {
-        "squad": "https://www.laliga.com/en-GB/clubs/real-oviedo/squad",
-        "retrievedAt": "2026-12-03",
-        "note": "Basic identity from an official current-squad roster. Career history and statistics are not yet verified."
-      }
-    },
     "squad-real-oviedo-carlos-fernandez": {
       "id": "squad-real-oviedo-carlos-fernandez",
       "qid": null,

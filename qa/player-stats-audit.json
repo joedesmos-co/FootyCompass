@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T23:31:47.615Z",
+  "generatedAt": "2026-12-07T01:07:46.345Z",
   "datasetRetrievedAt": "2026-12-06",
   "totals": {
-    "players": 1616,
+    "players": 1617,
     "withStatistics": 1388,
-    "withoutStatistics": 228,
-    "withOfficialOverlay": 842,
+    "withoutStatistics": 229,
+    "withOfficialOverlay": 843,
     "withInternational": 693,
     "seasonRows": 15989,
     "withAssists": 554,
@@ -1151,6 +1151,11 @@
     {
       "id": "city-a-abdulkadir-omur",
       "name": "Abdülkadir Ömür",
+      "reason": "No compatible career table"
+    },
+    {
+      "id": "oviedo-jacobo-gonzalez",
+      "name": "Jacobo Glez.",
       "reason": "No compatible career table"
     }
   ],

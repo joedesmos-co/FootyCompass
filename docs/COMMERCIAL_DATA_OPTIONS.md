@@ -16,7 +16,7 @@ Status: **commercial release remains blocked**; no provider was purchased and no
 | Bundesliga / Ligue 1 / Serie A pages | 21 squads | **Review; no written redistribution permission** |
 | Official club pages | Inter Miami and selected basic identities | **Review; no written redistribution permission** |
 
-The audit currently flags **1,053 source entries** for review: 993 official statistical or squad sources and 60 official squad sources. The commercial-safe build removes those imports, not just the labels. The private-beta snapshot retains **842 official overlays**, **1,388 Wikipedia career tables**, **1,214 accepted portraits**, **486 basic squad identities** and **60 dated squads**.
+The audit currently flags **1,053 source entries** for review: 993 official statistical or squad sources and 60 official squad sources. The commercial-safe build removes those imports, not just the labels. The private-beta snapshot retains **843 official overlays**, **1,388 Wikipedia career tables**, **1,226 accepted portraits**, **485 basic squad identities** and **60 dated squads**.
 
 ## Provider comparison
 
@@ -141,10 +141,10 @@ Sportmonks Growth is the closest functional replacement for the current 12-leagu
 
 The current safe build is produced from the same code and data, with every review-status import removed. It proves the site can still function without official league/club material:
 
-- **2,796 routes / 2,562 indexable**.
-- **122,224 internal links, 0 missing, 0 errors and 0 warnings**.
+- **2,850 routes / 2,617 indexable**.
+- **124,960 internal links, 0 missing, 0 errors and 0 warnings**.
 - Withheld: **983 overlay records, 60 official squads, 756 basic identities and 993 official stat sources**.
-- Retained: **1,616 core profiles, 1,214 portraits, 1,388 Wikipedia career tables, 1,614 player source biographies and 924 club source records (870 usable summaries)**.
+- Retained: **1,617 core profiles, 1,226 portraits, 1,388 Wikipedia career tables, 1,614 player source biographies, 177 original club guides and 423 club-season datasets**.
 
 - Core profiles, Wikipedia career tables, portraits, clubs, games and the XI builder remain.
 - Official overlays, current squads and basic identities are withheld.

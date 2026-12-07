@@ -3,7 +3,7 @@
   "meta": {
     "name": "FootyCompass football data",
     "retrievedAt": "2026-11-29",
-    "generatedAt": "2026-12-06T23:10:07.076Z",
+    "generatedAt": "2026-12-07T01:03:19.692Z",
     "sources": [
       {
         "name": "Wikidata",
@@ -25,8 +25,8 @@
       "No player photographs or club crests are included. Visuals are original FootyCompass graphics."
     ],
     "coverage": {
-      "players": 1616,
-      "clubs": 1467,
+      "players": 1617,
+      "clubs": 1401,
       "leagues": 12,
       "supportedClubs": 274,
       "playersWithDatedSpells": 1054,
@@ -44,7 +44,7 @@
       "duplicateClubFixes": 7,
       "clubCoordinates": 53,
       "prunedEmptyClubs": 2,
-      "infoboxPromotions": 246
+      "infoboxPromotions": 0
     },
     "exclusions": {
       "playersWithoutClubSpells": [
@@ -90,8 +90,8 @@
       "note": "Entities with no club career statements in Wikidata are excluded rather than shown as empty profiles."
     },
     "clubDuplicateMerge": {
-      "generatedAt": "2026-12-06T23:25:13.880Z",
-      "merged": 70
+      "generatedAt": "2026-12-07T01:04:58.681Z",
+      "merged": 3
     }
   },
   "leagues": [
@@ -6441,7 +6441,7 @@
       "foundedYear": 1976,
       "website": null,
       "coordinates": null,
-      "playerCount": 4,
+      "playerCount": 5,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q2511257",
         "revisionId": null,
@@ -6452,7 +6452,8 @@
         "alvaro-fidalgo",
         "aitor-ruibal",
         "oscar-v",
-        "vallecano-jorge-de-frutos"
+        "vallecano-jorge-de-frutos",
+        "oviedo-jacobo-gonzalez"
       ],
       "honours": [],
       "capacity": 3376,
@@ -32090,7 +32091,7 @@
       "foundedYear": 1922,
       "website": null,
       "coordinates": null,
-      "playerCount": 2,
+      "playerCount": 3,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q216661",
         "revisionId": null,
@@ -32099,7 +32100,8 @@
       "metaSource": "wikidata",
       "playerIds": [
         "abdon-prats",
-        "ayoze-perez"
+        "ayoze-perez",
+        "oviedo-jacobo-gonzalez"
       ],
       "honours": [],
       "manager": {
@@ -40822,7 +40824,7 @@
       "foundedYear": 1906,
       "website": null,
       "coordinates": null,
-      "playerCount": 5,
+      "playerCount": 6,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q10499",
         "revisionId": null,
@@ -40834,7 +40836,8 @@
         "mikel-goti",
         "raul-de-tomas",
         "alex-sala",
-        "adrian-fuentes"
+        "adrian-fuentes",
+        "oviedo-jacobo-gonzalez"
       ],
       "honours": [],
       "manager": {
@@ -52195,7 +52198,7 @@
       "foundedYear": 1942,
       "website": null,
       "coordinates": null,
-      "playerCount": 2,
+      "playerCount": 3,
       "source": {
         "wikidata": "https://www.wikidata.org/wiki/Q1386854",
         "revisionId": null,
@@ -52204,7 +52207,8 @@
       "metaSource": "wikidata",
       "playerIds": [
         "dani-villahermosa",
-        "josep-cerda"
+        "josep-cerda",
+        "oviedo-jacobo-gonzalez"
       ],
       "honours": [],
       "manager": {
@@ -54111,9 +54115,10 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 1,
+      "playerCount": 2,
       "playerIds": [
-        "c-rivero"
+        "c-rivero",
+        "oviedo-jacobo-gonzalez"
       ],
       "source": {
         "wikipedia": "https://en.wikipedia.org/wiki/Cristian_Rivero_(footballer)"
@@ -54211,9 +54216,10 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 1,
+      "playerCount": 2,
       "playerIds": [
-        "thiago"
+        "thiago",
+        "oviedo-jacobo-gonzalez"
       ],
       "source": {
         "wikipedia": "https://en.wikipedia.org/wiki/Thiago_Fern%C3%A1ndez"
@@ -54262,10 +54268,11 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 2,
+      "playerCount": 3,
       "playerIds": [
         "alex-sala",
-        "sergi-puig"
+        "sergi-puig",
+        "oviedo-jacobo-gonzalez"
       ],
       "source": {
         "wikipedia": "https://en.wikipedia.org/wiki/%C3%81lex_Sala"
@@ -54461,9 +54468,10 @@
       "foundedYear": null,
       "website": null,
       "coordinates": null,
-      "playerCount": 1,
+      "playerCount": 2,
       "playerIds": [
-        "m-roman"
+        "m-roman",
+        "oviedo-jacobo-gonzalez"
       ],
       "source": {
         "wikipedia": "https://en.wikipedia.org/wiki/Miguel_Rom%C3%A1n_(footballer)"
@@ -61018,6 +61026,31 @@
       "routable": false,
       "source": {
         "wikipedia": "https://en.wikipedia.org/wiki/Robinio_Vaz"
+      }
+    },
+    {
+      "id": "villanovense-infobox",
+      "qid": null,
+      "name": "Villanovense",
+      "fullName": "Villanovense",
+      "shortName": "Villanovense",
+      "leagueQid": null,
+      "leagueId": null,
+      "leagueName": null,
+      "country": null,
+      "city": null,
+      "stadium": null,
+      "foundedYear": null,
+      "website": null,
+      "coordinates": null,
+      "playerCount": 1,
+      "playerIds": [
+        "oviedo-jacobo-gonzalez"
+      ],
+      "stub": true,
+      "routable": false,
+      "source": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Jacobo_Gonz%C3%A1lez"
       }
     }
   ],
@@ -265851,6 +265884,243 @@
         "wikidata": "https://www.wikidata.org/wiki/Q98777530",
         "wikipedia": "https://en.wikipedia.org/wiki/Mohamed-Ali_Cho",
         "retrievedAt": "2026-12-06",
+        "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
+      }
+    },
+    {
+      "id": "oviedo-jacobo-gonzalez",
+      "qid": "Q26704541",
+      "name": "Jacobo Glez.",
+      "aliases": [
+        "Jacobo González",
+        "Jacobo Glez."
+      ],
+      "description": "Association football player. Career rows imported from the English Wikipedia infobox.",
+      "birthDate": "1997-03-25",
+      "birthYear": 1997,
+      "birthPlace": "Madrid, Spain",
+      "nationalities": [
+        "Spain"
+      ],
+      "nationality": "Spain",
+      "nationalTeamCountry": null,
+      "positions": [
+        "Winger"
+      ],
+      "role": "FW",
+      "heightCm": 179,
+      "gender": "men",
+      "spells": [
+        {
+          "clubQid": null,
+          "clubId": "alcorcon-infobox",
+          "clubName": "Alcorcón",
+          "clubFullName": "Alcorcón",
+          "start": "2016-01-01",
+          "end": "2017-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q2511257",
+          "clubId": "rayo-majadahonda",
+          "clubName": "CF Rayo Majadahonda",
+          "clubFullName": "CF Rayo Majadahonda",
+          "start": "2017-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": true,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": true,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "villanovense-infobox",
+          "clubName": "Villanovense",
+          "clubFullName": "Villanovense",
+          "start": "2017-01-01",
+          "end": "2018-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "celta-infobox",
+          "clubName": "Celta",
+          "clubFullName": "Celta",
+          "start": "2020-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q216661",
+          "clubId": "c-d-tenerife",
+          "clubName": "C.D. Tenerife",
+          "clubFullName": "C.D. Tenerife",
+          "start": "2020-01-01",
+          "end": "2021-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "sabadell-infobox",
+          "clubName": "Sabadell",
+          "clubFullName": "Sabadell",
+          "start": "2021-01-01",
+          "end": "2022-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q1386854",
+          "clubId": "andorra",
+          "clubName": "FC Andorra",
+          "clubFullName": "FC Andorra",
+          "start": "2022-01-01",
+          "end": "2023-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "alcorcon-infobox",
+          "clubName": "Alcorcón",
+          "clubFullName": "Alcorcón",
+          "start": "2023-01-01",
+          "end": "2024-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": "Q10499",
+          "clubId": "cordoba",
+          "clubName": "Córdoba",
+          "clubFullName": "Córdoba CF",
+          "start": "2024-01-01",
+          "end": "2026-01-01",
+          "startPrecision": 9,
+          "endPrecision": 9,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        },
+        {
+          "clubQid": null,
+          "clubId": "oviedo-infobox",
+          "clubName": "Oviedo",
+          "clubFullName": "Oviedo",
+          "start": "2026-01-01",
+          "end": null,
+          "startPrecision": 9,
+          "endPrecision": null,
+          "ongoing": false,
+          "endInferred": false,
+          "likelyYouth": false,
+          "college": false,
+          "overlapsOtherSpell": false,
+          "overlapClubs": [],
+          "loan": false,
+          "source": "wikipedia-infobox"
+        }
+      ],
+      "nationalTeamSpells": [],
+      "development": [
+        {
+          "clubName": "Alcorcón",
+          "start": "2016-01-01",
+          "end": "2017-01-01",
+          "type": "reserve"
+        },
+        {
+          "clubName": "Celta",
+          "start": "2018-01-01",
+          "end": "2020-01-01",
+          "type": "reserve"
+        }
+      ],
+      "lastClubId": "oviedo-infobox",
+      "lastClubQid": null,
+      "lastClubName": "Oviedo",
+      "lastClubOngoing": false,
+      "lastClubStart": "2026-01-01",
+      "lastClubEnd": null,
+      "careerStartYear": 2016,
+      "careerEndYear": null,
+      "status": "active",
+      "honours": [],
+      "source": {
+        "wikidata": "https://www.wikidata.org/wiki/Q26704541",
+        "wikipedia": "https://en.wikipedia.org/wiki/Jacobo_Gonz%C3%A1lez",
+        "retrievedAt": "2026-12-07",
         "note": "Senior career rows parsed from the Wikipedia infobox. Club names validated against the squad club; statistics are imported separately."
       }
     }

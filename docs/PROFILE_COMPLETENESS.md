@@ -1,40 +1,40 @@
 # Profile completeness
 
-Generated: 2026-12-06T23:31:46.826Z
+Generated: 2026-12-07T01:07:45.411Z
 
 ## Player profiles
 
-- Core records: **1616**
-- Basic squad identities: **486**
-- Comprehensive profiles: **1181 / 1616**
-- Substantive but partial: **435**
+- Core records: **1617**
+- Basic squad identities: **485**
+- Comprehensive profiles: **1192 / 1617**
+- Substantive but partial: **425**
 - All navigable records: **2102**
 - Missing statistics: **83**
-- Core missing portrait: **402**
-- Basic identities without a portrait: **486**
+- Core missing portrait: **391**
+- Basic identities without a portrait: **485**
 - Core missing birth date/year: **0**
 - Basic identities missing birth date/year: **174**
 - Core missing dated career: **0**
-- Basic identities without a dated career: **486**
-- Basic identities with a statistics source: **142**
-- With official overlay: **842**
+- Basic identities without a dated career: **485**
+- Basic identities with a statistics source: **141**
+- With official overlay: **843**
 - Core players with an attributed source biography: **1614**
-- Core players without a source biography: **2**
+- Core players without a source biography: **3**
 
 ## Club profiles
 
-- Substantive club profiles: **688 / 1397**
-- Routed/indexable: **769**
+- Substantive club profiles: **690 / 1398**
+- Routed/indexable: **771**
 - With verified current squad: **60**
-- With fan guide: **125**
+- With fan guide: **177**
 - With curated legends: **101**
-- With league-season records: **380**
+- With league-season records: **423**
 - With recorded stadium: **889**
 
 ## Squad linkage
 
 - **1884 / 1884** squad entries are navigable (**100%**).
-- **1398** link to a core profile; **486** link to a basic squad identity.
+- **1399** link to a core profile; **485** link to a basic squad identity.
 
 ## Highest-priority basic identities to upgrade
 
@@ -87,7 +87,6 @@ Generated: 2026-12-06T23:31:46.826Z
 | Carlos Fdez. (Carlos Fernández) | Real Oviedo | La Liga | FW | 1996-05-22 | 129 |
 | Chris Ramos | Real Oviedo | La Liga | FW | 1997-01-16 | 129 |
 | Franganillo (Samuel Franganillo) | Real Oviedo | La Liga | GK | 2003-01-11 | 129 |
-| Jacobo Glez. (Jacobo González) | Real Oviedo | La Liga | MF | 1997-03-25 | 129 |
 | Marco Esteban | Real Oviedo | La Liga | DF | 2006-03-01 | 129 |
 | Nacho V. M. (Nacho Vidal) | Real Oviedo | La Liga | DF | 1995-01-24 | 129 |
 | Edu Altozano | Sevilla | La Liga | MF | 2006-10-17 | 129 |
@@ -120,6 +119,7 @@ Generated: 2026-12-06T23:31:46.826Z
 | M. Achraf (Moha Achraf) | Getafe | La Liga | FW | 2006-07-28 | 128 |
 | Arango Jr (Juan Arango) | Girona | La Liga | FW | 2006-06-27 | 128 |
 | B. Danso (Jordi Danso) | Girona | La Liga | GK | 2007-04-23 | 128 |
+| Cantarell (Alex Cantarell) | Girona | La Liga | FW | 2008-04-23 | 128 |
 
 ## Player gaps
 
@@ -233,12 +233,14 @@ Generated: 2026-12-06T23:31:46.826Z
 | Jong Utrecht | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Qatar SC | 3 | Qatar Stars League | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | RSCA Futures | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Sabadell | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Seattle Sounders Women | 3 | USL W-League | city, honours, squad, legends, manager, guide, seasonRecords |
 | Sochaux | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | 1. FC Heidenheim | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | 1. FFC Frankfurt | 2 | Frauen-Bundesliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | AD Fafe | 2 | Segunda Divisão | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Al-Shabab | 2 | Saudi Pro League | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Alcorcón | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Almería | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Ascoli Calcio 1898 | 2 | Serie B | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Atlanta Beat | 2 | Women's Professional Soccer | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -247,6 +249,7 @@ Generated: 2026-12-06T23:31:46.826Z
 | Boreham Wood | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Bromley | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | CE Manresa | 2 | Primera Catalana | city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Celta | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Ceuta | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Club Deportivo Badajoz | 2 | Tercera División | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Club NXT | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -258,7 +261,7 @@ Generated: 2026-12-06T23:31:46.826Z
 | Dynamo-2 Moscow | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Eintracht Braunschweig | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | Estoril | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Estudiantes | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Estudiantes | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | FC Gold Pride | 2 | Women's Professional Soccer | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Horsens | 2 | — | league, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Ingolstadt | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -281,13 +284,10 @@ Generated: 2026-12-06T23:31:46.826Z
 | NEC | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | Novara | 2 | Serie D | route, city, honours, squad, legends, guide, stadiumPhoto |
 | Orléans | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Oviedo | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Paris Saint-Germain Féminine | 2 | Première Ligue | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Pau | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | Phoenix Rising | 2 | USL Championship | honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Pisa | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | RSC Internacional | 2 | — | route, league, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Sabadell | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Salernitana | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| San Antonio | 2 | USL Championship | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| SFC Opava | 2 | Czech FNL | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 

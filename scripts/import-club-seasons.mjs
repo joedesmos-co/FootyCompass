@@ -35,6 +35,13 @@ const LEAGUES = [
   { code: 'dz.1', id: 'algerian-ligue-1', name: 'Algerian Ligue 1' },
   { code: 'eg.1', id: 'egyptian-premier-league', name: 'Egyptian Premier League' },
   { code: 'ma.1', id: 'botola-pro', name: 'Botola Pro' },
+  { code: 'de.3', id: '3-liga', name: '3. Liga' },
+  { code: 'ar.1', id: 'argentine-primera-division', name: 'Argentine Primera División' },
+  { code: 'ch.1', id: 'swiss-super-league', name: 'Swiss Super League' },
+  { code: 'ch.2', id: 'swiss-challenge-league', name: 'Swiss Challenge League' },
+  { code: 'cz.1', id: 'czech-first-league', name: 'Czech First League' },
+  { code: 'hu.1', id: 'nemzeti-bajnoksag-i', name: 'Nemzeti Bajnokság I' },
+  { code: 'ru.1', id: 'russian-premier-league', name: 'Russian Premier League' },
 ];
 
 // Published points deductions that are not present in the match files. The

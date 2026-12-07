@@ -45,19 +45,19 @@ It is not a claim that the whole page is cleared: Wikipedia text remains CC BY-S
 
 | Field | Previous checkpoint (`4580830`) | Previous Project Infinity | Current Project Club Legends |
 |---|---:|---:|---:|
-| Core players | 1,176 | 1,346 | **1,616** |
-| Identity | 1,176 | 1,346 | **1,616** |
-| Nationality | 1,171 | 1,346 | **1,616** |
-| Position | 1,176 | 1,346 | **1,616** |
-| Birth date/year | 1,176 | 1,346 | **1,616** |
-| At least one dated senior spell | 1,054 | 1,338 | **1,616** |
-| Statistics table or overlay | 1,086 | 1,291 | **1,533** |
-| Accepted portrait | 953 | 1,092 | **1,214** |
+| Core players | 1,176 | 1,346 | **1,617** |
+| Identity | 1,176 | 1,346 | **1,617** |
+| Nationality | 1,171 | 1,346 | **1,617** |
+| Position | 1,176 | 1,346 | **1,617** |
+| Birth date/year | 1,176 | 1,346 | **1,617** |
+| At least one dated senior spell | 1,054 | 1,338 | **1,617** |
+| Statistics table or overlay | 1,086 | 1,291 | **1,534** |
+| Accepted portrait | 953 | 1,092 | **1,226** |
 | Attributed source biography | 741 | 1,338 | **1,614** |
 | Honours recorded | 218 | 218 | **218** |
-| Official overlay | 689 | 809 | **842** |
-| Basic identities | 924 | 756 | **486** |
-| Comprehensive (current definition) | 824 | 1,064 | **1,181** |
+| Official overlay | 689 | 809 | **843** |
+| Basic identities | 924 | 756 | **485** |
+| Comprehensive (current definition) | 824 | 1,064 | **1,192** |
 
 The previous checkpoint has been recalculated from its committed data using the current one-spell definition. Its old published figure of 747 used a two-spell career rule and is not comparable.
 
@@ -67,15 +67,16 @@ The previous checkpoint has been recalculated from its committed data using the 
 |---|---:|
 | Previous core at Project Infinity | 1,346 |
 | Project Club Legends infobox promotions | +270 |
-| Current core | **1,616** |
+| Project Golden Generation promotion | +1 |
+| Current core | **1,617** |
 
 | Change | Players |
 |---|---:|
 | Previous basic identities | 756 |
-| Promoted to core | -270 |
-| Current basic identities | **486** |
+| Promoted to core | -271 |
+| Current basic identities | **485** |
 
-Total navigable records remain **2,102** (1,616 core + 486 basic).
+Total navigable records remain **2,102** (1,617 core + 485 basic).
 
 The two namesake-fix basic identities from the previous checkpoint (Pepe at Villarreal, Zico at Leganés) remain separate current-player records. They are not affected by this campaign.
 
@@ -83,15 +84,15 @@ The two namesake-fix basic identities from the previous checkpoint (Pepe at Vill
 
 - Previous published comprehensive: **747**.
 - Project Infinity under the current one-spell rule: **1,064**.
-- Current comprehensive: **1,181**.
-- Comparable new-data gain this campaign: **117** comprehensive profiles.
-- Gain versus the old published figure: **434**, but only the 117 figure is a like-for-like campaign improvement.
+- Current comprehensive: **1,192**.
+- Comparable new-data gain this campaign: **11** comprehensive profiles.
+- Gain versus the old published figure: **445**, but only the 11 figure is a like-for-like campaign improvement.
 
 The main current constraints are portrait availability and source depth, not the classification rule.
 
 ## 5. Commercial-safe coverage
 
-The development build currently has **1,181** comprehensive profiles. Removing review-status official overlays and official squads leaves **1,095** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
+The development build currently has **1,192** comprehensive profiles. Removing review-status official overlays and official squads leaves **1,105** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
 
 The safe build still contains Wikipedia/Wikidata/OpenFootball content and per-file Commons images. It does not contain official squad imports or official overlay source references.
 

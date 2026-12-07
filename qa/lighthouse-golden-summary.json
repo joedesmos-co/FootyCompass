@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-07T01:28:14.911Z",
+  "surfaces": {
+    "home": {
+      "rows": [
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 904,
+          "cls": 0,
+          "bytes": 1269072
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 903,
+          "cls": 0,
+          "bytes": 1269072
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 903,
+          "cls": 0,
+          "bytes": 1269072
+        }
+      ],
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "lcp": 903,
+        "cls": 0,
+        "bytes": 1269072
+      }
+    },
+    "player": {
+      "rows": [
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 1731,
+          "cls": 0,
+          "bytes": 394911
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 1655,
+          "cls": 0,
+          "bytes": 394911
+        },
+        {
+          "performance": 100,
+          "accessibility": 100,
+          "lcp": 1729,
+          "cls": 0,
+          "bytes": 394911
+        }
+      ],
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "lcp": 1729,
+        "cls": 0,
+        "bytes": 394911
+      }
+    },
+    "club": {
+      "rows": [
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 2029,
+          "cls": 0,
+          "bytes": 449958
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 2028,
+          "cls": 0,
+          "bytes": 449958
+        },
+        {
+          "performance": 99,
+          "accessibility": 100,
+          "lcp": 2029,
+          "cls": 0,
+          "bytes": 449958
+        }
+      ],
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "lcp": 2029,
+        "cls": 0,
+        "bytes": 449958
+      }
+    }
+  }
+}

@@ -51,7 +51,7 @@ export default function DesignLabIndex() {
             <CompassMark size={30} title={null} />
             <span>FootyCompass <em>design lab</em></span>
           </Link>
-          <div className={styles.headerMeta}>Football Culture review · 1 Dec 2026</div>
+          <div className={styles.headerMeta}>Football Culture review · 1 Dec 2026 · <Link to="/design-lab/review">Compare the three directions ↗</Link></div>
         </div>
       </header>
 
@@ -66,6 +66,7 @@ export default function DesignLabIndex() {
               </p>
               <div className={styles.heroActions}>
                 <Link to="/design-lab/culture" className={styles.primary}>Open Football Culture</Link>
+                <Link to="/design-lab/review" className={styles.secondary}>Open the visual review</Link>
                 <Link to="/" className={styles.secondary}>Open the current Rebirth site</Link>
                 <span>Owner approval is still required before any site-wide application.</span>
               </div>

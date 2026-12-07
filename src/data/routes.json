@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T00:15:00.977Z",
+  "generatedAt": "2026-12-07T01:57:18.900Z",
   "dataAsOf": "2026-11-29",
-  "total": 3282,
-  "indexable": 2562,
+  "total": 3335,
+  "indexable": 2617,
   "routes": [
     {
       "path": "/",
@@ -176,6 +176,13 @@
     },
     {
       "path": "/design-lab",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/review",
       "priority": 0.01,
       "changefreq": "yearly",
       "type": "design-lab",
@@ -10039,6 +10046,12 @@
       "type": "player"
     },
     {
+      "path": "/players/oviedo-jacobo-gonzalez",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player"
+    },
+    {
       "path": "/players/squad-arsenal-marcell-washington",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -12063,13 +12076,6 @@
     },
     {
       "path": "/players/squad-real-oviedo-alberto-reina",
-      "priority": 0.1,
-      "changefreq": "monthly",
-      "type": "squad-profile",
-      "indexable": false
-    },
-    {
-      "path": "/players/squad-real-oviedo-jacobo-gonzalez",
       "priority": 0.1,
       "changefreq": "monthly",
       "type": "squad-profile",
@@ -18604,7 +18610,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/centro-atletico-fenix",
@@ -19192,7 +19198,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/hereford-united",
@@ -21097,6 +21103,318 @@
     },
     {
       "path": "/learn/club-guides/alaves",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/leganes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/mirandes",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/empoli",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/brest",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/bristol-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/groningen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/metz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/eibar",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/le-havre",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/copenhagen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/midtjylland",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/fortuna-dusseldorf",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/watford",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/heerenveen",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/granada",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/elche",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/wigan-athletic",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/union-berlin",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/la-galaxy",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/auxerre",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/montpellier",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/almeria",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/stoke-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/nordsjaelland",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/union-saint-gilloise",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/barnsley",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/rapid-wien",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/spezia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/birmingham-city",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/millwall",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/queens-park-rangers",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/corinthians",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/fluminense",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/palmeiras",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/kaiserslautern",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/botafogo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/verona",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/sturm-graz",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/gent",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/sint-truiden",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/racing-santander",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/cercle-brugge",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/huddersfield-town",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/al-hilal",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/hercules",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/castellon",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/tenerife",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/real-murcia",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/cagliari",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/palermo",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/nancy",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "article"
+    },
+    {
+      "path": "/learn/club-guides/caen",
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "article"

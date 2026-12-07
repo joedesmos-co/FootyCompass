@@ -93,6 +93,13 @@ export default function ConnectionsPrototypePage() {
               <p>Two careers that never overlapped. One player who connects both. Pick the bridge; every connection is checked against documented club, teammate or national-team spells.</p>
               <div className={styles.difficultyRow} role="group" aria-label="Difficulty">{Object.entries(DIFFICULTIES).map(([key, item]) => <button key={key} type="button" className={difficulty === key ? styles.difficultyActive : styles.difficultyButton} onClick={() => { setDifficulty(key); setSeed((value) => value + 7); setIndex(0); setChoice(null); setResults([]); setFinished(false); }} aria-pressed={difficulty === key}>{item.label}<small>{item.copy}</small></button>)}</div>
               <div className={styles.scoreBar}><div><span>Score</span><strong>{score}</strong></div><div><span>Round</span><strong>{String(index + 1).padStart(2, '0')} / 05</strong></div><div><span>Correct</span><strong>{results.filter((result) => result.correct).length}</strong></div><div><span>Difficulty</span><strong>{DIFFICULTIES[difficulty].label}</strong></div></div>
+              <div className={styles.roundTrail} aria-label="Connection run">
+                {Array.from({ length: ROUNDS }).map((_, roundIndex) => {
+                  const result = results[roundIndex];
+                  return <span key={roundIndex} className={`${styles.roundDot} ${roundIndex === index ? styles.roundDotCurrent : ''} ${result?.correct ? styles.roundDotWon : result ? styles.roundDotLost : ''}`}>{result?.correct ? '●' : result ? '○' : String(roundIndex + 1)}</span>;
+                })}
+                <span className={styles.roundTrailLabel}>{round ? TYPE_LABEL[round.connectionType] : ''}</span>
+              </div>
             </section>
 
             <section className={styles.board}>
@@ -115,6 +122,7 @@ export default function ConnectionsPrototypePage() {
               {choice ? (
                 <div className={`${styles.feedback} ${correct ? styles.feedbackGood : ''}`}>
                   <div><strong>{correct ? 'Correct bridge.' : 'Not the bridge.'}</strong><p>{round.explanation}</p></div>
+                  {(() => { const bridge = round.options.find((option) => option.correct); return <div className={styles.connectionTrace} aria-label="Connection trace"><div><span>Player A</span><strong>{round.a.name}</strong><small>{bridge?.aClub || 'documented club'}</small></div><b aria-hidden="true">→</b><div className={styles.traceBridge}><span>{TYPE_LABEL[round.connectionType]}</span><strong>{bridge?.name}</strong><small>{bridge?.bClub || 'documented club'}</small></div><b aria-hidden="true">→</b><div><span>Player B</span><strong>{round.b.name}</strong><small>{bridge?.bClub || 'documented club'}</small></div></div>; })()}
                   <div className={styles.feedbackLinks}><Link to={`/players/${round.correctId}`}>Open the bridge profile →</Link><Link to={`/players/${round.a.id}`}>Player A →</Link><Link to={`/players/${round.b.id}`}>Player B →</Link></div>
                   <button type="button" className={styles.nextButton} onClick={next}>{index + 1 >= ROUNDS ? 'See final score →' : 'Next connection →'}</button>
                 </div>
@@ -127,6 +135,7 @@ export default function ConnectionsPrototypePage() {
             <h1>{score >= 400 ? 'The web is yours.' : score >= 200 ? 'A useful map.' : 'The connections held.'}</h1>
             <p>{score} of {maxScore} points on {DIFFICULTIES[difficulty].label}. {results.filter((result) => result.correct).length} of 5 bridges identified from documented career links.</p>
             <div className={styles.resultScore}><strong>{score}</strong><span>/ {maxScore}</span></div>
+            <div className={styles.typeBreakdown}>{['teammate', 'club', 'international'].map((type) => { const typeRounds = results.map((result, resultIndex) => ({ result, puzzle: rounds.find((item) => item.id === result.roundId) || rounds[resultIndex] })).filter((item) => item.puzzle?.connectionType === type); return <div key={type}><span>{TYPE_LABEL[type]}</span><strong>{typeRounds.filter((item) => item.result.correct).length}/{typeRounds.length}</strong></div>; })}</div>
             <div className={styles.resultGrid}>{results.map((result, resultIndex) => { const puzzle = rounds.find((item) => item.id === result.roundId); return <div key={result.roundId}><span>{String(resultIndex + 1).padStart(2, '0')}</span><strong>{puzzle?.a.name} ↔ {puzzle?.b.name}</strong><small>{puzzle?.options.find((option) => option.correct)?.name}</small><b>{result.correct ? '●' : '○'}</b></div>; })}</div>
             <div className={styles.resultActions}><button type="button" className={styles.primary} onClick={replay}>Play another five</button><ShareResult text={shareText} /><Link to="/design-lab" className={styles.secondary}>Back to the design lab →</Link></div>
             <p className={styles.note}>Prototype only. The game is not in the main Games navigation until it has been reviewed and played repeatedly.</p>

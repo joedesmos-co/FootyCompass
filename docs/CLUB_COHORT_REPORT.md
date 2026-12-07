@@ -1,6 +1,6 @@
 # Club cohort completion
 
-Generated: 2026-12-06
+Generated: 2026-12-07
 
 Senior = aged 22 or older on the verified roster date, or already has a dated non-youth senior spell. Youth = younger and no dated senior spell. A player is comprehensive when the core record has a dated senior spell, a statistics source and an accepted portrait. Commercial eligibility excludes players whose only statistics are the review-status official overlay.
 

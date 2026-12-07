@@ -329,6 +329,217 @@
           "url": "https://en.wikipedia.org/wiki/2018%E2%80%9319_AFC_Ajax_season"
         }
       ]
+    },
+    {
+      "id": "manchester-city-2013-14",
+      "clubId": "manchester-city",
+      "clubName": "Manchester City",
+      "season": "2013-14",
+      "title": "Pellegrini’s 102-goal title",
+      "manager": "Manuel Pellegrini",
+      "summary": "City reclaimed the Premier League with 86 points and 102 goals, beating Liverpool and Chelsea in a three-way race. Yaya Touré’s runs from midfield and Sergio Agüero’s finishing gave the side a relentless attacking edge.",
+      "achievement": "Premier League title; League Cup",
+      "keyPlayerIds": [
+        "yaya-toure",
+        "sergio-aguero",
+        "vincent-kompany",
+        "david-silva"
+      ],
+      "sources": [
+        {
+          "label": "2013–14 Manchester City F.C. season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Manchester_City_F.C._season"
+        }
+      ]
+    },
+    {
+      "id": "chelsea-2014-15",
+      "clubId": "chelsea",
+      "clubName": "Chelsea",
+      "season": "2014-15",
+      "title": "Mourinho’s third Chelsea title",
+      "manager": "José Mourinho",
+      "summary": "Chelsea led from the early weeks and finished with 87 points, losing only three matches. Eden Hazard was the creative centre, Cesc Fàbregas dictated the tempo and the defence conceded just 32 goals.",
+      "achievement": "Premier League title; League Cup",
+      "keyPlayerIds": [
+        "eden-hazard",
+        "cesc-fabregas",
+        "thibaut-courtois"
+      ],
+      "sources": [
+        {
+          "label": "2014–15 Chelsea F.C. season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Chelsea_F.C._season"
+        }
+      ]
+    },
+    {
+      "id": "bayern-2012-13",
+      "clubId": "bayern-munich",
+      "clubName": "Bayern Munich",
+      "season": "2012-13",
+      "title": "Heynckes’ treble",
+      "manager": "Jupp Heynckes",
+      "summary": "Bayern won the Bundesliga with 91 points, lost only one league match and completed the treble with the DFB-Pokal and Champions League. Arjen Robben’s late winner at Wembley capped a season of overwhelming control.",
+      "achievement": "Bundesliga, DFB-Pokal and Champions League treble",
+      "keyPlayerIds": [
+        "arjen-robben",
+        "thomas-muller",
+        "manuel-neuer"
+      ],
+      "sources": [
+        {
+          "label": "2012–13 FC Bayern Munich season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012%E2%80%9313_FC_Bayern_Munich_season"
+        }
+      ]
+    },
+    {
+      "id": "dortmund-2012-13",
+      "clubId": "borussia-dortmund",
+      "clubName": "Borussia Dortmund",
+      "season": "2012-13",
+      "title": "Klopp’s Wembley run",
+      "manager": "Jürgen Klopp",
+      "summary": "Dortmund finished second in the Bundesliga but produced a Champions League run that beat Málaga and Real Madrid before losing to Bayern at Wembley. Marco Reus, Mats Hummels and Robert Lewandowski defined a fearless, high-pressing side.",
+      "achievement": "Champions League final; Bundesliga runners-up",
+      "keyPlayerIds": [
+        "marco-reus",
+        "mats-hummels",
+        "robert-lewandowski"
+      ],
+      "sources": [
+        {
+          "label": "2012–13 Borussia Dortmund season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Borussia_Dortmund_season"
+        }
+      ]
+    },
+    {
+      "id": "barcelona-2012-13",
+      "clubId": "barcelona",
+      "clubName": "Barcelona",
+      "season": "2012-13",
+      "title": "The 100-point season",
+      "manager": "Tito Vilanova",
+      "summary": "Barcelona won La Liga with 100 points, scoring 115 goals and losing only twice. Lionel Messi scored 46 league goals, while Xavi and Andrés Iniesta maintained the possession game through a season disrupted by Vilanova’s illness.",
+      "achievement": "La Liga title",
+      "keyPlayerIds": [
+        "lionel-messi",
+        "xavi",
+        "andres-iniesta"
+      ],
+      "sources": [
+        {
+          "label": "2012–13 FC Barcelona season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2012%E2%80%9313_FC_Barcelona_season"
+        }
+      ]
+    },
+    {
+      "id": "real-madrid-2013-14",
+      "clubId": "real-madrid",
+      "clubName": "Real Madrid",
+      "season": "2013-14",
+      "title": "La Décima",
+      "manager": "Carlo Ancelotti",
+      "summary": "Real Madrid finished third in La Liga but won the Copa del Rey and the Champions League, the club’s tenth European Cup. Cristiano Ronaldo scored 17 goals in the Champions League, including the decisive penalty in Lisbon.",
+      "achievement": "Champions League and Copa del Rey",
+      "keyPlayerIds": [
+        "cristiano-ronaldo",
+        "sergio-ramos",
+        "luka-modric"
+      ],
+      "sources": [
+        {
+          "label": "2013–14 Real Madrid CF season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Real_Madrid_CF_season"
+        }
+      ]
+    },
+    {
+      "id": "juventus-2014-15",
+      "clubId": "juventus",
+      "clubName": "Juventus",
+      "season": "2014-15",
+      "title": "Allegri’s double and Berlin run",
+      "manager": "Massimiliano Allegri",
+      "summary": "Juventus won Serie A with 87 points and added the Coppa Italia, then reached the Champions League final in Berlin. Andrea Pirlo, Paul Pogba and Gianluigi Buffon formed the spine of a side that beat Real Madrid in the semi-final.",
+      "achievement": "Serie A and Coppa Italia double; Champions League final",
+      "keyPlayerIds": [
+        "andrea-pirlo",
+        "paul-pogba",
+        "gianluigi-buffon"
+      ],
+      "sources": [
+        {
+          "label": "2014–15 Juventus FC season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Juventus_FC_season"
+        }
+      ]
+    },
+    {
+      "id": "psg-2017-18",
+      "clubId": "paris-saint-germain",
+      "clubName": "Paris Saint-Germain",
+      "season": "2017-18",
+      "title": "The Neymar–Mbappé season",
+      "manager": "Unai Emery",
+      "summary": "PSG won Ligue 1 with 93 points and 108 goals, sweeping the domestic cups. Neymar, Kylian Mbappé and Edinson Cavani formed a devastating front three, though the Champions League ended in the round of 16 against Real Madrid.",
+      "achievement": "Ligue 1, Coupe de France and Coupe de la Ligue",
+      "keyPlayerIds": [
+        "neymar",
+        "kylian-mbappe",
+        "edinson-cavani"
+      ],
+      "sources": [
+        {
+          "label": "2017–18 Paris Saint-Germain FC season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Paris_Saint-Germain_FC_season"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-2018-19",
+      "clubId": "liverpool",
+      "clubName": "Liverpool",
+      "season": "2018-19",
+      "title": "Ninety-seven points and Madrid",
+      "manager": "Jürgen Klopp",
+      "summary": "Liverpool lost only one league match and finished second with 97 points, then won the Champions League by beating Tottenham in Madrid. Mohamed Salah, Virgil van Dijk and Alisson were the defining figures of a season that reset the club’s standards.",
+      "achievement": "Champions League; Premier League runners-up",
+      "keyPlayerIds": [
+        "mohamed-salah",
+        "virgil-van-dijk",
+        "alisson-becker"
+      ],
+      "sources": [
+        {
+          "label": "2018–19 Liverpool F.C. season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Liverpool_F.C._season"
+        }
+      ]
+    },
+    {
+      "id": "manchester-city-2022-23",
+      "clubId": "manchester-city",
+      "clubName": "Manchester City",
+      "season": "2022-23",
+      "title": "The treble",
+      "manager": "Pep Guardiola",
+      "summary": "City won the Premier League with 89 points, added the FA Cup and won the Champions League for the first time. Erling Haaland scored 52 goals in all competitions, while Kevin De Bruyne and Rodri shaped the biggest moments.",
+      "achievement": "Premier League, FA Cup and Champions League treble",
+      "keyPlayerIds": [
+        "kevin-de-bruyne",
+        "erling-haaland",
+        "rodri"
+      ],
+      "sources": [
+        {
+          "label": "2022–23 Manchester City F.C. season — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Manchester_City_F.C._season"
+        }
+      ]
     }
   ]
 }

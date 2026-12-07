@@ -2,7 +2,7 @@
 
 Campaign start: `193edd1`
 
-Previous committed checkpoint: `4bb5c10`
+Previous committed checkpoint: `09d55ea`
 
 Ending commit: recorded in the final campaign report  
 Status: **development checkpoint**; no owner approval, commercial clearance or launch readiness is claimed.
@@ -45,9 +45,9 @@ Check specifically:
 
 Current state:
 
-- 1,616 core players; 1,181 comprehensive; 1,614 with attributed source biographies.
-- 1,214 accepted portraits; 402 core players without one.
-- 1,397 clubs; 977 routable; 769 indexable; 764 substantive under the campaign definition; 688 under the stricter structured-data audit; 208 thin/noindex; 351 clubs without a verified QID and 420 clubs unrouted.
+- 1,617 core players; 1,192 comprehensive; 1,614 with attributed source biographies.
+- 1,226 accepted portraits; 391 core players without one.
+- 1,398 clubs; 977 routable; 771 indexable; 766 substantive under the campaign definition; 690 under the stricter structured-data audit; 206 thin/noindex; 352 clubs without a verified QID and 421 clubs unrouted.
 - 60 verified current squads; 1,884 squad entries; 979 comprehensive players inside those squads.
 - 12 supported leagues.
 - 265 validated Connection Five puzzles; independent validator 0 errors.
@@ -74,10 +74,10 @@ The automated zoom-equivalent test covers 720×500. It is not a substitute for b
 
 ## 6. Remaining blockers
 
-1. **2 core players lack an attributed source biography; 402 lack a portrait; 83 lack any statistics source; 0 lack a dated senior spell.**
-2. **The 1,300 comprehensive target is blocked mainly by 402 missing free portraits.**
-3. **208 routable club profiles remain thin/noindex; 351 clubs lack a verified QID and 420 clubs are unrouted.**
-4. **688 clubs pass the strict audit (62 short of 750); 764 meet the campaign definition (target met).**
+1. **3 core players lack an attributed source biography; 391 lack a portrait; 83 lack any statistics source; 0 lack a dated senior spell.**
+2. **The 1,400 comprehensive target is blocked mainly by 391 missing free portraits (208 short).**
+3. **206 routable club profiles remain thin/noindex; 352 clubs lack a verified QID and 421 clubs are unrouted.**
+4. **690 clubs pass the strict audit (60 short of 750); 766 meet the campaign definition (target met).**
 5. **Official league/club data is not cleared for commercial redistribution.**
 6. **Sportmonks terms conflict** and API-Football does not grant publication rights.
 7. **Newly promoted players remain blocked mainly by available free imagery**, not by missing career data.

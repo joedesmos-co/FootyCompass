@@ -1,13 +1,13 @@
 # Player statistics audit
 
-Generated: 2026-12-06T23:31:47.615Z
+Generated: 2026-12-07T01:07:46.345Z
 
 ## Totals
 
-- Players: **1616**
+- Players: **1617**
 - With statistics: **1388**
-- Without statistics: **228**
-- With official verification overlay: **842**
+- Without statistics: **229**
+- With official verification overlay: **843**
 - With international totals: **693**
 - Season rows: **15989**
 - Players with verified assists in an overlay: **554**
@@ -16,7 +16,7 @@ Generated: 2026-12-06T23:31:47.615Z
 
 ## Findings
 
-- Missing statistics: 228
+- Missing statistics: 229
 - Scope mismatches (sum of components vs source total): 0
 - Latest-season club vs dataset last-club differences: 156
 - Verified current club vs latest-season club differences: 89

@@ -98,7 +98,9 @@ export default function HeadToHeadPrototypePage() {
 
   async function share() {
     const url = `${window.location.origin}/design-lab/head-to-head?a=${a?.id}&b=${b?.id}`;
-    try { await navigator.clipboard.writeText(url); setShareStatus('Comparison link copied.'); } catch { setShareStatus('Could not copy the link.'); }
+    const lines = rows.slice(0, 4).map((row) => `${METRIC_LABEL[row.metric]}: ${formatValue(row.a)} vs ${formatValue(row.b)}`);
+    const text = `FootyCompass · Head to Head\n${a?.name} vs ${b?.name}\n${scopeLabel}\n${lines.join('\n')}\n${url}`;
+    try { await navigator.clipboard.writeText(text); setShareStatus('Comparison copied with the recorded table.'); } catch { setShareStatus('Could not copy the comparison.'); }
   }
 
   return (
@@ -111,7 +113,10 @@ export default function HeadToHeadPrototypePage() {
 
         <section className={styles.matchup}><PlayerSide player={a} side="a" onOpen={() => setChoosing('a')} /><div className={styles.versus}><span>VS</span><small>compatible<br />scopes only</small></div><PlayerSide player={b} side="b" onOpen={() => setChoosing('b')} /></section>
 
-        <section className={styles.comparison}><div className={styles.comparisonHead}><div><span className={styles.kicker}>The comparison</span><h2>{scope === 'career' ? 'Career record' : scope === 'international' ? 'International record' : 'Latest season'}</h2></div><button type="button" className={styles.shareButton} onClick={share}>Share comparison</button></div>{shareStatus ? <p className={styles.shareStatus}>{shareStatus}</p> : null}<div className={styles.tableWrap}><table><caption>{a?.name} and {b?.name} — {scopeLabel}</caption><thead><tr><th>Metric</th><th>{a?.name}</th><th>{b?.name}</th></tr></thead><tbody>{rows.map((row) => <tr key={row.metric}><th>{METRIC_LABEL[row.metric]}</th><td>{formatValue(row.a)}</td><td>{formatValue(row.b)}</td></tr>)}</tbody></table></div><p className={styles.note}>{scopeNote} A blank or “Not recorded” value is not zero. No overall score or superiority verdict is calculated.</p></section>
+        <section className={styles.comparison}><div className={styles.comparisonHead}><div><span className={styles.kicker}>The comparison</span><h2>{scope === 'career' ? 'Career record' : scope === 'international' ? 'International record' : 'Latest season'}</h2></div><button type="button" className={styles.shareButton} onClick={share}>Share comparison</button></div>{shareStatus ? <p className={styles.shareStatus}>{shareStatus}</p> : null}<div className={styles.tableWrap}><table><caption>{a?.name} and {b?.name} — {scopeLabel}</caption><thead><tr><th>Metric</th><th>{a?.name}</th><th>{b?.name}</th></tr></thead><tbody>{rows.map((row) => <tr key={row.metric}><th>{METRIC_LABEL[row.metric]}</th><td>{formatValue(row.a)}</td><td>{formatValue(row.b)}</td></tr>)}</tbody></table></div>
+          <div className={styles.visualBars} aria-label="Visual comparison">{rows.filter((row) => row.metric === 'apps' || row.metric === 'goals').map((row) => { const max = Math.max(row.a || 0, row.b || 0, 1); return <div key={row.metric} className={styles.barRow}><span>{METRIC_LABEL[row.metric]}</span><div className={styles.barTrack}><i style={{ width: `${((row.a || 0) / max) * 100}%` }} /><b style={{ width: `${((row.b || 0) / max) * 100}%` }} /></div><small>{formatValue(row.a)} · {formatValue(row.b)}</small></div>; })}</div>
+          {a?.role !== b?.role ? <p className={styles.note}>Different positions: {a?.role} against {b?.role}. The table compares recorded output, not equal tactical roles.</p> : null}
+          <p className={styles.note}>{scopeNote} A blank or “Not recorded” value is not zero. No overall score or superiority verdict is calculated.</p></section>
 
         <section className={styles.context}><div><span className={styles.kicker}>Career context</span><h2>Beyond the selected scope.</h2></div><div className={styles.contextGrid}>{contextRows.map((row) => <div key={row.label}><span>{row.label}</span><strong>{formatValue(row.a)}</strong><strong>{formatValue(row.b)}</strong></div>)}</div><p className={styles.note}>Context rows are not combined into a rating. Clubs are counted from documented spells, not current registrations.</p></section>
 

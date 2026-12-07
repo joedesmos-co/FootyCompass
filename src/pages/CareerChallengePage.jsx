@@ -34,7 +34,7 @@ function roundScore(config, { revealedClues, wrongAttempts, hintsUsed, won }) {
   return Math.min(config.base + 20, base + (firstGuess ? 20 : 0));
 }
 
-function ChallengeRound({ round, roundIndex, config, onComplete, onNext, isLast, audio }) {
+function ChallengeRound({ round, roundIndex, config, onComplete, onNext, isLast, audio, runResults }) {
   const player = getPlayer(round.playerId);
   const [guess, setGuess] = useState('');
   const [wrongAttempts, setWrongAttempts] = useState(0);
@@ -47,6 +47,10 @@ function ChallengeRound({ round, roundIndex, config, onComplete, onNext, isLast,
   const clues = round.clues.slice(0, revealedClues);
   const hiddenClues = Math.max(0, round.clues.length - revealedClues);
   const potential = roundScore(config, { revealedClues, wrongAttempts, hintsUsed, won: true });
+  const revealPenalty = Math.max(0, revealedClues - config.initialClues) * config.revealCost;
+  const wrongPenalty = wrongAttempts * config.wrongCost;
+  const hintPenalty = hintsUsed * config.hintCost;
+  const cleanBonus = wrongAttempts === 0 && revealedClues === config.initialClues && hintsUsed === 0 ? 20 : 0;
 
   function submit(event) {
     event.preventDefault();
@@ -96,6 +100,12 @@ function ChallengeRound({ round, roundIndex, config, onComplete, onNext, isLast,
 
   return (
     <>
+      <div className={styles.runStrip} aria-label="Five-round run">
+        {Array.from({ length: TOTAL_ROUNDS }).map((_, index) => {
+          const result = runResults[index];
+          return <div key={index} className={`${styles.runStep} ${index === roundIndex ? styles.runStepCurrent : ''} ${result?.won ? styles.runStepWon : result ? styles.runStepLost : ''}`}><span>{String(index + 1).padStart(2, '0')}</span><strong>{result ? (result.won ? `${result.score} pts` : 'Missed') : index === roundIndex ? 'Live' : '—'}</strong></div>;
+        })}
+      </div>
       <div className={styles.progress}>
         <span>Round {roundIndex + 1} of {TOTAL_ROUNDS} · {config.label}</span>
         <span>{wrongAttempts}/{config.attempts} attempts used · {potential} pts potential</span>
@@ -132,10 +142,29 @@ function ChallengeRound({ round, roundIndex, config, onComplete, onNext, isLast,
       ) : null}
       {feedback ? <GameFeedback correct={feedback.correct} title={feedback.title}><p>{feedback.body}</p></GameFeedback> : null}
       {status !== 'playing' ? (
-        <div className={styles.challengeNext}>
-          <div><span className="eyebrow">{status === 'won' ? 'Round won' : 'Round complete'}</span><strong>{status === 'won' ? `${roundScore(config, { revealedClues, wrongAttempts, hintsUsed, won: true })} points` : 'The full career is below'}</strong></div>
-          <Button variant="primary" onClick={onNext}>{isLast ? 'See final results →' : 'Next round →'}</Button>
-        </div>
+        <>
+          <div className={styles.roundDebrief}>
+            <div className={styles.debriefHead}>
+              <div><span className="eyebrow">Round debrief</span><h3>{player.name}</h3><p>{player.nationality || 'Nationality not recorded'} · {round.hints.position} · born {round.hints.birthYear}</p></div>
+              <Link to={`/players/${player.id}`} className={styles.debriefLink}>Open the full profile →</Link>
+            </div>
+            <div className={styles.careerTimeline} aria-label={`${player.name} career path`}>
+              {player.spells.slice(0, 8).map((spell) => <div key={`${spell.clubId}-${spell.start}`}><span>{spell.start ? spell.start.slice(0, 4) : '—'}{spell.end ? `–${spell.end.slice(2, 4)}` : spell.ongoing ? '–now' : ''}</span><strong>{spell.clubName}</strong></div>)}
+            </div>
+            <div className={styles.scoreBreakdown}>
+              <span><b>{config.base}</b> base</span>
+              <span><b>−{revealPenalty}</b> clues</span>
+              <span><b>−{wrongPenalty}</b> wrong</span>
+              <span><b>−{hintPenalty}</b> hints</span>
+              <span><b>+{cleanBonus}</b> clean bonus</span>
+              <strong>{status === 'won' ? roundScore(config, { revealedClues, wrongAttempts, hintsUsed, won: true }) : 0} pts</strong>
+            </div>
+          </div>
+          <div className={styles.challengeNext}>
+            <div><span className="eyebrow">{status === 'won' ? 'Round won' : 'Round complete'}</span><strong>{status === 'won' ? `${roundScore(config, { revealedClues, wrongAttempts, hintsUsed, won: true })} points` : 'The full career is above'}</strong></div>
+            <Button variant="primary" onClick={onNext}>{isLast ? 'See final results →' : 'Next round →'}</Button>
+          </div>
+        </>
       ) : <div style={{ marginTop: '1rem' }}><Button variant="quiet" onClick={() => { onComplete({ playerId: player.id, won: false, score: 0, clues: revealedClues, wrong: wrongAttempts, hints: hintsUsed }); onNext(); }}>Give up this round →</Button></div>}
     </>
   );
@@ -210,7 +239,7 @@ export default function CareerChallengePage() {
             <GameLinks links={[{ label: 'Club Mastery', to: '/play/club-mastery' }, { label: 'Daily Challenge', to: '/play/daily' }, { label: 'All games', to: '/play' }]} />
           </div>
         ) : (
-          <ChallengeRound key={`${roundIndex}-${round.playerId}`} round={round} roundIndex={roundIndex} config={config} onComplete={complete} onNext={next} isLast={roundIndex + 1 >= TOTAL_ROUNDS} audio={audio} />
+          <ChallengeRound key={`${roundIndex}-${round.playerId}`} round={round} roundIndex={roundIndex} config={config} onComplete={complete} onNext={next} isLast={roundIndex + 1 >= TOTAL_ROUNDS} audio={audio} runResults={results} />
         )}
       </GameShell>
     </>

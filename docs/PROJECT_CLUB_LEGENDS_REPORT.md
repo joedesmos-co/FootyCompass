@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_GOLDEN_GENERATION_REPORT.md`. Retained for history.
+
 # Project Club Legends — completion report
 
 Starting commit: `4bb5c10`

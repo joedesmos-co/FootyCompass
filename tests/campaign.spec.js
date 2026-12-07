@@ -175,3 +175,28 @@ test.describe('campaign additions', () => {
     }
   });
 });
+
+test('the visual review compares the three isolated directions', async ({ page }) => {
+  await page.goto('/design-lab/review');
+  await waitForApp(page);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText(/Three ways to feel football/i);
+  await expect(page.getByRole('link', { name: /Open Broadcast/i }).first()).toBeVisible();
+  await expect(page.getByRole('link', { name: /Open Collection/i }).first()).toBeVisible();
+  await expect(page.getByRole('link', { name: /Open Culture/i }).first()).toBeVisible();
+});
+
+test('Connection Five shows the bridge trace after an answer', async ({ page }) => {
+  await page.goto('/design-lab/connections');
+  await waitForApp(page);
+  const answerSection = page.locator('section').filter({ hasText: 'Who connects both' }).last();
+  await answerSection.locator('button').last().click();
+  await expect(page.locator('[aria-label="Connection trace"]')).toBeVisible();
+  await expect(page.getByText(/documented club/i).first()).toBeVisible();
+});
+
+test('Head to Head renders the visual comparison and position note', async ({ page }) => {
+  await page.goto('/design-lab/head-to-head');
+  await waitForApp(page);
+  await expect(page.locator('[aria-label="Visual comparison"]')).toBeVisible();
+  await expect(page.getByRole('table')).toBeVisible();
+});

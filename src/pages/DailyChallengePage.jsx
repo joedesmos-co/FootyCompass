@@ -182,6 +182,9 @@ export default function DailyChallengePage() {
                   <span key={index} className={item?.correct ? styles.filled : ''}>{item?.correct ? '■' : '□'}</span>
                 ))}
               </div>
+              <div className={styles.dailyTypeGrid}>
+                {Object.entries(puzzle.questions.reduce((counts, item, index) => { const key = TYPE_LABEL[item.type] || 'Question'; counts[key] = counts[key] || { correct: 0, total: 0 }; counts[key].total += 1; counts[key].correct += answers[index]?.correct ? 1 : 0; return counts; }, {})).map(([label, record]) => <div key={label}><span>{label}</span><strong>{record.correct}/{record.total}</strong></div>)}
+              </div>
               <div className={styles.dailySummary}>
                 {puzzle.questions.map((item, index) => (
                   <div key={item.id} className={styles.dailySummaryItem}>
@@ -233,7 +236,7 @@ export default function DailyChallengePage() {
                 </GameFeedback>
               ) : null}
               <div className={styles.questionActions}>
-                <span className={styles.dailyCountdown}>{answer ? 'Answer locked' : 'Select an option to continue'}</span>
+                <span className={styles.dailyCountdown}>{answer ? (score + (total - current - 1) < 3 ? 'Streak needs a strong finish.' : 'Answer locked') : `Select an option · ${Math.max(0, 3 - score)} more correct keeps the streak alive`}</span>
                 {answer ? <Button variant="primary" onClick={advance}>{current + 1 >= total ? 'See result' : 'Next question'}</Button> : null}
               </div>
             </div>

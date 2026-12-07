@@ -36566,31 +36566,6 @@
         }
       }
     },
-    "squad-real-oviedo-jacobo-gonzalez": {
-      "seasons": {
-        "2026–27": {
-          "club": "Real Oviedo",
-          "competition": "La Liga",
-          "scopes": {
-            "league": {
-              "apps": 14,
-              "goals": 1,
-              "assists": 2,
-              "minutes": 686,
-              "starts": 7,
-              "yellowCards": 2,
-              "redCards": null,
-              "cleanSheets": null,
-              "saves": null,
-              "goalsConceded": null,
-              "sourceRef": "laliga-squad-real-oviedo-jacobo-gonzalez",
-              "verified": true,
-              "coverage": "La Liga official season statistics (2026–27)"
-            }
-          }
-        }
-      }
-    },
     "squad-real-oviedo-carlos-fernandez": {
       "seasons": {
         "2026–27": {
@@ -45261,6 +45236,31 @@
               "sourceRef": "pl-squad-hull-city-a-mohamed-ali-cho",
               "verified": true,
               "coverage": "Premier League official season statistics (2026–27)"
+            }
+          }
+        }
+      }
+    },
+    "oviedo-jacobo-gonzalez": {
+      "seasons": {
+        "2026–27": {
+          "club": "Real Oviedo",
+          "competition": "La Liga",
+          "scopes": {
+            "league": {
+              "apps": 14,
+              "goals": 1,
+              "assists": 2,
+              "minutes": 686,
+              "starts": 7,
+              "yellowCards": 2,
+              "redCards": null,
+              "cleanSheets": null,
+              "saves": null,
+              "goalsConceded": null,
+              "sourceRef": "laliga-squad-real-oviedo-jacobo-gonzalez",
+              "verified": true,
+              "coverage": "La Liga official season statistics (2026–27)"
             }
           }
         }

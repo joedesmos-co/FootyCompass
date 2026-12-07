@@ -1,52 +1,52 @@
 # Club profile depth matrix
 
-Generated: 2026-12-06
+Generated: 2026-12-07
 
 Field coverage by recorded league. “Substantive” uses the stricter profile-completeness definition, not the broader campaign definition.
 
 | League | Clubs | Routed | Indexable | Substantive | QID | Founded | Stadium | Capacity | Manager | Honours | Guide | Legends | Seasons | Source history | Squad |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Premier League | 36 | 36 | 34 | 34 | 36 | 11 | 35 | 35 | 36 | 9 | 26 | 28 | 31 | 35 | 20 |
-| La Liga | 23 | 23 | 23 | 23 | 23 | 21 | 23 | 22 | 23 | 10 | 20 | 16 | 20 | 23 | 18 |
-| Bundesliga | 30 | 30 | 28 | 28 | 30 | 21 | 30 | 29 | 28 | 9 | 16 | 14 | 24 | 27 | 9 |
-| Serie A | 23 | 23 | 23 | 23 | 23 | 19 | 23 | 23 | 23 | 14 | 14 | 10 | 20 | 23 | 3 |
-| Ligue 1 | 24 | 24 | 23 | 22 | 24 | 22 | 23 | 23 | 22 | 11 | 13 | 12 | 19 | 24 | 9 |
-| Eredivisie | 12 | 12 | 12 | 12 | 12 | 11 | 12 | 12 | 12 | 8 | 4 | 5 | 11 | 12 | 0 |
+| Premier League | 36 | 36 | 34 | 34 | 36 | 11 | 35 | 35 | 36 | 9 | 29 | 28 | 31 | 35 | 20 |
+| La Liga | 23 | 23 | 23 | 23 | 23 | 21 | 23 | 22 | 23 | 10 | 21 | 16 | 20 | 23 | 18 |
+| Bundesliga | 30 | 30 | 28 | 28 | 30 | 21 | 30 | 29 | 28 | 9 | 20 | 14 | 24 | 27 | 9 |
+| Serie A | 23 | 23 | 23 | 23 | 23 | 19 | 23 | 23 | 23 | 14 | 16 | 10 | 20 | 23 | 3 |
+| Ligue 1 | 24 | 24 | 23 | 22 | 24 | 22 | 23 | 23 | 22 | 11 | 15 | 12 | 19 | 24 | 9 |
+| Eredivisie | 12 | 12 | 12 | 12 | 12 | 11 | 12 | 12 | 12 | 8 | 6 | 5 | 11 | 12 | 0 |
 | Primeira Liga | 14 | 13 | 13 | 13 | 14 | 13 | 14 | 14 | 14 | 4 | 3 | 3 | 9 | 14 | 0 |
 | Süper Lig | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 8 | 4 | 2 | 2 | 7 | 8 | 0 |
 | Scottish Premiership | 7 | 7 | 7 | 7 | 7 | 1 | 7 | 7 | 7 | 2 | 2 | 2 | 7 | 7 | 0 |
-| Major League Soccer | 25 | 25 | 25 | 22 | 25 | 25 | 25 | 24 | 22 | 11 | 1 | 2 | 0 | 25 | 1 |
-| Campeonato Brasileiro Série A | 18 | 18 | 18 | 18 | 18 | 16 | 18 | 17 | 18 | 16 | 2 | 4 | 0 | 18 | 0 |
+| Major League Soccer | 25 | 25 | 25 | 22 | 25 | 25 | 25 | 24 | 22 | 11 | 2 | 2 | 0 | 25 | 1 |
+| Campeonato Brasileiro Série A | 18 | 18 | 18 | 18 | 18 | 16 | 18 | 17 | 18 | 16 | 6 | 4 | 0 | 18 | 0 |
 | Liga MX | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 8 | 0 | 1 | 7 | 9 | 0 |
-| Unsupported / not recorded | 419 | 42 | 4 | 1 | 68 | 47 | 13 | 12 | 5 | 0 | 0 | 0 | 43 | 24 | 0 |
+| Unsupported / not recorded | 420 | 42 | 4 | 1 | 68 | 47 | 13 | 12 | 5 | 0 | 0 | 0 | 56 | 24 | 0 |
 | EFL League Two | 24 | 24 | 24 | 24 | 24 | 10 | 24 | 24 | 24 | 0 | 0 | 0 | 24 | 24 | 0 |
-| LaLiga 2 | 21 | 21 | 19 | 19 | 21 | 21 | 21 | 20 | 21 | 0 | 3 | 0 | 17 | 19 | 0 |
-| Argentine Primera División | 20 | 20 | 19 | 17 | 20 | 17 | 20 | 20 | 18 | 8 | 2 | 2 | 0 | 20 | 0 |
+| LaLiga 2 | 21 | 21 | 19 | 19 | 21 | 21 | 21 | 20 | 21 | 0 | 11 | 0 | 17 | 19 | 0 |
+| Argentine Primera División | 20 | 20 | 19 | 17 | 20 | 17 | 20 | 20 | 18 | 8 | 2 | 2 | 6 | 20 | 0 |
 | EFL League One | 18 | 18 | 18 | 18 | 18 | 6 | 18 | 18 | 18 | 0 | 0 | 0 | 18 | 18 | 0 |
-| Ligue 2 | 18 | 18 | 18 | 18 | 18 | 15 | 18 | 18 | 18 | 4 | 2 | 0 | 13 | 18 | 0 |
-| EFL Championship | 17 | 17 | 17 | 17 | 17 | 5 | 16 | 17 | 17 | 1 | 7 | 0 | 17 | 17 | 0 |
+| Ligue 2 | 18 | 18 | 18 | 18 | 18 | 15 | 18 | 18 | 18 | 4 | 6 | 0 | 13 | 18 | 0 |
+| EFL Championship | 17 | 17 | 17 | 17 | 17 | 5 | 16 | 17 | 17 | 1 | 13 | 0 | 17 | 17 | 0 |
 | J1 League | 17 | 17 | 14 | 14 | 17 | 17 | 17 | 17 | 17 | 0 | 0 | 0 | 0 | 14 | 0 |
-| Segunda División B | 16 | 15 | 10 | 7 | 16 | 15 | 11 | 10 | 8 | 0 | 0 | 0 | 4 | 15 | 0 |
-| Belgian Pro League | 15 | 15 | 13 | 13 | 15 | 11 | 14 | 13 | 15 | 0 | 3 | 0 | 6 | 13 | 0 |
+| Segunda División B | 16 | 15 | 10 | 7 | 16 | 15 | 11 | 10 | 8 | 0 | 1 | 0 | 4 | 15 | 0 |
+| Belgian Pro League | 15 | 15 | 13 | 13 | 15 | 11 | 14 | 13 | 15 | 0 | 6 | 0 | 6 | 13 | 0 |
 | National League | 15 | 15 | 13 | 11 | 15 | 9 | 15 | 15 | 13 | 0 | 0 | 0 | 7 | 14 | 0 |
-| 2. Bundesliga | 14 | 14 | 14 | 14 | 14 | 11 | 14 | 14 | 14 | 2 | 1 | 0 | 12 | 14 | 0 |
-| Serie B | 14 | 14 | 12 | 12 | 14 | 13 | 14 | 13 | 13 | 0 | 0 | 0 | 9 | 12 | 0 |
+| 2. Bundesliga | 14 | 14 | 14 | 14 | 14 | 11 | 14 | 14 | 14 | 2 | 2 | 0 | 12 | 14 | 0 |
+| Serie B | 14 | 14 | 12 | 12 | 14 | 13 | 14 | 13 | 13 | 0 | 2 | 0 | 9 | 12 | 0 |
 | Tercera División | 13 | 13 | 2 | 1 | 13 | 13 | 3 | 5 | 4 | 0 | 0 | 0 | 0 | 7 | 0 |
-| 3. Liga | 11 | 11 | 11 | 11 | 11 | 9 | 11 | 11 | 11 | 1 | 1 | 0 | 8 | 11 | 0 |
+| 3. Liga | 11 | 11 | 11 | 11 | 11 | 9 | 11 | 11 | 11 | 1 | 1 | 0 | 11 | 11 | 0 |
 | North American Soccer League | 11 | 11 | 9 | 5 | 11 | 11 | 9 | 10 | 5 | 0 | 0 | 0 | 0 | 10 | 0 |
 | Eerste Divisie | 11 | 11 | 11 | 11 | 11 | 8 | 11 | 11 | 10 | 4 | 0 | 0 | 6 | 11 | 0 |
-| Czech First League | 11 | 11 | 10 | 9 | 11 | 9 | 11 | 11 | 10 | 0 | 0 | 0 | 0 | 10 | 0 |
-| Danish Superliga | 11 | 11 | 8 | 8 | 11 | 8 | 10 | 10 | 10 | 0 | 0 | 0 | 0 | 11 | 0 |
-| Primera Federación | 10 | 9 | 8 | 7 | 10 | 9 | 8 | 8 | 8 | 0 | 0 | 0 | 3 | 8 | 0 |
+| Czech First League | 11 | 11 | 10 | 9 | 11 | 9 | 11 | 11 | 10 | 0 | 0 | 0 | 4 | 10 | 0 |
+| Danish Superliga | 11 | 11 | 8 | 8 | 11 | 8 | 10 | 10 | 10 | 0 | 3 | 0 | 0 | 11 | 0 |
+| Primera Federación | 10 | 9 | 8 | 7 | 10 | 9 | 8 | 8 | 8 | 0 | 1 | 0 | 3 | 8 | 0 |
 | Uruguayan Primera División | 10 | 10 | 6 | 4 | 10 | 8 | 10 | 10 | 8 | 2 | 0 | 0 | 0 | 6 | 0 |
 | Categoría Primera A | 10 | 8 | 7 | 7 | 10 | 10 | 9 | 10 | 8 | 1 | 0 | 0 | 0 | 9 | 0 |
 | National Women's Soccer League | 10 | 10 | 9 | 7 | 10 | 10 | 9 | 10 | 7 | 0 | 0 | 0 | 0 | 9 | 0 |
-| Serie D | 9 | 7 | 2 | 1 | 9 | 9 | 6 | 6 | 4 | 0 | 0 | 0 | 2 | 3 | 0 |
+| Serie D | 9 | 7 | 2 | 1 | 9 | 9 | 6 | 6 | 4 | 0 | 1 | 0 | 2 | 3 | 0 |
 | Eliteserien | 8 | 6 | 5 | 5 | 8 | 7 | 8 | 8 | 8 | 0 | 0 | 0 | 0 | 8 | 0 |
-| Swiss Super League | 8 | 8 | 8 | 8 | 8 | 3 | 8 | 8 | 8 | 0 | 1 | 0 | 0 | 8 | 0 |
+| Swiss Super League | 8 | 8 | 8 | 8 | 8 | 3 | 8 | 8 | 8 | 0 | 1 | 0 | 7 | 8 | 0 |
 | Qatar Stars League | 8 | 8 | 7 | 6 | 8 | 8 | 8 | 8 | 6 | 0 | 0 | 0 | 0 | 7 | 0 |
 | Allsvenskan | 8 | 7 | 7 | 7 | 8 | 6 | 8 | 8 | 8 | 0 | 0 | 0 | 0 | 8 | 0 |
-| Saudi Pro League | 7 | 7 | 6 | 5 | 7 | 7 | 6 | 6 | 5 | 0 | 0 | 0 | 0 | 6 | 0 |
+| Saudi Pro League | 7 | 7 | 6 | 5 | 7 | 7 | 6 | 6 | 5 | 0 | 1 | 0 | 0 | 6 | 0 |
 | A-League Men | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 0 | 0 | 0 | 5 | 7 | 0 |
 | Super League Greece | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 0 | 1 | 0 | 3 | 7 | 0 |
 | Women's Professional Soccer | 7 | 7 | 7 | 1 | 7 | 7 | 6 | 6 | 1 | 0 | 0 | 0 | 0 | 7 | 0 |
@@ -54,9 +54,9 @@ Field coverage by recorded league. “Substantive” uses the stricter profile-c
 | Frauen-Bundesliga | 7 | 7 | 5 | 4 | 7 | 7 | 7 | 7 | 4 | 3 | 0 | 0 | 1 | 5 | 0 |
 | Isthmian League | 7 | 7 | 2 | 2 | 7 | 2 | 1 | 1 | 7 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Croatian Football League | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 0 | 1 | 0 | 0 | 6 | 0 |
-| Russian Premier League | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 0 | 0 | 0 | 0 | 6 | 0 |
-| Ligue 3 | 6 | 6 | 5 | 5 | 6 | 5 | 5 | 6 | 5 | 0 | 0 | 0 | 3 | 6 | 0 |
-| Belgian First Division B | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 5 | 6 | 0 | 0 | 0 | 1 | 6 | 0 |
+| Russian Premier League | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 0 | 0 | 0 | 1 | 6 | 0 |
+| Ligue 3 | 6 | 6 | 5 | 5 | 6 | 5 | 5 | 6 | 5 | 0 | 1 | 0 | 3 | 6 | 0 |
+| Belgian First Division B | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 5 | 6 | 0 | 1 | 0 | 1 | 6 | 0 |
 | National League North | 6 | 6 | 3 | 2 | 6 | 4 | 6 | 5 | 4 | 0 | 0 | 0 | 0 | 5 | 0 |
 | Swedish Football Division 2 | 6 | 4 | 0 | 0 | 6 | 5 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | A-League Women | 6 | 4 | 4 | 2 | 6 | 6 | 6 | 6 | 0 | 0 | 0 | 0 | 3 | 6 | 0 |
@@ -84,7 +84,7 @@ Field coverage by recorded league. “Substantive” uses the stricter profile-c
 | Erovnuli Liga | 3 | 3 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Campeonato Brasileiro Série C | 3 | 3 | 2 | 1 | 3 | 3 | 3 | 3 | 1 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Campeonato Paulista de Futebol | 3 | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 2 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Fußball-Regionalliga Südwest | 3 | 3 | 1 | 1 | 3 | 2 | 3 | 3 | 3 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Fußball-Regionalliga Südwest | 3 | 3 | 1 | 1 | 3 | 2 | 3 | 3 | 3 | 0 | 0 | 0 | 1 | 1 | 0 |
 | Damallsvenskan | 3 | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 2 | 1 | 0 | 0 | 0 | 3 | 0 |
 | USL W-League | 3 | 3 | 2 | 1 | 3 | 3 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Toppserien | 3 | 1 | 1 | 0 | 3 | 3 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -112,7 +112,7 @@ Field coverage by recorded league. “Substantive” uses the stricter profile-c
 | FA Women's Premier League Northern Division | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Women's United Soccer Association | 2 | 2 | 1 | 0 | 2 | 2 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Uruguayan Segunda División | 2 | 2 | 1 | 0 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Challenge League | 2 | 2 | 1 | 1 | 2 | 1 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| Challenge League | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 0 | 0 | 0 | 2 | 2 | 0 |
 | Serbian SuperLiga | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
 | First Professional Football League | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Nigeria Women Premier League | 2 | 2 | 0 | 0 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -123,12 +123,12 @@ Field coverage by recorded league. “Substantive” uses the stricter profile-c
 | Regionalliga Nord | 2 | 2 | 1 | 0 | 2 | 2 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | New Zealand Northern League | 2 | 0 | 0 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | USL League One | 2 | 2 | 2 | 0 | 2 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Regionalliga | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Regionalliga | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 1 | 1 | 0 |
 | Slovak First Football League | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Serie C2 | 2 | 2 | 0 | 0 | 2 | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Nemzeti Bajnokság I | 2 | 2 | 1 | 1 | 2 | 1 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 0 |
+| Nemzeti Bajnokság I | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 0 | 0 | 0 | 1 | 2 | 0 |
 | MLS Next Pro | 2 | 2 | 0 | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Czech FNL | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Czech FNL | 2 | 2 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 1 | 1 | 0 |
 | Ettan Norra | 2 | 1 | 0 | 0 | 2 | 1 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | TFF Third League | 2 | 2 | 1 | 1 | 2 | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Terceira Divisão | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -138,7 +138,7 @@ Field coverage by recorded league. “Substantive” uses the stricter profile-c
 | Uzbekistan Super League | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Vierde Klasse | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 |
 | Fußball-Landesliga Bayern-Südwest | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Russian Second League | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Russian Second League | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 0 |
 | Elite Two | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | China League Two | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Moçambola | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -167,7 +167,7 @@ Field coverage by recorded league. “Substantive” uses the stricter profile-c
 | Sudani Premier League | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | League of Ireland First Division | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | China League One | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Regionalliga Nordost | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Regionalliga Nordost | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 0 |
 | Landesliga Wuerttemberg | 1 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Tweede Divisie | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Women's Premier Soccer League | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -226,7 +226,7 @@ Field coverage by recorded league. “Substantive” uses the stricter profile-c
 | Liga Nacional de Ascenso | 1 | 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Malian Première Division | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Algerian Ligue Professionnelle 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Promotion League | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Promotion League | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Divisiones Regionales de Fútbol in the Community of Madrid | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Source history is a ≤1,800-character attributed Wikipedia introduction; it is not original editorial copy. A club can be substantive without a source history. Capacity is from Wikidata P1083 on the linked stadium entity. Season records are OpenFootball CC0 match-derived tables, not official all-time records.

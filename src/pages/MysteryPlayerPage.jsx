@@ -43,6 +43,7 @@ export default function MysteryPlayerPage() {
   const [wrong, setWrong] = useState(0);
   const [hintsUsed, setHintsUsed] = useState(0);
   const [hintText, setHintText] = useState([]);
+  const [guesses, setGuesses] = useState([]);
   const [status, setStatus] = useState('playing');
   const [session, setSession] = useState({ score: 0, rounds: 0 });
   const [feedback, setFeedback] = useState(null);
@@ -58,6 +59,7 @@ export default function MysteryPlayerPage() {
     setWrong(0);
     setHintsUsed(0);
     setHintText([]);
+    setGuesses([]);
     setStatus('playing');
     setFeedback(null);
     audio.play('click');
@@ -96,6 +98,7 @@ export default function MysteryPlayerPage() {
     }
     const next = wrong + 1;
     setWrong(next);
+    setGuesses((previous) => [...previous, { name: value, comparison }]);
     setGuess('');
     const guessedPlayer = findPlayerByAnswer(value, getMysteryPool());
     const comparison = guessedPlayer ? compareCareerGuess(guessedPlayer, player) : [];
@@ -228,6 +231,7 @@ export default function MysteryPlayerPage() {
           </>
         ) : null}
 
+        {guesses.length ? <div className={styles.guessHistory} aria-label="Wrong guesses"><span>Wrong guesses</span>{guesses.map((item, index) => <b key={`${item.name}-${index}`}>{item.name}</b>)}</div> : null}
         {feedback ? <GameFeedback correct={feedback.correct} title={feedback.title}><p>{feedback.body}</p></GameFeedback> : null}
 
         {status !== 'playing' ? (
@@ -244,6 +248,10 @@ export default function MysteryPlayerPage() {
               </>}
               footer={<GameLinks links={[{ label: 'Career Guess', to: '/play/career-guess' }, { label: 'Daily Challenge', to: '/play/daily' }, { label: 'All games', to: '/play' }]} />}
             >
+              <div className={styles.solvedSummary}>
+                <div><span className={styles.questionMeta}>How you solved it</span><p>{revealed} clue{revealed === 1 ? '' : 's'} · {hintsUsed} hint{hintsUsed === 1 ? '' : 's'} · {wrong + (status === 'won' ? 1 : 0)} guess{(wrong + (status === 'won' ? 1 : 0)) === 1 ? '' : 'es'}</p></div>
+                <div className={styles.careerTimeline} aria-label={`${player.name} career path`}>{player.spells.slice(0, 8).map((spell) => <div key={`${spell.clubId}-${spell.start}`}><span>{spell.start ? spell.start.slice(0, 4) : '—'}{spell.end ? `–${spell.end.slice(2, 4)}` : spell.ongoing ? '–now' : ''}</span><strong>{spell.clubName}</strong></div>)}</div>
+              </div>
               <PlayerCard player={player} variant="feature" />
             </GameResult>
           </div>

@@ -113,7 +113,7 @@ The Playwright config starts/reuses the static preview on `4173`. The build's ow
 
 ## Latest result
 
-Latest full run: **573 passed, 27 skipped, 0 failed** across 600 cases and five projects (2 workers, 6.0 minutes). Production build: **3,282/3,282 routes prerendered, 2,562 indexable**. Static audit: **0 errors, 0 warnings, 144,673 internal links, 0 missing, 328 external links, 0 duplicate titles/descriptions**. axe-core: **0 violations across the production and isolated design-lab surfaces**; Lighthouse accessibility is **100** on home, player and club. The player statistics audit adds **1,388 tables and 15,989 season rows with 0 scope mismatches, 0 duplicate rows and 0 suspicious rows (6 split rows)**; the squad identity audit covers **1,884 links with 0 errors and 11 reserve-team warnings**; the Connection Five validator covers **265 puzzles with 0 errors**. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/site-audit-commercial-safe.json`, `qa/external-link-audit.json`, `qa/player-stats-audit.json`, `qa/squad-identity-audit.json`, `qa/connections-validation.json` and `qa/accessibility-audit.json` for machine-readable evidence.
+Latest full run: **588 passed, 27 skipped, 0 failed** across 615 cases and five projects (2 workers, 5.7 minutes). Production build: **3,335/3,335 routes prerendered, 2,617 indexable**. Static audit: **0 errors, 0 warnings, 147,384 internal links, 0 missing, 429 external links, 0 duplicate titles/descriptions**. axe-core: **0 violations across the production and isolated design-lab surfaces**; Lighthouse accessibility is **100** on home, player and club. The player statistics audit adds **1,388 tables and 15,989 season rows with 0 scope mismatches, 0 duplicate rows and 0 suspicious rows (6 split rows)**; the squad identity audit covers **1,884 links with 0 errors and 11 reserve-team warnings**; the Connection Five validator covers **265 puzzles with 0 errors**. See `qa/prerender-report.json`, `qa/site-audit.json`, `qa/site-audit-commercial-safe.json`, `qa/external-link-audit.json`, `qa/player-stats-audit.json`, `qa/squad-identity-audit.json`, `qa/connections-validation.json` and `qa/accessibility-audit.json` for machine-readable evidence.
 
 Expected skips:
 
@@ -131,7 +131,7 @@ node scripts/audit-site.mjs
 node scripts/audit-site.mjs   # writes qa/site-audit.json
 ```
 
-The audit checks 3,282 HTML files for missing titles/descriptions/canonicals, duplicate titles/descriptions, H1 counts, sitemap/indexability consistency, JSON-LD parse errors and internal link resolution.
+The audit checks 3,335 HTML files for missing titles/descriptions/canonicals, duplicate titles/descriptions, H1 counts, sitemap/indexability consistency, JSON-LD parse errors and internal link resolution.
 
 External links were checked separately with a concurrent status pass; the latest result is in `qa/external-link-audit.json`.
 

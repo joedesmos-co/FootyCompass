@@ -14,7 +14,7 @@ const SEASONS = JSON.parse(fs.readFileSync('src/data/clubSeasons.json', 'utf8'))
 const SQUADS = JSON.parse(fs.readFileSync('src/data/currentSquads.json', 'utf8'));
 const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
 const guides = new Set();
-for (const file of ['articles.js', 'expansionGuides.js', 'betaGuides.js', 'touchlineGuides.js', 'invinciblesGuides.js', 'infinityGuides.js', 'legendsGuides.js']) {
+for (const file of ['articles.js', 'expansionGuides.js', 'betaGuides.js', 'touchlineGuides.js', 'invinciblesGuides.js', 'infinityGuides.js', 'legendsGuides.js', 'goldenGuides.js']) {
   for (const match of fs.readFileSync(`src/content/${file}`, 'utf8').matchAll(/clubId:\s*'([^']+)'/g)) guides.add(match[1]);
 }
 const routed = new Set(ROUTES.routes.filter((route) => route.type === 'club').map((route) => route.path.replace('/clubs/', '')));

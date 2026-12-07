@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:31:46.972Z",
+  "generatedAt": "2026-12-07T01:28:28.766Z",
   "rows": [
     {
       "clubId": "werder-bremen",
@@ -19,26 +19,26 @@
       "club": "Hoffenheim",
       "league": "Bundesliga",
       "squad": 35,
-      "comprehensive": 12,
-      "partial": 12,
+      "comprehensive": 13,
+      "partial": 11,
       "basic": 11,
-      "missingPortrait": 23,
+      "missingPortrait": 22,
       "missingCareer": 11,
       "missingStats": 15,
-      "comprehensivePct": 34.3
+      "comprehensivePct": 37.1
     },
     {
       "clubId": "borussia-monchengladbach",
       "club": "Borussia Mönchengladbach",
       "league": "Bundesliga",
       "squad": 33,
-      "comprehensive": 12,
-      "partial": 12,
+      "comprehensive": 13,
+      "partial": 11,
       "basic": 9,
-      "missingPortrait": 21,
+      "missingPortrait": 20,
       "missingCareer": 9,
       "missingStats": 10,
-      "comprehensivePct": 36.4
+      "comprehensivePct": 39.4
     },
     {
       "clubId": "schalke-04",
@@ -58,13 +58,13 @@
       "club": "VfB Stuttgart",
       "league": "Bundesliga",
       "squad": 33,
-      "comprehensive": 15,
-      "partial": 15,
+      "comprehensive": 19,
+      "partial": 11,
       "basic": 3,
-      "missingPortrait": 17,
+      "missingPortrait": 13,
       "missingCareer": 3,
       "missingStats": 4,
-      "comprehensivePct": 45.5
+      "comprehensivePct": 57.6
     },
     {
       "clubId": "bayern-munich",
@@ -84,39 +84,39 @@
       "club": "Bayer Leverkusen",
       "league": "Bundesliga",
       "squad": 31,
-      "comprehensive": 19,
-      "partial": 7,
+      "comprehensive": 21,
+      "partial": 5,
       "basic": 5,
-      "missingPortrait": 12,
+      "missingPortrait": 10,
       "missingCareer": 5,
       "missingStats": 5,
-      "comprehensivePct": 61.3
+      "comprehensivePct": 67.7
     },
     {
       "clubId": "borussia-dortmund",
       "club": "Borussia Dortmund",
       "league": "Bundesliga",
       "squad": 30,
-      "comprehensive": 16,
-      "partial": 11,
+      "comprehensive": 17,
+      "partial": 10,
       "basic": 3,
-      "missingPortrait": 13,
+      "missingPortrait": 12,
       "missingCareer": 3,
       "missingStats": 4,
-      "comprehensivePct": 53.3
+      "comprehensivePct": 56.7
     },
     {
       "clubId": "eintracht-frankfurt",
       "club": "Eintracht Frankfurt",
       "league": "Bundesliga",
       "squad": 28,
-      "comprehensive": 8,
-      "partial": 11,
+      "comprehensive": 9,
+      "partial": 10,
       "basic": 9,
-      "missingPortrait": 19,
+      "missingPortrait": 18,
       "missingCareer": 9,
       "missingStats": 11,
-      "comprehensivePct": 28.6
+      "comprehensivePct": 32.1
     },
     {
       "clubId": "atletico-madrid",
@@ -136,13 +136,13 @@
       "club": "Las Palmas",
       "league": "La Liga",
       "squad": 38,
-      "comprehensive": 2,
-      "partial": 17,
+      "comprehensive": 3,
+      "partial": 16,
       "basic": 19,
-      "missingPortrait": 36,
+      "missingPortrait": 35,
       "missingCareer": 19,
       "missingStats": 9,
-      "comprehensivePct": 5.3
+      "comprehensivePct": 7.9
     },
     {
       "clubId": "getafe",
@@ -319,10 +319,10 @@
       "league": "La Liga",
       "squad": 31,
       "comprehensive": 4,
-      "partial": 4,
-      "basic": 23,
+      "partial": 5,
+      "basic": 22,
       "missingPortrait": 27,
-      "missingCareer": 23,
+      "missingCareer": 22,
       "missingStats": 5,
       "comprehensivePct": 12.9
     },
@@ -438,7 +438,7 @@
       "comprehensive": 6,
       "partial": 10,
       "basic": 11,
-      "missingPortrait": 19,
+      "missingPortrait": 18,
       "missingCareer": 11,
       "missingStats": 19,
       "comprehensivePct": 22.2

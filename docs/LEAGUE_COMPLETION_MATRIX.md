@@ -1,15 +1,15 @@
 # League-by-league coverage
 
-Generated: 2026-12-06
+Generated: 2026-12-07
 
 This matrix counts every club in the career graph and every club with a verified 2026/27 squad. A league is not described as complete unless its defined squad coverage is complete. Substantive club profiles include structured source-history profiles with founded year, stadium, competition and at least one player; a Wikipedia summary alone is not enough.
 
 | League | Country | Clubs in graph | Routable clubs | Indexable clubs | Verified squad clubs | Squad entries | Comprehensive | Partial | Basic | Missing portrait | Missing career | Missing stats | Comprehensive % |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| La Liga | Spain | 23 | 23 | 23 | 18 | 609 | 215 | 149 | 245 | 394 | 245 | 133 | 35.3% |
+| La Liga | Spain | 23 | 23 | 23 | 18 | 609 | 216 | 149 | 244 | 393 | 244 | 133 | 35.5% |
 | Premier League | England | 31 | 31 | 31 | 20 | 608 | 469 | 72 | 67 | 138 | 67 | 57 | 77.1% |
-| Bundesliga | Germany | 21 | 21 | 21 | 9 | 291 | 128 | 98 | 65 | 160 | 65 | 76 | 44% |
-| Ligue 1 | France | 22 | 22 | 22 | 9 | 266 | 91 | 77 | 98 | 167 | 98 | 123 | 34.2% |
+| Bundesliga | Germany | 21 | 21 | 21 | 9 | 291 | 138 | 88 | 65 | 150 | 65 | 76 | 47.4% |
+| Ligue 1 | France | 22 | 22 | 22 | 9 | 266 | 91 | 77 | 98 | 166 | 98 | 123 | 34.2% |
 | Serie A | Italy | 23 | 23 | 23 | 3 | 80 | 62 | 10 | 8 | 18 | 8 | 8 | 77.5% |
 | Major League Soccer | United States | 25 | 25 | 25 | 1 | 30 | 14 | 13 | 3 | 10 | 3 | 15 | 46.7% |
 | Campeonato Brasileiro Série A | Brazil | 18 | 18 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0% |
@@ -23,12 +23,12 @@ This matrix counts every club in the career graph and every club with a verified
 
 Only the 60 clubs with a dated official squad appear in this section. A zero-squad league is present in the graph but has no verified 2026/27 squad in this build.
 
-### La Liga — 215/609 comprehensive (35.3%) across 18 clubs
+### La Liga — 216/609 comprehensive (35.5%) across 18 clubs
 
 | Club | Squad | Comprehensive | Partial | Basic | Missing portrait | Missing career | Missing stats | Comprehensive % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Atlético Madrid | 40 | 17 | 5 | 18 | 23 | 18 | 16 | 42.5% |
-| Las Palmas | 38 | 2 | 17 | 19 | 36 | 19 | 9 | 5.3% |
+| Las Palmas | 38 | 3 | 16 | 19 | 35 | 19 | 9 | 7.9% |
 | Getafe | 36 | 12 | 10 | 14 | 24 | 14 | 11 | 33.3% |
 | Sevilla | 36 | 10 | 8 | 18 | 26 | 18 | 11 | 27.8% |
 | Barcelona | 35 | 19 | 6 | 10 | 16 | 10 | 8 | 54.3% |
@@ -42,7 +42,7 @@ Only the 60 clubs with a dated official squad appear in this section. A zero-squ
 | Levante | 32 | 7 | 5 | 20 | 25 | 20 | 10 | 21.9% |
 | RCD Espanyol de Barcelona | 32 | 6 | 9 | 17 | 26 | 17 | 5 | 18.8% |
 | Real Sociedad | 32 | 17 | 11 | 4 | 15 | 4 | 0 | 53.1% |
-| Real Oviedo | 31 | 4 | 4 | 23 | 27 | 23 | 5 | 12.9% |
+| Real Oviedo | 31 | 4 | 5 | 22 | 27 | 22 | 5 | 12.9% |
 | Villarreal | 31 | 14 | 7 | 10 | 17 | 10 | 7 | 45.2% |
 | Celta Vigo | 30 | 11 | 7 | 12 | 19 | 12 | 2 | 36.7% |
 
@@ -71,19 +71,19 @@ Only the 60 clubs with a dated official squad appear in this section. A zero-squ
 | Everton | 25 | 16 | 5 | 4 | 9 | 4 | 4 | 64% |
 | Nottingham Forest | 24 | 23 | 1 | 0 | 1 | 0 | 0 | 95.8% |
 
-### Bundesliga — 128/291 comprehensive (44%) across 9 clubs
+### Bundesliga — 138/291 comprehensive (47.4%) across 9 clubs
 
 | Club | Squad | Comprehensive | Partial | Basic | Missing portrait | Missing career | Missing stats | Comprehensive % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Werder Bremen | 36 | 13 | 10 | 13 | 23 | 13 | 15 | 36.1% |
-| Hoffenheim | 35 | 12 | 12 | 11 | 23 | 11 | 15 | 34.3% |
-| Borussia Mönchengladbach | 33 | 12 | 12 | 9 | 21 | 9 | 10 | 36.4% |
+| Hoffenheim | 35 | 13 | 11 | 11 | 22 | 11 | 15 | 37.1% |
+| Borussia Mönchengladbach | 33 | 13 | 11 | 9 | 20 | 9 | 10 | 39.4% |
 | Schalke 04 | 33 | 14 | 10 | 9 | 19 | 9 | 9 | 42.4% |
-| VfB Stuttgart | 33 | 15 | 15 | 3 | 17 | 3 | 4 | 45.5% |
+| VfB Stuttgart | 33 | 19 | 11 | 3 | 13 | 3 | 4 | 57.6% |
 | Bayern Munich | 32 | 19 | 10 | 3 | 13 | 3 | 3 | 59.4% |
-| Bayer Leverkusen | 31 | 19 | 7 | 5 | 12 | 5 | 5 | 61.3% |
-| Borussia Dortmund | 30 | 16 | 11 | 3 | 13 | 3 | 4 | 53.3% |
-| Eintracht Frankfurt | 28 | 8 | 11 | 9 | 19 | 9 | 11 | 28.6% |
+| Bayer Leverkusen | 31 | 21 | 5 | 5 | 10 | 5 | 5 | 67.7% |
+| Borussia Dortmund | 30 | 17 | 10 | 3 | 12 | 3 | 4 | 56.7% |
+| Eintracht Frankfurt | 28 | 9 | 10 | 9 | 18 | 9 | 11 | 32.1% |
 
 ### Ligue 1 — 91/266 comprehensive (34.2%) across 9 clubs
 
@@ -95,7 +95,7 @@ Only the 60 clubs with a dated official squad appear in this section. A zero-squ
 | Nice | 31 | 11 | 10 | 10 | 19 | 10 | 11 | 35.5% |
 | Lille | 29 | 11 | 9 | 9 | 17 | 9 | 10 | 37.9% |
 | Paris Saint-Germain | 28 | 20 | 2 | 6 | 8 | 6 | 6 | 71.4% |
-| Toulouse | 27 | 6 | 10 | 11 | 19 | 11 | 19 | 22.2% |
+| Toulouse | 27 | 6 | 10 | 11 | 18 | 11 | 19 | 22.2% |
 | Angers | 26 | 1 | 18 | 7 | 23 | 7 | 18 | 3.8% |
 | Rennes | 26 | 5 | 5 | 16 | 20 | 16 | 17 | 19.2% |
 
