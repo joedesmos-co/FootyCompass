@@ -8,8 +8,8 @@ Development and commercial-safe builds are measured separately. A safe field is 
 
 | Field | Development | Commercial-safe |
 |---|---:|---:|
-| appearances | 1534 (94.9%) | 1388 (85.8%) |
-| goals | 1479 (91.5%) | 1388 (85.8%) |
+| appearances | 1548 (95.7%) | 1402 (86.7%) |
+| goals | 1493 (92.3%) | 1402 (86.7%) |
 | assists | 641 (39.6%) | 0 (0%) |
 | minutes | 842 (52.1%) | 0 (0%) |
 | starts | 811 (50.2%) | 0 (0%) |
@@ -22,18 +22,18 @@ Development and commercial-safe builds are measured separately. A safe field is 
 
 | Group | Players | Apps | Goals | Assists | Minutes | Starts | Cards (Y/R) | Intl apps |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Retired | 783 | 751 | 731 | 313 | 412 | 398 | 357/256 | 405 |
-| Active | 796 | 746 | 711 | 317 | 416 | 399 | 370/260 | 265 |
+| Retired | 783 | 754 | 734 | 313 | 412 | 398 | 357/256 | 405 |
+| Active | 796 | 757 | 722 | 317 | 416 | 399 | 370/260 | 265 |
 | Unknown | 38 | 37 | 37 | 11 | 14 | 14 | 13/11 | 24 |
 
 ## Position groups
 
 | Position | Players | Apps | Goals | Assists | Minutes | Starts | Cards (Y/R) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| FW | 447 | 423 | 416 | 204 | 241 | 230 | 216/159 |
-| MF | 538 | 514 | 496 | 237 | 305 | 294 | 269/188 |
-| DF | 467 | 443 | 421 | 173 | 249 | 241 | 223/153 |
-| GK | 165 | 154 | 146 | 27 | 47 | 46 | 32/27 |
+| FW | 447 | 426 | 419 | 204 | 241 | 230 | 216/159 |
+| MF | 538 | 521 | 503 | 237 | 305 | 294 | 269/188 |
+| DF | 467 | 446 | 424 | 173 | 249 | 241 | 223/153 |
+| GK | 165 | 155 | 147 | 27 | 47 | 46 | 32/27 |
 
 ## Goalkeeper eligible denominator
 

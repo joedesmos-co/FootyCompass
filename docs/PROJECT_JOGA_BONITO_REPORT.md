@@ -1,3 +1,5 @@
+> Superseded by `docs/PROJECT_FLAIR_REPORT.md`. Retained for history.
+
 # Project Joga Bonito — campaign report
 
 Starting commit: `14f6f0b`

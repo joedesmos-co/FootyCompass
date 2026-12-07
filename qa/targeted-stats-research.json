@@ -1,0 +1,171 @@
+{
+  "generatedAt": "2026-12-07T14:12:02.801Z",
+  "resolved": [
+    {
+      "id": "zico",
+      "name": "Zico",
+      "seasons": 24,
+      "career": {
+        "apps": 700,
+        "goals": 469
+      },
+      "heading": "Playing statistics"
+    },
+    {
+      "id": "david-ayala",
+      "name": "David Ayala",
+      "seasons": 6,
+      "career": {
+        "apps": 126,
+        "goals": 4
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "gonzalo-lujan",
+      "name": "Gonzalo Luján",
+      "seasons": 5,
+      "career": {
+        "apps": 106,
+        "goals": 0
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "orlando-gill",
+      "name": "Orlando Gill",
+      "seasons": 5,
+      "career": {
+        "apps": 66,
+        "goals": 0
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "timothy-chandler",
+      "name": "Timothy Chandler",
+      "seasons": 21,
+      "career": {
+        "apps": 370,
+        "goals": 26
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "yannick-bright",
+      "name": "Yannick Bright",
+      "seasons": 5,
+      "career": {
+        "apps": 34,
+        "goals": 1
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "benjamin-fredrick",
+      "name": "Benjamin Fredrick",
+      "seasons": 2,
+      "career": {
+        "apps": 9,
+        "goals": 0
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "gabri-valero",
+      "name": "Gabri Valero",
+      "seasons": 1,
+      "career": {
+        "apps": 5,
+        "goals": 0
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "sergio",
+      "name": "Sergio",
+      "seasons": 5,
+      "career": {
+        "apps": 45,
+        "goals": 1
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "esquivel",
+      "name": "Esquivel",
+      "seasons": 4,
+      "career": {
+        "apps": 30,
+        "goals": 0
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "adrien-thomasson",
+      "name": "Adrien Thomasson",
+      "seasons": 17,
+      "career": {
+        "apps": 482,
+        "goals": 76
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "santiago-hidalgo",
+      "name": "Santiago Hidalgo",
+      "seasons": 5,
+      "career": {
+        "apps": 74,
+        "goals": 8
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "matthis-abline",
+      "name": "Matthis Abline",
+      "seasons": 10,
+      "career": {
+        "apps": 172,
+        "goals": 41
+      },
+      "heading": "Career statistics"
+    },
+    {
+      "id": "city-a-abdulkadir-omur",
+      "name": "Abdülkadir Ömür",
+      "seasons": 14,
+      "career": {
+        "apps": 284,
+        "goals": 25
+      },
+      "heading": "Career statistics"
+    }
+  ],
+  "unresolved": [
+    {
+      "name": "Pelé",
+      "reason": "no compatible club career table"
+    },
+    {
+      "name": "Ferenc Puskás",
+      "reason": "incompatible historical competition conventions"
+    },
+    {
+      "name": "Gheorghe Hagi",
+      "reason": "no career-statistics heading"
+    },
+    {
+      "name": "Mia Hamm",
+      "reason": "club and national-team records separate"
+    },
+    {
+      "name": "Hope Solo",
+      "reason": "no standard goalkeeper career table"
+    },
+    {
+      "name": "Birgit Prinz",
+      "reason": "incomplete club/competition records"
+    }
+  ]
+}

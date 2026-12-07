@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T01:07:46.345Z",
+  "generatedAt": "2026-12-07T16:46:04.693Z",
   "datasetRetrievedAt": "2026-12-06",
   "totals": {
     "players": 1617,
-    "withStatistics": 1388,
-    "withoutStatistics": 229,
+    "withStatistics": 1402,
+    "withoutStatistics": 215,
     "withOfficialOverlay": 843,
     "withInternational": 693,
-    "seasonRows": 15989,
+    "seasonRows": 16113,
     "withAssists": 554,
     "withMinutes": 696,
     "verifiedCurrentPlayers": 1884
@@ -21,11 +21,6 @@
     {
       "id": "ferenc-puskas",
       "name": "Ferenc Puskás",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "zico",
-      "name": "Zico",
       "reason": "No compatible career table"
     },
     {
@@ -129,11 +124,6 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "david-ayala",
-      "name": "David Ayala",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "david-hamansenya",
       "name": "David Hamansenya",
       "reason": "No compatible career table"
@@ -151,11 +141,6 @@
     {
       "id": "german-berterame",
       "name": "Germán Berterame",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "gonzalo-lujan",
-      "name": "Gonzalo Luján",
       "reason": "No compatible career table"
     },
     {
@@ -196,11 +181,6 @@
     {
       "id": "mateo-silvetti",
       "name": "Mateo Silvetti",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "orlando-gill",
-      "name": "Orlando Gill",
       "reason": "No compatible career table"
     },
     {
@@ -469,11 +449,6 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "timothy-chandler",
-      "name": "Timothy Chandler",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "tino-livramento",
       "name": "Tino Livramento",
       "reason": "No compatible career table"
@@ -599,11 +574,6 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "yannick-bright",
-      "name": "Yannick Bright",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "yasin-ayari",
       "name": "Yasin Ayari",
       "reason": "No compatible career table"
@@ -714,11 +684,6 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "benjamin-fredrick",
-      "name": "Benjamin Fredrick",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "braiden-graham",
       "name": "Braiden Graham",
       "reason": "No compatible career table"
@@ -764,23 +729,8 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "gabri-valero",
-      "name": "Gabri Valero",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "sergio",
-      "name": "Sergio",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "illia-voloshyn",
       "name": "Illia Voloshyn",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "esquivel",
-      "name": "Esquivel",
       "reason": "No compatible career table"
     },
     {
@@ -1059,11 +1009,6 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "adrien-thomasson",
-      "name": "Adrien Thomasson",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "mathys-niflore",
       "name": "Mathys Niflore",
       "reason": "No compatible career table"
@@ -1086,11 +1031,6 @@
     {
       "id": "rafik-messali",
       "name": "Rafik Messali",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "santiago-hidalgo",
-      "name": "Santiago Hidalgo",
       "reason": "No compatible career table"
     },
     {
@@ -1141,16 +1081,6 @@
     {
       "id": "harouna-djibirin",
       "name": "Harouna Djibirin",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "matthis-abline",
-      "name": "Matthis Abline",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "city-a-abdulkadir-omur",
-      "name": "Abdülkadir Ömür",
       "reason": "No compatible career table"
     },
     {
@@ -2518,6 +2448,12 @@
       "name": "John Victor",
       "verifiedCurrentClub": "nottingham-forest",
       "latestSeasonClub": "botafogo-infobox"
+    },
+    {
+      "id": "sergio",
+      "name": "Sergio",
+      "verifiedCurrentClub": "real-madrid",
+      "latestSeasonClub": "racing-de-santander"
     },
     {
       "id": "iglesias",

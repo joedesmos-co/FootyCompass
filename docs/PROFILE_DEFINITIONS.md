@@ -51,13 +51,13 @@ It is not a claim that the whole page is cleared: Wikipedia text remains CC BY-S
 | Position | 1,176 | 1,346 | **1,617** |
 | Birth date/year | 1,176 | 1,346 | **1,617** |
 | At least one dated senior spell | 1,054 | 1,338 | **1,617** |
-| Statistics table or overlay | 1,086 | 1,291 | **1,534** |
+| Statistics table or overlay | 1,086 | 1,291 | **1,548** |
 | Accepted portrait | 953 | 1,092 | **1,226** |
 | Attributed source biography | 741 | 1,338 | **1,614** |
 | Honours recorded | 218 | 218 | **218** |
 | Official overlay | 689 | 809 | **843** |
 | Basic identities | 924 | 756 | **485** |
-| Comprehensive (current definition) | 824 | 1,064 | **1,192** |
+| Comprehensive (current definition) | 824 | 1,064 | **1,200** |
 
 The previous checkpoint has been recalculated from its committed data using the current one-spell definition. Its old published figure of 747 used a two-spell career rule and is not comparable.
 
@@ -90,15 +90,15 @@ This youth measure is never added to the comprehensive count and never substitut
 
 - Previous published comprehensive: **747**.
 - Project Infinity under the current one-spell rule: **1,064**.
-- Current comprehensive: **1,192**.
-- Comparable new-data gain this campaign: **11** comprehensive profiles.
-- Gain versus the old published figure: **445**, but only the 11 figure is a like-for-like campaign improvement.
+- Current comprehensive: **1,200**.
+- Comparable new-data gain this campaign: **8** comprehensive profiles from 14 newly imported career tables.
+- Gain versus the old published figure: **453**, but only the 8 figure is a like-for-like campaign improvement.
 
 The main current constraints are portrait availability and source depth, not the classification rule.
 
 ## 5. Commercial-safe coverage
 
-The development build currently has **1,192** comprehensive profiles. Removing review-status official overlays and official squads leaves **1,105** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
+The development build currently has **1,200** comprehensive profiles. Removing review-status official overlays and official squads leaves **1,113** commercially safe comprehensive profiles in the current data snapshot (recomputed without any official overlay).
 
 The safe build still contains Wikipedia/Wikidata/OpenFootball content and per-file Commons images. It does not contain official squad imports or official overlay source references.
 

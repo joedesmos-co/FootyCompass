@@ -8,8 +8,8 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | Field | Players | Coverage |
 |---|---:|---:|
-| appearances | 1534 | 94.9% |
-| goals | 1479 | 91.5% |
+| appearances | 1548 | 95.7% |
+| goals | 1493 | 92.3% |
 | assists | 641 | 39.6% |
 | minutes | 842 | 52.1% |
 | starts | 811 | 50.2% |
@@ -21,27 +21,27 @@ This audit measures actual recorded fields, not whether a player has a generic s
 | saves | 0 | 0% |
 | goalsConceded | 47 | 2.9% |
 | honours | 218 | 13.5% |
-| seasonRows | 1388 | 85.8% |
-| careerTotals | 1388 | 85.8% |
+| seasonRows | 1402 | 86.7% |
+| careerTotals | 1402 | 86.7% |
 
 ## By position
 
 | Position | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Intl goals | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| FW | 447 | 423 | 416 | 204 | 241 | 230 | 224 | 224 | 95 | 385 |
-| MF | 538 | 514 | 496 | 237 | 305 | 294 | 233 | 233 | 70 | 459 |
-| DF | 467 | 443 | 421 | 173 | 249 | 241 | 194 | 194 | 37 | 400 |
-| GK | 165 | 154 | 146 | 27 | 47 | 46 | 43 | 43 | 16 | 144 |
+| FW | 447 | 426 | 419 | 204 | 241 | 230 | 224 | 224 | 95 | 388 |
+| MF | 538 | 521 | 503 | 237 | 305 | 294 | 233 | 233 | 70 | 466 |
+| DF | 467 | 446 | 424 | 173 | 249 | 241 | 194 | 194 | 37 | 403 |
+| GK | 165 | 155 | 147 | 27 | 47 | 46 | 43 | 43 | 16 | 145 |
 
 ## By era
 
 | Era | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2000s | 124 | 116 | 114 | 46 | 55 | 54 | 80 | 62 | 111 |
-| 2010s | 729 | 717 | 698 | 332 | 429 | 420 | 379 | 48 | 651 |
-| 2020s | 659 | 603 | 569 | 249 | 342 | 322 | 146 | 14 | 528 |
+| 2010s | 729 | 721 | 702 | 332 | 429 | 420 | 379 | 48 | 655 |
+| 2020s | 659 | 612 | 578 | 249 | 342 | 322 | 146 | 14 | 537 |
 | 1990s | 51 | 49 | 49 | 14 | 16 | 15 | 44 | 46 | 49 |
-| Pre-1980 | 25 | 22 | 22 | 0 | 0 | 0 | 21 | 24 | 22 |
+| Pre-1980 | 25 | 23 | 23 | 0 | 0 | 0 | 21 | 24 | 23 |
 | 1980s | 28 | 27 | 27 | 0 | 0 | 0 | 24 | 24 | 27 |
 | Unknown | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -67,15 +67,15 @@ This audit measures actual recorded fields, not whether a player has a generic s
 | Austrian Bundesliga | 136 | 3763 | 635 | 0 | 0 |
 | Argentine Primera División | 134 | 2834 | 661 | 0 | 0 |
 | Division 1 | 131 | 4195 | 954 | 0 | 0 |
+| Career table | 124 | 2425 | 647 | 0 | 0 |
 | MLS | 121 | 2900 | 859 | 0 | 0 |
-| Danish Superliga | 105 | 2444 | 312 | 0 | 0 |
 
 ## By latest recorded league
 
 | League | Players | Apps | Goals | Assists | Minutes | Starts | Honours |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Hull City | 33 | 32 | 32 | 25 | 25 | 25 | 1 |
-| Real Madrid | 32 | 27 | 25 | 11 | 21 | 18 | 8 |
+| Hull City | 33 | 33 | 33 | 25 | 25 | 25 | 1 |
+| Real Madrid | 32 | 28 | 26 | 11 | 21 | 18 | 8 |
 | Barcelona | 31 | 30 | 29 | 18 | 24 | 23 | 10 |
 | Bayern Munich | 31 | 30 | 30 | 5 | 5 | 5 | 8 |
 | Liverpool | 31 | 31 | 31 | 20 | 20 | 20 | 5 |
@@ -87,8 +87,8 @@ This audit measures actual recorded fields, not whether a player has a generic s
 | Brighton & Hove Albion | 28 | 28 | 28 | 23 | 23 | 23 | 0 |
 | VfB Stuttgart | 27 | 27 | 27 | 0 | 0 | 0 | 2 |
 | Coventry City | 27 | 26 | 26 | 21 | 21 | 21 | 0 |
-| Brentford | 27 | 26 | 26 | 20 | 20 | 20 | 0 |
-| Inter Miami | 26 | 15 | 15 | 2 | 1 | 1 | 3 |
+| Brentford | 27 | 27 | 27 | 20 | 20 | 20 | 0 |
+| Inter Miami | 26 | 18 | 18 | 2 | 1 | 1 | 3 |
 | Arsenal | 26 | 26 | 26 | 21 | 21 | 21 | 2 |
 | Chelsea | 26 | 26 | 26 | 20 | 20 | 20 | 3 |
 | Newcastle United | 26 | 26 | 26 | 21 | 21 | 21 | 2 |

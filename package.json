@@ -43,7 +43,8 @@
     "data:audit-stat-fields": "node scripts/audit-stat-fields.mjs",
     "data:home": "node scripts/build-home-data.mjs",
     "data:audit-youth": "node scripts/audit-youth-profiles.mjs",
-    "data:audit-stat-splits": "node scripts/audit-stat-fields-splits.mjs"
+    "data:audit-stat-splits": "node scripts/audit-stat-fields-splits.mjs",
+    "data:stats-alternative": "node scripts/import-cached-alternative-stats.mjs"
   },
   "dependencies": {
     "react": "^19.2.6",

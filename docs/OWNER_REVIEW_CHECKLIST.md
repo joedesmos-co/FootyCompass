@@ -53,6 +53,7 @@ Current state:
 - 308 of 485 basic identities now meet the separate age-appropriate youth/academy profile definition; 174 still lack birth dates. See `docs/YOUTH_PROFILE_COMPLETENESS.md`.
 - Field-level statistics splits and the commercial-safe loss of assists/minutes/starts/cards are recorded in `docs/STAT_FIELD_COVERAGE_SPLITS.md`.
 - `/design-lab/review` now includes working links to all five games, Time Machine, Head to Head, Journey, Passport, My Club, XI Builder and a commercial-safe capability panel.
+- `/design-lab/flair` is a working isolated prototype with a player atlas, three club case studies, five-round Career Challenge, My Club and XI builder. It is not the production design.
 - 265 validated Connection Five puzzles; independent validator 0 errors.
 
 ## 4. Commercial decision

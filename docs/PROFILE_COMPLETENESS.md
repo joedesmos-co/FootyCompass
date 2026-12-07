@@ -1,15 +1,15 @@
 # Profile completeness
 
-Generated: 2026-12-07T11:16:40.118Z
+Generated: 2026-12-07T16:46:04.500Z
 
 ## Player profiles
 
 - Core records: **1617**
 - Basic squad identities: **485**
-- Comprehensive profiles: **1192 / 1617**
-- Substantive but partial: **425**
+- Comprehensive profiles: **1200 / 1617**
+- Substantive but partial: **417**
 - All navigable records: **2102**
-- Missing statistics: **83**
+- Missing statistics: **69**
 - Core missing portrait: **391**
 - Basic identities without a portrait: **485**
 - Core missing birth date/year: **0**

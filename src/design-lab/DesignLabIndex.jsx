@@ -51,7 +51,7 @@ export default function DesignLabIndex() {
             <CompassMark size={30} title={null} />
             <span>FootyCompass <em>design lab</em></span>
           </Link>
-          <div className={styles.headerMeta}>Football Culture review · 1 Dec 2026 · <Link to="/design-lab/review">Compare the three directions ↗</Link></div>
+          <div className={styles.headerMeta}>Football Culture review · 1 Dec 2026 · <Link to="/design-lab/review">Compare the three directions ↗</Link> · <Link to="/design-lab/flair">Open Flair ↗</Link></div>
         </div>
       </header>
 

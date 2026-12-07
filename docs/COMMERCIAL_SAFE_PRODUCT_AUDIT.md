@@ -8,9 +8,9 @@ This audit evaluates the commercial-safe website as a product, not just as a sou
 
 | Measure | Development | Commercial-safe |
 |---|---:|---:|
-| Comprehensive players | 1,192 | **1,105** |
+| Comprehensive players | 1,200 | **1,113** |
 | Core player profiles | 1,617 | 1,617 |
-| Wikipedia statistics tables | 1,388 | 1,388 |
+| Wikipedia statistics tables | 1,402 | 1,402 |
 | Official stat overlays | 843 | **1** |
 | Verified current squads | 60 | **0** |
 | Basic identities | 485 | **0** |
@@ -18,8 +18,8 @@ This audit evaluates the commercial-safe website as a product, not just as a sou
 | Original guides | 177 | 177 |
 | Season-record clubs | 423 | 423 |
 | Time Machine deep dives | 25 | 25 |
-| Routes / indexable | 3,335 / 2,617 | **2,850 / 2,617** |
-| Internal links | 147,384 | **124,973** |
+| Routes / indexable | 3,347 / 2,617 | **2,862 / 2,617** |
+| Internal links | 147,555 | **125,125** |
 | Errors / warnings | 0 / 0 | **0 / 0** |
 
 ## 2. What remains fully functional
@@ -45,8 +45,8 @@ This audit evaluates the commercial-safe website as a product, not just as a sou
 ### Official current-season statistics
 
 - 843 official overlay records are removed. The single retained overlay record is **Lionel Messi’s Wikipedia-derived all-club and international snapshot**, marked `verified: false`; it is not an official league source.
-- Development comprehensive falls from 1,192 to 1,105. The 87-player difference is mostly players whose only statistics source was an official overlay.
-- Field-level safe coverage: appearances **1,388**, goals **1,388**, assists **0**, minutes **0**, starts **0**, yellow cards **0**, red cards **0**. International appearances/goals remain **694**. See `docs/STAT_FIELD_COVERAGE_SPLITS.md`.
+- Development comprehensive falls from 1,200 to 1,113. The 87-player difference is mostly players whose only statistics source was an official overlay.
+- Field-level safe coverage: appearances **1,402**, goals **1,402**, assists **0**, minutes **0**, starts **0**, yellow cards **0**, red cards **0**. International appearances/goals remain **694**. See `docs/STAT_FIELD_COVERAGE_SPLITS.md`.
 - Latest-season league assists, minutes, starts, cards and goalkeeper metrics disappear.
 - Head to Head still works for career and international scopes; the “latest season” official overlay section becomes sparse or unavailable.
 

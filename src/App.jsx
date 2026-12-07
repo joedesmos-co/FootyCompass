@@ -41,6 +41,7 @@ const SourcesPage = lazy(() => import('./pages/SourcesPage.jsx'));
 const EditorialPage = lazy(() => import('./pages/EditorialPage.jsx'));
 const DesignLabIndex = lazy(() => import('./design-lab/DesignLabIndex.jsx'));
 const DesignLabReview = lazy(() => import('./design-lab/Review.jsx'));
+const DesignLabFlair = lazy(() => import('./design-lab/flair/FlairApp.jsx'));
 const MatchdayHome = lazy(() => import('./design-lab/matchday/Home.jsx'));
 const MatchdayPlayer = lazy(() => import('./design-lab/matchday/Player.jsx'));
 const MatchdayClub = lazy(() => import('./design-lab/matchday/Club.jsx'));
@@ -95,6 +96,7 @@ export default function App() {
       <Routes>
         <Route path="design-lab" element={<LabRoute><DesignLabIndex /></LabRoute>} />
         <Route path="design-lab/review" element={<LabRoute><DesignLabReview /></LabRoute>} />
+        <Route path="design-lab/flair/*" element={<LabRoute><DesignLabFlair /></LabRoute>} />
         <Route path="design-lab/matchday" element={<LabRoute><MatchdayHome /></LabRoute>} />
         <Route path="design-lab/matchday/player" element={<LabRoute><MatchdayPlayer /></LabRoute>} />
         <Route path="design-lab/matchday/club" element={<LabRoute><MatchdayClub /></LabRoute>} />

@@ -1,0 +1,47 @@
+# Targeted missing-statistics research
+
+Generated: 2026-12-07
+
+A focused review of 20 footballers from the 83-record missing-statistics backlog. The primary importer had rejected these because of non-standard headings, captions or table structures. No value was estimated.
+
+## Resolved from cached open wikitext
+
+A fallback parser now recognises **Playing statistics**, alternative table captions and club/season rows whose final two numeric columns are total appearances and goals. The following 14 records were imported from already cached Wikipedia wikitext, with the source revision retained in the normal profile source record:
+
+| Player | Seasons parsed | Career apps | Career goals |
+|---|---:|---:|---:|
+| Zico | 24 | 700 | 469 |
+| Adrien Thomasson | 17 | 482 | 76 |
+| Timothy Chandler | 21 | 370 | 26 |
+| Abdülkadir Ömür | 14 | 284 | 25 |
+| Matthis Abline | 10 | 169 | 39 |
+| David Ayala | 6 | 126 | 4 |
+| Gonzalo Luján | 5 | 106 | 0 |
+| Santiago Hidalgo | 5 | 74 | 8 |
+| Orlando Gill | 5 | 66 | 0 |
+| Sergio | 5 | 45 | 1 |
+| Yannick Bright | 5 | 34 | 1 |
+| Esquivel | 4 | 30 | 0 |
+| Benjamin Fredrick | 2 | 9 | 0 |
+| Gabri Valero | 1 | 5 | 0 |
+
+Source: English Wikipedia career-statistics tables, CC BY-SA 4.0, already cached during the earlier import work. The parser records the heading used and the retrieved date.
+
+## Investigated but unresolved
+
+| Player | Specific reason |
+|---|---|
+| Pelé | No standard club career table in the cached source; the page separates club, national-team and competition records, so a compatible season table cannot be produced without manual reconstruction. |
+| Ferenc Puskás | No standard club career table in the cached source; historical Hungarian and Spanish records use incompatible competition conventions. |
+| Gheorghe Hagi | No career-statistics heading in the cached source; club and national-team records are not in one compatible table. |
+| Mia Hamm | No club career table in the cached source; national-team and club records are separate and incomplete. |
+| Hope Solo | No career-statistics heading in the cached source; goalkeeper records are not in a standard club-season table. |
+| Birgit Prinz | No club career table in the cached source; competition naming and club records are incomplete. |
+
+These six remain in the missing-statistics audit. A future pass would need a dedicated historical parser or a new appropriately reusable source.
+
+## Remaining backlog after this pass
+
+The missing-statistics backlog falls from **83 to 69**. The comprehensive count is recomputed after the final build; a player only becomes comprehensive if the other definition fields, including an accepted portrait, are already present.
+
+No provider was contacted and no unlicensed source was used.
