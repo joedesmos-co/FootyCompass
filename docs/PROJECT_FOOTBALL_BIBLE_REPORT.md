@@ -82,6 +82,48 @@ The 641-assist figure in the development audit is **not public coverage**. It in
 
 The public safe dataset retains Wikipedia appearances/goals and international totals, but no official assists/minutes/cards/goalkeeper overlays. These are the exact safe figures from `qa/stat-field-coverage-commercial-safe.json`. The previous report’s “641 assists under public coverage” was a labelling error; it described development coverage that includes withheld official overlays.
 
-## 5. QA and deployment
+## 5. QA and deployment (production and safe evidence)
 
-Filled after the final build, browser matrix, accessibility, Lighthouse and safe deployment.
+| Check | Result |
+|---|---|
+| Production build | **4,969 routes / 2,615 indexable** |
+| Static audit | **0 errors, 0 warnings; 193,297 internal links; 0 missing; 0 duplicate titles/descriptions** |
+| Full browser matrix | **688 passed, 27 skipped, 0 failures** |
+| Flair suite | **85 passed** on production and safe builds |
+| Accessibility | **0 violations across 14 surfaces** |
+| Safe build | **4,484 routes / 2,615 indexable; 169,422 internal links; 0 errors** |
+| Safe comprehensive profiles | **1,170** |
+| Safe statistics | **1,460 appearances / 1,446 goals / 0 assists / 724 international** |
+| Safe Flair suite | **85 passed** |
+| Squad/overlay leaks | **0 squad routes; 0 provider strings** |
+| Profile fetch on prereendered player page | **0** |
+
+### Live Lighthouse (mobile emulation)
+
+| Surface | Performance | Accessibility | LCP | CLS | Transfer |
+|---|---:|---:|---:|---:|---:|
+| Flair home | **98** | 100 | **2.4 s** | 0 | 369 KiB |
+| Flair player | **100** | 100 | **1.2 s** | 0 | 280 KiB |
+
+The live player profile now meets every stated performance target. The prerendered HTML, embedded profile global and byte-identical served HTML were verified against the build; Cloudflare reports `cf-cache-status: DYNAMIC`.
+
+### Deployment
+
+- **Production deployment:** `53fd2434-0ce6-4d97-8148-74faf5e217a5`
+- **Deployment URL:** `https://53fd2434.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `60958d1e`
+- **Rollback point:** previous production deployment `70abaac6-e7cf-4e29-b9c4-a4ff4a0b918e` (`c6cc6df4`)
+
+## 6. Remaining blockers
+
+- 11 core players still lack a statistics source: Carli Lloyd, Nadine Angerer, Alexandra Popp, Ismaïl Diallo, Alexander Shaw, Safouane Benzahra, Maël Gernigon, Jayden Lienou, Jaydan Kamason, Illia Voloshyn and Tynan Thompson.
+- 357 core portraits, 2 biographies and 485 basic identities remain.
+- 21 profile clubs still lack founding years; 509 clubs in the full graph lack stadium names.
+- The 30-club flagship editorial pass was not completed. The new founding-year metadata is not counted as a substantive-profile increase.
+- No new historical league/cup/tournament source was imported in this campaign; Time Machine coverage is unchanged.
+- All-competition club totals from infoboxes are not available; the 53 new records are explicitly league-scope.
+- Current squads and official overlays remain excluded from the public build.
+- Manual VoiceOver/NVDA testing was not completed; automated axe coverage is 14 surfaces with 0 violations.
+- No AdSense application was submitted and no approval is claimed.
