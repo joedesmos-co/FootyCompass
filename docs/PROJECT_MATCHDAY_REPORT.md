@@ -89,7 +89,7 @@ Implemented fixes:
 | Static audit | **0 errors, 0 warnings; 154,419 internal links; 0 missing; 430 external** |
 | Duplicate titles / descriptions | **0 / 0** |
 | Full browser matrix | **688 passed, 27 skipped, 0 failures** across five projects |
-| Flair suite | **80 passed** |
+| Flair suite | **85 passed** |
 | Flair accessibility (axe-core) | **0 violations across 12 surfaces** |
 | Statistics audit | **1,407 players with statistics; 697 with international totals; 0 scope mismatches; 0 duplicate rows; 0 suspicious rows** |
 | Statistics backlog | **64 missing** (from 69) |
@@ -101,6 +101,44 @@ Implemented fixes:
 
 The player-file LCP improved from **3.30 s to 2.89 s** and the page from **338 KiB to 261 KiB**, but it remains above the 2.5 s target. The shared application bundle is now the main remaining cost. The CLS is 0.098, inside the <0.1 target but close to it.
 
-## 7. Deployment
+## 7. Commercial-safe build and deployment
 
-Filled after the commercial-safe build is deployed and verified.
+| Check | Result |
+|---|---|
+| Safe routes | **2,867 / 2,615 indexable** |
+| Safe static audit | **0 errors, 0 warnings; 131,020 internal links; 0 missing; 430 external** |
+| Safe comprehensive profiles | **1,150** |
+| Safe player / club shards | **1,617 / 1,398** |
+| `squad-*` routes | **0** |
+| Official squad or overlay source strings | **0** |
+| Safe Flair suite | **85 passed** |
+
+### Deployment
+
+- **Production deployment:** `dff85ab4-e5ef-42ac-9b02-15477be696e7`
+- **Deployment URL:** `https://dff85ab4.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `2aa9d2f6`
+- **Rollback point:** previous production deployment `51451412-2eba-40eb-b42c-257973ffdfb4` (`2752dd7a`)
+
+Live checks passed for the homepage daily discovery, no literal portrait placeholder, Flair Matchday board, Alex Morgan career totals, safe club “No verified current squad” note, absence of `undefined0s`, and the Daily share-image control.
+
+### Live Lighthouse (mobile emulation)
+
+| Surface | Performance | Accessibility | LCP | CLS | Transfer |
+|---|---:|---:|---:|---:|---:|
+| Flair home | **97 / 98 / 98** | 100 | **2.32 s** | 0 | 368 KiB |
+| Flair player file | **89 / 88 / 88** | 100 | 3.44 s | 0.098 | 279 KiB |
+
+The player-file LCP remains above the 2.5 s target and live performance is below 90. The layout-index split reduced the initial application chunk by 81% and the player transfer by 59 KiB, but the shared application boot is still the limiting cost. This is recorded as a blocker, not a pass.
+
+## 8. Remaining limitations
+
+- 64 statistics sources, 357 portraits, 2 biographies, 485 basic identities, 352 no-QID clubs, 421 unrouted clubs and 206 thin routes remain.
+- The five new women’s records are career totals only; season rows are absent and explicitly labelled.
+- Player-file LCP is 3.44 s live and 2.89 s locally; CLS is 0.098.
+- Current squads and official overlays remain excluded from the public build.
+- Flair remains noindex pending owner review and an indexing decision.
+- The AdSense audit identifies thin-profile and originality work that remains before any application.
+- No owner acceptance, commercial clearance or monetization approval is claimed.

@@ -40,3 +40,4 @@ Flair is deployed under `/design-lab/flair` and remains noindex. It is available
 - `1a2150dc` — Unified Flair discovery, profiles, stats tabs and native Connection Five. Commercial-safe build, 2,863 routes.
 - `7746357c` — Production deployment of the commercial-safe World XI build. 2,863 routes / 2,617 indexable. Live check: 98 performance / 100 accessibility / 2.3 s LCP.
 - `2752dd7a` — Public-beta Flair campaign. Safe build 2,867 routes / 2,617 indexable; 131,017 internal links; 60 Flair tests; 663-test full matrix. Deployment `51451412-2eba-40eb-b42c-257973ffdfb4`. Live Flair home 100/99/100 performance, 100 accessibility, 1.71 s LCP.
+- `2aa9d2f6` — Project Matchday. Safe build 2,867 routes / 2,615 indexable; 131,020 links; 85 safe Flair tests; 688-test full matrix. Deployment `dff85ab4-e5ef-42ac-9b02-15477be696e7`. Live Flair home 97–98 performance, 100 accessibility, 2.32 s LCP; player 88–89 performance, 3.44 s LCP.
