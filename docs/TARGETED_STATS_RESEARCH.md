@@ -51,8 +51,22 @@ The differences are not hidden or “fixed”; they remain a visible source limi
 
 These six remain in the missing-statistics audit. A future pass would need a dedicated historical parser or a new appropriately reusable source.
 
+## Career-total records recovered (December 2026)
+
+Five prominent women's-football records were added with an explicit **career totals only** flag. Their Wikipedia revisions contain unambiguous club and national-team total rows but use multi-level, rowspan tables that cannot be safely normalized into season rows without inventing a split.
+
+| Player | Club total | International total | Source revision |
+|---|---:|---:|---:|
+| Alex Morgan | 215 apps / 94 goals | 224 caps / 123 goals | 1389002805 |
+| Asisat Oshoala | 268 apps / 175 goals | — | 1386359267 |
+| Jenni Hermoso | 627 / 349 / 78 assists | 129 / 59 / 23 assists | 1389048664 |
+| Lindsey Horan | 311 / 124 | 183 / 40 | 1390084470 |
+| Amandine Henry | 452 / 112 | 92 / 13 | 1389933896 |
+
+The records use the source's total rows, not a sum of incomplete season rows. Their pages state **“Career totals only”** and show no season table. Wikipedia remains the source of the total rows, not independent verification; the records are marked unverified in the profile UI. No league/cup split was inferred.
+
 ## Remaining backlog after this pass
 
-The missing-statistics backlog falls from **83 to 69**. The comprehensive count is recomputed after the final build; a player only becomes comprehensive if the other definition fields, including an accepted portrait, are already present.
+The missing-statistics backlog falls from **83 to 64** across the two targeted passes. The comprehensive count is recomputed after the final build; a player only becomes comprehensive if the other definition fields, including an accepted portrait, are already present.
 
 No provider was contacted and no unlicensed source was used.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T23:31:27.955Z",
+  "generatedAt": "2026-12-08T11:27:30.792Z",
   "retrievedAt": "2026-12-06",
   "source": {
     "name": "English Wikipedia career statistics tables",
@@ -567250,6 +567250,120 @@
           "componentsComplete": true
         }
       ]
+    },
+    "alex-morgan": {
+      "latestClubId": "lyon-feminin",
+      "latestSeason": null,
+      "defaultScope": "allClub",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia career total row",
+        "url": "https://en.wikipedia.org/wiki/Alex_Morgan",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1389002805,
+        "note": "Club career total row: 215 appearances, 94 goals. National-team total row: 224 appearances, 123 goals. The league/cup/continental breakdown is not normalized because the source table uses multi-level headers."
+      },
+      "career": {
+        "apps": 215,
+        "goals": 94
+      },
+      "international": {
+        "apps": 224,
+        "goals": 123
+      },
+      "seasons": []
+    },
+    "asisat-oshoala": {
+      "latestClubId": "bay",
+      "latestSeason": null,
+      "defaultScope": "allClub",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia career total row",
+        "url": "https://en.wikipedia.org/wiki/Asisat_Oshoala",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1386359267,
+        "note": "Club career total row: 268 appearances, 175 goals. No compatible national-team totals table is present in this revision."
+      },
+      "career": {
+        "apps": 268,
+        "goals": 175
+      },
+      "international": null,
+      "seasons": []
+    },
+    "jenni-hermoso": {
+      "latestClubId": "barcelona-femeni",
+      "latestSeason": null,
+      "defaultScope": "allClub",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia career total row",
+        "url": "https://en.wikipedia.org/wiki/Jenni_Hermoso",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1389048664,
+        "note": "Club career total row: 627 appearances, 349 goals, 78 assists. National-team career total row: 129 appearances, 59 goals, 23 assists. The source uses multi-level headers and combined club spells, so no season rows are inferred."
+      },
+      "career": {
+        "apps": 627,
+        "goals": 349,
+        "assists": 78
+      },
+      "international": {
+        "apps": 129,
+        "goals": 59,
+        "assists": 23
+      },
+      "seasons": []
+    },
+    "lindsey-horan": {
+      "latestClubId": "portland-thorns",
+      "latestSeason": null,
+      "defaultScope": "allClub",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia career total row",
+        "url": "https://en.wikipedia.org/wiki/Lindsey_Horan",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1390084470,
+        "note": "Club career total row: 311 appearances, 124 goals. National-team total row: 183 appearances, 40 goals. Season rows are not inferred from rowspan tables."
+      },
+      "career": {
+        "apps": 311,
+        "goals": 124
+      },
+      "international": {
+        "apps": 183,
+        "goals": 40
+      },
+      "seasons": []
+    },
+    "amandine-henry": {
+      "latestClubId": "lyon",
+      "latestSeason": null,
+      "defaultScope": "allClub",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia career total row",
+        "url": "https://en.wikipedia.org/wiki/Amandine_Henry",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1389933896,
+        "note": "Club career total row: 452 appearances, 112 goals. National-team total row: 92 appearances, 13 goals. Season rows are not inferred from rowspan tables."
+      },
+      "career": {
+        "apps": 452,
+        "goals": 112
+      },
+      "international": {
+        "apps": 92,
+        "goals": 13
+      },
+      "seasons": []
     }
   }
 }

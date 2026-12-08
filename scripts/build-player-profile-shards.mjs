@@ -12,6 +12,7 @@ const DATA = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
 const SQUADS = JSON.parse(fs.readFileSync('src/data/currentSquads.json', 'utf8'));
 const PORTRAITS = JSON.parse(fs.readFileSync('src/data/playerPortraits.json', 'utf8'));
 const STATS = JSON.parse(fs.readFileSync('src/data/playerStats.generated.json', 'utf8'));
+const EXTRACTS = JSON.parse(fs.readFileSync('src/data/playerExtracts.json', 'utf8'));
 const OUT = 'public/data/profiles/players';
 const coreOnly = Object.keys(SQUADS.clubs || {}).length === 0;
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -93,6 +94,7 @@ for (const player of playerById.values()) {
     guides,
     portrait: PORTRAITS.players?.[player.id] || null,
     career: STATS.players?.[player.id]?.career || null,
+    indexable: Boolean(PORTRAITS.players?.[player.id]?.file || EXTRACTS.players?.[player.id]?.extract || STATS.players?.[player.id] || (player.spells?.length || 0) >= 2),
   };
   const file = path.join(OUT, `${player.id}.json`);
   fs.writeFileSync(file, JSON.stringify(payload));

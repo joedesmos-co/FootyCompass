@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import Seo from '../components/layout/Seo.jsx';
+import Seo, { SITE_URL } from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import CountryFlag from '../components/ui/CountryFlag.jsx';
 import PlayerMark from '../components/ui/PlayerMark.jsx';
@@ -188,10 +188,10 @@ export default function PlayerPage() {
   if (loading || !profile) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading player record…</p></div></div>;
   setPlayerProfile(profile);
   if (statsLoading) return <div className={styles.page}><div className="container"><p className={styles.mutedCopy}>Loading player record…</p></div></div>;
-  return <PlayerProfile player={profile.player} stats={stats} />;
+  return <PlayerProfile player={profile.player} stats={stats} indexable={profile.indexable} />;
 }
 
-function PlayerProfile({ player, stats }) {
+function PlayerProfile({ player, stats, indexable }) {
 
   const [tab, setTab] = useState('overview');
   const [selectedSpellIndex, setSelectedSpellIndex] = useState(0);
@@ -311,7 +311,8 @@ function PlayerProfile({ player, stats }) {
         description={`${player.name}: ${[nationality, roleLabel(player.role), clubName, competitionLabel].filter(Boolean).join(', ')}. Sourced career record, season statistics where available, honours and club history.`}
         path={`/players/${player.id}`}
         type="profile"
-        noindex={player.profileLevel === 'basic'}
+        image={portrait ? `${SITE_URL}${portrait.file}` : undefined}
+        noindex={player.profileLevel === 'basic' || indexable === false}
         jsonLd={personLd}
       />
 
@@ -376,9 +377,10 @@ function PlayerProfile({ player, stats }) {
               <div className={styles.overview}>
                 <div className={styles.sectionHead}>
                   <h2>Season stats</h2>
-                  <span>{stats ? `${latestSeason.season} · ${scopeMeta.label}` : 'Season data unavailable'}</span>
+                  <span>{stats ? (latestSeason ? `${latestSeason.season} · ${scopeMeta.label}` : 'Career totals only') : 'Season data unavailable'}</span>
                 </div>
                 {stats ? (
+                  stats.seasons?.length ? (
                   <>
                     <div className={styles.controls}>
                       <label><span>Season</span><select value={seasonId} onChange={(event) => changeSeason(event.target.value)}>{stats.seasons.map((season) => <option key={season.id} value={season.id}>{season.season} · {season.club}</option>)}</select></label>
@@ -424,6 +426,13 @@ function PlayerProfile({ player, stats }) {
                     <p className={styles.sourceLine}>{selectedSeason.season} {selectedSeason.club} · {scopeMeta.label} · {selectedSeason.sourceList.map((source) => `${source.name}, retrieved ${source.retrievedAt || 'date not recorded'}`).join(' · ')}. Scopes are not mixed.</p>
                     <CareerChart seasons={stats.seasons} scope={effectiveScope} title={`${player.name} · ${scopeMeta.short} by season`} />
                   </>
+                ) : (
+                  <div className={styles.unavailable}>
+                    <strong>Career totals only.</strong>
+                    <p>The source provides a career total row but not a compatible season-by-season table. Open the Statistics tab for the totals and the source note.</p>
+                    <button type="button" className={styles.textButton} onClick={() => setTab('statistics')}>Open career totals →</button>
+                  </div>
+                )
                 ) : (
                   <div className={styles.unavailable}>
                     <strong>Season statistics are not available for this player yet.</strong>
@@ -499,6 +508,7 @@ function PlayerProfile({ player, stats }) {
                   <p>Choose a season and a competition scope. League-only assists are never added to all-competition appearances or goals.</p>
                 </div>
                 {stats ? (
+                  stats.seasons?.length ? (
                   <>
                     <div className={styles.controls}>
                       <label><span>Season</span><select value={seasonId} onChange={(event) => changeSeason(event.target.value)}>{stats.seasons.map((season) => <option key={season.id} value={season.id}>{season.season} · {season.club}</option>)}</select></label>
@@ -587,6 +597,19 @@ function PlayerProfile({ player, stats }) {
                     </div>
                     <p className={styles.sourceLine}>Apps, goals, assists and minutes are shown only where the source records them. When a source has extra competition columns outside the normalized schema, the row is marked as a source total instead of a false breakdown.</p>
                   </>
+                  ) : (
+                    <div>
+                      <div className={styles.careerSummary}>
+                        <div><strong>{formatMetric(stats.career?.allClub?.apps)}</strong><span>career appearances</span></div>
+                        <div><strong>{formatMetric(stats.career?.allClub?.goals)}</strong><span>career goals</span></div>
+                        <div><strong>{formatMetric(stats.career?.allClub?.assists)}</strong><span>career assists</span></div>
+                        <div><strong>{formatMetric(stats.career?.international?.apps)}</strong><span>international caps</span></div>
+                        <div><strong>{formatMetric(stats.career?.international?.goals)}</strong><span>international goals</span></div>
+                      </div>
+                      <p className={styles.sourceLine}>These are the source table’s own career total rows. The source does not provide a compatible season-by-season breakdown, so no season rows or competition split are shown. A dash is not zero.</p>
+                      <div className={styles.unavailable}><strong>Career totals only.</strong><p>The player profile keeps identity, documented spells, honours and the source’s career totals. Season rows will be added only if a compatible, validated table becomes available.</p>{stats.rawSource?.url ? <a href={stats.rawSource.url} target="_blank" rel="noreferrer">Open the source table ↗</a> : null}<Link to="/sources">Data coverage and sources →</Link></div>
+                    </div>
+                  )
                 ) : (
                   <div className={styles.unavailable}><strong>No season table in the current source.</strong><p>The player profile still shows verified identity and documented career spells. Season statistics will be added when a licensed, validated source covers this player.</p><Link to="/sources">Data coverage and sources →</Link></div>
                 )}

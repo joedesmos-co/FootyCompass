@@ -157,3 +157,52 @@ test('Production mobile menu keeps its primary labels readable', async ({ page }
   const color = await players.evaluate((element) => getComputedStyle(element).color);
   expect(color).not.toBe('rgb(18, 19, 15)');
 });
+
+test('Public homepage daily discovery has no placeholder text and opens a real season', async ({ page }) => {
+  await page.goto('/');
+  await waitForApp(page);
+  await expect(page.getByText(/dailyPlayer\.portrait/)).toHaveCount(0);
+  const season = page.locator('[class*="dailySeason"]').first();
+  await expect(season).toBeVisible();
+  await expect(season.getByText(/Season to revisit/i)).toBeVisible();
+  await expect(season.getByText(/Open the club history/i)).toBeVisible();
+  await expect(season).toHaveAttribute('href', /\/clubs\/.*tab=history/);
+});
+
+test('Flair homepage shows six daily discovery cards', async ({ page }) => {
+  await page.goto('/design-lab/flair');
+  await waitForApp(page);
+  await expect(page.getByRole('heading', { name: /Six ways into the record/i })).toBeVisible();
+  await expect(page.locator('[class*="dailyCardKicker"]')).toHaveCount(6);
+});
+
+test('Career-total-only player profiles show totals without inventing seasons', async ({ page }) => {
+  await page.goto('/players/alex-morgan');
+  await waitForApp(page);
+  await page.getByRole('tab', { name: /statistics/i }).click();
+  await expect(page.getByText(/Career totals only/i)).toBeVisible();
+  await expect(page.getByText('215', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('224', { exact: true }).first()).toBeVisible();
+});
+
+test('Daily result can download a share image', async ({ page }) => {
+  await page.goto('/design-lab/flair/daily');
+  await waitForApp(page);
+  for (let index = 0; index < 5; index += 1) {
+    const option = page.locator('[class*="optionFlair"]').first();
+    if (await option.count()) await option.click();
+    const next = page.getByRole('button', { name: /Next question|See the result/i });
+    if (await next.count()) await next.first().click();
+  }
+  const downloadPromise = page.waitForEvent('download', { timeout: 20000 });
+  await page.getByRole('button', { name: /Download image/i }).first().click();
+  const download = await downloadPromise;
+  expect(download.suggestedFilename()).toMatch(/^footycompass-daily-.*\.png$/);
+});
+
+test('Club player filters do not expose undefined eras', async ({ page }) => {
+  await page.goto('/clubs/barcelona');
+  await waitForApp(page);
+  await page.getByRole('tab', { name: /players/i }).click();
+  await expect(page.getByText(/undefined0s/)).toHaveCount(0);
+});

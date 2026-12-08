@@ -1,9 +1,8 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import Layout from './components/layout/Layout.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 
-import { getLayoutClub, getLayoutLeague, hasLayoutPlayer } from './lib/layoutIndex.js';
 
 
 const PlayerPage = lazy(() => import('./pages/PlayerPage.jsx'));
@@ -75,19 +74,33 @@ function PageRoute({ children }) {
   return <Suspense fallback={<div style={{ minHeight: fallbackHeight ? `${fallbackHeight}px` : '60vh' }} />}>{children}</Suspense>;
 }
 
+function LegacyRedirect({ id, kind, fallback }) {
+  const [target, setTarget] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    import('./lib/layoutIndex.js').then(({ getLayoutClub, getLayoutLeague, hasLayoutPlayer }) => {
+      if (!alive) return;
+      const valid = kind === 'player' ? hasLayoutPlayer(id) : kind === 'club' ? Boolean(getLayoutClub(id)) : Boolean(getLayoutLeague(id));
+      setTarget(valid ? `/${kind === 'player' ? 'players' : `${kind}s`}/${id}` : fallback);
+    });
+    return () => { alive = false; };
+  }, [id, kind, fallback]);
+  return target ? <Navigate to={target} replace /> : null;
+}
+
 function LegacyPlayer() {
   const { id } = useParams();
-  return <Navigate to={hasLayoutPlayer(id) ? `/players/${id}` : '/explore/players'} replace />;
+  return <LegacyRedirect id={id} kind="player" fallback="/explore/players" />;
 }
 
 function LegacyClub() {
   const { id } = useParams();
-  return <Navigate to={getLayoutClub(id) ? `/clubs/${id}` : '/explore/clubs'} replace />;
+  return <LegacyRedirect id={id} kind="club" fallback="/explore/clubs" />;
 }
 
 function LegacyLeague() {
   const { id } = useParams();
-  return <Navigate to={getLayoutLeague(id) ? `/leagues/${id}` : '/explore/leagues'} replace />;
+  return <LegacyRedirect id={id} kind="league" fallback="/explore/leagues" />;
 }
 
 export default function App() {

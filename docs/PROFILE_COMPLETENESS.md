@@ -1,16 +1,16 @@
 # Profile completeness
 
-Generated: 2026-12-07T20:45:34.198Z
+Generated: 2026-12-08T11:35:05.381Z
 
 ## Player profiles
 
 - Core records: **1617**
 - Basic squad identities: **485**
-- Comprehensive profiles: **1200 / 1617**
-- Substantive but partial: **417**
+- Comprehensive profiles: **1237 / 1617**
+- Substantive but partial: **380**
 - All navigable records: **2102**
-- Missing statistics: **69**
-- Core missing portrait: **391**
+- Missing statistics: **64**
+- Core missing portrait: **357**
 - Basic identities without a portrait: **485**
 - Core missing birth date/year: **0**
 - Basic identities missing birth date/year: **174**
@@ -18,8 +18,8 @@ Generated: 2026-12-07T20:45:34.198Z
 - Basic identities without a dated career: **485**
 - Basic identities with a statistics source: **141**
 - With official overlay: **843**
-- Core players with an attributed source biography: **1614**
-- Core players without a source biography: **3**
+- Core players with an attributed source biography: **1615**
+- Core players without a source biography: **2**
 
 ## Club profiles
 
@@ -129,7 +129,6 @@ Generated: 2026-12-07T20:45:34.198Z
 | A. Moleiro | portrait, honours |
 | Aarón Escandell | portrait, honours |
 | Abdón Prats | portrait, honours |
-| Abdoul Ouattara | portrait, honours |
 | Abdoulaye Faye | portrait, honours |
 | Abdul Mumin | portrait, honours |
 | Aitor Fraga | portrait, honours |
@@ -138,17 +137,14 @@ Generated: 2026-12-07T20:45:34.198Z
 | Aleix Febas | portrait, honours |
 | Alex Marchal | portrait, honours |
 | Álex Millán | portrait, honours |
-| Alex Morgan | statistics, officialOverlay |
 | Alex Sala | portrait, honours |
 | Alexandra Popp | statistics, officialOverlay |
 | Álvaro Núñez | portrait, honours |
 | Alysson | portrait, honours |
-| Amandine Henry | statistics, officialOverlay |
 | Andres Rodriguez | portrait, honours |
 | Ángel Arcos | portrait, honours |
 | Antoniu Roca | portrait, honours |
 | Arnau Martínez | portrait, honours |
-| Asisat Oshoala | statistics, officialOverlay |
 | Asprilla | portrait, honours |
 | Aurèle Amenda | portrait, honours |
 | Axel Tape | portrait, honours |
@@ -200,11 +196,15 @@ Generated: 2026-12-07T20:45:34.198Z
 | I. Córdoba | portrait, honours |
 | Ibai Aguirre | portrait, honours |
 | Iglesias | portrait, honours |
-| Ilyas Ansah | portrait, honours |
 | Ilyas Chaira | portrait, honours |
 | Iván Azón | portrait, honours |
 | Iván Jaime | portrait, honours |
 | Ivan Medina | portrait, honours |
+| Izan | portrait, honours |
+| J. Boñar | portrait, honours |
+| Jacobo Glez. | portrait, honours |
+| Javi Galán | portrait, honours |
+| Javi Puado | portrait, honours |
 
 ## Club backlog
 

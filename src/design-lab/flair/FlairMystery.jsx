@@ -13,6 +13,7 @@ import { getPlayer } from '../../lib/football.js';
 import { readJson, writeJson, STORAGE_KEYS } from '../../lib/storage.js';
 import { useGameAudio } from '../../lib/useGameAudio.js';
 import { copyOrShare, shareNote } from '../../lib/shareResults.js';
+import ShareImageButton from './ShareImageButton.jsx';
 import styles from './flair.module.css';
 
 const DIFFICULTIES = {
@@ -173,6 +174,7 @@ export default function FlairMystery() {
             <div className={styles.shareMarks}>{round.clues.map((clue, index) => <i key={clue} className={visible.has(index) ? styles.shareMarkOn : ''} />)}</div>
             <div className={styles.resultActions}>
               <button type="button" onClick={share}>Share result</button>
+              <ShareImageButton card={{ eyebrow: 'Mystery Player', title: player.name, subtitle: `${config.label} · ${player.nationality} · ${player.role}`, big: status === 'won' ? `${score}/100` : 'UNSOLVED', lines: [`${revealed} clues · ${hintsUsed} hints · ${wrong + (status === 'won' ? 1 : 0)} guesses`, `${player.spells.length} documented clubs`, 'Real careers. No invented ratings.'], image: portrait, filename: `footycompass-mystery-${player.id}.png` }} />
               <Link to="/design-lab/flair/mystery">New mystery</Link>
             </div>
             {shareStatus ? <small aria-live="polite">{shareStatus}</small> : null}
@@ -216,7 +218,7 @@ export default function FlairMystery() {
             <small>Full name or a unique surname. Accents are optional. A shared surname costs no attempt.</small>
             {suggestions.length ? <div className={styles.suggestions}>{suggestions.map((item) => <button key={item.id} type="button" onClick={() => submit(null, item.name)}>{item.name}</button>)}</div> : null}
           </form>
-          {feedback ? <div className={`${styles.feedback} ${feedback.correct ? styles.feedbackGood : ''}`} aria-live="polite"><strong>{feedback.title}</strong><p>{feedback.body}</p></div> : null}
+          {feedback ? <div className={`${styles.feedback} ${feedback.correct ? styles.feedbackGood : ''}`} aria-live="polite">{feedback.correct ? <span className={styles.goalStamp} aria-hidden="true">GOAL</span> : null}<strong>{feedback.title}</strong><p>{feedback.body}</p></div> : null}
         </div>
         <aside className={styles.gameSide}>
           <div className={styles.scoreCard}>

@@ -6,6 +6,7 @@ import { createClubMasteryRound, getClubMasteryClubs, getClubMasteryLevels } fro
 import { readJson, writeJson } from '../../lib/storage.js';
 import { useGameAudio } from '../../lib/useGameAudio.js';
 import { copyOrShare, shareNote } from '../../lib/shareResults.js';
+import ShareImageButton from './ShareImageButton.jsx';
 import styles from './flair.module.css';
 
 const LEVELS = [
@@ -161,6 +162,7 @@ export default function FlairClubMastery() {
             <p>{score}/{questions.length} · {questions.map((item, index) => (answers[index]?.correct ? '■' : '□')).join('')}</p>
             <div className={styles.resultActions}>
               <button type="button" onClick={share}>Share result</button>
+              <ShareImageButton card={{ eyebrow: 'Club Mastery', title: club.name, subtitle: `${LEVELS.find((item) => item.id === level)?.label} · ${club.leagueName || club.country}`, big: `${score}/${questions.length}`, lines: [`${questions.map((item, index) => (answers[index]?.correct ? '■' : '□')).join('')}`, `${club.playerCount} documented careers`, `Best for this level: ${best}/${questions.length}`], filename: `footycompass-club-mastery-${club.id}.png` }} />
               <button type="button" onClick={() => startLevel(level)}>Replay level</button>
               <Link to={`/design-lab/flair/clubs?id=${club.id}`}>Open the club file</Link>
             </div>
@@ -212,7 +214,7 @@ export default function FlairClubMastery() {
                 return <button key={option.id} type="button" className={`${styles.optionFlair} ${correct ? styles.connectionCorrect : ''} ${wrong ? styles.connectionWrong : ''}`} onClick={() => choose(index)} disabled={Boolean(answer)}><span>{String.fromCharCode(65 + index)}</span>{option.label}<b>{correct ? '✓' : wrong ? '×' : ''}</b></button>;
               })}
             </div>
-            {answer ? <div className={`${styles.feedback} ${answer.correct ? styles.feedbackGood : ''}`} aria-live="polite"><strong>{answer.correct ? 'Correct.' : 'Not quite.'}</strong><p>{question.explanation}</p><div className={styles.resultActions}><button type="button" onClick={advance}>{current + 1 >= questions.length ? 'See the result →' : 'Next question →'}</button></div></div> : <p className={styles.copy}>Pick one. The answer locks and the reason appears immediately.</p>}
+            {answer ? <div className={`${styles.feedback} ${answer.correct ? styles.feedbackGood : ''}`} aria-live="polite">{answer.correct ? <span className={styles.goalStamp} aria-hidden="true">GOAL</span> : null}<strong>{answer.correct ? 'Correct.' : 'Not quite.'}</strong><p>{question.explanation}</p><div className={styles.resultActions}><button type="button" onClick={advance}>{current + 1 >= questions.length ? 'See the result →' : 'Next question →'}</button></div></div> : <p className={styles.copy}>Pick one. The answer locks and the reason appears immediately.</p>}
           </div>
           <aside className={styles.gameSide}>
             <div className={styles.scoreCard}><span className={styles.kicker}>Score</span><strong>{score}<small>/{questions.length}</small></strong><p>{LEVELS.find((item) => item.id === level)?.label} · {club.leagueName}</p></div>

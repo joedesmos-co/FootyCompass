@@ -7,12 +7,13 @@
 import fs from 'node:fs';
 
 const DATA = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
-const SQUADS = JSON.parse(fs.readFileSync('src/data/currentSquads.json', 'utf8'));
 const LEGENDS = JSON.parse(fs.readFileSync('src/data/clubLegends.json', 'utf8'));
 const PORTRAITS = JSON.parse(fs.readFileSync('src/data/playerPortraits.json', 'utf8'));
 const SPOTLIGHT = JSON.parse(fs.readFileSync('src/data/homeSpotlight.json', 'utf8'));
 const COVERAGE = JSON.parse(fs.readFileSync('src/data/coverageSummary.json', 'utf8'));
 const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
+const READ_SEASONS = JSON.parse(fs.readFileSync('src/data/clubSeasons.json', 'utf8')).clubs || {};
+const FEATURED = JSON.parse(fs.readFileSync('src/data/featuredSeasons.json', 'utf8')).seasons || [];
 const { clubGuides, historyFeatures, beginnerGuides } = await import(new URL('../src/content/articles.js', import.meta.url));
 const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
 const playerById = new Map(DATA.players.map((player) => [player.id, player]));
@@ -91,23 +92,18 @@ const dailyPoolIds = ['erling-haaland', 'lamine-yamal', 'marta', 'bukayo-saka', 
 const dailyPlayers = dailyPoolIds.map((id) => playerById.get(id)).filter((player) => player && player.spells?.length >= 2).map(summary);
 const connectionPairs = [['lionel-messi', 'cristiano-ronaldo'], ['lionel-messi', 'erling-haaland'], ['lionel-messi', 'mohamed-salah'], ['lamine-yamal', 'kylian-mbappe'], ['bukayo-saka', 'jude-bellingham'], ['marta', 'sam-kerr']];
 const dailyConnections = connectionPairs.map(([a, b]) => findConnection(a, b)).filter((result) => result?.type === 'two-step');
-const squadClubs = Object.keys(SQUADS.clubs || {}).map((id) => clubById.get(id)).filter(Boolean).map((club) => ({
-  id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, playerCount: club.playerCount || 0,
-  squadCount: SQUADS.clubs[club.id]?.players?.length || 0,
-  legendName: (LEGENDS.clubs?.[club.id] || []).map((entry) => playerById.get(entry.playerId)?.name).filter(Boolean)[0] || null,
-}));
 const leagueIds = ['premier-league', 'la-liga', 'bundesliga', 'ligue-1', 'serie-a', 'mls'];
 const leagueAtlas = leagueIds.map((id) => {
   const league = DATA.leagues.find((item) => item.id === id);
   if (!league) return null;
   const clubs = DATA.clubs.filter((club) => club.leagueId === id);
-  return { id, name: league.name, country: league.country, clubs: clubs.length, squads: clubs.filter((club) => SQUADS.clubs?.[club.id]).length, players: DATA.players.filter((player) => player.lastClubId && clubs.some((club) => club.id === player.lastClubId)).length };
+  return { id, name: league.name, country: league.country, clubs: clubs.length, seasonClubs: clubs.filter((club) => READ_SEASONS[club.id]?.seasons?.length).length, players: DATA.players.filter((player) => player.lastClubId && clubs.some((club) => club.id === player.lastClubId)).length };
 }).filter(Boolean);
 const barcelona = clubById.get('barcelona');
 const barcelonaGuide = clubGuides.find((guide) => guide.clubId === 'barcelona') || clubGuides[0];
 const myClubs = [...DATA.clubs].filter((club) => profileClubIds.has(club.id)).sort((a, b) => (b.playerCount || 0) - (a.playerCount || 0) || a.name.localeCompare(b.name)).map((club) => ({
   id: club.id, name: club.name, leagueName: club.leagueName, country: club.country,
-  hasGuide: guideIds.has(club.id), squadCount: SQUADS.clubs[club.id]?.players?.length || 0,
+  hasGuide: guideIds.has(club.id),
   legendName: (LEGENDS.clubs?.[club.id] || []).map((entry) => playerById.get(entry.playerId)?.name).filter(Boolean)[0] || null,
 }));
 const payload = {
@@ -123,7 +119,8 @@ const payload = {
   deepestClub: deepestClub ? { id: deepestClub.id, name: deepestClub.name, playerCount: deepestClub.playerCount } : null,
   dailyPlayers,
   dailyConnections,
-  dailyClubs: squadClubs,
+  dailyClubs: [...DATA.clubs].filter((club) => profileClubIds.has(club.id)).map((club) => ({ id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, playerCount: club.playerCount || 0, honoursCount: (club.honours || []).length, hasGuide: guideIds.has(club.id), legendName: (LEGENDS.clubs?.[club.id] || []).map((entry) => playerById.get(entry.playerId)?.name).filter(Boolean)[0] || null })).sort((a, b) => b.playerCount - a.playerCount || a.name.localeCompare(b.name)).slice(0, 40),
+  featuredSeasons: FEATURED.slice(0, 8).map((season) => ({ id: season.id, clubId: season.clubId, clubName: season.clubName, season: season.season, title: season.title, manager: season.manager, summary: season.summary, achievement: season.achievement, keyPlayers: (season.keyPlayerIds || []).map((id) => playerById.get(id)?.name).filter(Boolean) })),
   leagueAtlas,
   barcelona: barcelona ? { id: barcelona.id, name: barcelona.name, stadium: barcelona.stadium, honours: (barcelona.honours || []).length, playerCount: barcelona.playerCount || 0, guide: barcelonaGuide ? { title: barcelonaGuide.title, dek: barcelonaGuide.dek, slug: barcelonaGuide.slug, href: barcelonaGuide.href } : null } : null,
   guideCount: clubGuides.length,

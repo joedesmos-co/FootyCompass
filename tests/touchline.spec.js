@@ -57,6 +57,8 @@ test.describe('Touchline coverage', () => {
     await waitForApp(page);
     await expect(page.getByRole('heading', { level: 1 })).toContainText(/Messi/i);
     await expect(page.getByRole('search')).toBeVisible();
-    await expect(page.getByText(/official stat overlays/i).first()).toBeVisible();
+    const coverLines = page.locator('[class*="coverLines"]');
+    await expect(coverLines.getByText(/club profiles/i)).toBeVisible();
+    await expect(coverLines.getByText(/leagues/i)).toBeVisible();
   });
 });

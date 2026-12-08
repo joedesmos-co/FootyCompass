@@ -31,8 +31,8 @@ export default function MyClubHomeCard({ clubs = [], compact = false }) {
   return (
     <section className={`${styles.card} ${styles.selected} ${compact ? styles.compact : ''}`} aria-labelledby="my-club-heading">
       <div className={styles.selectedHead}><ClubMark club={club} size={58} /><div><span className="eyebrow">My club</span><h2 id="my-club-heading">{club.name}</h2><p>{[club.leagueName, club.country].filter(Boolean).join(' · ')}</p></div><button type="button" className={styles.change} onClick={() => { setClubId(null); setMyClubId(null); }}>Change</button></div>
-      <div className={styles.statusGrid}><div><strong>{club.squadCount ? `${club.squadCount} verified` : 'Not verified'}</strong><span>current squad</span></div><div><strong>{club.legendName || '—'}</strong><span>legend file</span></div><div><strong>{club.hasGuide ? 'Ready' : 'Soon'}</strong><span>club guide</span></div></div>
-      <p className={styles.statusNote}>{club.squadCount ? `Current squad verified from an official source on the full My Club page.` : 'A current squad is not independently verified for this club yet. The legends, guide and history are still available.'}</p>
+      <div className={styles.statusGrid}><div><strong>{club.playerCount || 0}</strong><span>career links</span></div><div><strong>{club.legendName || '—'}</strong><span>legend file</span></div><div><strong>{club.hasGuide ? 'Ready' : 'Soon'}</strong><span>club guide</span></div></div>
+      <p className={styles.statusNote}>Documented careers, legends, history and the club game. Current-squad data is shown only when an approved source is available.</p>
       <div className={styles.links}><Link to="/my-club" className={styles.primaryLink}>Open My Club →</Link><Link to={`/clubs/${club.id}`}>Club profile</Link><Link to={`/play/club-mastery?club=${club.id}`}>Club Mastery</Link><Link to={`/tools/xi-builder?club=${club.id}`}>Build a club XI</Link><Link to={`/clubs/${club.id}?tab=statistics`}>History</Link></div>
     </section>
   );

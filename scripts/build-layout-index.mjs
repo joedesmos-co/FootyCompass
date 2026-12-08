@@ -50,4 +50,5 @@ const output = {
   leagues: DATA.leagues.map((league) => ({ id: league.id, name: league.name, country: league.country, clubIds: league.clubIds?.length || 0 })),
 };
 fs.writeFileSync('src/data/layoutIndex.json', `${JSON.stringify(output)}\n`);
+fs.writeFileSync('src/data/layoutMeta.json', `${JSON.stringify({ meta: output.meta, stats: output.stats })}\n`);
 console.log({ clubs: output.clubs.length, leagues: output.leagues.length, players: output.stats.players });

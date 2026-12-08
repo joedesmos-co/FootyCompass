@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import Seo from '../components/layout/Seo.jsx';
+import Seo, { SITE_URL } from '../components/layout/Seo.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import PlayerMark from '../components/ui/PlayerMark.jsx';
 import { getClubColors, getClubCode } from '../data/brand.js';
@@ -103,7 +103,7 @@ function ClubProfileView({ profile }) {
   const [isMyClub, setIsMyClub] = useState(() => getMyClubId() === club.id);
   const [sourceHistory, setSourceHistory] = useState(null);
   const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
-  const eras = [...new Set(formerPlayers.map((player) => player.spell?.start?.slice(0, 3) + '0').filter(Boolean))].sort().reverse();
+  const eras = [...new Set(formerPlayers.map((player) => (player.spell?.start ? `${player.spell.start.slice(0, 3)}0` : null)).filter(Boolean))].sort().reverse();
   const honours = club.honours || [];
   const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
   const leagueHonour = honours.find((item) => item.type === 'league');
@@ -153,10 +153,11 @@ function ClubProfileView({ profile }) {
   return (
     <>
       <Seo
-        title={`${club.name} — current squad, former players and club profile`}
-        description={`${club.name}: ${[club.leagueName, club.stadium, club.country].filter(Boolean).join(', ')}. Verified current squad where available, documented former players, curated legends, honours, history and the integrated fan guide.`}
+        title={`${club.name} — club profile, legends and history`}
+        description={`${club.name}: ${[club.leagueName, club.stadium, club.country].filter(Boolean).join(', ')}. Documented players, curated legends, honours, historical records and the supporter guide.`}
         path={`/clubs/${club.id}`}
         type="profile"
+        image={stadiumPhoto?.file ? `${SITE_URL}${stadiumPhoto.file}` : undefined}
         noindex={!indexable}
         jsonLd={{
           '@context': 'https://schema.org',
@@ -260,7 +261,7 @@ function ClubProfileView({ profile }) {
                         );
                       })}
                     </div>
-                    <p className={styles.note}>Historical coverage selected from documented spells. See the Players tab for the verified current squad, former players and curated legends. A spell is not a current registration.</p>
+                    <p className={styles.note}>Historical coverage selected from documented spells. See the Players tab for the separate squad, former-player and legends records. A spell is not a current registration.</p>
                   </div>
 
                   <aside className={styles.side}>
@@ -311,6 +312,7 @@ function ClubProfileView({ profile }) {
                     <button type="button" role="tab" aria-selected={squadView === 'former'} className={squadView === 'former' ? styles.squadToggleActive : ''} onClick={() => { setSquadView('former'); setQuery(''); setRole(''); setEra(''); setNationality(''); }}>Former players <span>{formerPlayers.length}</span></button>
                     <button type="button" role="tab" aria-selected={squadView === 'legends'} className={squadView === 'legends' ? styles.squadToggleActive : ''} onClick={() => { setSquadView('legends'); setQuery(''); }}>Legends <span>{legends.length}</span></button>
                   </div>
+                  {!verifiedSquad ? <p className={styles.note}>No verified current squad in the public build. Showing documented former players and legends.</p> : null}
                   {squadView === 'current' ? (
                     <>
                       <div className={styles.squadSource}>

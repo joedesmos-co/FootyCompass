@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-08T11:27:30.820Z",
+  "imported": [
+    {
+      "id": "alex-morgan",
+      "name": "Alex Morgan",
+      "allClub": {
+        "apps": 215,
+        "goals": 94
+      },
+      "international": {
+        "apps": 224,
+        "goals": 123
+      },
+      "revisionId": 1389002805
+    },
+    {
+      "id": "asisat-oshoala",
+      "name": "Asisat Oshoala",
+      "allClub": {
+        "apps": 268,
+        "goals": 175
+      },
+      "international": null,
+      "revisionId": 1386359267
+    },
+    {
+      "id": "jenni-hermoso",
+      "name": "Jenni Hermoso",
+      "allClub": {
+        "apps": 627,
+        "goals": 349,
+        "assists": 78
+      },
+      "international": {
+        "apps": 129,
+        "goals": 59,
+        "assists": 23
+      },
+      "revisionId": 1389048664
+    },
+    {
+      "id": "lindsey-horan",
+      "name": "Lindsey Horan",
+      "allClub": {
+        "apps": 311,
+        "goals": 124
+      },
+      "international": {
+        "apps": 183,
+        "goals": 40
+      },
+      "revisionId": 1390084470
+    },
+    {
+      "id": "amandine-henry",
+      "name": "Amandine Henry",
+      "allClub": {
+        "apps": 452,
+        "goals": 112
+      },
+      "international": {
+        "apps": 92,
+        "goals": 13
+      },
+      "revisionId": 1389933896
+    }
+  ],
+  "policy": "Career total rows only. No season rows, league/cup splits or missing values were inferred. Source is labelled and retained with revision ID.",
+  "notes": [
+    "Wikipedia is the source of the total rows, not independent verification.",
+    "The totals are shown as source totals and remain marked unverified."
+  ]
+}

@@ -38,6 +38,7 @@ export default function HomePage() {
   const dailyPlayer = home.dailyPlayers.length ? home.dailyPlayers[dailySeed % home.dailyPlayers.length] : null;
   const dailyConnection = home.dailyConnections.length ? home.dailyConnections[dailySeed % home.dailyConnections.length] : null;
   const dailyClub = home.dailyClubs.length ? home.dailyClubs[dailySeed % home.dailyClubs.length] : null;
+  const dailySeason = home.featuredSeasons?.length ? home.featuredSeasons[dailySeed % home.featuredSeasons.length] : null;
   const leagueAtlas = home.leagueAtlas;
   const paths = [
     { label: 'Players', to: '/explore/players', meta: `${stats.players} careers`, copy: 'Browse sourced careers, clubs and positions.' },
@@ -77,8 +78,8 @@ export default function HomePage() {
             </div>
             <div className={styles.coverLines}>
               <div><strong>{coverage.players}</strong><span>player files</span></div>
-              <div><strong>{coverage.officialOverlays}</strong><span>official stat overlays</span></div>
-              <div><strong>{coverage.clubsWithSquads}</strong><span>verified squads</span></div>
+              <div><strong>{stats.clubs}</strong><span>club profiles</span></div>
+              <div><strong>{stats.leagues}</strong><span>leagues</span></div>
             </div>
           </div>
 
@@ -144,12 +145,12 @@ export default function HomePage() {
         <div className="container">
           <div className={styles.sectionIntro}>
             <div><span className="eyebrow">Today at FootyCompass</span><h2>Three things worth following.</h2></div>
-            <p>A daily player, a real connection and a club with a verified squad. Every entry opens into the sourced record.</p>
+            <p>A daily player, a real connection and a club with a deep record. Every entry opens into the sourced record — no news, transfers or invented results.</p>
           </div>
           <div className={styles.dailyGrid}>
             {dailyPlayer ? (
               <Link to={`/players/${dailyPlayer.id}`} className={styles.dailyPlayer}>
-                <div className={styles.dailyPortrait}>dailyPlayer.portrait ? <img src={dailyPlayer.portrait.file} alt={`${dailyPlayer.name} portrait`} loading="lazy" decoding="async" width="220" height="260" /> : <PlayerMark player={dailyPlayer} size="lg" /></div>
+                <div className={styles.dailyPortrait}>{dailyPlayer.portrait ? <img src={dailyPlayer.portrait.file} alt={`${dailyPlayer.name} portrait`} loading="lazy" decoding="async" width="220" height="260" /> : <PlayerMark player={dailyPlayer} size="lg" />}</div>
                 <div className={styles.dailyCopy}>
                   <span className={styles.dailyLabel}>Player to follow</span>
                   <h3>{dailyPlayer.name}</h3>
@@ -171,12 +172,19 @@ export default function HomePage() {
               <Link to={`/clubs/${dailyClub.id}`} className={styles.dailyClub}>
                 <div className={styles.dailyClubTop}><ClubMark club={dailyClub} size={56} /><span className={styles.dailyLabel}>Club to explore</span></div>
                 <h3>{dailyClub.name}</h3>
-                <p>{dailyClub.squadCount || 0} verified current players · {dailyClub.playerCount} in career coverage</p>
+                <p>{dailyClub.playerCount} career links · {dailyClub.honoursCount} recorded honour rows</p>
                 {dailyClub.legendName ? <div className={styles.dailyLegend}><span>Legend file</span><strong>{dailyClub.legendName}</strong></div> : null}
                 <strong>Open the clubhouse →</strong>
               </Link>
             ) : null}
           </div>
+          {dailySeason ? (
+            <Link to={`/clubs/${dailySeason.clubId}?tab=history`} className={styles.dailySeason}>
+              <div className={styles.dailySeasonMeta}><span className={styles.dailyLabel}>Season to revisit</span><b>{dailySeason.clubName} · {dailySeason.season}</b></div>
+              <div className={styles.dailySeasonCopy}><h3>{dailySeason.title}</h3><p>{dailySeason.summary}</p><small>{dailySeason.achievement} · {dailySeason.manager}{dailySeason.keyPlayers?.length ? ` · ${dailySeason.keyPlayers.join(', ')}` : ''}</small></div>
+              <span className={styles.dailySeasonLink}>Open the club history →</span>
+            </Link>
+          ) : null}
         </div>
       </section>
 
@@ -188,9 +196,8 @@ export default function HomePage() {
               <Link key={league.id} to={`/leagues/${league.id}`} className={styles.atlasCard}>
                 <span className={styles.atlasCountry}>{league.country || 'International'}</span>
                 <strong>{league.name}</strong>
-                <div className={styles.atlasMeta}><span>{league.clubs} clubs</span><span>{league.squads} verified squads</span><span>{league.players} players</span></div>
-                <div className={styles.atlasBar} aria-hidden="true"><span style={{ width: `${league.clubs ? Math.round((league.squads / league.clubs) * 100) : 0}%` }} /></div>
-                <small>{league.clubs ? Math.round((league.squads / league.clubs) * 100) : 0}% of clubs with a dated squad</small>
+                <div className={styles.atlasMeta}><span>{league.clubs} clubs</span>{league.seasonClubs ? <span>{league.seasonClubs} season records</span> : null}<span>{league.players} players</span></div>
+                {league.seasonClubs ? <><div className={styles.atlasBar} aria-hidden="true"><span style={{ width: `${league.clubs ? Math.round((league.seasonClubs / league.clubs) * 100) : 0}%` }} /></div><small>{league.clubs ? Math.round((league.seasonClubs / league.clubs) * 100) : 0}% of clubs with a recorded league season</small></> : <small>Season records are not yet in coverage for this league.</small>}
               </Link>
             ))}
           </div>

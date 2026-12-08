@@ -8,6 +8,9 @@ const DATA_AS_OF = data.meta.retrievedAt || '2026-11-29';
 const clubSeasonCoverage = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/clubSeasonCoverage.json'), 'utf8'));
 const squadProfiles = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/squadProfiles.json'), 'utf8'));
 const currentSquads = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/currentSquads.json'), 'utf8'));
+const PORTRAITS = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/playerPortraits.json'), 'utf8'));
+const EXTRACTS = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/playerExtracts.json'), 'utf8'));
+const PLAYER_STATS = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/playerStats.generated.json'), 'utf8'));
 const clubExtracts = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/clubExtracts.json'), 'utf8'));
 const squadClubIds = new Set(Object.keys(currentSquads.clubs || {}));
 
@@ -88,7 +91,11 @@ const staticRoutes = [
 const routes = [...staticRoutes];
 
 for (const player of data.players) {
-  routes.push({ path: `/players/${player.id}`, priority: 0.7, changefreq: 'monthly', type: 'player' });
+  const hasPortrait = Boolean(PORTRAITS.players?.[player.id]?.file);
+  const hasBiography = Boolean(EXTRACTS.players?.[player.id]?.extract);
+  const hasStatistics = Boolean(PLAYER_STATS.players?.[player.id]);
+  const indexable = hasPortrait || hasBiography || hasStatistics || (player.spells?.length || 0) >= 2;
+  routes.push({ path: `/players/${player.id}`, priority: 0.7, changefreq: 'monthly', type: 'player', indexable });
 }
 for (const player of Object.values(squadProfiles.players || {})) {
   routes.push({ path: `/players/${player.id}`, priority: 0.1, changefreq: 'monthly', type: 'squad-profile', indexable: false });

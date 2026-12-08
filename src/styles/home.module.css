@@ -1859,3 +1859,76 @@
     padding: 0.85rem;
   }
 }
+
+/* Daily season spotlight */
+.dailySeason {
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.28fr) minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 0.7rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.dailySeasonMeta {
+  display: grid;
+  gap: 0.25rem;
+  align-content: start;
+}
+
+.dailySeasonMeta .dailyLabel {
+  margin: 0;
+}
+
+.dailySeasonMeta b {
+  font-family: var(--font-condensed);
+  font-size: 1.2rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.dailySeasonCopy h3 {
+  margin: 0;
+  font-family: var(--font-condensed);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.dailySeasonCopy p {
+  max-width: 68ch;
+  margin: 0.3rem 0;
+  color: var(--slate);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.dailySeasonCopy small {
+  color: var(--slate);
+  font-size: 0.64rem;
+  line-height: 1.4;
+}
+
+.dailySeasonLink {
+  color: var(--accent);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .dailySeason {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+
+  .dailySeasonLink {
+    white-space: normal;
+  }
+}

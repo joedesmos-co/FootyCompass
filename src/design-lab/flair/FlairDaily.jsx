@@ -4,6 +4,7 @@ import { createDailyChallenge, getShareGrid, getUtcDateKey } from '../../lib/gam
 import { readJson, writeJson, STORAGE_KEYS } from '../../lib/storage.js';
 import { useGameAudio } from '../../lib/useGameAudio.js';
 import { copyOrShare, shareNote } from '../../lib/shareResults.js';
+import ShareImageButton from './ShareImageButton.jsx';
 import styles from './flair.module.css';
 
 const TYPE_LABEL = {
@@ -127,6 +128,7 @@ export default function FlairDaily() {
             <p className={styles.copy}>{perfect ? 'Five from five. The explanations are still worth reading.' : score >= 3 ? 'The streak survives. Read the explanations while they are here.' : 'A hard day. The explanations are the useful part; tomorrow resets the board.'}</p>
             <div className={styles.resultActions}>
               <button type="button" onClick={share}>Share spoiler-free result</button>
+              <ShareImageButton card={{ eyebrow: `Daily no. ${dayNumber}`, title: formatUtcDate(today), subtitle: 'Five sourced questions · one UTC date', big: `${score}/${total}`, marks: getShareGrid(answers.map((item) => Boolean(item?.correct))), lines: [`${streak.current || 0} day streak · best ${streak.best || 0}`, `${total - score} to review`, 'footycompass.com/design-lab/flair/daily'], filename: `footycompass-daily-${today}.png` }} />
               <Link to="/design-lab/flair/mystery">Play Mystery Player</Link>
               <Link to="/design-lab/flair/arcade">Back to arcade</Link>
             </div>
@@ -191,7 +193,7 @@ export default function FlairDaily() {
               return <button key={option.id} type="button" className={`${styles.optionFlair} ${correct ? styles.connectionCorrect : ''} ${wrong ? styles.connectionWrong : ''}`} onClick={() => choose(index)} disabled={Boolean(answer)}><span>{String.fromCharCode(65 + index)}</span>{option.label}<b>{correct ? '✓' : wrong ? '×' : ''}</b></button>;
             })}
           </div>
-          {answer ? <div className={`${styles.feedback} ${answer.correct ? styles.feedbackGood : ''}`} aria-live="polite"><strong>{answer.correct ? 'Correct.' : 'Not quite.'}</strong><p>{question.explanation}</p><div className={styles.resultActions}><button type="button" onClick={advance}>{current + 1 >= total ? 'See the result →' : 'Next question →'}</button>{question.entity?.type === 'player' ? <Link to={`/design-lab/flair/player?id=${question.entity.id}`}>Open the player file</Link> : null}</div></div> : <p className={styles.copy}>Pick one. The explanation appears immediately and the answer locks.</p>}
+          {answer ? <div className={`${styles.feedback} ${answer.correct ? styles.feedbackGood : ''}`} aria-live="polite">{answer.correct ? <span className={styles.goalStamp} aria-hidden="true">GOAL</span> : null}<strong>{answer.correct ? 'Correct.' : 'Not quite.'}</strong><p>{question.explanation}</p><div className={styles.resultActions}><button type="button" onClick={advance}>{current + 1 >= total ? 'See the result →' : 'Next question →'}</button>{question.entity?.type === 'player' ? <Link to={`/design-lab/flair/player?id=${question.entity.id}`}>Open the player file</Link> : null}</div></div> : <p className={styles.copy}>Pick one. The explanation appears immediately and the answer locks.</p>}
         </div>
         <aside className={styles.gameSide}>
           <div className={styles.scoreCard}><span className={styles.kicker}>Today</span><strong>{score}<small>/{total}</small></strong><p>{getShareGrid(puzzle.questions.map((item, index) => Boolean(answers[index]?.correct)))}</p></div>

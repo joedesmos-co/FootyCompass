@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:00:41.286Z",
+  "generatedAt": "2026-12-08T15:03:29.748Z",
   "stats": {
     "players": 1617,
     "clubs": 771,
@@ -526,13 +526,164 @@
   ],
   "dailyClubs": [
     {
+      "id": "chelsea",
+      "name": "Chelsea",
+      "leagueName": "Premier League",
+      "country": "England",
+      "playerCount": 106,
+      "honoursCount": 3,
+      "hasGuide": true,
+      "legendName": "Frank Lampard"
+    },
+    {
+      "id": "real-madrid",
+      "name": "Real Madrid",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "playerCount": 104,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Alfredo Di Stéfano"
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "playerCount": 98,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Lionel Messi"
+    },
+    {
+      "id": "manchester-united",
+      "name": "Manchester United",
+      "leagueName": "Premier League",
+      "country": "England",
+      "playerCount": 85,
+      "honoursCount": 3,
+      "hasGuide": true,
+      "legendName": "George Best"
+    },
+    {
+      "id": "manchester-city",
+      "name": "Manchester City",
+      "leagueName": "Premier League",
+      "country": "England",
+      "playerCount": 78,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Sergio Agüero"
+    },
+    {
+      "id": "bayern-munich",
+      "name": "Bayern Munich",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "playerCount": 72,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Franz Beckenbauer"
+    },
+    {
+      "id": "juventus",
+      "name": "Juventus",
+      "leagueName": "Serie A",
+      "country": "Italy",
+      "playerCount": 72,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Alessandro Del Piero"
+    },
+    {
+      "id": "ac-milan",
+      "name": "AC Milan",
+      "leagueName": "Serie A",
+      "country": "Italy",
+      "playerCount": 69,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Paolo Maldini"
+    },
+    {
       "id": "arsenal",
       "name": "Arsenal",
       "leagueName": "Premier League",
       "country": "England",
       "playerCount": 69,
-      "squadCount": 32,
+      "honoursCount": 1,
+      "hasGuide": true,
       "legendName": "Thierry Henry"
+    },
+    {
+      "id": "liverpool",
+      "name": "Liverpool",
+      "leagueName": "Premier League",
+      "country": "England",
+      "playerCount": 68,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Steven Gerrard"
+    },
+    {
+      "id": "paris-saint-germain",
+      "name": "Paris Saint-Germain",
+      "leagueName": "Ligue 1",
+      "country": "France",
+      "playerCount": 62,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Ronaldinho"
+    },
+    {
+      "id": "villarreal",
+      "name": "Villarreal",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "playerCount": 61,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "Gerard Moreno"
+    },
+    {
+      "id": "borussia-dortmund",
+      "name": "Borussia Dortmund",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "playerCount": 59,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Robert Lewandowski"
+    },
+    {
+      "id": "tottenham-hotspur",
+      "name": "Tottenham Hotspur",
+      "leagueName": "Premier League",
+      "country": "England",
+      "playerCount": 59,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "Harry Kane"
+    },
+    {
+      "id": "inter-milan",
+      "name": "Inter Milan",
+      "leagueName": "Serie A",
+      "country": "Italy",
+      "playerCount": 57,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Javier Zanetti"
+    },
+    {
+      "id": "atletico-madrid",
+      "name": "Atlético Madrid",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "playerCount": 55,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Fernando Torres"
     },
     {
       "id": "aston-villa",
@@ -540,8 +691,139 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "playerCount": 54,
-      "squadCount": 29,
+      "honoursCount": 2,
+      "hasGuide": true,
       "legendName": "John McGinn"
+    },
+    {
+      "id": "bayer-leverkusen",
+      "name": "Bayer Leverkusen",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "playerCount": 52,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Michael Ballack"
+    },
+    {
+      "id": "leeds-united",
+      "name": "Leeds United",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 52,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Eric Cantona"
+    },
+    {
+      "id": "valencia",
+      "name": "Valencia",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "playerCount": 52,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "David Villa"
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton & Hove Albion",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 51,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Lewis Dunk"
+    },
+    {
+      "id": "lyon",
+      "name": "Lyon",
+      "leagueName": "Ligue 1",
+      "country": "France",
+      "playerCount": 51,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "Karim Benzema"
+    },
+    {
+      "id": "newcastle-united",
+      "name": "Newcastle United",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 51,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Alan Shearer"
+    },
+    {
+      "id": "lille",
+      "name": "Lille",
+      "leagueName": "Ligue 1",
+      "country": "France",
+      "playerCount": 49,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "Eden Hazard"
+    },
+    {
+      "id": "marseille",
+      "name": "Marseille",
+      "leagueName": "Ligue 1",
+      "country": "France",
+      "playerCount": 49,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Didier Drogba"
+    },
+    {
+      "id": "monaco",
+      "name": "Monaco",
+      "leagueName": "Ligue 1",
+      "country": "Monaco",
+      "playerCount": 49,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "Thierry Henry"
+    },
+    {
+      "id": "everton",
+      "name": "Everton",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 48,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Gary Lineker"
+    },
+    {
+      "id": "hull-city-a",
+      "name": "Hull City",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 48,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Lewie Coyle"
+    },
+    {
+      "id": "vfb-stuttgart",
+      "name": "VfB Stuttgart",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "playerCount": 48,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "Sven Ulreich"
+    },
+    {
+      "id": "ajax",
+      "name": "Ajax",
+      "leagueName": "Eredivisie",
+      "country": "Netherlands",
+      "playerCount": 47,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Johan Cruyff"
     },
     {
       "id": "bournemouth",
@@ -549,7 +831,8 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "playerCount": 47,
-      "squadCount": 29,
+      "honoursCount": 0,
+      "hasGuide": true,
       "legendName": "Adam Smith"
     },
     {
@@ -558,188 +841,9 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "playerCount": 46,
-      "squadCount": 29,
+      "honoursCount": 0,
+      "hasGuide": true,
       "legendName": "Mathias Jensen"
-    },
-    {
-      "id": "brighton",
-      "name": "Brighton & Hove Albion",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 51,
-      "squadCount": 34,
-      "legendName": "Lewis Dunk"
-    },
-    {
-      "id": "chelsea",
-      "name": "Chelsea",
-      "leagueName": "Premier League",
-      "country": "England",
-      "playerCount": 106,
-      "squadCount": 30,
-      "legendName": "Frank Lampard"
-    },
-    {
-      "id": "coventry-city",
-      "name": "Coventry City",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 37,
-      "squadCount": 29,
-      "legendName": "Josh Eccles"
-    },
-    {
-      "id": "crystal-palace",
-      "name": "Crystal Palace",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 45,
-      "squadCount": 35,
-      "legendName": "Jean-Philippe Mateta"
-    },
-    {
-      "id": "everton",
-      "name": "Everton",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 48,
-      "squadCount": 25,
-      "legendName": "Gary Lineker"
-    },
-    {
-      "id": "fulham",
-      "name": "Fulham",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 42,
-      "squadCount": 30,
-      "legendName": "Antonee Robinson"
-    },
-    {
-      "id": "ipswich-town",
-      "name": "Ipswich Town",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 32,
-      "squadCount": 29,
-      "legendName": "Luke Woolfenden"
-    },
-    {
-      "id": "leeds-united",
-      "name": "Leeds United",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 52,
-      "squadCount": 29,
-      "legendName": "Eric Cantona"
-    },
-    {
-      "id": "liverpool",
-      "name": "Liverpool",
-      "leagueName": "Premier League",
-      "country": "England",
-      "playerCount": 68,
-      "squadCount": 34,
-      "legendName": "Steven Gerrard"
-    },
-    {
-      "id": "manchester-city",
-      "name": "Manchester City",
-      "leagueName": "Premier League",
-      "country": "England",
-      "playerCount": 78,
-      "squadCount": 28,
-      "legendName": "Sergio Agüero"
-    },
-    {
-      "id": "manchester-united",
-      "name": "Manchester United",
-      "leagueName": "Premier League",
-      "country": "England",
-      "playerCount": 85,
-      "squadCount": 33,
-      "legendName": "George Best"
-    },
-    {
-      "id": "newcastle-united",
-      "name": "Newcastle United",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 51,
-      "squadCount": 30,
-      "legendName": "Alan Shearer"
-    },
-    {
-      "id": "nottingham-forest",
-      "name": "Nottingham Forest",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 41,
-      "squadCount": 24,
-      "legendName": "Ryan Yates"
-    },
-    {
-      "id": "sunderland",
-      "name": "Sunderland",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 38,
-      "squadCount": 34,
-      "legendName": "Luke O'Nien"
-    },
-    {
-      "id": "tottenham-hotspur",
-      "name": "Tottenham Hotspur",
-      "leagueName": "Premier League",
-      "country": "England",
-      "playerCount": 59,
-      "squadCount": 31,
-      "legendName": "Harry Kane"
-    },
-    {
-      "id": "barcelona",
-      "name": "Barcelona",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 98,
-      "squadCount": 35,
-      "legendName": "Lionel Messi"
-    },
-    {
-      "id": "real-madrid",
-      "name": "Real Madrid",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 104,
-      "squadCount": 35,
-      "legendName": "Alfredo Di Stéfano"
-    },
-    {
-      "id": "villarreal",
-      "name": "Villarreal",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 61,
-      "squadCount": 31,
-      "legendName": "Gerard Moreno"
-    },
-    {
-      "id": "atletico-madrid",
-      "name": "Atlético Madrid",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 55,
-      "squadCount": 40,
-      "legendName": "Fernando Torres"
-    },
-    {
-      "id": "sevilla",
-      "name": "Sevilla",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 39,
-      "squadCount": 36,
-      "legendName": "Sergio Ramos"
     },
     {
       "id": "real-sociedad",
@@ -747,89 +851,29 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "playerCount": 46,
-      "squadCount": 32,
+      "honoursCount": 1,
+      "hasGuide": true,
       "legendName": "Xabi Alonso"
     },
     {
-      "id": "las-palmas",
-      "name": "Las Palmas",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 25,
-      "squadCount": 38,
-      "legendName": "Enzo Loiodice"
+      "id": "crystal-palace",
+      "name": "Crystal Palace",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 45,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Jean-Philippe Mateta"
     },
     {
-      "id": "valencia",
-      "name": "Valencia",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 52,
-      "squadCount": 33,
-      "legendName": "David Villa"
-    },
-    {
-      "id": "levante",
-      "name": "Levante",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 26,
-      "squadCount": 32,
-      "legendName": "Jefferson Lerma"
-    },
-    {
-      "id": "leganes",
-      "name": "Leganés",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 22,
-      "squadCount": 32,
-      "legendName": null
-    },
-    {
-      "id": "espanyol-de-barcelona",
-      "name": "RCD Espanyol de Barcelona",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 32,
-      "squadCount": 32,
-      "legendName": "Lionel Messi"
-    },
-    {
-      "id": "mallorca",
-      "name": "Mallorca",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 34,
-      "squadCount": 35,
-      "legendName": "Martin Valjent"
-    },
-    {
-      "id": "celta-vigo",
-      "name": "Celta Vigo",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 29,
-      "squadCount": 30,
-      "legendName": "Iago Aspas"
-    },
-    {
-      "id": "getafe",
-      "name": "Getafe",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 35,
-      "squadCount": 36,
-      "legendName": "David Soria"
-    },
-    {
-      "id": "rayo-vallecano",
-      "name": "Rayo Vallecano",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 33,
-      "squadCount": 33,
-      "legendName": "Óscar V."
+      "id": "fulham",
+      "name": "Fulham",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 42,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Antonee Robinson"
     },
     {
       "id": "girona",
@@ -837,143 +881,19 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "playerCount": 42,
-      "squadCount": 34,
+      "honoursCount": 0,
+      "hasGuide": true,
       "legendName": "Cristhian Stuani"
     },
     {
-      "id": "real-betis-balompie",
-      "name": "Real Betis Balompié",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 26,
-      "squadCount": 34,
-      "legendName": "Marc Bartra"
-    },
-    {
-      "id": "real-oviedo",
-      "name": "Real Oviedo",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "playerCount": 11,
-      "squadCount": 31,
-      "legendName": null
-    },
-    {
-      "id": "bayern-munich",
-      "name": "Bayern Munich",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 72,
-      "squadCount": 32,
-      "legendName": "Franz Beckenbauer"
-    },
-    {
-      "id": "borussia-dortmund",
-      "name": "Borussia Dortmund",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 59,
-      "squadCount": 30,
-      "legendName": "Robert Lewandowski"
-    },
-    {
-      "id": "vfb-stuttgart",
-      "name": "VfB Stuttgart",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 48,
-      "squadCount": 33,
-      "legendName": "Sven Ulreich"
-    },
-    {
-      "id": "hoffenheim",
-      "name": "Hoffenheim",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 24,
-      "squadCount": 35,
-      "legendName": "Oliver Baumann"
-    },
-    {
-      "id": "bayer-leverkusen",
-      "name": "Bayer Leverkusen",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 52,
-      "squadCount": 31,
-      "legendName": "Michael Ballack"
-    },
-    {
-      "id": "eintracht-frankfurt",
-      "name": "Eintracht Frankfurt",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 32,
-      "squadCount": 28,
-      "legendName": "Daichi Kamada"
-    },
-    {
-      "id": "borussia-monchengladbach",
-      "name": "Borussia Mönchengladbach",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 37,
-      "squadCount": 33,
-      "legendName": "Nico Elvedi"
-    },
-    {
-      "id": "werder-bremen",
-      "name": "Werder Bremen",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 34,
-      "squadCount": 36,
-      "legendName": "Marco Friedl"
-    },
-    {
-      "id": "schalke-04",
-      "name": "Schalke 04",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "playerCount": 37,
-      "squadCount": 33,
-      "legendName": "Manuel Neuer"
-    },
-    {
-      "id": "ac-milan",
-      "name": "AC Milan",
-      "leagueName": "Serie A",
-      "country": "Italy",
-      "playerCount": 69,
-      "squadCount": 27,
-      "legendName": "Paolo Maldini"
-    },
-    {
-      "id": "inter-milan",
-      "name": "Inter Milan",
-      "leagueName": "Serie A",
-      "country": "Italy",
-      "playerCount": 57,
-      "squadCount": 24,
-      "legendName": "Javier Zanetti"
-    },
-    {
-      "id": "marseille",
-      "name": "Marseille",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "playerCount": 49,
-      "squadCount": 33,
-      "legendName": "Didier Drogba"
-    },
-    {
-      "id": "paris-saint-germain",
-      "name": "Paris Saint-Germain",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "playerCount": 62,
-      "squadCount": 28,
-      "legendName": "Ronaldinho"
+      "id": "nottingham-forest",
+      "name": "Nottingham Forest",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "playerCount": 41,
+      "honoursCount": 1,
+      "hasGuide": true,
+      "legendName": "Ryan Yates"
     },
     {
       "id": "rennes",
@@ -981,89 +901,154 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "playerCount": 40,
-      "squadCount": 26,
+      "honoursCount": 0,
+      "hasGuide": true,
       "legendName": "Adrien Truffert"
     },
     {
-      "id": "lille",
-      "name": "Lille",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "playerCount": 49,
-      "squadCount": 29,
-      "legendName": "Eden Hazard"
+      "id": "sevilla",
+      "name": "Sevilla",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "playerCount": 39,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Sergio Ramos"
     },
     {
-      "id": "lyon",
-      "name": "Lyon",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "playerCount": 51,
-      "squadCount": 34,
-      "legendName": "Karim Benzema"
-    },
-    {
-      "id": "toulouse",
-      "name": "Toulouse",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "playerCount": 29,
-      "squadCount": 27,
-      "legendName": "Ibrahim Sangaré"
-    },
-    {
-      "id": "nice",
-      "name": "Nice",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "playerCount": 36,
-      "squadCount": 31,
-      "legendName": "Melvin Bard"
-    },
-    {
-      "id": "angers",
-      "name": "Angers",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "playerCount": 28,
-      "squadCount": 26,
-      "legendName": "Jack Butland"
-    },
-    {
-      "id": "monaco",
-      "name": "Monaco",
-      "leagueName": "Ligue 1",
-      "country": "Monaco",
-      "playerCount": 49,
-      "squadCount": 32,
-      "legendName": "Thierry Henry"
-    },
-    {
-      "id": "inter-miami",
-      "name": "Inter Miami",
-      "leagueName": "Major League Soccer",
-      "country": "United States",
-      "playerCount": 30,
-      "squadCount": 30,
-      "legendName": "Lionel Messi"
-    },
-    {
-      "id": "juventus",
-      "name": "Juventus",
-      "leagueName": "Serie A",
-      "country": "Italy",
-      "playerCount": 72,
-      "squadCount": 29,
-      "legendName": "Alessandro Del Piero"
-    },
-    {
-      "id": "hull-city-a",
-      "name": "Hull City",
+      "id": "sunderland",
+      "name": "Sunderland",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "playerCount": 48,
-      "squadCount": 34,
-      "legendName": "Lewie Coyle"
+      "playerCount": 38,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Luke O'Nien"
+    }
+  ],
+  "featuredSeasons": [
+    {
+      "id": "leicester-2015-16",
+      "clubId": "leicester-city",
+      "clubName": "Leicester City",
+      "season": "2015-16",
+      "title": "The 5,000-1 title",
+      "manager": "Claudio Ranieri",
+      "summary": "Leicester began the season as relegation candidates and finished it as champions, losing only three league matches. Jamie Vardy scored 24 league goals, Riyad Mahrez was named PFA Players' Player of the Year and N'Golo Kanté anchored the midfield.",
+      "achievement": "Premier League title; Champions League qualification",
+      "keyPlayers": [
+        "Jamie Vardy",
+        "Riyad Mahrez",
+        "N'Golo Kanté"
+      ]
+    },
+    {
+      "id": "barcelona-2014-15",
+      "clubId": "barcelona",
+      "clubName": "Barcelona",
+      "season": "2014-15",
+      "title": "The MSN treble",
+      "manager": "Luis Enrique",
+      "summary": "Barcelona won La Liga with 94 points, then added the Copa del Rey and the Champions League. Lionel Messi, Luis Suárez and Neymar formed the MSN front three, and the side beat Juventus 3–1 in the Champions League final.",
+      "achievement": "La Liga, Copa del Rey and Champions League treble",
+      "keyPlayers": [
+        "Lionel Messi",
+        "Luis Suárez",
+        "Neymar",
+        "Andrés Iniesta"
+      ]
+    },
+    {
+      "id": "atletico-2013-14",
+      "clubId": "atletico-madrid",
+      "clubName": "Atlético Madrid",
+      "season": "2013-14",
+      "title": "Simeone’s break in the duopoly",
+      "manager": "Diego Simeone",
+      "summary": "Atlético took the La Liga title with 90 points, breaking the Barcelona–Real Madrid hold on the competition. Diego Godín’s header at Camp Nou secured the draw that clinched the title, and the team reached the Champions League final.",
+      "achievement": "La Liga title; Champions League final",
+      "keyPlayers": [
+        "Diego Godín",
+        "Koke",
+        "Thibaut Courtois"
+      ]
+    },
+    {
+      "id": "manchester-city-2011-12",
+      "clubId": "manchester-city",
+      "clubName": "Manchester City",
+      "season": "2011-12",
+      "title": "93:20",
+      "manager": "Roberto Mancini",
+      "summary": "City won the title on goal difference from Manchester United. Sergio Agüero’s stoppage-time goal against Queens Park Rangers turned a 2–1 deficit into a 3–2 win and the club’s first league title since 1968.",
+      "achievement": "Premier League title",
+      "keyPlayers": [
+        "Sergio Agüero",
+        "David Silva",
+        "Vincent Kompany",
+        "Yaya Touré"
+      ]
+    },
+    {
+      "id": "chelsea-2016-17",
+      "clubId": "chelsea",
+      "clubName": "Chelsea",
+      "season": "2016-17",
+      "title": "Conte’s 30-win title",
+      "manager": "Antonio Conte",
+      "summary": "Chelsea won the Premier League with 93 points and 30 wins, switching to a back three after an early defeat at Arsenal. Eden Hazard and Diego Costa carried the attack, while N’Golo Kanté anchored the midfield.",
+      "achievement": "Premier League title",
+      "keyPlayers": [
+        "Eden Hazard",
+        "N'Golo Kanté"
+      ]
+    },
+    {
+      "id": "manchester-city-2017-18",
+      "clubId": "manchester-city",
+      "clubName": "Manchester City",
+      "season": "2017-18",
+      "title": "The 100-point season",
+      "manager": "Pep Guardiola",
+      "summary": "City became the first Premier League side to reach 100 points, winning 32 of 38 matches and scoring 106 goals. Kevin De Bruyne, David Silva and Sergio Agüero drove a season of relentless possession and pressing.",
+      "achievement": "Premier League title; 100 points",
+      "keyPlayers": [
+        "Kevin De Bruyne",
+        "David Silva",
+        "Sergio Agüero"
+      ]
+    },
+    {
+      "id": "liverpool-2019-20",
+      "clubId": "liverpool",
+      "clubName": "Liverpool",
+      "season": "2019-20",
+      "title": "The 99-point title",
+      "manager": "Jürgen Klopp",
+      "summary": "Liverpool ended a 30-year wait for the league title with 99 points, winning 32 matches. Mohamed Salah, Sadio Mané and Roberto Firmino led the attack, with Virgil van Dijk and Alisson anchoring the defence.",
+      "achievement": "Premier League title; FIFA Club World Cup",
+      "keyPlayers": [
+        "Mohamed Salah",
+        "Sadio Mané",
+        "Virgil van Dijk",
+        "Alisson Becker"
+      ]
+    },
+    {
+      "id": "barcelona-2015-16",
+      "clubId": "barcelona",
+      "clubName": "Barcelona",
+      "season": "2015-16",
+      "title": "The MSN double",
+      "manager": "Luis Enrique",
+      "summary": "Barcelona retained La Liga with 91 points and added the Copa del Rey. Lionel Messi, Luis Suárez and Neymar again formed the MSN attack, while the midfield balanced control with direct running.",
+      "achievement": "La Liga and Copa del Rey double",
+      "keyPlayers": [
+        "Lionel Messi",
+        "Luis Suárez",
+        "Neymar",
+        "Andrés Iniesta"
+      ]
     }
   ],
   "leagueAtlas": [
@@ -1072,7 +1057,7 @@
       "name": "Premier League",
       "country": "England",
       "clubs": 31,
-      "squads": 20,
+      "seasonClubs": 31,
       "players": 533
     },
     {
@@ -1080,7 +1065,7 @@
       "name": "La Liga",
       "country": "Spain",
       "clubs": 23,
-      "squads": 18,
+      "seasonClubs": 20,
       "players": 352
     },
     {
@@ -1088,7 +1073,7 @@
       "name": "Bundesliga",
       "country": "Germany",
       "clubs": 21,
-      "squads": 9,
+      "seasonClubs": 20,
       "players": 207
     },
     {
@@ -1096,7 +1081,7 @@
       "name": "Ligue 1",
       "country": "France",
       "clubs": 22,
-      "squads": 9,
+      "seasonClubs": 19,
       "players": 177
     },
     {
@@ -1104,7 +1089,7 @@
       "name": "Serie A",
       "country": "Italy",
       "clubs": 23,
-      "squads": 3,
+      "seasonClubs": 20,
       "players": 90
     },
     {
@@ -1112,7 +1097,7 @@
       "name": "Major League Soccer",
       "country": "United States",
       "clubs": 25,
-      "squads": 1,
+      "seasonClubs": 0,
       "players": 40
     }
   ],
@@ -1165,7 +1150,6 @@
       "leagueName": "Premier League",
       "country": "England",
       "hasGuide": true,
-      "squadCount": 30,
       "legendName": "Frank Lampard"
     },
     {
@@ -1174,7 +1158,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 35,
       "legendName": "Alfredo Di Stéfano"
     },
     {
@@ -1183,7 +1166,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 35,
       "legendName": "Lionel Messi"
     },
     {
@@ -1192,7 +1174,6 @@
       "leagueName": "Premier League",
       "country": "England",
       "hasGuide": true,
-      "squadCount": 33,
       "legendName": "George Best"
     },
     {
@@ -1201,7 +1182,6 @@
       "leagueName": "Premier League",
       "country": "England",
       "hasGuide": true,
-      "squadCount": 28,
       "legendName": "Sergio Agüero"
     },
     {
@@ -1210,7 +1190,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 32,
       "legendName": "Franz Beckenbauer"
     },
     {
@@ -1219,7 +1198,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "Alessandro Del Piero"
     },
     {
@@ -1228,7 +1206,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 27,
       "legendName": "Paolo Maldini"
     },
     {
@@ -1237,7 +1214,6 @@
       "leagueName": "Premier League",
       "country": "England",
       "hasGuide": true,
-      "squadCount": 32,
       "legendName": "Thierry Henry"
     },
     {
@@ -1246,7 +1222,6 @@
       "leagueName": "Premier League",
       "country": "England",
       "hasGuide": true,
-      "squadCount": 34,
       "legendName": "Steven Gerrard"
     },
     {
@@ -1255,7 +1230,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 28,
       "legendName": "Ronaldinho"
     },
     {
@@ -1264,7 +1238,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 31,
       "legendName": "Gerard Moreno"
     },
     {
@@ -1273,7 +1246,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 30,
       "legendName": "Robert Lewandowski"
     },
     {
@@ -1282,7 +1254,6 @@
       "leagueName": "Premier League",
       "country": "England",
       "hasGuide": true,
-      "squadCount": 31,
       "legendName": "Harry Kane"
     },
     {
@@ -1291,7 +1262,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 24,
       "legendName": "Javier Zanetti"
     },
     {
@@ -1300,7 +1270,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 40,
       "legendName": "Fernando Torres"
     },
     {
@@ -1309,7 +1278,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "John McGinn"
     },
     {
@@ -1318,7 +1286,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 31,
       "legendName": "Michael Ballack"
     },
     {
@@ -1327,7 +1294,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "Eric Cantona"
     },
     {
@@ -1336,7 +1302,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 33,
       "legendName": "David Villa"
     },
     {
@@ -1345,7 +1310,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 34,
       "legendName": "Lewis Dunk"
     },
     {
@@ -1354,7 +1318,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 34,
       "legendName": "Karim Benzema"
     },
     {
@@ -1363,7 +1326,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 30,
       "legendName": "Alan Shearer"
     },
     {
@@ -1372,7 +1334,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "Eden Hazard"
     },
     {
@@ -1381,7 +1342,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 33,
       "legendName": "Didier Drogba"
     },
     {
@@ -1390,7 +1350,6 @@
       "leagueName": "Ligue 1",
       "country": "Monaco",
       "hasGuide": true,
-      "squadCount": 32,
       "legendName": "Thierry Henry"
     },
     {
@@ -1399,7 +1358,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 25,
       "legendName": "Gary Lineker"
     },
     {
@@ -1408,7 +1366,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 34,
       "legendName": "Lewie Coyle"
     },
     {
@@ -1417,7 +1374,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 33,
       "legendName": "Sven Ulreich"
     },
     {
@@ -1426,7 +1382,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Johan Cruyff"
     },
     {
@@ -1435,7 +1390,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "Adam Smith"
     },
     {
@@ -1444,7 +1398,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "Mathias Jensen"
     },
     {
@@ -1453,7 +1406,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 32,
       "legendName": "Xabi Alonso"
     },
     {
@@ -1462,7 +1414,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 35,
       "legendName": "Jean-Philippe Mateta"
     },
     {
@@ -1471,7 +1422,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 30,
       "legendName": "Antonee Robinson"
     },
     {
@@ -1480,7 +1430,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 34,
       "legendName": "Cristhian Stuani"
     },
     {
@@ -1489,7 +1438,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 24,
       "legendName": "Ryan Yates"
     },
     {
@@ -1498,7 +1446,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 26,
       "legendName": "Adrien Truffert"
     },
     {
@@ -1507,7 +1454,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 36,
       "legendName": "Sergio Ramos"
     },
     {
@@ -1516,7 +1462,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 34,
       "legendName": "Luke O'Nien"
     },
     {
@@ -1525,7 +1470,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 33,
       "legendName": "Nico Elvedi"
     },
     {
@@ -1534,7 +1478,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "Josh Eccles"
     },
     {
@@ -1543,7 +1486,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 33,
       "legendName": "Manuel Neuer"
     },
     {
@@ -1552,7 +1494,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 31,
       "legendName": "Melvin Bard"
     },
     {
@@ -1561,7 +1502,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 36,
       "legendName": "David Soria"
     },
     {
@@ -1570,7 +1510,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 35,
       "legendName": "Martin Valjent"
     },
     {
@@ -1579,7 +1518,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 36,
       "legendName": "Marco Friedl"
     },
     {
@@ -1588,7 +1526,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 33,
       "legendName": "Óscar V."
     },
     {
@@ -1597,7 +1534,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Francesco Totti"
     },
     {
@@ -1606,7 +1542,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 28,
       "legendName": "Daichi Kamada"
     },
     {
@@ -1615,7 +1550,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 29,
       "legendName": "Luke Woolfenden"
     },
     {
@@ -1624,7 +1558,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 32,
       "legendName": "Lionel Messi"
     },
     {
@@ -1633,7 +1566,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1642,7 +1574,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": true,
-      "squadCount": 30,
       "legendName": "Lionel Messi"
     },
     {
@@ -1651,7 +1582,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 30,
       "legendName": "Iago Aspas"
     },
     {
@@ -1660,7 +1590,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 27,
       "legendName": "Ibrahim Sangaré"
     },
     {
@@ -1669,7 +1598,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 26,
       "legendName": "Jack Butland"
     },
     {
@@ -1678,7 +1606,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 32,
       "legendName": "Jefferson Lerma"
     },
     {
@@ -1687,7 +1614,6 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Takumi Minamino"
     },
     {
@@ -1696,7 +1622,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 34,
       "legendName": "Marc Bartra"
     },
     {
@@ -1705,7 +1630,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Cristiano Ronaldo"
     },
     {
@@ -1714,7 +1638,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 38,
       "legendName": "Enzo Loiodice"
     },
     {
@@ -1723,7 +1646,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 35,
       "legendName": "Oliver Baumann"
     },
     {
@@ -1732,7 +1654,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Jamie Vardy"
     },
     {
@@ -1741,7 +1662,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Robin van Persie"
     },
     {
@@ -1750,7 +1670,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 32,
       "legendName": null
     },
     {
@@ -1759,7 +1678,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Eusébio"
     },
     {
@@ -1768,7 +1686,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "James Tarkowski"
     },
     {
@@ -1777,7 +1694,6 @@
       "leagueName": "Premier League",
       "country": "England",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Alan Shearer"
     },
     {
@@ -1786,7 +1702,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Ronaldo Nazário"
     },
     {
@@ -1795,7 +1710,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1804,7 +1718,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Matz Sels"
     },
     {
@@ -1813,7 +1726,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Frank Lampard"
     },
     {
@@ -1822,7 +1734,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Gabriel Batistuta"
     },
     {
@@ -1831,7 +1742,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1840,7 +1750,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1849,7 +1758,6 @@
       "leagueName": "Austrian Football Second League",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1858,7 +1766,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1867,7 +1774,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Paddy McNair"
     },
     {
@@ -1876,7 +1782,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1885,7 +1790,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Ademola Lookman"
     },
     {
@@ -1894,7 +1798,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1903,7 +1806,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Didier Drogba"
     },
     {
@@ -1912,7 +1814,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Pavel Nedvěd"
     },
     {
@@ -1921,7 +1822,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Diego Maradona"
     },
     {
@@ -1930,7 +1830,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1939,7 +1838,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1948,7 +1846,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1957,7 +1854,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1966,7 +1862,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1975,7 +1870,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Pepe"
     },
     {
@@ -1984,7 +1878,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -1993,7 +1886,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2002,7 +1894,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2011,7 +1902,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2020,7 +1910,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2029,7 +1918,6 @@
       "leagueName": "Scottish Premiership",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Kenny Dalglish"
     },
     {
@@ -2038,7 +1926,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2047,7 +1934,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Oliver Baumann"
     },
     {
@@ -2056,7 +1942,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Raymond Kopa"
     },
     {
@@ -2065,7 +1950,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2074,7 +1958,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Rayan Aït-Nouri"
     },
     {
@@ -2083,7 +1966,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Alfredo Di Stéfano"
     },
     {
@@ -2092,7 +1974,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Robin van Persie"
     },
     {
@@ -2101,7 +1982,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2110,7 +1990,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2119,7 +1998,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2128,7 +2006,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2137,7 +2014,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2146,7 +2022,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 31,
       "legendName": null
     },
     {
@@ -2155,7 +2030,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2164,7 +2038,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Rodrigo De Paul"
     },
     {
@@ -2173,7 +2046,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Ewa Pajor"
     },
     {
@@ -2182,7 +2054,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2191,7 +2062,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Diego Maradona"
     },
     {
@@ -2200,7 +2070,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2209,7 +2078,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2218,7 +2086,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2227,7 +2094,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Zico"
     },
     {
@@ -2236,7 +2102,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2245,7 +2110,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Josep Martínez"
     },
     {
@@ -2254,7 +2118,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Ronald Koeman"
     },
     {
@@ -2263,7 +2126,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2272,7 +2134,6 @@
       "leagueName": "Allsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2281,7 +2142,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2290,7 +2150,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Jonathan Burkardt"
     },
     {
@@ -2299,7 +2158,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2308,7 +2166,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2317,7 +2174,6 @@
       "leagueName": "Super League Greece",
       "country": "Greece",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2326,7 +2182,6 @@
       "leagueName": "Scottish Premiership",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Jack Butland"
     },
     {
@@ -2335,7 +2190,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2344,7 +2198,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Kiko Femenía"
     },
     {
@@ -2353,7 +2206,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2362,7 +2214,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2371,7 +2222,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2380,7 +2230,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2389,7 +2238,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2398,7 +2246,6 @@
       "leagueName": "Première Ligue",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2407,7 +2254,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Cafu"
     },
     {
@@ -2416,7 +2262,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2425,7 +2270,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2434,7 +2278,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2443,7 +2286,6 @@
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2452,7 +2294,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2461,7 +2302,6 @@
       "leagueName": "Liga F",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2470,7 +2310,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2479,7 +2318,6 @@
       "leagueName": "Croatian Football League",
       "country": "Croatia",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2488,7 +2326,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2497,7 +2334,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Landon Donovan"
     },
     {
@@ -2506,7 +2342,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Benjamin Lecomte"
     },
     {
@@ -2515,7 +2350,6 @@
       "leagueName": "Belgian First Division B",
       "country": "Belgium",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2524,7 +2358,6 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2533,7 +2366,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2542,7 +2374,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2551,7 +2382,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2560,7 +2390,6 @@
       "leagueName": "Frauen-Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2569,7 +2398,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2578,7 +2406,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2587,7 +2414,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2596,7 +2422,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2605,7 +2430,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2614,7 +2438,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2623,7 +2446,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2632,7 +2454,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2641,7 +2462,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2650,7 +2470,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2659,7 +2478,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2668,7 +2486,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Roberto Carlos"
     },
     {
@@ -2677,7 +2494,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2686,7 +2502,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2695,7 +2510,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2704,7 +2518,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2713,7 +2526,6 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": "Marco Bizot"
     },
     {
@@ -2722,7 +2534,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2731,7 +2542,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2740,7 +2550,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2749,7 +2558,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": "Marco Bizot"
     },
     {
@@ -2758,7 +2566,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2767,7 +2574,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2776,7 +2582,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2785,7 +2590,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2794,7 +2598,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2803,7 +2606,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2812,7 +2614,6 @@
       "leagueName": "Allsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2821,7 +2622,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2830,7 +2630,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2839,7 +2638,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2848,7 +2646,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2857,7 +2654,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2866,7 +2662,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2875,7 +2670,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2884,7 +2678,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2893,7 +2686,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2902,7 +2694,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2911,7 +2702,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2920,7 +2710,6 @@
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2929,7 +2718,6 @@
       "leagueName": "Qatar Stars League",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2938,7 +2726,6 @@
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2947,7 +2734,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2956,7 +2742,6 @@
       "leagueName": "Women's Super League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2965,7 +2750,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2974,7 +2758,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2983,7 +2766,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -2992,7 +2774,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3001,7 +2782,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3010,7 +2790,6 @@
       "leagueName": "Tercera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3019,7 +2798,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3028,7 +2806,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3037,7 +2814,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3046,7 +2822,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3055,7 +2830,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3064,7 +2838,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3073,7 +2846,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3082,7 +2854,6 @@
       "leagueName": "Liga Portugal 2",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3091,7 +2862,6 @@
       "leagueName": "Premier League",
       "country": "Ukraine",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3100,7 +2870,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3109,7 +2878,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3118,7 +2886,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3127,7 +2894,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3136,7 +2902,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3145,7 +2910,6 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3154,7 +2918,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3163,7 +2926,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3172,7 +2934,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3181,7 +2942,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3190,7 +2950,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3199,7 +2958,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3208,7 +2966,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3217,7 +2974,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3226,7 +2982,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3235,7 +2990,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3244,7 +2998,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3253,7 +3006,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3262,7 +3014,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3271,7 +3022,6 @@
       "leagueName": "Allsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3280,7 +3030,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3289,7 +3038,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3298,7 +3046,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3307,7 +3054,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3316,7 +3062,6 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3325,7 +3070,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3334,7 +3078,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3343,7 +3086,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3352,7 +3094,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3361,7 +3102,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3370,7 +3110,6 @@
       "leagueName": "Major League Soccer",
       "country": "Canada",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3379,7 +3118,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3388,7 +3126,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3397,7 +3134,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3406,7 +3142,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3415,7 +3150,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3424,7 +3158,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3433,7 +3166,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3442,7 +3174,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3451,7 +3182,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3460,7 +3190,6 @@
       "leagueName": "Premier League",
       "country": "Ukraine",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3469,7 +3198,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3478,7 +3206,6 @@
       "leagueName": "Serbian SuperLiga",
       "country": "Serbia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3487,7 +3214,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3496,7 +3222,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3505,7 +3230,6 @@
       "leagueName": "Ecuador Serie A",
       "country": "Ecuador",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3514,7 +3238,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": "Johnny Cardoso"
     },
     {
@@ -3523,7 +3246,6 @@
       "leagueName": "Scottish Premiership",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3532,7 +3254,6 @@
       "leagueName": "Ligue 3",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3541,7 +3262,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3550,7 +3270,6 @@
       "leagueName": "Scottish Premiership",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3559,7 +3278,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3568,7 +3286,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3577,7 +3294,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3586,7 +3302,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3595,7 +3310,6 @@
       "leagueName": "Serie D",
       "country": "Italy",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3604,7 +3318,6 @@
       "leagueName": "Super League Greece",
       "country": "Greece",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3613,7 +3326,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3622,7 +3334,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3631,7 +3342,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3640,7 +3350,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3649,7 +3358,6 @@
       "leagueName": "Belgian First Division B",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3658,7 +3366,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3667,7 +3374,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3676,7 +3382,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3685,7 +3390,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3694,7 +3398,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3703,7 +3406,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3712,7 +3414,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3721,7 +3422,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3730,7 +3430,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3739,7 +3438,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3748,7 +3446,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3757,7 +3454,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3766,7 +3462,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3775,7 +3470,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3784,7 +3478,6 @@
       "leagueName": "Scottish Premiership",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3793,7 +3486,6 @@
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3802,7 +3494,6 @@
       "leagueName": "Qatar Stars League",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3811,7 +3502,6 @@
       "leagueName": "Categoría Primera A",
       "country": "Colombia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3820,7 +3510,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3829,7 +3518,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3838,7 +3526,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3847,7 +3534,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3856,7 +3542,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3865,7 +3550,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3874,7 +3558,6 @@
       "leagueName": "Regionalliga Nordost",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3883,7 +3566,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3892,7 +3574,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3901,7 +3582,6 @@
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3910,7 +3590,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3919,7 +3598,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3928,7 +3606,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3937,7 +3614,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3946,7 +3622,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3955,7 +3630,6 @@
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3964,7 +3638,6 @@
       "leagueName": "Categoría Primera A",
       "country": "Colombia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3973,7 +3646,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3982,7 +3654,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -3991,7 +3662,6 @@
       "leagueName": "Primera Catalana",
       "country": "Andorra",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4000,7 +3670,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4009,7 +3678,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4018,7 +3686,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4027,7 +3694,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4036,7 +3702,6 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4045,7 +3710,6 @@
       "leagueName": "Eliteserien",
       "country": "Norway",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4054,7 +3718,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4063,7 +3726,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4072,7 +3734,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4081,7 +3742,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4090,7 +3750,6 @@
       "leagueName": "Categoría Primera A",
       "country": "Colombia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4099,7 +3758,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4108,7 +3766,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4117,7 +3774,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4126,7 +3782,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4135,7 +3790,6 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4144,7 +3798,6 @@
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4153,7 +3806,6 @@
       "leagueName": "A-League Men",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4162,7 +3814,6 @@
       "leagueName": "Categoría Primera A",
       "country": "Colombia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4171,7 +3822,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4180,7 +3830,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4189,7 +3838,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4198,7 +3846,6 @@
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4207,7 +3854,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4216,7 +3862,6 @@
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4225,7 +3870,6 @@
       "leagueName": "Qatar Stars League",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4234,7 +3878,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4243,7 +3886,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4252,7 +3894,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4261,7 +3902,6 @@
       "leagueName": "USL W-League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4270,7 +3910,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4279,7 +3918,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4288,7 +3926,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4297,7 +3934,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4306,7 +3942,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4315,7 +3950,6 @@
       "leagueName": "2. Fußball-Bundesliga Süd",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4324,7 +3958,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4333,7 +3966,6 @@
       "leagueName": "A-League Women",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4342,7 +3974,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4351,7 +3982,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4360,7 +3990,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4369,7 +3998,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4378,7 +4006,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4387,7 +4014,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4396,7 +4022,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4405,7 +4030,6 @@
       "leagueName": "Frauen-Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4414,7 +4038,6 @@
       "leagueName": "Ligue 3",
       "country": "France",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4423,7 +4046,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4432,7 +4054,6 @@
       "leagueName": "A-League Men",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4441,7 +4062,6 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4450,7 +4070,6 @@
       "leagueName": "Egyptian Premier League",
       "country": "Egypt",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4459,7 +4078,6 @@
       "leagueName": "Qatar Stars League",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4468,7 +4086,6 @@
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4477,7 +4094,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4486,7 +4102,6 @@
       "leagueName": "Super League Greece",
       "country": "Greece",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4495,7 +4110,6 @@
       "leagueName": "Championnat National 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4504,7 +4118,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4513,7 +4126,6 @@
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4522,7 +4134,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4531,7 +4142,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4540,7 +4150,6 @@
       "leagueName": null,
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4549,7 +4158,6 @@
       "leagueName": "Categoría Primera A",
       "country": "Colombia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4558,7 +4166,6 @@
       "leagueName": "Campeonato Brasileiro Série B",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4567,7 +4174,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4576,7 +4182,6 @@
       "leagueName": "National League South",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4585,7 +4190,6 @@
       "leagueName": "Damallsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4594,7 +4198,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4603,7 +4206,6 @@
       "leagueName": "Northern Premier League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4612,7 +4214,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4621,7 +4222,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4630,7 +4230,6 @@
       "leagueName": "Primera Catalana",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4639,7 +4238,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4648,7 +4246,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4657,7 +4254,6 @@
       "leagueName": "Women's Super League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4666,7 +4262,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4675,7 +4270,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4684,7 +4278,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4693,7 +4286,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4702,7 +4294,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4711,7 +4302,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4720,7 +4310,6 @@
       "leagueName": "MX Expansion League",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4729,7 +4318,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4738,7 +4326,6 @@
       "leagueName": "Chilean Primera División",
       "country": "Chile",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4747,7 +4334,6 @@
       "leagueName": "Chilean Primera División",
       "country": "Chile",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4756,7 +4342,6 @@
       "leagueName": null,
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4765,7 +4350,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4774,7 +4358,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4783,7 +4366,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4792,7 +4374,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4801,7 +4382,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4810,7 +4390,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4819,7 +4398,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4828,7 +4406,6 @@
       "leagueName": "Serie C",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4837,7 +4414,6 @@
       "leagueName": "Russian Second League",
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4846,7 +4422,6 @@
       "leagueName": "Frauen-Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4855,7 +4430,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4864,7 +4438,6 @@
       "leagueName": "Premier League",
       "country": "Ukraine",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4873,7 +4446,6 @@
       "leagueName": "Russian Premier League",
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4882,7 +4454,6 @@
       "leagueName": "Erovnuli Liga",
       "country": "Georgia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4891,7 +4462,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4900,7 +4470,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4909,7 +4478,6 @@
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4918,7 +4486,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4927,7 +4494,6 @@
       "leagueName": null,
       "country": "Denmark",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4936,7 +4502,6 @@
       "leagueName": "Championnat National 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4945,7 +4510,6 @@
       "leagueName": "Russian Premier League",
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4954,7 +4518,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4963,7 +4526,6 @@
       "leagueName": "Damallsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4972,7 +4534,6 @@
       "leagueName": "Erovnuli Liga 2",
       "country": "Georgia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4981,7 +4542,6 @@
       "leagueName": "Challenge League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4990,7 +4550,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -4999,7 +4558,6 @@
       "leagueName": "Russian Premier League",
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5008,7 +4566,6 @@
       "leagueName": "Swiss Super League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5017,7 +4574,6 @@
       "leagueName": "Frauen-Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5026,7 +4582,6 @@
       "leagueName": "Liga I",
       "country": "Romania",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5035,7 +4590,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5044,7 +4598,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5053,7 +4606,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5062,7 +4614,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5071,7 +4622,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5080,7 +4630,6 @@
       "leagueName": "Ekstraklasa",
       "country": "Poland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5089,7 +4638,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5098,7 +4646,6 @@
       "leagueName": "Allsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5107,7 +4654,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5116,7 +4662,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5125,7 +4670,6 @@
       "leagueName": "Scottish Premier League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5134,7 +4678,6 @@
       "leagueName": "Scottish Premiership",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5143,7 +4686,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5152,7 +4694,6 @@
       "leagueName": "Allsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5161,7 +4702,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5170,7 +4710,6 @@
       "leagueName": "Campeonato Paulista de Futebol",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5179,7 +4718,6 @@
       "leagueName": "TFF First League",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5188,7 +4726,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5197,7 +4734,6 @@
       "leagueName": "Ligue 3",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5206,7 +4742,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5215,7 +4750,6 @@
       "leagueName": "Belgian First Division B",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5224,7 +4758,6 @@
       "leagueName": "Women's Super League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5233,7 +4766,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5242,7 +4774,6 @@
       "leagueName": "Women's Super League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5251,7 +4782,6 @@
       "leagueName": "TFF First League",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5260,7 +4790,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5269,7 +4798,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5278,7 +4806,6 @@
       "leagueName": "Slovak First Football League",
       "country": "Slovakia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5287,7 +4814,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5296,7 +4822,6 @@
       "leagueName": "Indian Super League",
       "country": "India",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5305,7 +4830,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5314,7 +4838,6 @@
       "leagueName": "Super League Greece",
       "country": "Greece",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5323,7 +4846,6 @@
       "leagueName": "Algerian Ligue Professionnelle 2",
       "country": "Algeria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5332,7 +4854,6 @@
       "leagueName": "Première Ligue",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5341,7 +4862,6 @@
       "leagueName": "A-League Women",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5350,7 +4870,6 @@
       "leagueName": "USL Championship",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5359,7 +4878,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5368,7 +4886,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5377,7 +4894,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5386,7 +4902,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5395,7 +4910,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5404,7 +4918,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5413,7 +4926,6 @@
       "leagueName": "Eliteserien",
       "country": "Norway",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5422,7 +4934,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5431,7 +4942,6 @@
       "leagueName": "Belgian First Division B",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5440,7 +4950,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5449,7 +4958,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5458,7 +4966,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5467,7 +4974,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5476,7 +4982,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5485,7 +4990,6 @@
       "leagueName": "Tercera División",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5494,7 +4998,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5503,7 +5006,6 @@
       "leagueName": "UAE Pro League",
       "country": "United Arab Emirates",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5512,7 +5014,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5521,7 +5022,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5530,7 +5030,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5539,7 +5038,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5548,7 +5046,6 @@
       "leagueName": "Scottish Premiership",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5557,7 +5054,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5566,7 +5062,6 @@
       "leagueName": "Toppserien",
       "country": "Norway",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5575,7 +5070,6 @@
       "leagueName": "National League North",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5584,7 +5078,6 @@
       "leagueName": "FA Women's Premier League Northern Division",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5593,7 +5086,6 @@
       "leagueName": "Austrian Football Second League",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5602,7 +5094,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5611,7 +5102,6 @@
       "leagueName": "Eliteserien",
       "country": "Norway",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5620,7 +5110,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5629,7 +5118,6 @@
       "leagueName": "Swedish Women's Football Division 1",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5638,7 +5126,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5647,7 +5134,6 @@
       "leagueName": "Lliga Elit",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5656,7 +5142,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5665,7 +5150,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5674,7 +5158,6 @@
       "leagueName": "Serie C1",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5683,7 +5166,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5692,7 +5174,6 @@
       "leagueName": "Major League Soccer",
       "country": "Canada",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5701,7 +5182,6 @@
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5710,7 +5190,6 @@
       "leagueName": "Isthmian League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5719,7 +5198,6 @@
       "leagueName": "Botola Pro 1",
       "country": "Morocco",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5728,7 +5206,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5737,7 +5214,6 @@
       "leagueName": "Premier League of Bosnia and Herzegovina",
       "country": "Bosnia and Herzegovina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5746,7 +5222,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5755,7 +5230,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5764,7 +5238,6 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5773,7 +5246,6 @@
       "leagueName": "Super League Greece",
       "country": "Greece",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5782,7 +5254,6 @@
       "leagueName": "Championnat National 3",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5791,7 +5262,6 @@
       "leagueName": "Qatar Stars League",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5800,7 +5270,6 @@
       "leagueName": "Egyptian Premier League",
       "country": "Egypt",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5809,7 +5278,6 @@
       "leagueName": "Qatar Stars League",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5818,7 +5286,6 @@
       "leagueName": "Qatar Stars League",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5827,7 +5294,6 @@
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5836,7 +5302,6 @@
       "leagueName": "Sudani Premier League",
       "country": "Sudan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5845,7 +5310,6 @@
       "leagueName": "Qatar Stars League 2",
       "country": "Qatar",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5854,7 +5318,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5863,7 +5326,6 @@
       "leagueName": "Campeonato Carioca",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5872,7 +5334,6 @@
       "leagueName": "Categoría Primera A",
       "country": "Colombia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5881,7 +5342,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5890,7 +5350,6 @@
       "leagueName": "Ligue 1",
       "country": "Ivory Coast",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5899,7 +5358,6 @@
       "leagueName": "Campeonato Brasileiro Série D",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5908,7 +5366,6 @@
       "leagueName": "Campeonato Brasileiro Série B",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5917,7 +5374,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5926,7 +5382,6 @@
       "leagueName": "Ascenso MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5935,7 +5390,6 @@
       "leagueName": "Campeonato Brasileiro Série B",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5944,7 +5398,6 @@
       "leagueName": "Campeonato Paulista de Futebol",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5953,7 +5406,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5962,7 +5414,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5971,7 +5422,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5980,7 +5430,6 @@
       "leagueName": "Chinese Super League",
       "country": "People's Republic of China",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5989,7 +5438,6 @@
       "leagueName": "Allsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -5998,7 +5446,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6007,7 +5454,6 @@
       "leagueName": "Czech FNL",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6016,7 +5462,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6025,7 +5470,6 @@
       "leagueName": "Uruguayan Segunda División",
       "country": "Uruguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6034,7 +5478,6 @@
       "leagueName": "National League North",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6043,7 +5486,6 @@
       "leagueName": "National League North",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6052,7 +5494,6 @@
       "leagueName": "A-League Men",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6061,7 +5502,6 @@
       "leagueName": "A-League Women",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6070,7 +5510,6 @@
       "leagueName": "Women's Super League 2",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6079,7 +5518,6 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6088,7 +5526,6 @@
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6097,7 +5534,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6106,7 +5542,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6115,7 +5550,6 @@
       "leagueName": "Liga Portugal 2",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6124,7 +5558,6 @@
       "leagueName": "A-League Women",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6133,7 +5566,6 @@
       "leagueName": "Women's United Soccer Association",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6142,7 +5574,6 @@
       "leagueName": "Senegal Premier League",
       "country": "Senegal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6151,7 +5582,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6160,7 +5590,6 @@
       "leagueName": "Tercera División",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6169,7 +5598,6 @@
       "leagueName": "A-League Men",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6178,7 +5606,6 @@
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6187,7 +5614,6 @@
       "leagueName": "Liga I",
       "country": "Romania",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6196,7 +5622,6 @@
       "leagueName": "Professional Development League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6205,7 +5630,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6214,7 +5638,6 @@
       "leagueName": "Tunisian Ligue Professionnelle 1",
       "country": "Tunisia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6223,7 +5646,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6232,7 +5654,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6241,7 +5662,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6250,7 +5670,6 @@
       "leagueName": "Primera Nacional",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6259,7 +5678,6 @@
       "leagueName": "Chilean Primera División",
       "country": "Chile",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6268,7 +5686,6 @@
       "leagueName": "Paraguayan Primera División",
       "country": "Paraguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6277,7 +5694,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6286,7 +5702,6 @@
       "leagueName": "Girabola",
       "country": "Angola",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6295,7 +5710,6 @@
       "leagueName": "Chilean First B Division",
       "country": "Chile",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6304,7 +5718,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6313,7 +5726,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6322,7 +5734,6 @@
       "leagueName": "League of Ireland",
       "country": "Ireland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6331,7 +5742,6 @@
       "leagueName": "League of Ireland Premier Division",
       "country": "Ireland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6340,7 +5750,6 @@
       "leagueName": "Copa Perú",
       "country": "Peru",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6349,7 +5758,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": "Marco Bizot"
     },
     {
@@ -6358,7 +5766,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6367,7 +5774,6 @@
       "leagueName": "Categoría Primera A",
       "country": "Colombia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6376,7 +5782,6 @@
       "leagueName": "Malian Première Division",
       "country": "Mali",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6385,7 +5790,6 @@
       "leagueName": "Elitettan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6394,7 +5798,6 @@
       "leagueName": "Women's Super League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6403,7 +5806,6 @@
       "leagueName": "Serie A de México",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6412,7 +5814,6 @@
       "leagueName": "Ghana Premier League",
       "country": "Ghana",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6421,7 +5822,6 @@
       "leagueName": "Czech First League",
       "country": "Czechoslovakia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6430,7 +5830,6 @@
       "leagueName": "Scottish Championship",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6439,7 +5838,6 @@
       "leagueName": "UAE Pro League",
       "country": "United Arab Emirates",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6448,7 +5846,6 @@
       "leagueName": "Tunisian Ligue Professionnelle 1",
       "country": "Tunisia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6457,7 +5854,6 @@
       "leagueName": "Women's Super League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6466,7 +5862,6 @@
       "leagueName": "Uzbekistan Super League",
       "country": "Uzbekistan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6475,7 +5870,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6484,7 +5878,6 @@
       "leagueName": "Southern Football League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6493,7 +5886,6 @@
       "leagueName": "Kazakhstan Premier League",
       "country": "Kazakhstan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6502,7 +5894,6 @@
       "leagueName": "Ukrainian First League",
       "country": "Ukraine",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6511,7 +5902,6 @@
       "leagueName": "Liga III",
       "country": "Romania",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6520,7 +5910,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6529,7 +5918,6 @@
       "leagueName": "Erovnuli Liga",
       "country": "Georgia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6538,7 +5926,6 @@
       "leagueName": "Liga I",
       "country": "Romania",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6547,7 +5934,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6556,7 +5942,6 @@
       "leagueName": "Indian Super League",
       "country": "India",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6565,7 +5950,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6574,7 +5958,6 @@
       "leagueName": "Austrian Football Second League",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6583,7 +5966,6 @@
       "leagueName": "Russian Premier League",
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6592,7 +5974,6 @@
       "leagueName": "Erovnuli Liga 2",
       "country": "Georgia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6601,7 +5982,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6610,7 +5990,6 @@
       "leagueName": "Indian Super League",
       "country": "India",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6619,7 +5998,6 @@
       "leagueName": "Armenian Premier League",
       "country": "Armenia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6628,7 +6006,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6637,7 +6014,6 @@
       "leagueName": "Liga III",
       "country": "Romania",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6646,7 +6022,6 @@
       "leagueName": "Liga I",
       "country": "Romania",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6655,7 +6030,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6664,7 +6038,6 @@
       "leagueName": "Challenge League",
       "country": "Switzerland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6673,7 +6046,6 @@
       "leagueName": "Campeonato Brasileiro Série C",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6682,7 +6054,6 @@
       "leagueName": "Campeonato Catarinense",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6691,7 +6062,6 @@
       "leagueName": "First Macedonian Football League",
       "country": "North Macedonia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6700,7 +6070,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6709,7 +6078,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6718,7 +6086,6 @@
       "leagueName": "Premier League of Bosnia and Herzegovina",
       "country": "Bosnia and Herzegovina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6727,7 +6094,6 @@
       "leagueName": "Austrian Regional League",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6736,7 +6102,6 @@
       "leagueName": "Ligue 3",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6745,7 +6110,6 @@
       "leagueName": "USL League One",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6754,7 +6118,6 @@
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6763,7 +6126,6 @@
       "leagueName": "Botola Pro 1",
       "country": "Morocco",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6772,7 +6134,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6781,7 +6142,6 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6790,7 +6150,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6799,7 +6158,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6808,7 +6166,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6817,7 +6174,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6826,7 +6182,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6835,7 +6190,6 @@
       "leagueName": "Chinese Super League",
       "country": "People's Republic of China",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6844,7 +6198,6 @@
       "leagueName": "Campeonato Brasileiro Série B",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6853,7 +6206,6 @@
       "leagueName": "National League",
       "country": "South Korea",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6862,7 +6214,6 @@
       "leagueName": "Nemzeti Bajnokság I",
       "country": "Hungary",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6871,7 +6222,6 @@
       "leagueName": "Isthmian League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6880,7 +6230,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6889,7 +6238,6 @@
       "leagueName": "Allsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6898,7 +6246,6 @@
       "leagueName": null,
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6907,7 +6254,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6916,7 +6262,6 @@
       "leagueName": "Croatian Football League",
       "country": "Croatia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6925,7 +6270,6 @@
       "leagueName": "Croatian Football League",
       "country": "Croatia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6934,7 +6278,6 @@
       "leagueName": "Hong Kong Premier League",
       "country": "People's Republic of China",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6943,7 +6286,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6952,7 +6294,6 @@
       "leagueName": "Danish 1st Division",
       "country": "Denmark",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6961,7 +6302,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6970,7 +6310,6 @@
       "leagueName": "Scottish Championship",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6979,7 +6318,6 @@
       "leagueName": "Liberian Premier League",
       "country": "Liberia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6988,7 +6326,6 @@
       "leagueName": "TFF Third League",
       "country": "Turkey",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -6997,7 +6334,6 @@
       "leagueName": "K League 1",
       "country": "South Korea",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7006,7 +6342,6 @@
       "leagueName": "Malaysia Super League",
       "country": "Malaysia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7015,7 +6350,6 @@
       "leagueName": "Tunisian Ligue Professionnelle 1",
       "country": "Tunisia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7024,7 +6358,6 @@
       "leagueName": "USL League Two",
       "country": "Canada",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7033,7 +6366,6 @@
       "leagueName": "Belgian First Division B",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7042,7 +6374,6 @@
       "leagueName": "Girabola",
       "country": "Angola",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7051,7 +6382,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7060,7 +6390,6 @@
       "leagueName": "Nemzeti Bajnokság II",
       "country": "Hungary",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7069,7 +6398,6 @@
       "leagueName": "Hong Kong Premier League",
       "country": "Hong Kong",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7078,7 +6406,6 @@
       "leagueName": "Ekstraklasa",
       "country": "Poland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7087,7 +6414,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7096,7 +6422,6 @@
       "leagueName": "Ekstraklasa",
       "country": "Poland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7105,7 +6430,6 @@
       "leagueName": "Liga Portugal 2",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7114,7 +6438,6 @@
       "leagueName": "Segunda División B",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7123,7 +6446,6 @@
       "leagueName": "Women's Super League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7132,7 +6454,6 @@
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7141,7 +6462,6 @@
       "leagueName": "Danish Superliga",
       "country": "Denmark",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7150,7 +6470,6 @@
       "leagueName": "J3 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7159,7 +6478,6 @@
       "leagueName": "Algerian Ligue Professionnelle 1",
       "country": "Algeria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7168,7 +6486,6 @@
       "leagueName": "A-League Men",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7177,7 +6494,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7186,7 +6502,6 @@
       "leagueName": "Liberian Premier League",
       "country": "Liberia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7195,7 +6510,6 @@
       "leagueName": "Campeonato Brasileiro Série C",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7204,7 +6518,6 @@
       "leagueName": "Eliteserien",
       "country": "Norway",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7213,7 +6526,6 @@
       "leagueName": "Venezuelan Primera División",
       "country": "Venezuela",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7222,7 +6534,6 @@
       "leagueName": "2. Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7231,7 +6542,6 @@
       "leagueName": "Nemzeti Bajnokság I",
       "country": "Hungary",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7240,7 +6550,6 @@
       "leagueName": "Indian Super League",
       "country": "India",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7249,7 +6558,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7258,7 +6566,6 @@
       "leagueName": "Cosmopolitan Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7267,7 +6574,6 @@
       "leagueName": "Ligue 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7276,7 +6582,6 @@
       "leagueName": "Croatian Football League",
       "country": "Croatia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7285,7 +6590,6 @@
       "leagueName": "Croatian Football League",
       "country": "Croatia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7294,7 +6598,6 @@
       "leagueName": "Croatian Football League",
       "country": "Croatia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7303,7 +6606,6 @@
       "leagueName": "USL League One",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7312,7 +6614,6 @@
       "leagueName": "Chilean Primera División",
       "country": "Chile",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7321,7 +6622,6 @@
       "leagueName": "Campeonato Carioca Série B1",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7330,7 +6630,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7339,7 +6638,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7348,7 +6646,6 @@
       "leagueName": "Cypriot First Division",
       "country": "Cyprus",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7357,7 +6654,6 @@
       "leagueName": "Super League Greece",
       "country": "Greece",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7366,7 +6662,6 @@
       "leagueName": "Super League Greece",
       "country": "Greece",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7375,7 +6670,6 @@
       "leagueName": "Campeonato Paulista de Futebol",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7384,7 +6678,6 @@
       "leagueName": "Super League",
       "country": "Indonesia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7393,7 +6686,6 @@
       "leagueName": "EFL League One",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7402,7 +6694,6 @@
       "leagueName": "Russian Premier League",
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7411,7 +6702,6 @@
       "leagueName": "First Professional Football League",
       "country": "Bulgaria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7420,7 +6710,6 @@
       "leagueName": "First Professional Football League",
       "country": "Bulgaria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7429,7 +6718,6 @@
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7438,7 +6726,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7447,7 +6734,6 @@
       "leagueName": "Ekstraklasa",
       "country": "Poland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7456,7 +6742,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7465,7 +6750,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7474,7 +6758,6 @@
       "leagueName": "China League Two",
       "country": "People's Republic of China",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7483,7 +6766,6 @@
       "leagueName": "Liga MX",
       "country": "Mexico",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7492,7 +6774,6 @@
       "leagueName": "Championnat National 1",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7501,7 +6782,6 @@
       "leagueName": "Belgian First Division B",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7510,7 +6790,6 @@
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7519,7 +6798,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7528,7 +6806,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": true,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7537,7 +6814,6 @@
       "leagueName": "Campeonato Brasileiro Série B",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7546,7 +6822,6 @@
       "leagueName": "J2 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7555,7 +6830,6 @@
       "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7564,7 +6838,6 @@
       "leagueName": "Oberliga Westfalen",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7573,7 +6846,6 @@
       "leagueName": "Russian Premier League",
       "country": "Russia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7582,7 +6854,6 @@
       "leagueName": "Campeonato de Portugal",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7591,7 +6862,6 @@
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7600,7 +6870,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7609,7 +6878,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7618,7 +6886,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7627,7 +6894,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7636,7 +6902,6 @@
       "leagueName": "Serie D",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7645,7 +6910,6 @@
       "leagueName": "Campeonato Brasileiro Série D",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7654,7 +6918,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7663,7 +6926,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7672,7 +6934,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7681,7 +6942,6 @@
       "leagueName": "Tunisian Ligue Professionnelle 2",
       "country": "Tunisia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7690,7 +6950,6 @@
       "leagueName": "Frauen-Bundesliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7699,7 +6958,6 @@
       "leagueName": "League of Ireland Premier Division",
       "country": "Ireland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7708,7 +6966,6 @@
       "leagueName": "Chinese Super League",
       "country": "People's Republic of China",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7717,7 +6974,6 @@
       "leagueName": "Czech First League",
       "country": "Czech Republic",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7726,7 +6982,6 @@
       "leagueName": "Slovak First Football League",
       "country": "Czechoslovakia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7735,7 +6990,6 @@
       "leagueName": "Austrian Regional League",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7744,7 +6998,6 @@
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7753,7 +7006,6 @@
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7762,7 +7014,6 @@
       "leagueName": "Liga III",
       "country": "Romania",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7771,7 +7022,6 @@
       "leagueName": "Tunisian Ligue Professionnelle 1",
       "country": "Tunisia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7780,7 +7030,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7789,7 +7038,6 @@
       "leagueName": "Fußball-Regionalliga Südwest",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7798,7 +7046,6 @@
       "leagueName": "Regionalliga Salzburg",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7807,7 +7054,6 @@
       "leagueName": "Bundesliga",
       "country": "Austria",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7816,7 +7062,6 @@
       "leagueName": "Regionalliga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7825,7 +7070,6 @@
       "leagueName": "A-League Men",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7834,7 +7078,6 @@
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7843,7 +7086,6 @@
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7852,7 +7094,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7861,7 +7102,6 @@
       "leagueName": "Chinese Super League",
       "country": "People's Republic of China",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7870,7 +7110,6 @@
       "leagueName": "Elite Two",
       "country": "Cameroon",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7879,7 +7118,6 @@
       "leagueName": "National League",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7888,7 +7126,6 @@
       "leagueName": "Ligue 3",
       "country": "France",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7897,7 +7134,6 @@
       "leagueName": "Veikkausliiga",
       "country": "Finland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7906,7 +7142,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7915,7 +7150,6 @@
       "leagueName": "Superettan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7924,7 +7158,6 @@
       "leagueName": "Segunda Divisão",
       "country": "Portugal",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7933,7 +7166,6 @@
       "leagueName": "Serie C1",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7942,7 +7174,6 @@
       "leagueName": "Damallsvenskan",
       "country": "Sweden",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7951,7 +7182,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7960,7 +7190,6 @@
       "leagueName": "Eccellenza Tuscany",
       "country": "Italy",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7969,7 +7198,6 @@
       "leagueName": "Eliteserien",
       "country": "Norway",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7978,7 +7206,6 @@
       "leagueName": "USL W-League",
       "country": "Canada",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7987,7 +7214,6 @@
       "leagueName": "J1 League",
       "country": "Japan",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -7996,7 +7222,6 @@
       "leagueName": "3. Liga",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8005,7 +7230,6 @@
       "leagueName": "Regionalliga Nord",
       "country": "Germany",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8014,7 +7238,6 @@
       "leagueName": "Eerste Divisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8023,7 +7246,6 @@
       "leagueName": "Vrouwen Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8032,7 +7254,6 @@
       "leagueName": "Egyptian Premier League",
       "country": "Egypt",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8041,7 +7262,6 @@
       "leagueName": "North American Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8050,7 +7270,6 @@
       "leagueName": "National Women's Soccer League",
       "country": "United States",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8059,7 +7278,6 @@
       "leagueName": "League of Ireland First Division",
       "country": "Ireland",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8068,7 +7286,6 @@
       "leagueName": "National League South",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8077,7 +7294,6 @@
       "leagueName": "A-League Men",
       "country": "Australia",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8086,7 +7302,6 @@
       "leagueName": "National League South",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     },
     {
@@ -8095,7 +7310,6 @@
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
       "hasGuide": false,
-      "squadCount": 0,
       "legendName": null
     }
   ]

@@ -592,3 +592,29 @@
   .clubPickCard::after { font-size: 2.4rem; }
 }
 .portraitCredit { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.58rem; line-height: 1.4; }
+
+/* Flair daily board */
+.dailyBoardSection { max-width: 1280px; margin: 0 auto; padding: 2rem 1.2rem; }
+.dailyBoard { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.dailyCard { background: var(--paper); padding: 0.9rem; display: grid; gap: 0.25rem; text-decoration: none; align-content: start; min-height: 14rem; }
+.dailyCard > img { width: 100%; max-width: 7rem; aspect-ratio: 4/5; object-fit: cover; object-position: center top; border: 1px solid var(--line); }
+.dailyCard strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; line-height: 0.92; text-transform: uppercase; letter-spacing: -0.02em; }
+.dailyCard small { color: var(--muted); font-size: 0.66rem; line-height: 1.35; }
+.dailyCard p { margin: 0.2rem 0; color: var(--muted); font-size: 0.72rem; line-height: 1.45; }
+.dailyCard b { margin-top: auto; padding-top: 0.45rem; color: var(--red); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.dailyCardKicker { color: var(--red); font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.dailyVs { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.dailyVs i { color: var(--red); font-style: normal; }
+.dailyCardAccent { background: var(--ink); color: var(--paper); }
+.dailyCardAccent .dailyCardKicker { color: var(--lime); }
+.dailyCardAccent p, .dailyCardAccent small { color: #b9b2a3; }
+.dailyCardAccent b { color: var(--lime); }
+@media (max-width: 900px) { .dailyBoard { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .dailyBoard { grid-template-columns: 1fr; } }
+.shareStatus { font-size: 0.62rem; color: #9e988a; }
+.shareCard .shareStatus { color: #b9b2a3; }
+.feedback { position: relative; }
+.goalStamp { position: absolute; right: 0.7rem; top: 0.45rem; color: #4e701a; font-family: 'Barlow Condensed', sans-serif; font-size: 1.15rem; font-weight: 800; letter-spacing: 0.08em; transform: rotate(-7deg); animation: goalPop 420ms cubic-bezier(.2,1.4,.4,1) both; }
+@keyframes goalPop { from { opacity: 0; transform: scale(0.5) rotate(-16deg); } 70% { opacity: 1; transform: scale(1.18) rotate(-5deg); } to { opacity: 1; transform: scale(1) rotate(-7deg); } }
+.dailyBoard > .gameSide { background: var(--paper); }
+.dailyBoard .sideBlock { background: var(--paper); }

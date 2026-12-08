@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { getLayoutClub, getLayoutLeague, hasLayoutPlayer } from '../../lib/layoutIndex.js';
 import { recordPassport } from '../../lib/passport.js';
 import { Outlet, useLocation } from 'react-router-dom';
 import SiteHeader from './SiteHeader.jsx';
@@ -37,9 +36,14 @@ function PassportTracker() {
   const location = useLocation();
   useEffect(() => {
     const parts = location.pathname.split('/').filter(Boolean);
-    if (parts[0] === 'players' && parts[1] && hasLayoutPlayer(parts[1])) recordPassport('players', parts[1]);
-    if (parts[0] === 'clubs' && parts[1] && getLayoutClub(parts[1])) recordPassport('clubs', parts[1]);
-    if (parts[0] === 'leagues' && parts[1] && getLayoutLeague(parts[1])) recordPassport('leagues', parts[1]);
+    let alive = true;
+    import('../../lib/layoutIndex.js').then(({ getLayoutClub, getLayoutLeague, hasLayoutPlayer }) => {
+      if (!alive) return;
+      if (parts[0] === 'players' && parts[1] && hasLayoutPlayer(parts[1])) recordPassport('players', parts[1]);
+      if (parts[0] === 'clubs' && parts[1] && getLayoutClub(parts[1])) recordPassport('clubs', parts[1]);
+      if (parts[0] === 'leagues' && parts[1] && getLayoutLeague(parts[1])) recordPassport('leagues', parts[1]);
+    });
+    return () => { alive = false; };
   }, [location.pathname]);
   return null;
 }

@@ -3,7 +3,6 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import Wordmark from '../brand/Wordmark.jsx';
 import { lazy, Suspense } from 'react';
 import ClubMark from '../ui/ClubMark.jsx';
-import { getLayoutClub } from '../../lib/layoutIndex.js';
 import { getMyClubId } from '../../lib/myClub.js';
 import styles from '../../styles/layout.module.css';
 
@@ -23,13 +22,20 @@ export default function SiteHeader() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [myClubId, setMyClubId] = useState(() => getMyClubId());
+  const [myClub, setMyClub] = useState(null);
   const location = useLocation();
-  const myClub = myClubId ? getLayoutClub(myClubId) : null;
 
   useEffect(() => {
     setMenuOpen(false);
     setMyClubId(getMyClubId());
   }, [location.pathname]);
+
+  useEffect(() => {
+    if (!myClubId) { setMyClub(null); return undefined; }
+    let alive = true;
+    import('../../lib/layoutIndex.js').then(({ getLayoutClub }) => { if (alive) setMyClub(getLayoutClub(myClubId)); });
+    return () => { alive = false; };
+  }, [myClubId]);
 
   useEffect(() => {
     function onKeyDown(event) {
