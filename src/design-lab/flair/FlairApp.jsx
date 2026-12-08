@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import Seo from '../../components/layout/Seo.jsx';
 import ClubMark from '../../components/ui/ClubMark.jsx';
@@ -8,6 +8,7 @@ import useDesignLabReady from '../useDesignLabReady.js';
 import styles from './flair.module.css';
 
 const Players = lazy(() => import('./FlairPlayers.jsx'));
+const PlayerFileRoute = lazy(() => import('./FlairPlayerFile.jsx'));
 const Clubs = lazy(() => import('./FlairClubs.jsx'));
 const Arcade = lazy(() => import('./FlairArcade.jsx'));
 const Career = lazy(() => import('./FlairCareer.jsx'));
@@ -17,6 +18,9 @@ const TimeMachine = lazy(() => import('./FlairTimeMachine.jsx'));
 const HeadToHead = lazy(() => import('./FlairHeadToHead.jsx'));
 const Journey = lazy(() => import('./FlairJourney.jsx'));
 const Passport = lazy(() => import('./FlairPassport.jsx'));
+const Mystery = lazy(() => import('./FlairMystery.jsx'));
+const Daily = lazy(() => import('./FlairDaily.jsx'));
+const ClubMastery = lazy(() => import('./FlairClubMastery.jsx'));
 
 const NAV = [['Home', ''], ['Players', 'players'], ['Clubs', 'clubs'], ['Leagues', 'leagues'], ['Arcade', 'arcade'], ['Time Machine', 'time-machine'], ['Head to Head', 'head-to-head'], ['Journey', 'journey'], ['Passport', 'passport'], ['My Club', 'my-club']];
 
@@ -29,15 +33,29 @@ function useView() {
 }
 
 function Nav({ view }) {
-  return <header className={styles.nav}><Link to="/design-lab/flair" className={styles.brand}><span className={styles.brandMark}>FC</span><span>FootyCompass<small>Flair</small></span></Link><nav aria-label="Flair navigation">{NAV.map(([label, href]) => <Link key={label} to={`/design-lab/flair${href ? `/${href}` : ''}`} className={view === (href || 'home') ? styles.navActive : ''}>{label}</Link>)}</nav><Link to="/design-lab/review" className={styles.reviewLink}>Review hub ↗</Link></header>;
+  const [open, setOpen] = useState(false);
+  const { pathname } = useLocation();
+  useEffect(() => { setOpen(false); }, [pathname]);
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKeyDown = (event) => { if (event.key === 'Escape') setOpen(false); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [open]);
+  return <header className={styles.nav}>
+    <Link to="/design-lab/flair" className={styles.brand}><span className={styles.brandMark}>FC</span><span>FootyCompass<small>Flair</small></span></Link>
+    <button type="button" className={`${styles.navToggle} ${open ? styles.navToggleOpen : ''}`} aria-expanded={open} aria-controls="flair-navigation" onClick={() => setOpen((value) => !value)}><span className="sr-only">{open ? 'Close Flair menu' : 'Open Flair menu'}</span><b aria-hidden="true" /><b aria-hidden="true" /><b aria-hidden="true" /></button>
+    <nav id="flair-navigation" aria-label="Flair navigation" className={open ? styles.navOpen : ''}>{NAV.map(([label, href]) => <Link key={label} to={`/design-lab/flair${href ? `/${href}` : ''}`} className={view === (href || 'home') || (view === 'player' && href === 'players') ? styles.navActive : ''}>{label}</Link>)}<Link to="/design-lab/review" className={styles.navReview}>Review hub ↗</Link><Link to="/" className={styles.navProduction}>Production site ↗</Link></nav>
+    <Link to="/" className={styles.exitLink}>Production site ↗</Link>
+  </header>;
 }
 
 function Home() {
   return <>
     <section className={styles.hero}>
       <div className={styles.heroImage}><picture><source srcSet="/images/stadiums/camp-nou-aerial-480.webp 480w, /images/stadiums/camp-nou-aerial.webp 760w" sizes="100vw" type="image/webp" /><img src="/images/stadiums/camp-nou-aerial.jpg" alt="Aerial view of Camp Nou" width="760" height="570" loading="eager" fetchPriority="high" decoding="async" /></picture></div>
-      <div className={styles.heroCopy}><span className={styles.kicker}>FootyCompass Flair · a working experiment</span><h1>Football<br /><em>played loud.</em></h1><p>Real careers, real clubs, real noise. The whole archive, the arcade and the clubhouse — no invented ratings, no account.</p><div className={styles.heroActions}><Link to="/design-lab/flair/players">Enter the player atlas →</Link><Link to="/design-lab/flair/arcade">Play the arcade</Link></div><div className={styles.heroStats}><div><strong>{home.counts.players.toLocaleString('en-GB')}</strong><span>careers</span></div><div><strong>{home.counts.clubs}</strong><span>clubs</span></div><div><strong>05</strong><span>games</span></div></div></div>
-      <Link to={`/design-lab/flair/players?id=${home.featuredPlayers[0]?.id || 'lionel-messi'}`} className={styles.heroPoster}><span className={styles.posterNumber}>09</span><img src={home.featuredPlayers[0]?.portrait || '/images/stadiums/camp-nou-aerial.webp'} alt={home.featuredPlayers[0]?.name || 'Football player'} width="400" height="500" loading="eager" fetchPriority="high" decoding="async" /><div><span>Record in focus</span><strong>{home.featuredPlayers[0]?.name || 'Lionel Messi'}</strong><small>{home.featuredPlayers[0]?.nationality} · {home.featuredPlayers[0]?.careerGoals ?? '—'} career goals</small></div></Link>
+      <div className={styles.heroCopy}><span className={styles.kicker}>FootyCompass Flair · public beta</span><h1>Football<br /><em>played loud.</em></h1><p>Real careers, real clubs, real noise. The whole archive, the arcade and the clubhouse — no invented ratings, no account.</p><div className={styles.heroActions}><Link to="/design-lab/flair/players">Enter the player atlas →</Link><Link to="/design-lab/flair/arcade">Play the arcade</Link></div><div className={styles.heroStats}><div><strong>{home.counts.players.toLocaleString('en-GB')}</strong><span>careers</span></div><div><strong>{home.counts.clubs}</strong><span>clubs</span></div><div><strong>05</strong><span>games</span></div></div></div>
+      <Link to={`/design-lab/flair/player?id=${home.featuredPlayers[0]?.id || 'lionel-messi'}`} className={styles.heroPoster}><span className={styles.posterNumber}>09</span><img src={home.featuredPlayers[0]?.portrait || '/images/stadiums/camp-nou-aerial.webp'} alt={home.featuredPlayers[0]?.name || 'Football player'} width="400" height="500" loading="eager" fetchPriority="high" decoding="async" /><div><span>Record in focus</span><strong>{home.featuredPlayers[0]?.name || 'Lionel Messi'}</strong><small>{home.featuredPlayers[0]?.nationality} · {home.featuredPlayers[0]?.careerGoals ?? '—'} career goals</small></div></Link>
     </section>
     <section className={styles.ticker}><span>On the record</span>{home.topPlayers.slice(0, 3).map((player) => <b key={player.id}>{player.name} · {player.honoursCount} honours</b>)}<Link to="/design-lab/flair/players">All careers →</Link></section>
     <section className={styles.threeWay}><Link to="/design-lab/flair/players" className={styles.wayCard}><span>01</span><strong>The player atlas</strong><p>Every core career, every portrait, every club path and the people who shared a dressing room.</p><b>Open →</b></Link><Link to="/design-lab/flair/clubs" className={styles.wayCard}><span>02</span><strong>The club file</strong><p>Every routable club: identity, legends, seasons, honours and the way in.</p><b>Open →</b></Link><Link to="/design-lab/flair/arcade" className={styles.wayCard}><span>03</span><strong>The arcade</strong><p>Career Challenge, Connection Five, Club Mastery, Mystery and the Daily.</p><b>Play →</b></Link></section>
@@ -49,8 +67,9 @@ export default function FlairApp() {
   useDesignLabReady();
   const { view, id } = useView();
   const titles = {
-    home: ['FootyCompass Flair — football played loud', 'A working Football Flair experiment: the whole player and club universe, Career Challenge, My Club and XI builder.'],
+    home: ['FootyCompass Flair — football played loud', 'The public-beta Flair experience: the whole player and club universe, five games, My Club and the XI builder.'],
     players: [id ? 'Flair player file' : 'Flair Player Atlas — every career', 'The complete player atlas with portraits, career paths, clubs and related players.'],
+    player: ['Flair player file — the full sourced record', 'A sourced player profile with statistics, international totals, honours, chronology and biography.'],
     clubs: [id ? 'Flair club file' : 'Flair Club Files — the football universe', 'Routable clubs with identity, legends, seasons, honours and supporter guides.'],
     arcade: ['Flair Arcade — play the record', 'Five football games built from the real FootyCompass record.'],
     connections: ['Flair Connection Five — two careers, one bridge', 'A visual five-round connection game using validated teammate overlaps.'],
@@ -60,9 +79,12 @@ export default function FlairApp() {
     journey: ['Flair Football Journey — one career, every stop', 'A visual chronology of documented club spells.'],
     passport: ['Flair Football Passport — local discoveries', 'Local milestones for players, clubs and games. No account.'],
     career: ['Flair Career Challenge — five progressive careers', 'A five-round career guessing game with club reveals, score decisions and player debriefs.'],
+    mystery: ['Flair Mystery Player — reveal the career', 'A progressive clue game built from sourced careers, with hints, scoring and local streaks.'],
+    daily: ['Flair Daily Challenge — five questions, one UTC date', 'A shared five-question football challenge with explanations, streaks and a spoiler-free share grid.'],
+    'club-mastery': ['Flair Club Mastery — three levels, one club', 'A three-level club quiz built from documented players, honours, stadiums and history.'],
     'my-club': ['Flair My Club — a local football clubhouse', 'Pick a club for legends, guide, history, games and XI building.'],
     xi: ['Flair XI — a working tactics board', 'Pick a formation and eleven real footballers on a working pitch.'],
   };
   const [title, description] = titles[view] || titles.home;
-  return <div className={styles.page}><Seo title={title} description={description} path={`/design-lab/flair${view === 'home' ? '' : `/${view}`}`} noindex /><Nav view={view} /><main><Suspense fallback={<div className={styles.loading}>Loading the football universe…</div>}>{view === 'players' ? <Players /> : view === 'clubs' ? <Clubs /> : view === 'arcade' ? <Arcade view="arcade" /> : view === 'connections' ? <Connection /> : view === 'leagues' ? <Leagues /> : view === 'time-machine' ? <TimeMachine /> : view === 'head-to-head' ? <HeadToHead /> : view === 'journey' ? <Journey /> : view === 'passport' ? <Passport /> : view === 'career' ? <Career /> : view === 'my-club' ? <Arcade view="my-club" /> : view === 'xi' ? <Arcade view="xi" /> : <Home />}</Suspense></main><footer className={styles.footer}><span>FootyCompass Flair · isolated working experiment</span><span>Real record · no invented ratings</span><Link to="/design-lab/review">Review hub ↗</Link></footer></div>;
+  return <div className={styles.page}><Seo title={title} description={description} path={`/design-lab/flair${view === 'home' ? '' : `/${view}`}`} noindex /><Nav view={view} /><main><Suspense fallback={<div className={styles.loading}>Loading the football universe…</div>}>{view === 'players' ? <Players /> : view === 'player' ? <PlayerFileRoute /> : view === 'clubs' ? <Clubs /> : view === 'arcade' ? <Arcade view="arcade" /> : view === 'connections' ? <Connection /> : view === 'leagues' ? <Leagues /> : view === 'time-machine' ? <TimeMachine /> : view === 'head-to-head' ? <HeadToHead /> : view === 'journey' ? <Journey /> : view === 'passport' ? <Passport /> : view === 'career' ? <Career /> : view === 'mystery' ? <Mystery /> : view === 'daily' ? <Daily /> : view === 'club-mastery' ? <ClubMastery /> : view === 'my-club' ? <Arcade view="my-club" /> : view === 'xi' ? <Arcade view="xi" /> : <Home />}</Suspense></main><footer className={styles.footer}><span>FootyCompass Flair · public beta · noindex while under review</span><span>Real record · no invented ratings</span><Link to="/design-lab/review">Review hub ↗</Link></footer></div>;
 }

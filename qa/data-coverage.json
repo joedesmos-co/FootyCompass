@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:25:27.400Z",
+  "generatedAt": "2026-12-07T23:50:08.890Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -9,67 +9,47 @@
     "playerCareerTotalPlayers": 1,
     "playerInternationalStats": 1,
     "clubProfilesWithStadiumPhoto": 1,
-    "clubSeasonRecords": 130,
-    "clubSeasonClubs": 130,
-    "clubSeasonMatches": 30515,
-    "clubProfilesWithSeasonRecords": 118,
+    "clubSeasonRecords": 423,
+    "clubSeasonClubs": 423,
+    "clubSeasonMatches": 127016,
+    "clubProfilesWithSeasonRecords": 358,
     "clubAllTimeRecords": 0,
     "fanGuides": 10,
     "officialCrests": 0
   },
   "after": {
-    "players": 1176,
-    "clubProfiles": 164,
+    "players": 1617,
+    "clubProfiles": 771,
     "leagues": 12,
-    "playerPortraits": 897,
-    "portraitCoveragePct": 76.3,
-    "playerSeasonStatPlayers": 984,
-    "playerCareerTotalPlayers": 984,
-    "playerInternationalStats": 602,
-    "seasonRows": 12734,
-    "clubProfilesWithStadiumPhoto": 53,
+    "playerPortraits": 1226,
+    "portraitCoveragePct": 75.8,
+    "playerSeasonStatPlayers": 1402,
+    "playerCareerTotalPlayers": 1402,
+    "playerInternationalStats": 693,
+    "seasonRows": 16113,
+    "clubProfilesWithStadiumPhoto": 79,
     "stadiumPhotosAccepted": 79,
-    "clubSeasonRecords": 130,
-    "clubSeasonClubs": 130,
-    "clubSeasonMatches": 30515,
-    "clubProfilesWithSeasonRecords": 118,
+    "clubSeasonRecords": 423,
+    "clubSeasonClubs": 423,
+    "clubSeasonMatches": 127016,
+    "clubProfilesWithSeasonRecords": 358,
     "clubAllTimeRecords": 0,
-    "fanGuides": 40,
+    "fanGuides": 177,
     "officialCrests": 0
   },
   "identityAndCareer": {
-    "playersWithQid": 1176,
-    "playersWithBirthDate": 1176,
-    "playersWithBirthPlace": 1164,
-    "playersWithHeight": 1151,
-    "playersWithNationality": 1171,
-    "playersWithDatedSpells": 1054,
-    "documentedSpells": 5036,
+    "playersWithQid": 1617,
+    "playersWithBirthDate": 1617,
+    "playersWithBirthPlace": 1601,
+    "playersWithHeight": 1528,
+    "playersWithNationality": 1617,
+    "playersWithDatedSpells": 1617,
+    "documentedSpells": 6578,
     "playersWithHonours": 218,
     "playersWithoutPortrait": [
       {
-        "id": "kevin-de-bruyne",
-        "name": "Kevin De Bruyne"
-      },
-      {
-        "id": "hernan-crespo",
-        "name": "Hernán Crespo"
-      },
-      {
-        "id": "mapi-leon",
-        "name": "Mapi León"
-      },
-      {
-        "id": "kenan-yildiz",
-        "name": "Kenan Yıldız"
-      },
-      {
         "id": "michel-platini",
         "name": "Michel Platini"
-      },
-      {
-        "id": "aaron-anselmino",
-        "name": "Aaron Anselmino"
       },
       {
         "id": "aaron-escandell",
@@ -80,10 +60,6 @@
         "name": "Abdón Prats"
       },
       {
-        "id": "abdukodir-khusanov",
-        "name": "Abdukodir Khusanov"
-      },
-      {
         "id": "abdul-mumin",
         "name": "Abdul Mumin"
       },
@@ -92,16 +68,8 @@
         "name": "Aitor Fraga"
       },
       {
-        "id": "aladji-bamba",
-        "name": "Aladji Bamba"
-      },
-      {
         "id": "alberto-risco",
         "name": "Alberto Risco"
-      },
-      {
-        "id": "alessandro-longoni",
-        "name": "Alessandro Longoni"
       },
       {
         "id": "alex-marchal",
@@ -116,10 +84,6 @@
         "name": "Álvaro Núñez"
       },
       {
-        "id": "alvaro-rodriguez",
-        "name": "Álvaro Rodríguez"
-      },
-      {
         "id": "ameen-al-dakhil",
         "name": "Ameen Al-Dakhil"
       },
@@ -130,14 +94,6 @@
       {
         "id": "axel-tape",
         "name": "Axel Tape"
-      },
-      {
-        "id": "ayden-heaven",
-        "name": "Ayden Heaven"
-      },
-      {
-        "id": "bart-verbruggen",
-        "name": "Bart Verbruggen"
       },
       {
         "id": "bryan-zaragoza",
@@ -168,10 +124,6 @@
         "name": "Dani Díaz"
       },
       {
-        "id": "daniel-james",
-        "name": "Daniel James"
-      },
-      {
         "id": "daniel-pinter",
         "name": "Daniel Pinter"
       },
@@ -190,10 +142,6 @@
       {
         "id": "edu-exposito",
         "name": "Edu Expósito"
-      },
-      {
-        "id": "emerson-palmieri",
-        "name": "Emerson Palmieri"
       },
       {
         "id": "ermedin-demirovic",
@@ -216,10 +164,6 @@
         "name": "Fricio Caicedo"
       },
       {
-        "id": "george-hemmings",
-        "name": "George Hemmings"
-      },
-      {
         "id": "geovany-quenda",
         "name": "Geovany Quenda"
       },
@@ -238,14 +182,6 @@
       {
         "id": "gorka-carrera",
         "name": "Gorka Carrera"
-      },
-      {
-        "id": "guglielmo-vicario",
-        "name": "Guglielmo Vicario"
-      },
-      {
-        "id": "hector-fort",
-        "name": "Héctor Fort"
       },
       {
         "id": "honest-ahanor",
@@ -284,24 +220,8 @@
         "name": "Jean-Mattéo Bahoya"
       },
       {
-        "id": "jeff-chabot",
-        "name": "Jeff Chabot"
-      },
-      {
         "id": "jeff-ekhator",
         "name": "Jeff Ekhator"
-      },
-      {
-        "id": "jeremy-toljan",
-        "name": "Jeremy Toljan"
-      },
-      {
-        "id": "joao-pedro",
-        "name": "João Pedro"
-      },
-      {
-        "id": "joe-rodon",
-        "name": "Joe Rodon"
       },
       {
         "id": "jofre-carreras",
@@ -312,40 +232,16 @@
         "name": "Johan Manzambi"
       },
       {
-        "id": "johan-mojica",
-        "name": "Johan Mojica"
-      },
-      {
-        "id": "jon-ander-olasagasti",
-        "name": "Jon Ander Olasagasti"
-      },
-      {
         "id": "jon-gorrotxategi",
         "name": "Jon Gorrotxategi"
-      },
-      {
-        "id": "jon-guridi",
-        "name": "Jon Guridi"
-      },
-      {
-        "id": "jonas-hofmann",
-        "name": "Jonas Hofmann"
       },
       {
         "id": "jonathan-burkardt",
         "name": "Jonathan Burkardt"
       },
       {
-        "id": "jonathan-clauss",
-        "name": "Jonathan Clauss"
-      },
-      {
         "id": "jones-el-abdellaoui",
         "name": "Jones El-Abdellaoui"
-      },
-      {
-        "id": "jorrel-hato",
-        "name": "Jorrel Hato"
       },
       {
         "id": "josh-acheampong",
@@ -368,40 +264,12 @@
         "name": "Kaden Braithwaite"
       },
       {
-        "id": "kaoru-mitoma",
-        "name": "Kaoru Mitoma"
-      },
-      {
         "id": "kennet-eichhorn",
         "name": "Kennet Eichhorn"
       },
       {
-        "id": "keyliane-abdallah",
-        "name": "Keyliane Abdallah"
-      },
-      {
-        "id": "kiernan-dewsbury-hall",
-        "name": "Kiernan Dewsbury-Hall"
-      },
-      {
-        "id": "kiko-femenia",
-        "name": "Kiko Femenía"
-      },
-      {
-        "id": "ko-itakura",
-        "name": "Kō Itakura"
-      },
-      {
         "id": "lennart-karl",
         "name": "Lennart Karl"
-      },
-      {
-        "id": "lewis-miley",
-        "name": "Lewis Miley"
-      },
-      {
-        "id": "lilian-brassier",
-        "name": "Lilian Brassier"
       },
       {
         "id": "lorenzo-torriani",
@@ -414,18 +282,6 @@
       {
         "id": "luca-zidane",
         "name": "Luca Zidane"
-      },
-      {
-        "id": "lucas-vazquez",
-        "name": "Lucas Vázquez"
-      },
-      {
-        "id": "ludovic-blas",
-        "name": "Ludovic Blas"
-      },
-      {
-        "id": "lukas-hradecky",
-        "name": "Lukas Hradecky"
       },
       {
         "id": "lukas-ullrich",
@@ -442,18 +298,6 @@
       {
         "id": "manu-morlanes",
         "name": "Manu Morlanes"
-      },
-      {
-        "id": "manuel-locatelli",
-        "name": "Manuel Locatelli"
-      },
-      {
-        "id": "manuel-ugarte",
-        "name": "Manuel Ugarte"
-      },
-      {
-        "id": "marcao",
-        "name": "Marcão"
       },
       {
         "id": "marco-bizot",
@@ -476,44 +320,12 @@
         "name": "Miguel Gutiérrez"
       },
       {
-        "id": "mitchell-weiser",
-        "name": "Mitchell Weiser"
-      },
-      {
         "id": "moritz-nicolas",
         "name": "Moritz Nicolas"
       },
       {
-        "id": "nabil-bentaleb",
-        "name": "Nabil Bentaleb"
-      },
-      {
-        "id": "nathan-tella",
-        "name": "Nathan Tella"
-      },
-      {
-        "id": "nemanja-gudelj",
-        "name": "Nemanja Gudelj"
-      },
-      {
-        "id": "nick-pope",
-        "name": "Nick Pope"
-      },
-      {
-        "id": "niclas-fullkrug",
-        "name": "Niclas Füllkrug"
-      },
-      {
         "id": "nico-elvedi",
         "name": "Nico Elvedi"
-      },
-      {
-        "id": "nikola-katic",
-        "name": "Nikola Katić"
-      },
-      {
-        "id": "nikola-milenkovic",
-        "name": "Nikola Milenković"
       },
       {
         "id": "noah-codjo-evora",
@@ -532,16 +344,8 @@
         "name": "Orri Óskarsson"
       },
       {
-        "id": "ozan-kabak",
-        "name": "Ozan Kabak"
-      },
-      {
         "id": "pablo-barrios",
         "name": "Pablo Barrios"
-      },
-      {
-        "id": "pascal-struijk",
-        "name": "Pascal Struijk"
       },
       {
         "id": "paul-erevbenagie",
@@ -576,20 +380,8 @@
         "name": "Ramón Terrats"
       },
       {
-        "id": "raul-de-tomas",
-        "name": "Raúl de Tomás"
-      },
-      {
         "id": "rayane-belaid",
         "name": "Rayane Belaid"
-      },
-      {
-        "id": "riccardo-calafiori",
-        "name": "Riccardo Calafiori"
-      },
-      {
-        "id": "rico-henry",
-        "name": "Rico Henry"
       },
       {
         "id": "robin-koch",
@@ -608,10 +400,6 @@
         "name": "Safouane Benzahra"
       },
       {
-        "id": "samuel-chukwueze",
-        "name": "Samuel Chukwueze"
-      },
-      {
         "id": "sean-dulic",
         "name": "Sean Dulic"
       },
@@ -620,36 +408,12 @@
         "name": "Sergi Cardona"
       },
       {
-        "id": "serhou-guirassy",
-        "name": "Serhou Guirassy"
-      },
-      {
         "id": "stole-dimitrievski",
         "name": "Stole Dimitrievski"
       },
       {
-        "id": "sven-ulreich",
-        "name": "Sven Ulreich"
-      },
-      {
-        "id": "teddy-boulhendi",
-        "name": "Teddy Boulhendi"
-      },
-      {
         "id": "thiago-pitarch",
         "name": "Thiago Pitarch"
-      },
-      {
-        "id": "thierno-barry",
-        "name": "Thierno Barry"
-      },
-      {
-        "id": "timothy-chandler",
-        "name": "Timothy Chandler"
-      },
-      {
-        "id": "tobias-sippel",
-        "name": "Tobias Sippel"
       },
       {
         "id": "tom-bischof",
@@ -668,10 +432,6 @@
         "name": "Unai Hernández"
       },
       {
-        "id": "unai-marrero",
-        "name": "Unai Marrero"
-      },
-      {
         "id": "unai-nunez",
         "name": "Unai Núñez"
       },
@@ -680,36 +440,12 @@
         "name": "Unax del Cura"
       },
       {
-        "id": "vitaly-janelt",
-        "name": "Vitaly Janelt"
-      },
-      {
-        "id": "vladyslav-vanat",
-        "name": "Vladyslav Vanat"
-      },
-      {
         "id": "xavi-espart",
         "name": "Xavi Espart"
       },
       {
-        "id": "yankuba-minteh",
-        "name": "Yankuba Minteh"
-      },
-      {
-        "id": "aaron-hickey",
-        "name": "Aaron Hickey"
-      },
-      {
-        "id": "abdel-abqar",
-        "name": "Abdel Abqar"
-      },
-      {
         "id": "abdoulaye-faye",
         "name": "Abdoulaye Faye"
-      },
-      {
-        "id": "abel-ruiz",
-        "name": "Abel Ruiz"
       },
       {
         "id": "aitor-ruibal",
@@ -720,28 +456,12 @@
         "name": "Aleix Febas"
       },
       {
-        "id": "alemao",
-        "name": "Alemão"
-      },
-      {
         "id": "alex-millan",
         "name": "Álex Millán"
       },
       {
-        "id": "alex-palmer",
-        "name": "Alex Palmer"
-      },
-      {
-        "id": "aliou-dieng",
-        "name": "Aliou Dieng"
-      },
-      {
         "id": "alvaro-cortes",
         "name": "Álvaro Cortés"
-      },
-      {
-        "id": "andoni-gorosabel",
-        "name": "Andoni Gorosabel"
       },
       {
         "id": "angel-arcos",
@@ -752,10 +472,6 @@
         "name": "Anis Mehmeti"
       },
       {
-        "id": "antoni-milambo",
-        "name": "Antoni Milambo"
-      },
-      {
         "id": "antoniu-roca",
         "name": "Antoniu Roca"
       },
@@ -764,40 +480,8 @@
         "name": "Arnau Martínez"
       },
       {
-        "id": "azor-matusiwa",
-        "name": "Azor Matusiwa"
-      },
-      {
-        "id": "bafode-diakite",
-        "name": "Bafodé Diakité"
-      },
-      {
-        "id": "ben-wilson",
-        "name": "Ben Wilson"
-      },
-      {
-        "id": "brennan-johnson",
-        "name": "Brennan Johnson"
-      },
-      {
-        "id": "chidera-ejuke",
-        "name": "Chidera Ejuke"
-      },
-      {
-        "id": "christian-walton",
-        "name": "Christian Walton"
-      },
-      {
         "id": "costinha",
         "name": "Costinha"
-      },
-      {
-        "id": "daizen-maeda",
-        "name": "Daizen Maeda"
-      },
-      {
-        "id": "dan-bentley",
-        "name": "Dan Bentley"
       },
       {
         "id": "dani-raba",
@@ -806,22 +490,6 @@
       {
         "id": "dani-villahermosa",
         "name": "Dani Villahermosa"
-      },
-      {
-        "id": "dara-o-shea",
-        "name": "Dara O'Shea"
-      },
-      {
-        "id": "david-button",
-        "name": "David Button"
-      },
-      {
-        "id": "david-hancko",
-        "name": "Dávid Hancko"
-      },
-      {
-        "id": "diego-conde",
-        "name": "Diego Conde"
       },
       {
         "id": "edward-cedeno",
@@ -840,10 +508,6 @@
         "name": "Ephron Mason-Clark"
       },
       {
-        "id": "ethan-pinnock",
-        "name": "Ethan Pinnock"
-      },
-      {
         "id": "filip-ugrinic",
         "name": "Filip Ugrinic"
       },
@@ -856,32 +520,12 @@
         "name": "Francho Serrano"
       },
       {
-        "id": "frank-onyeka",
-        "name": "Frank Onyeka"
-      },
-      {
-        "id": "gustavo-hamer",
-        "name": "Gustavo Hamer"
-      },
-      {
-        "id": "hidemasa-morita",
-        "name": "Hidemasa Morita"
-      },
-      {
         "id": "hugo-duro",
         "name": "Hugo Duro"
       },
       {
-        "id": "hugo-sotelo",
-        "name": "Hugo Sotelo"
-      },
-      {
         "id": "ibai-aguirre",
         "name": "Ibai Aguirre"
-      },
-      {
-        "id": "ignasi-miquel",
-        "name": "Ignasi Miquel"
       },
       {
         "id": "ivan-azon",
@@ -892,44 +536,8 @@
         "name": "Iván Jaime"
       },
       {
-        "id": "jack-clarke",
-        "name": "Jack Clarke"
-      },
-      {
-        "id": "jack-taylor",
-        "name": "Jack Taylor"
-      },
-      {
-        "id": "jaden-philogene",
-        "name": "Jaden Philogene"
-      },
-      {
-        "id": "james-hill",
-        "name": "James Hill"
-      },
-      {
-        "id": "jay-dasilva",
-        "name": "Jay Dasilva"
-      },
-      {
         "id": "jefte-betancor",
         "name": "Jefté Betancor"
-      },
-      {
-        "id": "john-egan",
-        "name": "John Egan"
-      },
-      {
-        "id": "jon-aramburu",
-        "name": "Jon Aramburu"
-      },
-      {
-        "id": "jon-martin",
-        "name": "Jon Martín"
-      },
-      {
-        "id": "jon-pacheco",
-        "name": "Jon Pacheco"
       },
       {
         "id": "jose-manuel-arias-copete",
@@ -940,32 +548,8 @@
         "name": "Julián Araujo"
       },
       {
-        "id": "junior-firpo",
-        "name": "Junior Firpo"
-      },
-      {
-        "id": "kaine-kesler-hayden",
-        "name": "Kaine Kesler-Hayden"
-      },
-      {
         "id": "kazunari-kita",
         "name": "Kazunari Kita"
-      },
-      {
-        "id": "kjell-scherpen",
-        "name": "Kjell Scherpen"
-      },
-      {
-        "id": "leif-davis",
-        "name": "Leif Davis"
-      },
-      {
-        "id": "lucien-agoume",
-        "name": "Lucien Agoumé"
-      },
-      {
-        "id": "luke-o-nien",
-        "name": "Luke O'Nien"
       },
       {
         "id": "malick-yalcouye",
@@ -984,32 +568,8 @@
         "name": "Marash Kumbulla"
       },
       {
-        "id": "marcelino-nunez",
-        "name": "Marcelino Núñez"
-      },
-      {
-        "id": "marcus-bettinelli",
-        "name": "Marcus Bettinelli"
-      },
-      {
-        "id": "marcus-tavernier",
-        "name": "Marcus Tavernier"
-      },
-      {
-        "id": "mark-travers",
-        "name": "Mark Travers"
-      },
-      {
         "id": "mateu-morey",
         "name": "Mateu Morey"
-      },
-      {
-        "id": "matt-targett",
-        "name": "Matt Targett"
-      },
-      {
-        "id": "max-aarons",
-        "name": "Max Aarons"
       },
       {
         "id": "miguel-atienza",
@@ -1024,14 +584,6 @@
         "name": "Milan van Ewijk"
       },
       {
-        "id": "mouctar-diakhaby",
-        "name": "Mouctar Diakhaby"
-      },
-      {
-        "id": "nathan-collins",
-        "name": "Nathan Collins"
-      },
-      {
         "id": "nicholas-opoku",
         "name": "Nicholas Opoku"
       },
@@ -1040,52 +592,20 @@
         "name": "Nicolás Domínguez"
       },
       {
-        "id": "nicolo-savona",
-        "name": "Nicolò Savona"
-      },
-      {
-        "id": "noah-sadiki",
-        "name": "Noah Sadiki"
-      },
-      {
         "id": "obed-vargas",
         "name": "Obed Vargas"
-      },
-      {
-        "id": "orel-mangala",
-        "name": "Orel Mangala"
-      },
-      {
-        "id": "pablo-fornals",
-        "name": "Pablo Fornals"
-      },
-      {
-        "id": "pablo-maffeo",
-        "name": "Pablo Maffeo"
       },
       {
         "id": "patrick-soko",
         "name": "Patrick Soko"
       },
       {
-        "id": "paulo-gazzaniga",
-        "name": "Paulo Gazzaniga"
-      },
-      {
         "id": "pepelu",
         "name": "Pepelu"
       },
       {
-        "id": "portu",
-        "name": "Portu"
-      },
-      {
         "id": "randy-nteka",
         "name": "Randy Nteka"
-      },
-      {
-        "id": "rayan-ait-nouri",
-        "name": "Rayan Aït-Nouri"
       },
       {
         "id": "roger-brugue",
@@ -1096,14 +616,6 @@
         "name": "Romaine Mundle"
       },
       {
-        "id": "ruben-pena",
-        "name": "Rubén Peña"
-      },
-      {
-        "id": "sandro-ramirez",
-        "name": "Sandro Ramírez"
-      },
-      {
         "id": "santi-comesana",
         "name": "Santi Comesaña"
       },
@@ -1112,36 +624,12 @@
         "name": "Santiago Mouriño"
       },
       {
-        "id": "sebastian-caceres",
-        "name": "Sebastián Cáceres"
-      },
-      {
-        "id": "sepp-van-den-berg",
-        "name": "Sepp van den Berg"
-      },
-      {
         "id": "taisei-miyashiro",
         "name": "Taisei Miyashiro"
       },
       {
         "id": "tom-king",
         "name": "Tom King"
-      },
-      {
-        "id": "walter-benitez",
-        "name": "Walter Benítez"
-      },
-      {
-        "id": "williot-swedberg",
-        "name": "Williot Swedberg"
-      },
-      {
-        "id": "wilson-isidor",
-        "name": "Wilson Isidor"
-      },
-      {
-        "id": "yann-gboho",
-        "name": "Yann Gboho"
       },
       {
         "id": "zadok-yohanna",
@@ -1156,59 +644,1082 @@
         "name": "Zavier Gozo"
       },
       {
-        "id": "zian-flemming",
-        "name": "Zian Flemming"
+        "id": "marli-salmon",
+        "name": "Marli Salmon"
       },
       {
-        "id": "zito-luvumbo",
-        "name": "Zito Luvumbo"
+        "id": "james-wright",
+        "name": "James Wright"
+      },
+      {
+        "id": "modou-keba-cisse",
+        "name": "Modou Kéba Cissé"
+      },
+      {
+        "id": "alysson",
+        "name": "Alysson"
+      },
+      {
+        "id": "benjamin-fredrick",
+        "name": "Benjamin Fredrick"
+      },
+      {
+        "id": "kaye-furo",
+        "name": "Kaye Furo"
+      },
+      {
+        "id": "steven-hall",
+        "name": "Steven Hall"
+      },
+      {
+        "id": "nehemiah-oriola",
+        "name": "Nehemiah Oriola"
+      },
+      {
+        "id": "gabriel-slonina",
+        "name": "Gabriel Slonina"
+      },
+      {
+        "id": "reggie-watson",
+        "name": "Reggie Watson"
+      },
+      {
+        "id": "mahdi-nicoll-jazuli",
+        "name": "Mahdi Nicoll-Jazuli"
+      },
+      {
+        "id": "carl-rushworth",
+        "name": "Carl Rushworth"
+      },
+      {
+        "id": "aurele-amenda",
+        "name": "Aurèle Amenda"
+      },
+      {
+        "id": "caleb-kporha",
+        "name": "Caleb Kporha"
+      },
+      {
+        "id": "dean-benamar",
+        "name": "Dean Benamar"
+      },
+      {
+        "id": "george-king",
+        "name": "George King"
+      },
+      {
+        "id": "merlin-rohl",
+        "name": "Merlin Röhl"
+      },
+      {
+        "id": "harrison-armstrong",
+        "name": "Harrison Armstrong"
+      },
+      {
+        "id": "braiden-graham",
+        "name": "Braiden Graham"
+      },
+      {
+        "id": "jayden-lienou",
+        "name": "Jayden Lienou"
+      },
+      {
+        "id": "james-mcconnell",
+        "name": "James McConnell"
+      },
+      {
+        "id": "floyd-samba",
+        "name": "Floyd Samba"
+      },
+      {
+        "id": "ryan-mcaidoo",
+        "name": "Ryan McAidoo"
+      },
+      {
+        "id": "dermot-mee",
+        "name": "Dermot Mee"
+      },
+      {
+        "id": "jaydan-kamason",
+        "name": "Jaydan Kamason"
+      },
+      {
+        "id": "jack-fletcher",
+        "name": "Jack Fletcher"
+      },
+      {
+        "id": "callum-olusesi",
+        "name": "Callum Olusesi"
+      },
+      {
+        "id": "brian",
+        "name": "Brian"
+      },
+      {
+        "id": "bisiwu",
+        "name": "Bisiwu"
+      },
+      {
+        "id": "guillem-victor",
+        "name": "Guillem Victor"
+      },
+      {
+        "id": "c-espi",
+        "name": "C. Espí"
+      },
+      {
+        "id": "mestre",
+        "name": "Mestre"
+      },
+      {
+        "id": "javi-navarro",
+        "name": "Javi Navarro"
+      },
+      {
+        "id": "alexis-ciria",
+        "name": "Alexis Ciria"
+      },
+      {
+        "id": "gabri-valero",
+        "name": "Gabri Valero"
+      },
+      {
+        "id": "sergio",
+        "name": "Sergio"
+      },
+      {
+        "id": "illia-voloshyn",
+        "name": "Illia Voloshyn"
+      },
+      {
+        "id": "a-moleiro",
+        "name": "A. Moleiro"
+      },
+      {
+        "id": "macia",
+        "name": "Macia"
+      },
+      {
+        "id": "esquivel",
+        "name": "Esquivel"
+      },
+      {
+        "id": "dominguez",
+        "name": "Domínguez"
+      },
+      {
+        "id": "d-martinez",
+        "name": "D. Martínez"
+      },
+      {
+        "id": "iglesias",
+        "name": "Iglesias"
+      },
+      {
+        "id": "julio-diaz",
+        "name": "Julio Díaz"
+      },
+      {
+        "id": "carmona",
+        "name": "Carmona"
+      },
+      {
+        "id": "nico-guillen",
+        "name": "Nico Guillen"
+      },
+      {
+        "id": "miguel-sierra",
+        "name": "Miguel Sierra"
+      },
+      {
+        "id": "ibra",
+        "name": "Ibra"
+      },
+      {
+        "id": "lebarbier",
+        "name": "Lebarbier"
+      },
+      {
+        "id": "recoba",
+        "name": "Recoba"
+      },
+      {
+        "id": "bonfanti",
+        "name": "Bonfanti"
+      },
+      {
+        "id": "andres-rodriguez",
+        "name": "Andres Rodriguez"
+      },
+      {
+        "id": "bassinga",
+        "name": "Bassinga"
+      },
+      {
+        "id": "elias",
+        "name": "Elias"
+      },
+      {
+        "id": "ivan-medina",
+        "name": "Ivan Medina"
+      },
+      {
+        "id": "adam-arvelo",
+        "name": "Adam Arvelo"
+      },
+      {
+        "id": "rafa-cruz",
+        "name": "Rafa Cruz"
+      },
+      {
+        "id": "tarrega",
+        "name": "Tárrega"
+      },
+      {
+        "id": "de-haas",
+        "name": "De Haas"
+      },
+      {
+        "id": "i-cordoba",
+        "name": "I. Córdoba"
+      },
+      {
+        "id": "ndukwe",
+        "name": "Ndukwe"
+      },
+      {
+        "id": "thiago",
+        "name": "Thiago"
+      },
+      {
+        "id": "lalo",
+        "name": "Lalo"
+      },
+      {
+        "id": "a-campos",
+        "name": "A. Campos"
+      },
+      {
+        "id": "guillermo",
+        "name": "Guillermo"
+      },
+      {
+        "id": "david-lopez",
+        "name": "David López"
+      },
+      {
+        "id": "alex-sala",
+        "name": "Alex Sala"
+      },
+      {
+        "id": "josep-cerda",
+        "name": "Josep Cerdà"
+      },
+      {
+        "id": "orejuela",
+        "name": "Orejuela"
+      },
+      {
+        "id": "calatayud",
+        "name": "Calatayud"
+      },
+      {
+        "id": "m-roman",
+        "name": "M. Román"
+      },
+      {
+        "id": "davinchi",
+        "name": "Davinchi"
+      },
+      {
+        "id": "mario-martin",
+        "name": "Mario Martín"
+      },
+      {
+        "id": "satriano",
+        "name": "Satriano"
+      },
+      {
+        "id": "o-lopez",
+        "name": "O. Lopez"
+      },
+      {
+        "id": "j-bonar",
+        "name": "J. Boñar"
+      },
+      {
+        "id": "morante",
+        "name": "Morante"
+      },
+      {
+        "id": "asprilla",
+        "name": "Asprilla"
+      },
+      {
+        "id": "izan",
+        "name": "Izan"
+      },
+      {
+        "id": "krapyvtsov",
+        "name": "Krapyvtsov"
+      },
+      {
+        "id": "f-bernal",
+        "name": "F. Bernal"
+      },
+      {
+        "id": "n-deossa",
+        "name": "N. Deossa"
+      },
+      {
+        "id": "lukas-hornicek",
+        "name": "Lukáš Horníček"
+      },
+      {
+        "id": "wellity-lucky",
+        "name": "Wellity Lucky"
+      },
+      {
+        "id": "charly-alcaraz",
+        "name": "Charly Alcaraz"
+      },
+      {
+        "id": "united-vakhtang-salia",
+        "name": "Vakhtang Salia"
+      },
+      {
+        "id": "united-tynan-thompson",
+        "name": "Tynan Thompson"
+      },
+      {
+        "id": "stefanos-tzimas",
+        "name": "Stefanos Tzimas"
+      },
+      {
+        "id": "town-abdoul-ouattara",
+        "name": "Abdoul Ouattara"
+      },
+      {
+        "id": "a-diatta",
+        "name": "Alassane Diatta"
+      },
+      {
+        "id": "felix",
+        "name": "Félix Correia"
+      },
+      {
+        "id": "pelayo",
+        "name": "Pelayo Fernández"
+      },
+      {
+        "id": "sociedad-job-ochieng",
+        "name": "Ochieng"
+      },
+      {
+        "id": "luis-rioja",
+        "name": "L. Rioja"
+      },
+      {
+        "id": "adrian-fuentes",
+        "name": "Fuentes"
+      },
+      {
+        "id": "christantus-uche",
+        "name": "Uche"
+      },
+      {
+        "id": "vallecano-sergio-camello",
+        "name": "Camello"
+      },
+      {
+        "id": "vallecano-mujaid-sadick",
+        "name": "Mujaid"
+      },
+      {
+        "id": "vallecano-jorge-de-frutos",
+        "name": "De Frutos"
+      },
+      {
+        "id": "sergi-puig",
+        "name": "Sergi Puig"
+      },
+      {
+        "id": "munich-jannis-bartl",
+        "name": "Jannis Bärtl"
+      },
+      {
+        "id": "munich-cassiano-kiala",
+        "name": "Cassiano Kiala"
+      },
+      {
+        "id": "munich-erblin-osmani",
+        "name": "Erblin Osmani"
+      },
+      {
+        "id": "munich-david-santos-daiber",
+        "name": "David Santos Daiber"
+      },
+      {
+        "id": "munich-maycon-cardozo",
+        "name": "Maycon Cardozo"
+      },
+      {
+        "id": "munich-bastian-assomo",
+        "name": "Bastian Assomo"
+      },
+      {
+        "id": "munich-tim-binder",
+        "name": "Tim Binder"
+      },
+      {
+        "id": "dortmund-kaua-prates",
+        "name": "Kauã Prates"
+      },
+      {
+        "id": "dortmund-filippo-mane",
+        "name": "Filippo Mane"
+      },
+      {
+        "id": "dortmund-luca-reggiani",
+        "name": "Luca Reggiani"
+      },
+      {
+        "id": "dortmund-konstantinos-karetsas",
+        "name": "Konstantinos Karetsas"
+      },
+      {
+        "id": "dortmund-justin-lerma",
+        "name": "Justin Lerma"
+      },
+      {
+        "id": "dortmund-mussa-kaba",
+        "name": "Mussa Kaba"
+      },
+      {
+        "id": "dortmund-samuele-inacio",
+        "name": "Samuele Inácio"
+      },
+      {
+        "id": "dortmund-mathis-albert",
+        "name": "Mathis Albert"
+      },
+      {
+        "id": "stuttgart-stefan-drljaca",
+        "name": "Stefan Drljača"
+      },
+      {
+        "id": "stuttgart-luca-jaquez",
+        "name": "Luca Jaquez"
+      },
+      {
+        "id": "stuttgart-leonidas-stergiou",
+        "name": "Leonidas Stergiou"
+      },
+      {
+        "id": "stuttgart-finn-jeltsch",
+        "name": "Finn Jeltsch"
+      },
+      {
+        "id": "stuttgart-jarzinho-malanga",
+        "name": "Jarzinho Malanga"
+      },
+      {
+        "id": "stuttgart-yanik-spalt",
+        "name": "Yanik Spalt"
+      },
+      {
+        "id": "stuttgart-dzenan-pejcinovic",
+        "name": "Dženan Pejčinović"
+      },
+      {
+        "id": "lukas-petersson",
+        "name": "Lúkas Petersson"
+      },
+      {
+        "id": "robin-hranac",
+        "name": "Robin Hranáč"
+      },
+      {
+        "id": "valentin-gendrey",
+        "name": "Valentin Gendrey"
+      },
+      {
+        "id": "albian-hajdari",
+        "name": "Albian Hajdari"
+      },
+      {
+        "id": "leon-avdullahu",
+        "name": "Leon Avdullahu"
+      },
+      {
+        "id": "luis-engelns",
+        "name": "Luis Engelns"
+      },
+      {
+        "id": "wouter-burger",
+        "name": "Wouter Burger"
+      },
+      {
+        "id": "bambase-conte",
+        "name": "Bambasé Conté"
+      },
+      {
+        "id": "cajetan-lenz",
+        "name": "Cajetan Lenz"
+      },
+      {
+        "id": "max-moerstedt",
+        "name": "Max Moerstedt"
+      },
+      {
+        "id": "leverkusen-tim-oermann",
+        "name": "Tim Oermann"
+      },
+      {
+        "id": "leverkusen-afonso-moreira",
+        "name": "Afonso Moreira"
+      },
+      {
+        "id": "leverkusen-montrell-culbreath",
+        "name": "Montrell Culbreath"
+      },
+      {
+        "id": "frankfurt-kaua-santos",
+        "name": "Kauã Santos"
+      },
+      {
+        "id": "frankfurt-nnamdi-collins",
+        "name": "Nnamdi Collins"
+      },
+      {
+        "id": "frankfurt-jeremiaha-maluze",
+        "name": "Jeremiaha Maluze"
+      },
+      {
+        "id": "frankfurt-younes-ebnoutalib",
+        "name": "Younes Ebnoutalib"
+      },
+      {
+        "id": "frankfurt-malik-pimpong",
+        "name": "Malik Pimpong"
+      },
+      {
+        "id": "monchengladbach-daniel-batz",
+        "name": "Daniel Batz"
+      },
+      {
+        "id": "monchengladbach-fabio-chiarodia",
+        "name": "Fabio Chiarodia"
+      },
+      {
+        "id": "monchengladbach-enzo-leopold",
+        "name": "Enzo Leopold"
+      },
+      {
+        "id": "monchengladbach-jens-castrop",
+        "name": "Jens Castrop"
+      },
+      {
+        "id": "monchengladbach-robin-hack",
+        "name": "Robin Hack"
+      },
+      {
+        "id": "monchengladbach-wael-mohya",
+        "name": "Wael Mohya"
+      },
+      {
+        "id": "monchengladbach-zento-uno",
+        "name": "Zento Uno"
+      },
+      {
+        "id": "monchengladbach-iaia-manco-danfa",
+        "name": "Iaia Manco Danfa"
+      },
+      {
+        "id": "bremen-markus-kolke",
+        "name": "Markus Kolke"
+      },
+      {
+        "id": "bremen-amos-pieper",
+        "name": "Amos Pieper"
+      },
+      {
+        "id": "bremen-mick-schmetgens",
+        "name": "Mick Schmetgens"
+      },
+      {
+        "id": "bremen-ramiz-hamouda",
+        "name": "Ramiz Hamouda"
+      },
+      {
+        "id": "bremen-jens-stage",
+        "name": "Jens Stage"
+      },
+      {
+        "id": "bremen-dariusz-stalmach",
+        "name": "Dariusz Stalmach"
+      },
+      {
+        "id": "bremen-skelly-alvero",
+        "name": "Skelly Alvero"
+      },
+      {
+        "id": "bremen-kenny-quetant",
+        "name": "Kenny Quetant"
+      },
+      {
+        "id": "tomas-kalas",
+        "name": "Tomáš Kalas"
+      },
+      {
+        "id": "vitalie-becker",
+        "name": "Vitalie Becker"
+      },
+      {
+        "id": "mertcan-ayhan",
+        "name": "Mertcan Ayhan"
+      },
+      {
+        "id": "ron-schallenberg",
+        "name": "Ron Schallenberg"
+      },
+      {
+        "id": "satoshi-tanaka",
+        "name": "Satoshi Tanaka"
+      },
+      {
+        "id": "soufiane-el-faouzi",
+        "name": "Soufiane El-Faouzi"
+      },
+      {
+        "id": "max-gruger",
+        "name": "Max Grüger"
+      },
+      {
+        "id": "emil-hojlund",
+        "name": "Emil Højlund"
+      },
+      {
+        "id": "kenan-karaman",
+        "name": "Kenan Karaman"
+      },
+      {
+        "id": "zaid-tchibara",
+        "name": "Zaid Tchibara"
+      },
+      {
+        "id": "milan-davide-bartesaghi",
+        "name": "Davide Bartesaghi"
+      },
+      {
+        "id": "milan-sankhoun-diawara",
+        "name": "Sankhoun Diawara"
+      },
+      {
+        "id": "milan-alphadjo-cisse",
+        "name": "Alphadjo Cisse"
+      },
+      {
+        "id": "milan-christian-comotto",
+        "name": "Christian Comotto"
+      },
+      {
+        "id": "milan-francesco-camarda",
+        "name": "Francesco Camarda"
+      },
+      {
+        "id": "milan-ivan-provedel",
+        "name": "Ivan Provedel"
+      },
+      {
+        "id": "milan-pio-esposito",
+        "name": "Pio Esposito"
+      },
+      {
+        "id": "kelyann-bezahaf",
+        "name": "Kelyann Bezahaf"
+      },
+      {
+        "id": "tochukwu-nnadi",
+        "name": "Tochukwu Nnadi"
+      },
+      {
+        "id": "nouhoum-kamissoko",
+        "name": "Nouhoum Kamissoko"
+      },
+      {
+        "id": "neal-maupay",
+        "name": "Neal Maupay"
+      },
+      {
+        "id": "faris-moumbagna",
+        "name": "Faris Moumbagna"
+      },
+      {
+        "id": "alexi-koum",
+        "name": "Alexi Koum"
+      },
+      {
+        "id": "nicolas-lemaitre",
+        "name": "Nicolas Lemaître"
+      },
+      {
+        "id": "anthony-rouault",
+        "name": "Anthony Rouault"
+      },
+      {
+        "id": "mahdi-camara",
+        "name": "Mahdi Camara"
+      },
+      {
+        "id": "henrick-do-marcolino",
+        "name": "Henrick Do Marcolino"
+      },
+      {
+        "id": "tiago-santos",
+        "name": "Tiago Santos"
+      },
+      {
+        "id": "isaac-cossier",
+        "name": "Isaac Cossier"
+      },
+      {
+        "id": "maxima-goffi",
+        "name": "Maxima Goffi"
+      },
+      {
+        "id": "ngal-ayel-mukau",
+        "name": "Ngal'ayel Mukau"
+      },
+      {
+        "id": "basar-onal",
+        "name": "Başar Önal"
+      },
+      {
+        "id": "dilane-bakwa",
+        "name": "Dilane Bakwa"
+      },
+      {
+        "id": "gaetan-perrin",
+        "name": "Gaëtan Perrin"
+      },
+      {
+        "id": "soriba-diaoune",
+        "name": "Soriba Diaoune"
+      },
+      {
+        "id": "justin-bengui",
+        "name": "Justin Bengui"
+      },
+      {
+        "id": "lassine-diarra",
+        "name": "Lassine Diarra"
+      },
+      {
+        "id": "zachary-athekame",
+        "name": "Zachary Athekame"
+      },
+      {
+        "id": "clinton-mata",
+        "name": "Clinton Mata"
+      },
+      {
+        "id": "steeve-kango",
+        "name": "Steeve Kango"
+      },
+      {
+        "id": "khalis-merah",
+        "name": "Khalis Merah"
+      },
+      {
+        "id": "noah-nartey",
+        "name": "Noah Nartey"
+      },
+      {
+        "id": "julien-duranville",
+        "name": "Julien Duranville"
+      },
+      {
+        "id": "adil-hamdani",
+        "name": "Adil Hamdani"
+      },
+      {
+        "id": "remi-himbert",
+        "name": "Rémi Himbert"
+      },
+      {
+        "id": "mathys-niflore",
+        "name": "Mathys Niflore"
+      },
+      {
+        "id": "david-odogu",
+        "name": "David Odogu"
+      },
+      {
+        "id": "ismail-diallo",
+        "name": "Ismaïl Diallo"
+      },
+      {
+        "id": "abu-francis",
+        "name": "Abu Francis"
+      },
+      {
+        "id": "sion-oppong",
+        "name": "Sion Oppong"
+      },
+      {
+        "id": "casper-tengstedt",
+        "name": "Casper Tengstedt"
+      },
+      {
+        "id": "yehvann-diouf",
+        "name": "Yehvann Diouf"
+      },
+      {
+        "id": "mohamed-abdelmonem",
+        "name": "Mohamed Abdelmonem"
+      },
+      {
+        "id": "niels-nkounkou",
+        "name": "Niels Nkounkou"
+      },
+      {
+        "id": "youssouf-ndayishimiye",
+        "name": "Youssouf Ndayishimiye"
+      },
+      {
+        "id": "hamza-koutoune",
+        "name": "Hamza Koutoune"
+      },
+      {
+        "id": "issiaga-camara",
+        "name": "Issiaga Camara"
+      },
+      {
+        "id": "alidu-seidu",
+        "name": "Alidu Seidu"
+      },
+      {
+        "id": "sofiane-diop",
+        "name": "Sofiane Diop"
+      },
+      {
+        "id": "isak-jansson",
+        "name": "Isak Jansson"
+      },
+      {
+        "id": "melvin-zinga",
+        "name": "Melvin Zinga"
+      },
+      {
+        "id": "oumar-pona",
+        "name": "Oumar Pona"
+      },
+      {
+        "id": "carlens-arcus",
+        "name": "Carlens Arcus"
+      },
+      {
+        "id": "joseph-kalulu",
+        "name": "Joseph Kalulu"
+      },
+      {
+        "id": "jordan-lefort",
+        "name": "Jordan Lefort"
+      },
+      {
+        "id": "emmanuel-biumla",
+        "name": "Emmanuel Biumla"
+      },
+      {
+        "id": "lilian-raolisoa",
+        "name": "Lilian Raolisoa"
+      },
+      {
+        "id": "yassin-belkhdim",
+        "name": "Yassin Belkhdim"
+      },
+      {
+        "id": "marius-louer",
+        "name": "Marius Louër"
+      },
+      {
+        "id": "anthony-bermont",
+        "name": "Anthony Bermont"
+      },
+      {
+        "id": "usman-simbakoli",
+        "name": "Usman Simbakoli"
+      },
+      {
+        "id": "prosper-peter",
+        "name": "Prosper Peter"
+      },
+      {
+        "id": "harouna-djibirin",
+        "name": "Harouna Djibirin"
+      },
+      {
+        "id": "jim-allevinah",
+        "name": "Jim Allevinah"
+      },
+      {
+        "id": "christian-mawissa",
+        "name": "Christian Mawissa"
+      },
+      {
+        "id": "flavio-nazinho",
+        "name": "Flávio Nazinho"
+      },
+      {
+        "id": "pape-cabral",
+        "name": "Pape Cabral"
+      },
+      {
+        "id": "paris-brunner",
+        "name": "Paris Brunner"
+      },
+      {
+        "id": "city-a-abdulkadir-omur",
+        "name": "Abdülkadir Ömür"
+      },
+      {
+        "id": "city-a-christos-mouzakitis",
+        "name": "Christos Mouzakitis"
+      },
+      {
+        "id": "city-a-sorba-thomas",
+        "name": "Sorba Thomas"
+      },
+      {
+        "id": "city-a-mohamed-belloumi",
+        "name": "Mohamed Belloumi"
+      },
+      {
+        "id": "city-a-joe-gelhardt",
+        "name": "Joe Gelhardt"
+      },
+      {
+        "id": "city-a-ilyas-ansah",
+        "name": "Ilyas Ansah"
+      },
+      {
+        "id": "city-a-mohamed-ali-cho",
+        "name": "Mohamed-Ali Cho"
+      },
+      {
+        "id": "oviedo-jacobo-gonzalez",
+        "name": "Jacobo Glez."
       }
     ]
   },
   "clubs": {
-    "totalInGraph": 1050,
-    "profiles": 164,
+    "totalInGraph": 1398,
+    "profiles": 771,
     "withHonours": 139,
-    "withStadiumName": 890,
-    "withFoundingYear": 860,
-    "withSeasonRecords": 130,
-    "profilesWithFoundingYear": 118,
-    "profilesWithStadiumPhoto": 53,
-    "profilesWithSeasonRecords": 118,
-    "profilesWithGuide": 40,
-    "missingProfileCoverage": 886
+    "withStadiumName": 889,
+    "withFoundingYear": 859,
+    "withSeasonRecords": 423,
+    "profilesWithFoundingYear": 638,
+    "profilesWithStadiumPhoto": 79,
+    "profilesWithSeasonRecords": 358,
+    "profilesWithGuide": 177,
+    "missingProfileCoverage": 627
   },
   "portraits": {
-    "accepted": 897,
-    "rejected": 731,
+    "accepted": 1226,
+    "rejected": 838,
     "licences": {
-      "CC BY 4.0": 47,
-      "CC BY-SA 4.0": 464,
-      "CC BY 3.0": 57,
-      "CC BY-SA 3.0": 93,
-      "CC BY 2.0": 60,
-      "CC BY-SA 2.0": 35,
-      "Public domain": 33,
-      "CC0": 92,
-      "CC BY 2.5": 4,
+      "CC BY 4.0": 69,
+      "CC BY-SA 4.0": 586,
+      "CC BY 3.0": 79,
+      "CC BY-SA 3.0": 110,
+      "CC BY 2.0": 72,
+      "CC BY-SA 2.0": 45,
+      "Public domain": 41,
+      "CC0": 206,
+      "CC BY 2.5": 5,
       "CC BY-SA 2.5 es": 1,
       "CC BY 3.0 br": 4,
-      "CC BY-SA 3.0 at": 6,
+      "CC BY-SA 3.0 at": 7,
       "CC BY-SA 3.0 nl": 1
     },
     "rejectedReasons": {
-      "Source image too small": 108,
+      "Source image too small": 67,
       "Licence not accepted: CC BY 3.0 br": 1,
       "Unsupported MIME: image/tiff": 1,
       "Manual quality rejection: visible watermark in portrait": 7,
-      "Licence not accepted: Attribution": 12,
+      "Licence not accepted: Attribution": 6,
       "Download failed: The operation was aborted due to timeout": 1,
       "Download failed: fetch failed": 1,
-      "Licence not accepted: GFDL 1.2": 5,
-      "Download failed: 429": 246,
-      "No Wikidata P18 image": 345,
+      "Download failed: 429": 191,
+      "No Wikidata P18 image": 277,
       "Image title looks non-portrait": 3,
-      "Licence not accepted: GFDL": 1
+      "Commons metadata unavailable": 48,
+      "Download failed: HTTP 429": 24,
+      "licence Attribution": 2,
+      "source too small": 19,
+      "download HTTP 429": 105,
+      "no valid cached file": 1,
+      "no validated Commons candidate": 26,
+      "download failed: HTTP 429": 1,
+      "ambiguous Commons search title: File:Carlos Romero Repechage.JPG": 1,
+      "ambiguous Commons search title: File:US Navy 110509-N-DR144-578 Operations Specialist 3rd Class David Ayala talks with other watch standers on a sound-powered telephone while standing.jpg": 1,
+      "ambiguous Commons search title: File:Fran García Vásquez.jpg": 1,
+      "ambiguous Commons search title: File:Jack Porter 1948 Alt.jpg": 1,
+      "ambiguous Commons search title: File:U.S. Navy Gunner's Mate 2nd Class Justin Stice, left, assigned to the guided missile cruiser USS Hue City (CG 66), uses an M14 rifle to fire a shot line to the fleet replenishment oiler USNS Walter S. Diehl 130328-N-ER662-051.jpg": 1,
+      "ambiguous Commons search title: File:Palestra Marco Giuliante.jpg": 1,
+      "ambiguous Commons search title: File:Trampantojo, Marcos Fernández Correa.jpg": 1,
+      "ambiguous Commons search title: File:Raffaele Messina - Ferdinando II in abito di San Gennaro a Palazzo Reale con eruzione del Vesuvio sullo sfondo 1832.jpg": 1,
+      "ambiguous Commons search title: File:Henkster Robin van Damme en Jantien Koch tijdens YesYouCan.jpg": 1,
+      "ambiguous Commons search title: File:Tyler Hall.jpg": 1,
+      "ambiguous Commons search title: File:AlexMcMillan.png": 1,
+      "ambiguous Commons search title: File:Sheikh Abdul Mumin at a wedding grounds.jpg": 1,
+      "ambiguous Commons search title: File:Padre Alberto Risco.png": 1,
+      "ambiguous Commons search title: File:AlexanderShawOttawa1879.jpg": 1,
+      "ambiguous Commons search title: File:Álvaro López Núñez.png": 1,
+      "ambiguous Commons search title: File:George Hemmings (cropped).jpg": 1,
+      "ambiguous Commons search title: File:Giovanni Baglione by Ottavio Leoni I (cropped).jpg": 1,
+      "ambiguous Commons search title: File:Karl-Evert and Lennart Skoglund.png": 1,
+      "ambiguous Commons search title: File:Miguel Gutiérrez Garitano.jpg": 1,
+      "ambiguous Commons search title: File:Alex Toth.jpg": 1,
+      "ambiguous Commons search title: File:Fredrick, Benjamin F - Age (Blank), Year- (Blank) - Tenth Infantry - West Virginia - DPLA - e542b543422b92e00f11b7c4dad5dbe8.jpg": 1,
+      "ambiguous Commons search title: File:Steven Hall by Walnut Whippet.jpg": 1,
+      "ambiguous Commons search title: File:William Henry Harrison letter to John Armstrong regarding Perry's Victory - DPLA - ecc2cb048247173b6a8757e57b97f3f8 (page 4).jpg": 1,
+      "ambiguous Commons search title: File:James McConnell historical marker.jpg": 1,
+      "ambiguous Commons search title: File:Frank Jack Fletcher-g14193.jpg": 1,
+      "ambiguous Commons search title: File:Baile de Carnaval (Manuel Cará y Espí).jpg": 1,
+      "ambiguous Commons search title: File:Municipio Mestre.jpg": 1,
+      "ambiguous Commons search title: File:Sergio Quisquater.jpg": 1,
+      "ambiguous Commons search title: File:Alonso Moleiro en un foro.jpg": 1,
+      "ambiguous Commons search title: File:Lourdes Domínguez Lino 2, 2015 Wimbledon Qualifying - Diliff.jpg": 1,
+      "ambiguous Commons search title: File:J. D. Martinez on first base, May 25, 2024 - 001.jpg": 1,
+      "ambiguous Commons search title: File:Iglesias, duomo, esterno 01.jpg": 1,
+      "ambiguous Commons search title: File:Escuela Primaria Justo Sierra (Miguel Hidalgo) 04.JPG": 1,
+      "ambiguous Commons search title: File:Ibra-1508682326 (cropped).jpg": 1,
+      "ambiguous Commons search title: File:Alvaro Recoba.jpg": 1,
+      "ambiguous Commons search title: File:Stràdda Bonfànti (Bonfànti, Boisàn) - vìsta (2).jpg": 1,
+      "ambiguous Commons search title: File:Bassinga contrat professionnel.jpg": 1,
+      "ambiguous Commons search title: File:Elias Cornell.jpg": 1,
+      "ambiguous Commons search title: File:CARRER CARME1 (Tàrrega).JPG": 1,
+      "ambiguous Commons search title: File:Constancio C. Rivero (Rosario Central). - El Gráfico 1257.jpg": 1,
+      "ambiguous Commons search title: File:Centro Histórico, 16.9 -- 2023 -- Córdoba, España.jpg": 1,
+      "ambiguous Commons search title: File:Parque nacional serra da capivara-THIAGO CAMPI-03.jpg": 1,
+      "ambiguous Commons search title: File:A Partida dos Voluntários Campistas em 1865\" (Óleo sobre tela - Museu Histórico de Campos dos Goytacazes).jpg": 1,
+      "ambiguous Commons search title: File:Guillermo Lasso inauguration (6) (cropped).jpg": 1,
+      "ambiguous Commons search title: File:Plandolit sala noble 03 Alex Tena.jpg": 1,
+      "ambiguous Commons search title: File:Casa Josep Cerdà.jpg": 1,
+      "ambiguous Commons search title: File:Sachatamia orejuela.jpg": 1,
+      "ambiguous Commons search title: File:Vista de Calatayud desde la iglesia de La Peña, España, 2012-08-24, DD 02.JPG": 1,
+      "ambiguous Commons search title: File:Roman M Balabin - photo.jpg": 1,
+      "ambiguous Commons search title: File:Daniel Sazonov 2022.jpg": 1,
+      "ambiguous Commons search title: File:Juan Mario Martín Wanmario.jpg": 1,
+      "ambiguous Commons search title: File:Vista di satriano cz.jpg": 1,
+      "ambiguous Commons search title: File:Clara Lopez O.jpg": 1,
+      "ambiguous Commons search title: File:Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated.jpg": 1,
+      "ambiguous Commons search title: File:Ilham Aliyev received a delegation led by a member of the Mexican Senate, Carlos Jimenez Macias, 2011 02.jpg": 1,
+      "licence GFDL 1.2": 1,
+      "licence GFDL": 1
     },
     "manifest": "src/data/playerPortraits.json",
     "files": "public/images/players/",
@@ -1237,71 +1748,339 @@
     "note": "Three accepted venue images were manually rejected because the Wikidata venue image was historical or not the current ground."
   },
   "statistics": {
-    "cohortRequested": 220,
-    "imported": 984,
+    "cohortRequested": 85,
+    "imported": 1388,
     "skipped": [
       {
-        "id": "abdel-abqar",
+        "id": "pele",
         "reason": "No club career table"
       },
       {
-        "id": "abdoulaye-faye",
+        "id": "ferenc-puskas",
         "reason": "No club career table"
       },
       {
-        "id": "aleix-febas",
+        "id": "zico",
         "reason": "No career statistics heading"
       },
       {
-        "id": "angel-arcos",
+        "id": "mia-hamm",
+        "reason": "No club career table"
+      },
+      {
+        "id": "hope-solo",
         "reason": "No career statistics heading"
       },
       {
-        "id": "dani-villahermosa",
+        "id": "gheorghe-hagi",
         "reason": "No career statistics heading"
       },
       {
-        "id": "francho-serrano",
+        "id": "asisat-oshoala",
+        "reason": "No club career table"
+      },
+      {
+        "id": "carli-lloyd",
+        "reason": "No club career table"
+      },
+      {
+        "id": "alex-morgan",
+        "reason": "Could not identify total columns"
+      },
+      {
+        "id": "birgit-prinz",
+        "reason": "No club career table"
+      },
+      {
+        "id": "nadine-angerer",
         "reason": "No career statistics heading"
+      },
+      {
+        "id": "alexandra-popp",
+        "reason": "No club career table"
+      },
+      {
+        "id": "amandine-henry",
+        "reason": "No club career table"
+      },
+      {
+        "id": "jenni-hermoso",
+        "reason": "No club career table"
+      },
+      {
+        "id": "lindsey-horan",
+        "reason": "No club career table"
+      },
+      {
+        "id": "alexander-shaw",
+        "reason": "No Wikipedia source URL"
+      },
+      {
+        "id": "amine-sbai",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "christ-tape",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "daniel-pinter",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "david-ayala",
+        "reason": "No club career table"
+      },
+      {
+        "id": "david-hamansenya",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "fricio-caicedo",
+        "reason": "No club career table"
+      },
+      {
+        "id": "german-berterame",
+        "reason": "No club career table"
+      },
+      {
+        "id": "gonzalo-lujan",
+        "reason": "No club career table"
+      },
+      {
+        "id": "israel-boatwright",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "julian-ryerson",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "mael-gernigon",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "mateo-silvetti",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "orlando-gill",
+        "reason": "No club career table"
+      },
+      {
+        "id": "paul-erevbenagie",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "preston-plambeck",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "safouane-benzahra",
+        "reason": "No Wikipedia source URL"
+      },
+      {
+        "id": "santiago-morales",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "sean-dulic",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "teddy-boulhendi",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "timothy-chandler",
+        "reason": "No club career table"
+      },
+      {
+        "id": "tyler-hall",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "yannick-bright",
+        "reason": "No club career table"
       },
       {
         "id": "jake-bidwell",
         "reason": "No club career table"
       },
       {
-        "id": "jose-manuel-arias-copete",
-        "reason": "No career statistics heading"
-      },
-      {
-        "id": "manu-fuster",
-        "reason": "No career statistics heading"
-      },
-      {
-        "id": "miguel-atienza",
-        "reason": "No career statistics heading"
-      },
-      {
-        "id": "miguel-narvaez",
-        "reason": "No career statistics heading"
-      },
-      {
-        "id": "nicholas-opoku",
-        "reason": "No career statistics heading"
-      },
-      {
-        "id": "pablo-maffeo",
+        "id": "benjamin-fredrick",
         "reason": "No club career table"
       },
       {
-        "id": "roger-brugue",
+        "id": "braiden-graham",
         "reason": "No career statistics heading"
       },
       {
-        "id": "sepp-van-den-berg",
-        "reason": "No career total or season rows"
+        "id": "jayden-lienou",
+        "reason": "No career statistics heading"
       },
       {
-        "id": "yann-gboho",
+        "id": "dermot-mee",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "jaydan-kamason",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "bisiwu",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "guillem-victor",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "mestre",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "javi-navarro",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "gabri-valero",
+        "reason": "No senior season rows"
+      },
+      {
+        "id": "sergio",
+        "reason": "No club career table"
+      },
+      {
+        "id": "illia-voloshyn",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "esquivel",
+        "reason": "No senior season rows"
+      },
+      {
+        "id": "ibra",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "adam-arvelo",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "united-tynan-thompson",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "sergi-puig",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "stuttgart-dominik-nothnagel",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "lukas-petersson",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "luis-engelns",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "cajetan-lenz",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "frankfurt-jeremiaha-maluze",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "monchengladbach-iaia-manco-danfa",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "bremen-ramiz-hamouda",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "kelyann-bezahaf",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "adrien-thomasson",
+        "reason": "No club career table"
+      },
+      {
+        "id": "mathys-niflore",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "ismail-diallo",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "alexis-vossah",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "abu-francis",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "rafik-messali",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "santiago-hidalgo",
+        "reason": "No club career table"
+      },
+      {
+        "id": "sion-oppong",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "joseph-kalulu",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "emmanuel-biumla",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "lilian-raolisoa",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "louis-mouton",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "yassin-belkhdim",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "marius-louer",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "usman-simbakoli",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "prosper-peter",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "harouna-djibirin",
+        "reason": "No career statistics heading"
+      },
+      {
+        "id": "matthis-abline",
+        "reason": "No club career table"
+      },
+      {
+        "id": "city-a-abdulkadir-omur",
         "reason": "No club career table"
       }
     ],
@@ -1309,16 +2088,16 @@
       "name": "English Wikipedia career statistics tables",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "method": "Rate-limited Playwright parse of the standard club/season table; source total rows retained; no values estimated.",
+      "method": "Rate-limited Playwright parse of the standard club/season table; source total rows retained; missing totals summed from season rows; no values estimated.",
       "limitations": [
         "Appearances and goals only. Assists, minutes and advanced metrics are not included unless the source table contains them.",
-        "Career totals follow the source total row and may include development or non-first-team rows; the row coverage is disclosed in the source note.",
+        "Career totals follow the source total row when present; otherwise they are summed from the season rows and marked basis=sum-of-season-rows. Totals may include development or non-first-team rows; the row coverage is disclosed in the source note.",
         "Wikipedia tables vary by player. Players without a standard table are not imported.",
         "Tables can be updated after retrieval; the revision ID is stored where available."
       ]
     },
-    "seasonRows": 12734,
-    "incompleteComponentRows": 2830,
+    "seasonRows": 16113,
+    "incompleteComponentRows": 3517,
     "incompleteExamples": [
       {
         "id": "kevin-de-bruyne",
@@ -1393,18 +2172,23 @@
       {
         "id": "niklas-stark",
         "key": "2021–22|Hertha BSC"
+      },
+      {
+        "id": "n-deossa",
+        "key": "2021|Atlético Huila"
+      },
+      {
+        "id": "stefanos-tzimas",
+        "key": "2024–25|1. FC Nürnberg (loan)"
+      },
+      {
+        "id": "clinton-mata",
+        "key": "2014–15|Charleroi"
       }
     ],
     "careerVersusLatestSeasonValidation": {
-      "failures": [
-        {
-          "id": "alberto-moreno",
-          "careerApps": 4,
-          "latestSeasonApps": 23,
-          "valid": false
-        }
-      ],
-      "checked": 984
+      "failures": [],
+      "checked": 1402
     },
     "currentClubConflicts": [
       {
@@ -2108,9 +2892,243 @@
         "datasetLastClub": "Crystal Palace",
         "latestSeasonClub": "Real Salt Lake",
         "latestClubId": "real-salt-lake"
+      },
+      {
+        "id": "modou-keba-cisse",
+        "datasetLastClub": "Aston Villa",
+        "latestSeasonClub": "LASK",
+        "latestClubId": "lask-infobox"
+      },
+      {
+        "id": "kaye-furo",
+        "datasetLastClub": "Brentford",
+        "latestSeasonClub": "Club NXT",
+        "latestClubId": "club-nxt-infobox"
+      },
+      {
+        "id": "femi-azeez",
+        "datasetLastClub": "Brighton & Hove Albion",
+        "latestSeasonClub": "Millwall",
+        "latestClubId": "millwall"
+      },
+      {
+        "id": "john-victor",
+        "datasetLastClub": "Nottingham Forest",
+        "latestSeasonClub": "Botafogo",
+        "latestClubId": "botafogo-infobox"
+      },
+      {
+        "id": "iglesias",
+        "datasetLastClub": "Sevilla",
+        "latestSeasonClub": "Getafe",
+        "latestClubId": "getafe"
+      },
+      {
+        "id": "julio-diaz",
+        "datasetLastClub": "Sevilla",
+        "latestSeasonClub": "Atlético Madrid",
+        "latestClubId": "atletico-madrid"
+      },
+      {
+        "id": "recoba",
+        "datasetLastClub": "Las Palmas",
+        "latestSeasonClub": "Nacional",
+        "latestClubId": "club-nacional-de-football"
+      },
+      {
+        "id": "bonfanti",
+        "datasetLastClub": "Las Palmas",
+        "latestSeasonClub": "Pisa",
+        "latestClubId": "pisa-infobox"
+      },
+      {
+        "id": "van-oevelen",
+        "datasetLastClub": "Valencia",
+        "latestSeasonClub": "Volendam",
+        "latestClubId": "volendam-infobox"
+      },
+      {
+        "id": "sazonov",
+        "datasetLastClub": "Getafe",
+        "latestSeasonClub": "Torino",
+        "latestClubId": "torino"
+      },
+      {
+        "id": "oscar-v",
+        "datasetLastClub": "CF Rayo Majadahonda",
+        "latestSeasonClub": "Rayo Vallecano",
+        "latestClubId": "rayo-vallecano"
+      },
+      {
+        "id": "jozhua-v",
+        "datasetLastClub": "Jong Utrecht",
+        "latestSeasonClub": "Rayo Vallecano",
+        "latestClubId": "rayo-vallecano"
+      },
+      {
+        "id": "f-bernal",
+        "datasetLastClub": "Betis",
+        "latestSeasonClub": "Fluminense",
+        "latestClubId": "fluminense"
+      },
+      {
+        "id": "telasco-segovia",
+        "datasetLastClub": "Sampdoria",
+        "latestSeasonClub": "Inter Miami",
+        "latestClubId": "inter-miami"
+      },
+      {
+        "id": "roony-bardghji",
+        "datasetLastClub": "Malmö FF",
+        "latestSeasonClub": "Barcelona",
+        "latestClubId": "barcelona"
+      },
+      {
+        "id": "raffaele-di-gennaro",
+        "datasetLastClub": "Unione Sportiva Catanzaro",
+        "latestSeasonClub": "Inter Milan",
+        "latestClubId": "inter-milan"
+      },
+      {
+        "id": "united-vakhtang-salia",
+        "datasetLastClub": "Newcastle United",
+        "latestSeasonClub": "Dinamo Tbilisi",
+        "latestClubId": "dinamo-tbilisi-infobox"
+      },
+      {
+        "id": "palace-dario-osorio",
+        "datasetLastClub": "Crystal Palace",
+        "latestSeasonClub": "Midtjylland",
+        "latestClubId": "midtjylland-infobox"
+      },
+      {
+        "id": "dortmund-kaua-prates",
+        "datasetLastClub": "Borussia Dortmund",
+        "latestSeasonClub": "Cruzeiro",
+        "latestClubId": "cruzeiro-infobox"
+      },
+      {
+        "id": "dortmund-justin-lerma",
+        "datasetLastClub": "Borussia Dortmund",
+        "latestSeasonClub": "Independiente del Valle",
+        "latestClubId": "independiente-del-valle"
+      },
+      {
+        "id": "stuttgart-marius-funk",
+        "datasetLastClub": "VfB Stuttgart",
+        "latestSeasonClub": "Energie Cottbus",
+        "latestClubId": "energie-cottbus-infobox"
+      },
+      {
+        "id": "bambase-conte",
+        "datasetLastClub": "SV Elversberg",
+        "latestSeasonClub": "TSG Hoffenheim",
+        "latestClubId": "tsg-hoffenheim-infobox"
+      },
+      {
+        "id": "fisnik-asllani",
+        "datasetLastClub": "SV Elversberg",
+        "latestSeasonClub": "TSG Hoffenheim",
+        "latestClubId": "tsg-hoffenheim-infobox"
+      },
+      {
+        "id": "monchengladbach-zento-uno",
+        "datasetLastClub": "Borussia Mönchengladbach",
+        "latestSeasonClub": "Shimizu S-Pulse",
+        "latestClubId": "shimizu-s-pulse-infobox"
+      },
+      {
+        "id": "bremen-markus-kolke",
+        "datasetLastClub": "Werder Bremen",
+        "latestSeasonClub": "Hansa Rostock",
+        "latestClubId": "hansa-rostock-infobox"
+      },
+      {
+        "id": "bremen-youri-regeer",
+        "datasetLastClub": "Werder Bremen",
+        "latestSeasonClub": "Ajax",
+        "latestClubId": "ajax"
+      },
+      {
+        "id": "nicolas-lemaitre",
+        "datasetLastClub": "Rennes",
+        "latestSeasonClub": "Troyes",
+        "latestClubId": "troyes-infobox"
+      },
+      {
+        "id": "anthony-rouault",
+        "datasetLastClub": "Rennes",
+        "latestSeasonClub": "VfB Stuttgart",
+        "latestClubId": "vfb-stuttgart"
+      },
+      {
+        "id": "mahdi-camara",
+        "datasetLastClub": "Rennes",
+        "latestSeasonClub": "Brest",
+        "latestClubId": "brest"
+      },
+      {
+        "id": "arnaud-nordin",
+        "datasetLastClub": "Rennes",
+        "latestSeasonClub": "Mainz 05",
+        "latestClubId": "mainz"
+      },
+      {
+        "id": "lassine-diarra",
+        "datasetLastClub": "Lyon",
+        "latestSeasonClub": "Châteauroux II",
+        "latestClubId": "chateauroux-ii-infobox"
+      },
+      {
+        "id": "david-odogu",
+        "datasetLastClub": "Toulouse",
+        "latestSeasonClub": "AC Milan",
+        "latestClubId": "ac-milan"
+      },
+      {
+        "id": "mathis-amougou",
+        "datasetLastClub": "Toulouse",
+        "latestSeasonClub": "Strasbourg",
+        "latestClubId": "strasbourg"
+      },
+      {
+        "id": "laurent-abergel",
+        "datasetLastClub": "Nice",
+        "latestSeasonClub": "Lorient",
+        "latestClubId": "lorient-infobox"
+      },
+      {
+        "id": "anthony-bermont",
+        "datasetLastClub": "Angers",
+        "latestSeasonClub": "Lens",
+        "latestClubId": "lens-infobox"
+      },
+      {
+        "id": "city-a-oscar-zambrano",
+        "datasetLastClub": "Hull City",
+        "latestSeasonClub": "NK Maribor",
+        "latestClubId": "nk-maribor-infobox"
+      },
+      {
+        "id": "city-a-elliot-stroud",
+        "datasetLastClub": "Hull City",
+        "latestSeasonClub": "Mjällby AIF",
+        "latestClubId": "mjallby-aif-infobox"
+      },
+      {
+        "id": "city-a-christos-mouzakitis",
+        "datasetLastClub": "Hull City",
+        "latestSeasonClub": "Olympiacos",
+        "latestClubId": "olympiacos"
+      },
+      {
+        "id": "city-a-ilyas-ansah",
+        "datasetLastClub": "Hull City",
+        "latestSeasonClub": "Union Berlin",
+        "latestClubId": "union-berlin"
       }
     ],
-    "missingSeasonStats": 192,
+    "missingSeasonStats": 215,
     "manifest": "src/data/playerStats.generated.json",
     "importScript": "scripts/import-player-stats.mjs",
     "coverageNote": "Only players with a standard Wikipedia club/season table were imported. The profile uses the table total row; incomplete competition breakdowns are labelled “source total only”."
@@ -2122,12 +3140,12 @@
     "decision": "Rebuild statistics from Wikipedia with attribution and source revisions; do not use the archived stats."
   },
   "contradictionsAndGaps": [
-    "117 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
-    "279 players have no accepted portrait; profiles use an original type fallback.",
-    "2830 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
-    "46 profile clubs have no founded year in the dataset.",
-    "160 clubs in the full graph have no recorded stadium name.",
-    "130 clubs have league records from OpenFootball 2021–2026 (30515 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
+    "156 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
+    "391 players have no accepted portrait; profiles use an original type fallback.",
+    "3517 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
+    "133 profile clubs have no founded year in the dataset.",
+    "509 clubs in the full graph have no recorded stadium name.",
+    "423 clubs have league records from OpenFootball 2021–2026 (127016 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
     "No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.",
     "No live squads, fixtures, results or transfer data are included."
   ]

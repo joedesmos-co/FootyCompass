@@ -6,7 +6,7 @@ import { waitForApp } from './helpers.js';
 test.describe('accessibility', () => {
   test('key surfaces have no WCAG A/AA automated violations', async ({ page }, testInfo) => {
     test.skip(testInfo.project.name !== 'chromium-desktop', 'Automated axe audit runs once per build');
-    const pages = ['/', '/my-club', '/sources', '/players/lionel-messi', '/clubs/barcelona', '/tools/xi-builder', '/play/daily', '/learn/club-guides/arsenal'];
+    const pages = ['/', '/my-club', '/sources', '/players/lionel-messi', '/clubs/barcelona', '/tools/xi-builder', '/play/daily', '/learn/club-guides/arsenal', '/design-lab/flair/mystery', '/design-lab/flair/daily', '/design-lab/flair/club-mastery', '/design-lab/flair/xi'];
     await page.goto('/');
     await waitForApp(page);
     await page.evaluate(() => localStorage.setItem('footycompass.my-club.v1', '"arsenal"'));

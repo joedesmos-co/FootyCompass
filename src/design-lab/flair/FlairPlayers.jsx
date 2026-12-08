@@ -1,70 +1,117 @@
-import { useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import PlayerMark from '../../components/ui/PlayerMark.jsx';
 import { getClubColors } from '../../data/brand.js';
-import players from '../../data/flairPlayerIndex.json';
 import { loadPlayerProfile } from '../../lib/playerProfileData.js';
-import { getCachedPlayerStats, loadPlayerStats } from '../../lib/playerStatsShards.js';
+import { loadPlayerStats } from '../../lib/playerStatsShards.js';
 import { loadPlayerExtract } from '../../lib/playerExtracts.js';
 import styles from './flair.module.css';
 
 const ROLE_LABEL = { GK: 'Goalkeeper', DF: 'Defender', MF: 'Midfielder', FW: 'Forward' };
 
-function Portrait({ player, size = 'profile' }) {
-  if (player?.portrait) return <img src={player.portrait} alt={`${player.name} portrait`} loading="lazy" decoding="async" />;
+export function Portrait({ player, size = 'card' }) {
+  if (player?.portrait) return <img src={player.portrait} alt={`${player.name} portrait`} loading={size === 'profile' ? 'eager' : 'lazy'} fetchPriority={size === 'profile' ? 'high' : 'auto'} decoding="async" />;
   return <PlayerMark player={player} size={size} />;
 }
 
-export function PlayerDirectory() {
-  const [query, setQuery] = useState('');
-  const [role, setRole] = useState('');
-  const [gender, setGender] = useState('');
-  const [limit, setLimit] = useState(48);
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return players.filter((player) => {
-      if (role && player.role !== role) return false;
-      if (gender && player.gender !== gender) return false;
-      if (!q) return true;
-      return `${player.name} ${player.nationality} ${player.lastClubName}`.toLowerCase().includes(q);
-    });
-  }, [query, role, gender]);
-  const shown = filtered.slice(0, limit);
-  return <section className={styles.pageSection}><div className={styles.sectionHead}><div><span className={styles.kicker}>Player atlas · {players.length} core careers</span><h1>Pick a career. Follow the trail.</h1></div><p>Every card uses the same sourced record as the main site. Open a fully working Flair profile or the production statistics file.</p></div><div className={styles.filters}><label><span className="sr-only">Search players</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a player, nation or club" /></label><select aria-label="Filter by role" value={role} onChange={(event) => setRole(event.target.value)}><option value="">All roles</option>{Object.entries(ROLE_LABEL).map(([key, label]) => <option key={key} value={key}>{label}</option>)}</select><select aria-label="Filter by game" value={gender} onChange={(event) => setGender(event.target.value)}><option value="">All players</option><option value="men">Men’s football</option><option value="women">Women’s football</option></select><span>{filtered.length} matching · {shown.length} shown</span></div><div className={styles.atlasGrid}>{shown.map((player, index) => <Link key={player.id} to={`/design-lab/flair/players?id=${player.id}`} className={styles.playerCard}><span className={styles.cardNumber}>{String(index + 1).padStart(3, '0')}</span><div className={styles.cardPortrait}><Portrait player={player} /></div><span className={styles.cardRole}>{player.role}</span><h3>{player.name}</h3><p>{player.nationality} · {player.lastClubName || 'Club not recorded'}</p><div className={styles.cardFoot}><span>{player.careerApps != null ? `${player.careerApps} apps` : 'stats pending'}</span><span>{player.careerGoals != null ? `${player.careerGoals} goals` : '—'}</span></div></Link>)}</div>{shown.length < filtered.length ? <button type="button" className={styles.loadButton} onClick={() => setLimit((value) => value + 48)}>Load more careers →</button> : null}</section>;
+function formatValue(value) {
+  return value == null ? '—' : Number(value).toLocaleString('en-GB');
+}
+
+function StatisticsTab({ stats }) {
+  const [scope, setScope] = useState('allClub');
+  const [limit, setLimit] = useState(24);
+  const seasons = stats?.seasons || [];
+  const rows = seasons.filter((season) => season.scopes?.[scope]);
+  const career = stats?.career?.allClub;
+  const international = stats?.career?.international;
+  const sourceRef = career?.sourceRef || rows[0]?.scopes?.[scope]?.sourceRef;
+  return <div>
+    <div className={styles.sectionHead}><div><span className={styles.kicker}>Statistics · season by season</span><h2>Read the scope.</h2></div><p>All-club totals where the source provides them. League-only rows stay league-only.</p></div>
+    <div className={styles.factGrid}>
+      <div><span>Career apps · all club</span><strong>{formatValue(career?.apps)}</strong></div>
+      <div><span>Career goals · all club</span><strong>{formatValue(career?.goals)}</strong></div>
+      <div><span>International caps</span><strong>{formatValue(international?.apps)}</strong></div>
+      <div><span>International goals</span><strong>{formatValue(international?.goals)}</strong></div>
+    </div>
+    <div className={styles.scopeBar} role="group" aria-label="Statistics scope">
+      <button type="button" className={scope === 'allClub' ? styles.scopeActive : ''} aria-pressed={scope === 'allClub'} onClick={() => { setScope('allClub'); setLimit(24); }}>All club competitions<small>{seasons.filter((season) => season.scopes?.allClub).length} seasons</small></button>
+      <button type="button" className={scope === 'league' ? styles.scopeActive : ''} aria-pressed={scope === 'league'} onClick={() => { setScope('league'); setLimit(24); }}>League only<small>{seasons.filter((season) => season.scopes?.league).length} seasons</small></button>
+    </div>
+    {rows.length ? <div className={`${styles.seasonTable} ${styles.statsTable}`}><div><strong>Season</strong><span>Club</span><span>Apps</span><span>Goals</span><span>Assists</span><span>Minutes</span></div>{rows.slice(0, limit).map((season) => { const row = season.scopes?.[scope] || {}; return <div key={season.id || `${season.season}-${season.club}`}><strong>{season.season}</strong><span>{season.club}</span><span>{formatValue(row.apps)}</span><span>{formatValue(row.goals)}</span><span>{formatValue(row.assists)}</span><span>{formatValue(row.minutes)}</span></div>; })}</div> : <p className={styles.copy}>No {scope === 'league' ? 'league-only' : 'all-club'} season rows are recorded in this snapshot.</p>}
+    {rows.length > limit ? <button type="button" className={styles.loadButton} onClick={() => setLimit((value) => value + 24)}>Show more seasons →</button> : null}
+    <div className={styles.statsNotes}>
+      <p className={styles.copy}>A dash is unavailable, not zero. Career totals come from the source career table and are not a sum of the season rows. {sourceRef ? `Source row: ${sourceRef}.` : ''} {career?.verified ? 'Marked verified by the source pipeline.' : 'Not independently verified.'}</p>
+      <div className={styles.intlBox}><span className={styles.kicker}>International record</span>{international ? <><strong>{formatValue(international.apps)} caps · {formatValue(international.goals)} goals{international.assists != null ? ` · ${formatValue(international.assists)} assists` : ''}</strong><p>{international.coverage || 'National-team totals from the source table.'}</p></> : <p className={styles.copy}>No international total is recorded in this snapshot. That is a missing value, not a zero.</p>}</div>
+    </div>
+  </div>;
+}
+
+
+function AboutTab({ player, bio }) {
+  const positions = player.positions?.length ? player.positions.join(', ') : ROLE_LABEL[player.role] || 'not recorded';
+  const identity = [
+    ['Full name', player.name],
+    ['Nationality', player.nationality],
+    ['Birth date', player.birthDate || (player.birthYear ? String(player.birthYear) : null)],
+    ['Birth place', player.birthPlace],
+    ['Height', player.heightCm ? `${player.heightCm} cm` : null],
+    ['Positions', positions],
+    ['Career span', player.careerStartYear ? `${player.careerStartYear}–${player.careerEndYear || (player.status === 'active' ? 'present' : 'not recorded')}` : null],
+    ['National team', player.nationalTeamCountry],
+  ].filter(([, value]) => value);
+  return <div className={styles.twoCol}>
+    <div>
+      <span className={styles.kicker}>Source biography</span>
+      {bio?.paragraphs?.length ? bio.paragraphs.slice(0, 4).map((paragraph) => <p key={paragraph.slice(0, 48)} className={styles.copy}>{paragraph}</p>) : <p className={styles.copy}>No attributed source biography is available for this player in the current snapshot.</p>}
+      {bio?.url ? <p className={styles.copy}>Source: <a href={bio.url}>Wikipedia — {bio.title} ↗</a> · {bio.license || 'CC BY-SA 4.0'} · retrieved {bio.retrievedAt || 'date not recorded'}</p> : null}
+    </div>
+    <aside className={styles.aside}>
+      <span className={styles.kicker}>Identity</span>
+      <div className={styles.identityList}>{identity.map(([label, value]) => <div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div>
+      <span className={styles.kicker}>Coverage note</span>
+      <p>Identity comes from Wikidata; the biography is an attributed Wikipedia extract. Missing fields stay missing.</p>
+    </aside>
+  </div>;
 }
 
 export function PlayerFile({ id }) {
   const [profile, setProfile] = useState(null);
-  const [stats, setStats] = useState(() => getCachedPlayerStats(id));
+  const [status, setStatus] = useState('loading');
+  const [stats, setStats] = useState(null);
   const [tab, setTab] = useState('overview');
   const [bio, setBio] = useState(null);
-  useEffect(() => { let alive = true; setProfile(null); setBio(null); loadPlayerProfile(id).then((value) => { if (alive) setProfile(value); }); loadPlayerStats(id).then((value) => { if (alive) setStats(value); }); return () => { alive = false; }; }, [id]);
+  useEffect(() => { let alive = true; setProfile(null); setBio(null); setStatus('loading'); setStats(null); loadPlayerProfile(id).then((value) => { if (!alive) return; setProfile(value); setStatus(value ? 'ready' : 'missing'); }); return () => { alive = false; }; }, [id]);
   useEffect(() => { if (tab !== 'about') return undefined; let alive = true; loadPlayerExtract(id).then((value) => { if (alive) setBio(value); }).catch(() => {}); return () => { alive = false; }; }, [id, tab]);
-  if (!profile) return <div className={styles.loading}>Loading player record…</div>;
+  useEffect(() => { if (tab !== 'statistics' || stats) return undefined; let alive = true; loadPlayerStats(id).then((value) => { if (alive) setStats(value); }); return () => { alive = false; }; }, [id, tab, stats]);
+  if (status === 'loading') return <div className={styles.loading}>Loading player record…</div>;
+  if (status === 'missing' || !profile) return <section className={styles.pageSection}><div className={styles.sectionHead}><div><span className={styles.kicker}>Player file</span><h1>No record at this address.</h1></div><p>The player is not in the current snapshot. Search the atlas for a core career.</p></div><Link className={styles.loadButton} to="/design-lab/flair/players">Back to the player atlas →</Link></section>;
   const player = profile.player;
   const club = profile.clubs?.[player.lastClubId] || null;
   const current = profile.currentClub;
   const related = Object.values(profile.relatedByClub || {}).flat().slice(0, 8);
-  const career = stats?.career?.allClub || stats?.career || null;
+  const career = profile.career || stats?.career?.allClub || null;
   return <section className={styles.pageSection}>
     <div className={styles.profileHero} style={{ '--club': getClubColors(club || player).primary }}>
-      <div className={styles.profilePortrait}><Portrait player={{ ...player, portrait: profile.portrait?.file }} /></div>
+      <div className={styles.profilePortrait}><Portrait player={{ ...player, portrait: profile.portrait?.file }} size="profile" /></div>
       <div className={styles.profileCopy}><span className={styles.kicker}>Player file · {player.role}</span><h1>{player.name}</h1><p>{[player.nationality, player.birthDate?.slice(0, 4) || player.birthYear, club?.name].filter(Boolean).join(' · ')}</p>
         <div className={styles.profileStats}><div><strong>{career?.apps ?? '—'}</strong><span>career apps</span></div><div><strong>{career?.goals ?? '—'}</strong><span>career goals</span></div><div><strong>{player.honours?.length || 0}</strong><span>honours</span></div><div><strong>{player.spells?.length || 0}</strong><span>club spells</span></div></div>
-        <div className={styles.profileLinks}><Link to={`/players/${player.id}`}>Full statistics →</Link><Link to="/design-lab/flair/players">Back to atlas</Link>{club ? <Link to={`/design-lab/flair/clubs?id=${club.id}`}>Club file →</Link> : null}</div>
+        <div className={styles.profileLinks}><Link to={`/players/${player.id}`}>Full statistics →</Link><Link to="/design-lab/flair/players">Back to atlas</Link>{club ? <Link to={`/design-lab/flair/clubs?id=${club.id}`}>Club file →</Link> : null}</div>{profile.portrait?.credit ? <p className={styles.portraitCredit}>Portrait: {profile.portrait.credit}{profile.portrait.license ? ` · ${profile.portrait.license}` : ''}</p> : null}
       </div>
     </div>
     <div className={styles.clubTabs} role="tablist" aria-label="Player sections">{['overview', 'statistics', 'career', 'honours', 'about'].map((item) => <button key={item} type="button" role="tab" aria-selected={tab === item} className={tab === item ? styles.tabActive : ''} onClick={() => setTab(item)}>{item}</button>)}</div>
-    {tab === 'overview' ? <div className={styles.twoCol}><div><span className={styles.kicker}>The record</span><p className={styles.copy}>{player.name} is a {player.nationality || 'footballer'} {ROLE_LABEL[player.role] || 'player'} with {player.spells?.length || 0} documented senior club spells. Career totals come from the Wikipedia table where available; a dash is not zero. {current ? `Current club context: ${current.club?.name || current.clubName} (${current.asOf}).` : 'No verified current club is claimed.'}</p><div className={styles.relatedGrid}>{related.map((item) => <Link key={item.id} to={`/design-lab/flair/players?id=${item.id}`} className={styles.relatedCard}><PlayerMark player={item} club={club} size="sm" /><span><strong>{item.name}</strong><small>{item.role} · {item.nationality}</small></span></Link>)}</div></div><aside className={styles.aside}><span className={styles.kicker}>Club colours</span><div className={styles.colourBlock} style={{ background: getClubColors(club || player).primary }} /><p>{club?.name || 'Club not recorded'}</p>{club ? <Link to={`/design-lab/flair/clubs?id=${club.id}`}>Open the club file →</Link> : null}<Link to="/design-lab/flair/arcade">Play the arcade →</Link></aside></div> : null}
-    {tab === 'statistics' ? <div><div className={styles.sectionHead}><div><span className={styles.kicker}>Statistics · all club competitions</span><h2>Read the scope.</h2></div><Link to={`/players/${player.id}`}>Full statistical profile →</Link></div><div className={styles.seasonTable}><div><strong>Season</strong><span>Club</span><span>Apps</span><span>Goals</span><span>Assists</span></div>{(stats?.seasons || []).slice(0, 24).map((season) => { const scope = season.scopes?.allClub || season.scopes?.league || {}; return <div key={season.id || `${season.season}-${season.club}`}><strong>{season.season}</strong><span>{season.club}</span><span>{scope.apps ?? '—'}</span><span>{scope.goals ?? '—'}</span><span>{scope.assists ?? '—'}</span></div>; })}</div><p className={styles.copy}>All-club totals are used where the source provides them; league-only rows stay league-only. A dash is unavailable, not zero. Career totals are shown separately in the hero. International: {stats?.career?.international?.apps ?? '—'} apps · {stats?.career?.international?.goals ?? '—'} goals.</p></div> : null}
+    {tab === 'overview' ? <div className={styles.twoCol}><div><span className={styles.kicker}>The record</span><p className={styles.copy}>{player.name} is a {player.nationality || 'footballer'} {ROLE_LABEL[player.role] || 'player'} with {player.spells?.length || 0} documented senior club spells. Career totals come from the Wikipedia table where available; a dash is not zero. {current ? `Current club context: ${current.club?.name || current.clubName} (${current.asOf}).` : 'No verified current club is claimed.'}</p><div className={styles.relatedGrid}>{related.map((item) => <Link key={item.id} to={`/design-lab/flair/player?id=${item.id}`} className={styles.relatedCard}><PlayerMark player={item} club={club} size="sm" /><span><strong>{item.name}</strong><small>{item.role} · {item.nationality}</small></span></Link>)}</div></div><aside className={styles.aside}><span className={styles.kicker}>Club colours</span><div className={styles.colourBlock} style={{ background: getClubColors(club || player).primary }} /><p>{club?.name || 'Club not recorded'}</p>{club ? <Link to={`/design-lab/flair/clubs?id=${club.id}`}>Open the club file →</Link> : null}<Link to="/design-lab/flair/arcade">Play the arcade →</Link></aside></div> : null}
+    {tab === 'statistics' ? (stats ? <StatisticsTab stats={stats} /> : <div className={styles.loading}>Loading the statistics shard…</div>) : null}
     {tab === 'career' ? <div><span className={styles.kicker}>Career ribbon</span><div className={styles.careerRibbon}>{player.spells.filter((spell) => spell.start).map((spell) => <div key={`${spell.clubId}-${spell.start}`}><span>{spell.start?.slice(0, 4)}{spell.end ? `–${spell.end.slice(2, 4)}` : spell.ongoing ? '–now' : ''}</span><strong>{spell.clubName}</strong></div>)}</div></div> : null}
-    {tab === 'about' ? <div className={styles.twoCol}><div><span className={styles.kicker}>Source biography</span>{bio?.paragraphs?.length ? bio.paragraphs.slice(0, 4).map((paragraph) => <p key={paragraph.slice(0, 48)} className={styles.copy}>{paragraph}</p>) : <p className={styles.copy}>No attributed source biography is available for this player in the current snapshot.</p>}{bio?.url ? <p className={styles.copy}>Source: <a href={bio.url}>Wikipedia — {bio.title} ↗</a> · {bio.license || 'CC BY-SA 4.0'} · retrieved {bio.retrievedAt || 'date not recorded'}</p> : null}</div><aside className={styles.aside}><span className={styles.kicker}>Identity</span><p>{player.name} · {player.nationality} · {ROLE_LABEL[player.role]}</p><p>Born {player.birthDate || player.birthYear || 'not recorded'} · {player.heightCm ? `${player.heightCm} cm` : 'height not recorded'}</p></aside></div> : null}
+    {tab === 'about' ? <AboutTab player={player} bio={bio} /> : null}
     {tab === 'honours' ? <div className={styles.honoursGrid}>{(player.honours || []).map((honour) => <div key={honour.competition}><strong>{honour.count}×</strong><span>{honour.competition}</span></div>)}{!(player.honours || []).length ? <p className={styles.copy}>No honours are recorded in the current source.</p> : null}</div> : null}
   </section>;
 }
 
+const Directory = lazy(() => import('./FlairPlayerDirectory.jsx'));
+
 export default function Players() {
   const [params] = useSearchParams();
   const id = params.get('id') || params.get('player');
-  return id ? <PlayerFile id={id} /> : <PlayerDirectory />;
+  return id ? <PlayerFile id={id} /> : <Suspense fallback={<div className={styles.loading}>Loading the player atlas…</div>}><Directory /></Suspense>;
 }

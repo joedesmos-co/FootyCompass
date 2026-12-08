@@ -13,6 +13,7 @@ const columns = [
       { label: 'Clubs', to: '/explore/clubs' },
       { label: 'Leagues', to: '/explore/leagues' },
       { label: 'Universal search', to: '/search' },
+      { label: 'Flair beta', to: '/design-lab/flair' },
     ],
   },
   {

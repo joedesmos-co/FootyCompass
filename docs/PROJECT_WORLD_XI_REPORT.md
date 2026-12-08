@@ -6,7 +6,7 @@ Ending commit: the commit containing this report
 
 **Prototype:** `/design-lab/flair`
 
-Status: **working isolated experiment, deployed to the public-beta site**. No purchase, provider contact, owner acceptance or commercial clearance.
+Status: **public beta, deployed to the site and noindex while under review**. See `docs/PUBLIC_BETA_CAMPAIGN_REPORT.md` for the current campaign. No purchase, provider contact, owner acceptance or commercial clearance.
 
 Live prototype: `https://footycompass.com/design-lab/flair/`  
 Deployed commit: `7746357c`  
@@ -111,7 +111,7 @@ No discovery card sends the visitor into an unrelated visual system.
 
 - Career Challenge remains the flagship: three file-access modes, progressive club reveals, scoring costs, hints, wrong-answer comparison, player debrief, run strip, final share/replay, optional sound and reduced motion.
 - Connection Five is now a **Flair-native visual game** with portrait-led player sides, club chips, a bridge marker, connection-type label, visual options, feedback and final score. It uses the existing validated 265 puzzles.
-- Club Mastery and Daily Challenge remain available from the arcade with their existing gameplay.
+- Club Mastery and Daily Challenge are now Flair-native, alongside Mystery Player, with Flair-specific scoring, explanations and share cards.
 - Time Machine, Head to Head, Journey and Passport are linked through the arcade/discovery hub.
 - No new standalone prototype was created.
 
@@ -180,6 +180,6 @@ The full regression matrix had **621 passed, 27 skipped, 2 Chromium-only timeout
 
 - The player atlas index is 448 KiB; only the directory route loads it.
 - Home and profile routes are lightweight, but Flair remains a design-lab experiment, not a production launch.
-- 69 statistics sources, 391 portraits, 3 biographies, 485 basic identities, 352 no-QID clubs and 206 thin routes remain.
+- 69 statistics sources, 357 portraits, 2 biographies, 485 basic identities, 352 no-QID clubs, 421 unrouted clubs and 206 thin routes remain as of the public-beta campaign.
 - Only three clubs have bespoke visual hero treatment; all other clubs use the reusable template.
 - Owner review is outstanding.

@@ -1702,3 +1702,160 @@
     flex-direction: column;
   }
 }
+
+/* Flair public-beta entry point */
+.flairSection {
+  padding: clamp(2.4rem, 5vw, 4rem) 0;
+  background: #12130f;
+  color: #f2ead8;
+}
+
+.flairBand {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.flairKicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+  color: #d8ff5f;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.flairKicker::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d8ff5f;
+  box-shadow: 0 0 0 4px rgba(216, 255, 95, 0.14);
+}
+
+.flairCopy h2 {
+  margin: 0;
+  color: #f2ead8;
+  font-family: var(--font-condensed);
+  font-size: clamp(3.4rem, 8vw, 6.4rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 0.82;
+  text-transform: uppercase;
+}
+
+.flairCopy h2 em {
+  color: #b33228;
+  font-style: normal;
+}
+
+.flairCopy p {
+  max-width: 48ch;
+  margin: 1.2rem 0 1.4rem;
+  color: #b9b2a3;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.flairActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.flairPrimary,
+.flairSecondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 1rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.flairPrimary {
+  background: #d8ff5f;
+  color: #12130f !important;
+}
+
+.flairSecondary {
+  border: 1px solid rgba(242, 234, 216, 0.35);
+  color: #f2ead8;
+}
+
+.flairSecondary:hover {
+  border-color: #f2ead8;
+}
+
+.flairLinks {
+  display: grid;
+  gap: 1px;
+  border: 1px solid rgba(242, 234, 216, 0.18);
+  background: rgba(242, 234, 216, 0.18);
+}
+
+.flairLink {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 0.15rem 0.6rem;
+  padding: 1rem;
+  background: #1a1b16;
+  transition: background 0.2s var(--ease);
+}
+
+.flairLink:hover {
+  background: #23241d;
+}
+
+.flairLink > span {
+  grid-row: span 3;
+  color: #ff9184;
+  font-family: var(--font-condensed);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.flairLink strong {
+  color: #f2ead8;
+  font-family: var(--font-condensed);
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.flairLink small {
+  color: #b9b2a3;
+  font-size: 0.74rem;
+  line-height: 1.45;
+}
+
+.flairLink b {
+  margin-top: 0.25rem;
+  color: #d8ff5f;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .flairBand {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .flairCopy h2 {
+    font-size: clamp(3rem, 16vw, 4.4rem);
+  }
+
+  .flairLink {
+    padding: 0.85rem;
+  }
+}

@@ -64,6 +64,21 @@
   color: var(--paper);
 }
 
+.navLinkFlair {
+  color: #d8ff5f;
+  font-weight: 700;
+}
+
+.navLinkFlair::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  margin-right: 0.42rem;
+  border-radius: 50%;
+  background: #d8ff5f;
+  box-shadow: 0 0 0 3px rgba(216, 255, 95, 0.14);
+}
+
 .headerActions {
   display: flex;
   align-items: center;
@@ -179,6 +194,7 @@
 
 .mobileNavLink {
   display: flex;
+  color: var(--paper);
   align-items: baseline;
   justify-content: space-between;
   padding: 0.7rem 0;
@@ -200,6 +216,15 @@
   font-size: 0.62rem;
   font-weight: 600;
   letter-spacing: 0.1em;
+}
+
+.mobileNavFlair {
+  color: #d8ff5f;
+}
+
+.mobileNavFlair .mobileNavNumber {
+  color: #d8ff5f;
+  opacity: 0.65;
 }
 
 .mobileMenuActions {

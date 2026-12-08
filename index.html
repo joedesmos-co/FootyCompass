@@ -16,6 +16,24 @@
     <link rel="preload" href="/fonts/barlow-condensed-600-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (function () {
+        var path = window.location.pathname.replace(/\/+$/, '');
+        var params = new URLSearchParams(window.location.search);
+        var id = params.get('id') || params.get('player') || params.get('club');
+        if (!id) return;
+        var href = null;
+        if (path === '/design-lab/flair/players') href = '/data/profiles/players/' + encodeURIComponent(id) + '.json';
+        if (path === '/design-lab/flair/clubs') href = '/data/profiles/clubs/' + encodeURIComponent(id) + '.json';
+        if (!href) return;
+        var link = document.createElement('link');
+        link.rel = 'preload';
+        link.as = 'fetch';
+        link.crossOrigin = 'anonymous';
+        link.href = href;
+        document.head.appendChild(link);
+      })();
+    </script>
     <title>FootyCompass — Football is bigger than 90 minutes</title>
   </head>
   <body>

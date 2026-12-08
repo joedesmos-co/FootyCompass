@@ -109,6 +109,31 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className={styles.flairSection} aria-labelledby="flair-entry-heading">
+        <div className={`container ${styles.flairBand}`}>
+          <div className={styles.flairCopy}>
+            <span className={styles.flairKicker}>New · FootyCompass Flair</span>
+            <h2 id="flair-entry-heading">Football,<br /><em>played loud.</em></h2>
+            <p>A second, bolder way into the archive: every career, every club file, historical seasons, five games and an XI board. Same sourced record. No account, no invented ratings.</p>
+            <div className={styles.flairActions}>
+              <Link to="/design-lab/flair" className={styles.flairPrimary}>Enter Flair →</Link>
+              <Link to="/design-lab/flair/arcade" className={styles.flairSecondary}>Play the arcade</Link>
+            </div>
+          </div>
+          <div className={styles.flairLinks}>
+            <Link to="/design-lab/flair/players" className={styles.flairLink}>
+              <span>01</span><strong>Player Atlas</strong><small>{stats.players} sourced careers, portraits and club paths</small><b>Open →</b>
+            </Link>
+            <Link to="/design-lab/flair/clubs" className={styles.flairLink}>
+              <span>02</span><strong>Club Files</strong><small>Every routable club, its legends, seasons and colours</small><b>Open →</b>
+            </Link>
+            <Link to="/design-lab/flair/career" className={styles.flairLink}>
+              <span>03</span><strong>Career Challenge</strong><small>Five progressive careers. Read the path, name the player.</small><b>Play →</b>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className={styles.myClubSection}>
         <div className="container">
           <MyClubHomeCard clubs={home.myClubs} />

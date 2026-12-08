@@ -65,8 +65,14 @@ for (const { player, image } of candidates) {
   if ((info.width || 0) < 240 || (info.height || 0) < 240) { rejected.push({ id: player.id, name: player.name, reason: 'source too small', image }); continue; }
   if (!info.thumburl) { rejected.push({ id: player.id, name: player.name, reason: 'no thumb', image }); continue; }
   try {
-    const response = await fetch(info.thumburl, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    let response = null;
+    for (let attempt = 0; attempt < 7; attempt += 1) {
+      response = await fetch(info.thumburl, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) });
+      if (response.ok) break;
+      if (response.status === 429 || response.status >= 500) { await sleep(Math.min(30000, 3000 * (attempt + 1))); continue; }
+      break;
+    }
+    if (!response?.ok) throw new Error(`HTTP ${response?.status || 'no response'}`);
     const file = `/images/players/${player.id}.jpg`;
     const absolute = `public${file}`;
     fs.writeFileSync(absolute, Buffer.from(await response.arrayBuffer()));

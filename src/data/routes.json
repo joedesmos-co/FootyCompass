@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T23:21:13.380Z",
+  "generatedAt": "2026-12-08T02:00:41.112Z",
   "dataAsOf": "2026-11-29",
-  "total": 3348,
+  "total": 3352,
   "indexable": 2617,
   "routes": [
     {
@@ -329,6 +329,13 @@
       "indexable": false
     },
     {
+      "path": "/design-lab/flair/player",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
       "path": "/design-lab/flair/clubs",
       "priority": 0.01,
       "changefreq": "yearly",
@@ -344,6 +351,27 @@
     },
     {
       "path": "/design-lab/flair/career",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/mystery",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/daily",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/design-lab/flair/club-mastery",
       "priority": 0.01,
       "changefreq": "yearly",
       "type": "design-lab",

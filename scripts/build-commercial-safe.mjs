@@ -31,6 +31,7 @@ function regenerateRoutes() {
   spawnSync('node', ['scripts/build-club-profile-shards.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-routes.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-home-data.mjs'], { stdio: 'inherit' });
+  spawnSync('node', ['scripts/build-flair-data.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-layout-index.mjs'], { stdio: 'inherit' });
   spawnSync('node', ['scripts/build-player-stats-shards.mjs'], { stdio: 'inherit' });
 }

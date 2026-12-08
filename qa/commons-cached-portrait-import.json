@@ -1,12 +1,27 @@
 {
-  "generatedAt": "2026-12-05T20:22:40.149Z",
-  "candidates": 46,
-  "added": 0,
+  "generatedAt": "2026-12-07T23:54:02.750Z",
+  "candidates": 64,
+  "added": 45,
   "rejected": [
     {
-      "id": "ayden-heaven",
-      "name": "Ayden Heaven",
-      "reason": "no valid cached file"
+      "id": "abdul-mumin",
+      "name": "Abdul Mumin",
+      "reason": "download HTTP 429"
+    },
+    {
+      "id": "alberto-risco",
+      "name": "Alberto Risco",
+      "reason": "download HTTP 429"
+    },
+    {
+      "id": "alexander-shaw",
+      "name": "Alexander Shaw",
+      "reason": "download HTTP 429"
+    },
+    {
+      "id": "alvaro-nunez",
+      "name": "Álvaro Núñez",
+      "reason": "download HTTP 429"
     },
     {
       "id": "facundo-mura",
@@ -14,14 +29,14 @@
       "reason": "no valid cached file"
     },
     {
-      "id": "guglielmo-vicario",
-      "name": "Guglielmo Vicario",
-      "reason": "no valid cached file"
+      "id": "giovanni-leoni",
+      "name": "Giovanni Leoni",
+      "reason": "download HTTP 429"
     },
     {
-      "id": "jon-ander-olasagasti",
-      "name": "Jon Ander Olasagasti",
-      "reason": "no valid cached file"
+      "id": "lennart-karl",
+      "name": "Lennart Karl",
+      "reason": "download HTTP 429"
     },
     {
       "id": "luca-zidane",
@@ -29,33 +44,8 @@
       "reason": "no valid cached file"
     },
     {
-      "id": "marco-bizot",
-      "name": "Marco Bizot",
-      "reason": "no valid cached file"
-    },
-    {
-      "id": "ozan-kabak",
-      "name": "Ozan Kabak",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "pablo-barrios",
-      "name": "Pablo Barrios",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "raul-de-tomas",
-      "name": "Raúl de Tomás",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "timothy-chandler",
-      "name": "Timothy Chandler",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "tobias-sippel",
-      "name": "Tobias Sippel",
+      "id": "miguel-gutierrez",
+      "name": "Miguel Gutiérrez",
       "reason": "download HTTP 429"
     },
     {
@@ -69,6 +59,11 @@
       "reason": "download HTTP 429"
     },
     {
+      "id": "alex-millan",
+      "name": "Álex Millán",
+      "reason": "download HTTP 429"
+    },
+    {
       "id": "angel-arcos",
       "name": "Ángel Arcos",
       "reason": "download HTTP 429"
@@ -79,38 +74,8 @@
       "reason": "download HTTP 429"
     },
     {
-      "id": "chidera-ejuke",
-      "name": "Chidera Ejuke",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "christian-walton",
-      "name": "Christian Walton",
-      "reason": "download HTTP 429"
-    },
-    {
       "id": "costinha",
       "name": "Costinha",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "dan-bentley",
-      "name": "Dan Bentley",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "dara-o-shea",
-      "name": "Dara O'Shea",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "david-button",
-      "name": "David Button",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "david-hancko",
-      "name": "Dávid Hancko",
       "reason": "download HTTP 429"
     },
     {
@@ -119,58 +84,8 @@
       "reason": "download HTTP 429"
     },
     {
-      "id": "modou-keba-cisse",
-      "name": "Modou Kéba Cissé",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "alysson",
-      "name": "Alysson",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "jaidon-anthony",
-      "name": "Jaidon Anthony",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "ibrahim-osman",
-      "name": "Ibrahim Osman",
-      "reason": "download HTTP 429"
-    },
-    {
       "id": "george-king",
       "name": "George King",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "rodrigo-muniz",
-      "name": "Rodrigo Muniz",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "lewis-koumas",
-      "name": "Lewis Koumas",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "habib-diarra",
-      "name": "Habib Diarra",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "brian",
-      "name": "Brian",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "costa",
-      "name": "Costa",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "macia",
-      "name": "Macia",
       "reason": "download HTTP 429"
     },
     {
@@ -179,58 +94,8 @@
       "reason": "download HTTP 429"
     },
     {
-      "id": "julio-diaz",
-      "name": "Julio Díaz",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "carmona",
-      "name": "Carmona",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "lebarbier",
-      "name": "Lebarbier",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "andres-rodriguez",
-      "name": "Andres Rodriguez",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "de-haas",
-      "name": "De Haas",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "ndukwe",
-      "name": "Ndukwe",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "lalo",
-      "name": "Lalo",
-      "reason": "download HTTP 429"
-    },
-    {
       "id": "david-lopez",
       "name": "David López",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "davinchi",
-      "name": "Davinchi",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "boselli",
-      "name": "Boselli",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "fran-perez",
-      "name": "Fran Pérez",
       "reason": "download HTTP 429"
     }
   ]

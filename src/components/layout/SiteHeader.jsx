@@ -16,6 +16,7 @@ const navItems = [
   { label: 'Games', to: '/play', prefixes: ['/play'] },
   { label: 'Tools', to: '/tools', prefixes: ['/tools'] },
   { label: 'Learn', to: '/learn', prefixes: ['/learn'] },
+  { label: 'Flair', to: '/design-lab/flair', prefixes: ['/design-lab/flair'], accent: true },
 ];
 
 export default function SiteHeader() {
@@ -63,7 +64,7 @@ export default function SiteHeader() {
           <Wordmark size={28} onClick={() => setMenuOpen(false)} />
           <nav className={styles.nav} aria-label="Primary">
             {navItems.map((item) => (
-              <NavLink key={item.to} to={item.to} className={`${styles.navLink} ${isActive(item) ? styles.navLinkActive : ''}`}>
+              <NavLink key={item.to} to={item.to} className={`${styles.navLink} ${item.accent ? styles.navLinkFlair : ''} ${isActive(item) ? styles.navLinkActive : ''}`}>
                 {item.label}
               </NavLink>
             ))}
@@ -101,7 +102,7 @@ export default function SiteHeader() {
         <div id="mobile-menu" className={styles.mobileMenu}>
           <nav className={styles.mobileNav} aria-label="Mobile primary">
             {navItems.map((item, index) => (
-              <NavLink key={item.to} to={item.to} className={`${styles.mobileNavLink} ${isActive(item) ? styles.mobileNavActive : ''}`} onClick={() => setMenuOpen(false)}>
+              <NavLink key={item.to} to={item.to} className={`${styles.mobileNavLink} ${item.accent ? styles.mobileNavFlair : ''} ${isActive(item) ? styles.mobileNavActive : ''}`} onClick={() => setMenuOpen(false)}>
                 <span>{item.label}</span>
                 <span className={styles.mobileNavNumber}>{String(index + 1).padStart(2, '0')}</span>
               </NavLink>

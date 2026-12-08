@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T01:04:06.146Z",
-  "candidates": 54,
-  "added": 12,
+  "generatedAt": "2026-12-08T00:17:51.090Z",
+  "candidates": 23,
+  "added": 10,
   "rejected": [
     {
       "id": "michel-platini",
@@ -26,12 +26,6 @@
       "name": "Luca Zidane",
       "reason": "source too small",
       "image": "Real Madrid C.F. the Winner Of The Champions League in 2018 (1) (Luca).jpg"
-    },
-    {
-      "id": "marco-bizot",
-      "name": "Marco Bizot",
-      "reason": "source too small",
-      "image": "Marco-bizot-1379534362.jpg"
     },
     {
       "id": "nico-elvedi",
@@ -80,174 +74,6 @@
       "name": "Charly Alcaraz",
       "reason": "source too small",
       "image": "Charly Alcaraz (cropped).jpg"
-    },
-    {
-      "id": "tomas-kalas",
-      "name": "Tomáš Kalas",
-      "reason": "download HTTP 429",
-      "image": "Tomáš Kalas 20180601 AUSCZE 3910 (cropped).jpg"
-    },
-    {
-      "id": "kenan-karaman",
-      "name": "Kenan Karaman",
-      "reason": "download HTTP 429",
-      "image": "Kenan Karaman.jpg"
-    },
-    {
-      "id": "milan-pio-esposito",
-      "name": "Pio Esposito",
-      "reason": "download HTTP 429",
-      "image": "Francesco Pio Esposito a La Spezia (cropped).jpg"
-    },
-    {
-      "id": "neal-maupay",
-      "name": "Neal Maupay",
-      "reason": "download HTTP 429",
-      "image": "Maupay asse om 2425.png"
-    },
-    {
-      "id": "alexi-koum",
-      "name": "Alexi Koum",
-      "reason": "download HTTP 429",
-      "image": "Koum asse om 2425.png"
-    },
-    {
-      "id": "anthony-rouault",
-      "name": "Anthony Rouault",
-      "reason": "download HTTP 429",
-      "image": "Rouault 2022-01-19 3 (cropped).jpg"
-    },
-    {
-      "id": "mahdi-camara",
-      "name": "Mahdi Camara",
-      "reason": "source too small",
-      "image": "MahdiCamara2018.png"
-    },
-    {
-      "id": "tiago-santos",
-      "name": "Tiago Santos",
-      "reason": "download HTTP 429",
-      "image": "RC Lens - Lille OSC (08-10-2023) 7 (cropped).jpg"
-    },
-    {
-      "id": "dilane-bakwa",
-      "name": "Dilane Bakwa",
-      "reason": "download HTTP 429",
-      "image": "Bakwa asse rcsa 2425.jpg"
-    },
-    {
-      "id": "gaetan-perrin",
-      "name": "Gaëtan Perrin",
-      "reason": "download HTTP 429",
-      "image": "Zen-OL16 (7).jpg"
-    },
-    {
-      "id": "lassine-diarra",
-      "name": "Lassine Diarra",
-      "reason": "download HTTP 429",
-      "image": "Diarra asse ol 2425.png"
-    },
-    {
-      "id": "clinton-mata",
-      "name": "Clinton Mata",
-      "reason": "download HTTP 429",
-      "image": "Mata asse ol 2425.png"
-    },
-    {
-      "id": "noah-nartey",
-      "name": "Noah Nartey",
-      "reason": "download HTTP 429",
-      "image": "Noah Nartey (2023).png"
-    },
-    {
-      "id": "yehvann-diouf",
-      "name": "Yehvann Diouf",
-      "reason": "download HTTP 429",
-      "image": "Diouf asse sr 2425.png"
-    },
-    {
-      "id": "mohamed-abdelmonem",
-      "name": "Mohamed Abdelmonem",
-      "reason": "download HTTP 429",
-      "image": "Abdelmonem asse ogcn 2425.png"
-    },
-    {
-      "id": "youssouf-ndayishimiye",
-      "name": "Youssouf Ndayishimiye",
-      "reason": "download HTTP 429",
-      "image": "Ndayishimiye asse ogcn 2425.png"
-    },
-    {
-      "id": "sofiane-diop",
-      "name": "Sofiane Diop",
-      "reason": "download HTTP 429",
-      "image": "Diop asse ogcn 2425.png"
-    },
-    {
-      "id": "melvin-zinga",
-      "name": "Melvin Zinga",
-      "reason": "download HTTP 429",
-      "image": "Zinga asse sco 2425.png"
-    },
-    {
-      "id": "carlens-arcus",
-      "name": "Carlens Arcus",
-      "reason": "download HTTP 429",
-      "image": "Lens B - Troyes B (13-02-2016) 48.JPG"
-    },
-    {
-      "id": "jordan-lefort",
-      "name": "Jordan Lefort",
-      "reason": "download HTTP 429",
-      "image": "Lefort asse sco 2425.png"
-    },
-    {
-      "id": "lilian-raolisoa",
-      "name": "Lilian Raolisoa",
-      "reason": "download HTTP 429",
-      "image": "Raolisoa asse sco 2425.png"
-    },
-    {
-      "id": "yassin-belkhdim",
-      "name": "Yassin Belkhdim",
-      "reason": "download HTTP 429",
-      "image": "Belkhdim asse sco 2425.png"
-    },
-    {
-      "id": "jim-allevinah",
-      "name": "Jim Allevinah",
-      "reason": "download HTTP 429",
-      "image": "Allevinah asse sco 2425.png"
-    },
-    {
-      "id": "christian-mawissa",
-      "name": "Christian Mawissa",
-      "reason": "download HTTP 429",
-      "image": "Mawissa asse asm 2425.png"
-    },
-    {
-      "id": "city-a-abdulkadir-omur",
-      "name": "Abdülkadir Ömür",
-      "reason": "download HTTP 429",
-      "image": "Abdus Omur 2017.jpg"
-    },
-    {
-      "id": "city-a-sorba-thomas",
-      "name": "Sorba Thomas",
-      "reason": "download HTTP 429",
-      "image": "Thomas asse fcn 2425.png"
-    },
-    {
-      "id": "city-a-joe-gelhardt",
-      "name": "Joe Gelhardt",
-      "reason": "download HTTP 429",
-      "image": "Gelhardt.jpg"
-    },
-    {
-      "id": "city-a-mohamed-ali-cho",
-      "name": "Mohamed-Ali Cho",
-      "reason": "download HTTP 429",
-      "image": "Cho asse ogcn 2425.png"
     },
     {
       "id": "oviedo-jacobo-gonzalez",

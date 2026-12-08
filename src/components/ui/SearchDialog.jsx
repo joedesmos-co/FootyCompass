@@ -126,7 +126,7 @@ export default function SearchDialog({ open, onClose }) {
             className={styles.searchPanelInput}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search players, clubs, leagues, guides…"
+            placeholder="Search players, clubs, guides…"
             aria-label="Search players, clubs, leagues and guides"
             autoComplete="off"
             spellCheck="false"

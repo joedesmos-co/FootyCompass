@@ -90,8 +90,8 @@
 
 .playerMarkRole {
   position: absolute;
-  right: -2px;
-  bottom: -2px;
+  right: 1px;
+  bottom: 1px;
   z-index: 2;
   padding: 1px 3px;
   border-radius: 3px;

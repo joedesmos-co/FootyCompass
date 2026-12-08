@@ -18,6 +18,7 @@ const REJECT_TITLE = /(logo|crest|stadium|autograph|signature|map|diagram|flag|t
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const chunks = (list, size) => { const out = []; for (let i = 0; i < list.length; i += size) out.push(list.slice(i, i + size)); return out; };
 const stripHtml = (value = '') => value.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const fileKey = (value = '') => value.replace(/^File:/i, '').replace(/_/g, ' ').trim();
 const titleFor = (player) => {
   try {
     return decodeURIComponent(new URL(player.source.wikipedia).pathname.split('/wiki/')[1] || '').replace(/_/g, ' ');
@@ -67,7 +68,7 @@ for (const batch of chunks([...new Set(pageImages.values())], 40)) {
   try { data = await api(url); } catch (error) { console.log('WARN Commons batch', error.message); await sleep(2000); continue; }
   for (const page of Object.values(data.query?.pages || {})) {
     const info = page.imageinfo?.[0];
-    if (info) commons.set(page.title.replace(/^File:/i, ''), info);
+    if (info) commons.set(fileKey(page.title), info);
   }
   await sleep(1200);
 }
@@ -77,7 +78,7 @@ const rejected = [];
 let added = 0;
 for (const [id, image] of pageImages) {
   if (accepted[id]?.file || REJECT_TITLE.test(image)) continue;
-  const info = commons.get(image);
+  const info = commons.get(fileKey(image));
   if (!info) { rejected.push({ id, image, reason: 'not on Commons' }); continue; }
   const meta = info.extmetadata || {};
   const license = stripHtml(meta.LicenseShortName?.value || '');
@@ -85,8 +86,14 @@ for (const [id, image] of pageImages) {
   if (!['image/jpeg', 'image/png', 'image/webp'].includes(info.mime)) { rejected.push({ id, image, reason: `mime ${info.mime}` }); continue; }
   if ((info.width || 0) < 240 || (info.height || 0) < 240 || !info.thumburl) { rejected.push({ id, image, reason: 'source too small or no thumb' }); continue; }
   try {
-    const response = await fetch(info.thumburl, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    let response = null;
+    for (let attempt = 0; attempt < 7; attempt += 1) {
+      response = await fetch(info.thumburl, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) });
+      if (response.ok) break;
+      if (response.status === 429 || response.status >= 500) { await sleep(Math.min(30000, 3000 * (attempt + 1))); continue; }
+      break;
+    }
+    if (!response?.ok) throw new Error(`HTTP ${response?.status || 'no response'}`);
     const file = `/images/players/${id}.jpg`; const absolute = `public${file}`;
     fs.writeFileSync(absolute, Buffer.from(await response.arrayBuffer()));
     execFileSync('sips', ['-Z', '640', '-s', 'format', 'jpeg', '-s', 'formatOptions', '80', absolute], { stdio: 'ignore' });
