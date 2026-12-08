@@ -202,6 +202,7 @@ export function getPlayerStats(playerId) {
     latestClubId,
     seasons,
     careerTotalsOnly: Boolean(raw?.careerTotalsOnly && !seasons.length),
+    careerScope: raw?.careerScope || 'allClub',
     verification: raw?.verification || null,
     latestSeason: latest,
     defaultScope: defaultScopeForSeason(latest),

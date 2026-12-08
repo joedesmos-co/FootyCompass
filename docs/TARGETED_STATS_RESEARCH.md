@@ -77,8 +77,19 @@ The records use the source's total rows, not a sum of incomplete season rows. Th
 
 The profile UI now displays the verification status, retrieval date and source links for these records. Wikipedia remains the club-total source; it is not treated as independent verification.
 
+## Infobox league-scope recovery (December 2026)
+
+A further pass targeted players whose articles have no usable statistics table but do have complete **senior-career infobox** rows. Infobox caps/goals are **league appearances/goals**, not all-competition totals.
+
+- **53 records** imported with explicit `careerScope: "league"` and `careerTotalsOnly: true`.
+- **12 prominent players** with existing season tables received missing senior international totals.
+- No season rows, cup splits or all-competition totals were inferred.
+- Every record stores the Wikipedia revision, retrieval date and a scope note.
+- Prominent resolved players include Pelé, Ferenc Puskás, Mia Hamm, Hope Solo, Gheorghe Hagi, Birgit Prinz, Jake Bidwell, Julian Ryerson and Germán Berterame.
+- Eleven records remain: Carli Lloyd, Nadine Angerer, Alexandra Popp, Ismaïl Diallo, Alexander Shaw, Safouane Benzahra, Maël Gernigon, Jayden Lienou, Jaydan Kamason, Illia Voloshyn and Tynan Thompson.
+
 ## Remaining backlog after this pass
 
-The missing-statistics backlog falls from **83 to 64** across the two targeted passes. The comprehensive count is recomputed after the final build; a player only becomes comprehensive if the other definition fields, including an accepted portrait, are already present.
+The missing-statistics backlog falls from **83 to 64** after the table pass and then to **11** after the infobox pass. The comprehensive count is recomputed after the final build; a player only becomes comprehensive if the other definition fields, including an accepted portrait, are already present.
 
 No provider was contacted and no unlicensed source was used.

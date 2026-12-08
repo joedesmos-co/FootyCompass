@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:15:40.107Z",
+  "generatedAt": "2026-12-08T21:31:26.754Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -23,9 +23,9 @@
     "leagues": 12,
     "playerPortraits": 1260,
     "portraitCoveragePct": 77.9,
-    "playerSeasonStatPlayers": 1407,
-    "playerCareerTotalPlayers": 1407,
-    "playerInternationalStats": 697,
+    "playerSeasonStatPlayers": 1460,
+    "playerCareerTotalPlayers": 1460,
+    "playerInternationalStats": 723,
     "seasonRows": 16113,
     "clubProfilesWithStadiumPhoto": 79,
     "stadiumPhotosAccepted": 79,
@@ -1482,9 +1482,9 @@
     "profiles": 771,
     "withHonours": 139,
     "withStadiumName": 889,
-    "withFoundingYear": 869,
+    "withFoundingYear": 971,
     "withSeasonRecords": 423,
-    "profilesWithFoundingYear": 648,
+    "profilesWithFoundingYear": 750,
     "profilesWithStadiumPhoto": 79,
     "profilesWithSeasonRecords": 358,
     "profilesWithGuide": 177,
@@ -2046,7 +2046,7 @@
     "careerVersusLatestSeasonValidation": {
       "failures": [],
       "checked": 1402,
-      "careerTotalsOnly": 5
+      "careerTotalsOnly": 58
     },
     "currentClubConflicts": [
       {
@@ -2986,7 +2986,7 @@
         "latestClubId": "union-berlin"
       }
     ],
-    "missingSeasonStats": 210,
+    "missingSeasonStats": 157,
     "manifest": "src/data/playerStats.generated.json",
     "importScript": "scripts/import-player-stats.mjs",
     "coverageNote": "Only players with a standard Wikipedia club/season table were imported. The profile uses the table total row; incomplete competition breakdowns are labelled “source total only”."
@@ -3001,7 +3001,7 @@
     "156 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
     "357 players have no accepted portrait; profiles use an original type fallback.",
     "3517 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
-    "123 profile clubs have no founded year in the dataset.",
+    "21 profile clubs have no founded year in the dataset.",
     "509 clubs in the full graph have no recorded stadium name.",
     "423 clubs have league records from OpenFootball 2021–2026 (127016 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
     "No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.",

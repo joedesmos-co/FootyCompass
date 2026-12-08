@@ -8,41 +8,41 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | Field | Players | Coverage |
 |---|---:|---:|
-| appearances | 1553 | 96% |
-| goals | 1498 | 92.6% |
-| assists | 641 | 39.6% |
-| minutes | 842 | 52.1% |
-| starts | 811 | 50.2% |
-| yellowCards | 740 | 45.8% |
-| redCards | 527 | 32.6% |
-| internationalApps | 698 | 43.2% |
-| internationalGoals | 698 | 43.2% |
-| cleanSheets | 28 | 1.7% |
+| appearances | 1460 | 90.3% |
+| goals | 1446 | 89.4% |
+| assists | 0 | 0% |
+| minutes | 0 | 0% |
+| starts | 0 | 0% |
+| yellowCards | 0 | 0% |
+| redCards | 0 | 0% |
+| internationalApps | 724 | 44.8% |
+| internationalGoals | 724 | 44.8% |
+| cleanSheets | 0 | 0% |
 | saves | 0 | 0% |
-| goalsConceded | 47 | 2.9% |
+| goalsConceded | 0 | 0% |
 | honours | 218 | 13.5% |
 | seasonRows | 1402 | 86.7% |
-| careerTotals | 1407 | 87% |
+| careerTotals | 1446 | 89.4% |
 
 ## By position
 
 | Position | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Intl goals | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| FW | 447 | 429 | 422 | 204 | 241 | 230 | 226 | 226 | 95 | 388 |
-| MF | 538 | 523 | 505 | 237 | 305 | 294 | 235 | 235 | 70 | 466 |
-| DF | 467 | 446 | 424 | 173 | 249 | 241 | 194 | 194 | 37 | 403 |
-| GK | 165 | 155 | 147 | 27 | 47 | 46 | 43 | 43 | 16 | 145 |
+| FW | 447 | 406 | 405 | 0 | 0 | 0 | 239 | 239 | 95 | 388 |
+| MF | 538 | 481 | 481 | 0 | 0 | 0 | 242 | 242 | 70 | 466 |
+| DF | 467 | 420 | 414 | 0 | 0 | 0 | 199 | 199 | 37 | 403 |
+| GK | 165 | 153 | 146 | 0 | 0 | 0 | 44 | 44 | 16 | 145 |
 
 ## By era
 
 | Era | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2000s | 124 | 119 | 117 | 46 | 55 | 54 | 82 | 62 | 111 |
-| 2010s | 729 | 723 | 704 | 332 | 429 | 420 | 381 | 48 | 655 |
-| 2020s | 659 | 612 | 578 | 249 | 342 | 322 | 146 | 14 | 537 |
-| 1990s | 51 | 49 | 49 | 14 | 16 | 15 | 44 | 46 | 49 |
-| Pre-1980 | 25 | 23 | 23 | 0 | 0 | 0 | 21 | 24 | 23 |
-| 1980s | 28 | 27 | 27 | 0 | 0 | 0 | 24 | 24 | 27 |
+| 2000s | 124 | 117 | 117 | 0 | 0 | 0 | 91 | 62 | 111 |
+| 2010s | 729 | 662 | 661 | 0 | 0 | 0 | 383 | 48 | 655 |
+| 2020s | 659 | 578 | 565 | 0 | 0 | 0 | 152 | 14 | 537 |
+| 1990s | 51 | 50 | 50 | 0 | 0 | 0 | 48 | 46 | 49 |
+| Pre-1980 | 25 | 25 | 25 | 0 | 0 | 0 | 24 | 24 | 23 |
+| 1980s | 28 | 28 | 28 | 0 | 0 | 0 | 26 | 24 | 27 |
 | Unknown | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## By recorded competition
@@ -74,26 +74,26 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | League | Players | Apps | Goals | Assists | Minutes | Starts | Honours |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Hull City | 33 | 33 | 33 | 25 | 25 | 25 | 1 |
-| Real Madrid | 32 | 28 | 26 | 11 | 21 | 18 | 8 |
-| Barcelona | 31 | 30 | 29 | 18 | 24 | 23 | 10 |
-| Bayern Munich | 31 | 30 | 30 | 5 | 5 | 5 | 8 |
-| Liverpool | 31 | 31 | 31 | 20 | 20 | 20 | 5 |
-| Manchester United | 31 | 28 | 28 | 20 | 20 | 20 | 5 |
-| Crystal Palace | 31 | 31 | 31 | 26 | 26 | 26 | 0 |
-| AC Milan | 30 | 30 | 30 | 4 | 5 | 5 | 6 |
-| Manchester City | 28 | 28 | 28 | 23 | 23 | 23 | 6 |
-| Aston Villa | 28 | 28 | 28 | 24 | 24 | 24 | 2 |
-| Brighton & Hove Albion | 28 | 28 | 28 | 23 | 23 | 23 | 0 |
+| Hull City | 33 | 33 | 33 | 0 | 0 | 0 | 1 |
+| Real Madrid | 32 | 28 | 26 | 0 | 0 | 0 | 8 |
+| Barcelona | 31 | 29 | 28 | 0 | 0 | 0 | 10 |
+| Bayern Munich | 31 | 30 | 30 | 0 | 0 | 0 | 8 |
+| Liverpool | 31 | 27 | 27 | 0 | 0 | 0 | 5 |
+| Manchester United | 31 | 26 | 25 | 0 | 0 | 0 | 5 |
+| Crystal Palace | 31 | 26 | 26 | 0 | 0 | 0 | 0 |
+| AC Milan | 30 | 30 | 30 | 0 | 0 | 0 | 6 |
+| Manchester City | 28 | 26 | 26 | 0 | 0 | 0 | 6 |
+| Aston Villa | 28 | 21 | 21 | 0 | 0 | 0 | 2 |
+| Brighton & Hove Albion | 28 | 26 | 26 | 0 | 0 | 0 | 0 |
 | VfB Stuttgart | 27 | 27 | 27 | 0 | 0 | 0 | 2 |
-| Coventry City | 27 | 26 | 26 | 21 | 21 | 21 | 0 |
-| Brentford | 27 | 27 | 27 | 20 | 20 | 20 | 0 |
-| Inter Miami | 26 | 18 | 18 | 2 | 1 | 1 | 3 |
-| Arsenal | 26 | 26 | 26 | 21 | 21 | 21 | 2 |
-| Chelsea | 26 | 26 | 26 | 20 | 20 | 20 | 3 |
-| Newcastle United | 26 | 26 | 26 | 21 | 21 | 21 | 2 |
-| Lyon | 26 | 26 | 26 | 0 | 1 | 1 | 2 |
-| Bayer Leverkusen | 26 | 26 | 26 | 1 | 1 | 1 | 1 |
+| Coventry City | 27 | 25 | 25 | 0 | 0 | 0 | 0 |
+| Brentford | 27 | 25 | 25 | 0 | 0 | 0 | 0 |
+| Inter Miami | 26 | 25 | 24 | 0 | 0 | 0 | 3 |
+| Arsenal | 26 | 24 | 24 | 0 | 0 | 0 | 2 |
+| Chelsea | 26 | 22 | 22 | 0 | 0 | 0 | 3 |
+| Newcastle United | 26 | 22 | 22 | 0 | 0 | 0 | 2 |
+| Lyon | 26 | 26 | 26 | 0 | 0 | 0 | 2 |
+| Bayer Leverkusen | 26 | 26 | 26 | 0 | 0 | 0 | 1 |
 
 ## Limits
 

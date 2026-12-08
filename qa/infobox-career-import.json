@@ -1,0 +1,488 @@
+{
+  "generatedAt": "2026-12-08T21:27:09.954Z",
+  "imported": 53,
+  "skipped": [
+    {
+      "id": "carli-lloyd",
+      "name": "Carli Lloyd",
+      "reason": "incomplete infobox rows"
+    },
+    {
+      "id": "nadine-angerer",
+      "name": "Nadine Angerer",
+      "reason": "incomplete infobox rows"
+    },
+    {
+      "id": "alexandra-popp",
+      "name": "Alexandra Popp",
+      "reason": "incomplete infobox rows"
+    },
+    {
+      "id": "alexander-shaw",
+      "name": "Alexander Shaw",
+      "reason": "no-wikipedia"
+    },
+    {
+      "id": "mael-gernigon",
+      "name": "Maël Gernigon",
+      "reason": "no-infobox-totals"
+    },
+    {
+      "id": "safouane-benzahra",
+      "name": "Safouane Benzahra",
+      "reason": "no-wikipedia"
+    },
+    {
+      "id": "jayden-lienou",
+      "name": "Jayden Lienou",
+      "reason": "no-infobox-totals"
+    },
+    {
+      "id": "jaydan-kamason",
+      "name": "Jaydan Kamason",
+      "reason": "no-infobox-totals"
+    },
+    {
+      "id": "illia-voloshyn",
+      "name": "Illia Voloshyn",
+      "reason": "no-infobox-totals"
+    },
+    {
+      "id": "united-tynan-thompson",
+      "name": "Tynan Thompson",
+      "reason": "no-infobox-totals"
+    },
+    {
+      "id": "ismail-diallo",
+      "name": "Ismaïl Diallo",
+      "reason": "incomplete infobox rows"
+    }
+  ],
+  "rows": [
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "leagueApps": 647,
+      "leagueGoals": 606,
+      "international": "92/77",
+      "revisionId": 1387328868
+    },
+    {
+      "id": "ferenc-puskas",
+      "name": "Ferenc Puskás",
+      "leagueApps": 659,
+      "leagueGoals": 670,
+      "international": "85/84",
+      "revisionId": 1389266149
+    },
+    {
+      "id": "mia-hamm",
+      "name": "Mia Hamm",
+      "leagueApps": 49,
+      "leagueGoals": 28,
+      "international": "276/158",
+      "revisionId": 1389589471
+    },
+    {
+      "id": "hope-solo",
+      "name": "Hope Solo",
+      "leagueApps": 134,
+      "leagueGoals": 0,
+      "international": "202/0",
+      "revisionId": 1389130351
+    },
+    {
+      "id": "gheorghe-hagi",
+      "name": "Gheorghe Hagi",
+      "leagueApps": 516,
+      "leagueGoals": 237,
+      "international": "124/35",
+      "revisionId": 1386312722
+    },
+    {
+      "id": "birgit-prinz",
+      "name": "Birgit Prinz",
+      "leagueApps": 282,
+      "leagueGoals": 282,
+      "international": "214/128",
+      "revisionId": 1389628440
+    },
+    {
+      "id": "amine-sbai",
+      "name": "Amine Sbaï",
+      "leagueApps": 157,
+      "leagueGoals": 30,
+      "international": "3/0",
+      "revisionId": null
+    },
+    {
+      "id": "christ-tape",
+      "name": "Christ Tape",
+      "leagueApps": 58,
+      "leagueGoals": 3,
+      "international": "1/0",
+      "revisionId": null
+    },
+    {
+      "id": "daniel-pinter",
+      "name": "Daniel Pinter",
+      "leagueApps": 21,
+      "leagueGoals": 10,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "david-hamansenya",
+      "name": "David Hamansenya",
+      "leagueApps": 3,
+      "leagueGoals": null,
+      "international": "2/0",
+      "revisionId": null
+    },
+    {
+      "id": "fricio-caicedo",
+      "name": "Fricio Caicedo",
+      "leagueApps": 5,
+      "leagueGoals": null,
+      "international": "2/0",
+      "revisionId": null
+    },
+    {
+      "id": "german-berterame",
+      "name": "Germán Berterame",
+      "leagueApps": 238,
+      "leagueGoals": 91,
+      "international": "11/2",
+      "revisionId": null
+    },
+    {
+      "id": "israel-boatwright",
+      "name": "Israel Boatwright",
+      "leagueApps": 29,
+      "leagueGoals": 2,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "julian-ryerson",
+      "name": "Julian Ryerson",
+      "leagueApps": 255,
+      "leagueGoals": 16,
+      "international": "52/1",
+      "revisionId": null
+    },
+    {
+      "id": "mateo-silvetti",
+      "name": "Mateo Silvetti",
+      "leagueApps": 54,
+      "leagueGoals": 11,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "paul-erevbenagie",
+      "name": "Paul Erevbenagie",
+      "leagueApps": 23,
+      "leagueGoals": 4,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "preston-plambeck",
+      "name": "Preston Plambeck",
+      "leagueApps": 31,
+      "leagueGoals": 4,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "santiago-morales",
+      "name": "Santiago Morales",
+      "leagueApps": 46,
+      "leagueGoals": 6,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "sean-dulic",
+      "name": "Sean Dulic",
+      "leagueApps": 62,
+      "leagueGoals": 3,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "teddy-boulhendi",
+      "name": "Teddy Boulhendi",
+      "leagueApps": 54,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "tyler-hall",
+      "name": "Tyler Hall",
+      "leagueApps": 46,
+      "leagueGoals": 2,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "jake-bidwell",
+      "name": "Jake Bidwell",
+      "leagueApps": 538,
+      "leagueGoals": 11,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "braiden-graham",
+      "name": "Braiden Graham",
+      "leagueApps": 10,
+      "leagueGoals": 1,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "dermot-mee",
+      "name": "Dermot Mee",
+      "leagueApps": 17,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "bisiwu",
+      "name": "Bisiwu",
+      "leagueApps": 45,
+      "leagueGoals": 2,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "guillem-victor",
+      "name": "Guillem Victor",
+      "leagueApps": 24,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "mestre",
+      "name": "Mestre",
+      "leagueApps": 28,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "javi-navarro",
+      "name": "Javi Navarro",
+      "leagueApps": 6,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "ibra",
+      "name": "Ibra",
+      "leagueApps": 85,
+      "leagueGoals": 7,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "adam-arvelo",
+      "name": "Adam Arvelo",
+      "leagueApps": 7,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "sergi-puig",
+      "name": "Sergi Puig",
+      "leagueApps": 163,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "stuttgart-dominik-nothnagel",
+      "name": "Dominik Nothnagel",
+      "leagueApps": 354,
+      "leagueGoals": 17,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "lukas-petersson",
+      "name": "Lúkas Petersson",
+      "leagueApps": 64,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "luis-engelns",
+      "name": "Luis Engelns",
+      "leagueApps": 53,
+      "leagueGoals": 6,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "cajetan-lenz",
+      "name": "Cajetan Lenz",
+      "leagueApps": 33,
+      "leagueGoals": 2,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "frankfurt-jeremiaha-maluze",
+      "name": "Jeremiaha Maluze",
+      "leagueApps": 84,
+      "leagueGoals": 11,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "monchengladbach-iaia-manco-danfa",
+      "name": "Iaia Manco Danfa",
+      "leagueApps": 18,
+      "leagueGoals": 6,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "bremen-ramiz-hamouda",
+      "name": "Ramiz Hamouda",
+      "leagueApps": 43,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "kelyann-bezahaf",
+      "name": "Kelyann Bezahaf",
+      "leagueApps": 26,
+      "leagueGoals": 1,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "mathys-niflore",
+      "name": "Mathys Niflore",
+      "leagueApps": 40,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "alexis-vossah",
+      "name": "Alexis Vossah",
+      "leagueApps": 27,
+      "leagueGoals": 1,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "abu-francis",
+      "name": "Abu Francis",
+      "leagueApps": 145,
+      "leagueGoals": 10,
+      "international": "6/0",
+      "revisionId": null
+    },
+    {
+      "id": "rafik-messali",
+      "name": "Rafik Messali",
+      "leagueApps": 53,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "sion-oppong",
+      "name": "Sion Oppong",
+      "leagueApps": 29,
+      "leagueGoals": 6,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "joseph-kalulu",
+      "name": "Joseph Kalulu",
+      "leagueApps": 92,
+      "leagueGoals": 2,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "emmanuel-biumla",
+      "name": "Emmanuel Biumla",
+      "leagueApps": 56,
+      "leagueGoals": 4,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "lilian-raolisoa",
+      "name": "Lilian Raolisoa",
+      "leagueApps": 158,
+      "leagueGoals": 5,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "louis-mouton",
+      "name": "Louis Mouton",
+      "leagueApps": 130,
+      "leagueGoals": 8,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "yassin-belkhdim",
+      "name": "Yassin Belkhdim",
+      "leagueApps": 131,
+      "leagueGoals": 8,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "marius-louer",
+      "name": "Marius Louër",
+      "leagueApps": 38,
+      "leagueGoals": null,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "usman-simbakoli",
+      "name": "Usman Simbakoli",
+      "leagueApps": 126,
+      "leagueGoals": 51,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "prosper-peter",
+      "name": "Prosper Peter",
+      "leagueApps": 53,
+      "leagueGoals": 15,
+      "international": null,
+      "revisionId": null
+    },
+    {
+      "id": "harouna-djibirin",
+      "name": "Harouna Djibirin",
+      "leagueApps": 18,
+      "leagueGoals": 2,
+      "international": "1/0",
+      "revisionId": null
+    }
+  ],
+  "policy": "League-scope career totals only. Infobox caps/goals are league appearances/goals for listed senior clubs; no all-competition or cup/continental totals are implied. No season rows were invented."
+}

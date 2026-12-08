@@ -1,15 +1,15 @@
 # Profile completeness
 
-Generated: 2026-12-08T11:35:05.381Z
+Generated: 2026-12-08T21:47:43.381Z
 
 ## Player profiles
 
 - Core records: **1617**
 - Basic squad identities: **485**
-- Comprehensive profiles: **1237 / 1617**
-- Substantive but partial: **380**
+- Comprehensive profiles: **1257 / 1617**
+- Substantive but partial: **360**
 - All navigable records: **2102**
-- Missing statistics: **64**
+- Missing statistics: **11**
 - Core missing portrait: **357**
 - Basic identities without a portrait: **485**
 - Core missing birth date/year: **0**
@@ -149,7 +149,6 @@ Generated: 2026-12-08T11:35:05.381Z
 | Aurèle Amenda | portrait, honours |
 | Axel Tape | portrait, honours |
 | Bassinga | portrait, honours |
-| Birgit Prinz | statistics, officialOverlay |
 | Bonfanti | portrait, honours |
 | Brian | portrait, honours |
 | Bryan Zaragoza | portrait, honours |
@@ -178,7 +177,6 @@ Generated: 2026-12-08T11:35:05.381Z
 | Ephron Mason-Clark | portrait, honours |
 | F. Bernal | portrait, honours |
 | Félix Correia | portrait, honours |
-| Ferenc Puskás | statistics, officialOverlay |
 | Filip Ugrinic | portrait, honours |
 | Fran Beltrán | portrait, honours |
 | Fran García | portrait, honours |
@@ -186,7 +184,6 @@ Generated: 2026-12-08T11:35:05.381Z
 | Fuentes | portrait, honours |
 | Geovany Quenda | portrait, honours |
 | Gerard Martín | portrait, honours |
-| Gheorghe Hagi | statistics, officialOverlay |
 | Giorgi Kochorashvili | portrait, honours |
 | Gorka Carrera | portrait, honours |
 | Guillermo | portrait, honours |
@@ -205,6 +202,9 @@ Generated: 2026-12-08T11:35:05.381Z
 | Jacobo Glez. | portrait, honours |
 | Javi Galán | portrait, honours |
 | Javi Puado | portrait, honours |
+| Jean-Mattéo Bahoya | portrait, honours |
+| Jefté Betancor | portrait, honours |
+| Jofre Carreras | portrait, honours |
 
 ## Club backlog
 

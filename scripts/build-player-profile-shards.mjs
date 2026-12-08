@@ -94,6 +94,7 @@ for (const player of playerById.values()) {
     guides,
     portrait: PORTRAITS.players?.[player.id] || null,
     career: STATS.players?.[player.id]?.career || null,
+    careerScope: STATS.players?.[player.id]?.careerScope || 'allClub',
     indexable: Boolean(PORTRAITS.players?.[player.id]?.file || EXTRACTS.players?.[player.id]?.extract || STATS.players?.[player.id] || (player.spells?.length || 0) >= 2),
   };
   const file = path.join(OUT, `${player.id}.json`);

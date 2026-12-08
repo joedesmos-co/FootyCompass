@@ -63,7 +63,7 @@ test('Flair player file exposes statistics and source biography tabs', async ({ 
   await page.goto('/design-lab/flair/player/zico');
   await waitForApp(page);
   await page.getByRole('tab', { name: /statistics/i }).click();
-  await expect(page.getByText(/Read the scope/i)).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Read the scope/i })).toBeVisible();
   await expect(page.getByText(/700/).first()).toBeVisible();
   await page.getByRole('tab', { name: /about/i }).click();
   await expect(page.getByText(/Source biography/i).first()).toBeVisible();

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T11:35:05.381Z",
+  "generatedAt": "2026-12-08T21:47:43.381Z",
   "players": {
     "total": 2102,
     "core": 1617,
     "basic": 485,
-    "comprehensive": 1237,
-    "substantive": 380,
-    "full": 1237,
-    "partial": 865,
-    "missingStatistics": 64,
+    "comprehensive": 1257,
+    "substantive": 360,
+    "full": 1257,
+    "partial": 845,
+    "missingStatistics": 11,
     "missingPortrait": 842,
     "missingBirth": 174,
     "missingHonours": 1884,
@@ -6419,29 +6419,6 @@
       "level": "substantive"
     },
     {
-      "id": "birgit-prinz",
-      "name": "Birgit Prinz",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
-      ],
-      "clubCount": 4,
-      "level": "substantive"
-    },
-    {
       "id": "bonfanti",
       "name": "Bonfanti",
       "fields": {
@@ -7086,29 +7063,6 @@
       "level": "substantive"
     },
     {
-      "id": "ferenc-puskas",
-      "name": "Ferenc Puskás",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "filip-ugrinic",
       "name": "Filip Ugrinic",
       "fields": {
@@ -7267,29 +7221,6 @@
         "honours"
       ],
       "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "gheorghe-hagi",
-      "name": "Gheorghe Hagi",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
-      ],
-      "clubCount": 7,
       "level": "substantive"
     },
     {
@@ -8420,29 +8351,6 @@
       "level": "substantive"
     },
     {
-      "id": "mia-hamm",
-      "name": "Mia Hamm",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "michel-platini",
       "name": "Michel Platini",
       "fields": {
@@ -8921,29 +8829,6 @@
       "missing": [
         "portrait",
         "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "pele",
-      "name": "Pelé",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
       ],
       "clubCount": 2,
       "level": "substantive"
@@ -9639,6 +9524,54 @@
       "level": "substantive"
     },
     {
+      "id": "abu-francis",
+      "name": "Abu Francis",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 3,
+      "level": "substantive"
+    },
+    {
+      "id": "adam-arvelo",
+      "name": "Adam Arvelo",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
       "id": "adil-hamdani",
       "name": "Adil Hamdani",
       "fields": {
@@ -9752,30 +9685,6 @@
       "full": false,
       "missing": [
         "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "alexis-vossah",
-      "name": "Alexis Vossah",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
         "honours",
         "officialOverlay"
       ],
@@ -9900,30 +9809,6 @@
         "officialOverlay"
       ],
       "clubCount": 4,
-      "level": "substantive"
-    },
-    {
-      "id": "amine-sbai",
-      "name": "Amine Sbaï",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
       "level": "substantive"
     },
     {
@@ -10095,6 +9980,78 @@
       "level": "substantive"
     },
     {
+      "id": "bisiwu",
+      "name": "Bisiwu",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "braiden-graham",
+      "name": "Braiden Graham",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "cajetan-lenz",
+      "name": "Cajetan Lenz",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
       "id": "caleb-kporha",
       "name": "Caleb Kporha",
       "fields": {
@@ -10239,6 +10196,30 @@
       "level": "substantive"
     },
     {
+      "id": "christ-tape",
+      "name": "Christ Tape",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
       "id": "milan-christian-comotto",
       "name": "Christian Comotto",
       "fields": {
@@ -10284,6 +10265,30 @@
         "officialOverlay"
       ],
       "clubCount": 7,
+      "level": "substantive"
+    },
+    {
+      "id": "daniel-pinter",
+      "name": "Daniel Pinter",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
       "level": "substantive"
     },
     {
@@ -10337,6 +10342,30 @@
     {
       "id": "david-boly",
       "name": "David Boly",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "david-hamansenya",
+      "name": "David Hamansenya",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -10479,27 +10508,27 @@
       "level": "substantive"
     },
     {
-      "id": "stuttgart-dominik-nothnagel",
-      "name": "Dominik Nothnagel",
+      "id": "dermot-mee",
+      "name": "Dermot Mee",
       "fields": {
         "identity": true,
         "nationality": true,
         "position": true,
         "birth": true,
         "career": true,
-        "statistics": false,
-        "portrait": true,
+        "statistics": true,
+        "portrait": false,
         "honours": false,
         "officialOverlay": false,
         "biography": true
       },
       "full": false,
       "missing": [
-        "statistics",
+        "portrait",
         "honours",
         "officialOverlay"
       ],
-      "clubCount": 3,
+      "clubCount": 5,
       "level": "substantive"
     },
     {
@@ -10577,6 +10606,30 @@
     {
       "id": "emil-hojlund",
       "name": "Emil Højlund",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "emmanuel-biumla",
+      "name": "Emmanuel Biumla",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -10911,6 +10964,30 @@
       "level": "substantive"
     },
     {
+      "id": "fricio-caicedo",
+      "name": "Fricio Caicedo",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "gabri-valero",
       "name": "Gabri Valero",
       "fields": {
@@ -10983,30 +11060,6 @@
       "level": "substantive"
     },
     {
-      "id": "german-berterame",
-      "name": "Germán Berterame",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "giovanni-leoni",
       "name": "Giovanni Leoni",
       "fields": {
@@ -11031,8 +11084,56 @@
       "level": "substantive"
     },
     {
+      "id": "guillem-victor",
+      "name": "Guillem Victor",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "hamza-koutoune",
       "name": "Hamza Koutoune",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "harouna-djibirin",
+      "name": "Harouna Djibirin",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -11079,27 +11180,51 @@
       "level": "substantive"
     },
     {
-      "id": "hope-solo",
-      "name": "Hope Solo",
+      "id": "monchengladbach-iaia-manco-danfa",
+      "name": "Iaia Manco Danfa",
       "fields": {
         "identity": true,
         "nationality": true,
         "position": true,
         "birth": true,
         "career": true,
-        "statistics": false,
-        "portrait": true,
+        "statistics": true,
+        "portrait": false,
         "honours": false,
         "officialOverlay": false,
         "biography": true
       },
       "full": false,
       "missing": [
-        "statistics",
+        "portrait",
         "honours",
         "officialOverlay"
       ],
-      "clubCount": 8,
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "ibra",
+      "name": "Ibra",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
       "level": "substantive"
     },
     {
@@ -11148,30 +11273,6 @@
         "officialOverlay"
       ],
       "clubCount": 6,
-      "level": "substantive"
-    },
-    {
-      "id": "israel-boatwright",
-      "name": "Israel Boatwright",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
       "level": "substantive"
     },
     {
@@ -11268,30 +11369,6 @@
         "officialOverlay"
       ],
       "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "jake-bidwell",
-      "name": "Jake Bidwell",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 5,
       "level": "substantive"
     },
     {
@@ -11439,6 +11516,30 @@
       "level": "substantive"
     },
     {
+      "id": "javi-navarro",
+      "name": "Javi Navarro",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "jayden-danns",
       "name": "Jayden Danns",
       "fields": {
@@ -11535,6 +11636,30 @@
       "level": "substantive"
     },
     {
+      "id": "frankfurt-jeremiaha-maluze",
+      "name": "Jeremiaha Maluze",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 4,
+      "level": "substantive"
+    },
+    {
       "id": "jonathan-burkardt",
       "name": "Jonathan Burkardt",
       "fields": {
@@ -11583,6 +11708,30 @@
       "level": "substantive"
     },
     {
+      "id": "joseph-kalulu",
+      "name": "Joseph Kalulu",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 3,
+      "level": "substantive"
+    },
+    {
       "id": "josh-eccles",
       "name": "Josh Eccles",
       "fields": {
@@ -11628,30 +11777,6 @@
         "officialOverlay"
       ],
       "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "julian-ryerson",
-      "name": "Julian Ryerson",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -11823,6 +11948,30 @@
       "level": "substantive"
     },
     {
+      "id": "kelyann-bezahaf",
+      "name": "Kelyann Bezahaf",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "kennet-eichhorn",
       "name": "Kennet Eichhorn",
       "fields": {
@@ -11991,30 +12140,6 @@
       "level": "substantive"
     },
     {
-      "id": "lilian-raolisoa",
-      "name": "Lilian Raolisoa",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "lorenzo-torriani",
       "name": "Lorenzo Torriani",
       "fields": {
@@ -12036,30 +12161,6 @@
         "officialOverlay"
       ],
       "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "louis-mouton",
-      "name": "Louis Mouton",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -12113,6 +12214,54 @@
     {
       "id": "dortmund-luca-reggiani",
       "name": "Luca Reggiani",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "luis-engelns",
+      "name": "Luis Engelns",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "lukas-petersson",
+      "name": "Lúkas Petersson",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -12207,6 +12356,30 @@
       "level": "substantive"
     },
     {
+      "id": "marius-louer",
+      "name": "Marius Louër",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "bremen-markus-kolke",
       "name": "Markus Kolke",
       "fields": {
@@ -12255,30 +12428,6 @@
       "level": "substantive"
     },
     {
-      "id": "mateo-silvetti",
-      "name": "Mateo Silvetti",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "dortmund-mathis-albert",
       "name": "Mathis Albert",
       "fields": {
@@ -12300,6 +12449,30 @@
         "officialOverlay"
       ],
       "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "mathys-niflore",
+      "name": "Mathys Niflore",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 2,
       "level": "substantive"
     },
     {
@@ -12401,6 +12574,30 @@
     {
       "id": "mertcan-ayhan",
       "name": "Mertcan Ayhan",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "mestre",
+      "name": "Mestre",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -12855,6 +13052,78 @@
       "level": "substantive"
     },
     {
+      "id": "paul-erevbenagie",
+      "name": "Paul Erevbenagie",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "preston-plambeck",
+      "name": "Preston Plambeck",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "prosper-peter",
+      "name": "Prosper Peter",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "quentin-ndjantou",
       "name": "Quentin Ndjantou",
       "fields": {
@@ -12903,23 +13172,23 @@
       "level": "substantive"
     },
     {
-      "id": "rafik-messali",
-      "name": "Rafik Messali",
+      "id": "bremen-ramiz-hamouda",
+      "name": "Ramiz Hamouda",
       "fields": {
         "identity": true,
         "nationality": true,
         "position": true,
         "birth": true,
         "career": true,
-        "statistics": false,
-        "portrait": true,
+        "statistics": true,
+        "portrait": false,
         "honours": false,
         "officialOverlay": false,
         "biography": true
       },
       "full": false,
       "missing": [
-        "statistics",
+        "portrait",
         "honours",
         "officialOverlay"
       ],
@@ -13119,30 +13388,6 @@
       "level": "substantive"
     },
     {
-      "id": "santiago-morales",
-      "name": "Santiago Morales",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "satoshi-tanaka",
       "name": "Satoshi Tanaka",
       "fields": {
@@ -13167,6 +13412,54 @@
       "level": "substantive"
     },
     {
+      "id": "sean-dulic",
+      "name": "Sean Dulic",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "sergi-puig",
+      "name": "Sergi Puig",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 6,
+      "level": "substantive"
+    },
+    {
       "id": "sergio",
       "name": "Sergio",
       "fields": {
@@ -13188,6 +13481,30 @@
         "officialOverlay"
       ],
       "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "sion-oppong",
+      "name": "Sion Oppong",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 4,
       "level": "substantive"
     },
     {
@@ -13359,30 +13676,6 @@
       "level": "substantive"
     },
     {
-      "id": "teddy-boulhendi",
-      "name": "Teddy Boulhendi",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "munich-tim-binder",
       "name": "Tim Binder",
       "fields": {
@@ -13527,6 +13820,30 @@
       "level": "substantive"
     },
     {
+      "id": "tyler-hall",
+      "name": "Tyler Hall",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "christantus-uche",
       "name": "Uche",
       "fields": {
@@ -13548,6 +13865,30 @@
         "officialOverlay"
       ],
       "clubCount": 4,
+      "level": "substantive"
+    },
+    {
+      "id": "usman-simbakoli",
+      "name": "Usman Simbakoli",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 6,
       "level": "substantive"
     },
     {
@@ -13719,30 +14060,6 @@
       "level": "substantive"
     },
     {
-      "id": "yassin-belkhdim",
-      "name": "Yassin Belkhdim",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "frankfurt-younes-ebnoutalib",
       "name": "Younes Ebnoutalib",
       "fields": {
@@ -13865,56 +14182,6 @@
       "club": "Valencia",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "abu-francis",
-      "name": "Abu Francis",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 3,
-      "level": "substantive"
-    },
-    {
-      "id": "adam-arvelo",
-      "name": "Adam Arvelo",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
     },
     {
       "id": "squad-levante-adrian-de-la-fuente",
@@ -14757,81 +15024,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "bisiwu",
-      "name": "Bisiwu",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "braiden-graham",
-      "name": "Braiden Graham",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "cajetan-lenz",
-      "name": "Cajetan Lenz",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "squad-real-oviedo-carlos-dominguez",
       "name": "Carlos Domínguez",
       "fields": {
@@ -14914,31 +15106,6 @@
       "club": "Real Oviedo",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "christ-tape",
-      "name": "Christ Tape",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
     },
     {
       "id": "squad-sunderland-dan-ballard",
@@ -15081,56 +15248,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "daniel-pinter",
-      "name": "Daniel Pinter",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "david-hamansenya",
-      "name": "David Hamansenya",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-real-oviedo-david-jimenez",
       "name": "David Jiménez",
       "fields": {
@@ -15243,31 +15360,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "dermot-mee",
-      "name": "Dermot Mee",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 5,
-      "level": "substantive"
-    },
-    {
       "id": "squad-real-oviedo-diego-menendez",
       "name": "Diego Menéndez",
       "fields": {
@@ -15350,31 +15442,6 @@
       "club": "Barcelona",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "emmanuel-biumla",
-      "name": "Emmanuel Biumla",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
     },
     {
       "id": "squad-las-palmas-enrique-clemente",
@@ -15517,31 +15584,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "fricio-caicedo",
-      "name": "Fricio Caicedo",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-espanyol-de-barcelona-gabriel-silva-moscardo-de-salles",
       "name": "Gabriel Silva Moscardo de Salles",
       "fields": {
@@ -15682,31 +15724,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "guillem-victor",
-      "name": "Guillem Victor",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-barcelona-hamza-mohamed-abdelkarim-elsayed-selim",
       "name": "Hamza Mohamed Abdelkarim Elsayed Selim",
       "fields": {
@@ -15733,31 +15750,6 @@
       "club": "Barcelona",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "harouna-djibirin",
-      "name": "Harouna Djibirin",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "squad-girona-holmes-junior-zamorano-munoz",
@@ -15870,56 +15862,6 @@
       "club": "Celta Vigo",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "monchengladbach-iaia-manco-danfa",
-      "name": "Iaia Manco Danfa",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "ibra",
-      "name": "Ibra",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "illia-voloshyn",
@@ -16168,31 +16110,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "javi-navarro",
-      "name": "Javi Navarro",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-celta-vigo-javi-rodriguez",
       "name": "Javi Rodríguez",
       "fields": {
@@ -16353,31 +16270,6 @@
       "club": "Getafe",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "frankfurt-jeremiaha-maluze",
-      "name": "Jeremiaha Maluze",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 4,
-      "level": "substantive"
     },
     {
       "id": "squad-valencia-jesus-vazquez",
@@ -16660,31 +16552,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "joseph-kalulu",
-      "name": "Joseph Kalulu",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 3,
-      "level": "substantive"
-    },
-    {
       "id": "squad-fulham-josh-king",
       "name": "Josh King",
       "fields": {
@@ -16881,31 +16748,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "kelyann-bezahaf",
-      "name": "Kelyann Bezahaf",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-sevilla-kike-salas",
       "name": "Kike Salas",
       "fields": {
@@ -17018,31 +16860,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "luis-engelns",
-      "name": "Luis Engelns",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-real-sociedad-luka-sucic",
       "name": "Luka Sucic",
       "fields": {
@@ -17097,31 +16914,6 @@
       "club": "Brighton & Hove Albion",
       "league": "Premier League",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "lukas-petersson",
-      "name": "Lúkas Petersson",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "mael-gernigon",
@@ -17261,31 +17053,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "marius-louer",
-      "name": "Marius Louër",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-espanyol-de-barcelona-marko-dmitrovic",
       "name": "Marko Dmitrovic",
       "fields": {
@@ -17368,56 +17135,6 @@
       "club": "Las Palmas",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "mathys-niflore",
-      "name": "Mathys Niflore",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "mestre",
-      "name": "Mestre",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "squad-levante-nacho-perez",
@@ -17672,31 +17389,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "paul-erevbenagie",
-      "name": "Paul Erevbenagie",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-rayo-vallecano-pedro-diaz",
       "name": "Pedro Díaz",
       "fields": {
@@ -17751,81 +17443,6 @@
       "club": "RCD Espanyol de Barcelona",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "preston-plambeck",
-      "name": "Preston Plambeck",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "prosper-peter",
-      "name": "Prosper Peter",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "bremen-ramiz-hamouda",
-      "name": "Ramiz Hamouda",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "squad-leganes-raul-fernandez",
@@ -18052,56 +17669,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "sean-dulic",
-      "name": "Sean Dulic",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "sergi-puig",
-      "name": "Sergi Puig",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 6,
-      "level": "substantive"
-    },
-    {
       "id": "squad-celta-vigo-sergio-carreira",
       "name": "Sergio Carreira",
       "fields": {
@@ -18214,31 +17781,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "sion-oppong",
-      "name": "Sion Oppong",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 4,
-      "level": "substantive"
-    },
-    {
       "id": "squad-leganes-suleiman-el-haddadi-mohamed",
       "name": "Suleiman El Haddadi Mohamed",
       "fields": {
@@ -18323,31 +17865,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "tyler-hall",
-      "name": "Tyler Hall",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-sunderland-tymur-tutierov",
       "name": "Tymur Tutierov",
       "fields": {
@@ -18427,31 +17944,6 @@
       "club": "RCD Espanyol de Barcelona",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "usman-simbakoli",
-      "name": "Usman Simbakoli",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 6,
-      "level": "substantive"
     },
     {
       "id": "squad-las-palmas-valentin-pezzolesi",

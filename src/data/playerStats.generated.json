@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:13:14.111Z",
+  "generatedAt": "2026-12-08T21:29:36.766Z",
   "retrievedAt": "2026-12-06",
   "source": {
     "name": "English Wikipedia career statistics tables",
@@ -1156,7 +1156,11 @@
         "apps": 1114,
         "goals": 840
       },
-      "international": null,
+      "international": {
+        "apps": 234,
+        "goals": 146,
+        "coverage": "Senior national-team totals from the infobox: Portugal (2003–2026)."
+      },
       "seasons": [
         {
           "season": "2026–27",
@@ -1995,7 +1999,14 @@
           "development": false,
           "componentsComplete": true
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "234 caps / 146 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "kylian-mbappe": {
       "latestClubId": "real-madrid",
@@ -8244,7 +8255,11 @@
         "apps": 649,
         "goals": 383
       },
-      "international": null,
+      "international": {
+        "apps": 130,
+        "goals": 80,
+        "coverage": "Senior national-team totals from the infobox: Brazil (2010–2026)."
+      },
       "seasons": [
         {
           "season": "2026",
@@ -8835,7 +8850,14 @@
           "development": false,
           "componentsComplete": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "130 caps / 80 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "marta": {
       "latestClubId": "orlando-pride",
@@ -8880,7 +8902,11 @@
         "apps": 462,
         "goals": 323
       },
-      "international": null,
+      "international": {
+        "apps": 214,
+        "goals": 122,
+        "coverage": "Senior national-team totals from the infobox: Brazil (2002–)."
+      },
       "seasons": [
         {
           "season": "2026",
@@ -9719,7 +9745,14 @@
           "development": false,
           "componentsComplete": true
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "214 caps / 122 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "alexia-putellas": {
       "latestClubId": "london-city-lionesses",
@@ -19364,7 +19397,11 @@
         "apps": 885,
         "goals": 93
       },
-      "international": null,
+      "international": {
+        "apps": 131,
+        "goals": 13,
+        "coverage": "Senior national-team totals from the infobox: Spain (2006–2018)."
+      },
       "seasons": [
         {
           "season": "2023–24",
@@ -20079,7 +20116,14 @@
           "componentsComplete": true,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "131 caps / 13 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "xavi": {
       "latestClubId": "al-sadd",
@@ -20125,7 +20169,11 @@
         "apps": 945,
         "goals": 113
       },
-      "international": null,
+      "international": {
+        "apps": 133,
+        "goals": 13,
+        "coverage": "Senior national-team totals from the infobox: Spain (2000–2014)."
+      },
       "seasons": [
         {
           "season": "2018–19",
@@ -20778,7 +20826,14 @@
           "componentsComplete": true,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "133 caps / 13 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "gerard-pique": {
       "latestClubId": "barcelona",
@@ -36397,7 +36452,11 @@
         "apps": 589,
         "goals": 311
       },
-      "international": null,
+      "international": {
+        "apps": 91,
+        "goals": 34,
+        "coverage": "Senior national-team totals from the infobox: Argentina (1977–1994)."
+      },
       "seasons": [
         {
           "season": "1997–98",
@@ -37019,7 +37078,14 @@
           "componentsComplete": true,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "91 caps / 34 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "ronaldo-nazario": {
       "latestClubId": "corinthians",
@@ -37065,7 +37131,11 @@
         "apps": 518,
         "goals": 352
       },
-      "international": null,
+      "international": {
+        "apps": 98,
+        "goals": 62,
+        "coverage": "Senior national-team totals from the infobox: Brazil (1994–2011)."
+      },
       "seasons": [
         {
           "season": "2011",
@@ -37656,7 +37726,14 @@
           "componentsComplete": false,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "98 caps / 62 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "ronaldinho": {
       "latestClubId": "ravenna-sport",
@@ -37702,7 +37779,11 @@
         "apps": 700,
         "goals": 266
       },
-      "international": null,
+      "international": {
+        "apps": 97,
+        "goals": 33,
+        "coverage": "Senior national-team totals from the infobox: Brazil (1999–2013)."
+      },
       "seasons": [
         {
           "season": "2026–27",
@@ -38386,7 +38467,14 @@
           "componentsComplete": false,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "97 caps / 33 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "romario": {
       "latestClubId": null,
@@ -41034,7 +41122,11 @@
         "apps": 695,
         "goals": 125
       },
-      "international": null,
+      "international": {
+        "apps": 108,
+        "goals": 31,
+        "coverage": "Senior national-team totals from the infobox: France (1994–2006)."
+      },
       "seasons": [
         {
           "season": "2005–06",
@@ -41563,7 +41655,14 @@
           "componentsComplete": true,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "108 caps / 31 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "thierry-henry": {
       "latestClubId": null,
@@ -83393,7 +83492,11 @@
         "apps": 126,
         "goals": 74
       },
-      "international": null,
+      "international": {
+        "apps": 255,
+        "goals": 184,
+        "coverage": "Senior national-team totals from the infobox: United States (2001–2015)."
+      },
       "seasons": [
         {
           "season": "2014",
@@ -83612,7 +83715,14 @@
           "componentsComplete": false,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "255 caps / 184 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "megan-rapinoe": {
       "latestClubId": "seattle-reign",
@@ -83658,7 +83768,11 @@
         "apps": 203,
         "goals": 71
       },
-      "international": null,
+      "international": {
+        "apps": 203,
+        "goals": 63,
+        "coverage": "Senior national-team totals from the infobox: United States (2006–2023)."
+      },
       "seasons": [
         {
           "season": "2023",
@@ -84218,7 +84332,14 @@
           "componentsComplete": true,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "203 caps / 63 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "ada-hegerberg": {
       "latestClubId": "lyon-feminin",
@@ -85905,7 +86026,11 @@
         "apps": 436,
         "goals": 41
       },
-      "international": null,
+      "international": {
+        "apps": 150,
+        "goals": 22,
+        "coverage": "Senior national-team totals from the infobox: England (2013–)."
+      },
       "seasons": [
         {
           "season": "2026–27",
@@ -86558,7 +86683,14 @@
           "componentsComplete": true,
           "development": false
         }
-      ]
+      ],
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "150 caps / 22 goals",
+          "note": "Wikipedia infobox senior national-team row. Not independently verified in this pass."
+        }
+      }
     },
     "mary-earps": {
       "latestClubId": "paris-saint-germain",
@@ -567445,6 +567577,1864 @@
           "status": "source-total",
           "value": "452 apps / 112 goals",
           "note": "Wikipedia all-competition club total only; not independently reconciled."
+        }
+      },
+      "seasons": []
+    },
+    "pele": {
+      "latestClubId": "new-york-cosmos",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1387328868,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 647,
+        "goals": 606,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 92,
+        "goals": 77,
+        "coverage": "Senior national-team totals from the infobox row: Brazil (1957–1971)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "92 caps / 77 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "647 league apps / 606 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "ferenc-puskas": {
+      "latestClubId": "real-madrid",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1389266149,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 659,
+        "goals": 670,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 85,
+        "goals": 84,
+        "coverage": "Senior national-team totals from the infobox row: Hungary (1945–1956)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "85 caps / 84 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "659 league apps / 670 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "mia-hamm": {
+      "latestClubId": "washington-freedom",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Mia_Hamm",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1389589471,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 49,
+        "goals": 28,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 276,
+        "goals": 158,
+        "coverage": "Senior national-team totals from the infobox row: United States (1987–2004)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "276 caps / 158 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "49 league apps / 28 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "hope-solo": {
+      "latestClubId": "seattle-reign",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Hope_Solo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1389130351,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 134,
+        "goals": 0,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 202,
+        "goals": 0,
+        "coverage": "Senior national-team totals from the infobox row: United States (2000–2016)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "202 caps / 0 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "134 league apps / 0 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "gheorghe-hagi": {
+      "latestClubId": "galatasaray",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Gheorghe_Hagi",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1386312722,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 516,
+        "goals": 237,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 124,
+        "goals": 35,
+        "coverage": "Senior national-team totals from the infobox row: Romania (1983–2000)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "124 caps / 35 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "516 league apps / 237 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "birgit-prinz": {
+      "latestClubId": "hoffenheim-q15849946",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Birgit_Prinz",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": 1389628440,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 282,
+        "goals": 282,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 214,
+        "goals": 128,
+        "coverage": "Senior national-team totals from the infobox row: Germany (1994–2011)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "214 caps / 128 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "282 league apps / 282 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "amine-sbai": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Amine_Sba%C3%AF",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 157,
+        "goals": 30,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 3,
+        "goals": 0,
+        "coverage": "Senior national-team totals from the infobox row: Morocco (2026–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "3 caps / 0 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "157 league apps / 30 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "christ-tape": {
+      "latestClubId": "toulouse",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Christ_Tap%C3%A9",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 58,
+        "goals": 3,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 1,
+        "goals": 0,
+        "coverage": "Senior national-team totals from the infobox row: Ivory Coast (2026–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "1 caps / 0 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "58 league apps / 3 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "daniel-pinter": {
+      "latestClubId": "inter-miami",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/D%C3%A1niel_Pint%C3%A9r",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 21,
+        "goals": 10,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "21 league apps / 10 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "david-hamansenya": {
+      "latestClubId": "leganes",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/David_Hamansenya",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 3,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 2,
+        "goals": 0,
+        "coverage": "Senior national-team totals from the infobox row: Zambia (2025–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "2 caps / 0 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "3 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "fricio-caicedo": {
+      "latestClubId": "inter-miami",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Fricio_Caicedo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 5,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 2,
+        "goals": 0,
+        "coverage": "Senior national-team totals from the infobox row: Ecuador (2026–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "2 caps / 0 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "5 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "german-berterame": {
+      "latestClubId": "san-lorenzo-de-almagro",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Germ%C3%A1n_Berterame",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 238,
+        "goals": 91,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 11,
+        "goals": 2,
+        "coverage": "Senior national-team totals from the infobox row: Mexico (2024–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "11 caps / 2 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "238 league apps / 91 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "israel-boatwright": {
+      "latestClubId": "inter-miami",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Israel_Boatwright",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 29,
+        "goals": 2,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "29 league apps / 2 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "julian-ryerson": {
+      "latestClubId": "borussia-dortmund",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Julian_Ryerson",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 255,
+        "goals": 16,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 52,
+        "goals": 1,
+        "coverage": "Senior national-team totals from the infobox row: Norway (2020–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "52 caps / 1 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "255 league apps / 16 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "mateo-silvetti": {
+      "latestClubId": "inter-miami",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Mateo_Silvetti",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 54,
+        "goals": 11,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "54 league apps / 11 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "paul-erevbenagie": {
+      "latestClubId": "werder-bremen",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Paul_Erevbenagie",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 23,
+        "goals": 4,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "23 league apps / 4 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "preston-plambeck": {
+      "latestClubId": "inter-miami",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Preston_Plambeck",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 31,
+        "goals": 4,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "31 league apps / 4 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "santiago-morales": {
+      "latestClubId": "inter-miami",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Santiago_Morales_(soccer)",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 46,
+        "goals": 6,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "46 league apps / 6 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "sean-dulic": {
+      "latestClubId": "hoffenheim",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Sean_Dulic",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 62,
+        "goals": 3,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "62 league apps / 3 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "teddy-boulhendi": {
+      "latestClubId": "nice",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Teddy_Boulhendi",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 54,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "54 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "tyler-hall": {
+      "latestClubId": "inter-miami",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Tyler_Hall_(soccer)",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 46,
+        "goals": 2,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "46 league apps / 2 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "jake-bidwell": {
+      "latestClubId": "coventry-city",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Jake_Bidwell",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 538,
+        "goals": 11,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "538 league apps / 11 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "braiden-graham": {
+      "latestClubId": "everton",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Braiden_Graham",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 10,
+        "goals": 1,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "10 league apps / 1 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "dermot-mee": {
+      "latestClubId": "manchester-united",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Dermot_Mee",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 17,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "17 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "bisiwu": {
+      "latestClubId": "club-nxt-infobox",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Jesse_Bisiwu",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 45,
+        "goals": 2,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "45 league apps / 2 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "guillem-victor": {
+      "latestClubId": "barcelona",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Guillem_V%C3%ADctor",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 24,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "24 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "mestre": {
+      "latestClubId": "real-madrid",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Sergio_Mestre_(footballer)",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 28,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "28 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "javi-navarro": {
+      "latestClubId": "real-madrid",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Javi_Navarro_(footballer%2C_born_2007)",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 6,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "6 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "ibra": {
+      "latestClubId": "sevilla",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Ibrahima_Sow",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 85,
+        "goals": 7,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "85 league apps / 7 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "adam-arvelo": {
+      "latestClubId": "las-palmas",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Adam_Arvelo",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 7,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "7 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "sergi-puig": {
+      "latestClubId": "girona",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Sergi_Puig",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 163,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "163 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "stuttgart-dominik-nothnagel": {
+      "latestClubId": "fsv-frankfurt",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Dominik_Nothnagel",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 354,
+        "goals": 17,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "354 league apps / 17 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "lukas-petersson": {
+      "latestClubId": "tsg-hoffenheim-infobox",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/L%C3%BAkas_Petersson",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 64,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "64 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "luis-engelns": {
+      "latestClubId": "sc-paderborn-infobox",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Luis_Engelns",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 53,
+        "goals": 6,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "53 league apps / 6 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "cajetan-lenz": {
+      "latestClubId": "tsg-hoffenheim-infobox",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Cajetan_Lenz",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 33,
+        "goals": 2,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "33 league apps / 2 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "frankfurt-jeremiaha-maluze": {
+      "latestClubId": "eintracht-frankfurt",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Jeremiaha_Maluze",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 84,
+        "goals": 11,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "84 league apps / 11 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "monchengladbach-iaia-manco-danfa": {
+      "latestClubId": "borussia-monchengladbach",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Iaia_Manco_Danfa",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 18,
+        "goals": 6,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "18 league apps / 6 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "bremen-ramiz-hamouda": {
+      "latestClubId": "birmingham-legion-infobox",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Ramiz_Hamouda",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 43,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "43 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "kelyann-bezahaf": {
+      "latestClubId": "marseille",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Kelyann_Bezahaf",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 26,
+        "goals": 1,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "26 league apps / 1 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "mathys-niflore": {
+      "latestClubId": "toulouse",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Mathys_Niflore",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 40,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "40 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "alexis-vossah": {
+      "latestClubId": "toulouse",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Alexis_Vossah",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 27,
+        "goals": 1,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "27 league apps / 1 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "abu-francis": {
+      "latestClubId": "toulouse",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Abu_Francis",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 145,
+        "goals": 10,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 6,
+        "goals": 0,
+        "coverage": "Senior national-team totals from the infobox row: Ghana (2024–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "6 caps / 0 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "145 league apps / 10 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "rafik-messali": {
+      "latestClubId": "toulouse",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Rafik_Messali",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 53,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "53 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "sion-oppong": {
+      "latestClubId": "toulouse",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Sion_Oppong",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 29,
+        "goals": 6,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "29 league apps / 6 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "joseph-kalulu": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Kalulu",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 92,
+        "goals": 2,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "92 league apps / 2 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "emmanuel-biumla": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Emmanuel_Biumla",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 56,
+        "goals": 4,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "56 league apps / 4 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "lilian-raolisoa": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Lilian_Raolisoa",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 158,
+        "goals": 5,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "158 league apps / 5 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "louis-mouton": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Louis_Mouton",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 130,
+        "goals": 8,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "130 league apps / 8 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "yassin-belkhdim": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Yassin_Belkhdim",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 131,
+        "goals": 8,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "131 league apps / 8 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "marius-louer": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Marius_Lou%C3%ABr",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 38,
+        "goals": null,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "38 league apps / — league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "usman-simbakoli": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Usman_Simbakoli",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 126,
+        "goals": 51,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "126 league apps / 51 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "prosper-peter": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Prosper_Peter",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 53,
+        "goals": 15,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": null,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No senior national-team infobox row found."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "53 league apps / 15 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
+        }
+      },
+      "seasons": []
+    },
+    "harouna-djibirin": {
+      "latestClubId": "angers",
+      "latestSeason": null,
+      "defaultScope": "league",
+      "careerScope": "league",
+      "careerTotalsOnly": true,
+      "source": {
+        "label": "Wikipedia infobox senior career (league)",
+        "url": "https://en.wikipedia.org/wiki/Harouna_Djibirin",
+        "license": "CC BY-SA 4.0",
+        "retrievedAt": "2026-12-08",
+        "revisionId": null,
+        "note": "Infobox caps and goals are league appearances/goals for the listed senior clubs. They are not all-competition totals. No season rows or cup/continental split are inferred."
+      },
+      "career": {
+        "apps": 18,
+        "goals": 2,
+        "coverage": "League appearances and goals from the senior-career infobox rows. Cup and continental appearances are not included."
+      },
+      "international": {
+        "apps": 1,
+        "goals": 0,
+        "coverage": "Senior national-team totals from the infobox row: Cameroon (2026–)."
+      },
+      "verification": {
+        "international": {
+          "status": "source-total",
+          "value": "1 caps / 0 goals",
+          "note": "Wikipedia infobox national-team row; not independently verified in this pass."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "18 league apps / 2 league goals",
+          "note": "League-scope infobox total; cup and continental appearances are not included."
         }
       },
       "seasons": []

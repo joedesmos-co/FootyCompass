@@ -27,22 +27,23 @@ function StatisticsTab({ stats }) {
   const career = stats?.career?.allClub;
   const international = stats?.career?.international;
   const sourceRef = career?.sourceRef || rows[0]?.scopes?.[scope]?.sourceRef;
+  const careerScope = stats?.careerScope || 'allClub';
   return <div>
-    <div className={styles.sectionHead}><div><span className={styles.kicker}>Statistics · season by season</span><h2>Read the scope.</h2></div><p>All-club totals where the source provides them. League-only rows stay league-only.</p></div>
+    <div className={styles.sectionHead}><div><span className={styles.kicker}>Statistics · read the scope</span><h2>Read the scope.</h2></div><p>All-club totals where the source provides them. League-only totals stay league-only; an infobox total is never presented as an all-competition total.</p></div>
     <div className={styles.factGrid}>
-      <div><span>Career apps · all club</span><strong>{formatValue(career?.apps)}</strong></div>
-      <div><span>Career goals · all club</span><strong>{formatValue(career?.goals)}</strong></div>
+      <div><span>{careerScope === 'league' ? 'Career league apps' : 'Career apps · all club'}</span><strong>{formatValue(career?.apps)}</strong></div>
+      <div><span>{careerScope === 'league' ? 'Career league goals' : 'Career goals · all club'}</span><strong>{formatValue(career?.goals)}</strong></div>
       <div><span>International caps</span><strong>{formatValue(international?.apps)}</strong></div>
       <div><span>International goals</span><strong>{formatValue(international?.goals)}</strong></div>
     </div>
-    <div className={styles.scopeBar} role="group" aria-label="Statistics scope">
+    {rows.length ? <div className={styles.scopeBar} role="group" aria-label="Statistics scope">
       <button type="button" className={scope === 'allClub' ? styles.scopeActive : ''} aria-pressed={scope === 'allClub'} onClick={() => { setScope('allClub'); setLimit(24); }}>All club competitions<small>{seasons.filter((season) => season.scopes?.allClub).length} seasons</small></button>
       <button type="button" className={scope === 'league' ? styles.scopeActive : ''} aria-pressed={scope === 'league'} onClick={() => { setScope('league'); setLimit(24); }}>League only<small>{seasons.filter((season) => season.scopes?.league).length} seasons</small></button>
-    </div>
+    </div> : null}
     {rows.length ? <div className={`${styles.seasonTable} ${styles.statsTable}`}><div><strong>Season</strong><span>Club</span><span>Apps</span><span>Goals</span><span>Assists</span><span>Minutes</span></div>{rows.slice(0, limit).map((season) => { const row = season.scopes?.[scope] || {}; return <div key={season.id || `${season.season}-${season.club}`}><strong>{season.season}</strong><span>{season.club}</span><span>{formatValue(row.apps)}</span><span>{formatValue(row.goals)}</span><span>{formatValue(row.assists)}</span><span>{formatValue(row.minutes)}</span></div>; })}</div> : <p className={styles.copy}>No {scope === 'league' ? 'league-only' : 'all-club'} season rows are recorded in this snapshot.</p>}
     {rows.length > limit ? <button type="button" className={styles.loadButton} onClick={() => setLimit((value) => value + 24)}>Show more seasons →</button> : null}
     <div className={styles.statsNotes}>
-      <p className={styles.copy}>A dash is unavailable, not zero. Career totals are not a sum of the season rows. {sourceRef ? `Source row: ${sourceRef}.` : ''} {stats?.verification ? 'Club totals remain source totals; international totals are independently checked where shown below.' : (career?.verified ? 'Marked verified by the source pipeline.' : 'Not independently verified.')}</p>
+      <p className={styles.copy}>A dash is unavailable, not zero. {careerScope === 'league' ? 'The career totals above are league appearances/goals from the source infobox, not all-competition totals. ' : 'Career totals are not a sum of the season rows. '}{sourceRef ? `Source row: ${sourceRef}. ` : ''}{stats?.rawSource?.note || ''} {stats?.verification ? 'Club totals remain source totals; international totals are independently checked where shown below.' : (career?.verified ? 'Marked verified by the source pipeline.' : 'Not independently verified.')}</p>
       <div className={styles.intlBox}><span className={styles.kicker}>International record</span>{international ? <><strong>{formatValue(international.apps)} caps · {formatValue(international.goals)} goals{international.assists != null ? ` · ${formatValue(international.assists)} assists` : ''}</strong><p>{international.coverage || 'National-team totals from the source table.'}</p></> : <p className={styles.copy}>No international total is recorded in this snapshot. That is a missing value, not a zero.</p>}</div>
     </div>
     {stats?.verification ? <div className={styles.verificationBox}><span className={styles.kicker}>Verification · checked {stats.verification.international?.retrievedAt || '2026-12-08'}</span>{['international', 'club'].map((scope) => { const item = stats.verification[scope]; if (!item) return null; return <div key={scope}><strong>{scope === 'international' ? 'International' : 'Club'}: {item.value || 'not available'}</strong><small>{item.status.replace('-', ' ')}{item.confirmedValue ? ` · independent snapshot ${item.confirmedValue}` : ''}</small>{item.note ? <p>{item.note}</p> : null}{item.sources?.length ? <div className={styles.verificationLinks}>{item.sources.slice(0, 3).map((url, index) => <a key={url} href={url} target="_blank" rel="noreferrer">Source {index + 1} ↗</a>)}</div> : null}</div>; })}</div> : null}
@@ -114,7 +115,8 @@ export function PlayerFile({ id, onReady }) {
   const current = profile.currentClub;
   const related = Object.values(profile.relatedByClub || {}).flat().slice(0, 8);
   const career = profile.career || stats?.career?.allClub || null;
-  const seoDescription = `${player.name}: ${[player.nationality, ROLE_LABEL[player.role], club?.name].filter(Boolean).join(', ')}. ${career?.apps != null ? `${career.apps} career appearances and ${career.goals} goals from the source total.` : 'Career totals where the source records them.'} Documented spells, honours and attributed biography.`;
+  const careerScope = profile.careerScope || stats?.careerScope || 'allClub';
+  const seoDescription = `${player.name}: ${[player.nationality, ROLE_LABEL[player.role], club?.name].filter(Boolean).join(', ')}. ${career?.apps != null ? `${career.apps} ${careerScope === 'league' ? 'league' : 'career'} appearances and ${career.goals} goals from the source total.` : 'Career totals where the source records them.'} Documented spells, honours and attributed biography.`;
   return <>
     <Seo title={`${player.name} — Flair player file`} description={seoDescription} path={pathname} noindex />
     <section className={styles.pageSection}>
@@ -122,7 +124,7 @@ export function PlayerFile({ id, onReady }) {
     <div className={styles.profileHero} style={{ '--club': getClubColors(club || player).primary }}>
       <div className={styles.profilePortrait}><Portrait player={{ ...player, portrait: profile.portrait?.file }} size="profile" /></div>
       <div className={styles.profileCopy}><span className={styles.kicker}>Player file · {player.role}</span><h1>{player.name}</h1><p>{[player.nationality, player.birthDate?.slice(0, 4) || player.birthYear, club?.name].filter(Boolean).join(' · ')}</p>
-        <div className={styles.profileStats}><div><strong>{career?.apps ?? '—'}</strong><span>career apps</span></div><div><strong>{career?.goals ?? '—'}</strong><span>career goals</span></div><div><strong>{player.honours?.length || 0}</strong><span>honours</span></div><div><strong>{player.spells?.length || 0}</strong><span>club spells</span></div></div>
+        <div className={styles.profileStats}><div><strong>{career?.apps ?? '—'}</strong><span>{careerScope === 'league' ? 'league apps' : 'career apps'}</span></div><div><strong>{career?.goals ?? '—'}</strong><span>{careerScope === 'league' ? 'league goals' : 'career goals'}</span></div><div><strong>{player.honours?.length || 0}</strong><span>honours</span></div><div><strong>{player.spells?.length || 0}</strong><span>club spells</span></div></div>
         <div className={styles.profileLinks}><Link to={`/players/${player.id}`}>Full statistics →</Link><Link to="/design-lab/flair/players">Back to atlas</Link>{club ? <Link to={`/design-lab/flair/clubs?id=${club.id}`}>Club file →</Link> : null}</div>{profile.portrait?.credit ? <p className={styles.portraitCredit}>Portrait: {profile.portrait.credit}{profile.portrait.license ? ` · ${profile.portrait.license}` : ''}</p> : null}
       </div>
     </div>

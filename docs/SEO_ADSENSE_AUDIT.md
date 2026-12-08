@@ -35,7 +35,7 @@ This is an internal audit, not a claim of Google approval or commercial clearanc
 4. **Two core player pages have no portrait, statistics source or biography.** They were still indexable.
 5. **Social previews used the generic site image** on player and club profiles even when a licensed portrait or stadium photograph existed.
 6. **Player-file LCP** remains above target on mobile Lighthouse.
-7. **Residual thin inventory.** 206 club routes and 485 basic squad identities are already noindex; 467 core players are not “comprehensive” under the safe-build definition, though most have biography or statistics.
+7. **Residual thin inventory.** 206 club routes and 485 basic squad identities are already noindex; 447 core players are not “comprehensive” under the safe-build definition, though most have biography or statistics.
 8. **No advertising system is installed.** This avoids intrusive ads but means there is no live AdSense placement evidence.
 
 ## Fixes implemented in this checkpoint

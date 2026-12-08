@@ -543,8 +543,8 @@ function PlayerProfile({ player, stats, indexable }) {
                       </div>
                     ) : null}
                     <div className={styles.careerSummary}>
-                      <div><strong>{formatMetric(stats.career.allClub?.apps)}</strong><span>career appearances</span></div>
-                      <div><strong>{formatMetric(stats.career.allClub?.goals)}</strong><span>career goals</span></div>
+                      <div><strong>{formatMetric(stats.career.allClub?.apps)}</strong><span>{stats.careerScope === 'league' ? 'league appearances' : 'career appearances'}</span></div>
+                      <div><strong>{formatMetric(stats.career.allClub?.goals)}</strong><span>{stats.careerScope === 'league' ? 'league goals' : 'career goals'}</span></div>
                       <div><strong>{formatMetric(stats.career.allClub?.assists)}</strong><span>career assists</span></div>
                       <div><strong>{formatMetric(stats.career.international?.apps)}</strong><span>international caps</span></div>
                       <div><strong>{formatMetric(stats.career.international?.goals)}</strong><span>international goals</span></div>
@@ -600,13 +600,13 @@ function PlayerProfile({ player, stats, indexable }) {
                   ) : (
                     <div>
                       <div className={styles.careerSummary}>
-                        <div><strong>{formatMetric(stats.career?.allClub?.apps)}</strong><span>career appearances</span></div>
-                        <div><strong>{formatMetric(stats.career?.allClub?.goals)}</strong><span>career goals</span></div>
+                        <div><strong>{formatMetric(stats.career?.allClub?.apps)}</strong><span>{stats.careerScope === 'league' ? 'league appearances' : 'career appearances'}</span></div>
+                        <div><strong>{formatMetric(stats.career?.allClub?.goals)}</strong><span>{stats.careerScope === 'league' ? 'league goals' : 'career goals'}</span></div>
                         <div><strong>{formatMetric(stats.career?.allClub?.assists)}</strong><span>career assists</span></div>
                         <div><strong>{formatMetric(stats.career?.international?.apps)}</strong><span>international caps</span></div>
                         <div><strong>{formatMetric(stats.career?.international?.goals)}</strong><span>international goals</span></div>
                       </div>
-                      <p className={styles.sourceLine}>These are the source table’s own career total rows. The source does not provide a compatible season-by-season breakdown, so no season rows or competition split are shown. A dash is not zero.</p>
+                      <p className={styles.sourceLine}>{stats.careerScope === 'league' ? 'These are league appearances and goals from the source infobox. They are not all-competition totals. ' : 'These are the source table’s own career total rows. '}The source does not provide a compatible season-by-season breakdown, so no season rows or competition split are shown. A dash is not zero.</p>{stats.rawSource?.note ? <p className={styles.sourceLine}>{stats.rawSource.note}</p> : null}
                       {stats.verification ? <div className={styles.sourcePanel}>
                         <div className={styles.sectionHead}><h2>Independent verification</h2><span>Checked 2026-12-08</span></div>
                         {['international', 'club'].map((scope) => { const item = stats.verification[scope]; if (!item) return null; return <div key={scope} className={styles.sourceRow}><div><strong>{scope === 'international' ? 'International record' : 'Club record'}</strong><span>{item.value || 'Not available'}</span></div><div><small>{item.status.replace('-', ' ')}</small><small>{item.retrievedAt ? `retrieved ${item.retrievedAt}` : ''}</small></div>{item.sources?.[0] ? <a href={item.sources[0]} target="_blank" rel="noreferrer">Open source ↗</a> : null}</div>; })}
