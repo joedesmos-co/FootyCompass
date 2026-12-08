@@ -60,6 +60,45 @@ This is intended to remove client-side profile loading from the LCP critical pat
 
 The player page is now prerendered and hydrates from embedded data. The previous page fetched the profile after JS boot; it no longer does. Performance improved from **88–89** to **94** locally and CLS fell from **0.098** to **0**. LCP remains above the 2.5 s target at 3.0 s; the remaining delay is not the profile fetch.
 
-## 5. Deployment
+## 5. Commercial-safe build and deployment
 
-Filled after the commercial-safe build is deployed and verified.
+| Check | Result |
+|---|---|
+| Safe routes | **4,484 / 2,615 indexable** |
+| Safe static audit | **0 errors, 0 warnings; 169,475 internal links; 0 missing; 430 external** |
+| Safe comprehensive profiles | **1,150** |
+| Safe player / club shards | **1,617 / 1,398** |
+| `squad-*` routes | **0** |
+| Official squad or overlay source strings | **0** |
+| Safe Flair suite | **85 passed** |
+
+### Deployment
+
+- **Production deployment:** `70abaac6-e7cf-4e29-b9c4-a4ff4a0b918e`
+- **Deployment URL:** `https://70abaac6.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `c6cc6df4`
+- **Rollback point:** previous production deployment `dff85ab4-e5ef-42ac-9b02-15477be696e7` (`2aa9d2f6`)
+
+Live verification: the deployed Flair profile HTML is **byte-identical** to the built file (SHA-256 `c6ed6104…`), the head contains the embedded profile global, the profile fetch count is **0**, and Cloudflare reports `cf-cache-status: DYNAMIC`. No stale-CDN incident was found.
+
+### Live Lighthouse (mobile emulation)
+
+| Surface | Performance | Accessibility | LCP | CLS | Transfer |
+|---|---:|---:|---:|---:|---:|
+| Flair home | **100 / 98 / 95** | 100 | **2.39 s** | 0 | 369 KiB |
+| Flair player | **96 / 88 / 90** | 100 | 3.28 s | 0.098 | 280 KiB |
+
+The player page is prerendered with zero initial profile fetch, but live LCP and CLS still vary and remain outside the target. This is not a deployment-staleness issue: the served HTML matches the build exactly.
+
+## 6. Remaining limitations
+
+- 64 statistics sources, 357 portraits, 2 biographies, 485 basic identities, 352 no-QID clubs, 421 unrouted clubs and 206 thin routes remain.
+- Club all-competition totals remain Wikipedia source totals; only international totals with federation/preretirement sources are independently checked.
+- Player LCP is 3.28 s live and 3.0 s locally; CLS is 0.098 live. The performance target is not met.
+- Club completeness definitions were not changed. Ten founding years and 15 manager/culture records were added without inflating counts.
+- Current squads and official overlays remain excluded.
+- Flair remains noindex.
+- Manual VoiceOver/NVDA screen-reader testing was not completed; automated axe coverage is 14 surfaces with 0 violations.
+- No AdSense application was submitted and no approval is claimed.
