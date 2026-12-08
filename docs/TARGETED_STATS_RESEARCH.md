@@ -61,9 +61,21 @@ Five prominent women's-football records were added with an explicit **career tot
 | Asisat Oshoala | 268 apps / 175 goals | — | 1386359267 |
 | Jenni Hermoso | 627 / 349 / 78 assists | 129 / 59 / 23 assists | 1389048664 |
 | Lindsey Horan | 311 / 124 | 183 / 40 | 1390084470 |
-| Amandine Henry | 452 / 112 | 92 / 13 | 1389933896 |
+| Amandine Henry | 452 / 112 | 109 / 14 | 1389933896 |
 
-The records use the source's total rows, not a sum of incomplete season rows. Their pages state **“Career totals only”** and show no season table. Wikipedia remains the source of the total rows, not independent verification; the records are marked unverified in the profile UI. No league/cup split was inferred.
+The records use the source's total rows, not a sum of incomplete season rows. Their pages state **“Career totals only”** and show no season table. No league/cup split was inferred.
+
+### Independent verification (8 December 2026)
+
+| Player | International evidence | Club evidence | Outcome |
+|---|---|---|---|
+| Alex Morgan | FIFA and U.S. Soccer state 224 caps / 123 goals. | Wikipedia club total only. | International confirmed; club total remains a source total. |
+| Asisat Oshoala | No compatible national-team total. | Wikipedia club total only. | Club total remains a source total. |
+| Jenni Hermoso | RFEF stated 124 caps / 57 goals on 2 December 2025. The 2026 Wikipedia revision lists 129 / 59. | Wikipedia club total only. | Current total is newer but unreconciled; the independent snapshot is shown in the profile. |
+| Lindsey Horan | U.S. Soccer lists 183 appearances / 40 goals. | Wikipedia club total only. | International confirmed; club total remains a source total. |
+| Amandine Henry | FIFA, BBC and Reuters reported 109 caps at her October 2024 retirement; BBC reported 14 goals. | Wikipedia club total only. | **Corrected** from 92 / 13 to 109 / 14. |
+
+The profile UI now displays the verification status, retrieval date and source links for these records. Wikipedia remains the club-total source; it is not treated as independent verification.
 
 ## Remaining backlog after this pass
 

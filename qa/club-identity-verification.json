@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-08T16:14:07.508Z",
+  "applied": [
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "foundedYear": 1899,
+      "source": "https://www.fcbarcelona.com/en/club/history"
+    },
+    {
+      "id": "manchester-united",
+      "name": "Manchester United",
+      "foundedYear": 1878,
+      "source": "https://www.manutd.com/en/club/history"
+    },
+    {
+      "id": "liverpool",
+      "name": "Liverpool",
+      "foundedYear": 1892,
+      "source": "https://www.liverpoolfc.com/history"
+    },
+    {
+      "id": "juventus",
+      "name": "Juventus",
+      "foundedYear": 1897,
+      "source": "https://www.juventus.com/en/club/history"
+    },
+    {
+      "id": "ac-milan",
+      "name": "AC Milan",
+      "foundedYear": 1899,
+      "source": "https://www.acmilan.com/en/club/history"
+    },
+    {
+      "id": "arsenal",
+      "name": "Arsenal",
+      "foundedYear": 1886,
+      "source": "https://www.arsenal.com/history"
+    },
+    {
+      "id": "tottenham-hotspur",
+      "name": "Tottenham Hotspur",
+      "foundedYear": 1882,
+      "source": "https://www.tottenhamhotspur.com/club/history"
+    },
+    {
+      "id": "celtic",
+      "name": "Celtic",
+      "foundedYear": 1887,
+      "source": "https://www.celticfc.com/club/history"
+    },
+    {
+      "id": "manchester-city",
+      "name": "Manchester City",
+      "foundedYear": 1880,
+      "source": "https://www.mancity.com/club/history"
+    },
+    {
+      "id": "porto",
+      "name": "Porto",
+      "foundedYear": 1893,
+      "source": "https://www.fcporto.pt/en/clube/historia"
+    }
+  ],
+  "note": "Founding years added only where the dataset had no value. Official club history pages used as the evidence; no completeness definition was changed."
+}

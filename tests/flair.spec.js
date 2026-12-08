@@ -60,7 +60,7 @@ test('Flair discovery routes are working', async ({ page }) => {
 });
 
 test('Flair player file exposes statistics and source biography tabs', async ({ page }) => {
-  await page.goto('/design-lab/flair/player?id=zico');
+  await page.goto('/design-lab/flair/player/zico');
   await waitForApp(page);
   await page.getByRole('tab', { name: /statistics/i }).click();
   await expect(page.getByText(/Read the scope/i)).toBeVisible();
@@ -137,7 +137,7 @@ test('Flair mobile menu opens and closes', async ({ page }) => {
 });
 
 test('Flair player statistics expose scope controls and international record', async ({ page }) => {
-  await page.goto('/design-lab/flair/player?id=lionel-messi');
+  await page.goto('/design-lab/flair/player/lionel-messi');
   await waitForApp(page);
   await page.getByRole('tab', { name: /statistics/i }).click();
   await expect(page.getByRole('button', { name: /League only/i })).toBeVisible();

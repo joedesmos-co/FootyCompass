@@ -35,10 +35,11 @@ function ClubFile({ id }) {
   useEffect(() => { let alive = true; setProfile(null); setStatus('loading'); setHistoryLimit(16); loadClubProfile(id).then((value) => { if (!alive) return; setProfile(value); setStatus(value ? 'ready' : 'missing'); }); return () => { alive = false; }; }, [id]);
   if (status === 'loading') return <div className={styles.loading}>Loading club record…</div>;
   if (status === 'missing' || !profile) return <section className={styles.pageSection}><div className={styles.sectionHead}><div><span className={styles.kicker}>Club file</span><h1>No record at this address.</h1></div><p>The club is not in the current snapshot. Search the directory for a routable club.</p></div><Link className={styles.loadButton} to="/design-lab/flair/clubs">Back to the club directory →</Link></section>;
-  const { club, league, players, formerPlayers, currentSquad, legends, guide, seasonRecords, seasonTotals, stadiumPhoto, sourceHistory } = profile;
+  const { club, league, players, formerPlayers, currentSquad, legends, managers, culture, guide, seasonRecords, seasonTotals, stadiumPhoto, sourceHistory } = profile;
   const colors = getClubColors(club);
   const current = currentSquad?.players || [];
   const games = seasonTotals?.matches || 0;
+  const honourTotal = (club.honours || []).reduce((sum, item) => sum + (item.count || 0), 0);
   const ppg = games && seasonTotals?.points != null ? (seasonTotals.points / games).toFixed(2) : '—';
   const roles = profile.roles || {};
   const roleTotal = Object.values(roles).reduce((sum, value) => sum + value, 0);
@@ -69,7 +70,7 @@ function ClubFile({ id }) {
             <div><span>Careers in coverage</span><strong>{club.playerCount || players.length}</strong></div>
             <div><span>Recorded seasons</span><strong>{seasonRecords.length}</strong></div>
             <div><span>Legends</span><strong>{legends.length}</strong></div>
-            <div><span>Trophy rows</span><strong>{club.honours?.length || 0}</strong></div>
+            <div><span>Recorded titles</span><strong>{honourTotal}</strong></div>
           </div>
           {seasonTotals?.matches ? <div className={styles.clubTotals}>
             <div className={styles.panelHead}><span className={styles.kicker}>Recorded league seasons</span><span>{seasonTotals.matches} matches</span></div>
@@ -97,7 +98,7 @@ function ClubFile({ id }) {
           {guide ? <Link to={guide.href}>Read the supporter guide →</Link> : null}
           <Link to="/design-lab/flair/time-machine">Time Machine →</Link>
           <Link to={`/design-lab/flair/players`}>Player atlas →</Link>
-          {legends.slice(0, 4).map((entry) => <Link key={entry.id} to={`/design-lab/flair/player?id=${entry.id}`}>{entry.name} →</Link>)}
+          {legends.slice(0, 4).map((entry) => <Link key={entry.id} to={`/design-lab/flair/player/${entry.id}`}>{entry.name} →</Link>)}
           <span className={styles.kicker}>Colours</span>
           <div className={styles.colourBlock} style={{ background: colors.primary }} />
           <div className={styles.colourRow}><span style={{ background: colors.secondary || colors.primary }} /><span style={{ background: colors.accent || colors.primary }} /></div>
@@ -107,10 +108,10 @@ function ClubFile({ id }) {
       {tab === 'players' ? <div>
         <div className={styles.listGrid}>
           <div><h2>Current squad</h2>{current.length ? current.slice(0, 16).map((entry) => <div key={`${entry.name}-${entry.number}`} className={styles.listRow}><strong>{entry.name}</strong><span>{entry.position} · {entry.nationality || '—'}</span></div>) : <p className={styles.copy}>No verified current squad. The historical record remains.</p>}</div>
-          <div><h2>Legends</h2>{legends.map((entry) => <Link key={entry.id} to={`/design-lab/flair/player?id=${entry.id}`} className={styles.listRow}><strong>{entry.name}</strong><span>{entry.reason}</span></Link>)}</div>
-          <div><h2>Former players</h2>{formerPlayers.slice(0, 12).map((item) => <Link key={item.id} to={`/design-lab/flair/player?id=${item.id}`} className={styles.listRow}><strong>{item.name}</strong><span>{item.role} · {item.nationality}</span></Link>)}</div>
+          <div><h2>Legends</h2>{legends.map((entry) => <Link key={entry.id} to={`/design-lab/flair/player/${entry.id}`} className={styles.listRow}><strong>{entry.name}</strong><span>{entry.reason}</span></Link>)}</div>
+          <div><h2>Former players</h2>{formerPlayers.slice(0, 12).map((item) => <Link key={item.id} to={`/design-lab/flair/player/${item.id}`} className={styles.listRow}><strong>{item.name}</strong><span>{item.role} · {item.nationality}</span></Link>)}</div>
         </div>
-        {legends.length ? <><div className={styles.sectionHead}><div><span className={styles.kicker}>Faces of the club</span><h2>Legends in the file.</h2></div></div><div className={styles.legendGrid}>{legends.slice(0, 8).map((entry) => <Link key={entry.id} to={`/design-lab/flair/player?id=${entry.id}`} className={styles.legendCard}>{entry.portrait?.file ? <img src={entry.portrait.file} alt={`${entry.name} portrait`} loading="lazy" /> : <span>{entry.name.slice(0, 2)}</span>}<strong>{entry.name}</strong><small>{entry.reason}</small></Link>)}</div></> : null}
+        {legends.length ? <><div className={styles.sectionHead}><div><span className={styles.kicker}>Faces of the club</span><h2>Legends in the file.</h2></div></div><div className={styles.legendGrid}>{legends.slice(0, 8).map((entry) => <Link key={entry.id} to={`/design-lab/flair/player/${entry.id}`} className={styles.legendCard}>{entry.portrait?.file ? <img src={entry.portrait.file} alt={`${entry.name} portrait`} loading="lazy" /> : <span>{entry.name.slice(0, 2)}</span>}<strong>{entry.name}</strong><small>{entry.reason}</small></Link>)}</div></> : null}
       </div> : null}
 
       {tab === 'history' ? <div className={styles.clubHistory}>
@@ -122,10 +123,12 @@ function ClubFile({ id }) {
         </div>
         {seasonRecords.length > historyLimit ? <button type="button" className={styles.loadButton} onClick={() => setHistoryLimit((value) => value + 20)}>Show more seasons →</button> : null}
         <p className={styles.copy}>Positions are calculated, not official final standings. A missing season is absent coverage, not a season without football.</p>
+        {managers?.length ? <div className={styles.managerBlock}><div className={styles.sectionHead}><div><span className={styles.kicker}>Manager eras</span><h2>The people who shaped it.</h2></div><p>Broad historical ranges, not exact appointment dates.</p></div><div className={styles.managerGrid}>{managers.map((manager) => <div key={manager.name}><span>{manager.era}</span><strong>{manager.name}</strong><p>{manager.note}</p></div>)}</div></div> : null}
+        {culture?.prompt ? <div className={styles.featureBox}><span>Supporter culture</span><strong>{culture.prompt}</strong><p>{culture.explanation}</p></div> : null}
       </div> : null}
 
       {tab === 'honours' ? <div>
-        <div className={styles.sectionHead}><div><span className={styles.kicker}>Trophy cabinet</span><h2>Recorded honours.</h2></div><p>Source rows, not a claim to a complete medal cabinet.</p></div>
+        <div className={styles.sectionHead}><div><span className={styles.kicker}>Trophy cabinet</span><h2>Recorded honours.</h2></div><p>{honourTotal} recorded titles across {(club.honours || []).length} competitions. Source rows, not a claim to a complete medal cabinet.</p></div>
         <div className={styles.honourGrid}>{((club.honours) || []).map((honour) => <div key={honour.competition} className={styles.honourCard}><span>{honour.type || 'Honour'}</span><strong>{honour.count}×</strong><h3>{honour.competition}</h3>{honour.seasons?.length ? <p>{honour.seasons.slice(-6).map((season) => season.label).join(' · ')}</p> : null}</div>)}</div>
         {!(club.honours || []).length ? <p className={styles.copy}>No honours are recorded in the current source.</p> : null}
       </div> : null}

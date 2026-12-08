@@ -64,7 +64,7 @@ export default function FlairHeadToHead() {
           <div className={styles.h2hFace}>{portraitB ? <img src={portraitB} alt={`${b?.name || 'Second player'} portrait`} /> : <i>{b?.name?.slice(0, 2) || 'B'}</i>}<strong>{b?.name || 'Loading…'}</strong><small>{b?.nationality} · {b?.role}</small></div>
         </div>
         <div className={styles.h2hStats}>{rows.map((row) => <div key={row.label}><span>{row.label}</span><strong>{format(row.a)}<i>·</i>{format(row.b)}</strong></div>)}</div>
-        <div className={styles.resultActions}><button type="button" onClick={share}>Share comparison</button><Link to={`/design-lab/flair/player?id=${aId}`}>Player A file</Link><Link to={`/design-lab/flair/player?id=${bId}`}>Player B file</Link></div>
+        <div className={styles.resultActions}><button type="button" onClick={share}>Share comparison</button><Link to={`/design-lab/flair/player/${aId}`}>Player A file</Link><Link to={`/design-lab/flair/player/${bId}`}>Player B file</Link></div>
         {status ? <small aria-live="polite">{status}</small> : null}
       </div>
       <div className={styles.h2hTable}>

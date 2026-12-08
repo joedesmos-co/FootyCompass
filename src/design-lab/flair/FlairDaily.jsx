@@ -153,7 +153,7 @@ export default function FlairDaily() {
               <div>
                 <strong>{item.prompt}</strong>
                 <p>{item.explanation}</p>
-                {item.entity?.type === 'player' ? <Link to={`/design-lab/flair/player?id=${item.entity.id}`}>Open the player file →</Link> : null}
+                {item.entity?.type === 'player' ? <Link to={`/design-lab/flair/player/${item.entity.id}`}>Open the player file →</Link> : null}
                 {item.entity?.type === 'club' ? <Link to={`/design-lab/flair/clubs?id=${item.entity.id}`}>Open the club file →</Link> : null}
               </div>
             </div>
@@ -193,7 +193,7 @@ export default function FlairDaily() {
               return <button key={option.id} type="button" className={`${styles.optionFlair} ${correct ? styles.connectionCorrect : ''} ${wrong ? styles.connectionWrong : ''}`} onClick={() => choose(index)} disabled={Boolean(answer)}><span>{String.fromCharCode(65 + index)}</span>{option.label}<b>{correct ? '✓' : wrong ? '×' : ''}</b></button>;
             })}
           </div>
-          {answer ? <div className={`${styles.feedback} ${answer.correct ? styles.feedbackGood : ''}`} aria-live="polite">{answer.correct ? <span className={styles.goalStamp} aria-hidden="true">GOAL</span> : null}<strong>{answer.correct ? 'Correct.' : 'Not quite.'}</strong><p>{question.explanation}</p><div className={styles.resultActions}><button type="button" onClick={advance}>{current + 1 >= total ? 'See the result →' : 'Next question →'}</button>{question.entity?.type === 'player' ? <Link to={`/design-lab/flair/player?id=${question.entity.id}`}>Open the player file</Link> : null}</div></div> : <p className={styles.copy}>Pick one. The explanation appears immediately and the answer locks.</p>}
+          {answer ? <div className={`${styles.feedback} ${answer.correct ? styles.feedbackGood : ''}`} aria-live="polite">{answer.correct ? <span className={styles.goalStamp} aria-hidden="true">GOAL</span> : null}<strong>{answer.correct ? 'Correct.' : 'Not quite.'}</strong><p>{question.explanation}</p><div className={styles.resultActions}><button type="button" onClick={advance}>{current + 1 >= total ? 'See the result →' : 'Next question →'}</button>{question.entity?.type === 'player' ? <Link to={`/design-lab/flair/player/${question.entity.id}`}>Open the player file</Link> : null}</div></div> : <p className={styles.copy}>Pick one. The explanation appears immediately and the answer locks.</p>}
         </div>
         <aside className={styles.gameSide}>
           <div className={styles.scoreCard}><span className={styles.kicker}>Today</span><strong>{score}<small>/{total}</small></strong><p>{getShareGrid(puzzle.questions.map((item, index) => Boolean(answers[index]?.correct)))}</p></div>

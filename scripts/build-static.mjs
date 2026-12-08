@@ -93,6 +93,8 @@ async function main() {
       // HTML is already prerendered, so these only delay first paint. Strip them
       // from every route and let the router fetch the chunks it needs.
       let html = rawHtml.replace(/<link[^>]+rel="modulepreload"[^>]*>/g, '');
+      const embeddedProfile = rawHtml.match(/<script id="flair-profile-data" type="application\/json">([\s\S]*?)<\/script>/)?.[1];
+      if (embeddedProfile) html = html.replace('</head>', `<script>window.__FLAIR_PROFILE__=${embeddedProfile};</script></head>`);
       const playerId = route.path.match(/^\/players\/([^/]+)$/)?.[1];
       const portrait = playerId ? portraits.players?.[decodeURIComponent(playerId)] : null;
       if (portrait?.file) html = html.replace('</head>', `<link rel="preload" as="image" href="${portrait.file}" fetchpriority="high"></head>`);

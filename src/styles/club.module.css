@@ -1013,3 +1013,7 @@
   background: var(--surface-2, #ece9df);
   border: 1px solid var(--line, #d6d1c4);
 }
+.managerRow { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: 0.5rem; border-top: 1px solid var(--line); padding-top: 0.45rem; font-size: 0.72rem; }
+.managerRow > strong { color: var(--accent); font-size: 0.68rem; }
+.managerRow span { display: grid; gap: 0.1rem; }
+.managerRow small { color: var(--slate); font-size: 0.64rem; line-height: 1.4; }

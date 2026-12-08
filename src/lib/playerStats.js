@@ -178,7 +178,7 @@ export function getPlayerStats(playerId) {
       assists: metric(raw.career.assists),
       sourceRef: 'wikipedia',
       verified: false,
-      coverage: 'Career total row in the source table; may include development or non-first-team appearances.',
+      coverage: raw.career.coverage || 'Career total row in the source table; may include development or non-first-team appearances.',
     } : null,
     international: raw?.international ? {
       ...emptyMetrics(),
@@ -187,7 +187,7 @@ export function getPlayerStats(playerId) {
       assists: metric(raw.international.assists),
       sourceRef: 'wikipedia',
       verified: false,
-      coverage: 'Senior international total row in the source table.',
+      coverage: raw.international.coverage || 'Senior international total row in the source table.',
     } : null,
   };
   for (const [scopeId, metrics] of Object.entries(overlay?.career || {})) {
@@ -202,6 +202,7 @@ export function getPlayerStats(playerId) {
     latestClubId,
     seasons,
     careerTotalsOnly: Boolean(raw?.careerTotalsOnly && !seasons.length),
+    verification: raw?.verification || null,
     latestSeason: latest,
     defaultScope: defaultScopeForSeason(latest),
     career,

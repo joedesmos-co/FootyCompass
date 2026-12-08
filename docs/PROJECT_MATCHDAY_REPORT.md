@@ -42,9 +42,9 @@ Five prominent women’s-football records were added with explicit **career tota
 | Asisat Oshoala | 268 / 175 | — | 1386359267 |
 | Jenni Hermoso | 627 / 349 / 78 assists | 129 / 59 / 23 assists | 1389048664 |
 | Lindsey Horan | 311 / 124 | 183 / 40 | 1390084470 |
-| Amandine Henry | 452 / 112 | 92 / 13 | 1389933896 |
+| Amandine Henry | 452 / 112 | 109 / 14 | 1389933896 |
 
-These records use the source’s own total rows. The source tables use multi-level headers and rowspans; no season rows or league/cup splits were inferred. Player pages state **“Career totals only”**.
+These records use the source’s own total rows. The source tables use multi-level headers and rowspans; no season rows or league/cup splits were inferred. Player pages state **“Career totals only”**. Independent verification on 8 December 2026 confirmed Alex Morgan (224/123), Lindsey Horan (183/40) and corrected Amandine Henry to 109/14; Jenni Hermoso’s newer 129/59 remains unreconciled against the RFEF’s 124/57 snapshot.
 
 The missing-statistics backlog falls from **69 to 64**. Portraits remain at **357 missing** and biographies at **2 missing**; no new portrait source was productive in this pass.
 

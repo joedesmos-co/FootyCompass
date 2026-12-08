@@ -18,6 +18,7 @@ const SEASONS = JSON.parse(fs.readFileSync('src/data/clubSeasons.json', 'utf8'))
 const COVERAGE = JSON.parse(fs.readFileSync('src/data/clubSeasonCoverage.json', 'utf8'));
 const STADIUMS = JSON.parse(fs.readFileSync('src/data/stadiumPhotos.json', 'utf8'));
 const EXTRACT_INDEX = JSON.parse(fs.readFileSync('src/data/clubExtractIndex.json', 'utf8'));
+const KNOWLEDGE = JSON.parse(fs.readFileSync('src/data/clubKnowledge.json', 'utf8')).clubs || {};
 const OUT = 'public/data/profiles/clubs';
 const coreOnly = Object.keys(SQUADS.clubs || {}).length === 0;
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -116,6 +117,8 @@ for (const club of DATA.clubs) {
       })),
     } : null,
     legends,
+    managers: KNOWLEDGE[club.id]?.managers || [],
+    culture: KNOWLEDGE[club.id]?.culture || null,
     guide,
     guideCount: clubGuides.length,
     seasonRecords: season?.seasons || [],

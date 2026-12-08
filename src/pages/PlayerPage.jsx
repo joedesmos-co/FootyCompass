@@ -607,6 +607,13 @@ function PlayerProfile({ player, stats, indexable }) {
                         <div><strong>{formatMetric(stats.career?.international?.goals)}</strong><span>international goals</span></div>
                       </div>
                       <p className={styles.sourceLine}>These are the source table’s own career total rows. The source does not provide a compatible season-by-season breakdown, so no season rows or competition split are shown. A dash is not zero.</p>
+                      {stats.verification ? <div className={styles.sourcePanel}>
+                        <div className={styles.sectionHead}><h2>Independent verification</h2><span>Checked 2026-12-08</span></div>
+                        {['international', 'club'].map((scope) => { const item = stats.verification[scope]; if (!item) return null; return <div key={scope} className={styles.sourceRow}><div><strong>{scope === 'international' ? 'International record' : 'Club record'}</strong><span>{item.value || 'Not available'}</span></div><div><small>{item.status.replace('-', ' ')}</small><small>{item.retrievedAt ? `retrieved ${item.retrievedAt}` : ''}</small></div>{item.sources?.[0] ? <a href={item.sources[0]} target="_blank" rel="noreferrer">Open source ↗</a> : null}</div>; })}
+                        {stats.verification.international?.note ? <p className={styles.note}>{stats.verification.international.note}</p> : null}
+                        {stats.verification.international?.confirmedValue ? <p className={styles.note}>Independently confirmed snapshot: {stats.verification.international.confirmedValue}. The displayed total is newer and unreconciled.</p> : null}
+                        {stats.verification.club?.note ? <p className={styles.note}>{stats.verification.club.note}</p> : null}
+                      </div> : null}
                       <div className={styles.unavailable}><strong>Career totals only.</strong><p>The player profile keeps identity, documented spells, honours and the source’s career totals. Season rows will be added only if a compatible, validated table becomes available.</p>{stats.rawSource?.url ? <a href={stats.rawSource.url} target="_blank" rel="noreferrer">Open the source table ↗</a> : null}<Link to="/sources">Data coverage and sources →</Link></div>
                     </div>
                   )

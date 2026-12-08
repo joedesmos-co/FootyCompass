@@ -182,7 +182,7 @@ export default function FlairClubMastery() {
               <div>
                 <strong>{item.prompt}</strong>
                 <p>{item.explanation}</p>
-                {item.entity?.type === 'player' ? <Link to={`/design-lab/flair/player?id=${item.entity.id}`}>Open the player file →</Link> : null}
+                {item.entity?.type === 'player' ? <Link to={`/design-lab/flair/player/${item.entity.id}`}>Open the player file →</Link> : null}
               </div>
             </div>
           ))}

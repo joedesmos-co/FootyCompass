@@ -89,7 +89,7 @@ export default function ClubPage() {
 
 function ClubProfileView({ profile }) {
   const [searchParams] = useSearchParams();
-  const { club, league, players, formerPlayers, currentSquad, legends, guide, guideCount, seasonRecords, seasonTotals, stadiumPhoto, stadiumWebp, stadiumWebp480, hasSourceHistory, indexable, roles } = profile;
+  const { club, league, players, formerPlayers, currentSquad, legends, managers, culture, guide, guideCount, seasonRecords, seasonTotals, stadiumPhoto, stadiumWebp, stadiumWebp480, hasSourceHistory, indexable, roles } = profile;
   const verifiedSquad = currentSquad;
   const squadSource = currentSquad?.source || null;
   const currentPlayers = currentSquad?.players || [];
@@ -105,6 +105,7 @@ function ClubProfileView({ profile }) {
   const formerNationalities = [...new Set(formerPlayers.map((player) => player.nationality).filter(Boolean))].sort();
   const eras = [...new Set(formerPlayers.map((player) => (player.spell?.start ? `${player.spell.start.slice(0, 3)}0` : null)).filter(Boolean))].sort().reverse();
   const honours = club.honours || [];
+  const honourTotal = honours.reduce((sum, item) => sum + (item.count || 0), 0);
   const topHonours = [...honours].sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 3);
   const leagueHonour = honours.find((item) => item.type === 'league');
   const continentalHonour = honours.find((item) => item.type === 'continental');
@@ -189,7 +190,7 @@ function ClubProfileView({ profile }) {
                       <div className={styles.heroMeta}>
                         <span>{currentPlayers.length ? `${currentPlayers.length} verified current players` : `${players.length} players in coverage`}</span>
                         <span className={styles.metaDot} aria-hidden="true" />
-                        <span>{honours.length} recorded competitions</span>
+                        <span>{honours.length} recorded competitions · {honourTotal} recorded titles</span>
                         {league ? <><span className={styles.metaDot} aria-hidden="true" /><Link to={`/leagues/${league.id}`}>{league.name}</Link></> : null}
                       </div>
                       <div className={styles.heroActions}>
@@ -232,7 +233,7 @@ function ClubProfileView({ profile }) {
                     </div>
                     <div className={styles.statStrip}>
                       <div><strong>{players.length}</strong><span>players in coverage</span></div>
-                      <div><strong>{honours.length}</strong><span>recorded competitions</span></div>
+                      <div><strong>{honourTotal}</strong><span>recorded titles</span></div>
                       <div><strong>{leagueHonour?.count ?? '—'}</strong><span>{leagueHonour?.competition || 'league titles'}</span></div>
                       <div><strong>{continentalHonour?.count ?? '—'}</strong><span>{continentalHonour?.competition || 'continental titles'}</span></div>
                     </div>
@@ -279,6 +280,18 @@ function ClubProfileView({ profile }) {
                       </dl>
                       {club.manager ? <p className={styles.note}>Head coach recorded in Wikidata, retrieved {club.manager.retrievedAt}. This is not a live employment claim.</p> : null}
                     </div>
+
+                    {managers?.length ? <div className={styles.sideCard}>
+                      <span className={styles.kicker}>Manager eras</span>
+                      {managers.map((manager) => <div key={manager.name} className={styles.managerRow}><strong>{manager.era}</strong><span>{manager.name}<small>{manager.note}</small></span></div>)}
+                      <p className={styles.note}>Broad historical ranges, not exact appointment dates.</p>
+                    </div> : null}
+
+                    {culture?.prompt ? <div className={styles.sideCard}>
+                      <span className={styles.kicker}>Supporter culture</span>
+                      <p className={styles.sideCopy}>{culture.prompt}</p>
+                      <p className={styles.note}>{culture.explanation}</p>
+                    </div> : null}
 
                     <div className={styles.sideCard}>
                       <span className={styles.kicker}>Recorded honours</span>

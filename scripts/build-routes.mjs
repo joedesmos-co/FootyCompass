@@ -96,6 +96,7 @@ for (const player of data.players) {
   const hasStatistics = Boolean(PLAYER_STATS.players?.[player.id]);
   const indexable = hasPortrait || hasBiography || hasStatistics || (player.spells?.length || 0) >= 2;
   routes.push({ path: `/players/${player.id}`, priority: 0.7, changefreq: 'monthly', type: 'player', indexable });
+  routes.push({ path: `/design-lab/flair/player/${player.id}`, priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false });
 }
 for (const player of Object.values(squadProfiles.players || {})) {
   routes.push({ path: `/players/${player.id}`, priority: 0.1, changefreq: 'monthly', type: 'squad-profile', indexable: false });

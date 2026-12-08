@@ -163,7 +163,7 @@ export default function FlairMystery() {
               <p>{player.spells.length} documented club spells · {player.birthYear || 'birth year not recorded'}</p>
               <div className={styles.resultActions}>
                 <button type="button" onClick={() => reset()}>Play another player →</button>
-                <Link to={`/design-lab/flair/player?id=${player.id}`}>Open the career file</Link>
+                <Link to={`/design-lab/flair/player/${player.id}`}>Open the career file</Link>
               </div>
             </div>
           </div>

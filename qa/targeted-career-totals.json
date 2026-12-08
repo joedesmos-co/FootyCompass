@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:27:30.820Z",
+  "generatedAt": "2026-12-08T16:13:14.139Z",
   "imported": [
     {
       "id": "alex-morgan",
@@ -10,9 +10,27 @@
       },
       "international": {
         "apps": 224,
-        "goals": 123
+        "goals": 123,
+        "coverage": "Independently checked: 224 caps / 123 goals (FIFA, U.S. Soccer)."
       },
-      "revisionId": 1389002805
+      "revisionId": 1389002805,
+      "verification": {
+        "international": {
+          "status": "independent",
+          "value": "224 caps / 123 goals",
+          "sources": [
+            "https://www.fifa.com/en/news/articles/alex-morgan-tribute-usa",
+            "https://www.ussoccer.com/players/m/alex-morgan"
+          ],
+          "retrievedAt": "2026-12-08",
+          "note": "FIFA and U.S. Soccer both state 224 USA appearances and 123 goals."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "215 apps / 94 goals",
+          "note": "Wikipedia club total row only; no independent all-competition total was available."
+        }
+      }
     },
     {
       "id": "asisat-oshoala",
@@ -22,7 +40,19 @@
         "goals": 175
       },
       "international": null,
-      "revisionId": 1386359267
+      "revisionId": 1386359267,
+      "verification": {
+        "international": {
+          "status": "unavailable",
+          "value": null,
+          "note": "No compatible national-team totals table in the source."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "268 apps / 175 goals",
+          "note": "Wikipedia club total row only; independent all-competition totals were not available."
+        }
+      }
     },
     {
       "id": "jenni-hermoso",
@@ -35,9 +65,27 @@
       "international": {
         "apps": 129,
         "goals": 59,
-        "assists": 23
+        "assists": 23,
+        "coverage": "Wikipedia 2026 total row; RFEF independently stated 124 caps / 57 goals on 2 December 2025. The 5-cap / 2-goal difference is unreconciled."
       },
-      "revisionId": 1389048664
+      "revisionId": 1389048664,
+      "verification": {
+        "international": {
+          "status": "partially-independent",
+          "value": "129 caps / 59 goals (source total)",
+          "confirmedValue": "124 caps / 57 goals",
+          "sources": [
+            "https://rfef.es/en/noticias/Jenni-Hermoso-Football-as-a-Lifelong-Passion"
+          ],
+          "retrievedAt": "2026-12-08",
+          "note": "RFEF stated 124 caps / 57 goals on 2 December 2025. The 2026 Wikipedia revision adds 5 caps / 2 goals; no independent 2026 source was found, so the difference remains unreconciled."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "627 apps / 349 goals / 78 assists",
+          "note": "Wikipedia all-competition club total only; not independently reconciled."
+        }
+      }
     },
     {
       "id": "lindsey-horan",
@@ -48,9 +96,26 @@
       },
       "international": {
         "apps": 183,
-        "goals": 40
+        "goals": 40,
+        "coverage": "Independently checked: 183 caps / 40 goals (U.S. Soccer, Lindsey Heaps)."
       },
-      "revisionId": 1390084470
+      "revisionId": 1390084470,
+      "verification": {
+        "international": {
+          "status": "independent",
+          "value": "183 caps / 40 goals",
+          "sources": [
+            "https://www.ussoccer.com/players/h/lindsey-heaps"
+          ],
+          "retrievedAt": "2026-12-08",
+          "note": "U.S. Soccer lists 183 appearances and 40 goals under her married name, Lindsey Heaps."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "311 apps / 124 goals",
+          "note": "Wikipedia club total only; not independently reconciled."
+        }
+      }
     },
     {
       "id": "amandine-henry",
@@ -60,10 +125,29 @@
         "goals": 112
       },
       "international": {
-        "apps": 92,
-        "goals": 13
+        "apps": 109,
+        "goals": 14,
+        "coverage": "Independently checked: 109 caps / 14 goals (FIFA, BBC, Reuters; corrected from the Wikipedia 92 / 13 row)."
       },
-      "revisionId": 1389933896
+      "revisionId": 1389933896,
+      "verification": {
+        "international": {
+          "status": "independent",
+          "value": "109 caps / 14 goals",
+          "sources": [
+            "https://www.fifa.com/en/articles/amandine-henry-retires",
+            "https://www.bbc.com/sport/football/articles/cdenj6k3gpro",
+            "https://www.reuters.com/sports/soccer/former-france-captain-amandine-henry-retires-international-duty-2024-10-14/"
+          ],
+          "retrievedAt": "2026-12-08",
+          "note": "FIFA, BBC and Reuters all reported 109 caps at her October 2024 international retirement; BBC reported 14 goals. This supersedes the 92 / 13 Wikipedia total row."
+        },
+        "club": {
+          "status": "source-total",
+          "value": "452 apps / 112 goals",
+          "note": "Wikipedia all-competition club total only; not independently reconciled."
+        }
+      }
     }
   ],
   "policy": "Career total rows only. No season rows, league/cup splits or missing values were inferred. Source is labelled and retained with revision ID.",
