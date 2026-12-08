@@ -1,9 +1,11 @@
 # Public Beta — Flair discovery, mobile craft and football data
 
-Starting commit: `c68aa5be`  
-Ending commit: the commit containing this report  
-Branch: `footycompass-redesign`  
+Starting commit: `c68aa5be`
+Deployed commit: `2752dd7a`
+Branch: `footycompass-redesign`
 Flair: `https://footycompass.com/design-lab/flair/`
+
+Ending commit: the documentation commit containing this report.
 
 Status: public-beta campaign. Flair remains **noindex** while its indexing strategy is reviewed. No purchase, provider contact, fabricated data, mandatory account or commercial-clearance claim.
 
@@ -119,9 +121,42 @@ The player-file LCP is above the 2.5 s target under Lighthouse mobile throttling
 
 The full regression matrix completed with **663 passed, 27 skipped and 0 failures**; the two previously unresolved Chromium-only timeouts did not recur. No owner acceptance or legal clearance is claimed.
 
-## 9. Deployment and rollback
+## 9. Commercial-safe build and deployment
 
-The commercial-safe build and deployment record are filled after the final release step.
+The public deployment is the commercial-safe build. Official squads, official overlays and official provider strings remain withheld.
+
+| Check | Result |
+|---|---|
+| Safe routes | **2,867 / 2,617 indexable** |
+| Safe static audit | **0 errors, 0 warnings; 131,017 internal links; 0 missing; 430 external** |
+| Safe comprehensive profiles | **1,145** (up from 1,113) |
+| Safe player / club shards | **1,617 / 1,398** |
+| `squad-*` routes | **0** |
+| Official squad or overlay source strings | **0** |
+| Safe Flair browser suite | **60 passed** |
+| Safe club state | **“No verified current squad”**; directory and home label clubs as **historical record** |
+
+The mobile-menu readability fix and the Flair entry band ship in the safe build. The homepage Flair band links to the safe Flair routes, and the newsroom/games/player/club production pages are unchanged.
+
+### Deployment
+
+- **Production deployment:** `51451412-2eba-40eb-b42c-257973ffdfb4`
+- **Deployment URL:** `https://51451412.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `2752dd7a`
+- **Rollback point:** previous production deployment `824135eb-4cca-4634-96a3-0c933c2604aa` (`7746357c`)
+
+Representative live checks passed on the custom domain: homepage band and Flair nav, Flair home, player file and statistics/bio tabs, Mystery Player, Daily Challenge, Club Mastery, XI share-link restore, and the safe Barcelona club file state.
+
+### Live Lighthouse (mobile emulation)
+
+| Surface | Performance | Accessibility | LCP | CLS | Transfer |
+|---|---:|---:|---:|---:|---:|
+| Flair home | **100 / 99 / 100** | 100 | **1.71 s** | 0.00013 | 381 KiB |
+| Flair player file | **90 / 93 / 88** | 100 | 3.30 s | 0.098 | 338 KiB |
+
+The player-file LCP remains above 2.5 s and its median performance is exactly at the >90 boundary. It is not claimed as a pass.
 
 ## 10. Remaining limitations
 
@@ -130,4 +165,5 @@ The commercial-safe build and deployment record are filled after the final relea
 - Assists, minutes, saves and clean sheets remain substantially incomplete in the public dataset. No new reusable source was found this checkpoint.
 - Official current squads and overlays remain excluded from the commercial-safe deployment.
 - Flair remains noindex pending an indexing-strategy decision and owner review.
+- The player-file LCP is 3.3 s on live mobile Lighthouse, above the 2.5 s target. The shared application bundle and layout index are the remaining cost; the atlas and statistics shards are already split.
 - Manual screen-reader testing and field Core Web Vitals remain outstanding.

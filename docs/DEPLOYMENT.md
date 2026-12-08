@@ -39,3 +39,4 @@ Flair is deployed under `/design-lab/flair` and remains noindex. It is available
 
 - `1a2150dc` — Unified Flair discovery, profiles, stats tabs and native Connection Five. Commercial-safe build, 2,863 routes.
 - `7746357c` — Production deployment of the commercial-safe World XI build. 2,863 routes / 2,617 indexable. Live check: 98 performance / 100 accessibility / 2.3 s LCP.
+- `2752dd7a` — Public-beta Flair campaign. Safe build 2,867 routes / 2,617 indexable; 131,017 internal links; 60 Flair tests; 663-test full matrix. Deployment `51451412-2eba-40eb-b42c-257973ffdfb4`. Live Flair home 100/99/100 performance, 100 accessibility, 1.71 s LCP.
