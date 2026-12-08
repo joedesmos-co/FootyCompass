@@ -57,6 +57,7 @@ This is intended to remove client-side profile loading from the LCP critical pat
 | Accessibility | **0 violations across 14 surfaces** |
 | Flair home Lighthouse (local mobile) | **98 performance, 100 accessibility, 2.34 s LCP, 0.00013 CLS, 350 KiB** |
 | Flair player Lighthouse (local mobile) | **94 performance, 100 accessibility, 3.0 s LCP, 0 CLS, 265 KiB** |
+| Statistics field coverage | **1,407 career-total records; 698 international records; 1,553 appearances; 641 assists** |
 
 The player page is now prerendered and hydrates from embedded data. The previous page fetched the profile after JS boot; it no longer does. Performance improved from **88–89** to **94** locally and CLS fell from **0.098** to **0**. LCP remains above the 2.5 s target at 3.0 s; the remaining delay is not the profile fetch.
 
@@ -94,7 +95,7 @@ The player page is prerendered with zero initial profile fetch, but live LCP and
 
 ## 6. Remaining limitations
 
-- 64 statistics sources, 357 portraits, 2 biographies, 485 basic identities, 352 no-QID clubs, 421 unrouted clubs and 206 thin routes remain.
+- 64 statistics sources, 357 portraits, 2 biographies, 485 basic identities, 352 no-QID clubs, 421 unrouted clubs and 206 thin routes remain. Ten founding years reduced the no-founded-year club count by 10.
 - Club all-competition totals remain Wikipedia source totals; only international totals with federation/preretirement sources are independently checked.
 - Player LCP is 3.28 s live and 3.0 s locally; CLS is 0.098 live. The performance target is not met.
 - Club completeness definitions were not changed. Ten founding years and 15 manager/culture records were added without inflating counts.

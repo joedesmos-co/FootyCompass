@@ -39,18 +39,21 @@ const clubMismatches = statsPlayers
   .map(([id, item]) => {
     const player = dataset.players.find((entry) => entry.id === id);
     if (!player) return null;
-    if (item.latestClubId && player.lastClubId !== item.latestClubId) {
+    if (item.latestClubId && item.latestSeason && player.lastClubId !== item.latestClubId) {
       return { id, datasetLastClub: player.lastClubName, latestSeasonClub: item.latestSeason.club, latestClubId: item.latestClubId };
     }
     return null;
   })
   .filter(Boolean);
-const careerValidation = statsPlayers.map(([id, item]) => ({
-  id,
-  careerApps: item.career.apps,
-  latestSeasonApps: item.latestSeason.total.apps,
-  valid: item.career.apps >= item.latestSeason.total.apps,
-}));
+const careerValidation = statsPlayers.map(([id, item]) => {
+  const latestTotal = item.latestSeason?.total?.apps;
+  return {
+    id,
+    careerApps: item.career?.apps ?? null,
+    latestSeasonApps: latestTotal ?? null,
+    valid: latestTotal == null ? null : (item.career?.apps ?? 0) >= latestTotal,
+  };
+});
 
 const playersWithoutPortrait = dataset.players.filter((player) => !portraits.players[player.id]).map((player) => ({ id: player.id, name: player.name }));
 const profileClubsWithStadium = [...profileClubIds].filter((id) => id === 'barcelona' || Boolean(stadiums.clubs[id]));
@@ -154,8 +157,9 @@ const report = {
     incompleteExamples: incompleteRows.slice(0, 12),
     duplicateSeasonClubKeys: duplicateSeasons,
     careerVersusLatestSeasonValidation: {
-      failures: careerValidation.filter((item) => !item.valid),
-      checked: careerValidation.length,
+      failures: careerValidation.filter((item) => item.valid === false),
+      checked: careerValidation.filter((item) => item.valid !== null).length,
+      careerTotalsOnly: careerValidation.filter((item) => item.valid === null).length,
     },
     currentClubConflicts: clubMismatches,
     missingSeasonStats: dataset.players.length - statsPlayers.length,

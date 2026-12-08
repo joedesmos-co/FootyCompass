@@ -1,6 +1,6 @@
 # Field-level statistics coverage
 
-Generated: 2026-12-07
+Generated: 2026-12-08
 
 This audit measures actual recorded fields, not whether a player has a generic statistics flag. Official league overlays and Wikipedia all-competition tables remain separate definitions.
 
@@ -8,28 +8,28 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | Field | Players | Coverage |
 |---|---:|---:|
-| appearances | 1548 | 95.7% |
-| goals | 1493 | 92.3% |
+| appearances | 1553 | 96% |
+| goals | 1498 | 92.6% |
 | assists | 641 | 39.6% |
 | minutes | 842 | 52.1% |
 | starts | 811 | 50.2% |
 | yellowCards | 740 | 45.8% |
 | redCards | 527 | 32.6% |
-| internationalApps | 694 | 42.9% |
-| internationalGoals | 694 | 42.9% |
+| internationalApps | 698 | 43.2% |
+| internationalGoals | 698 | 43.2% |
 | cleanSheets | 28 | 1.7% |
 | saves | 0 | 0% |
 | goalsConceded | 47 | 2.9% |
 | honours | 218 | 13.5% |
 | seasonRows | 1402 | 86.7% |
-| careerTotals | 1402 | 86.7% |
+| careerTotals | 1407 | 87% |
 
 ## By position
 
 | Position | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Intl goals | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| FW | 447 | 426 | 419 | 204 | 241 | 230 | 224 | 224 | 95 | 388 |
-| MF | 538 | 521 | 503 | 237 | 305 | 294 | 233 | 233 | 70 | 466 |
+| FW | 447 | 429 | 422 | 204 | 241 | 230 | 226 | 226 | 95 | 388 |
+| MF | 538 | 523 | 505 | 237 | 305 | 294 | 235 | 235 | 70 | 466 |
 | DF | 467 | 446 | 424 | 173 | 249 | 241 | 194 | 194 | 37 | 403 |
 | GK | 165 | 155 | 147 | 27 | 47 | 46 | 43 | 43 | 16 | 145 |
 
@@ -37,8 +37,8 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | Era | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2000s | 124 | 116 | 114 | 46 | 55 | 54 | 80 | 62 | 111 |
-| 2010s | 729 | 721 | 702 | 332 | 429 | 420 | 379 | 48 | 655 |
+| 2000s | 124 | 119 | 117 | 46 | 55 | 54 | 82 | 62 | 111 |
+| 2010s | 729 | 723 | 704 | 332 | 429 | 420 | 381 | 48 | 655 |
 | 2020s | 659 | 612 | 578 | 249 | 342 | 322 | 146 | 14 | 537 |
 | 1990s | 51 | 49 | 49 | 14 | 16 | 15 | 44 | 46 | 49 |
 | Pre-1980 | 25 | 23 | 23 | 0 | 0 | 0 | 21 | 24 | 23 |
@@ -92,7 +92,7 @@ This audit measures actual recorded fields, not whether a player has a generic s
 | Arsenal | 26 | 26 | 26 | 21 | 21 | 21 | 2 |
 | Chelsea | 26 | 26 | 26 | 20 | 20 | 20 | 3 |
 | Newcastle United | 26 | 26 | 26 | 21 | 21 | 21 | 2 |
-| Lyon | 26 | 25 | 25 | 0 | 1 | 1 | 2 |
+| Lyon | 26 | 26 | 26 | 0 | 1 | 1 | 2 |
 | Bayer Leverkusen | 26 | 26 | 26 | 1 | 1 | 1 | 1 |
 
 ## Limits
