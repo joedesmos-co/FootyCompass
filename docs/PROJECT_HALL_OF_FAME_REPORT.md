@@ -212,9 +212,23 @@ Safe build: **4,494 routes / 2,623 indexable; 169,753 internal links; 0 errors**
 
 The remaining five flagship gaps are the missing OpenFootball match-derived season sets for Flamengo, Palmeiras, Inter Miami, LA Galaxy and Al Hilal. No match record was invented.
 
-## 10. Deployment
+## 10. Deployment and live verification
 
-*Filled after deployment and live verification.*
+- **Production deployment:** `47b79f99-a44e-4536-a5c6-b889a0613567`
+- **Deployment URL:** `https://47b79f99.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `d17b972b`
+- **Rollback point:** previous production deployment `67668961-6db9-480f-9853-609390b895e9` (`8fde495d`)
+
+Live checks passed for Carlos Tevez, Formiga, Cristiane, Sissi, Sami Al-Jaber, Everton, Sporting CP, Al Nassr, Al Hilal, Jenni Hermoso’s assists, the Time Machine club context and the Flair player file. The deployed Tevez and Arsenal HTML is byte-identical to the built files and Cloudflare reports `cf-cache-status: DYNAMIC`.
+
+### Live Lighthouse (mobile emulation)
+
+| Surface | Performance | Accessibility | LCP | CLS |
+|---|---:|---:|---:|---:|
+| Flair home | **99** | 100 | **1.8–1.9 s** | 0 |
+| Flair player | **98–100** | 100 | **1.2–1.9 s** | 0 |
 
 ## 11. Remaining blockers
 
