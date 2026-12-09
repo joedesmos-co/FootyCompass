@@ -4,198 +4,757 @@
   "clubs": {
     "arsenal": {
       "managers": [
-        { "name": "Herbert Chapman", "era": "1925–1934", "note": "Built the 1930s title side and helped shape the modern manager role." },
-        { "name": "Arsène Wenger", "era": "1996–2018", "note": "Led the Invincibles and transformed the club’s methods and stadium move." },
-        { "name": "Mikel Arteta", "era": "2019–", "note": "Rebuilt the side around young players and a possession-pressing identity." }
+        {
+          "name": "Herbert Chapman",
+          "era": "1925–1934",
+          "note": "Built the 1930s title side and helped shape the modern manager role."
+        },
+        {
+          "name": "Arsène Wenger",
+          "era": "1996–2018",
+          "note": "Led the Invincibles and transformed the club’s methods and stadium move."
+        },
+        {
+          "name": "Mikel Arteta",
+          "era": "2019–",
+          "note": "Rebuilt the side around young players and a possession-pressing identity."
+        }
       ],
       "culture": {
         "prompt": "Which song became an Arsenal matchday anthem at the Emirates?",
         "answer": "North London Forever",
-        "options": ["North London Forever", "Blue Moon", "You’ll Never Walk Alone", "Glory Glory Man United"],
+        "options": [
+          "North London Forever",
+          "Blue Moon",
+          "You’ll Never Walk Alone",
+          "Glory Glory Man United"
+        ],
         "explanation": "Louis Dunford’s ‘North London Forever’ has become an anthem at the Emirates."
       }
     },
     "barcelona": {
       "managers": [
-        { "name": "Johan Cruyff", "era": "1988–1996", "note": "Created the Dream Team and the possession-based template." },
-        { "name": "Pep Guardiola", "era": "2008–2012", "note": "Won two Champions Leagues with the Messi–Xavi–Iniesta core." },
-        { "name": "Luis Enrique", "era": "2014–2017", "note": "Won the 2015 treble with MSN." }
+        {
+          "name": "Johan Cruyff",
+          "era": "1988–1996",
+          "note": "Created the Dream Team and the possession-based template."
+        },
+        {
+          "name": "Pep Guardiola",
+          "era": "2008–2012",
+          "note": "Won two Champions Leagues with the Messi–Xavi–Iniesta core."
+        },
+        {
+          "name": "Luis Enrique",
+          "era": "2014–2017",
+          "note": "Won the 2015 treble with MSN."
+        }
       ],
       "culture": {
         "prompt": "Which motto is most associated with FC Barcelona?",
         "answer": "Més que un club",
-        "options": ["Més que un club", "Hala Madrid", "E pluribus unum", "Fino alla fine"],
+        "options": [
+          "Més que un club",
+          "Hala Madrid",
+          "E pluribus unum",
+          "Fino alla fine"
+        ],
         "explanation": "‘Més que un club’ — more than a club — is the club’s long-standing motto."
       }
     },
     "real-madrid": {
       "managers": [
-        { "name": "Miguel Muñoz", "era": "1960–1974", "note": "Managed the club through its first European Cup dynasty." },
-        { "name": "Vicente del Bosque", "era": "1999–2003", "note": "Won two Champions Leagues and two La Liga titles." },
-        { "name": "Zinedine Zidane", "era": "2016–2018, 2019–2021", "note": "Won three consecutive Champions Leagues." }
+        {
+          "name": "Miguel Muñoz",
+          "era": "1960–1974",
+          "note": "Managed the club through its first European Cup dynasty."
+        },
+        {
+          "name": "Vicente del Bosque",
+          "era": "1999–2003",
+          "note": "Won two Champions Leagues and two La Liga titles."
+        },
+        {
+          "name": "Zinedine Zidane",
+          "era": "2016–2018, 2019–2021",
+          "note": "Won three consecutive Champions Leagues."
+        }
       ],
       "culture": {
         "prompt": "Which anthem is sung at the Santiago Bernabéu?",
         "answer": "Hala Madrid y nada más",
-        "options": ["Hala Madrid y nada más", "Cant del Barça", "You’ll Never Walk Alone", "Mia san mia"],
+        "options": [
+          "Hala Madrid y nada más",
+          "Cant del Barça",
+          "You’ll Never Walk Alone",
+          "Mia san mia"
+        ],
         "explanation": "‘Hala Madrid y nada más’ is the club’s modern anthem."
       }
     },
     "manchester-united": {
       "managers": [
-        { "name": "Matt Busby", "era": "1945–1969", "note": "Built the Busby Babes and the 1968 European Cup-winning side." },
-        { "name": "Alex Ferguson", "era": "1986–2013", "note": "Won 13 Premier League titles and two Champions Leagues." },
-        { "name": "José Mourinho", "era": "2016–2018", "note": "Won the Europa League and League Cup." }
+        {
+          "name": "Matt Busby",
+          "era": "1945–1969",
+          "note": "Built the Busby Babes and the 1968 European Cup-winning side."
+        },
+        {
+          "name": "Alex Ferguson",
+          "era": "1986–2013",
+          "note": "Won 13 Premier League titles and two Champions Leagues."
+        },
+        {
+          "name": "José Mourinho",
+          "era": "2016–2018",
+          "note": "Won the Europa League and League Cup."
+        }
       ],
       "culture": {
         "prompt": "Which nickname is used for Old Trafford?",
         "answer": "The Theatre of Dreams",
-        "options": ["The Theatre of Dreams", "The Cauldron", "The Cathedral", "The Fortress"],
+        "options": [
+          "The Theatre of Dreams",
+          "The Cauldron",
+          "The Cathedral",
+          "The Fortress"
+        ],
         "explanation": "Old Trafford is known as the Theatre of Dreams."
       }
     },
     "liverpool": {
       "managers": [
-        { "name": "Bill Shankly", "era": "1959–1974", "note": "Built the modern club and its Boot Room culture." },
-        { "name": "Bob Paisley", "era": "1974–1983", "note": "Won three European Cups." },
-        { "name": "Jürgen Klopp", "era": "2015–2024", "note": "Won the Champions League and the club’s first Premier League title." }
+        {
+          "name": "Bill Shankly",
+          "era": "1959–1974",
+          "note": "Built the modern club and its Boot Room culture."
+        },
+        {
+          "name": "Bob Paisley",
+          "era": "1974–1983",
+          "note": "Won three European Cups."
+        },
+        {
+          "name": "Jürgen Klopp",
+          "era": "2015–2024",
+          "note": "Won the Champions League and the club’s first Premier League title."
+        }
       ],
       "culture": {
         "prompt": "Which anthem is sung before Liverpool home games?",
         "answer": "You’ll Never Walk Alone",
-        "options": ["You’ll Never Walk Alone", "Blue is the Colour", "North London Forever", "Ici c’est Paris"],
+        "options": [
+          "You’ll Never Walk Alone",
+          "Blue is the Colour",
+          "North London Forever",
+          "Ici c’est Paris"
+        ],
         "explanation": "‘You’ll Never Walk Alone’ is the club’s defining anthem."
       }
     },
     "bayern-munich": {
       "managers": [
-        { "name": "Udo Lattek", "era": "1970–1975", "note": "Led the first European Cup-winning era." },
-        { "name": "Ottmar Hitzfeld", "era": "1998–2004", "note": "Won the 2001 Champions League." },
-        { "name": "Jupp Heynckes", "era": "2012–2013", "note": "Won the 2013 treble." }
+        {
+          "name": "Udo Lattek",
+          "era": "1970–1975",
+          "note": "Led the first European Cup-winning era."
+        },
+        {
+          "name": "Ottmar Hitzfeld",
+          "era": "1998–2004",
+          "note": "Won the 2001 Champions League."
+        },
+        {
+          "name": "Jupp Heynckes",
+          "era": "2012–2013",
+          "note": "Won the 2013 treble."
+        }
       ],
       "culture": {
         "prompt": "Which phrase captures Bayern’s self-image?",
         "answer": "Mia san mia",
-        "options": ["Mia san mia", "Més que un club", "Hala Madrid", "Fino alla fine"],
+        "options": [
+          "Mia san mia",
+          "Més que un club",
+          "Hala Madrid",
+          "Fino alla fine"
+        ],
         "explanation": "‘Mia san mia’ — we are who we are — is the club’s Bavarian identity phrase."
       }
     },
     "juventus": {
       "managers": [
-        { "name": "Giovanni Trapattoni", "era": "1976–1986", "note": "Won six Serie A titles and the 1985 European Cup." },
-        { "name": "Marcello Lippi", "era": "1994–1999, 2001–2004", "note": "Won five league titles and the 1996 Champions League." },
-        { "name": "Antonio Conte", "era": "2011–2014", "note": "Started the nine-year Serie A title run." }
+        {
+          "name": "Giovanni Trapattoni",
+          "era": "1976–1986",
+          "note": "Won six Serie A titles and the 1985 European Cup."
+        },
+        {
+          "name": "Marcello Lippi",
+          "era": "1994–1999, 2001–2004",
+          "note": "Won five league titles and the 1996 Champions League."
+        },
+        {
+          "name": "Antonio Conte",
+          "era": "2011–2014",
+          "note": "Started the nine-year Serie A title run."
+        }
       ],
       "culture": {
         "prompt": "Which phrase is associated with Juventus’s endurance ethos?",
         "answer": "Fino alla fine",
-        "options": ["Fino alla fine", "Mia san mia", "Més que un club", "Ici c’est Paris"],
+        "options": [
+          "Fino alla fine",
+          "Mia san mia",
+          "Més que un club",
+          "Ici c’est Paris"
+        ],
         "explanation": "‘Fino alla fine’ — until the end — is a Juventus motto."
       }
     },
     "ac-milan": {
       "managers": [
-        { "name": "Arrigo Sacchi", "era": "1987–1991", "note": "Built the pressing and offside-trap side of the late 1980s." },
-        { "name": "Fabio Capello", "era": "1991–1996", "note": "Won four Serie A titles and the 1994 Champions League." },
-        { "name": "Carlo Ancelotti", "era": "2001–2009", "note": "Won two Champions Leagues." }
+        {
+          "name": "Arrigo Sacchi",
+          "era": "1987–1991",
+          "note": "Built the pressing and offside-trap side of the late 1980s."
+        },
+        {
+          "name": "Fabio Capello",
+          "era": "1991–1996",
+          "note": "Won four Serie A titles and the 1994 Champions League."
+        },
+        {
+          "name": "Carlo Ancelotti",
+          "era": "2001–2009",
+          "note": "Won two Champions Leagues."
+        }
       ],
       "culture": {
         "prompt": "Which nickname do Milan supporters use for the club?",
         "answer": "Rossoneri",
-        "options": ["Rossoneri", "Nerazzurri", "Bianconeri", "Giallorossi"],
+        "options": [
+          "Rossoneri",
+          "Nerazzurri",
+          "Bianconeri",
+          "Giallorossi"
+        ],
         "explanation": "Rossoneri — the red-and-blacks — is Milan’s nickname."
       }
     },
     "inter-milan": {
       "managers": [
-        { "name": "Helenio Herrera", "era": "1960–1968", "note": "Won consecutive European Cups in 1964 and 1965." },
-        { "name": "José Mourinho", "era": "2008–2010", "note": "Won the 2010 treble." },
-        { "name": "Antonio Conte", "era": "2019–2021", "note": "Ended the club’s long Serie A wait in 2020–21." }
+        {
+          "name": "Helenio Herrera",
+          "era": "1960–1968",
+          "note": "Won consecutive European Cups in 1964 and 1965."
+        },
+        {
+          "name": "José Mourinho",
+          "era": "2008–2010",
+          "note": "Won the 2010 treble."
+        },
+        {
+          "name": "Antonio Conte",
+          "era": "2019–2021",
+          "note": "Ended the club’s long Serie A wait in 2020–21."
+        }
       ],
       "culture": {
         "prompt": "Which nickname is used for Inter?",
         "answer": "Nerazzurri",
-        "options": ["Nerazzurri", "Rossoneri", "Bianconeri", "Giallorossi"],
+        "options": [
+          "Nerazzurri",
+          "Rossoneri",
+          "Bianconeri",
+          "Giallorossi"
+        ],
         "explanation": "Nerazzurri — the black-and-blues — is Inter’s nickname."
       }
     },
     "napoli": {
       "managers": [
-        { "name": "Ottavio Bianchi", "era": "1985–1989", "note": "Managed the first Scudetto and the 1989 UEFA Cup." },
-        { "name": "Luciano Spalletti", "era": "2021–2023", "note": "Led the 2022–23 Scudetto." },
-        { "name": "Antonio Conte", "era": "2024–", "note": "Returned the club to the top of Serie A." }
+        {
+          "name": "Ottavio Bianchi",
+          "era": "1985–1989",
+          "note": "Managed the first Scudetto and the 1989 UEFA Cup."
+        },
+        {
+          "name": "Luciano Spalletti",
+          "era": "2021–2023",
+          "note": "Led the 2022–23 Scudetto."
+        },
+        {
+          "name": "Antonio Conte",
+          "era": "2024–",
+          "note": "Returned the club to the top of Serie A."
+        }
       ],
       "culture": {
         "prompt": "Which player is celebrated in the Spanish Quarter mural that has become a Napoli landmark?",
         "answer": "Diego Maradona",
-        "options": ["Diego Maradona", "Diego Forlán", "Gabriel Batistuta", "Francesco Totti"],
+        "options": [
+          "Diego Maradona",
+          "Diego Forlán",
+          "Gabriel Batistuta",
+          "Francesco Totti"
+        ],
         "explanation": "The Maradona mural in the Quartieri Spagnoli is a civic landmark."
       }
     },
     "chelsea": {
       "managers": [
-        { "name": "José Mourinho", "era": "2004–2007, 2013–2015", "note": "Won consecutive Premier League titles in his first spell." },
-        { "name": "Carlo Ancelotti", "era": "2009–2011", "note": "Won the 2009–10 league and FA Cup double." },
-        { "name": "Thomas Tuchel", "era": "2021–2022", "note": "Won the 2021 Champions League." }
+        {
+          "name": "José Mourinho",
+          "era": "2004–2007, 2013–2015",
+          "note": "Won consecutive Premier League titles in his first spell."
+        },
+        {
+          "name": "Carlo Ancelotti",
+          "era": "2009–2011",
+          "note": "Won the 2009–10 league and FA Cup double."
+        },
+        {
+          "name": "Thomas Tuchel",
+          "era": "2021–2022",
+          "note": "Won the 2021 Champions League."
+        }
       ],
       "culture": {
         "prompt": "Which song is associated with Chelsea’s matchday culture?",
         "answer": "Blue is the Colour",
-        "options": ["Blue is the Colour", "North London Forever", "Mia san mia", "You’ll Never Walk Alone"],
+        "options": [
+          "Blue is the Colour",
+          "North London Forever",
+          "Mia san mia",
+          "You’ll Never Walk Alone"
+        ],
         "explanation": "‘Blue is the Colour’ is the club’s best-known song."
       }
     },
     "tottenham-hotspur": {
       "managers": [
-        { "name": "Bill Nicholson", "era": "1958–1974", "note": "Managed the 1960–61 double and the 1963 Cup Winners’ Cup." },
-        { "name": "Mauricio Pochettino", "era": "2014–2019", "note": "Built the 2019 Champions League final side." },
-        { "name": "Ange Postecoglou", "era": "2023–", "note": "Introduced a high-line, attacking rebuild." }
+        {
+          "name": "Bill Nicholson",
+          "era": "1958–1974",
+          "note": "Managed the 1960–61 double and the 1963 Cup Winners’ Cup."
+        },
+        {
+          "name": "Mauricio Pochettino",
+          "era": "2014–2019",
+          "note": "Built the 2019 Champions League final side."
+        },
+        {
+          "name": "Ange Postecoglou",
+          "era": "2023–",
+          "note": "Introduced a high-line, attacking rebuild."
+        }
       ],
       "culture": {
         "prompt": "Which Latin motto appears on Tottenham’s crest?",
         "answer": "Audere est facere",
-        "options": ["Audere est facere", "Més que un club", "Fino alla fine", "Mia san mia"],
+        "options": [
+          "Audere est facere",
+          "Més que un club",
+          "Fino alla fine",
+          "Mia san mia"
+        ],
         "explanation": "‘Audere est facere’ — to dare is to do — is Tottenham’s motto."
       }
     },
     "paris-saint-germain": {
       "managers": [
-        { "name": "Laurent Blanc", "era": "2013–2016", "note": "Won three consecutive Ligue 1 titles." },
-        { "name": "Unai Emery", "era": "2016–2018", "note": "Won the 2017–18 domestic treble." },
-        { "name": "Thomas Tuchel", "era": "2018–2020", "note": "Took the club to the 2020 Champions League final." }
+        {
+          "name": "Laurent Blanc",
+          "era": "2013–2016",
+          "note": "Won three consecutive Ligue 1 titles."
+        },
+        {
+          "name": "Unai Emery",
+          "era": "2016–2018",
+          "note": "Won the 2017–18 domestic treble."
+        },
+        {
+          "name": "Thomas Tuchel",
+          "era": "2018–2020",
+          "note": "Took the club to the 2020 Champions League final."
+        }
       ],
       "culture": {
         "prompt": "Which phrase is the club’s Parisian identity slogan?",
         "answer": "Ici c’est Paris",
-        "options": ["Ici c’est Paris", "Més que un club", "Hala Madrid", "Mia san mia"],
+        "options": [
+          "Ici c’est Paris",
+          "Més que un club",
+          "Hala Madrid",
+          "Mia san mia"
+        ],
         "explanation": "‘Ici c’est Paris’ — this is Paris — is the club’s signature phrase."
       }
     },
     "borussia-dortmund": {
       "managers": [
-        { "name": "Jürgen Klopp", "era": "2008–2015", "note": "Won two Bundesliga titles and reached the 2013 Champions League final." },
-        { "name": "Thomas Tuchel", "era": "2015–2017", "note": "Won the 2016–17 DFB-Pokal." },
-        { "name": "Edin Terzić", "era": "2020–2023", "note": "Won the 2020–21 DFB-Pokal and reached the 2023 title race." }
+        {
+          "name": "Jürgen Klopp",
+          "era": "2008–2015",
+          "note": "Won two Bundesliga titles and reached the 2013 Champions League final."
+        },
+        {
+          "name": "Thomas Tuchel",
+          "era": "2015–2017",
+          "note": "Won the 2016–17 DFB-Pokal."
+        },
+        {
+          "name": "Edin Terzić",
+          "era": "2020–2023",
+          "note": "Won the 2020–21 DFB-Pokal and reached the 2023 title race."
+        }
       ],
       "culture": {
         "prompt": "Which stand at Signal Iduna Park is known as the Yellow Wall?",
         "answer": "The Südtribüne",
-        "options": ["The Südtribüne", "The Kop", "The Holte End", "The Curva Nord"],
+        "options": [
+          "The Südtribüne",
+          "The Kop",
+          "The Holte End",
+          "The Curva Nord"
+        ],
         "explanation": "The Südtribüne — the south stand — is the Yellow Wall."
       }
     },
     "celtic": {
       "managers": [
-        { "name": "Jock Stein", "era": "1965–1978", "note": "Managed the Lisbon Lions and nine consecutive titles." },
-        { "name": "Martin O’Neill", "era": "2000–2005", "note": "Revived the club’s domestic dominance in the 2000s." },
-        { "name": "Brendan Rodgers", "era": "2016–2019, 2023–", "note": "Led the unbeaten domestic treble in 2016–17." }
+        {
+          "name": "Jock Stein",
+          "era": "1965–1978",
+          "note": "Managed the Lisbon Lions and nine consecutive titles."
+        },
+        {
+          "name": "Martin O’Neill",
+          "era": "2000–2005",
+          "note": "Revived the club’s domestic dominance in the 2000s."
+        },
+        {
+          "name": "Brendan Rodgers",
+          "era": "2016–2019, 2023–",
+          "note": "Led the unbeaten domestic treble in 2016–17."
+        }
       ],
       "culture": {
         "prompt": "Which 1967 European Cup-winning side is celebrated in Celtic’s history?",
         "answer": "The Lisbon Lions",
-        "options": ["The Lisbon Lions", "The Busby Babes", "The Invincibles", "The Galácticos"],
+        "options": [
+          "The Lisbon Lions",
+          "The Busby Babes",
+          "The Invincibles",
+          "The Galácticos"
+        ],
         "explanation": "The Lisbon Lions, all born near Glasgow, won the 1967 European Cup."
       }
+    },
+    "aston-villa": {
+      "managers": [
+        {
+          "name": "George Ramsay",
+          "era": "1884–1926",
+          "note": "Built the club’s early trophy era and helped establish the professional manager role."
+        },
+        {
+          "name": "Ron Saunders",
+          "era": "1974–1982",
+          "note": "Led the 1980–81 league title and the European Cup-winning side."
+        },
+        {
+          "name": "Unai Emery",
+          "era": "2022–",
+          "note": "Returned the club to European competition and a top-four challenge."
+        }
+      ]
+    },
+    "everton": {
+      "managers": [
+        {
+          "name": "Howard Kendall",
+          "era": "1981–1987",
+          "note": "The most successful era in the club’s modern history, including two league titles."
+        },
+        {
+          "name": "David Moyes",
+          "era": "2002–2013",
+          "note": "Sustained top-half finishes and regular European qualification."
+        },
+        {
+          "name": "Carlo Ancelotti",
+          "era": "2019–2021",
+          "note": "A high-profile appointment that lifted the club’s ambition before his return to Real Madrid."
+        }
+      ]
+    },
+    "marseille": {
+      "managers": [
+        {
+          "name": "Raymond Goethals",
+          "era": "1990–1992",
+          "note": "Led the run to the 1991 European Cup final and the 1991–92 French title."
+        },
+        {
+          "name": "Marcelo Bielsa",
+          "era": "2014–2015",
+          "note": "An intense pressing side that briefly challenged at the top of Ligue 1."
+        },
+        {
+          "name": "Roberto De Zerbi",
+          "era": "2024–",
+          "note": "A possession-heavy rebuild after the club’s recent managerial turnover."
+        }
+      ]
+    },
+    "roma": {
+      "managers": [
+        {
+          "name": "Nils Liedholm",
+          "era": "1980–1984",
+          "note": "Guided the 1982–83 Scudetto and the club’s European run."
+        },
+        {
+          "name": "Fabio Capello",
+          "era": "1999–2004",
+          "note": "Delivered the 2000–01 Serie A title with a powerful, direct side."
+        },
+        {
+          "name": "Luciano Spalletti",
+          "era": "2017–2019",
+          "note": "Record points and a Champions League semi-final run."
+        }
+      ]
+    },
+    "sevilla": {
+      "managers": [
+        {
+          "name": "Juande Ramos",
+          "era": "2005–2007",
+          "note": "Back-to-back UEFA Cup titles and a domestic cup."
+        },
+        {
+          "name": "Unai Emery",
+          "era": "2013–2016",
+          "note": "Three consecutive Europa League titles."
+        },
+        {
+          "name": "Julen Lopetegui",
+          "era": "2019–2022",
+          "note": "Another Europa League triumph and a Champions League campaign."
+        }
+      ]
+    },
+    "porto": {
+      "managers": [
+        {
+          "name": "José Mourinho",
+          "era": "2002–2004",
+          "note": "UEFA Cup, Champions League and a treble in his first full season."
+        },
+        {
+          "name": "Jesualdo Ferreira",
+          "era": "2006–2010",
+          "note": "Four consecutive Primeira Liga titles."
+        },
+        {
+          "name": "Sérgio Conceição",
+          "era": "2017–2024",
+          "note": "Domestic dominance and repeated Champions League football."
+        }
+      ]
+    },
+    "benfica": {
+      "managers": [
+        {
+          "name": "Béla Guttmann",
+          "era": "1959–1962",
+          "note": "Back-to-back European Cups and the modern club template."
+        },
+        {
+          "name": "Sven-Göran Eriksson",
+          "era": "1982–1984",
+          "note": "A league title and a European final."
+        },
+        {
+          "name": "Jorge Jesus",
+          "era": "2009–2015",
+          "note": "Three league titles and two Europa League finals."
+        }
+      ]
+    },
+    "ajax": {
+      "managers": [
+        {
+          "name": "Rinus Michels",
+          "era": "1965–1971",
+          "note": "Total Football and the first European Cup."
+        },
+        {
+          "name": "Johan Cruyff",
+          "era": "1985–1988",
+          "note": "The 1987 Cup Winners’ Cup and a new generation."
+        },
+        {
+          "name": "Erik ten Hag",
+          "era": "2017–2022",
+          "note": "The 2019 Champions League semi-final and domestic dominance."
+        }
+      ]
+    },
+    "rangers": {
+      "managers": [
+        {
+          "name": "Bill Struth",
+          "era": "1920–1954",
+          "note": "The record-setting league era that shaped the club."
+        },
+        {
+          "name": "Walter Smith",
+          "era": "1991–1998",
+          "note": "Nine consecutive league titles."
+        },
+        {
+          "name": "Steven Gerrard",
+          "era": "2018–2021",
+          "note": "The 55th league title and an unbeaten league season."
+        }
+      ]
+    },
+    "palmeiras": {
+      "managers": [
+        {
+          "name": "Vanderlei Luxemburgo",
+          "era": "1993–1994",
+          "note": "The 1993 Brasileirão title and a modern tactical identity."
+        },
+        {
+          "name": "Luiz Felipe Scolari",
+          "era": "2010–2012",
+          "note": "Copa do Brasil success and a physically imposing side."
+        },
+        {
+          "name": "Abel Ferreira",
+          "era": "2020–",
+          "note": "Back-to-back Copa Libertadores titles and sustained domestic success."
+        }
+      ]
+    },
+    "flamengo": {
+      "managers": [
+        {
+          "name": "Cláudio Coutinho",
+          "era": "1976–1980",
+          "note": "The foundation for the 1981 Libertadores and Intercontinental Cup side."
+        },
+        {
+          "name": "Jorge Jesus",
+          "era": "2019",
+          "note": "The 2019 Brasileirão and Libertadores double."
+        },
+        {
+          "name": "Filipe Luís",
+          "era": "2024–",
+          "note": "A new coaching era built around the club’s recent title-winning core."
+        }
+      ]
+    },
+    "boca-juniors": {
+      "managers": [
+        {
+          "name": "Juan Carlos Lorenzo",
+          "era": "1976–1979",
+          "note": "Back-to-back Copa Libertadores titles."
+        },
+        {
+          "name": "Carlos Bianchi",
+          "era": "1998–2004",
+          "note": "Three Libertadores and the 2000 Intercontinental Cup."
+        },
+        {
+          "name": "Sebastián Battaglia",
+          "era": "2021–2022",
+          "note": "Domestic titles during a period of squad transition."
+        }
+      ]
+    },
+    "inter-miami": {
+      "managers": [
+        {
+          "name": "Phil Neville",
+          "era": "2021–2022",
+          "note": "The club’s founding head coach."
+        },
+        {
+          "name": "Gerardo Martino",
+          "era": "2023–2024",
+          "note": "Leagues Cup and Supporters’ Shield success."
+        },
+        {
+          "name": "Javier Mascherano",
+          "era": "2024–",
+          "note": "A new era around the club’s senior international core."
+        }
+      ]
+    },
+    "la-galaxy": {
+      "managers": [
+        {
+          "name": "Sigi Schmid",
+          "era": "1999–2004",
+          "note": "An early MLS Cup and CONCACAF Champions Cup."
+        },
+        {
+          "name": "Bruce Arena",
+          "era": "2008–2016",
+          "note": "Three MLS Cups and sustained regular-season strength."
+        },
+        {
+          "name": "Greg Vanney",
+          "era": "2021–",
+          "note": "A rebuild that delivered the 2024 MLS Cup."
+        }
+      ]
+    },
+    "al-hilal-sfc": {
+      "managers": [
+        {
+          "name": "Jorge Jesus",
+          "era": "2018–2019, 2023–2024",
+          "note": "AFC Champions League final and domestic title challenges."
+        },
+        {
+          "name": "Ramon Díaz",
+          "era": "2016–2017",
+          "note": "A title-winning spell in the Saudi Pro League."
+        },
+        {
+          "name": "Simone Inzaghi",
+          "era": "2025–",
+          "note": "A new European-style tactical era."
+        }
+      ]
+    },
+    "atletico-madrid": {
+      "managers": [
+        {
+          "name": "Luis Aragonés",
+          "era": "1974–1980, 1991–1993",
+          "note": "The first modern Atlético era and a lasting tactical influence."
+        },
+        {
+          "name": "Radomir Antić",
+          "era": "1995–1998",
+          "note": "The 1995–96 league and Copa del Rey double."
+        },
+        {
+          "name": "Diego Simeone",
+          "era": "2011–",
+          "note": "La Liga, Europa League and Champions League final runs built on a compact, aggressive identity."
+        }
+      ]
     }
   }
 }

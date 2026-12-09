@@ -89,7 +89,7 @@ export default function ClubPage() {
 
 function ClubProfileView({ profile }) {
   const [searchParams] = useSearchParams();
-  const { club, league, players, formerPlayers, currentSquad, legends, managers, culture, guide, guideCount, seasonRecords, seasonTotals, stadiumPhoto, stadiumWebp, stadiumWebp480, hasSourceHistory, indexable, roles } = profile;
+  const { club, league, players, formerPlayers, currentSquad, legends, managers, culture, rivalries, notableSeasons, guide, guideCount, seasonRecords, seasonTotals, stadiumPhoto, stadiumWebp, stadiumWebp480, hasSourceHistory, indexable, roles } = profile;
   const verifiedSquad = currentSquad;
   const squadSource = currentSquad?.source || null;
   const currentPlayers = currentSquad?.players || [];
@@ -275,6 +275,7 @@ function ClubProfileView({ profile }) {
                         <div><dt>City</dt><dd>{club.city || 'Not recorded'}</dd></div>
                         <div><dt>Country</dt><dd>{club.country || 'Not recorded'}</dd></div>
                         {club.foundedYear ? <div><dt>Founded</dt><dd>{club.foundedYear}</dd></div> : null}
+                        {club.formerNames?.length ? <div><dt>Former names</dt><dd>{club.formerNames.join(' · ')}</dd></div> : null}
                         {club.manager ? <div><dt>Head coach</dt><dd>{club.manager.name}{club.manager.start ? ` · since ${club.manager.start.slice(0, 4)}` : ''}</dd></div> : null}
                         <div><dt>Players in coverage</dt><dd>{players.length}</dd></div>
                       </dl>
@@ -291,6 +292,11 @@ function ClubProfileView({ profile }) {
                       <span className={styles.kicker}>Supporter culture</span>
                       <p className={styles.sideCopy}>{culture.prompt}</p>
                       <p className={styles.note}>{culture.explanation}</p>
+                    </div> : null}
+
+                    {rivalries?.length ? <div className={styles.sideCard}>
+                      <span className={styles.kicker}>Rivalries</span>
+                      {rivalries.map((rivalry) => <div key={rivalry.name} className={styles.managerRow}><strong>vs</strong><span>{rivalry.name}<small>{rivalry.description}</small></span></div>)}
                     </div> : null}
 
                     <div className={styles.sideCard}>
@@ -428,6 +434,7 @@ function ClubProfileView({ profile }) {
               {tab === 'history' ? (
                 <div>
                   <div className={styles.detailHead}><div><span className={styles.kicker}>History</span><h2>How the club was made</h2></div><p>{guide?.sections?.length ? 'Original FootyCompass editorial with sources on the page.' : 'The dedicated history guide is still being written. These are the recorded identity facts in the dataset.'}</p></div>
+                  {notableSeasons?.length ? <p className={styles.note}><strong>Defining seasons:</strong> {notableSeasons.map((season) => `${season.season} — ${season.note}`).join(' · ')}</p> : null}
                   {guide?.sections?.length ? (
                     <div className={styles.guideLayout}>
                       <div className={styles.guideBody}>{guide.sections.slice(0, 3).map((section) => <section key={section.heading}><h3>{section.heading}</h3>{section.paragraphs.map((paragraph) => <p key={paragraph.slice(0, 40)}>{paragraph}</p>)}</section>)}</div>
@@ -450,7 +457,7 @@ function ClubProfileView({ profile }) {
                 <div>
                   <div className={styles.detailHead}><div><span className={styles.kicker}>Honours</span><h2>The recorded cabinet</h2></div><p>Counts and season labels stay together so the record can be checked.</p></div>
                   <div className={styles.honoursList}>{honours.map((honour, index) => <div key={honour.competition} className={styles.honourDetail}><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{honour.competition}</h3><small>{honour.type}</small><div className={styles.chips}>{(honour.seasons || []).slice(0, 8).map((season) => <span key={season.label}>{season.label}</span>)}</div></div><strong>{honour.count}×</strong></div>)}</div>
-                  <p className={styles.note}>Recorded honours from the FootyCompass dataset. This is not an official complete honours history.</p>
+                  <p className={styles.note}>Recorded honours from the FootyCompass dataset. This is not an official complete honours history. {club.heritageSource ? <a href={club.heritageSource} target="_blank" rel="noreferrer">Club history source ↗</a> : null}</p>
                 </div>
               ) : null}
 

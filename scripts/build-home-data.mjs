@@ -13,6 +13,7 @@ const SPOTLIGHT = JSON.parse(fs.readFileSync('src/data/homeSpotlight.json', 'utf
 const COVERAGE = JSON.parse(fs.readFileSync('src/data/coverageSummary.json', 'utf8'));
 const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
 const READ_SEASONS = JSON.parse(fs.readFileSync('src/data/clubSeasons.json', 'utf8')).clubs || {};
+const HERITAGE = JSON.parse(fs.readFileSync('src/data/clubHeritage.json', 'utf8')).clubs || {};
 const FEATURED = JSON.parse(fs.readFileSync('src/data/featuredSeasons.json', 'utf8')).seasons || [];
 const { clubGuides, historyFeatures, beginnerGuides } = await import(new URL('../src/content/articles.js', import.meta.url));
 const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
@@ -122,7 +123,7 @@ const payload = {
   dailyClubs: [...DATA.clubs].filter((club) => profileClubIds.has(club.id)).map((club) => ({ id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, playerCount: club.playerCount || 0, honoursCount: (club.honours || []).length, hasGuide: guideIds.has(club.id), legendName: (LEGENDS.clubs?.[club.id] || []).map((entry) => playerById.get(entry.playerId)?.name).filter(Boolean)[0] || null })).sort((a, b) => b.playerCount - a.playerCount || a.name.localeCompare(b.name)).slice(0, 40),
   featuredSeasons: FEATURED.slice(0, 8).map((season) => ({ id: season.id, clubId: season.clubId, clubName: season.clubName, season: season.season, title: season.title, manager: season.manager, summary: season.summary, achievement: season.achievement, keyPlayers: (season.keyPlayerIds || []).map((id) => playerById.get(id)?.name).filter(Boolean) })),
   leagueAtlas,
-  barcelona: barcelona ? { id: barcelona.id, name: barcelona.name, stadium: barcelona.stadium, honours: (barcelona.honours || []).length, playerCount: barcelona.playerCount || 0, guide: barcelonaGuide ? { title: barcelonaGuide.title, dek: barcelonaGuide.dek, slug: barcelonaGuide.slug, href: barcelonaGuide.href } : null } : null,
+  barcelona: barcelona ? { id: barcelona.id, name: barcelona.name, stadium: barcelona.stadium, honours: (HERITAGE[barcelona.id]?.honours?.length || (barcelona.honours || []).length), playerCount: barcelona.playerCount || 0, guide: barcelonaGuide ? { title: barcelonaGuide.title, dek: barcelonaGuide.dek, slug: barcelonaGuide.slug, href: barcelonaGuide.href } : null } : null,
   guideCount: clubGuides.length,
   historyCount: historyFeatures.length,
   beginnerCount: beginnerGuides.length,

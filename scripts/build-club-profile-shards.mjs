@@ -19,6 +19,7 @@ const COVERAGE = JSON.parse(fs.readFileSync('src/data/clubSeasonCoverage.json', 
 const STADIUMS = JSON.parse(fs.readFileSync('src/data/stadiumPhotos.json', 'utf8'));
 const EXTRACT_INDEX = JSON.parse(fs.readFileSync('src/data/clubExtractIndex.json', 'utf8'));
 const KNOWLEDGE = JSON.parse(fs.readFileSync('src/data/clubKnowledge.json', 'utf8')).clubs || {};
+const HERITAGE = JSON.parse(fs.readFileSync('src/data/clubHeritage.json', 'utf8')).clubs || {};
 const OUT = 'public/data/profiles/clubs';
 const coreOnly = Object.keys(SQUADS.clubs || {}).length === 0;
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -74,6 +75,16 @@ for (const club of DATA.clubs) {
   const season = SEASONS.clubs?.[club.id] || null;
   const coverageCount = COVERAGE.clubs?.[club.id]?.seasons || 0;
   const honours = club.honours || [];
+  const heritage = HERITAGE[club.id] || null;
+  const heritageRivalries = heritage?.rivalries || [];
+  const mergedRivalries = [...(rivalries[club.id] || []), ...heritageRivalries.filter((item) => !(rivalries[club.id] || []).some((existing) => existing.name === item.name))];
+  const heritageHonours = heritage?.honours?.map((row) => {
+    const category = /league titles/i.test(row[0]) ? 'league' : /domestic cups/i.test(row[0]) ? 'domestic-cup' : null;
+    const exact = honours.find((item) => item.competition === row[0]);
+    const seasons = exact?.seasons || (category ? honours.filter((item) => item.type === category).flatMap((item) => item.seasons || []) : []);
+    return { competition: row[0], type: row[1], count: row[2], seasons };
+  }) || [];
+  const mergedHonours = heritageHonours.length ? heritageHonours : honours;
   const hasContext = Boolean(guide) || honours.length > 0 || coverageCount > 0 || Boolean(squad?.players?.length);
   const hasPlace = Boolean(club.stadium || club.city || club.country);
   const structuredSourceHistory = Boolean(hasSourceHistory && (club.playerCount || 0) >= 1 && club.foundedYear && club.stadium && club.leagueName);
@@ -100,7 +111,9 @@ for (const club of DATA.clubs) {
   const shard = {
     schemaVersion: 1,
     generatedAt: new Date().toISOString(),
-    club: { ...club, playerIds: undefined },
+    club: { ...club, playerIds: undefined, foundedYear: heritage?.foundedYear || club.foundedYear, capacity: heritage?.capacity || club.capacity, formerNames: heritage?.formerNames || [], honours: mergedHonours, heritageSource: heritage?.source || null },
+    rivalries: mergedRivalries,
+    notableSeasons: heritage?.notableSeasons || [],
     league: club.leagueId ? { id: club.leagueId, name: club.leagueName || club.leagueId } : null,
     players: allPlayers,
     formerPlayers,

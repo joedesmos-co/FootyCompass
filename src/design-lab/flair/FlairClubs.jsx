@@ -35,7 +35,7 @@ function ClubFile({ id }) {
   useEffect(() => { let alive = true; setProfile(null); setStatus('loading'); setHistoryLimit(16); loadClubProfile(id).then((value) => { if (!alive) return; setProfile(value); setStatus(value ? 'ready' : 'missing'); }); return () => { alive = false; }; }, [id]);
   if (status === 'loading') return <div className={styles.loading}>Loading club record…</div>;
   if (status === 'missing' || !profile) return <section className={styles.pageSection}><div className={styles.sectionHead}><div><span className={styles.kicker}>Club file</span><h1>No record at this address.</h1></div><p>The club is not in the current snapshot. Search the directory for a routable club.</p></div><Link className={styles.loadButton} to="/design-lab/flair/clubs">Back to the club directory →</Link></section>;
-  const { club, league, players, formerPlayers, currentSquad, legends, managers, culture, guide, seasonRecords, seasonTotals, stadiumPhoto, sourceHistory } = profile;
+  const { club, league, players, formerPlayers, currentSquad, legends, managers, culture, rivalries, notableSeasons, guide, seasonRecords, seasonTotals, stadiumPhoto, sourceHistory } = profile;
   const colors = getClubColors(club);
   const current = currentSquad?.players || [];
   const games = seasonTotals?.matches || 0;
@@ -89,6 +89,7 @@ function ClubFile({ id }) {
             <div className={styles.roleBars}>{Object.entries(roles).map(([role, value]) => <div key={role}><span>{ROLE_LABEL[role] || role}<b>{value}</b></span><i><em style={{ width: `${Math.round((value / roleTotal) * 100)}%` }} /></i></div>)}</div>
           </div> : null}
           {guide?.sections?.[0]?.paragraphs?.[0] ? <p className={styles.copy}>{guide.sections[0].paragraphs[0]}</p> : null}
+          <p className={styles.copy}>{club.capacity ? `Capacity ${Number(club.capacity).toLocaleString('en-GB')}. ` : ''}{club.formerNames?.length ? `Former names: ${club.formerNames.join(' · ')}.` : 'No former name is recorded.'}</p>
           {sourceHistory?.url ? <p className={styles.copy}>Club identity source: <a href={sourceHistory.url}>Wikipedia — {sourceHistory.title} ↗</a>. Honours and identity are source rows, not a claim of completeness.</p> : null}
         </div>
         <aside className={styles.aside}>
@@ -99,6 +100,7 @@ function ClubFile({ id }) {
           <Link to="/design-lab/flair/time-machine">Time Machine →</Link>
           <Link to={`/design-lab/flair/players`}>Player atlas →</Link>
           {legends.slice(0, 4).map((entry) => <Link key={entry.id} to={`/design-lab/flair/player/${entry.id}`}>{entry.name} →</Link>)}
+          {rivalries?.length ? <><span className={styles.kicker}>Rivalries</span>{rivalries.slice(0, 3).map((rivalry) => <span key={rivalry.name}>{rivalry.name}{rivalry.opponentId ? <> · <Link to={`/design-lab/flair/clubs?id=${rivalry.opponentId}`}>opponent file →</Link></> : null}</span>)}</> : null}
           <span className={styles.kicker}>Colours</span>
           <div className={styles.colourBlock} style={{ background: colors.primary }} />
           <div className={styles.colourRow}><span style={{ background: colors.secondary || colors.primary }} /><span style={{ background: colors.accent || colors.primary }} /></div>
@@ -116,6 +118,7 @@ function ClubFile({ id }) {
 
       {tab === 'history' ? <div className={styles.clubHistory}>
         <div className={styles.sectionHead}><div><span className={styles.kicker}>Historical record</span><h2>Seasons in the file.</h2></div><p>{seasonRecords.length} recorded league seasons. OpenFootball CC0 match-derived records.</p></div>
+        {notableSeasons?.length ? <div className={styles.featureBox}><span>Defining seasons</span><strong>{notableSeasons.map((season) => season.season).join(' · ')}</strong><p>{notableSeasons.map((season) => `${season.season} — ${season.note}`).join(' ')}</p></div> : null}
         {seasonTotals?.matches ? <div className={styles.factGrid}><div><span>Matches</span><strong>{seasonTotals.matches}</strong></div><div><span>Wins</span><strong>{seasonTotals.wins}</strong></div><div><span>Goals for</span><strong>{seasonTotals.goalsFor}</strong></div><div><span>Points / match</span><strong>{ppg}</strong></div></div> : null}
         <div className={styles.historyTable}>
           <div><strong>Season</strong><span>League</span><span>Pos</span><span>Pts</span><span>W–D–L</span><span>GF–GA</span></div>
@@ -128,7 +131,7 @@ function ClubFile({ id }) {
       </div> : null}
 
       {tab === 'honours' ? <div>
-        <div className={styles.sectionHead}><div><span className={styles.kicker}>Trophy cabinet</span><h2>Recorded honours.</h2></div><p>{honourTotal} recorded titles across {(club.honours || []).length} competitions. Source rows, not a claim to a complete medal cabinet.</p></div>
+        <div className={styles.sectionHead}><div><span className={styles.kicker}>Trophy cabinet</span><h2>Recorded honours.</h2></div><p>{honourTotal} recorded titles across {(club.honours || []).length} competitions. Source rows, not a claim to a complete medal cabinet. {club.heritageSource ? <a href={club.heritageSource} target="_blank" rel="noreferrer">Club history source ↗</a> : null}</p></div>
         <div className={styles.honourGrid}>{((club.honours) || []).map((honour) => <div key={honour.competition} className={styles.honourCard}><span>{honour.type || 'Honour'}</span><strong>{honour.count}×</strong><h3>{honour.competition}</h3>{honour.seasons?.length ? <p>{honour.seasons.slice(-6).map((season) => season.label).join(' · ')}</p> : null}</div>)}</div>
         {!(club.honours || []).length ? <p className={styles.copy}>No honours are recorded in the current source.</p> : null}
       </div> : null}

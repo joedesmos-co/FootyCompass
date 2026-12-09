@@ -1,0 +1,1663 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T23:07:54.961Z",
+  "note": "Curated major-honours counts, former names and capacities for 30 flagship clubs. Counts are attributed source records, not a claim to a complete medal cabinet. Seasons are attached by the club shard builder where the existing source provides them.",
+  "clubs": {
+    "arsenal": {
+      "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+      "formerNames": [
+        "Dial Square (1886)",
+        "Royal Arsenal (1886–1891)",
+        "Woolwich Arsenal (1891–1913)"
+      ],
+      "honours": [
+        [
+          "League titles",
+          "league",
+          14
+        ],
+        [
+          "FA Cup",
+          "domestic-cup",
+          14
+        ],
+        [
+          "League Cup",
+          "domestic-cup",
+          2
+        ],
+        [
+          "Community Shield",
+          "super-cup",
+          18
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "Inter-Cities Fairs Cup",
+          "continental",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "2003–04",
+          "note": "The Invincibles: unbeaten Premier League title."
+        },
+        {
+          "season": "1970–71",
+          "note": "League and FA Cup double."
+        },
+        {
+          "season": "1997–98",
+          "note": "Wenger’s first double."
+        }
+      ]
+    },
+    "barcelona": {
+      "source": "https://en.wikipedia.org/wiki/FC_Barcelona",
+      "formerNames": [],
+      "honours": [
+        [
+          "La Liga",
+          "league",
+          29
+        ],
+        [
+          "Copa del Rey",
+          "domestic-cup",
+          32
+        ],
+        [
+          "Supercopa de España",
+          "super-cup",
+          16
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          5
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          4
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          3
+        ]
+      ],
+      "capacity": 99354,
+      "notableSeasons": [
+        {
+          "season": "2008–09",
+          "note": "Treble under Pep Guardiola."
+        },
+        {
+          "season": "2010–11",
+          "note": "Champions League and La Liga double."
+        },
+        {
+          "season": "2014–15",
+          "note": "Treble with the MSN front three."
+        }
+      ]
+    },
+    "real-madrid": {
+      "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+      "formerNames": [
+        "Madrid Football Club (1902–1920)"
+      ],
+      "honours": [
+        [
+          "La Liga",
+          "league",
+          36
+        ],
+        [
+          "Copa del Rey",
+          "domestic-cup",
+          20
+        ],
+        [
+          "Supercopa de España",
+          "super-cup",
+          13
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          15
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          2
+        ],
+        [
+          "UEFA Super Cup",
+          "super-cup",
+          5
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          3
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          5
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "2013–14",
+          "note": "La Décima."
+        },
+        {
+          "season": "2016–17",
+          "note": "La Liga and Champions League double."
+        },
+        {
+          "season": "2021–22",
+          "note": "Champions League and La Liga double."
+        }
+      ]
+    },
+    "manchester-united": {
+      "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "formerNames": [
+        "Newton Heath LYR (1878–1902)"
+      ],
+      "honours": [
+        [
+          "League titles",
+          "league",
+          20
+        ],
+        [
+          "FA Cup",
+          "domestic-cup",
+          13
+        ],
+        [
+          "League Cup",
+          "domestic-cup",
+          6
+        ],
+        [
+          "Community Shield",
+          "super-cup",
+          21
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          3
+        ],
+        [
+          "UEFA Europa League",
+          "continental",
+          1
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1998–99",
+          "note": "Treble under Alex Ferguson."
+        },
+        {
+          "season": "2007–08",
+          "note": "Premier League and Champions League double."
+        },
+        {
+          "season": "1967–68",
+          "note": "First European Cup."
+        }
+      ]
+    },
+    "liverpool": {
+      "source": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+      "formerNames": [],
+      "honours": [
+        [
+          "League titles",
+          "league",
+          20
+        ],
+        [
+          "FA Cup",
+          "domestic-cup",
+          8
+        ],
+        [
+          "League Cup",
+          "domestic-cup",
+          10
+        ],
+        [
+          "Community Shield",
+          "super-cup",
+          16
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          6
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          3
+        ],
+        [
+          "UEFA Super Cup",
+          "super-cup",
+          4
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1976–77",
+          "note": "First European Cup and league title."
+        },
+        {
+          "season": "1983–84",
+          "note": "Treble of league, European Cup and League Cup."
+        },
+        {
+          "season": "2019–20",
+          "note": "Premier League title after 30 years."
+        }
+      ]
+    },
+    "bayern-munich": {
+      "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+      "formerNames": [],
+      "honours": [
+        [
+          "Bundesliga",
+          "league",
+          35
+        ],
+        [
+          "DFB-Pokal",
+          "domestic-cup",
+          21
+        ],
+        [
+          "DFL-Supercup",
+          "super-cup",
+          10
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          6
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          1
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          2
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "2012–13",
+          "note": "Treble under Jupp Heynckes."
+        },
+        {
+          "season": "2019–20",
+          "note": "Treble under Hansi Flick."
+        },
+        {
+          "season": "1973–74",
+          "note": "First of three consecutive European Cups."
+        }
+      ]
+    },
+    "juventus": {
+      "source": "https://en.wikipedia.org/wiki/Juventus_FC",
+      "formerNames": [
+        "Sport-Club Juventus (1897–1899)"
+      ],
+      "honours": [
+        [
+          "Serie A",
+          "league",
+          36
+        ],
+        [
+          "Coppa Italia",
+          "domestic-cup",
+          15
+        ],
+        [
+          "Supercoppa Italiana",
+          "super-cup",
+          9
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          2
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          3
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          2
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1995–96",
+          "note": "Champions League triumph."
+        },
+        {
+          "season": "2011–12",
+          "note": "Unbeaten Serie A title."
+        },
+        {
+          "season": "2016–17",
+          "note": "Domestic double and Champions League final."
+        }
+      ]
+    },
+    "ac-milan": {
+      "source": "https://en.wikipedia.org/wiki/AC_Milan",
+      "formerNames": [
+        "Milan Foot-Ball and Cricket Club (1899–1919)"
+      ],
+      "honours": [
+        [
+          "Serie A",
+          "league",
+          19
+        ],
+        [
+          "Coppa Italia",
+          "domestic-cup",
+          5
+        ],
+        [
+          "Supercoppa Italiana",
+          "super-cup",
+          7
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          7
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          2
+        ],
+        [
+          "UEFA Super Cup",
+          "super-cup",
+          5
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          3
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1988–89",
+          "note": "European Cup under Arrigo Sacchi."
+        },
+        {
+          "season": "1993–94",
+          "note": "Champions League triumph."
+        },
+        {
+          "season": "2002–03",
+          "note": "Champions League and Coppa Italia double."
+        }
+      ]
+    },
+    "inter-milan": {
+      "source": "https://en.wikipedia.org/wiki/Inter_Milan",
+      "formerNames": [],
+      "honours": [
+        [
+          "Serie A",
+          "league",
+          21
+        ],
+        [
+          "Coppa Italia",
+          "domestic-cup",
+          10
+        ],
+        [
+          "Supercoppa Italiana",
+          "super-cup",
+          8
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          3
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          3
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          2
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "2009–10",
+          "note": "Treble under José Mourinho."
+        },
+        {
+          "season": "1964–65",
+          "note": "European Cup triumph."
+        },
+        {
+          "season": "2023–24",
+          "note": "Serie A title."
+        }
+      ]
+    },
+    "chelsea": {
+      "source": "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+      "formerNames": [],
+      "honours": [
+        [
+          "League titles",
+          "league",
+          6
+        ],
+        [
+          "FA Cup",
+          "domestic-cup",
+          8
+        ],
+        [
+          "League Cup",
+          "domestic-cup",
+          5
+        ],
+        [
+          "Community Shield",
+          "super-cup",
+          4
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          2
+        ],
+        [
+          "UEFA Europa League",
+          "continental",
+          2
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          2
+        ],
+        [
+          "FIFA Club World Cup",
+          "international",
+          2
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Arsenal rivalry",
+          "opponentId": "arsenal",
+          "description": "London rivalry shaped by title races and cup finals.",
+          "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.%E2%80%93Chelsea_F.C._rivalry"
+        },
+        {
+          "name": "West London derby",
+          "opponentId": "fulham",
+          "description": "Local west London rivalry with Fulham.",
+          "source": "https://en.wikipedia.org/wiki/West_London_derby"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "2011–12",
+          "note": "First Champions League."
+        },
+        {
+          "season": "2016–17",
+          "note": "Premier League title under Antonio Conte."
+        },
+        {
+          "season": "2020–21",
+          "note": "Champions League under Thomas Tuchel."
+        }
+      ]
+    },
+    "tottenham-hotspur": {
+      "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+      "formerNames": [
+        "Hotspur Football Club (1882–1885)"
+      ],
+      "honours": [
+        [
+          "League titles",
+          "league",
+          2
+        ],
+        [
+          "FA Cup",
+          "domestic-cup",
+          8
+        ],
+        [
+          "League Cup",
+          "domestic-cup",
+          4
+        ],
+        [
+          "Community Shield",
+          "super-cup",
+          7
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          2
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1960–61",
+          "note": "League and FA Cup double."
+        },
+        {
+          "season": "1962–63",
+          "note": "First British club to win a UEFA trophy."
+        },
+        {
+          "season": "2018–19",
+          "note": "Champions League final."
+        }
+      ]
+    },
+    "paris-saint-germain": {
+      "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_F.C.",
+      "formerNames": [],
+      "honours": [
+        [
+          "Ligue 1",
+          "league",
+          14
+        ],
+        [
+          "Coupe de France",
+          "domestic-cup",
+          16
+        ],
+        [
+          "Coupe de la Ligue",
+          "domestic-cup",
+          9
+        ],
+        [
+          "Trophée des Champions",
+          "super-cup",
+          14
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          2
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "FIFA Intercontinental Cup",
+          "international",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Le Classique",
+          "opponentId": "marseille",
+          "description": "PSG vs Marseille, the defining rivalry of modern French football.",
+          "source": "https://en.wikipedia.org/wiki/Le_Classique"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "2019–20",
+          "note": "Champions League final."
+        },
+        {
+          "season": "2024–25",
+          "note": "Champions League triumph."
+        },
+        {
+          "season": "2017–18",
+          "note": "Domestic treble."
+        }
+      ]
+    },
+    "borussia-dortmund": {
+      "source": "https://en.wikipedia.org/wiki/Borussia_Dortmund",
+      "formerNames": [],
+      "honours": [
+        [
+          "Bundesliga",
+          "league",
+          8
+        ],
+        [
+          "DFB-Pokal",
+          "domestic-cup",
+          5
+        ],
+        [
+          "DFL-Supercup",
+          "super-cup",
+          6
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          1
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1996–97",
+          "note": "Champions League triumph."
+        },
+        {
+          "season": "2011–12",
+          "note": "Bundesliga and DFB-Pokal double."
+        },
+        {
+          "season": "2012–13",
+          "note": "Champions League final."
+        }
+      ]
+    },
+    "ajax": {
+      "source": "https://en.wikipedia.org/wiki/AFC_Ajax",
+      "formerNames": [],
+      "honours": [
+        [
+          "Eredivisie",
+          "league",
+          36
+        ],
+        [
+          "KNVB Cup",
+          "domestic-cup",
+          20
+        ],
+        [
+          "Johan Cruyff Shield",
+          "super-cup",
+          9
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          4
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          1
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          2
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1971–72",
+          "note": "European Cup triumph."
+        },
+        {
+          "season": "1994–95",
+          "note": "Champions League triumph."
+        },
+        {
+          "season": "2018–19",
+          "note": "Champions League semi-final."
+        }
+      ]
+    },
+    "porto": {
+      "source": "https://en.wikipedia.org/wiki/FC_Porto",
+      "formerNames": [],
+      "honours": [
+        [
+          "Primeira Liga",
+          "league",
+          31
+        ],
+        [
+          "Taça de Portugal",
+          "domestic-cup",
+          20
+        ],
+        [
+          "Taça da Liga",
+          "domestic-cup",
+          1
+        ],
+        [
+          "Supertaça Cândido de Oliveira",
+          "super-cup",
+          24
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          2
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          2
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          2
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "2003–04",
+          "note": "Treble under José Mourinho."
+        },
+        {
+          "season": "1986–87",
+          "note": "European Cup triumph."
+        },
+        {
+          "season": "2010–11",
+          "note": "Europa League triumph."
+        }
+      ]
+    },
+    "benfica": {
+      "source": "https://en.wikipedia.org/wiki/S.L._Benfica",
+      "formerNames": [
+        "Sport Lisboa (1904–1908)"
+      ],
+      "honours": [
+        [
+          "Primeira Liga",
+          "league",
+          38
+        ],
+        [
+          "Taça de Portugal",
+          "domestic-cup",
+          26
+        ],
+        [
+          "Taça da Liga",
+          "domestic-cup",
+          7
+        ],
+        [
+          "Supertaça Cândido de Oliveira",
+          "super-cup",
+          9
+        ],
+        [
+          "European Cup",
+          "continental",
+          2
+        ],
+        [
+          "Latin Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1960–61",
+          "note": "First European Cup."
+        },
+        {
+          "season": "1961–62",
+          "note": "Second consecutive European Cup."
+        },
+        {
+          "season": "2013–14",
+          "note": "Domestic treble."
+        }
+      ]
+    },
+    "celtic": {
+      "source": "https://en.wikipedia.org/wiki/Celtic_F.C.",
+      "formerNames": [],
+      "honours": [
+        [
+          "Scottish league titles",
+          "league",
+          55
+        ],
+        [
+          "Scottish Cup",
+          "domestic-cup",
+          42
+        ],
+        [
+          "Scottish League Cup",
+          "domestic-cup",
+          22
+        ],
+        [
+          "European Cup",
+          "continental",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Old Firm",
+          "opponentId": "rangers",
+          "description": "Celtic vs Rangers, the defining rivalry of Scottish football.",
+          "source": "https://en.wikipedia.org/wiki/Old_Firm"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "1966–67",
+          "note": "Lisbon Lions: European Cup and domestic treble."
+        },
+        {
+          "season": "2002–03",
+          "note": "UEFA Cup final."
+        },
+        {
+          "season": "2016–17",
+          "note": "Unbeaten domestic treble."
+        }
+      ]
+    },
+    "rangers": {
+      "source": "https://en.wikipedia.org/wiki/Rangers_F.C.",
+      "formerNames": [],
+      "honours": [
+        [
+          "Scottish league titles",
+          "league",
+          55
+        ],
+        [
+          "Scottish Cup",
+          "domestic-cup",
+          34
+        ],
+        [
+          "Scottish League Cup",
+          "domestic-cup",
+          28
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Old Firm",
+          "opponentId": "celtic",
+          "description": "Rangers vs Celtic, the defining rivalry of Scottish football.",
+          "source": "https://en.wikipedia.org/wiki/Old_Firm"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "1971–72",
+          "note": "European Cup Winners’ Cup."
+        },
+        {
+          "season": "1992–93",
+          "note": "Champions League run and domestic treble."
+        },
+        {
+          "season": "2020–21",
+          "note": "55th league title, unbeaten."
+        }
+      ]
+    },
+    "aston-villa": {
+      "source": "https://en.wikipedia.org/wiki/Aston_Villa_F.C.",
+      "formerNames": [],
+      "honours": [
+        [
+          "League titles",
+          "league",
+          7
+        ],
+        [
+          "FA Cup",
+          "domestic-cup",
+          7
+        ],
+        [
+          "League Cup",
+          "domestic-cup",
+          5
+        ],
+        [
+          "European Cup",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Super Cup",
+          "super-cup",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Second City derby",
+          "opponentId": "birmingham-city",
+          "description": "Aston Villa vs Birmingham City, the Birmingham derby.",
+          "source": "https://en.wikipedia.org/wiki/Second_City_derby"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "1981–82",
+          "note": "European Cup triumph."
+        },
+        {
+          "season": "1980–81",
+          "note": "League title."
+        },
+        {
+          "season": "1993–94",
+          "note": "League Cup triumph."
+        }
+      ]
+    },
+    "marseille": {
+      "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+      "formerNames": [],
+      "foundedYear": 1899,
+      "honours": [
+        [
+          "Ligue 1",
+          "league",
+          9
+        ],
+        [
+          "Coupe de France",
+          "domestic-cup",
+          10
+        ],
+        [
+          "Coupe de la Ligue",
+          "domestic-cup",
+          3
+        ],
+        [
+          "Trophée des Champions",
+          "super-cup",
+          3
+        ],
+        [
+          "UEFA Champions League",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Intertoto Cup",
+          "continental",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Le Classique",
+          "opponentId": "paris-saint-germain",
+          "description": "Marseille vs PSG, the defining rivalry of modern French football.",
+          "source": "https://en.wikipedia.org/wiki/Le_Classique"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "1992–93",
+          "note": "Champions League triumph."
+        },
+        {
+          "season": "2009–10",
+          "note": "Ligue 1 title."
+        },
+        {
+          "season": "2017–18",
+          "note": "Europa League final."
+        }
+      ]
+    },
+    "roma": {
+      "source": "https://en.wikipedia.org/wiki/AS_Roma",
+      "formerNames": [],
+      "honours": [
+        [
+          "Serie A",
+          "league",
+          3
+        ],
+        [
+          "Coppa Italia",
+          "domestic-cup",
+          9
+        ],
+        [
+          "Supercoppa Italiana",
+          "super-cup",
+          2
+        ],
+        [
+          "Inter-Cities Fairs Cup",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Europa Conference League",
+          "continental",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Derby della Capitale",
+          "opponentId": "lazio",
+          "description": "Roma vs Lazio, the fiercely contested Rome derby.",
+          "source": "https://en.wikipedia.org/wiki/Derby_della_Capitale"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "1982–83",
+          "note": "Scudetto."
+        },
+        {
+          "season": "2000–01",
+          "note": "Scudetto."
+        },
+        {
+          "season": "2021–22",
+          "note": "UEFA Conference League."
+        }
+      ]
+    },
+    "napoli": {
+      "source": "https://en.wikipedia.org/wiki/SSC_Napoli",
+      "formerNames": [
+        "Associazione Calcio Napoli (1926–1943)"
+      ],
+      "honours": [
+        [
+          "Serie A",
+          "league",
+          4
+        ],
+        [
+          "Coppa Italia",
+          "domestic-cup",
+          6
+        ],
+        [
+          "Supercoppa Italiana",
+          "super-cup",
+          3
+        ],
+        [
+          "UEFA Cup",
+          "continental",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Derby del Sole",
+          "opponentId": "roma",
+          "description": "Napoli vs Roma, the southern-Italy rivalry.",
+          "source": "https://en.wikipedia.org/wiki/Derby_del_Sole"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "1986–87",
+          "note": "First Scudetto with Maradona."
+        },
+        {
+          "season": "1989–90",
+          "note": "Second Scudetto."
+        },
+        {
+          "season": "2022–23",
+          "note": "Third Scudetto."
+        }
+      ]
+    },
+    "atletico-madrid": {
+      "source": "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+      "formerNames": [
+        "Athletic Club Sucursal de Madrid (1903–1921)",
+        "Atlético Aviación (1939–1947)"
+      ],
+      "honours": [
+        [
+          "La Liga",
+          "league",
+          11
+        ],
+        [
+          "Copa del Rey",
+          "domestic-cup",
+          10
+        ],
+        [
+          "Supercopa de España",
+          "super-cup",
+          3
+        ],
+        [
+          "UEFA Europa League",
+          "continental",
+          3
+        ],
+        [
+          "European Cup Winners’ Cup",
+          "continental",
+          1
+        ],
+        [
+          "UEFA Super Cup",
+          "super-cup",
+          3
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "2013–14",
+          "note": "La Liga title."
+        },
+        {
+          "season": "2017–18",
+          "note": "Europa League triumph."
+        },
+        {
+          "season": "2020–21",
+          "note": "La Liga title."
+        }
+      ]
+    },
+    "sevilla": {
+      "source": "https://en.wikipedia.org/wiki/Sevilla_FC",
+      "formerNames": [],
+      "honours": [
+        [
+          "La Liga",
+          "league",
+          1
+        ],
+        [
+          "Copa del Rey",
+          "domestic-cup",
+          5
+        ],
+        [
+          "Supercopa de España",
+          "super-cup",
+          1
+        ],
+        [
+          "UEFA Europa League",
+          "continental",
+          7
+        ],
+        [
+          "UEFA Super Cup",
+          "super-cup",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Derbi Sevillano",
+          "opponentId": "real-betis",
+          "description": "Sevilla vs Real Betis, the Seville derby.",
+          "source": "https://en.wikipedia.org/wiki/Derbi_Sevillano"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "2005–06",
+          "note": "UEFA Cup triumph."
+        },
+        {
+          "season": "2013–14",
+          "note": "Europa League triumph."
+        },
+        {
+          "season": "2019–20",
+          "note": "Sixth Europa League."
+        }
+      ]
+    },
+    "flamengo": {
+      "source": "https://en.wikipedia.org/wiki/CR_Flamengo",
+      "formerNames": [
+        "Grupo de Regatas do Flamengo (1895–1902)"
+      ],
+      "honours": [
+        [
+          "Brasileirão Série A",
+          "league",
+          8
+        ],
+        [
+          "Copa do Brasil",
+          "domestic-cup",
+          5
+        ],
+        [
+          "Copa Libertadores",
+          "continental",
+          3
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          1
+        ],
+        [
+          "Supercopa do Brasil",
+          "super-cup",
+          1
+        ],
+        [
+          "Copa Mercosul",
+          "continental",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1981",
+          "note": "Libertadores and Intercontinental Cup."
+        },
+        {
+          "season": "2019",
+          "note": "Brasileirão and Libertadores double."
+        },
+        {
+          "season": "2022",
+          "note": "Third Copa Libertadores."
+        }
+      ]
+    },
+    "boca-juniors": {
+      "source": "https://en.wikipedia.org/wiki/Boca_Juniors",
+      "formerNames": [],
+      "honours": [
+        [
+          "Primera División",
+          "league",
+          36
+        ],
+        [
+          "Domestic cups",
+          "domestic-cup",
+          18
+        ],
+        [
+          "Copa Libertadores",
+          "continental",
+          6
+        ],
+        [
+          "Intercontinental Cup",
+          "international",
+          3
+        ],
+        [
+          "Copa Sudamericana",
+          "continental",
+          2
+        ],
+        [
+          "Recopa Sudamericana",
+          "super-cup",
+          4
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "1977",
+          "note": "First Copa Libertadores."
+        },
+        {
+          "season": "2000",
+          "note": "Intercontinental Cup."
+        },
+        {
+          "season": "2003",
+          "note": "Copa Libertadores."
+        }
+      ]
+    },
+    "palmeiras": {
+      "source": "https://en.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
+      "formerNames": [
+        "Palestra Itália (1914–1942)"
+      ],
+      "honours": [
+        [
+          "Brasileirão Série A",
+          "league",
+          12
+        ],
+        [
+          "Copa do Brasil",
+          "domestic-cup",
+          5
+        ],
+        [
+          "Copa Libertadores",
+          "continental",
+          4
+        ],
+        [
+          "Supercopa do Brasil",
+          "super-cup",
+          1
+        ],
+        [
+          "Recopa Sudamericana",
+          "super-cup",
+          1
+        ],
+        [
+          "Copa Mercosul",
+          "continental",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Derby Paulista",
+          "opponentId": "corinthians",
+          "description": "Palmeiras vs Corinthians, the São Paulo state derby.",
+          "source": "https://en.wikipedia.org/wiki/Derby_Paulista"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "1999",
+          "note": "First Copa Libertadores."
+        },
+        {
+          "season": "2020",
+          "note": "Libertadores and Copa do Brasil double."
+        },
+        {
+          "season": "2021",
+          "note": "Back-to-back Libertadores."
+        }
+      ]
+    },
+    "inter-miami": {
+      "source": "https://en.wikipedia.org/wiki/Inter_Miami_CF",
+      "formerNames": [],
+      "honours": [
+        [
+          "Leagues Cup",
+          "continental",
+          1
+        ],
+        [
+          "Supporters’ Shield",
+          "league",
+          1
+        ],
+        [
+          "MLS Cup",
+          "league",
+          1
+        ],
+        [
+          "Campeones Cup",
+          "international",
+          1
+        ]
+      ],
+      "notableSeasons": [
+        {
+          "season": "2023",
+          "note": "Leagues Cup, first major trophy."
+        },
+        {
+          "season": "2024",
+          "note": "Supporters’ Shield."
+        },
+        {
+          "season": "2025",
+          "note": "MLS Cup."
+        }
+      ]
+    },
+    "la-galaxy": {
+      "source": "https://en.wikipedia.org/wiki/LA_Galaxy",
+      "formerNames": [],
+      "honours": [
+        [
+          "MLS Cup",
+          "league",
+          6
+        ],
+        [
+          "Supporters’ Shield",
+          "league",
+          4
+        ],
+        [
+          "U.S. Open Cup",
+          "domestic-cup",
+          2
+        ],
+        [
+          "CONCACAF Champions Cup",
+          "continental",
+          1
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "El Tráfico",
+          "opponentId": "lafc",
+          "description": "LA Galaxy vs LAFC, the Los Angeles derby.",
+          "source": "https://en.wikipedia.org/wiki/El_Tr%C3%A1fico"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "2011",
+          "note": "MLS Cup."
+        },
+        {
+          "season": "2014",
+          "note": "Fifth MLS Cup."
+        },
+        {
+          "season": "2024",
+          "note": "Sixth MLS Cup."
+        }
+      ]
+    },
+    "al-hilal-sfc": {
+      "source": "https://en.wikipedia.org/wiki/Al_Hilal_SFC",
+      "formerNames": [
+        "Al-Olympi (1957–1958)"
+      ],
+      "honours": [
+        [
+          "Saudi Pro League",
+          "league",
+          21
+        ],
+        [
+          "Crown Prince Cup",
+          "domestic-cup",
+          13
+        ],
+        [
+          "King’s Cup",
+          "domestic-cup",
+          10
+        ],
+        [
+          "Saudi Super Cup",
+          "super-cup",
+          5
+        ],
+        [
+          "AFC Champions League",
+          "continental",
+          4
+        ],
+        [
+          "Asian Cup Winners’ Cup",
+          "continental",
+          2
+        ],
+        [
+          "Asian Super Cup",
+          "super-cup",
+          2
+        ]
+      ],
+      "rivalries": [
+        {
+          "name": "Riyadh derby",
+          "opponentId": "al-nassr",
+          "description": "Al Hilal vs Al Nassr, the Riyadh derby.",
+          "source": "https://en.wikipedia.org/wiki/Riyadh_derby"
+        }
+      ],
+      "notableSeasons": [
+        {
+          "season": "2019",
+          "note": "AFC Champions League."
+        },
+        {
+          "season": "2021",
+          "note": "Fourth AFC Champions League."
+        },
+        {
+          "season": "2024",
+          "note": "Saudi Pro League title."
+        }
+      ]
+    }
+  }
+}
