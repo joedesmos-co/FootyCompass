@@ -141,11 +141,26 @@ The single public assists record is Jenni Hermoso’s 78 career assists. Officia
 | Safe build | **4,537 routes / 2,643 indexable; 171,856 internal links; 0 errors** |
 | Safe Flair suite | **85 passed** |
 | Safe AdSense audit | **4,537 checked; 1,593 eligible; 0 errors; ads.txt exact** |
-| Live Lighthouse | *to be measured after deployment* |
+| Live Lighthouse — public player (ad hosts blocked) | **100 performance / 1.2–1.3 s LCP / 0 CLS** |
+| Live Lighthouse — Flair home | **99 / 1.9–2.0 s / 0 CLS** |
+| Live Lighthouse — Flair player | **97 / 1.3–1.4 s / 0.098 CLS** (footer shift, under 0.1) |
 
-## 9. Deployment
+## 9. Deployment and live verification
 
-*Filled after deployment.*
+- **Production deployment:** `27daa7d9-4eb7-414b-a429-48120dbfe991`
+- **Deployment URL:** `https://27daa7d9.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `390111c9`
+- **Rollback point:** previous production deployment `18d6dd79-3897-4293-896f-106bc614ad83` (`64642eb9`)
+
+Live checks passed:
+
+- `ads.txt` returns HTTP 200, `text/plain`, exact publisher entry.
+- Home, representative player, club, club guide and league pages contain the publisher script exactly once.
+- Privacy, Club Mastery, Flair home and Flair player contain zero scripts and zero rendered ad artefacts.
+- The deployed Tevez HTML is byte-identical to the safe build and Cloudflare reports `cf-cache-status: DYNAMIC`.
+- The Al Nassr guide, Arsenal/Total Football original analysis sections, Atalanta’s Gewiss Stadium photo and the Newcastle stadium photo render live.
 
 ## 10. Remaining blockers
 

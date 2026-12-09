@@ -1,13 +1,55 @@
 {
-  "generatedAt": "2026-12-09T13:58:03.913Z",
+  "generatedAt": "2026-12-09T14:01:18.789Z",
   "publisher": "ca-pub-8017727208750483",
   "eligibleRoutes": 1593,
-  "checked": 4537,
+  "checked": 0,
   "errors": [],
   "warnings": [],
-  "sample": {},
+  "sample": {
+    "/": {
+      "status": 200,
+      "count": 1,
+      "inHead": true
+    },
+    "/players/carlos-tevez": {
+      "status": 200,
+      "count": 1,
+      "inHead": true
+    },
+    "/clubs/arsenal": {
+      "status": 200,
+      "count": 1,
+      "inHead": true
+    },
+    "/learn/club-guides/arsenal": {
+      "status": 200,
+      "count": 1,
+      "inHead": true
+    },
+    "/leagues/premier-league": {
+      "status": 200,
+      "count": 1,
+      "inHead": true
+    },
+    "/privacy": {
+      "status": 200,
+      "count": 0,
+      "excluded": true
+    },
+    "/play/club-mastery": {
+      "status": 200,
+      "count": 0,
+      "excluded": true
+    },
+    "/design-lab/flair/player/lionel-messi": {
+      "status": 200,
+      "count": 0,
+      "excluded": true
+    }
+  },
   "adsTxt": {
     "status": 200,
+    "contentType": "text/plain; charset=utf-8",
     "exact": true,
     "text": "google.com, pub-8017727208750483, DIRECT, f08c47fec0942fa0"
   }
