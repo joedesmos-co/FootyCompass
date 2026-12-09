@@ -1,16 +1,16 @@
 # Profile completeness
 
-Generated: 2026-12-09T03:22:30.840Z
+Generated: 2026-12-09T11:47:34.573Z
 
 ## Player profiles
 
 - Core records: **1622**
 - Basic squad identities: **485**
-- Comprehensive profiles: **1266 / 1622**
-- Substantive but partial: **356**
+- Comprehensive profiles: **1319 / 1622**
+- Substantive but partial: **303**
 - All navigable records: **2107**
 - Missing statistics: **1**
-- Core missing portrait: **356**
+- Core missing portrait: **303**
 - Basic identities without a portrait: **485**
 - Core missing birth date/year: **0**
 - Basic identities missing birth date/year: **174**
@@ -23,13 +23,13 @@ Generated: 2026-12-09T03:22:30.840Z
 
 ## Club profiles
 
-- Substantive club profiles: **690 / 1393**
-- Routed/indexable: **777**
+- Substantive club profiles: **692 / 1393**
+- Routed/indexable: **792**
 - With verified current squad: **60**
 - With fan guide: **177**
 - With curated legends: **106**
 - With league-season records: **423**
-- With recorded stadium: **927**
+- With recorded stadium: **999**
 
 ## Squad linkage
 
@@ -127,84 +127,84 @@ Generated: 2026-12-09T03:22:30.840Z
 |---|---|
 | Abdón Prats | portrait |
 | Aitor Ruibal | portrait |
+| Alysson | portrait |
+| Asprilla | portrait |
+| Aurèle Amenda | portrait |
+| Bryan Zaragoza | portrait |
+| Carl Rushworth | portrait |
+| Charly Alcaraz | portrait |
+| Chema Andrés | portrait |
+| Christos Mouzakitis | portrait |
+| Costinha | portrait |
+| Dani Raba | portrait |
 | Ephron Mason-Clark | portrait |
+| F. Bernal | portrait |
 | Filip Ugrinic | portrait |
 | Fran Beltrán | portrait |
-| Fran García | portrait |
+| Geovany Quenda | portrait |
+| Giorgi Kochorashvili | portrait |
 | Hugo Duro | portrait |
+| Iván Jaime | portrait |
 | Javi Galán | portrait |
 | Jefté Betancor | portrait |
+| Johan Manzambi | portrait |
+| Jon Gorrotxategi | portrait |
+| Josh Acheampong | portrait |
+| Julio Díaz | portrait |
+| Luca Zidane | portrait |
+| Luken Beitia Aguirregomezcorta | portrait |
+| Malick Yalcouyé | portrait |
 | Manu Morlanes | portrait |
+| Mateu Morey | portrait |
 | Milan van Ewijk | portrait |
+| N. Deossa | portrait |
 | Nicolás Domínguez | portrait |
 | Randy Nteka | portrait |
+| Romaine Mundle | portrait |
 | Santi Comesaña | portrait |
-| A. Campos | portrait, honours |
-| A. Moleiro | portrait, honours |
+| Santiago Mouriño | portrait |
+| Taisei Miyashiro | portrait |
+| Zaid Romero | portrait |
+| Zavier Gozo | portrait |
 | Aarón Escandell | portrait, honours |
-| Abdoulaye Faye | portrait, honours |
-| Abdul Mumin | portrait, honours |
 | Aitor Fraga | portrait, honours |
-| Alberto Risco | portrait, honours |
 | Aleix Febas | portrait, honours |
 | Alex Marchal | portrait, honours |
 | Álex Millán | portrait, honours |
-| Alex Sala | portrait, honours |
-| Álvaro Núñez | portrait, honours |
-| Alysson | portrait, honours |
+| Álvaro Cortés | portrait, officialOverlay |
+| Amos Pieper | portrait, officialOverlay |
 | Andres Rodriguez | portrait, honours |
 | Ángel Arcos | portrait, honours |
 | Antoniu Roca | portrait, honours |
 | Arnau Martínez | portrait, honours |
-| Asprilla | portrait, honours |
-| Aurèle Amenda | portrait, honours |
 | Axel Tape | portrait, honours |
-| Bassinga | portrait, honours |
-| Bonfanti | portrait, honours |
+| Bisiwu | portrait, officialOverlay |
 | Brian | portrait, honours |
-| Bryan Zaragoza | portrait, honours |
-| C. Espí | portrait, honours |
-| Calatayud | portrait, honours |
 | Camello | portrait, honours |
-| Carl Rushworth | portrait, honours |
-| Carlos Romero | portrait, honours |
 | Carmona | portrait, honours |
-| Charly Alcaraz | portrait, honours |
-| Chema Andrés | portrait, honours |
-| Christos Mouzakitis | portrait, honours |
-| Costinha | portrait, honours |
-| D. Martínez | portrait, honours |
+| Carney Chukwuemeka | portrait, officialOverlay |
+| Casper Tengstedt | portrait, officialOverlay |
 | Dani Díaz | portrait, honours |
-| Dani Raba | portrait, honours |
 | Dani Villahermosa | portrait, honours |
+| Davide Bartesaghi | portrait, officialOverlay |
 | Davinchi | portrait, honours |
 | De Frutos | portrait, honours |
 | De Haas | portrait, honours |
-| Domínguez | portrait, honours |
 | Edu Expósito | portrait, honours |
-| Elias | portrait, honours |
+| Edward Cedeño | portrait, officialOverlay |
+| Emmanuel Biumla | portrait, officialOverlay |
 | Enzo Loiodice | portrait, honours |
 | Ermedin Demirović | portrait, officialOverlay |
-| F. Bernal | portrait, honours |
+| Fabio Chiarodia | portrait, officialOverlay |
+| Faris Moumbagna | portrait, officialOverlay |
 | Félix Correia | portrait, honours |
+| Finn Jeltsch | portrait, officialOverlay |
+| Francesco Camarda | portrait, officialOverlay |
 | Francho Serrano | portrait, honours |
 | Fuentes | portrait, honours |
-| Geovany Quenda | portrait, honours |
-| Gerard Martín | portrait, honours |
-| Giorgi Kochorashvili | portrait, honours |
+| Gabriel Slonina | portrait, officialOverlay |
 | Gorka Carrera | portrait, honours |
 | Guillermo | portrait, honours |
-| Harrison Armstrong | portrait, honours |
-| Honest Ahanor | portrait, honours |
-| I. Córdoba | portrait, honours |
-| Ibai Aguirre | portrait, honours |
-| Iglesias | portrait, honours |
-| Ilyas Chaira | portrait, honours |
-| Iván Azón | portrait, honours |
-| Iván Jaime | portrait, honours |
-| Ivan Medina | portrait, honours |
-| Ivan Provedel | portrait, officialOverlay |
-| Izan | portrait, honours |
 
 ## Club backlog
 
@@ -235,7 +235,7 @@ Generated: 2026-12-09T03:22:30.840Z
 | Boreham Wood | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Bromley | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | CE Manresa | 2 | Primera Catalana | city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Ceuta | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Ceuta | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Club Deportivo Badajoz | 2 | Tercera División | route, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Club NXT | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Club Universidad de Chile | 2 | Chilean Primera División | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -251,7 +251,7 @@ Generated: 2026-12-09T03:22:30.840Z
 | Fredericia | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Gil Vicente | 2 | — | identity, league, country, city, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | HamKam | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Hospitalet | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Hospitalet | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Jong AZ | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Jong Genk | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Jong Volendam | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -259,7 +259,7 @@ Generated: 2026-12-09T03:22:30.840Z
 | Linfield | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | NAC | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | NEC | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
-| New Jersey Wildcats | 2 | USL W-League | city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| New Jersey Wildcats | 2 | USL W-League | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Novara | 2 | Serie D | route, city, honours, squad, legends, guide, stadiumPhoto |
 | Orléans | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Pau | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
@@ -280,13 +280,13 @@ Generated: 2026-12-09T03:22:30.840Z
 | 1. FC Nürnberg (women) | 1 | Fußball-Bayernliga | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | 1. FC Saarbrücken | 1 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | A.C. Renate | 1 | Serie C2 | route, city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| A.C.S.D. Saluzzo | 1 | Serie D | route, city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| A.S.D. Comunale Fontanafredda | 1 | Serie D | route, city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| A.C.S.D. Saluzzo | 1 | Serie D | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| A.S.D. Comunale Fontanafredda | 1 | Serie D | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | A.S.D.C. Verbania | 1 | Serie D | route, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Aarhus Gymnastikforening | 1 | Danish Superliga | route, city, founded, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Åbo IFK | 1 | Kakkonen | route, city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | ABS | 1 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Adelaide United NPL | 1 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Adelaide United NPL | 1 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Agen | 1 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Aigle Noir | 1 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Al Jazira Club | 1 | UAE Pro League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |

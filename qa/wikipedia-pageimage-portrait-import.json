@@ -1,14 +1,9 @@
 {
-  "generatedAt": "2026-12-08T00:05:51.361Z",
-  "missing": 368,
-  "candidates": 26,
-  "added": 3,
+  "generatedAt": "2026-12-09T11:25:29.274Z",
+  "missing": 355,
+  "candidates": 12,
+  "added": 1,
   "rejected": [
-    {
-      "id": "michel-platini",
-      "image": "Michel_Platini_2010_(cropped).jpg",
-      "reason": "licence GFDL 1.2"
-    },
     {
       "id": "facundo-mura",
       "image": "Facundo_Mura.jpg",
@@ -63,61 +58,6 @@
       "id": "charly-alcaraz",
       "image": "Charly_Alcaraz_(cropped).jpg",
       "reason": "source too small or no thumb"
-    },
-    {
-      "id": "yehvann-diouf",
-      "image": "Diouf_asse_sr_2425.png",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "melvin-zinga",
-      "image": "Zinga_asse_sco_2425.png",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "lassine-diarra",
-      "image": "Diarra_asse_ol_2425.png",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "alexi-koum",
-      "image": "Koum_asse_om_2425.png",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "jordan-lefort",
-      "image": "Lefort_asse_sco_2425.png",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "oviedo-jacobo-gonzalez",
-      "image": "Jacobo_González_Rodrigáñez_CES.jpg",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "city-a-abdulkadir-omur",
-      "image": "Abdus_Omur_2017_(cropped).jpg",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "jim-allevinah",
-      "image": "Allevinah_asse_sco_2425.png",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "christian-mawissa",
-      "image": "Mawissa_asse_asm_2425.png",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "lilian-raolisoa",
-      "image": "Raolisoa_asse_sco_2425.png",
-      "reason": "download fetch failed"
-    },
-    {
-      "id": "yassin-belkhdim",
-      "image": "Belkhdim_asse_sco_2425.png",
-      "reason": "download fetch failed"
     }
   ]
 }

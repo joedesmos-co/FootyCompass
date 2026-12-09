@@ -1,0 +1,1480 @@
+{
+  "generatedAt": "2026-12-09T11:21:57.064Z",
+  "policy": "English Wikipedia infobox ground/stadium values only. Suspicious training/youth/unknown labels were rejected. No venue was inferred from city or league.",
+  "missingBefore": 294,
+  "added": 0,
+  "remaining": 466,
+  "addedRows": [],
+  "rejected": [
+    {
+      "clubId": "lask-amateur-oo-infobox",
+      "title": "Modou Kéba Cissé",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lask-infobox",
+      "title": "Modou Kéba Cissé",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "guernsey-infobox",
+      "title": "Alex Scott (footballer, born 2003)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ferencvaros-infobox",
+      "title": "Alex Tóth",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "soroksar-infobox",
+      "title": "Alex Tóth",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "viborg-ff-infobox",
+      "title": "Ellery Balcombe",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gozzano-infobox",
+      "title": "Michael Kayode",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "abs-infobox",
+      "title": "Benjamin Fredrick",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "nasarawa-united-infobox",
+      "title": "Benjamin Fredrick",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "dender-eh-infobox",
+      "title": "Benjamin Fredrick",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sc-freiburg-ii-infobox",
+      "title": "Kevin Schade",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "grazer-ak-infobox",
+      "title": "Mamadou Sangaré",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "tsv-hartberg-infobox",
+      "title": "Mamadou Sangaré",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "weymouth-infobox",
+      "title": "Jaidon Anthony",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "adelaide-united-npl-infobox",
+      "title": "Steven Hall (soccer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "northwood-infobox",
+      "title": "Femi Azeez",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hanwell-town-infobox",
+      "title": "Femi Azeez",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bracknell-town-infobox",
+      "title": "Femi Azeez",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "havant-waterlooville-infobox",
+      "title": "Teddy Sharman-Lowe",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "kendal-town-infobox",
+      "title": "Bobby Thomas (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "young-boys-u21-infobox",
+      "title": "Aurèle Amenda",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sarpsborg-08-infobox",
+      "title": "Victor Torp",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "rennes-ii-infobox",
+      "title": "Loum Tchaouna",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fc-ingolstadt-ii-infobox",
+      "title": "Merlin Röhl",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "desportivo-brasil-infobox",
+      "title": "Kevin (footballer, born 2003)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "goztepe-infobox",
+      "title": "Emersonn",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "trafford-infobox",
+      "title": "Dermot Mee",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "runcorn-linnets-infobox",
+      "title": "Dermot Mee",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "witton-albion-infobox",
+      "title": "Dermot Mee",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "altrincham-infobox",
+      "title": "Dermot Mee",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ballymena-united-infobox",
+      "title": "Trai Hume",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ldu-quito-infobox",
+      "title": "Nilson Angulo",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "maccabi-netanya-infobox",
+      "title": "Jocelin Ta Bi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hapoel-petah-tikva-infobox",
+      "title": "Jocelin Ta Bi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "alzira-b-infobox",
+      "title": "Carlos Espí",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "racing-b-infobox",
+      "title": "Sergio Martínez (Spanish footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "valladolid-b-infobox",
+      "title": "Juan Iglesias",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "logrones-b-infobox",
+      "title": "Juan Iglesias",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "aviles-industrial-infobox",
+      "title": "Miguel Sierra (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pontedera-infobox",
+      "title": "Giovanni Bonfanti",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "atalanta-u23-infobox",
+      "title": "Giovanni Bonfanti",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pisa-was-on-atalanta-squad-in-two-august-2025-games-so-there-are-two-separate-loans-not-the-same-loan-extended-infobox",
+      "title": "Giovanni Bonfanti",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cartagena-b-infobox",
+      "title": "Andrés Rodríguez (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "racing-murcia-infobox",
+      "title": "Andrés Rodríguez (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "yeclano-infobox",
+      "title": "Andrés Rodríguez (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "alcoyano-infobox",
+      "title": "Andrés Rodríguez (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "teruel-infobox",
+      "title": "Andrés Rodríguez (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ceuta-infobox",
+      "title": "Aboubacar Bassinga",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "unionistas-infobox",
+      "title": "Adam Arvelo",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "dinamo-zagreb-ii-infobox",
+      "title": "Justin de Haas",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lokomotiva-zagreb-infobox",
+      "title": "Justin de Haas",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "austria-wien-ii-infobox",
+      "title": "Ifeanyi Ndukwe",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hospitalet-infobox",
+      "title": "Álex Sala",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "olot-infobox",
+      "title": "Josep Cerdà",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "paris-fc-ii-infobox",
+      "title": "Aboubaka Soumahoro",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hamburger-sv-ii-infobox",
+      "title": "Aboubaka Soumahoro",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pontevedra-infobox",
+      "title": "Miguel Román (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "celta-b-infobox",
+      "title": "Miguel Román (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "recreativo-b-infobox",
+      "title": "Davinchi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "recreativo-infobox",
+      "title": "Davinchi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "dynamo-2-moscow-infobox",
+      "title": "Saba Sazonov",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "river-plate-infobox",
+      "title": "Sebastián Boselli",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "alcobendas-infobox",
+      "title": "Óscar Valentín",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ibiza-infobox",
+      "title": "Iván Morante",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "munkach-mukachevo-infobox",
+      "title": "Oleksandr Pyshchur (footballer, born 2005)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "puskas-akademia-ii-infobox",
+      "title": "Oleksandr Pyshchur (footballer, born 2005)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "kisvarda-u19-infobox",
+      "title": "Oleksandr Pyshchur (footballer, born 2005)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gyirmot-infobox",
+      "title": "Oleksandr Pyshchur (footballer, born 2005)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gyor-infobox",
+      "title": "Oleksandr Pyshchur (footballer, born 2005)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "envigado-infobox",
+      "title": "Yáser Asprilla",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "costa-brava-b-infobox",
+      "title": "Izan González",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cornella-infobox",
+      "title": "Izan González",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "l-escala-infobox",
+      "title": "Izan González",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "europa-infobox",
+      "title": "Izan González",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "betis-b-infobox",
+      "title": "Álvaro Valles",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gerena-infobox",
+      "title": "Álvaro Valles",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "junior-infobox",
+      "title": "Nelson Deossa",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pachuca-infobox",
+      "title": "Nelson Deossa",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "mfk-vyskov",
+      "title": "Antonín Kinský (footballer, born 2003)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fk-pardubice",
+      "title": "Antonín Kinský (footballer, born 2003)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "st-patrick-s-athletic-infobox",
+      "title": "Vítězslav Jaroš",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "braga-b-infobox",
+      "title": "Lukáš Horníček",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "dnipro-1-infobox",
+      "title": "Yehor Yarmolyuk",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "jong-sparta-infobox",
+      "title": "Emmanuel Emegha",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "antwerp-infobox",
+      "title": "Emmanuel Emegha",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "rudar-velenje-infobox",
+      "title": "Jaka Bijol",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hertha-bsc-ii-infobox",
+      "title": "Luca Netz",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "borussia-monchengladbach-ii-infobox",
+      "title": "Luca Netz",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cukaricki-infobox",
+      "title": "Đorđe Petrović (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "imt-infobox",
+      "title": "Đorđe Petrović (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "new-england-revolution-ii-do-not-remove-was-an-appearance-in-a-professional-league-infobox",
+      "title": "Đorđe Petrović (footballer)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "chester-infobox",
+      "title": "Oli McBurnie",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "strasbourg-ii-infobox",
+      "title": "Abdoul Ouattara",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "juventus-u23-infobox",
+      "title": "Félix Correia",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cadiz-infobox",
+      "title": "Pelayo Fernández",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "poitiers-infobox",
+      "title": "Nicolas Pépé",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "angers-ii-infobox",
+      "title": "Nicolas Pépé",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "luzern-ii-infobox",
+      "title": "Rubén Vargas",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "maspalomas-infobox",
+      "title": "Job Ochieng",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cabecense-infobox",
+      "title": "Luis Rioja",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "marbella-infobox",
+      "title": "Luis Rioja",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "alhama-infobox",
+      "title": "Adrián Fuentes",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lorca-b-infobox",
+      "title": "Adrián Fuentes",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "istra-1961-infobox",
+      "title": "Adrián Fuentes",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lugo-infobox",
+      "title": "Adrián Fuentes",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "tarazona-infobox",
+      "title": "Adrián Fuentes",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "moralo-b-infobox",
+      "title": "Christantus Uche",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "moralo-infobox",
+      "title": "Christantus Uche",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cieza-infobox",
+      "title": "Isi Palazón",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "murcia-b-infobox",
+      "title": "Isi Palazón",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "deportivo-b-infobox",
+      "title": "Mujaid Sadick",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "deportivo-la-coruna-infobox",
+      "title": "Mujaid Sadick",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "conquense-infobox",
+      "title": "Sergi Puig",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sestao-river-infobox",
+      "title": "Sergi Puig",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bayern-munich-ii-infobox",
+      "title": "Jannis Bärtl",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "1-fc-koln-ii-infobox",
+      "title": "Jonas Urbig",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "jahn-regensburg-infobox",
+      "title": "Jonas Urbig",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gambinos-stars-infobox",
+      "title": "Bara Sapoko Ndiaye",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hannover-96-ii-infobox",
+      "title": "Waldemar Anton",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "borussia-dortmund-ii-infobox",
+      "title": "Filippo Mane",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "vfb-stuttgart-ii-infobox",
+      "title": "Marius Funk",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "greuther-furth-ii-infobox",
+      "title": "Marius Funk",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "tsg-hoffenheim-ii-infobox",
+      "title": "Stefan Drljača",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "luzern-u21-infobox",
+      "title": "Luca Jaquez",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "st-gallen-ii-infobox",
+      "title": "Leonidas Stergiou",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "viktoria-plzen-b-infobox",
+      "title": "Robin Hranáč",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "liptovsky-mikulas-infobox",
+      "title": "Robin Hranáč",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pardubice-infobox",
+      "title": "Robin Hranáč",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "amiens-ii-infobox",
+      "title": "Valentin Gendrey",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "basel-u21-infobox",
+      "title": "Albian Hajdari",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lugano-infobox",
+      "title": "Albian Hajdari",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sc-paderborn-ii-infobox",
+      "title": "Luis Engelns",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "excelsior-infobox",
+      "title": "Wouter Burger",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "vfl-bochum-ii-infobox",
+      "title": "Cajetan Lenz",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "talleres-infobox",
+      "title": "Facundo Medina",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "le-havre-ii-infobox",
+      "title": "Loïc Badé",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "union-sg-infobox",
+      "title": "Victor Boniface",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "eintracht-frankfurt-ii-infobox",
+      "title": "Kauã Santos",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sv-19-straelen-infobox",
+      "title": "Jeremiaha Maluze",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "mulheimer-fc-97-infobox",
+      "title": "Jeremiaha Maluze",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fc-rot-wei-erfurt-infobox",
+      "title": "Jeremiaha Maluze",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "rot-weiss-frankfurt-infobox",
+      "title": "Younes Ebnoutalib",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fc-gie-en-infobox",
+      "title": "Younes Ebnoutalib",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "wolfsberger-infobox",
+      "title": "Jessic Ngankam",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "1-fc-nurnberg-ii-infobox",
+      "title": "Daniel Batz",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "1-fc-saarbrucken-infobox",
+      "title": "Daniel Batz",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "werder-bremen-ii-infobox",
+      "title": "Fabio Chiarodia",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "vitesse-ii-infobox",
+      "title": "Kevin Diks",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sint-truiden-infobox",
+      "title": "Daiki Hashioka",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gent-infobox",
+      "title": "Daiki Hashioka",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "1-fc-kaiserslautern-ii-infobox",
+      "title": "Kevin Stöger",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "erzgebirge-aue-infobox",
+      "title": "Nicolas Kühn",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "1899-hoffenheim-ii-infobox",
+      "title": "Robin Hack",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "machida-zelvia-infobox",
+      "title": "Zento Uno",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "shimizu-s-pulse-infobox",
+      "title": "Zento Uno",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hammarby-if-infobox",
+      "title": "Isac Lidberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "enskede-ik-infobox",
+      "title": "Isac Lidberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "atvidabergs-ff-infobox",
+      "title": "Isac Lidberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "start-infobox",
+      "title": "Isac Lidberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "jerv-infobox",
+      "title": "Isac Lidberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gefle-infobox",
+      "title": "Isac Lidberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "go-ahead-eagles-infobox",
+      "title": "Isac Lidberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "viktoria-aschaffenburg-infobox",
+      "title": "Markus Kolke",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "wehen-wiesbaden-ii-infobox",
+      "title": "Markus Kolke",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "birmingham-legion-infobox",
+      "title": "Ramiz Hamouda",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "brabrand-infobox",
+      "title": "Jens Stage",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "jong-groningen-infobox",
+      "title": "Ludovit Reis",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gornik-zabrze-ii-infobox",
+      "title": "Dariusz Stalmach",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "1-fc-magdeburg-infobox",
+      "title": "Dariusz Stalmach",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "1-fc-magdeburg-ii-infobox",
+      "title": "Dariusz Stalmach",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sochaux-ii-infobox",
+      "title": "Skelly Alvero",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lyon-ii-infobox",
+      "title": "Skelly Alvero",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "holstein-kiel-ii-infobox",
+      "title": "Justin Njinmah",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sc-pfarrwerfen-infobox",
+      "title": "Marco Grüll",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "tsv-st-johann-infobox",
+      "title": "Marco Grüll",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ob-infobox",
+      "title": "Hasan Kuruçay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "n-stved-infobox",
+      "title": "Hasan Kuruçay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "anadolu-selcukspor-infobox",
+      "title": "Hasan Kuruçay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "marienlyst-infobox",
+      "title": "Hasan Kuruçay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "floro-infobox",
+      "title": "Hasan Kuruçay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "strommen-infobox",
+      "title": "Hasan Kuruçay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "oh-leuven-infobox",
+      "title": "Hasan Kuruçay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "rot-weiss-essen-infobox",
+      "title": "Timo Becker",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "schalke-04-ii-infobox",
+      "title": "Timo Becker",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sigma-olomouc-infobox",
+      "title": "Tomáš Kalas",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "vfl-wolfsburg-ii-infobox",
+      "title": "Anton Donkor",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hansa-rostock-ii-infobox",
+      "title": "Anton Donkor",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "carl-zeiss-jena-infobox",
+      "title": "Anton Donkor",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sc-verl-infobox",
+      "title": "Ron Schallenberg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sanfrecce-hiroshima-infobox",
+      "title": "Satoshi Tanaka",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sportfreunde-siegen-infobox",
+      "title": "Soufiane El-Faouzi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fortuna-dusseldorf-ii-infobox",
+      "title": "Soufiane El-Faouzi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lorient-b-infobox",
+      "title": "Adil Aouchiche",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "nocerina-infobox",
+      "title": "Pietro Terracciano",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "milazzo-infobox",
+      "title": "Pietro Terracciano",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "catania-infobox",
+      "title": "Pietro Terracciano",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "avellino-infobox",
+      "title": "Pietro Terracciano",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "troyes-ii-infobox",
+      "title": "Sankhoun Diawara",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lucchese-infobox",
+      "title": "Matteo Gabbia",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "catanzaro-infobox",
+      "title": "Alphadjo Cisse",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "chievo-infobox",
+      "title": "Ivan Provedel",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pro-vercelli-infobox",
+      "title": "Ivan Provedel",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "juve-stabia-infobox",
+      "title": "Ivan Provedel",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "chateauroux-ii-infobox",
+      "title": "Ange-Yoan Bonny",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "grasshoppers-ii-infobox",
+      "title": "Ulisses Garcia",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "grasshoppers-infobox",
+      "title": "Ulisses Garcia",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "young-boys-ii-infobox",
+      "title": "Ulisses Garcia",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "botev-plovdiv-ii-infobox",
+      "title": "Tochukwu Nnadi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "botev-plovdiv-infobox",
+      "title": "Tochukwu Nnadi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "marseille-ii-infobox",
+      "title": "Nouhoum Kamissoko",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "nice-ii-infobox",
+      "title": "Neal Maupay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "saint-etienne-ii-infobox",
+      "title": "Neal Maupay",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bethlehem-steel-infobox",
+      "title": "Faris Moumbagna",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "kristiansund-infobox",
+      "title": "Faris Moumbagna",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sonderjyske-infobox",
+      "title": "Faris Moumbagna",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "reims-ii-infobox",
+      "title": "Nicolas Lemaître",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "quevilly-rouen-infobox",
+      "title": "Nicolas Lemaître",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "toulouse-ii-infobox",
+      "title": "Anthony Rouault",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "evian-infobox",
+      "title": "Adrien Thomasson",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "evian-ii-infobox",
+      "title": "Adrien Thomasson",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "vannes-infobox",
+      "title": "Adrien Thomasson",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "laval-infobox",
+      "title": "Mahdi Camara",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "nancy-b-infobox",
+      "title": "Arnaud Nordin",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "alt-nordu-infobox",
+      "title": "Berke Özer",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fenerbahce-infobox",
+      "title": "Berke Özer",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "portimonense-infobox",
+      "title": "Berke Özer",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "eyupspor-infobox",
+      "title": "Berke Özer",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "umraniyespor-infobox",
+      "title": "Berke Özer",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pec-zwolle-infobox",
+      "title": "Calvin Verdonk",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "nec-infobox",
+      "title": "Calvin Verdonk",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lille-ii-infobox",
+      "title": "Isaac Cossier",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ia-infobox",
+      "title": "Hákon Haraldsson",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "valerenga-infobox",
+      "title": "Osame Sahraoui",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "mechelen-infobox",
+      "title": "Ngal'ayel Mukau",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "de-graafschap-infobox",
+      "title": "Başar Önal",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bordeaux-b-infobox",
+      "title": "Dilane Bakwa",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "as-far-infobox",
+      "title": "Hamza Igamane",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "jedinstvo-ub-infobox",
+      "title": "Justin Bengui",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lakika-fc-infobox",
+      "title": "Lassine Diarra",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "chateauroux-b-infobox",
+      "title": "Lassine Diarra",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "neuchatel-xamax-infobox",
+      "title": "Zachary Athekame",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "wacker-innsbruck-ii-infobox",
+      "title": "Felix Bacher",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "wacker-innsbruck-infobox",
+      "title": "Felix Bacher",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "wsg-tirol-infobox",
+      "title": "Felix Bacher",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "casa-pia-infobox",
+      "title": "Ruben Kluivert",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "charleroi-infobox",
+      "title": "Clinton Mata",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "dunkerque-infobox",
+      "title": "Mathys Niflore",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "paris-13-atletico-infobox",
+      "title": "Ismaïl Diallo",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "hajduk-split-infobox",
+      "title": "Niko Sigur",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "independiente-infobox",
+      "title": "Santiago Hidalgo",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "viggbyholms-ik-infobox",
+      "title": "Sion Oppong",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fc-stockholm-infobox",
+      "title": "Sion Oppong",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "smouha-infobox",
+      "title": "Mohamed Abdelmonem",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "future-infobox",
+      "title": "Mohamed Abdelmonem",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "aigle-noir-infobox",
+      "title": "Youssouf Ndayishimiye",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "yeni-malatyaspor-infobox",
+      "title": "Youssouf Ndayishimiye",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ajaccio-b-infobox",
+      "title": "Laurent Abergel",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "clermont-ii-infobox",
+      "title": "Alidu Seidu",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "jmg-academy-infobox",
+      "title": "Salis Abdul Samed",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "montpellier-ii-infobox",
+      "title": "Elye Wahi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "skene-if-infobox",
+      "title": "Isak Jansson",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "kalmar-ff-infobox",
+      "title": "Isak Jansson",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "racing-ch-infobox",
+      "title": "Carlens Arcus",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "club-sportif-saint-louis-infobox",
+      "title": "Carlens Arcus",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "troyes-b-infobox",
+      "title": "Carlens Arcus",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "saint-priest-infobox",
+      "title": "Joseph Kalulu",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pau-b-infobox",
+      "title": "Joseph Kalulu",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pau-infobox",
+      "title": "Joseph Kalulu",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "amiens-b-infobox",
+      "title": "Jordan Lefort",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "us-quevilly-infobox",
+      "title": "Jordan Lefort",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "fc-mantois-infobox",
+      "title": "Yassin Belkhdim",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lens-ii-infobox",
+      "title": "Anthony Bermont",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "etoile-carouge-infobox",
+      "title": "Usman Simbakoli",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "agen-infobox",
+      "title": "Jim Allevinah",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "marmande-infobox",
+      "title": "Jim Allevinah",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bayonne-infobox",
+      "title": "Jim Allevinah",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "le-puy-infobox",
+      "title": "Jim Allevinah",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "kas-mpasa-infobox",
+      "title": "Jim Allevinah",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "generation-foot-infobox",
+      "title": "Lamine Camara",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "rkc-waalwijk-infobox",
+      "title": "Mika Biereth",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "albissola-infobox",
+      "title": "Andrea Cambiaso",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "savona-infobox",
+      "title": "Andrea Cambiaso",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "alessandria-infobox",
+      "title": "Andrea Cambiaso",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "l-d-u-quito-infobox",
+      "title": "Óscar Zambrano",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "nk-maribor-infobox",
+      "title": "Óscar Zambrano",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "ik-oddevold-infobox",
+      "title": "Elliot Stroud",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "mjallby-aif-infobox",
+      "title": "Elliot Stroud",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "radcliffe-borough-infobox",
+      "title": "Matt Crooks",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "caykur-rizespor-infobox",
+      "title": "Abdülkadir Ömür",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cheshunt-infobox",
+      "title": "Sorba Thomas",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "mc-oran-infobox",
+      "title": "Mohamed Belloumi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "farense-infobox",
+      "title": "Mohamed Belloumi",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sochaux-b-infobox",
+      "title": "Robinio Vaz",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "villanovense-infobox",
+      "title": "Jacobo González",
+      "reason": "No infobox ground/stadium value"
+    }
+  ]
+}

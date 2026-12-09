@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T03:20:02.184Z",
+  "generatedAt": "2026-12-09T13:57:29.142Z",
   "stats": {
     "players": 1622,
-    "clubs": 777,
+    "clubs": 792,
     "allClubs": 1393,
     "leagues": 12,
     "spells": 6636
@@ -1114,7 +1114,7 @@
       "href": "/learn/club-guides/barcelona"
     }
   },
-  "guideCount": 177,
+  "guideCount": 178,
   "historyCount": 6,
   "beginnerCount": 8,
   "highlights": [
@@ -2805,7 +2805,7 @@
       "name": "Al-Nassr",
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
-      "hasGuide": false,
+      "hasGuide": true,
       "legendName": "Cristiano Ronaldo"
     },
     {
@@ -5633,6 +5633,14 @@
       "legendName": null
     },
     {
+      "id": "c-d-mafra",
+      "name": "C.D. Mafra",
+      "leagueName": "Segunda Divisão",
+      "country": "Portugal",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "c-d-santa-clara",
       "name": "C.D. Santa Clara",
       "leagueName": "Primeira Liga",
@@ -5681,6 +5689,22 @@
       "legendName": null
     },
     {
+      "id": "lagun-onak",
+      "name": "CD Lagun Onak",
+      "leagueName": "Tercera División",
+      "country": "Spain",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "manacor",
+      "name": "CD Manacor",
+      "leagueName": "Segunda División B",
+      "country": "Spain",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "ce-lhospitalet",
       "name": "CE L'Hospitalet",
       "leagueName": "Tercera División",
@@ -5701,6 +5725,14 @@
       "name": "Centro Atlético Fénix",
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "peralada",
+      "name": "CF Peralada",
+      "leagueName": "Tercera División",
+      "country": "Spain",
       "hasGuide": false,
       "legendName": null
     },
@@ -6233,6 +6265,14 @@
       "legendName": null
     },
     {
+      "id": "gnk-dinamo-zagreb-academy",
+      "name": "GNK Dinamo Zagreb Academy",
+      "leagueName": "Prva nogometna liga",
+      "country": "Croatia",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "godoy-cruz-antonio-tomba",
       "name": "Godoy Cruz Antonio Tomba",
       "leagueName": "Argentine Primera División",
@@ -6285,6 +6325,14 @@
       "name": "Győri ETO",
       "leagueName": "Nemzeti Bajnokság I",
       "country": "Hungary",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "halmstads",
+      "name": "Halmstads BK",
+      "leagueName": "Superettan",
+      "country": "Sweden",
       "hasGuide": false,
       "legendName": null
     },
@@ -6469,6 +6517,14 @@
       "name": "Kitchee SC",
       "leagueName": "Hong Kong Premier League",
       "country": "Hong Kong",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "kkpk-medyk-konin",
+      "name": "KKPK Medyk Konin",
+      "leagueName": "Ekstraliga Kobiet",
+      "country": "Poland",
       "hasGuide": false,
       "legendName": null
     },
@@ -6697,6 +6753,22 @@
       "legendName": null
     },
     {
+      "id": "ontinyent",
+      "name": "Ontinyent",
+      "leagueName": "Segunda División B",
+      "country": "Spain",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "orange-county-blue-star",
+      "name": "Orange County Blue Star",
+      "leagueName": "USL League Two",
+      "country": "United States",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "oxford-united",
       "name": "Oxford United",
       "leagueName": "EFL League One",
@@ -6825,6 +6897,14 @@
       "legendName": null
     },
     {
+      "id": "queensland-lions",
+      "name": "Queensland Lions",
+      "leagueName": "Brisbane Premier League",
+      "country": "Australia",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "queretaro",
       "name": "Querétaro",
       "leagueName": "Liga MX",
@@ -6853,6 +6933,14 @@
       "name": "Racing Club de Montevideo",
       "leagueName": "Uruguayan Primera División",
       "country": "Uruguay",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "rayo-cantabria",
+      "name": "Rayo Cantabria",
+      "leagueName": "Segunda División B",
+      "country": "Spain",
       "hasGuide": false,
       "legendName": null
     },
@@ -6972,6 +7060,14 @@
       "id": "cambuur",
       "name": "SC Cambuur",
       "leagueName": "Eerste Divisie",
+      "country": "Netherlands",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "heerenveen-vrouwen",
+      "name": "SC Heerenveen Vrouwen",
+      "leagueName": "Vrouwen Eredivisie",
       "country": "Netherlands",
       "hasGuide": false,
       "legendName": null
@@ -7201,6 +7297,14 @@
       "legendName": null
     },
     {
+      "id": "tsv-hartberg-infobox",
+      "name": "TSV Hartberg",
+      "leagueName": null,
+      "country": null,
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "u-d-leiria",
       "name": "U.D. Leiria",
       "leagueName": "Segunda Divisão",
@@ -7213,6 +7317,14 @@
       "name": "U.S. Avellino 1912",
       "leagueName": "Serie C1",
       "country": "Italy",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "ue-cornella",
+      "name": "UE Cornellá",
+      "leagueName": "Tercera División",
+      "country": "Spain",
       "hasGuide": false,
       "legendName": null
     },
@@ -7357,6 +7469,14 @@
       "name": "York City",
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "znicz-pruszkow",
+      "name": "Znicz Pruszków",
+      "leagueName": "II liga",
+      "country": "Poland",
       "hasGuide": false,
       "legendName": null
     }

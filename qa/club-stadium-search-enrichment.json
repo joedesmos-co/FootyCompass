@@ -1,0 +1,770 @@
+{
+  "generatedAt": "2026-12-09T11:24:03.716Z",
+  "policy": "English Wikipedia club-page infobox ground/stadium values only, matched to the club name. No venue inferred from city or league.",
+  "checked": 140,
+  "added": 80,
+  "remaining": 386,
+  "addedRows": [
+    {
+      "clubId": "magicjack",
+      "clubName": "magicJack",
+      "stadium": "FAU Soccer Field",
+      "page": "MagicJack (WPS)"
+    },
+    {
+      "clubId": "atletico-levante",
+      "clubName": "Atlético Levante",
+      "stadium": "Ciudad Deportiva, Buñol, Valencia, Spain",
+      "page": "Atlético Levante UD"
+    },
+    {
+      "clubId": "rustavi",
+      "clubName": "FC Rustavi",
+      "stadium": "Poladi Stadium<br>Rustavi, Georgia",
+      "page": "FC Metalurgi Rustavi"
+    },
+    {
+      "clubId": "new-jersey-wildcats",
+      "clubName": "New Jersey Wildcats",
+      "stadium": "Woodbridge High School (New Jersey)",
+      "page": "New Jersey Wildcats"
+    },
+    {
+      "clubId": "sd-beasain",
+      "clubName": "SD Beasain",
+      "stadium": "Loinaz",
+      "page": "SD Beasain"
+    },
+    {
+      "clubId": "horsens",
+      "clubName": "FC Horsens",
+      "stadium": "Hybel Arena Horsens,<br>Horsens",
+      "page": "AC Horsens"
+    },
+    {
+      "clubId": "rsc-internacional",
+      "clubName": "RSC Internacional",
+      "stadium": "Ciudad Real Madrid",
+      "page": "RSC Internacional FC"
+    },
+    {
+      "clubId": "wealdstone",
+      "clubName": "Wealdstone",
+      "stadium": "Grosvenor Vale",
+      "page": "Wealdstone F.C."
+    },
+    {
+      "clubId": "ceuta-infobox",
+      "clubName": "Ceuta",
+      "stadium": "Alfonso Murube,<br> Ceuta, Spain",
+      "page": "AD Ceuta"
+    },
+    {
+      "clubId": "hospitalet-infobox",
+      "clubName": "Hospitalet",
+      "stadium": "Municipal de L'Hospitalet, L'Hospitalet,<br/> Catalonia, Spain",
+      "page": "CE L'Hospitalet"
+    },
+    {
+      "clubId": "dynamo-2-moscow-infobox",
+      "clubName": "Dynamo-2 Moscow",
+      "stadium": "Olimpiyskiy National Sports Complex<br />Valeriy Lobanovskyi Dynamo Stadium",
+      "page": "FC Dynamo Kyiv"
+    },
+    {
+      "clubId": "znicz-pruszkow",
+      "clubName": "Znicz Pruszków",
+      "stadium": "Stadion Znicza Pruszków",
+      "page": "Znicz Pruszków"
+    },
+    {
+      "clubId": "tsv-1861-nordlingen",
+      "clubName": "TSV 1861 Nördlingen",
+      "stadium": "Gerd-Müller-Stadion",
+      "page": "TSV 1861 Nördlingen"
+    },
+    {
+      "clubId": "u-i-tomar",
+      "clubName": "U.F.C.I. Tomar",
+      "stadium": "Estádio Municipal de Tomar, Tomar",
+      "page": "U.F.C.I. Tomar"
+    },
+    {
+      "clubId": "pedrabranca-futebol-clube",
+      "clubName": "Pedrabranca Futebol Clube",
+      "stadium": "Estádio Morada dos Quero-Queros, Alvorada, Rio Grande do Sul state, Brazil",
+      "page": "Pedrabranca Futebol Clube"
+    },
+    {
+      "clubId": "tobermore-united",
+      "clubName": "Tobermore United",
+      "stadium": "Fortwilliam Park, Tobermore",
+      "page": "Tobermore United F.C."
+    },
+    {
+      "clubId": "dunstable-town",
+      "clubName": "Dunstable Town",
+      "stadium": "Creasey Park, Dunstable",
+      "page": "Dunstable Town F.C."
+    },
+    {
+      "clubId": "jewish-guild",
+      "clubName": "Jewish Guild",
+      "stadium": "| capacity =",
+      "page": "Jewish Guild"
+    },
+    {
+      "clubId": "queensland-lions",
+      "clubName": "Queensland Lions",
+      "stadium": "Lions Stadium",
+      "page": "Queensland Lions FC"
+    },
+    {
+      "clubId": "san-jose-earthquakes",
+      "clubName": "San Jose Earthquakes (NASL)",
+      "stadium": "PayPal Park<br />San Jose, California",
+      "page": "San Jose Earthquakes"
+    },
+    {
+      "clubId": "kjobenhavns-boldklub",
+      "clubName": "Kjøbenhavns Boldklub",
+      "stadium": "Frederiksberg I P Opvisning,<br />Copenhagen",
+      "page": "Kjøbenhavns Boldklub"
+    },
+    {
+      "clubId": "hogaborgs",
+      "clubName": "Högaborgs BK",
+      "stadium": "Harlyckans IP<br />Helsingborg <br /> Sweden",
+      "page": "Högaborgs BK"
+    },
+    {
+      "clubId": "brandsen",
+      "clubName": "Brandsen",
+      "stadium": "'Francisco Antonio \"Pancho\" Varallo' Stadium",
+      "page": "Asociación Coronel Brandsen"
+    },
+    {
+      "clubId": "kkpk-medyk-konin",
+      "clubName": "KKPK Medyk Konin",
+      "stadium": "Stadion im. Złotej Jedenastki Kazimierza Górskiego w Koninie",
+      "page": "KKPK Medyk Konin"
+    },
+    {
+      "clubId": "al-diriyah-club",
+      "clubName": "Al-Diriyah Club",
+      "stadium": "Al-Awwal Park",
+      "page": "Diriyah Club"
+    },
+    {
+      "clubId": "orange-county-blue-star",
+      "clubName": "Orange County Blue Star",
+      "stadium": "Eagle Stadium<br />Irvine, California",
+      "page": "Orange County Blue Star"
+    },
+    {
+      "clubId": "vv-noordwijk",
+      "clubName": "VV Noordwijk",
+      "stadium": "Sportpark Duinwetering<br />Noordwijk",
+      "page": "VV Noordwijk"
+    },
+    {
+      "clubId": "west-coast",
+      "clubName": "West Coast",
+      "stadium": "AFL: Optus Stadium (61,266)<br />AFLW/WAFL: Mineral Resources Park (6,500)",
+      "page": "West Coast Eagles"
+    },
+    {
+      "clubId": "atletico-dallas",
+      "clubName": "Atlético Dallas",
+      "stadium": "Cotton Bowl",
+      "page": "Atlético Dallas"
+    },
+    {
+      "clubId": "heerenveen-vrouwen",
+      "clubName": "SC Heerenveen Vrouwen",
+      "stadium": "Abe Lenstra Stadion",
+      "page": "SC Heerenveen"
+    },
+    {
+      "clubId": "ardoi-fe",
+      "clubName": "CF Ardoi FE",
+      "stadium": "El Pinar II,<br>Zizur Mayor, Navarre, Spain",
+      "page": "CF Ardoi FE"
+    },
+    {
+      "clubId": "beti-kozkor-ke",
+      "clubName": "Beti Kozkor KE",
+      "stadium": "Plazaola, Lekunberri,<br>Navarre, Spain",
+      "page": "Beti Kozkor KE"
+    },
+    {
+      "clubId": "floridsdorfer",
+      "clubName": "Floridsdorfer AC",
+      "stadium": "FAC-Platz",
+      "page": "Floridsdorfer AC"
+    },
+    {
+      "clubId": "ssv-jeddeloh",
+      "clubName": "SSV Jeddeloh",
+      "stadium": "HASKAMP-Arena",
+      "page": "SSV Jeddeloh"
+    },
+    {
+      "clubId": "roda",
+      "clubName": "CD Roda",
+      "stadium": "Ciutat Esportiva Pamesa Ceràmica, Villarreal,<br>Valencian Community, Spain",
+      "page": "CD Roda"
+    },
+    {
+      "clubId": "jura-sud-foot",
+      "clubName": "Jura Sud Foot",
+      "stadium": "Stade Municipal de Moirans",
+      "page": "Jura Sud Foot"
+    },
+    {
+      "clubId": "torre-levante",
+      "clubName": "CF Torre Levante",
+      "stadium": "Municipal de Orriols,<br> Valencia, Spain",
+      "page": "CF Torre Levante"
+    },
+    {
+      "clubId": "gnk-dinamo-zagreb-academy",
+      "clubName": "GNK Dinamo Zagreb Academy",
+      "stadium": "Hitrec-Kacian",
+      "page": "GNK Dinamo Zagreb Academy"
+    },
+    {
+      "clubId": "skiljebo",
+      "clubName": "Skiljebo SK",
+      "stadium": "Hamre IP<br />Västerås <br /> Sweden",
+      "page": "Skiljebo SK"
+    },
+    {
+      "clubId": "s-d-saluzzo",
+      "clubName": "A.C.S.D. Saluzzo",
+      "stadium": "Stadio Amedeo Damiano,<br/>Saluzzo, Italy",
+      "page": "ACSD Saluzzo"
+    },
+    {
+      "clubId": "rfc-seraing",
+      "clubName": "RFC Seraing",
+      "stadium": "Stade du Pairay, Seraing",
+      "page": "R.F.C. Seraing (1904)"
+    },
+    {
+      "clubId": "peralada",
+      "clubName": "CF Peralada",
+      "stadium": "Municipal, Peralada,<br/> Catalonia, Spain",
+      "page": "CF Peralada"
+    },
+    {
+      "clubId": "touring-kirol-elkartea",
+      "clubName": "Touring Kirol Elkartea",
+      "stadium": "Campo de Fútbol de Fandería",
+      "page": "Touring KE"
+    },
+    {
+      "clubId": "d-comunale-fontanafredda",
+      "clubName": "A.S.D. Comunale Fontanafredda",
+      "stadium": "Stadio Omero Tognon,<br/>Fontanafredda, Italy",
+      "page": "ASD Comunale Fontanafredda"
+    },
+    {
+      "clubId": "g-d-u-ericeirense",
+      "clubName": "G.D.U. Ericeirense",
+      "stadium": "Campo Henrique Tomás Frade",
+      "page": "G.D.U. Ericeirense"
+    },
+    {
+      "clubId": "cs-st-hubert",
+      "clubName": "CS St-Hubert",
+      "stadium": "Centre Sportif Roseanne-Laflamme",
+      "page": "CS St-Hubert"
+    },
+    {
+      "clubId": "nk-neretvanac-opuzen",
+      "clubName": "NK Neretvanac Opuzen",
+      "stadium": "Stadion Podvornica, Opuzen, Croatia",
+      "page": "NK Neretvanac Opuzen"
+    },
+    {
+      "clubId": "c-d-mafra",
+      "clubName": "C.D. Mafra",
+      "stadium": "Estádio Municipal de Mafra, Mafra",
+      "page": "C.D. Mafra"
+    },
+    {
+      "clubId": "rayo-cantabria",
+      "clubName": "Rayo Cantabria",
+      "stadium": "Campo Municipal Mies de Cozada, Santander,<br/> Cantabria, Spain",
+      "page": "Deportivo Rayo Cantabria"
+    },
+    {
+      "clubId": "eintracht-05-trier",
+      "clubName": "SV Eintracht 05 Trier",
+      "stadium": "Moselstadion",
+      "page": "SV Eintracht Trier 05"
+    },
+    {
+      "clubId": "sigma",
+      "clubName": "Sigma",
+      "stadium": "Andrův stadion, Olomouc",
+      "page": "SK Sigma Olomouc"
+    },
+    {
+      "clubId": "minnesota-united-2",
+      "clubName": "Minnesota United FC 2",
+      "stadium": "Allianz Field<br>Saint Paul, Minnesota",
+      "page": "Minnesota United FC"
+    },
+    {
+      "clubId": "lagun-onak",
+      "clubName": "CD Lagun Onak",
+      "stadium": "Garmendipe, Azpeitia,<br> Basque Country, Spain",
+      "page": "CD Lagun Onak"
+    },
+    {
+      "clubId": "karacabey-belediyespor",
+      "clubName": "Karacabey Belediyespor",
+      "stadium": "Mustafa Fehmi Gerçeker, Karacabey",
+      "page": "Karacabey Belediyespor"
+    },
+    {
+      "clubId": "grays-athletic",
+      "clubName": "Grays Athletic",
+      "stadium": "Chadfields, Tilbury",
+      "page": "Grays Athletic F.C."
+    },
+    {
+      "clubId": "woodford-town",
+      "clubName": "Woodford Town",
+      "stadium": "Snakes Lane",
+      "page": "Woodford Town F.C. (1937)"
+    },
+    {
+      "clubId": "halmstads",
+      "clubName": "Halmstads BK",
+      "stadium": "Örjans Vall, Halmstad",
+      "page": "Halmstads BK"
+    },
+    {
+      "clubId": "ifk-berga",
+      "clubName": "IFK Berga",
+      "stadium": "Bergaviks IP<br />Kalmar <br /> Sweden",
+      "page": "IFK Berga"
+    },
+    {
+      "clubId": "baztan",
+      "clubName": "CD Baztán",
+      "stadium": "Giltxaurdi",
+      "page": "CD Baztán"
+    },
+    {
+      "clubId": "ontinyent",
+      "clubName": "Ontinyent",
+      "stadium": "El Clariano, Ontinyent,<br> Valencia, Spain",
+      "page": "Ontinyent CF"
+    },
+    {
+      "clubId": "ecija-balompie",
+      "clubName": "Écija Balompié",
+      "stadium": "San Pablo, Écija,<br> Andalusia, Spain",
+      "page": "Écija Balompié"
+    },
+    {
+      "clubId": "stade-lausanne-ouchy",
+      "clubName": "FC Stade Lausanne-Ouchy",
+      "stadium": "Stade Olympique de la Pontaise",
+      "page": "FC Stade Lausanne Ouchy"
+    },
+    {
+      "clubId": "orgryte-is-fotboll",
+      "clubName": "Örgryte IS Fotboll",
+      "stadium": "Gamla Ullevi,<br />Gothenburg",
+      "page": "Örgryte IS"
+    },
+    {
+      "clubId": "rco-agde",
+      "clubName": "RCO Agde",
+      "stadium": "Stade Louis Sanguin",
+      "page": "RCO Agde"
+    },
+    {
+      "clubId": "manacor",
+      "clubName": "CD Manacor",
+      "stadium": "Na Capellera, Manacor<br>Balearic Islands, Spain",
+      "page": "CE Manacor"
+    },
+    {
+      "clubId": "cda-navalcarnero",
+      "clubName": "CDA Navalcarnero",
+      "stadium": "Mariano González,<br>Navalcarnero, Madrid,<br>Spain",
+      "page": "CDA Navalcarnero"
+    },
+    {
+      "clubId": "ue-cornella",
+      "clubName": "UE Cornellá",
+      "stadium": "Camp Municipal de Cornellà",
+      "page": "UE Cornellà"
+    },
+    {
+      "clubId": "lask-amateur-oo-infobox",
+      "clubName": "LASK Amateur OÖ",
+      "stadium": "Raiffeisen Arena",
+      "page": "LASK"
+    },
+    {
+      "clubId": "ferencvaros-infobox",
+      "clubName": "Ferencváros",
+      "stadium": "Ferencváros Stadion",
+      "page": "Ferencvárosi TC"
+    },
+    {
+      "clubId": "soroksar-infobox",
+      "clubName": "Soroksár",
+      "stadium": "Sporttelep Mihály Szamosi <br/> Budapest, Hungary",
+      "page": "Soroksár SC"
+    },
+    {
+      "clubId": "viborg-ff-infobox",
+      "clubName": "Viborg FF",
+      "stadium": "Energi Viborg Arena",
+      "page": "Viborg FF"
+    },
+    {
+      "clubId": "nasarawa-united-infobox",
+      "clubName": "Nasarawa United",
+      "stadium": "Lafia Township Stadium, Lafia, Nasarawa, Nigeria",
+      "page": "Nasarawa United F.C."
+    },
+    {
+      "clubId": "dender-eh-infobox",
+      "clubName": "Dender EH",
+      "stadium": "Florent Beeckmanstadion,<br/>Denderleeuw",
+      "page": "FCV Dender EH"
+    },
+    {
+      "clubId": "grazer-ak-infobox",
+      "clubName": "Grazer AK",
+      "stadium": "Merkur-Arena",
+      "page": "Grazer AK"
+    },
+    {
+      "clubId": "tsv-hartberg-infobox",
+      "clubName": "TSV Hartberg",
+      "stadium": "Profertil Arena Hartberg",
+      "page": "TSV Hartberg"
+    },
+    {
+      "clubId": "weymouth-infobox",
+      "clubName": "Weymouth",
+      "stadium": "Bob Lucas Stadium",
+      "page": "Weymouth F.C."
+    },
+    {
+      "clubId": "adelaide-united-npl-infobox",
+      "clubName": "Adelaide United NPL",
+      "stadium": "Coopers Stadium",
+      "page": "Adelaide United FC"
+    },
+    {
+      "clubId": "hanwell-town-infobox",
+      "clubName": "Hanwell Town",
+      "stadium": "Reynolds Field, Perivale",
+      "page": "Hanwell Town F.C."
+    },
+    {
+      "clubId": "havant-waterlooville-infobox",
+      "clubName": "Havant & Waterlooville",
+      "stadium": "Westleigh Park, Havant",
+      "page": "Havant & Waterlooville F.C."
+    },
+    {
+      "clubId": "desportivo-brasil-infobox",
+      "clubName": "Desportivo Brasil",
+      "stadium": "Estádio Ernesto Rocco",
+      "page": "Desportivo Brasil"
+    }
+  ],
+  "rejected": [
+    {
+      "clubId": "berio-ft",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "ce-manresa",
+      "title": "Bàsquet Manresa",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "worthing",
+      "title": "Worthing",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "basingstoke-town",
+      "title": "Basingstoke",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "nec-infobox",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "pau-infobox",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "levallois",
+      "title": "Levallois",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bong-range-united",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "new-jersey-americans",
+      "title": "New Jersey",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "antiguoko",
+      "title": "Antiguoko",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gladsaxe-hero",
+      "title": "Gladsaxe Stadium",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sea-bee",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "raa",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "weston-super-mare-a",
+      "title": "Weston-super-Mare",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "stocksbridge-park-steels",
+      "title": "Stocksbridge",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "robo",
+      "title": "Robo",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gansu-tianma",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "new-brunswick-power",
+      "title": "University of New Brunswick",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "south-jersey-banshees",
+      "title": "South Jersey Banshees",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "wacker-munchen",
+      "title": "Wacker",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "cherbourg-football",
+      "title": "Cherbourg",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "q8343694",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "udc-chantrea",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "p-v-oyonnax",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "viareggio",
+      "title": "Viareggio",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gold-eagles",
+      "title": "Gold Coast Eagles",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lichtenrader-bc-25",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "q8347095",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "rapido-bahia",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "bognor-regis-town",
+      "title": "Bognor (disambiguation)",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "abo-ifk",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "elgoibar",
+      "title": "Elgoibar",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "renate",
+      "title": "AC Renate",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "amigo",
+      "title": "David Amigo",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "colorado-rapids-2",
+      "title": "Colorado Rapids",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "arsenal-kyiv",
+      "title": "FC Arsenal Kyiv",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bury-town",
+      "title": "Bury St Edmunds",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "tsc",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "greenwich-borough",
+      "title": "Royal Borough of Greenwich",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "clitheroe",
+      "title": "Clitheroe",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "yate-town",
+      "title": "Yate",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "chippenham-town",
+      "title": "Chippenham",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "q5773971",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "hlucin",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "q10723787",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "denguele",
+      "title": "AS Denguélé",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "valerengens",
+      "title": "Vålerengens IF",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "q25476948",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "san-fernando",
+      "title": "San Fernando",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "atsv-stadl-paura",
+      "title": "ATSV Stadl-Paura",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "pd-santa-eulalia",
+      "reason": "No matching Wikipedia page"
+    },
+    {
+      "clubId": "clevedon-united",
+      "title": "Clevedon",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "lask-infobox",
+      "title": "Lask",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "guernsey-infobox",
+      "title": "Guernsey",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "gozzano-infobox",
+      "title": "AC Gozzano",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "abs-infobox",
+      "reason": "No useful search key"
+    },
+    {
+      "clubId": "northwood-infobox",
+      "title": "Northwood University",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "bracknell-town-infobox",
+      "title": "Bracknell",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "kendal-town-infobox",
+      "title": "Kendal",
+      "reason": "No infobox ground/stadium value"
+    },
+    {
+      "clubId": "sarpsborg-08-infobox",
+      "title": "Sarpsborg",
+      "reason": "No infobox ground/stadium value"
+    }
+  ]
+}

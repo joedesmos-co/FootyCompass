@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T03:20:01.843Z",
+  "generatedAt": "2026-12-09T13:57:28.465Z",
   "clubs": 1393,
-  "indexable": 777,
-  "withGuide": 177,
+  "indexable": 792,
+  "withGuide": 178,
   "withSquad": 60,
   "shards": [
     {
@@ -73,7 +73,7 @@
       "players": 5,
       "current": 0,
       "legends": 3,
-      "guide": false,
+      "guide": true,
       "seasons": 0,
       "indexable": true
     },
@@ -354,7 +354,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "chicago-fire",
@@ -2235,7 +2235,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "fulham",
@@ -3495,7 +3495,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "atletico-de-madrid-femenino",
@@ -3972,7 +3972,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "geislingen",
@@ -4809,7 +4809,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "vvv-venlo",
@@ -5934,7 +5934,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "shrewsbury-town",
@@ -6483,7 +6483,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "lokomotivi-tbilisi",
@@ -7815,7 +7815,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "rayo-cantabria",
@@ -7824,7 +7824,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "ingolstadt-04",
@@ -8418,7 +8418,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "danok-bat",
@@ -8814,7 +8814,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "philadelphia-union",
@@ -9012,7 +9012,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "union-viera",
@@ -9345,7 +9345,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "gillingham",
@@ -9372,7 +9372,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "ce-lhospitalet",
@@ -9561,7 +9561,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 14,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "weymouth-infobox",

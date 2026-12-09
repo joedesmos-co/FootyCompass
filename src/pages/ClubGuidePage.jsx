@@ -4,6 +4,7 @@ import ArticleLayout from '../components/learn/ArticleLayout.jsx';
 import ClubMark from '../components/ui/ClubMark.jsx';
 import NotFoundPage from './NotFoundPage.jsx';
 import { getClubGuide, clubGuides } from '../content/articles.js';
+import { analysisFor } from '../content/analysis.js';
 import { getClub, hasClubProfile } from '../lib/football.js';
 import { getClubMasteryClubs } from '../lib/games.js';
 import styles from '../styles/learn.module.css';
@@ -13,6 +14,8 @@ export default function ClubGuidePage() {
   const guide = clubGuides.find((item) => item.slug === slug) || getClubGuide(slug);
   if (!guide) return <NotFoundPage />;
   const club = getClub(guide.clubId);
+  const analysis = analysisFor(guide.kind, guide.slug);
+  const enrichedGuide = analysis ? { ...guide, sections: [...guide.sections, { heading: analysis.heading, paragraphs: analysis.paragraphs }] } : guide;
   const mastery = getClubMasteryClubs().some((item) => item.id === guide.clubId);
 
   const articleLd = {
@@ -43,7 +46,7 @@ export default function ClubGuidePage() {
     <>
       <Seo title={guide.title} description={guide.dek} path={guide.href} type="article" jsonLd={[articleLd, breadcrumbLd]} />
       <ArticleLayout
-        article={guide}
+        article={enrichedGuide}
         breadcrumbs={[{ label: 'Learn', href: '/learn' }, { label: 'Club guides', href: '/learn/club-guides' }, { label: club?.name || guide.title }]}
         mark={club ? <ClubMark club={club} size={170} /> : null}
         asideTop={(

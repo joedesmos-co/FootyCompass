@@ -88,7 +88,7 @@ export default function SiteFooter() {
             <Link to="/terms">Terms</Link>
             <Link to="/sources">Data sources</Link>
           </nav>
-          <p className={styles.footerNote}>No ad trackers. No fabricated statistics. Corrections welcome.</p>
+          <p className={styles.footerNote}>Google AdSense supports substantial pages. No fabricated statistics. Corrections welcome.</p>
         </div>
       </div>
     </footer>

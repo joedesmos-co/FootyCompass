@@ -79,10 +79,10 @@ test.describe('campaign additions', () => {
   });
 
   test('a newly routable one-player club is navigable but noindex', async ({ page }) => {
-    const response = await page.goto('/clubs/znicz-pruszkow');
+    const response = await page.goto('/clubs/u-i-tomar');
     expect(response.status()).toBe(200);
     await waitForApp(page);
-    await expect(page.locator('h1')).toContainText('Znicz Pruszków');
+    await expect(page.locator('h1')).toContainText('U.F.C.I. Tomar');
     await expect(page.getByText(/Limited player coverage/i).first()).toBeVisible();
     const robots = await page.locator('meta[name="robots"]').getAttribute('content');
     expect(robots).toContain('noindex');

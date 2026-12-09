@@ -3,6 +3,7 @@ import Seo from '../components/layout/Seo.jsx';
 import ArticleLayout from '../components/learn/ArticleLayout.jsx';
 import NotFoundPage from './NotFoundPage.jsx';
 import { historyFeatures } from '../content/articles.js';
+import { analysisFor } from '../content/analysis.js';
 import styles from '../styles/learn.module.css';
 
 export default function HistoryArticlePage() {
@@ -10,6 +11,8 @@ export default function HistoryArticlePage() {
   const article = historyFeatures.find((item) => item.slug === slug);
   if (!article) return <NotFoundPage />;
   const index = historyFeatures.indexOf(article) + 1;
+  const analysis = analysisFor(article.kind, article.slug);
+  const enrichedArticle = analysis ? { ...article, sections: [...article.sections, { heading: analysis.heading, paragraphs: analysis.paragraphs }] } : article;
 
   const articleLd = {
     '@context': 'https://schema.org',
@@ -38,7 +41,7 @@ export default function HistoryArticlePage() {
     <>
       <Seo title={article.title} description={article.dek} path={article.href} type="article" jsonLd={[articleLd, breadcrumbLd]} />
       <ArticleLayout
-        article={article}
+        article={enrichedArticle}
         breadcrumbs={[{ label: 'Learn', href: '/learn' }, { label: 'History & legends', href: '/learn/history' }, { label: article.title }]}
         mark={<div className={styles.articleStamp}><strong>{String(index).padStart(2, '0')}</strong><span>History / FootyCompass</span></div>}
         asideTop={(

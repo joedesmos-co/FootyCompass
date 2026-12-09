@@ -174,7 +174,7 @@ test.describe('expanded data coverage', () => {
   });
 
   test('a club without a verified squad says so', async ({ page }) => {
-    await page.goto('/clubs/al-nassr');
+    await page.goto('/clubs/novara');
     await waitForApp(page);
     await page.getByRole('tab', { name: 'Players' }).click();
     await page.getByRole('tab', { name: /Current squad/ }).click();
@@ -224,7 +224,7 @@ test.describe('expanded cohort and guides', () => {
   });
 
   test('a club without a guide shows a useful fallback', async ({ page }) => {
-    await page.goto('/clubs/al-nassr');
+    await page.goto('/clubs/novara');
     await waitForApp(page);
     await page.getByRole('tab', { name: 'History' }).click();
     await expect(page.getByText('Recorded identity').first()).toBeVisible();

@@ -137,7 +137,7 @@ const seen = new Set();
 for (const id of PROMINENT) { const player = DATA.players.find((item) => item.id === id); if (player && !seen.has(id)) { selected.push(player); seen.add(id); } }
 for (const player of DATA.players) { if ((player.honours || []).length > 0 && !seen.has(player.id)) { selected.push(player); seen.add(player.id); } }
 const remaining = DATA.players.filter((player) => !seen.has(player.id) && player.source?.wikipedia).sort((a, b) => (career[b.id]?.apps || 0) - (career[a.id]?.apps || 0) || a.name.localeCompare(b.name));
-for (const player of remaining) { if (selected.length >= 820) break; selected.push(player); seen.add(player.id); }
+for (const player of remaining) { if (selected.length >= 1400) break; selected.push(player); seen.add(player.id); }
 
 const report = [];
 for (const player of selected) {

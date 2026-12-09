@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-12-09T11:21:09.820Z",
+  "policy": "Wikidata P115 home venue labels only. Training-ground, youth and other suspicious labels were rejected. No stadium was invented.",
+  "missingBefore": 151,
+  "added": 0,
+  "remaining": 466,
+  "addedRows": [],
+  "rejected": [
+    {
+      "clubId": "znicz-pruszkow",
+      "venueId": "Q9341240",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "antiguoko",
+      "venueId": "Q61364765",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "pedrabranca-futebol-clube",
+      "venueId": "Q10277151",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "kolbotn",
+      "venueId": "Q12001713",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "evreux-27",
+      "venueId": "Q23902400",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "kkpk-medyk-konin",
+      "venueId": "Q3967967",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "ifk-aspudden-tellus",
+      "venueId": "Q10420440",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "cherbourg-football",
+      "venueId": "Q2325877",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "rozwoj-katowice",
+      "venueId": "Q141599689",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "sd-beasain",
+      "venueId": "Q19948037",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "gold-eagles",
+      "venueId": "Q5847777",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "peralada",
+      "venueId": "Q94547843",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "danok-bat",
+      "venueId": "Q105075682",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "hlucin",
+      "venueId": "Q12039421",
+      "reason": "Venue label unavailable"
+    },
+    {
+      "clubId": "ecija-balompie",
+      "venueId": "Q4132382",
+      "reason": "Venue label unavailable"
+    }
+  ]
+}

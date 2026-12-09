@@ -24,12 +24,12 @@ The exact script is injected into the static `<head>` of substantial public rout
 Only these route types are eligible when they also pass the substantial-content rule:
 
 - home
-- indexable player profiles with a biography or statistics source and at least two spells or recorded honours
-- indexable club profiles with a guide, at least two recorded honours or at least three match-derived seasons
+- indexable player profiles with a biography, statistics source and either recorded honours or at least five documented spells
+- indexable club profiles with a guide, or at least three recorded honours and one match-derived season
 - league pages
 - original editorial articles
 
-Current count: **2,017 eligible routes** out of 5,006 built routes.
+Current count: **1,593 eligible routes** out of 5,022 built routes: 1,210 player profiles, 178 club profiles, 192 editorial articles, 12 league pages and the homepage.
 
 ### Excluded routes
 

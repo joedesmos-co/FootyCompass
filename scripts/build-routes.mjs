@@ -95,7 +95,7 @@ for (const player of data.players) {
   const hasBiography = Boolean(EXTRACTS.players?.[player.id]?.extract);
   const hasStatistics = Boolean(PLAYER_STATS.players?.[player.id]);
   const indexable = hasPortrait || hasBiography || hasStatistics || (player.spells?.length || 0) >= 2;
-  const adEligible = indexable && (hasBiography || hasStatistics) && ((player.honours?.length || 0) > 0 || (player.spells?.length || 0) >= 2);
+  const adEligible = indexable && hasBiography && hasStatistics && ((player.honours?.length || 0) > 0 || (player.spells?.length || 0) >= 5);
   routes.push({ path: `/players/${player.id}`, priority: 0.7, changefreq: 'monthly', type: 'player', indexable, adEligible });
   routes.push({ path: `/design-lab/flair/player/${player.id}`, priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false });
 }
@@ -112,7 +112,7 @@ for (const club of data.clubs.filter((item) => item.playerCount >= 1 && Boolean(
   const hasSourceHistory = Boolean(sourceHistory?.extract && sourceHistory.extract.length >= 260);
   const structuredSourceHistory = Boolean(hasSourceHistory && club.playerCount >= 1 && club.foundedYear && club.stadium && club.leagueName);
   const eligible = hasPlace && ((hasContext && (club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && seasonClubIds.has(club.id)))) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)) || structuredSourceHistory);
-  const adEligible = eligible && (guideIds.has(club.id) || (club.honours?.length || 0) >= 2 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3);
+  const adEligible = eligible && (guideIds.has(club.id) || ((club.honours?.length || 0) >= 3 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1));
   routes.push({ path: `/clubs/${club.id}`, priority: club.playerCount >= 10 ? 0.8 : 0.7, changefreq: 'monthly', type: 'club', indexable: eligible, adEligible });
 }
 for (const league of data.leagues) {
@@ -138,4 +138,9 @@ const output = {
 };
 
 await fs.writeFile(path.join(ROOT, 'src/data/routes.json'), JSON.stringify(output, null, 2));
+await fs.writeFile(path.join(ROOT, 'src/data/adEligibleRoutes.json'), JSON.stringify({
+  generatedAt: new Date().toISOString(),
+  note: 'Paths that may load the AdSense script. Kept separate from indexing so SPA navigation can remove advertising code from excluded screens.',
+  routes: unique.filter((route) => route.adEligible === true).map((route) => route.path),
+}, null, 2));
 console.log(`routes: ${unique.length} total, ${output.indexable} indexable`);

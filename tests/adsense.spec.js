@@ -70,3 +70,15 @@ test('built HTML contains no duplicate script and no ad-unit push calls', () => 
     expect(withoutScript).not.toContain('adtrafficquality');
   }
 });
+
+test('SPA navigation from an eligible page to an excluded game removes advertising code', async ({ page }) => {
+  await page.goto('/');
+  await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true);
+  await page.waitForTimeout(400);
+  expect(await page.locator('script[src*="adsbygoogle.js"]').count()).toBe(1);
+  await page.locator('footer a[href="/privacy"]').first().click();
+  await page.waitForTimeout(600);
+  expect(await page.locator('script[src*="adsbygoogle.js"]').count()).toBe(0);
+  expect(await page.locator('ins.adsbygoogle, iframe[id^="aswift"], iframe[src*="doubleclick"]').count()).toBe(0);
+  expect(await page.evaluate(() => document.documentElement.dataset.adsenseEligible)).toBe('false');
+});

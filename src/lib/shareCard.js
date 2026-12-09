@@ -69,7 +69,7 @@ export async function renderShareCard(card) {
   ctx.fillStyle = lime;
   ctx.font = '700 24px "Instrument Sans", system-ui, sans-serif';
   ctx.letterSpacing = '3px';
-  ctx.fillText((card.eyebrow || 'FOOTYCOMPASS FLAIR').toUpperCase(), 106, 104);
+  ctx.fillText((card.eyebrow || 'FOOTYCOMPASS').toUpperCase(), 106, 104);
   ctx.letterSpacing = '0px';
 
   const image = await loadImage(card.image);
@@ -132,10 +132,10 @@ export async function renderShareCard(card) {
   ctx.fillRect(72, 1240, 936, 4);
   ctx.fillStyle = paper;
   ctx.font = '700 26px "Instrument Sans", system-ui, sans-serif';
-  ctx.fillText('FOOTYCOMPASS FLAIR', 72, 1294);
+  ctx.fillText('FOOTYCOMPASS', 72, 1294);
   ctx.fillStyle = muted;
   ctx.font = '400 24px "Instrument Sans", system-ui, sans-serif';
-  const footer = card.footer || 'footycompass.com/design-lab/flair';
+  const footer = card.footer || 'footycompass.com';
   const footerWidth = ctx.measureText(footer).width;
   ctx.fillText(footer, 1008 - footerWidth, 1294);
 

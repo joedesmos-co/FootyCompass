@@ -1,23 +1,673 @@
 {
-  "generatedAt": "2026-12-05T20:26:27.043Z",
-  "missing": 38,
-  "candidates": 9,
-  "added": 1,
+  "generatedAt": "2026-12-09T11:42:29.203Z",
+  "missing": 355,
+  "candidates": 63,
+  "added": 52,
   "rejected": [
+    {
+      "id": "aaron-escandell",
+      "name": "Aarón Escandell",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "abdon-prats",
+      "name": "Abdón Prats",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "aitor-fraga",
+      "name": "Aitor Fraga",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "alex-marchal",
+      "name": "Alex Marchal",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ameen-al-dakhil",
+      "name": "Ameen Al-Dakhil",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "amine-el-ouazzani",
+      "name": "Amine El Ouazzani",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "axel-tape",
+      "name": "Axel Tape",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bryan-zaragoza",
+      "name": "Bryan Zaragoza",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "can-uzun",
+      "name": "Can Uzun",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "carney-chukwuemeka",
+      "name": "Carney Chukwuemeka",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "chema-andres",
+      "name": "Chema Andrés",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "christ-tape",
+      "name": "Christ Tape",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dani-diaz",
+      "name": "Dani Díaz",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "daniel-pinter",
+      "name": "Daniel Pinter",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "david-boly",
+      "name": "David Boly",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "david-hamansenya",
+      "name": "David Hamansenya",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "edu-exposito",
+      "name": "Edu Expósito",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ermedin-demirovic",
+      "name": "Ermedin Demirović",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ewen-jaouen",
+      "name": "Ewen Jaouen",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "facundo-mura",
+      "name": "Facundo Mura",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "fricio-caicedo",
+      "name": "Fricio Caicedo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "geovany-quenda",
+      "name": "Geovany Quenda",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "giorgi-kochorashvili",
+      "name": "Giorgi Kochorashvili",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "gorka-carrera",
+      "name": "Gorka Carrera",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "honest-ahanor",
+      "name": "Honest Ahanor",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ilyas-chaira",
+      "name": "Ilyas Chaira",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jamie-gittens",
+      "name": "Jamie Gittens",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jan-olschowsky",
+      "name": "Jan Olschowsky",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "javi-galan",
+      "name": "Javi Galán",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "javi-puado",
+      "name": "Javi Puado",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jayden-danns",
+      "name": "Jayden Danns",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jean-matteo-bahoya",
+      "name": "Jean-Mattéo Bahoya",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jeff-ekhator",
+      "name": "Jeff Ekhator",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jofre-carreras",
+      "name": "Jofre Carreras",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "johan-manzambi",
+      "name": "Johan Manzambi",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jon-gorrotxategi",
+      "name": "Jon Gorrotxategi",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jonathan-burkardt",
+      "name": "Jonathan Burkardt",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jones-el-abdellaoui",
+      "name": "Jones El-Abdellaoui",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "josh-acheampong",
+      "name": "Josh Acheampong",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "josh-eccles",
+      "name": "Josh Eccles",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "juanma-herzog",
+      "name": "Juanma Herzog",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "kaden-braithwaite",
+      "name": "Kaden Braithwaite",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "kennet-eichhorn",
+      "name": "Kennet Eichhorn",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "lorenzo-torriani",
+      "name": "Lorenzo Torriani",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "love-arrhov",
+      "name": "Love Arrhov",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "luca-zidane",
+      "name": "Luca Zidane",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "lukas-ullrich",
+      "name": "Lukas Ullrich",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "luken-beitia-aguirregomezcorta",
+      "name": "Luken Beitia Aguirregomezcorta",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "mael-gernigon",
+      "name": "Maël Gernigon",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "manu-morlanes",
+      "name": "Manu Morlanes",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "martin-valjent",
+      "name": "Martin Valjent",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "moritz-nicolas",
+      "name": "Moritz Nicolas",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "nico-elvedi",
+      "name": "Nico Elvedi",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "noah-codjo-evora",
+      "name": "Noah Codjo-Evora",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "noham-kamara",
+      "name": "Noham Kamara",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "oliver-deman",
+      "name": "Oliver Deman",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "orri-oskarsson",
+      "name": "Orri Óskarsson",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "paul-erevbenagie",
+      "name": "Paul Erevbenagie",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "pep-chavarria",
+      "name": "Pep Chavarría",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "pol-lozano",
+      "name": "Pol Lozano",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "preston-plambeck",
+      "name": "Preston Plambeck",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "quentin-ndjantou",
+      "name": "Quentin Ndjantou",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "rafel-bauza",
+      "name": "Rafel Bauzà",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ramon-terrats",
+      "name": "Ramón Terrats",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "rayane-belaid",
+      "name": "Rayane Belaid",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "roger-hinojo",
+      "name": "Roger Hinojo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ryunosuke-sato",
+      "name": "Ryunosuke Sato",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "safouane-benzahra",
+      "name": "Safouane Benzahra",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "sean-dulic",
+      "name": "Sean Dulic",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "sergi-cardona",
+      "name": "Sergi Cardona",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stole-dimitrievski",
+      "name": "Stole Dimitrievski",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "thiago-pitarch",
+      "name": "Thiago Pitarch",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "tom-bischof",
+      "name": "Tom Bischof",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "tom-mcgill",
+      "name": "Tom McGill",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "unai-hernandez",
+      "name": "Unai Hernández",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "unai-nunez",
+      "name": "Unai Núñez",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "unax-del-cura",
+      "name": "Unax del Cura",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "aitor-ruibal",
+      "name": "Aitor Ruibal",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "aleix-febas",
+      "name": "Aleix Febas",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "alex-millan",
+      "name": "Álex Millán",
+      "reason": "download failed: HTTP 429"
+    },
+    {
+      "id": "alvaro-cortes",
+      "name": "Álvaro Cortés",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "angel-arcos",
+      "name": "Ángel Arcos",
+      "reason": "download failed: HTTP 429"
+    },
+    {
+      "id": "anis-mehmeti",
+      "name": "Anis Mehmeti",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "antoniu-roca",
+      "name": "Antoniu Roca",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "arnau-martinez",
+      "name": "Arnau Martínez",
+      "reason": "download failed: HTTP 429"
+    },
+    {
+      "id": "costinha",
+      "name": "Costinha",
+      "reason": "download failed: HTTP 429"
+    },
+    {
+      "id": "dani-raba",
+      "name": "Dani Raba",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dani-villahermosa",
+      "name": "Dani Villahermosa",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "edward-cedeno",
+      "name": "Edward Cedeño",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "eliot-matazo",
+      "name": "Eliot Matazo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "enzo-loiodice",
+      "name": "Enzo Loiodice",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ephron-mason-clark",
+      "name": "Ephron Mason-Clark",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "filip-ugrinic",
+      "name": "Filip Ugrinic",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "fran-beltran",
+      "name": "Fran Beltrán",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "francho-serrano",
+      "name": "Francho Serrano",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "hugo-duro",
+      "name": "Hugo Duro",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ibai-aguirre",
+      "name": "Ibai Aguirre",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ivan-azon",
+      "name": "Iván Azón",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ivan-jaime",
+      "name": "Iván Jaime",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jefte-betancor",
+      "name": "Jefté Betancor",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jose-manuel-arias-copete",
+      "name": "José Manuel Arias Copete",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "julian-araujo",
+      "name": "Julián Araujo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "kazunari-kita",
+      "name": "Kazunari Kita",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "malick-yalcouye",
+      "name": "Malick Yalcouyé",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "manu-fuster",
+      "name": "Manu Fuster",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "manu-sanchez",
+      "name": "Manu Sánchez",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "marash-kumbulla",
+      "name": "Marash Kumbulla",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "mateu-morey",
+      "name": "Mateu Morey",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "miguel-atienza",
+      "name": "Miguel Atienza",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "miguel-narvaez",
+      "name": "Miguel Narváez",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "milan-van-ewijk",
+      "name": "Milan van Ewijk",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "nicholas-opoku",
+      "name": "Nicholas Opoku",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "nicolas-dominguez",
+      "name": "Nicolás Domínguez",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "obed-vargas",
+      "name": "Obed Vargas",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "patrick-soko",
+      "name": "Patrick Soko",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "pepelu",
+      "name": "Pepelu",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "randy-nteka",
+      "name": "Randy Nteka",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "roger-brugue",
+      "name": "Roger Brugué",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "romaine-mundle",
+      "name": "Romaine Mundle",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "santi-comesana",
+      "name": "Santi Comesaña",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "santiago-mourino",
+      "name": "Santiago Mouriño",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "taisei-miyashiro",
+      "name": "Taisei Miyashiro",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "tom-king",
+      "name": "Tom King",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "zadok-yohanna",
+      "name": "Zadok Yohanna",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "zaid-romero",
+      "name": "Zaid Romero",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "zavier-gozo",
+      "name": "Zavier Gozo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "marli-salmon",
+      "name": "Marli Salmon",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "james-wright",
+      "name": "James Wright",
+      "reason": "download failed: HTTP 429"
+    },
     {
       "id": "alysson",
       "name": "Alysson",
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "jaidon-anthony",
-      "name": "Jaidon Anthony",
-      "reason": "download failed: HTTP 429"
+      "id": "kaye-furo",
+      "name": "Kaye Furo",
+      "reason": "no validated Commons candidate"
     },
     {
-      "id": "ibrahim-osman",
-      "name": "Ibrahim Osman",
-      "reason": "download failed: HTTP 429"
+      "id": "nehemiah-oriola",
+      "name": "Nehemiah Oriola",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "gabriel-slonina",
+      "name": "Gabriel Slonina",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "reggie-watson",
+      "name": "Reggie Watson",
+      "reason": "no validated Commons candidate"
     },
     {
       "id": "mahdi-nicoll-jazuli",
@@ -35,9 +685,19 @@
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "jaydee-canvot",
-      "name": "Jaydee Canvot",
+      "id": "caleb-kporha",
+      "name": "Caleb Kporha",
       "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dean-benamar",
+      "name": "Dean Benamar",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "george-king",
+      "name": "George King",
+      "reason": "download failed: HTTP 429"
     },
     {
       "id": "merlin-rohl",
@@ -45,14 +705,19 @@
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "rodrigo-muniz",
-      "name": "Rodrigo Muniz",
+      "id": "braiden-graham",
+      "name": "Braiden Graham",
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "lewis-koumas",
-      "name": "Lewis Koumas",
-      "reason": "download failed: HTTP 429"
+      "id": "jayden-lienou",
+      "name": "Jayden Lienou",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "floyd-samba",
+      "name": "Floyd Samba",
+      "reason": "no validated Commons candidate"
     },
     {
       "id": "ryan-mcaidoo",
@@ -60,9 +725,19 @@
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "habib-diarra",
-      "name": "Habib Diarra",
-      "reason": "download failed: HTTP 429"
+      "id": "dermot-mee",
+      "name": "Dermot Mee",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "jaydan-kamason",
+      "name": "Jaydan Kamason",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "callum-olusesi",
+      "name": "Callum Olusesi",
+      "reason": "no validated Commons candidate"
     },
     {
       "id": "brian",
@@ -70,8 +745,38 @@
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "costa",
-      "name": "Costa",
+      "id": "bisiwu",
+      "name": "Bisiwu",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "guillem-victor",
+      "name": "Guillem Victor",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "javi-navarro",
+      "name": "Javi Navarro",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "alexis-ciria",
+      "name": "Alexis Ciria",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "gabri-valero",
+      "name": "Gabri Valero",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "illia-voloshyn",
+      "name": "Illia Voloshyn",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "esquivel",
+      "name": "Esquivel",
       "reason": "download failed: HTTP 429"
     },
     {
@@ -105,6 +810,11 @@
       "reason": "no validated Commons candidate"
     },
     {
+      "id": "adam-arvelo",
+      "name": "Adam Arvelo",
+      "reason": "no validated Commons candidate"
+    },
+    {
       "id": "rafa-cruz",
       "name": "Rafa Cruz",
       "reason": "no validated Commons candidate"
@@ -125,18 +835,18 @@
       "reason": "no validated Commons candidate"
     },
     {
+      "id": "guillermo",
+      "name": "Guillermo",
+      "reason": "download failed: HTTP 429"
+    },
+    {
+      "id": "david-lopez",
+      "name": "David López",
+      "reason": "download failed: HTTP 429"
+    },
+    {
       "id": "davinchi",
       "name": "Davinchi",
-      "reason": "no validated Commons candidate"
-    },
-    {
-      "id": "boselli",
-      "name": "Boselli",
-      "reason": "no validated Commons candidate"
-    },
-    {
-      "id": "fran-perez",
-      "name": "Fran Pérez",
       "reason": "no validated Commons candidate"
     },
     {
@@ -148,11 +858,6 @@
       "id": "morante",
       "name": "Morante",
       "reason": "no validated Commons candidate"
-    },
-    {
-      "id": "pyshchur",
-      "name": "Pyshchur",
-      "reason": "download failed: HTTP 429"
     },
     {
       "id": "asprilla",
@@ -170,23 +875,648 @@
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "a-valles",
-      "name": "Á.valles",
-      "reason": "download failed: HTTP 429"
-    },
-    {
       "id": "f-bernal",
       "name": "F. Bernal",
       "reason": "no validated Commons candidate"
     },
     {
-      "id": "riquelme",
-      "name": "Riquelme",
-      "reason": "download failed: HTTP 429"
-    },
-    {
       "id": "n-deossa",
       "name": "N. Deossa",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "wellity-lucky",
+      "name": "Wellity Lucky",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "charly-alcaraz",
+      "name": "Charly Alcaraz",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "united-vakhtang-salia",
+      "name": "Vakhtang Salia",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "united-tynan-thompson",
+      "name": "Tynan Thompson",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stefanos-tzimas",
+      "name": "Stefanos Tzimas",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "a-diatta",
+      "name": "Alassane Diatta",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "felix",
+      "name": "Félix Correia",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "pelayo",
+      "name": "Pelayo Fernández",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "sociedad-job-ochieng",
+      "name": "Ochieng",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "luis-rioja",
+      "name": "L. Rioja",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "adrian-fuentes",
+      "name": "Fuentes",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "christantus-uche",
+      "name": "Uche",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "vallecano-sergio-camello",
+      "name": "Camello",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "vallecano-mujaid-sadick",
+      "name": "Mujaid",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "vallecano-jorge-de-frutos",
+      "name": "De Frutos",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "sergi-puig",
+      "name": "Sergi Puig",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "munich-jannis-bartl",
+      "name": "Jannis Bärtl",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "munich-cassiano-kiala",
+      "name": "Cassiano Kiala",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "munich-erblin-osmani",
+      "name": "Erblin Osmani",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "munich-david-santos-daiber",
+      "name": "David Santos Daiber",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "munich-maycon-cardozo",
+      "name": "Maycon Cardozo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "munich-bastian-assomo",
+      "name": "Bastian Assomo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "munich-tim-binder",
+      "name": "Tim Binder",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-kaua-prates",
+      "name": "Kauã Prates",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-filippo-mane",
+      "name": "Filippo Mane",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-luca-reggiani",
+      "name": "Luca Reggiani",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-konstantinos-karetsas",
+      "name": "Konstantinos Karetsas",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-justin-lerma",
+      "name": "Justin Lerma",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-mussa-kaba",
+      "name": "Mussa Kaba",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-samuele-inacio",
+      "name": "Samuele Inácio",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "dortmund-mathis-albert",
+      "name": "Mathis Albert",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stuttgart-stefan-drljaca",
+      "name": "Stefan Drljača",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stuttgart-luca-jaquez",
+      "name": "Luca Jaquez",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stuttgart-leonidas-stergiou",
+      "name": "Leonidas Stergiou",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stuttgart-finn-jeltsch",
+      "name": "Finn Jeltsch",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stuttgart-jarzinho-malanga",
+      "name": "Jarzinho Malanga",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stuttgart-yanik-spalt",
+      "name": "Yanik Spalt",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "stuttgart-dzenan-pejcinovic",
+      "name": "Dženan Pejčinović",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "lukas-petersson",
+      "name": "Lúkas Petersson",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "robin-hranac",
+      "name": "Robin Hranáč",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "valentin-gendrey",
+      "name": "Valentin Gendrey",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "albian-hajdari",
+      "name": "Albian Hajdari",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "leon-avdullahu",
+      "name": "Leon Avdullahu",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "luis-engelns",
+      "name": "Luis Engelns",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "wouter-burger",
+      "name": "Wouter Burger",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bambase-conte",
+      "name": "Bambasé Conté",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "cajetan-lenz",
+      "name": "Cajetan Lenz",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "max-moerstedt",
+      "name": "Max Moerstedt",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "leverkusen-tim-oermann",
+      "name": "Tim Oermann",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "leverkusen-afonso-moreira",
+      "name": "Afonso Moreira",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "leverkusen-montrell-culbreath",
+      "name": "Montrell Culbreath",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "frankfurt-kaua-santos",
+      "name": "Kauã Santos",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "frankfurt-nnamdi-collins",
+      "name": "Nnamdi Collins",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "frankfurt-jeremiaha-maluze",
+      "name": "Jeremiaha Maluze",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "frankfurt-younes-ebnoutalib",
+      "name": "Younes Ebnoutalib",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "frankfurt-malik-pimpong",
+      "name": "Malik Pimpong",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-daniel-batz",
+      "name": "Daniel Batz",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-fabio-chiarodia",
+      "name": "Fabio Chiarodia",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-enzo-leopold",
+      "name": "Enzo Leopold",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-jens-castrop",
+      "name": "Jens Castrop",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-robin-hack",
+      "name": "Robin Hack",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-wael-mohya",
+      "name": "Wael Mohya",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-zento-uno",
+      "name": "Zento Uno",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "monchengladbach-iaia-manco-danfa",
+      "name": "Iaia Manco Danfa",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-markus-kolke",
+      "name": "Markus Kolke",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-amos-pieper",
+      "name": "Amos Pieper",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-mick-schmetgens",
+      "name": "Mick Schmetgens",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-ramiz-hamouda",
+      "name": "Ramiz Hamouda",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-jens-stage",
+      "name": "Jens Stage",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-dariusz-stalmach",
+      "name": "Dariusz Stalmach",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-skelly-alvero",
+      "name": "Skelly Alvero",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "bremen-kenny-quetant",
+      "name": "Kenny Quetant",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "vitalie-becker",
+      "name": "Vitalie Becker",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "mertcan-ayhan",
+      "name": "Mertcan Ayhan",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ron-schallenberg",
+      "name": "Ron Schallenberg",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "satoshi-tanaka",
+      "name": "Satoshi Tanaka",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "soufiane-el-faouzi",
+      "name": "Soufiane El-Faouzi",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "max-gruger",
+      "name": "Max Grüger",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "emil-hojlund",
+      "name": "Emil Højlund",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "zaid-tchibara",
+      "name": "Zaid Tchibara",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "milan-davide-bartesaghi",
+      "name": "Davide Bartesaghi",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "milan-sankhoun-diawara",
+      "name": "Sankhoun Diawara",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "milan-alphadjo-cisse",
+      "name": "Alphadjo Cisse",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "milan-christian-comotto",
+      "name": "Christian Comotto",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "milan-francesco-camarda",
+      "name": "Francesco Camarda",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "milan-ivan-provedel",
+      "name": "Ivan Provedel",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "kelyann-bezahaf",
+      "name": "Kelyann Bezahaf",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "tochukwu-nnadi",
+      "name": "Tochukwu Nnadi",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "nouhoum-kamissoko",
+      "name": "Nouhoum Kamissoko",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "faris-moumbagna",
+      "name": "Faris Moumbagna",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "nicolas-lemaitre",
+      "name": "Nicolas Lemaître",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "henrick-do-marcolino",
+      "name": "Henrick Do Marcolino",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "isaac-cossier",
+      "name": "Isaac Cossier",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "maxima-goffi",
+      "name": "Maxima Goffi",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ngal-ayel-mukau",
+      "name": "Ngal'ayel Mukau",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "basar-onal",
+      "name": "Başar Önal",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "soriba-diaoune",
+      "name": "Soriba Diaoune",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "justin-bengui",
+      "name": "Justin Bengui",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "zachary-athekame",
+      "name": "Zachary Athekame",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "steeve-kango",
+      "name": "Steeve Kango",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "khalis-merah",
+      "name": "Khalis Merah",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "julien-duranville",
+      "name": "Julien Duranville",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "adil-hamdani",
+      "name": "Adil Hamdani",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "remi-himbert",
+      "name": "Rémi Himbert",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "mathys-niflore",
+      "name": "Mathys Niflore",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "david-odogu",
+      "name": "David Odogu",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "ismail-diallo",
+      "name": "Ismaïl Diallo",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "abu-francis",
+      "name": "Abu Francis",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "sion-oppong",
+      "name": "Sion Oppong",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "casper-tengstedt",
+      "name": "Casper Tengstedt",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "niels-nkounkou",
+      "name": "Niels Nkounkou",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "hamza-koutoune",
+      "name": "Hamza Koutoune",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "issiaga-camara",
+      "name": "Issiaga Camara",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "alidu-seidu",
+      "name": "Alidu Seidu",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "isak-jansson",
+      "name": "Isak Jansson",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "oumar-pona",
+      "name": "Oumar Pona",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "joseph-kalulu",
+      "name": "Joseph Kalulu",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "emmanuel-biumla",
+      "name": "Emmanuel Biumla",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "marius-louer",
+      "name": "Marius Louër",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "anthony-bermont",
+      "name": "Anthony Bermont",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "usman-simbakoli",
+      "name": "Usman Simbakoli",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "prosper-peter",
+      "name": "Prosper Peter",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "harouna-djibirin",
+      "name": "Harouna Djibirin",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "flavio-nazinho",
+      "name": "Flávio Nazinho",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "pape-cabral",
+      "name": "Pape Cabral",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "paris-brunner",
+      "name": "Paris Brunner",
+      "reason": "no validated Commons candidate"
+    },
+    {
+      "id": "city-a-christos-mouzakitis",
+      "name": "Christos Mouzakitis",
       "reason": "no validated Commons candidate"
     }
   ]

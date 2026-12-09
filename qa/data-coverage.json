@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:34:05.841Z",
+  "generatedAt": "2026-12-09T11:47:49.091Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -12,27 +12,27 @@
     "clubSeasonRecords": 428,
     "clubSeasonClubs": 428,
     "clubSeasonMatches": 128346,
-    "clubProfilesWithSeasonRecords": 367,
+    "clubProfilesWithSeasonRecords": 368,
     "clubAllTimeRecords": 0,
     "fanGuides": 10,
     "officialCrests": 0
   },
   "after": {
     "players": 1622,
-    "clubProfiles": 777,
+    "clubProfiles": 792,
     "leagues": 12,
-    "playerPortraits": 1266,
-    "portraitCoveragePct": 78.1,
+    "playerPortraits": 1319,
+    "portraitCoveragePct": 81.3,
     "playerSeasonStatPlayers": 1475,
     "playerCareerTotalPlayers": 1475,
     "playerInternationalStats": 731,
     "seasonRows": 16113,
-    "clubProfilesWithStadiumPhoto": 90,
-    "stadiumPhotosAccepted": 90,
+    "clubProfilesWithStadiumPhoto": 103,
+    "stadiumPhotosAccepted": 103,
     "clubSeasonRecords": 428,
     "clubSeasonClubs": 428,
     "clubSeasonMatches": 128346,
-    "clubProfilesWithSeasonRecords": 367,
+    "clubProfilesWithSeasonRecords": 368,
     "clubAllTimeRecords": 0,
     "fanGuides": 177,
     "officialCrests": 0
@@ -45,7 +45,7 @@
     "playersWithNationality": 1622,
     "playersWithDatedSpells": 1622,
     "documentedSpells": 6636,
-    "playersWithHonours": 777,
+    "playersWithHonours": 1162,
     "playersWithoutPortrait": [
       {
         "id": "aaron-escandell",
@@ -56,28 +56,12 @@
         "name": "Abdón Prats"
       },
       {
-        "id": "abdul-mumin",
-        "name": "Abdul Mumin"
-      },
-      {
         "id": "aitor-fraga",
         "name": "Aitor Fraga"
       },
       {
-        "id": "alberto-risco",
-        "name": "Alberto Risco"
-      },
-      {
         "id": "alex-marchal",
         "name": "Alex Marchal"
-      },
-      {
-        "id": "alexander-shaw",
-        "name": "Alexander Shaw"
-      },
-      {
-        "id": "alvaro-nunez",
-        "name": "Álvaro Núñez"
       },
       {
         "id": "ameen-al-dakhil",
@@ -100,10 +84,6 @@
         "name": "Can Uzun"
       },
       {
-        "id": "carlos-romero",
-        "name": "Carlos Romero"
-      },
-      {
         "id": "carney-chukwuemeka",
         "name": "Carney Chukwuemeka"
       },
@@ -122,10 +102,6 @@
       {
         "id": "daniel-pinter",
         "name": "Daniel Pinter"
-      },
-      {
-        "id": "david-ayala",
-        "name": "David Ayala"
       },
       {
         "id": "david-boly",
@@ -152,10 +128,6 @@
         "name": "Facundo Mura"
       },
       {
-        "id": "fran-garcia",
-        "name": "Fran García"
-      },
-      {
         "id": "fricio-caicedo",
         "name": "Fricio Caicedo"
       },
@@ -164,16 +136,8 @@
         "name": "Geovany Quenda"
       },
       {
-        "id": "gerard-martin",
-        "name": "Gerard Martín"
-      },
-      {
         "id": "giorgi-kochorashvili",
         "name": "Giorgi Kochorashvili"
-      },
-      {
-        "id": "giovanni-leoni",
-        "name": "Giovanni Leoni"
       },
       {
         "id": "gorka-carrera",
@@ -186,10 +150,6 @@
       {
         "id": "ilyas-chaira",
         "name": "Ilyas Chaira"
-      },
-      {
-        "id": "jack-porter",
-        "name": "Jack Porter"
       },
       {
         "id": "jamie-gittens",
@@ -252,20 +212,12 @@
         "name": "Juanma Herzog"
       },
       {
-        "id": "justin-diehl",
-        "name": "Justin Diehl"
-      },
-      {
         "id": "kaden-braithwaite",
         "name": "Kaden Braithwaite"
       },
       {
         "id": "kennet-eichhorn",
         "name": "Kennet Eichhorn"
-      },
-      {
-        "id": "lennart-karl",
-        "name": "Lennart Karl"
       },
       {
         "id": "lorenzo-torriani",
@@ -296,20 +248,8 @@
         "name": "Manu Morlanes"
       },
       {
-        "id": "marco-palestra",
-        "name": "Marco Palestra"
-      },
-      {
-        "id": "marcos-fernandez",
-        "name": "Marcos Fernández"
-      },
-      {
         "id": "martin-valjent",
         "name": "Martin Valjent"
-      },
-      {
-        "id": "miguel-gutierrez",
-        "name": "Miguel Gutiérrez"
       },
       {
         "id": "moritz-nicolas",
@@ -336,10 +276,6 @@
         "name": "Orri Óskarsson"
       },
       {
-        "id": "pablo-barrios",
-        "name": "Pablo Barrios"
-      },
-      {
         "id": "paul-erevbenagie",
         "name": "Paul Erevbenagie"
       },
@@ -364,20 +300,12 @@
         "name": "Rafel Bauzà"
       },
       {
-        "id": "raffaele-di-gennaro",
-        "name": "Raffaele Di Gennaro"
-      },
-      {
         "id": "ramon-terrats",
         "name": "Ramón Terrats"
       },
       {
         "id": "rayane-belaid",
         "name": "Rayane Belaid"
-      },
-      {
-        "id": "robin-koch",
-        "name": "Robin Koch"
       },
       {
         "id": "roger-hinojo",
@@ -416,10 +344,6 @@
         "name": "Tom McGill"
       },
       {
-        "id": "tyler-hall",
-        "name": "Tyler Hall"
-      },
-      {
         "id": "unai-hernandez",
         "name": "Unai Hernández"
       },
@@ -430,14 +354,6 @@
       {
         "id": "unax-del-cura",
         "name": "Unax del Cura"
-      },
-      {
-        "id": "xavi-espart",
-        "name": "Xavi Espart"
-      },
-      {
-        "id": "abdoulaye-faye",
-        "name": "Abdoulaye Faye"
       },
       {
         "id": "aitor-ruibal",
@@ -648,16 +564,8 @@
         "name": "Alysson"
       },
       {
-        "id": "benjamin-fredrick",
-        "name": "Benjamin Fredrick"
-      },
-      {
         "id": "kaye-furo",
         "name": "Kaye Furo"
-      },
-      {
-        "id": "steven-hall",
-        "name": "Steven Hall"
       },
       {
         "id": "nehemiah-oriola",
@@ -700,20 +608,12 @@
         "name": "Merlin Röhl"
       },
       {
-        "id": "harrison-armstrong",
-        "name": "Harrison Armstrong"
-      },
-      {
         "id": "braiden-graham",
         "name": "Braiden Graham"
       },
       {
         "id": "jayden-lienou",
         "name": "Jayden Lienou"
-      },
-      {
-        "id": "james-mcconnell",
-        "name": "James McConnell"
       },
       {
         "id": "floyd-samba",
@@ -732,10 +632,6 @@
         "name": "Jaydan Kamason"
       },
       {
-        "id": "jack-fletcher",
-        "name": "Jack Fletcher"
-      },
-      {
         "id": "callum-olusesi",
         "name": "Callum Olusesi"
       },
@@ -752,14 +648,6 @@
         "name": "Guillem Victor"
       },
       {
-        "id": "c-espi",
-        "name": "C. Espí"
-      },
-      {
-        "id": "mestre",
-        "name": "Mestre"
-      },
-      {
         "id": "javi-navarro",
         "name": "Javi Navarro"
       },
@@ -772,36 +660,12 @@
         "name": "Gabri Valero"
       },
       {
-        "id": "sergio",
-        "name": "Sergio"
-      },
-      {
         "id": "illia-voloshyn",
         "name": "Illia Voloshyn"
       },
       {
-        "id": "a-moleiro",
-        "name": "A. Moleiro"
-      },
-      {
-        "id": "macia",
-        "name": "Macia"
-      },
-      {
         "id": "esquivel",
         "name": "Esquivel"
-      },
-      {
-        "id": "dominguez",
-        "name": "Domínguez"
-      },
-      {
-        "id": "d-martinez",
-        "name": "D. Martínez"
-      },
-      {
-        "id": "iglesias",
-        "name": "Iglesias"
       },
       {
         "id": "julio-diaz",
@@ -816,36 +680,12 @@
         "name": "Nico Guillen"
       },
       {
-        "id": "miguel-sierra",
-        "name": "Miguel Sierra"
-      },
-      {
-        "id": "ibra",
-        "name": "Ibra"
-      },
-      {
         "id": "lebarbier",
         "name": "Lebarbier"
       },
       {
-        "id": "recoba",
-        "name": "Recoba"
-      },
-      {
-        "id": "bonfanti",
-        "name": "Bonfanti"
-      },
-      {
         "id": "andres-rodriguez",
         "name": "Andres Rodriguez"
-      },
-      {
-        "id": "bassinga",
-        "name": "Bassinga"
-      },
-      {
-        "id": "elias",
-        "name": "Elias"
       },
       {
         "id": "ivan-medina",
@@ -860,32 +700,16 @@
         "name": "Rafa Cruz"
       },
       {
-        "id": "tarrega",
-        "name": "Tárrega"
-      },
-      {
         "id": "de-haas",
         "name": "De Haas"
-      },
-      {
-        "id": "i-cordoba",
-        "name": "I. Córdoba"
       },
       {
         "id": "ndukwe",
         "name": "Ndukwe"
       },
       {
-        "id": "thiago",
-        "name": "Thiago"
-      },
-      {
         "id": "lalo",
         "name": "Lalo"
-      },
-      {
-        "id": "a-campos",
-        "name": "A. Campos"
       },
       {
         "id": "guillermo",
@@ -896,40 +720,8 @@
         "name": "David López"
       },
       {
-        "id": "alex-sala",
-        "name": "Alex Sala"
-      },
-      {
-        "id": "josep-cerda",
-        "name": "Josep Cerdà"
-      },
-      {
-        "id": "orejuela",
-        "name": "Orejuela"
-      },
-      {
-        "id": "calatayud",
-        "name": "Calatayud"
-      },
-      {
-        "id": "m-roman",
-        "name": "M. Román"
-      },
-      {
         "id": "davinchi",
         "name": "Davinchi"
-      },
-      {
-        "id": "mario-martin",
-        "name": "Mario Martín"
-      },
-      {
-        "id": "satriano",
-        "name": "Satriano"
-      },
-      {
-        "id": "o-lopez",
-        "name": "O. Lopez"
       },
       {
         "id": "j-bonar",
@@ -1466,38 +1258,34 @@
       {
         "id": "city-a-christos-mouzakitis",
         "name": "Christos Mouzakitis"
-      },
-      {
-        "id": "oviedo-jacobo-gonzalez",
-        "name": "Jacobo Glez."
       }
     ]
   },
   "clubs": {
     "totalInGraph": 1393,
-    "profiles": 777,
+    "profiles": 792,
     "withHonours": 139,
-    "withStadiumName": 927,
-    "withFoundingYear": 992,
+    "withStadiumName": 999,
+    "withFoundingYear": 997,
     "withSeasonRecords": 428,
-    "profilesWithFoundingYear": 773,
-    "profilesWithStadiumPhoto": 90,
-    "profilesWithSeasonRecords": 367,
+    "profilesWithFoundingYear": 792,
+    "profilesWithStadiumPhoto": 103,
+    "profilesWithSeasonRecords": 368,
     "profilesWithGuide": 177,
-    "missingProfileCoverage": 616
+    "missingProfileCoverage": 601
   },
   "portraits": {
-    "accepted": 1266,
+    "accepted": 1319,
     "rejected": 838,
     "licences": {
-      "CC BY 4.0": 70,
-      "CC BY-SA 4.0": 592,
-      "CC BY 3.0": 82,
-      "CC BY-SA 3.0": 111,
-      "CC BY 2.0": 72,
-      "CC BY-SA 2.0": 45,
-      "Public domain": 41,
-      "CC0": 233,
+      "CC BY 4.0": 73,
+      "CC BY-SA 4.0": 612,
+      "CC BY 3.0": 86,
+      "CC BY-SA 3.0": 116,
+      "CC BY 2.0": 77,
+      "CC BY-SA 2.0": 47,
+      "Public domain": 52,
+      "CC0": 236,
       "CC BY 2.5": 5,
       "CC BY-SA 2.5 es": 1,
       "CC BY 3.0 br": 5,
@@ -1513,16 +1301,16 @@
       "Download failed: The operation was aborted due to timeout": 1,
       "Download failed: fetch failed": 1,
       "Download failed: 429": 191,
-      "No Wikidata P18 image": 277,
+      "No Wikidata P18 image": 18,
       "Image title looks non-portrait": 3,
       "Commons metadata unavailable": 48,
       "Download failed: HTTP 429": 24,
-      "licence Attribution": 2,
-      "source too small": 19,
-      "download HTTP 429": 112,
+      "licence Attribution": 1,
+      "source too small": 11,
+      "download HTTP 429": 104,
       "no valid cached file": 1,
-      "no validated Commons candidate": 26,
-      "download failed: HTTP 429": 1,
+      "no validated Commons candidate": 295,
+      "download failed: HTTP 429": 10,
       "ambiguous Commons search title: File:George Hemmings (cropped).jpg": 1,
       "ambiguous Commons search title: File:Alex Toth.jpg": 1,
       "ambiguous Commons search title: File:Constancio C. Rivero (Rosario Central). - El Gráfico 1257.jpg": 1,
@@ -1562,7 +1350,6 @@
       "ambiguous Commons search title: File:Centro Histórico, 16.9 -- 2023 -- Córdoba, España.jpg": 1,
       "ambiguous Commons search title: File:Parque nacional serra da capivara-THIAGO CAMPI-03.jpg": 1,
       "ambiguous Commons search title: File:A Partida dos Voluntários Campistas em 1865\" (Óleo sobre tela - Museu Histórico de Campos dos Goytacazes).jpg": 1,
-      "ambiguous Commons search title: File:Guillermo Lasso inauguration (6) (cropped).jpg": 1,
       "ambiguous Commons search title: File:Plandolit sala noble 03 Alex Tena.jpg": 1,
       "ambiguous Commons search title: File:Casa Josep Cerdà.jpg": 1,
       "ambiguous Commons search title: File:Sachatamia orejuela.jpg": 1,
@@ -1571,8 +1358,7 @@
       "ambiguous Commons search title: File:Juan Mario Martín Wanmario.jpg": 1,
       "ambiguous Commons search title: File:Vista di satriano cz.jpg": 1,
       "ambiguous Commons search title: File:Clara Lopez O.jpg": 1,
-      "licence GFDL 1.2": 1,
-      "licence GFDL": 1
+      "licence GFDL 1.2": 1
     },
     "manifest": "src/data/playerPortraits.json",
     "files": "public/images/players/",
@@ -1581,20 +1367,20 @@
   },
   "stadiums": {
     "checked": 102,
-    "accepted": 90,
+    "accepted": 103,
     "rejected": 23,
     "licences": {
       "CC BY 3.0": 8,
       "CC BY-SA 2.0": 8,
-      "CC BY 4.0": 7,
-      "CC BY 2.0": 11,
-      "CC BY-SA 4.0": 27,
+      "CC BY 4.0": 9,
+      "CC BY 2.0": 12,
+      "CC BY-SA 4.0": 31,
       "CC BY-SA 3.0": 11,
-      "CC0": 4,
+      "CC0": 5,
       "CC BY 2.5": 2,
       "Public domain": 4,
       "CC BY-SA 2.5": 1,
-      "CC BY-SA 3.0 de": 7
+      "CC BY-SA 3.0 de": 12
     },
     "manifest": "src/data/stadiumPhotos.json",
     "files": "public/images/stadiums/",
@@ -2996,10 +2782,10 @@
   },
   "contradictionsAndGaps": [
     "156 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
-    "356 players have no accepted portrait; profiles use an original type fallback.",
+    "303 players have no accepted portrait; profiles use an original type fallback.",
     "3517 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
-    "4 profile clubs have no founded year in the dataset.",
-    "466 clubs in the full graph have no recorded stadium name.",
+    "0 profile clubs have no founded year in the dataset.",
+    "394 clubs in the full graph have no recorded stadium name.",
     "428 clubs have league records from OpenFootball 2021–2026 (128346 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
     "No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.",
     "No live squads, fixtures, results or transfer data are included."

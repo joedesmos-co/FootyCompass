@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-09T11:48:05.745Z",
+  "policy": "Representative cross-checks only. Most honour rows remain attributed source records, not independently verified complete cabinets.",
+  "checks": [
+    {
+      "id": "messi-ballon-dor",
+      "claim": "Lionel Messi: 8 Ballon d’Or wins.",
+      "status": "independently-confirmed",
+      "sources": [
+        "https://www.ballondor.com/en/winners"
+      ],
+      "note": "Official winners list: 2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023."
+    },
+    {
+      "id": "ronaldo-ballon-dor",
+      "claim": "Cristiano Ronaldo: 5 Ballon d’Or wins.",
+      "status": "independently-confirmed",
+      "sources": [
+        "https://www.ballondor.com/en/winners"
+      ],
+      "note": "Official winners list: 2008, 2013, 2014, 2016, 2017."
+    },
+    {
+      "id": "carli-lloyd",
+      "claim": "Carli Lloyd: 2 World Cups, 2 Olympic golds, 316 caps and 134 goals.",
+      "status": "independently-confirmed",
+      "sources": [
+        "https://www.ussoccer.com/players/l/carli-lloyd"
+      ],
+      "note": "U.S. Soccer player page confirms appearances 316, goals 134 and the international honours listed in the profile."
+    },
+    {
+      "id": "marta-world-player",
+      "claim": "Marta: 6 FIFA World Player / The Best FIFA Women’s Player wins.",
+      "status": "source-attributed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marta_(footballer)"
+      ],
+      "note": "Attributed Wikipedia honours row; not independently re-checked against a single FIFA list in this pass."
+    },
+    {
+      "id": "ramos-champions-league",
+      "claim": "Sergio Ramos: 4 UEFA Champions League titles.",
+      "status": "source-attributed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sergio_Ramos"
+      ],
+      "note": "Attributed Wikipedia honours row; the four wins are 2014, 2016, 2017 and 2018."
+    },
+    {
+      "id": "iniesta-champions-league",
+      "claim": "Andrés Iniesta: 4 UEFA Champions League titles.",
+      "status": "source-attributed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+      ],
+      "note": "Attributed Wikipedia honours row; the four wins are 2006, 2009, 2011 and 2015."
+    }
+  ]
+}

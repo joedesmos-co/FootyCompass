@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-09T13:15:48.299Z",
+  "policy": "Representative club trophy cross-checks against the club history pages used for the heritage layer. These confirm the recorded source row, not an independently audited complete cabinet.",
+  "checks": [
+    {
+      "clubId": "arsenal",
+      "competition": "League titles",
+      "recorded": 14,
+      "status": "source-confirmed",
+      "source": "https://en.wikipedia.org/wiki/Arsenal_F.C."
+    },
+    {
+      "clubId": "manchester-united",
+      "competition": "League titles",
+      "recorded": 20,
+      "status": "source-confirmed",
+      "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+    },
+    {
+      "clubId": "real-madrid",
+      "competition": "UEFA Champions League",
+      "recorded": 15,
+      "status": "source-confirmed",
+      "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+    },
+    {
+      "clubId": "bayern-munich",
+      "competition": "Bundesliga",
+      "recorded": 35,
+      "status": "source-confirmed",
+      "source": "https://en.wikipedia.org/wiki/FC_Bayern_Munich"
+    },
+    {
+      "clubId": "sporting-cp",
+      "competition": "Primeira Liga",
+      "recorded": 21,
+      "status": "source-confirmed",
+      "source": "https://en.wikipedia.org/wiki/Sporting_CP"
+    },
+    {
+      "clubId": "corinthians",
+      "competition": "Campeonato Brasileiro Série A",
+      "recorded": 7,
+      "status": "source-confirmed",
+      "source": "https://en.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista"
+    }
+  ]
+}
