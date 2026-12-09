@@ -17,9 +17,10 @@ export function isAdEligible(route) {
 export function stripAdsenseArtifacts(html) {
   return html
     .replace(/<ins[^>]*class="[^"]*adsbygoogle[^"]*"[\s\S]*?<\/ins>/gi, '')
-    .replace(/<iframe[^>]*(?:aswift|googleads\.g\.doubleclick\.net|pagead2\.googlesyndication\.com|fundingchoicesmessages\.google\.com)[\s\S]*?<\/iframe>/gi, '')
+    .replace(/<iframe[^>]*(?:aswift|googleads\.g\.doubleclick\.net|pagead2\.googlesyndication\.com|ep2\.adtrafficquality\.google|www\.google\.com\/recaptcha|fundingchoicesmessages\.google\.com)[\s\S]*?<\/iframe>/gi, '')
     .replace(/<div[^>]*id="aswift_[^"]*"[\s\S]*?<\/div>/gi, '')
-    .replace(/<script[^>]*(?:adsbygoogle|googletag|googleads)[\s\S]*?<\/script>/gi, '')
+    .replace(/<script[^>]*(?:adsbygoogle|googletag|googleads|googlesyndication|doubleclick|adtrafficquality|recaptcha\/api2\/aframe)[\s\S]*?<\/script>/gi, '')
+    .replace(/<script[^>]*src="[^"]*(?:pagead2|googlesyndication|doubleclick|adtrafficquality)[^"]*"[\s\S]*?<\/script>/gi, '')
     .replace(/\sdata-adsbygoogle-status="[^"]*"/g, '')
     .replace(/\sdata-ad-hi="[^"]*"/g, '');
 }

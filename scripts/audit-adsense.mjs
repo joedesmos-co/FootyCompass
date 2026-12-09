@@ -84,7 +84,8 @@ if (LIVE) {
       report.errors.push({ route: route.path, error: `Excluded page script count ${count}` });
     }
     if (html.includes('adsbygoogle.push')) report.errors.push({ route: route.path, error: 'Ad-unit push call found' });
-    if (/class="[^"]*adsbygoogle|aswift|googleads\.g\.doubleclick\.net|pagead2\.googlesyndication\.com\/pagead\/ads/i.test(html)) report.errors.push({ route: route.path, error: 'Rendered advertising DOM/iframe found' });
+    const withoutScript = html.replace(/<script[^>]+adsbygoogle\.js\?client=[^>]+><\/script>/g, '');
+    if (/class="[^"]*adsbygoogle|aswift|googlesyndication|doubleclick|adtrafficquality|recaptcha\/api2/i.test(withoutScript)) report.errors.push({ route: route.path, error: 'Rendered advertising DOM/iframe found' });
   }
 }
 
