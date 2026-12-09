@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './base.js';
 import { waitForApp } from './helpers.js';
 
 const PROOFS = ['broadcast', 'collection', 'culture-proof'];

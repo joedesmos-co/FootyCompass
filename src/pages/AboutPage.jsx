@@ -56,6 +56,11 @@ export default function AboutPage() {
               Career spells are the statements recorded in Wikidata. An open-ended spell means the source records no end date; it does not prove the player is currently registered at that club. Honours are the records present in the source and may be incomplete. The <Link to="/sources">data sources page</Link> lists the exact scope, retrieval date and known limitations.
             </p>
 
+            <h2>How it is funded</h2>
+            <p>
+              FootyCompass is an independent project. Google AdSense is integrated on substantial public football pages, but ad units and automatic placements are disabled pending site review and consent configuration. Advertising does not determine which records are published or how clubs and players are described. There are no paid placements in the football data.
+            </p>
+
             <h2>Who made it</h2>
             <p>
               FootyCompass is an independent project. It is not affiliated with any club, league, federation or player. Club and competition names are used for identification; the visual marks on the site are original FootyCompass graphics, not official crests.

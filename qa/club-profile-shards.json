@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T01:22:04.066Z",
-  "clubs": 1424,
-  "indexable": 773,
+  "generatedAt": "2026-12-09T03:20:01.843Z",
+  "clubs": 1393,
+  "indexable": 777,
   "withGuide": 177,
   "withSquad": 60,
   "shards": [
@@ -164,7 +164,7 @@
       "current": 0,
       "legends": 5,
       "guide": true,
-      "seasons": 0,
+      "seasons": 7,
       "indexable": true
     },
     {
@@ -605,7 +605,7 @@
       "current": 0,
       "legends": 3,
       "guide": true,
-      "seasons": 0,
+      "seasons": 7,
       "indexable": true
     },
     {
@@ -700,7 +700,7 @@
     },
     {
       "id": "sbv-vitesse",
-      "players": 6,
+      "players": 10,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -848,7 +848,7 @@
       "current": 0,
       "legends": 3,
       "guide": true,
-      "seasons": 0,
+      "seasons": 7,
       "indexable": true
     },
     {
@@ -1109,7 +1109,7 @@
       "current": 0,
       "legends": 3,
       "guide": true,
-      "seasons": 0,
+      "seasons": 7,
       "indexable": true
     },
     {
@@ -1150,7 +1150,7 @@
     },
     {
       "id": "cr-vasco-da-gama",
-      "players": 4,
+      "players": 5,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -1208,7 +1208,7 @@
       "current": 0,
       "legends": 5,
       "guide": true,
-      "seasons": 0,
+      "seasons": 7,
       "indexable": true
     },
     {
@@ -1267,7 +1267,7 @@
     },
     {
       "id": "girondins-de-bordeaux",
-      "players": 5,
+      "players": 7,
       "current": 0,
       "legends": 0,
       "guide": true,
@@ -2086,7 +2086,7 @@
     },
     {
       "id": "associacao-atletica-portuguesa",
-      "players": 1,
+      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -2275,7 +2275,7 @@
     },
     {
       "id": "montpellier-herault-sport-club",
-      "players": 8,
+      "players": 10,
       "current": 0,
       "legends": 5,
       "guide": true,
@@ -2878,7 +2878,7 @@
     },
     {
       "id": "es-troyes",
-      "players": 4,
+      "players": 9,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -3103,7 +3103,7 @@
     },
     {
       "id": "hoffenheim",
-      "players": 24,
+      "players": 41,
       "current": 35,
       "legends": 5,
       "guide": true,
@@ -3112,7 +3112,7 @@
     },
     {
       "id": "celta-vigo",
-      "players": 29,
+      "players": 31,
       "current": 30,
       "legends": 5,
       "guide": true,
@@ -3274,7 +3274,7 @@
     },
     {
       "id": "estudiantes-de-la-plata",
-      "players": 5,
+      "players": 7,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -3355,7 +3355,7 @@
     },
     {
       "id": "real-valladolid",
-      "players": 11,
+      "players": 15,
       "current": 0,
       "legends": 0,
       "guide": true,
@@ -3472,7 +3472,7 @@
     },
     {
       "id": "us-cremonese",
-      "players": 2,
+      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -3661,7 +3661,7 @@
     },
     {
       "id": "union-deportiva-almeria",
-      "players": 8,
+      "players": 10,
       "current": 0,
       "legends": 0,
       "guide": true,
@@ -4237,7 +4237,7 @@
     },
     {
       "id": "real-betis-balompie",
-      "players": 26,
+      "players": 32,
       "current": 34,
       "legends": 5,
       "guide": true,
@@ -4309,7 +4309,7 @@
     },
     {
       "id": "dijon-fco",
-      "players": 5,
+      "players": 9,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -4390,7 +4390,7 @@
     },
     {
       "id": "nancy-lorraine",
-      "players": 2,
+      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": true,
@@ -4507,7 +4507,7 @@
     },
     {
       "id": "real-oviedo",
-      "players": 11,
+      "players": 13,
       "current": 31,
       "legends": 0,
       "guide": true,
@@ -4687,7 +4687,7 @@
     },
     {
       "id": "club-atletico-velez-sarsfield",
-      "players": 2,
+      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -5434,7 +5434,7 @@
     },
     {
       "id": "spvgg-greuther-furth",
-      "players": 3,
+      "players": 8,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -5650,7 +5650,7 @@
     },
     {
       "id": "u-s-salernitana-1919",
-      "players": 3,
+      "players": 5,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -5767,7 +5767,7 @@
     },
     {
       "id": "paderborn-07",
-      "players": 2,
+      "players": 6,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -6046,7 +6046,7 @@
     },
     {
       "id": "bsc-young-boys",
-      "players": 2,
+      "players": 6,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -6235,7 +6235,7 @@
     },
     {
       "id": "sochaux-montbeliard",
-      "players": 5,
+      "players": 8,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -6802,7 +6802,7 @@
     },
     {
       "id": "lb-chateauroux",
-      "players": 2,
+      "players": 5,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -6820,7 +6820,7 @@
     },
     {
       "id": "clermont-foot-63",
-      "players": 1,
+      "players": 5,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -6937,7 +6937,7 @@
     },
     {
       "id": "ad-alcorcon",
-      "players": 2,
+      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -7027,7 +7027,7 @@
     },
     {
       "id": "sociedad-deportiva-ponferradina",
-      "players": 3,
+      "players": 7,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -7378,7 +7378,7 @@
     },
     {
       "id": "g-d-estoril-praia",
-      "players": 1,
+      "players": 3,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -7675,7 +7675,7 @@
     },
     {
       "id": "real-murcia",
-      "players": 1,
+      "players": 3,
       "current": 0,
       "legends": 0,
       "guide": true,
@@ -7828,7 +7828,7 @@
     },
     {
       "id": "ingolstadt-04",
-      "players": 1,
+      "players": 3,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -8683,7 +8683,7 @@
     },
     {
       "id": "centre-desports-sabadell-futbol-club",
-      "players": 2,
+      "players": 5,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -8719,7 +8719,7 @@
     },
     {
       "id": "lyngby-boldklub",
-      "players": 1,
+      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -9645,26 +9645,8 @@
       "indexable": false
     },
     {
-      "id": "young-boys-infobox",
-      "players": 4,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
       "id": "fredericia-infobox",
       "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "lyngby-infobox",
-      "players": 1,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -9692,33 +9674,6 @@
     {
       "id": "rennes-ii-infobox",
       "players": 0,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "dijon-infobox",
-      "players": 4,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "salernitana-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "fc-ingolstadt-infobox",
-      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -9791,33 +9746,6 @@
     {
       "id": "altrincham-infobox",
       "players": 1,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "vasco-da-gama-infobox",
-      "players": 1,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "portuguesa-santista-infobox",
-      "players": 1,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "valladolid-infobox",
-      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -9948,7 +9876,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 5,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "pisa-was-on-atalanta-squad-in-two-august-2025-games-so-there-are-two-separate-loans-not-the-same-loan-extended-infobox",
@@ -10059,15 +9987,6 @@
       "indexable": false
     },
     {
-      "id": "alcorcon-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
       "id": "jong-volendam-infobox",
       "players": 2,
       "current": 0,
@@ -10086,43 +10005,7 @@
       "indexable": false
     },
     {
-      "id": "velez-sarsfield-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 2,
-      "indexable": false
-    },
-    {
-      "id": "oviedo-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
       "id": "hospitalet-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "sabadell-infobox",
-      "players": 3,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "almeria-infobox",
       "players": 2,
       "current": 0,
       "legends": 0,
@@ -10133,15 +10016,6 @@
     {
       "id": "olot-infobox",
       "players": 1,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "ponferradina-infobox",
-      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -10178,15 +10052,6 @@
     {
       "id": "celta-b-infobox",
       "players": 0,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "celta-infobox",
-      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -10232,15 +10097,6 @@
     {
       "id": "river-plate-infobox",
       "players": 1,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 2,
-      "indexable": false
-    },
-    {
-      "id": "estudiantes-infobox",
-      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -10376,15 +10232,6 @@
     {
       "id": "gerena-infobox",
       "players": 1,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "betis-infobox",
-      "players": 6,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -10578,7 +10425,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 7,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "cadiz-infobox",
@@ -10680,15 +10527,6 @@
       "indexable": false
     },
     {
-      "id": "murcia-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
       "id": "lugo-infobox",
       "players": 1,
       "current": 0,
@@ -10770,15 +10608,6 @@
       "indexable": false
     },
     {
-      "id": "cremonese-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
       "id": "conquense-infobox",
       "players": 1,
       "current": 0,
@@ -10821,15 +10650,6 @@
       "legends": 0,
       "guide": false,
       "seasons": 10,
-      "indexable": false
-    },
-    {
-      "id": "greuther-furth-infobox",
-      "players": 5,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
       "indexable": false
     },
     {
@@ -10887,15 +10707,6 @@
       "indexable": false
     },
     {
-      "id": "vitesse-infobox",
-      "players": 4,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 5,
-      "indexable": false
-    },
-    {
       "id": "luzern-u21-infobox",
       "players": 0,
       "current": 0,
@@ -10929,16 +10740,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 10,
-      "indexable": false
-    },
-    {
-      "id": "tsg-hoffenheim-infobox",
-      "players": 17,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 6,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "viktoria-plzen-b-infobox",
@@ -10997,15 +10799,6 @@
     {
       "id": "sc-paderborn-ii-infobox",
       "players": 0,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "sc-paderborn-infobox",
-      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -11186,24 +10979,6 @@
     {
       "id": "1-fc-kaiserslautern-ii-infobox",
       "players": 0,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "sochaux-infobox",
-      "players": 3,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 7,
-      "indexable": false
-    },
-    {
-      "id": "clermont-infobox",
-      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -11514,7 +11289,7 @@
       "legends": 0,
       "guide": false,
       "seasons": 13,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "oh-leuven-infobox",
@@ -11670,15 +11445,6 @@
       "indexable": false
     },
     {
-      "id": "troyes-infobox",
-      "players": 5,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
       "id": "lucchese-infobox",
       "players": 1,
       "current": 0,
@@ -11726,15 +11492,6 @@
     {
       "id": "chateauroux-ii-infobox",
       "players": 0,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "chateauroux-infobox",
-      "players": 3,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -11904,26 +11661,8 @@
       "indexable": false
     },
     {
-      "id": "nancy-infobox",
-      "players": 2,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
       "id": "nancy-b-infobox",
       "players": 0,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "montpellier-infobox",
-      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -11969,15 +11708,6 @@
     {
       "id": "umraniyespor-infobox",
       "players": 1,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "estoril-infobox",
-      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -12050,15 +11780,6 @@
     {
       "id": "bordeaux-b-infobox",
       "players": 0,
-      "current": 0,
-      "legends": 0,
-      "guide": false,
-      "seasons": 0,
-      "indexable": false
-    },
-    {
-      "id": "bordeaux-infobox",
-      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,

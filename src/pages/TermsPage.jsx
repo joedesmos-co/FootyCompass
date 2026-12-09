@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Seo from '../components/layout/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
 import styles from '../styles/static.module.css';
@@ -47,12 +48,21 @@ export default function TermsPage() {
               Data retrieved from Wikidata is available under CC0. Wikipedia links are provided for further reading under CC BY-SA; no Wikipedia article text is reproduced here.
             </p>
 
+            <h2>Advertising</h2>
+            <p>
+              FootyCompass has integrated Google AdSense using publisher ID <code>ca-pub-8017727208750483</code>. Ad units and automatic placements are disabled pending site review and consent configuration. Advertising, when enabled, does not change factual records or give advertisers approval over editorial content. Sponsored content, if ever introduced, will be labelled separately.
+            </p>
+            <p>
+              Do not click advertisements repeatedly, use automated tools to generate impressions or attempt to manipulate advertising measurement. Advertising choices and consent are described in the <Link to="/privacy">privacy policy</Link>.
+            </p>
+
             <h2>Acceptable use</h2>
             <ul>
               <li>Do not attempt to disrupt, overload or gain unauthorised access to the site or its infrastructure.</li>
               <li>Do not use the site to harass, impersonate or mislead.</li>
               <li>Do not remove attribution when quoting or reusing content.</li>
               <li>Do not use automated tools to extract the site at a scale that degrades service for others.</li>
+              <li>Do not generate artificial advertising impressions, clicks or traffic.</li>
             </ul>
 
             <h2>External links</h2>

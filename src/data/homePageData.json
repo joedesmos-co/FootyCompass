@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T01:22:04.364Z",
+  "generatedAt": "2026-12-09T03:20:02.184Z",
   "stats": {
     "players": 1622,
-    "clubs": 773,
-    "allClubs": 1424,
+    "clubs": 777,
+    "allClubs": 1393,
     "leagues": 12,
     "spells": 6636
   },
@@ -375,7 +375,7 @@
         "file": "/images/players/william-saliba.jpg",
         "thumb": "/images/players/thumbs/william-saliba.jpg"
       },
-      "honours": 0
+      "honours": 16
     },
     {
       "id": "david-raya",
@@ -886,6 +886,16 @@
       "legendName": "Cristhian Stuani"
     },
     {
+      "id": "hoffenheim",
+      "name": "Hoffenheim",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "playerCount": 41,
+      "honoursCount": 0,
+      "hasGuide": true,
+      "legendName": "Oliver Baumann"
+    },
+    {
       "id": "nottingham-forest",
       "name": "Nottingham Forest",
       "leagueName": "Premier League",
@@ -914,16 +924,6 @@
       "honoursCount": 2,
       "hasGuide": true,
       "legendName": "Sergio Ramos"
-    },
-    {
-      "id": "sunderland",
-      "name": "Sunderland",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "playerCount": 38,
-      "honoursCount": 0,
-      "hasGuide": true,
-      "legendName": "Luke O'Nien"
     }
   ],
   "featuredSeasons": [
@@ -1066,7 +1066,7 @@
       "country": "Spain",
       "clubs": 23,
       "seasonClubs": 20,
-      "players": 352
+      "players": 359
     },
     {
       "id": "bundesliga",
@@ -1074,7 +1074,7 @@
       "country": "Germany",
       "clubs": 21,
       "seasonClubs": 20,
-      "players": 207
+      "players": 222
     },
     {
       "id": "ligue-1",
@@ -1433,6 +1433,14 @@
       "legendName": "Cristhian Stuani"
     },
     {
+      "id": "hoffenheim",
+      "name": "Hoffenheim",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "hasGuide": true,
+      "legendName": "Oliver Baumann"
+    },
+    {
       "id": "nottingham-forest",
       "name": "Nottingham Forest",
       "leagueName": "Premier League",
@@ -1561,6 +1569,22 @@
       "legendName": "Lionel Messi"
     },
     {
+      "id": "real-betis-balompie",
+      "name": "Real Betis Balompié",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "hasGuide": true,
+      "legendName": "Marc Bartra"
+    },
+    {
+      "id": "celta-vigo",
+      "name": "Celta Vigo",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "hasGuide": true,
+      "legendName": "Iago Aspas"
+    },
+    {
       "id": "rb-leipzig",
       "name": "RB Leipzig",
       "leagueName": "3. Liga",
@@ -1575,14 +1599,6 @@
       "country": "United States",
       "hasGuide": true,
       "legendName": "Lionel Messi"
-    },
-    {
-      "id": "celta-vigo",
-      "name": "Celta Vigo",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "hasGuide": true,
-      "legendName": "Iago Aspas"
     },
     {
       "id": "toulouse",
@@ -1617,14 +1633,6 @@
       "legendName": "Takumi Minamino"
     },
     {
-      "id": "real-betis-balompie",
-      "name": "Real Betis Balompié",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "hasGuide": true,
-      "legendName": "Marc Bartra"
-    },
-    {
       "id": "sporting-cp",
       "name": "Sporting CP",
       "leagueName": "Primeira Liga",
@@ -1639,14 +1647,6 @@
       "country": "Spain",
       "hasGuide": true,
       "legendName": "Enzo Loiodice"
-    },
-    {
-      "id": "hoffenheim",
-      "name": "Hoffenheim",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "hasGuide": true,
-      "legendName": "Oliver Baumann"
     },
     {
       "id": "leicester-city",
@@ -1841,6 +1841,14 @@
       "legendName": null
     },
     {
+      "id": "real-valladolid",
+      "name": "Real Valladolid",
+      "leagueName": "LaLiga 2",
+      "country": "Spain",
+      "hasGuide": true,
+      "legendName": null
+    },
+    {
       "id": "real-zaragoza",
       "name": "Real Zaragoza",
       "leagueName": "LaLiga 2",
@@ -1945,6 +1953,14 @@
       "legendName": "Oliver Baumann"
     },
     {
+      "id": "real-oviedo",
+      "name": "Real Oviedo",
+      "leagueName": "La Liga",
+      "country": "Spain",
+      "hasGuide": true,
+      "legendName": null
+    },
+    {
       "id": "reims",
       "name": "Reims",
       "leagueName": "Ligue 1",
@@ -2039,22 +2055,6 @@
       "country": "Brazil",
       "hasGuide": true,
       "legendName": "Zico"
-    },
-    {
-      "id": "real-oviedo",
-      "name": "Real Oviedo",
-      "leagueName": "La Liga",
-      "country": "Spain",
-      "hasGuide": true,
-      "legendName": null
-    },
-    {
-      "id": "real-valladolid",
-      "name": "Real Valladolid",
-      "leagueName": "LaLiga 2",
-      "country": "Spain",
-      "hasGuide": true,
-      "legendName": null
     },
     {
       "id": "udinese",
@@ -2177,6 +2177,14 @@
       "legendName": null
     },
     {
+      "id": "montpellier-herault-sport-club",
+      "name": "Montpellier Hérault Sport Club",
+      "leagueName": "Ligue 1",
+      "country": "France",
+      "hasGuide": true,
+      "legendName": "Benjamin Lecomte"
+    },
+    {
       "id": "olympiacos",
       "name": "Olympiacos",
       "leagueName": "Super League Greece",
@@ -2193,8 +2201,24 @@
       "legendName": "Jack Butland"
     },
     {
+      "id": "sbv-vitesse",
+      "name": "SBV Vitesse",
+      "leagueName": "Eredivisie",
+      "country": "Netherlands",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "sd-eibar",
       "name": "SD Eibar",
+      "leagueName": "LaLiga 2",
+      "country": "Spain",
+      "hasGuide": true,
+      "legendName": null
+    },
+    {
+      "id": "union-deportiva-almeria",
+      "name": "Unión Deportiva Almería",
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
@@ -2241,11 +2265,27 @@
       "legendName": "Ronaldo Nazário"
     },
     {
+      "id": "dijon-fco",
+      "name": "Dijon FCO",
+      "leagueName": "Ligue 2",
+      "country": "France",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "elche",
       "name": "Elche",
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
+      "legendName": null
+    },
+    {
+      "id": "es-troyes",
+      "name": "ES Troyes AC",
+      "leagueName": "Ligue 2",
+      "country": "France",
+      "hasGuide": false,
       "legendName": null
     },
     {
@@ -2345,20 +2385,20 @@
       "legendName": null
     },
     {
+      "id": "sochaux-montbeliard",
+      "name": "FC Sochaux-Montbéliard",
+      "leagueName": "Ligue 2",
+      "country": "France",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "la-galaxy",
       "name": "LA Galaxy",
       "leagueName": "Major League Soccer",
       "country": "United States",
       "hasGuide": true,
       "legendName": "Landon Donovan"
-    },
-    {
-      "id": "montpellier-herault-sport-club",
-      "name": "Montpellier Hérault Sport Club",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "hasGuide": true,
-      "legendName": "Benjamin Lecomte"
     },
     {
       "id": "palmeiras",
@@ -2393,18 +2433,18 @@
       "legendName": null
     },
     {
+      "id": "spvgg-greuther-furth",
+      "name": "SpVgg Greuther Fürth",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "stoke-city",
       "name": "Stoke City",
       "leagueName": "Premier League",
       "country": "United Kingdom",
-      "hasGuide": true,
-      "legendName": null
-    },
-    {
-      "id": "union-deportiva-almeria",
-      "name": "Unión Deportiva Almería",
-      "leagueName": "LaLiga 2",
-      "country": "Spain",
       "hasGuide": true,
       "legendName": null
     },
@@ -2445,6 +2485,22 @@
       "name": "Cercle Brugge K.S.V.",
       "leagueName": "Belgian Pro League",
       "country": "Belgium",
+      "hasGuide": true,
+      "legendName": null
+    },
+    {
+      "id": "estudiantes-de-la-plata",
+      "name": "Estudiantes de La Plata",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "girondins-de-bordeaux",
+      "name": "FC Girondins de Bordeaux",
+      "leagueName": "Ligue 1",
+      "country": "France",
       "hasGuide": true,
       "legendName": null
     },
@@ -2529,6 +2585,14 @@
       "legendName": "Marco Bizot"
     },
     {
+      "id": "sociedad-deportiva-ponferradina",
+      "name": "Sociedad Deportiva Ponferradina",
+      "leagueName": "LaLiga 2",
+      "country": "Spain",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "elversberg",
       "name": "SV Elversberg",
       "leagueName": "2. Bundesliga",
@@ -2577,6 +2641,14 @@
       "legendName": null
     },
     {
+      "id": "bsc-young-boys",
+      "name": "BSC Young Boys",
+      "leagueName": "Swiss Super League",
+      "country": "Switzerland",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "como",
       "name": "Como",
       "leagueName": "Serie A",
@@ -2597,6 +2669,14 @@
       "name": "F.C. Lorient",
       "leagueName": "Ligue 2",
       "country": "France",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "hansa-rostock-infobox",
+      "name": "Hansa Rostock",
+      "leagueName": null,
+      "country": null,
       "hasGuide": false,
       "legendName": null
     },
@@ -2641,10 +2721,10 @@
       "legendName": null
     },
     {
-      "id": "sbv-vitesse",
-      "name": "SBV Vitesse",
-      "leagueName": "Eredivisie",
-      "country": "Netherlands",
+      "id": "paderborn-07",
+      "name": "SC Paderborn 07",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
       "hasGuide": false,
       "legendName": null
     },
@@ -2793,6 +2873,14 @@
       "legendName": null
     },
     {
+      "id": "centre-desports-sabadell-futbol-club",
+      "name": "Centre d'Esports Sabadell Futbol Club",
+      "leagueName": "Primera Federación",
+      "country": "Spain",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "rayo-majadahonda",
       "name": "CF Rayo Majadahonda",
       "leagueName": "Primera Federación",
@@ -2805,6 +2893,14 @@
       "name": "Chicago Stars",
       "leagueName": "National Women's Soccer League",
       "country": "United States",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "clermont-foot-63",
+      "name": "Clermont Foot 63",
+      "leagueName": "Ligue 1",
+      "country": "France",
       "hasGuide": false,
       "legendName": null
     },
@@ -2825,6 +2921,14 @@
       "legendName": null
     },
     {
+      "id": "cr-vasco-da-gama",
+      "name": "CR Vasco da Gama",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "deportivo-de-a-coruna",
       "name": "Deportivo de A Coruña",
       "leagueName": "La Liga",
@@ -2833,26 +2937,10 @@
       "legendName": null
     },
     {
-      "id": "dijon-fco",
-      "name": "Dijon FCO",
-      "leagueName": "Ligue 2",
-      "country": "France",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
       "id": "doncaster-rovers",
       "name": "Doncaster Rovers",
       "leagueName": "EFL League One",
       "country": "United Kingdom",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "estudiantes-de-la-plata",
-      "name": "Estudiantes de La Plata",
-      "leagueName": "Argentine Primera División",
-      "country": "Argentina",
       "hasGuide": false,
       "legendName": null
     },
@@ -2873,22 +2961,6 @@
       "legendName": null
     },
     {
-      "id": "girondins-de-bordeaux",
-      "name": "FC Girondins de Bordeaux",
-      "leagueName": "Ligue 1",
-      "country": "France",
-      "hasGuide": true,
-      "legendName": null
-    },
-    {
-      "id": "sochaux-montbeliard",
-      "name": "FC Sochaux-Montbéliard",
-      "leagueName": "Ligue 2",
-      "country": "France",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
       "id": "hercules",
       "name": "Hércules",
       "leagueName": "LaLiga 2",
@@ -2901,6 +2973,14 @@
       "name": "Kawasaki Frontale",
       "leagueName": "J1 League",
       "country": "Japan",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "lb-chateauroux",
+      "name": "LB Châteauroux",
+      "leagueName": "Ligue 3",
+      "country": "France",
       "hasGuide": false,
       "legendName": null
     },
@@ -2985,6 +3065,14 @@
       "legendName": null
     },
     {
+      "id": "u-s-salernitana-1919",
+      "name": "U.S. Salernitana 1919",
+      "leagueName": "Serie B",
+      "country": "Italy",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "vissel-kobe",
       "name": "Vissel Kobe",
       "leagueName": "J1 League",
@@ -3009,10 +3097,26 @@
       "legendName": null
     },
     {
+      "id": "nancy-lorraine",
+      "name": "A.S. Nancy-Lorraine",
+      "leagueName": "Ligue 3",
+      "country": "France",
+      "hasGuide": true,
+      "legendName": null
+    },
+    {
       "id": "accrington-stanley",
       "name": "Accrington Stanley",
       "leagueName": "EFL League Two",
       "country": "United Kingdom",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "ad-alcorcon",
+      "name": "AD Alcorcón",
+      "leagueName": "LaLiga 2",
+      "country": "Spain",
       "hasGuide": false,
       "legendName": null
     },
@@ -3137,10 +3241,10 @@
       "legendName": null
     },
     {
-      "id": "cr-vasco-da-gama",
-      "name": "CR Vasco da Gama",
-      "leagueName": "Campeonato Brasileiro Série A",
-      "country": "Brazil",
+      "id": "club-atletico-velez-sarsfield",
+      "name": "Club Atlético Vélez Sarsfield",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
       "hasGuide": false,
       "legendName": null
     },
@@ -3172,14 +3276,6 @@
       "id": "en-avant-de-guingamp",
       "name": "En Avant de Guingamp",
       "leagueName": "Ligue 1",
-      "country": "France",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "es-troyes",
-      "name": "ES Troyes AC",
-      "leagueName": "Ligue 2",
       "country": "France",
       "hasGuide": false,
       "legendName": null
@@ -3473,6 +3569,14 @@
       "legendName": null
     },
     {
+      "id": "us-cremonese",
+      "name": "US Cremonese",
+      "leagueName": "Serie C1",
+      "country": "Italy",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "utrecht",
       "name": "Utrecht",
       "leagueName": "Eredivisie",
@@ -3697,6 +3801,14 @@
       "legendName": null
     },
     {
+      "id": "ingolstadt-04",
+      "name": "FC Ingolstadt 04",
+      "leagueName": "2. Bundesliga",
+      "country": "Germany",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "st-gallen",
       "name": "FC St. Gallen",
       "leagueName": "Swiss Super League",
@@ -3749,6 +3861,14 @@
       "name": "FSV Frankfurt",
       "leagueName": "2. Bundesliga",
       "country": "Germany",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "g-d-estoril-praia",
+      "name": "G.D. Estoril Praia",
+      "leagueName": "Primeira Liga",
+      "country": "Portugal",
       "hasGuide": false,
       "legendName": null
     },
@@ -3897,6 +4017,14 @@
       "legendName": null
     },
     {
+      "id": "real-murcia",
+      "name": "Real Murcia",
+      "leagueName": "Primera Federación",
+      "country": "Spain",
+      "hasGuide": true,
+      "legendName": null
+    },
+    {
       "id": "real-union",
       "name": "Real Unión",
       "leagueName": "Primera Federación",
@@ -3945,26 +4073,10 @@
       "legendName": null
     },
     {
-      "id": "sociedad-deportiva-ponferradina",
-      "name": "Sociedad Deportiva Ponferradina",
-      "leagueName": "LaLiga 2",
-      "country": "Spain",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
       "id": "southend-united",
       "name": "Southend United",
       "leagueName": "National League",
       "country": "United Kingdom",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "spvgg-greuther-furth",
-      "name": "SpVgg Greuther Fürth",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
       "hasGuide": false,
       "legendName": null
     },
@@ -3997,14 +4109,6 @@
       "name": "Sydney (women)",
       "leagueName": "A-League Women",
       "country": "Australia",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "u-s-salernitana-1919",
-      "name": "U.S. Salernitana 1919",
-      "leagueName": "Serie B",
-      "country": "Italy",
       "hasGuide": false,
       "legendName": null
     },
@@ -4053,22 +4157,6 @@
       "name": "1. FC Heidenheim 1846",
       "leagueName": "3. Liga",
       "country": "Germany",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "nancy-lorraine",
-      "name": "A.S. Nancy-Lorraine",
-      "leagueName": "Ligue 3",
-      "country": "France",
-      "hasGuide": true,
-      "legendName": null
-    },
-    {
-      "id": "ad-alcorcon",
-      "name": "AD Alcorcón",
-      "leagueName": "LaLiga 2",
-      "country": "Spain",
       "hasGuide": false,
       "legendName": null
     },
@@ -4145,6 +4233,14 @@
       "legendName": null
     },
     {
+      "id": "associacao-atletica-portuguesa",
+      "name": "Associação Atlética Portuguesa",
+      "leagueName": "Campeonato Brasileiro Série D",
+      "country": "Brazil",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "atlanta-beat",
       "name": "Atlanta Beat",
       "leagueName": "Women's Professional Soccer",
@@ -4217,14 +4313,6 @@
       "legendName": null
     },
     {
-      "id": "bsc-young-boys",
-      "name": "BSC Young Boys",
-      "leagueName": "Swiss Super League",
-      "country": "Switzerland",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
       "id": "bury",
       "name": "Bury",
       "leagueName": "Northern Premier League",
@@ -4252,14 +4340,6 @@
       "id": "ce-manresa",
       "name": "CE Manresa",
       "leagueName": "Primera Catalana",
-      "country": "Spain",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "centre-desports-sabadell-futbol-club",
-      "name": "Centre d'Esports Sabadell Futbol Club",
-      "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
       "legendName": null
@@ -4315,14 +4395,6 @@
     {
       "id": "club-atletico-rosario-central",
       "name": "Club Atlético Rosario Central",
-      "leagueName": "Argentine Primera División",
-      "country": "Argentina",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "club-atletico-velez-sarsfield",
-      "name": "Club Atlético Vélez Sarsfield",
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
       "hasGuide": false,
@@ -4389,6 +4461,14 @@
       "name": "Dartford",
       "leagueName": "National League",
       "country": "United Kingdom",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "eintracht-braunschweig-infobox",
+      "name": "Eintracht Braunschweig",
+      "leagueName": null,
+      "country": null,
       "hasGuide": false,
       "legendName": null
     },
@@ -4633,6 +4713,14 @@
       "legendName": null
     },
     {
+      "id": "gil-vicente-infobox",
+      "name": "Gil Vicente",
+      "leagueName": null,
+      "country": null,
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "gillingham",
       "name": "Gillingham",
       "leagueName": "EFL League Two",
@@ -4745,14 +4833,6 @@
       "legendName": null
     },
     {
-      "id": "lb-chateauroux",
-      "name": "LB Châteauroux",
-      "leagueName": "Ligue 3",
-      "country": "France",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
       "id": "leyton-orient",
       "name": "Leyton Orient",
       "leagueName": "EFL League One",
@@ -4781,6 +4861,14 @@
       "name": "Los Angeles Aztecs",
       "leagueName": "North American Soccer League",
       "country": "United States",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "lyngby-boldklub",
+      "name": "Lyngby Boldklub",
+      "leagueName": "Danish Superliga",
+      "country": "Denmark",
       "hasGuide": false,
       "legendName": null
     },
@@ -4889,6 +4977,14 @@
       "legendName": null
     },
     {
+      "id": "pisa-infobox",
+      "name": "Pisa",
+      "leagueName": null,
+      "country": null,
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "pumas-unam",
       "name": "Pumas UNAM",
       "leagueName": "Liga MX",
@@ -4981,14 +5077,6 @@
       "name": "SC Bastia",
       "leagueName": "Ligue 1",
       "country": "France",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "paderborn-07",
-      "name": "SC Paderborn 07",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
       "hasGuide": false,
       "legendName": null
     },
@@ -5173,14 +5261,6 @@
       "name": "US Boulogne",
       "leagueName": "Ligue 2",
       "country": "France",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "us-cremonese",
-      "name": "US Cremonese",
-      "leagueName": "Serie C1",
-      "country": "Italy",
       "hasGuide": false,
       "legendName": null
     },
@@ -5373,14 +5453,6 @@
       "name": "ASEC Mimosas",
       "leagueName": "Ligue 1",
       "country": "Ivory Coast",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "associacao-atletica-portuguesa",
-      "name": "Associação Atlética Portuguesa",
-      "leagueName": "Campeonato Brasileiro Série D",
-      "country": "Brazil",
       "hasGuide": false,
       "legendName": null
     },
@@ -5645,14 +5717,6 @@
       "name": "Chelsea F.C. Development Squad and Academy",
       "leagueName": "Professional Development League",
       "country": "United Kingdom",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "clermont-foot-63",
-      "name": "Clermont Foot 63",
-      "leagueName": "Ligue 1",
-      "country": "France",
       "hasGuide": false,
       "legendName": null
     },
@@ -5969,14 +6033,6 @@
       "legendName": null
     },
     {
-      "id": "ingolstadt-04",
-      "name": "FC Ingolstadt 04",
-      "leagueName": "2. Bundesliga",
-      "country": "Germany",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
       "id": "juniors-oo",
       "name": "FC Juniors OÖ",
       "leagueName": "Austrian Football Second League",
@@ -6155,14 +6211,6 @@
     {
       "id": "g-d-chaves",
       "name": "G.D. Chaves",
-      "leagueName": "Primeira Liga",
-      "country": "Portugal",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "g-d-estoril-praia",
-      "name": "G.D. Estoril Praia",
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": false,
@@ -6477,14 +6525,6 @@
       "name": "Los Angeles Sol",
       "leagueName": "Women's Professional Soccer",
       "country": "United States",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "lyngby-boldklub",
-      "name": "Lyngby Boldklub",
-      "leagueName": "Danish Superliga",
-      "country": "Denmark",
       "hasGuide": false,
       "legendName": null
     },
@@ -6822,14 +6862,6 @@
       "leagueName": "Primera Federación",
       "country": "Spain",
       "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "real-murcia",
-      "name": "Real Murcia",
-      "leagueName": "Primera Federación",
-      "country": "Spain",
-      "hasGuide": true,
       "legendName": null
     },
     {

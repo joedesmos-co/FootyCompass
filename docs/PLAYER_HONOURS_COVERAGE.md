@@ -8,12 +8,12 @@ This layer records attributed achievements from each player’s English Wikipedi
 
 | Measure | Value |
 |---|---:|
-| Players with recorded honours | **512** |
+| Players with recorded honours | **777** |
 | Baseline before campaign | 218 |
-| New players beyond baseline | **294** |
-| Honour rows | **8721** |
-| Team titles in squad rows | **4939** |
-| Individual awards | **6523** |
+| New players beyond baseline | **559** |
+| Honour rows | **10054** |
+| Team titles in squad rows | **5695** |
+| Individual awards | **7192** |
 | Players with a row missing source | 0 |
 | Aggregate-only rows (count without years) | 7 |
 | Managerial rows kept separate | 236 |

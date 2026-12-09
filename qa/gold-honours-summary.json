@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-09T03:06:43.105Z",
+  "players": 777,
+  "rows": 10054,
+  "tierRows": {
+    "team": 3434,
+    "individual": 4597,
+    "recognition": 387,
+    "other-team": 1635,
+    "nomination": 1
+  },
+  "definitions": {
+    "row": "One competition/award record for one player.",
+    "teamTitle": "Sum of count values on tier=team rows; winning-squad membership, not appearances.",
+    "individualAward": "Sum of count values on tier=individual rows. Nominations are a separate tier and are not included.",
+    "managerial": "Rows with capacity=manager; excluded from player totals.",
+    "otherTeam": "Regional, state or other team honours; not added to major team titles.",
+    "recognition": "Wider or civil recognition; not a football trophy."
+  }
+}

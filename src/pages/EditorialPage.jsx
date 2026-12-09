@@ -61,7 +61,7 @@ export default function EditorialPage() {
 
             <h2>Independence</h2>
             <p>
-              FootyCompass is not affiliated with any club, league or federation. Commercial relationships, if they exist in future, will not determine factual records. Advertising is not currently enabled.
+              FootyCompass is not affiliated with any club, league or federation. Commercial relationships do not determine factual records. Google AdSense is integrated on substantial public pages, but ad units and automatic placements are disabled pending site review and consent configuration. Advertising does not give advertisers approval over editorial content.
             </p>
           </article>
           <aside className={styles.aside}>

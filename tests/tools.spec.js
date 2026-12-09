@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './base.js';
 import { waitForApp } from './helpers.js';
 
 const XI = ['Manuel Neuer', 'Paolo Maldini', 'Sergio Ramos', 'Virgil van Dijk', 'Cafu', 'Xavi', 'Zinedine Zidane', 'Kevin De Bruyne', 'Lionel Messi', 'Ronaldo Nazário', 'Marta'];

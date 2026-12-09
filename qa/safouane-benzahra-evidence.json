@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-09T02:24:43.663Z",
+  "player": {
+    "id": "safouane-benzahra",
+    "name": "Safouane Benzahra",
+    "description": "Maroccan association football player",
+    "currentIdentitySource": {
+      "wikidata": "https://www.wikidata.org/wiki/Q141403452",
+      "wikipedia": null,
+      "revisionId": null,
+      "retrievedAt": "2026-11-29"
+    }
+  },
+  "evidenceGap": {
+    "statistics": "No dedicated Wikipedia article, infobox career table or public career-statistics row was found. The only located record is a 2026–27 AS Monaco squad listing.",
+    "biography": "No attributed source biography was found.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2026%E2%80%9327_AS_Monaco_FC_season"
+    ],
+    "retrievedAt": "2026-12-09"
+  },
+  "conclusion": "Retain an unavailable state for statistics and biography. Do not convert absence to zero."
+}

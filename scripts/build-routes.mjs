@@ -15,7 +15,7 @@ const clubExtracts = JSON.parse(await fs.readFile(path.join(ROOT, 'src/data/club
 const squadClubIds = new Set(Object.keys(currentSquads.clubs || {}));
 
 const staticRoutes = [
-  { path: '/', priority: 1, changefreq: 'weekly', type: 'home' },
+  { path: '/', priority: 1, changefreq: 'weekly', type: 'home', adEligible: true },
   { path: '/my-club', priority: 0.7, changefreq: 'monthly', type: 'personal' },
   { path: '/explore', priority: 0.9, changefreq: 'weekly', type: 'hub' },
   { path: '/explore/players', priority: 0.8, changefreq: 'weekly', type: 'directory' },
@@ -95,7 +95,8 @@ for (const player of data.players) {
   const hasBiography = Boolean(EXTRACTS.players?.[player.id]?.extract);
   const hasStatistics = Boolean(PLAYER_STATS.players?.[player.id]);
   const indexable = hasPortrait || hasBiography || hasStatistics || (player.spells?.length || 0) >= 2;
-  routes.push({ path: `/players/${player.id}`, priority: 0.7, changefreq: 'monthly', type: 'player', indexable });
+  const adEligible = indexable && (hasBiography || hasStatistics) && ((player.honours?.length || 0) > 0 || (player.spells?.length || 0) >= 2);
+  routes.push({ path: `/players/${player.id}`, priority: 0.7, changefreq: 'monthly', type: 'player', indexable, adEligible });
   routes.push({ path: `/design-lab/flair/player/${player.id}`, priority: 0.01, changefreq: 'yearly', type: 'design-lab', indexable: false });
 }
 for (const player of Object.values(squadProfiles.players || {})) {
@@ -111,13 +112,14 @@ for (const club of data.clubs.filter((item) => item.playerCount >= 1 && Boolean(
   const hasSourceHistory = Boolean(sourceHistory?.extract && sourceHistory.extract.length >= 260);
   const structuredSourceHistory = Boolean(hasSourceHistory && club.playerCount >= 1 && club.foundedYear && club.stadium && club.leagueName);
   const eligible = hasPlace && ((hasContext && (club.playerCount >= 4 || guideIds.has(club.id) || (club.playerCount >= 3 && (rivalryIds.has(club.id) || (club.honours?.length || 0) > 0)) || (club.playerCount >= 2 && (club.honours?.length || 0) > 0 && (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3) || (club.playerCount >= 1 && seasonClubIds.has(club.id)))) || (hasSourceHistory && club.playerCount >= 1 && (club.playerCount >= 2 || (club.honours?.length || 0) > 0 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 1)) || structuredSourceHistory);
-  routes.push({ path: `/clubs/${club.id}`, priority: club.playerCount >= 10 ? 0.8 : 0.7, changefreq: 'monthly', type: 'club', indexable: eligible });
+  const adEligible = eligible && (guideIds.has(club.id) || (club.honours?.length || 0) >= 2 || (clubSeasonCoverage.clubs[club.id]?.seasons || 0) >= 3);
+  routes.push({ path: `/clubs/${club.id}`, priority: club.playerCount >= 10 ? 0.8 : 0.7, changefreq: 'monthly', type: 'club', indexable: eligible, adEligible });
 }
 for (const league of data.leagues) {
-  routes.push({ path: `/leagues/${league.id}`, priority: 0.8, changefreq: 'monthly', type: 'league' });
+  routes.push({ path: `/leagues/${league.id}`, priority: 0.8, changefreq: 'monthly', type: 'league', adEligible: true });
 }
 for (const article of [...clubGuides, ...historyFeatures, ...beginnerGuides]) {
-  routes.push({ path: article.href, priority: 0.7, changefreq: 'monthly', type: 'article' });
+  routes.push({ path: article.href, priority: 0.7, changefreq: 'monthly', type: 'article', adEligible: true });
 }
 
 const seen = new Set();

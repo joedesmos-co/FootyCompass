@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:22:03.291Z",
+  "generatedAt": "2026-12-09T03:20:00.910Z",
   "clubs": {
     "arsenal": {
       "id": "arsenal",
@@ -287,13 +287,6 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "seasons": 16
-    },
-    "tsg-hoffenheim-infobox": {
-      "id": "tsg-hoffenheim-infobox",
-      "name": "TSG Hoffenheim",
-      "leagueName": null,
-      "country": null,
-      "seasons": 6
     },
     "bayer-leverkusen": {
       "id": "bayer-leverkusen",
@@ -2185,13 +2178,6 @@
       "country": "Netherlands",
       "seasons": 4
     },
-    "vitesse-infobox": {
-      "id": "vitesse-infobox",
-      "name": "Vitesse",
-      "leagueName": null,
-      "country": null,
-      "seasons": 5
-    },
     "emmen": {
       "id": "emmen",
       "name": "FC Emmen",
@@ -2352,13 +2338,6 @@
       "leagueName": "Serie B",
       "country": "Italy",
       "seasons": 2
-    },
-    "sochaux-infobox": {
-      "id": "sochaux-infobox",
-      "name": "Sochaux",
-      "leagueName": null,
-      "country": null,
-      "seasons": 7
     },
     "valenciennes": {
       "id": "valenciennes",
@@ -2689,13 +2668,6 @@
       "country": null,
       "seasons": 2
     },
-    "velez-sarsfield-infobox": {
-      "id": "velez-sarsfield-infobox",
-      "name": "Vélez Sarsfield",
-      "leagueName": null,
-      "country": null,
-      "seasons": 2
-    },
     "racing-club": {
       "id": "racing-club",
       "name": "Racing Club",
@@ -2729,13 +2701,6 @@
       "name": "Talleres de Córdoba",
       "leagueName": "Argentine Primera División",
       "country": "Argentina",
-      "seasons": 2
-    },
-    "estudiantes-infobox": {
-      "id": "estudiantes-infobox",
-      "name": "Estudiantes",
-      "leagueName": null,
-      "country": null,
       "seasons": 2
     },
     "independiente-infobox": {
@@ -2961,6 +2926,41 @@
       "leagueName": null,
       "country": "United Kingdom",
       "seasons": 2
+    },
+    "flamengo": {
+      "id": "flamengo",
+      "name": "Flamengo",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "seasons": 7
+    },
+    "palmeiras": {
+      "id": "palmeiras",
+      "name": "Palmeiras",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "seasons": 7
+    },
+    "corinthians": {
+      "id": "corinthians",
+      "name": "Corinthians",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "seasons": 7
+    },
+    "fluminense": {
+      "id": "fluminense",
+      "name": "Fluminense",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "seasons": 7
+    },
+    "sao-paulo": {
+      "id": "sao-paulo",
+      "name": "São Paulo",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "seasons": 7
     }
   }
 }

@@ -20,7 +20,7 @@ This audit measures actual recorded fields, not whether a player has a generic s
 | cleanSheets | 0 | 0% |
 | saves | 0 | 0% |
 | goalsConceded | 0 | 0% |
-| honours | 512 | 31.6% |
+| honours | 777 | 47.9% |
 | seasonRows | 1402 | 86.4% |
 | careerTotals | 1461 | 90.1% |
 
@@ -28,18 +28,18 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | Position | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Intl goals | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| FW | 450 | 411 | 410 | 0 | 0 | 0 | 243 | 243 | 187 | 388 |
-| MF | 540 | 485 | 485 | 1 | 0 | 0 | 245 | 245 | 165 | 466 |
-| DF | 467 | 424 | 418 | 0 | 0 | 0 | 199 | 199 | 114 | 403 |
-| GK | 165 | 155 | 148 | 0 | 0 | 0 | 45 | 45 | 46 | 145 |
+| FW | 450 | 411 | 410 | 0 | 0 | 0 | 243 | 243 | 256 | 388 |
+| MF | 540 | 485 | 485 | 1 | 0 | 0 | 245 | 245 | 236 | 466 |
+| DF | 467 | 424 | 418 | 0 | 0 | 0 | 199 | 199 | 217 | 403 |
+| GK | 165 | 155 | 148 | 0 | 0 | 0 | 45 | 45 | 68 | 145 |
 
 ## By era
 
 | Era | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2000s | 126 | 121 | 121 | 0 | 0 | 0 | 95 | 107 | 111 |
-| 2010s | 729 | 663 | 662 | 1 | 0 | 0 | 383 | 282 | 655 |
-| 2020s | 659 | 583 | 570 | 0 | 0 | 0 | 152 | 16 | 537 |
+| 2000s | 126 | 121 | 121 | 0 | 0 | 0 | 95 | 116 | 111 |
+| 2010s | 729 | 663 | 662 | 1 | 0 | 0 | 383 | 494 | 655 |
+| 2020s | 659 | 583 | 570 | 0 | 0 | 0 | 152 | 60 | 537 |
 | 1990s | 53 | 53 | 53 | 0 | 0 | 0 | 51 | 53 | 49 |
 | Pre-1980 | 25 | 25 | 25 | 0 | 0 | 0 | 24 | 25 | 23 |
 | 1980s | 29 | 29 | 29 | 0 | 0 | 0 | 27 | 29 | 27 |
@@ -74,26 +74,26 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | League | Players | Apps | Goals | Assists | Minutes | Starts | Honours |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Hull City | 33 | 33 | 33 | 0 | 0 | 0 | 6 |
-| Real Madrid | 32 | 29 | 27 | 0 | 0 | 0 | 19 |
-| Barcelona | 31 | 29 | 28 | 0 | 0 | 0 | 18 |
-| Bayern Munich | 31 | 31 | 31 | 0 | 0 | 0 | 13 |
-| Liverpool | 31 | 27 | 27 | 0 | 0 | 0 | 10 |
-| Manchester United | 31 | 28 | 27 | 0 | 0 | 0 | 10 |
-| Crystal Palace | 31 | 26 | 26 | 0 | 0 | 0 | 8 |
-| AC Milan | 30 | 30 | 30 | 0 | 0 | 0 | 10 |
-| Manchester City | 28 | 26 | 26 | 0 | 0 | 0 | 10 |
-| Aston Villa | 28 | 21 | 21 | 0 | 0 | 0 | 9 |
-| Brighton & Hove Albion | 28 | 26 | 26 | 0 | 0 | 0 | 1 |
-| VfB Stuttgart | 27 | 27 | 27 | 0 | 0 | 0 | 5 |
-| Coventry City | 27 | 25 | 25 | 0 | 0 | 0 | 7 |
-| Brentford | 27 | 25 | 25 | 0 | 0 | 0 | 3 |
-| Inter Miami | 26 | 26 | 25 | 0 | 0 | 0 | 5 |
-| Arsenal | 26 | 24 | 24 | 0 | 0 | 0 | 15 |
-| Chelsea | 26 | 22 | 22 | 0 | 0 | 0 | 5 |
-| Newcastle United | 26 | 22 | 22 | 0 | 0 | 0 | 7 |
-| Lyon | 26 | 26 | 26 | 0 | 0 | 0 | 4 |
-| Bayer Leverkusen | 26 | 26 | 26 | 0 | 0 | 0 | 7 |
+| Hull City | 33 | 33 | 33 | 0 | 0 | 0 | 17 |
+| Real Madrid | 32 | 29 | 27 | 0 | 0 | 0 | 21 |
+| Barcelona | 31 | 29 | 28 | 0 | 0 | 0 | 20 |
+| Bayern Munich | 31 | 31 | 31 | 0 | 0 | 0 | 15 |
+| Liverpool | 31 | 27 | 27 | 0 | 0 | 0 | 16 |
+| Manchester United | 31 | 28 | 27 | 0 | 0 | 0 | 17 |
+| Crystal Palace | 31 | 26 | 26 | 0 | 0 | 0 | 14 |
+| AC Milan | 30 | 30 | 30 | 0 | 0 | 0 | 17 |
+| Manchester City | 28 | 26 | 26 | 0 | 0 | 0 | 16 |
+| Aston Villa | 28 | 21 | 21 | 0 | 0 | 0 | 13 |
+| Brighton & Hove Albion | 28 | 26 | 26 | 0 | 0 | 0 | 6 |
+| VfB Stuttgart | 27 | 27 | 27 | 0 | 0 | 0 | 9 |
+| Coventry City | 27 | 25 | 25 | 0 | 0 | 0 | 14 |
+| Brentford | 27 | 25 | 25 | 0 | 0 | 0 | 6 |
+| Inter Miami | 26 | 26 | 25 | 0 | 0 | 0 | 7 |
+| Arsenal | 26 | 24 | 24 | 0 | 0 | 0 | 19 |
+| Chelsea | 26 | 22 | 22 | 0 | 0 | 0 | 9 |
+| Newcastle United | 26 | 22 | 22 | 0 | 0 | 0 | 10 |
+| Lyon | 26 | 26 | 26 | 0 | 0 | 0 | 9 |
+| Bayer Leverkusen | 26 | 26 | 26 | 0 | 0 | 0 | 12 |
 
 ## Limits
 

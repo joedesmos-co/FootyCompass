@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect } from './base.js';
 import { waitForApp } from './helpers.js';
 
 test('initial HTML does not block on page/data modulepreloads', async ({ request }) => {

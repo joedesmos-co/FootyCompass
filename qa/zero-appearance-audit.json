@@ -1,0 +1,79 @@
+{
+  "generatedAt": "2026-12-09T02:24:33.060Z",
+  "policy": "A recorded zero is kept only when the source explicitly records a zero row. An absent statistic is never converted to zero.",
+  "zeroRecords": 4,
+  "players": [
+    {
+      "id": "jayden-lienou",
+      "name": "Jayden Lienou",
+      "career": {
+        "apps": 0,
+        "goals": 0
+      },
+      "scope": "recordedClubRows",
+      "source": "https://en.wikipedia.org/wiki/Jayden_Lienou",
+      "note": "Leeds United senior row: 0 appearances. Wales U15–U19 youth rows are stored separately and are not counted as senior caps.",
+      "reserve": null,
+      "youth": {
+        "caps": 23,
+        "goals": 4,
+        "label": "Wales U15–U19"
+      }
+    },
+    {
+      "id": "jaydan-kamason",
+      "name": "Jaydan Kamason",
+      "career": {
+        "apps": 0,
+        "goals": 0
+      },
+      "scope": "recordedClubRows",
+      "source": "https://en.wikipedia.org/wiki/Jaydan_Kamason",
+      "note": "Manchester United senior row: 0 appearances. England U16 youth caps are stored separately.",
+      "reserve": null,
+      "youth": {
+        "caps": 2,
+        "goals": 0,
+        "label": "England U16"
+      }
+    },
+    {
+      "id": "illia-voloshyn",
+      "name": "Illia Voloshyn",
+      "career": {
+        "apps": 0,
+        "goals": 0
+      },
+      "scope": "recordedClubRows",
+      "source": "https://en.wikipedia.org/wiki/Illia_Voloshyn",
+      "note": "Real Madrid C reserve row: 0 appearances. Ukraine U16–U20 youth rows are stored separately and are not senior caps.",
+      "reserve": {
+        "apps": 0,
+        "goals": 0,
+        "label": "Real Madrid C"
+      },
+      "youth": {
+        "caps": 4,
+        "goals": 0,
+        "label": "Ukraine U16–U20"
+      }
+    },
+    {
+      "id": "united-tynan-thompson",
+      "name": "Tynan Thompson",
+      "career": {
+        "apps": 0,
+        "goals": 0
+      },
+      "scope": "recordedClubRows",
+      "source": "https://en.wikipedia.org/wiki/Tynan_Thompson",
+      "note": "Manchester United senior row: 0 appearances. England U18 youth caps are stored separately.",
+      "reserve": null,
+      "youth": {
+        "caps": 7,
+        "goals": 0,
+        "label": "England U18"
+      }
+    }
+  ]
+}

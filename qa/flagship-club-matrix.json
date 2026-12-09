@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T00:40:25.970Z",
+  "generatedAt": "2026-12-09T02:34:28.153Z",
   "requested": 30,
   "found": 30,
-  "fullyComplete": 25,
+  "fullyComplete": 27,
   "fieldTotals": {
     "identity": 30,
     "founding": 30,
@@ -16,7 +16,7 @@
     "legends": 30,
     "formerPlayers": 30,
     "rivalries": 30,
-    "seasons": 25,
+    "seasons": 27,
     "notableSeasons": 30,
     "guide": 30,
     "originalAnalysis": 30
@@ -898,7 +898,7 @@
       "managers": 3,
       "legends": 5,
       "rivalries": 2,
-      "seasons": 0,
+      "seasons": 7,
       "notableSeasons": 3,
       "guide": true,
       "fields": {
@@ -914,12 +914,12 @@
         "legends": true,
         "formerPlayers": true,
         "rivalries": true,
-        "seasons": false,
+        "seasons": true,
         "notableSeasons": true,
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -970,7 +970,7 @@
       "managers": 3,
       "legends": 5,
       "rivalries": 1,
-      "seasons": 0,
+      "seasons": 7,
       "notableSeasons": 3,
       "guide": true,
       "fields": {
@@ -986,12 +986,12 @@
         "legends": true,
         "formerPlayers": true,
         "rivalries": true,
-        "seasons": false,
+        "seasons": true,
         "notableSeasons": true,
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {

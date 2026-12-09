@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { spawn, execFileSync } from 'node:child_process';
 import { chromium } from 'playwright';
+import { injectAdsense, isAdEligible, stripAdsense } from './adsense.mjs';
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, 'dist');
@@ -98,6 +99,8 @@ async function main() {
       const playerId = route.path.match(/^\/players\/([^/]+)$/)?.[1];
       const portrait = playerId ? portraits.players?.[decodeURIComponent(playerId)] : null;
       if (portrait?.file) html = html.replace('</head>', `<link rel="preload" as="image" href="${portrait.file}" fetchpriority="high"></head>`);
+      html = stripAdsense(html);
+      if (isAdEligible(route)) html = injectAdsense(html);
       const file = routeToFile(route.path);
       await fs.mkdir(path.dirname(file), { recursive: true });
       await fs.writeFile(file, html);
@@ -234,6 +237,10 @@ async function main() {
   Cache-Control: public, max-age=0, must-revalidate
 
 /robots.txt
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ads.txt
+  Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
 `,
   );

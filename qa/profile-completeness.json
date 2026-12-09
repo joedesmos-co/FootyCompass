@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:40:26.263Z",
+  "generatedAt": "2026-12-09T03:22:30.840Z",
   "players": {
     "total": 2107,
     "core": 1622,
@@ -11,7 +11,7 @@
     "missingStatistics": 1,
     "missingPortrait": 841,
     "missingBirth": 174,
-    "missingHonours": 1595,
+    "missingHonours": 1330,
     "withOfficialOverlay": 843,
     "coreWithBiography": 1621,
     "coreMissingBiography": 1,
@@ -26,14 +26,14 @@
     "basicMissingDatedCareer": 485
   },
   "clubs": {
-    "total": 1424,
+    "total": 1393,
     "substantive": 690,
-    "routed": 773,
+    "routed": 777,
     "withSquad": 60,
     "withGuide": 177,
     "withLegends": 106,
     "withSeasonRecords": 423,
-    "withStadium": 889
+    "withStadium": 927
   },
   "squads": {
     "clubs": 60,
@@ -5933,6 +5933,28 @@
       "level": "substantive"
     },
     {
+      "id": "filip-ugrinic",
+      "name": "Filip Ugrinic",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
       "id": "fran-beltran",
       "name": "Fran Beltrán",
       "fields": {
@@ -5952,6 +5974,50 @@
         "portrait"
       ],
       "clubCount": 3,
+      "level": "substantive"
+    },
+    {
+      "id": "fran-garcia",
+      "name": "Fran García",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 3,
+      "level": "substantive"
+    },
+    {
+      "id": "hugo-duro",
+      "name": "Hugo Duro",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
       "level": "substantive"
     },
     {
@@ -5996,6 +6062,94 @@
         "portrait"
       ],
       "clubCount": 21,
+      "level": "substantive"
+    },
+    {
+      "id": "manu-morlanes",
+      "name": "Manu Morlanes",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "milan-van-ewijk",
+      "name": "Milan van Ewijk",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "nicolas-dominguez",
+      "name": "Nicolás Domínguez",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "randy-nteka",
+      "name": "Randy Nteka",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
       "level": "substantive"
     },
     {
@@ -7056,6 +7210,29 @@
       "level": "substantive"
     },
     {
+      "id": "ermedin-demirovic",
+      "name": "Ermedin Demirović",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 8,
+      "level": "substantive"
+    },
+    {
       "id": "f-bernal",
       "name": "F. Bernal",
       "fields": {
@@ -7099,52 +7276,6 @@
         "honours"
       ],
       "clubCount": 9,
-      "level": "substantive"
-    },
-    {
-      "id": "filip-ugrinic",
-      "name": "Filip Ugrinic",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "fran-garcia",
-      "name": "Fran García",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -7355,29 +7486,6 @@
       "level": "substantive"
     },
     {
-      "id": "hugo-duro",
-      "name": "Hugo Duro",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "i-cordoba",
       "name": "I. Córdoba",
       "fields": {
@@ -7539,6 +7647,29 @@
       "level": "substantive"
     },
     {
+      "id": "milan-ivan-provedel",
+      "name": "Ivan Provedel",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 10,
+      "level": "substantive"
+    },
+    {
       "id": "izan",
       "name": "Izan",
       "fields": {
@@ -7651,6 +7782,29 @@
         "honours"
       ],
       "clubCount": 3,
+      "level": "substantive"
+    },
+    {
+      "id": "bremen-jens-stage",
+      "name": "Jens Stage",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 4,
       "level": "substantive"
     },
     {
@@ -8137,29 +8291,6 @@
       "level": "substantive"
     },
     {
-      "id": "manu-morlanes",
-      "name": "Manu Morlanes",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "manu-sanchez",
       "name": "Manu Sánchez",
       "fields": {
@@ -8249,6 +8380,29 @@
         "honours"
       ],
       "clubCount": 3,
+      "level": "substantive"
+    },
+    {
+      "id": "bremen-markus-kolke",
+      "name": "Markus Kolke",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 5,
       "level": "substantive"
     },
     {
@@ -8369,29 +8523,6 @@
     {
       "id": "miguel-sierra",
       "name": "Miguel Sierra",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "milan-van-ewijk",
-      "name": "Milan van Ewijk",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -8571,29 +8702,6 @@
         "honours"
       ],
       "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "nicolas-dominguez",
-      "name": "Nicolás Domínguez",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
       "level": "substantive"
     },
     {
@@ -8896,29 +9004,6 @@
       "level": "substantive"
     },
     {
-      "id": "randy-nteka",
-      "name": "Randy Nteka",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "rayane-belaid",
       "name": "Rayane Belaid",
       "fields": {
@@ -8962,6 +9047,52 @@
         "honours"
       ],
       "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "monchengladbach-robin-hack",
+      "name": "Robin Hack",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 4,
+      "level": "substantive"
+    },
+    {
+      "id": "robin-koch",
+      "name": "Robin Koch",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 6,
       "level": "substantive"
     },
     {
@@ -9031,6 +9162,29 @@
         "honours"
       ],
       "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "ron-schallenberg",
+      "name": "Ron Schallenberg",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -9330,6 +9484,29 @@
         "honours"
       ],
       "clubCount": 5,
+      "level": "substantive"
+    },
+    {
+      "id": "wouter-burger",
+      "name": "Wouter Burger",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "officialOverlay"
+      ],
+      "clubCount": 6,
       "level": "substantive"
     },
     {
@@ -10625,30 +10802,6 @@
       "level": "substantive"
     },
     {
-      "id": "ermedin-demirovic",
-      "name": "Ermedin Demirović",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 8,
-      "level": "substantive"
-    },
-    {
       "id": "esquivel",
       "name": "Esquivel",
       "fields": {
@@ -11273,30 +11426,6 @@
       "level": "substantive"
     },
     {
-      "id": "milan-ivan-provedel",
-      "name": "Ivan Provedel",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 10,
-      "level": "substantive"
-    },
-    {
       "id": "jack-fletcher",
       "name": "Jack Fletcher",
       "fields": {
@@ -11630,30 +11759,6 @@
         "officialOverlay"
       ],
       "clubCount": 3,
-      "level": "substantive"
-    },
-    {
-      "id": "bremen-jens-stage",
-      "name": "Jens Stage",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 4,
       "level": "substantive"
     },
     {
@@ -12422,30 +12527,6 @@
         "officialOverlay"
       ],
       "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "bremen-markus-kolke",
-      "name": "Markus Kolke",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 5,
       "level": "substantive"
     },
     {
@@ -13289,30 +13370,6 @@
       "level": "substantive"
     },
     {
-      "id": "monchengladbach-robin-hack",
-      "name": "Robin Hack",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 4,
-      "level": "substantive"
-    },
-    {
       "id": "robin-hranac",
       "name": "Robin Hranáč",
       "fields": {
@@ -13334,54 +13391,6 @@
         "officialOverlay"
       ],
       "clubCount": 4,
-      "level": "substantive"
-    },
-    {
-      "id": "robin-koch",
-      "name": "Robin Koch",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 6,
-      "level": "substantive"
-    },
-    {
-      "id": "ron-schallenberg",
-      "name": "Ron Schallenberg",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -14078,30 +14087,6 @@
         "officialOverlay"
       ],
       "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "wouter-burger",
-      "name": "Wouter Burger",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 6,
       "level": "substantive"
     },
     {
@@ -28774,44 +28759,6 @@
   ],
   "clubBacklog": [
     {
-      "id": "tsg-hoffenheim-infobox",
-      "name": "TSG Hoffenheim",
-      "playerCount": 17,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": true,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "berio-ft",
       "name": "CD Berio FT",
       "playerCount": 15,
@@ -28846,56 +28793,17 @@
       ]
     },
     {
-      "id": "betis-infobox",
-      "name": "Betis",
-      "playerCount": 6,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "hansa-rostock-infobox",
       "name": "Hansa Rostock",
       "playerCount": 6,
       "league": null,
       "fields": {
         "identity": false,
-        "route": false,
+        "route": true,
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -28908,11 +28816,9 @@
       "substantive": false,
       "missing": [
         "identity",
-        "route",
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -28956,45 +28862,6 @@
       ]
     },
     {
-      "id": "greuther-furth-infobox",
-      "name": "Greuther Fürth",
-      "playerCount": 5,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "milan-futuro-infobox",
       "name": "Milan Futuro",
       "playerCount": 5,
@@ -29005,7 +28872,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -29022,124 +28889,6 @@
         "league",
         "country",
         "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "troyes-infobox",
-      "name": "Troyes",
-      "playerCount": 5,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "clermont-infobox",
-      "name": "Clermont",
-      "playerCount": 4,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "dijon-infobox",
-      "name": "Dijon",
-      "playerCount": 4,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -29217,200 +28966,6 @@
       ]
     },
     {
-      "id": "ponferradina-infobox",
-      "name": "Ponferradina",
-      "playerCount": 4,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "sc-paderborn-infobox",
-      "name": "SC Paderborn",
-      "playerCount": 4,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "valladolid-infobox",
-      "name": "Valladolid",
-      "playerCount": 4,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "vitesse-infobox",
-      "name": "Vitesse",
-      "playerCount": 4,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": true,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "young-boys-infobox",
-      "name": "Young Boys",
-      "playerCount": 4,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "agf-infobox",
       "name": "AGF",
       "playerCount": 3,
@@ -29421,7 +28976,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -29438,7 +28993,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -29517,45 +29071,6 @@
       ]
     },
     {
-      "id": "chateauroux-infobox",
-      "name": "Châteauroux",
-      "playerCount": 3,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "jong-ajax-infobox",
       "name": "Jong Ajax",
       "playerCount": 3,
@@ -29566,7 +29081,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -29583,7 +29098,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -29605,7 +29119,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -29622,7 +29136,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -29677,7 +29190,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -29694,46 +29207,6 @@
         "league",
         "country",
         "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "sabadell-infobox",
-      "name": "Sabadell",
-      "playerCount": 3,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -29811,44 +29284,6 @@
       ]
     },
     {
-      "id": "sochaux-infobox",
-      "name": "Sochaux",
-      "playerCount": 3,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": true,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "1-fc-heidenheim-infobox",
       "name": "1. FC Heidenheim",
       "playerCount": 2,
@@ -29859,7 +29294,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -29876,7 +29311,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -29988,84 +29422,6 @@
       ]
     },
     {
-      "id": "alcorcon-infobox",
-      "name": "Alcorcón",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "almeria-infobox",
-      "name": "Almería",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "ascoli-1898",
       "name": "Ascoli Calcio 1898",
       "playerCount": 2,
@@ -30167,45 +29523,6 @@
       ]
     },
     {
-      "id": "bordeaux-infobox",
-      "name": "Bordeaux",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "boreham-wood-infobox",
       "name": "Boreham Wood",
       "playerCount": 2,
@@ -30216,7 +29533,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -30233,7 +29550,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -30255,7 +29571,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -30272,7 +29588,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -30307,45 +29622,6 @@
       "missing": [
         "city",
         "stadium",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "celta-infobox",
-      "name": "Celta",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
         "honours",
         "squad",
         "legends",
@@ -30437,7 +29713,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -30454,7 +29730,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -30499,45 +29774,6 @@
       ]
     },
     {
-      "id": "cremonese-infobox",
-      "name": "Cremonese",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "cska-moscow",
       "name": "CSKA Moscow",
       "playerCount": 2,
@@ -30548,7 +29784,7 @@
         "league": false,
         "country": true,
         "city": true,
-        "stadium": false,
+        "stadium": true,
         "founded": true,
         "honours": false,
         "squad": false,
@@ -30561,7 +29797,6 @@
       "substantive": false,
       "missing": [
         "league",
-        "stadium",
         "honours",
         "squad",
         "legends",
@@ -30615,7 +29850,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -30632,7 +29867,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -30689,11 +29923,11 @@
       "league": null,
       "fields": {
         "identity": false,
-        "route": false,
+        "route": true,
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -30706,88 +29940,9 @@
       "substantive": false,
       "missing": [
         "identity",
-        "route",
         "league",
         "country",
         "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "estoril-infobox",
-      "name": "Estoril",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "estudiantes-infobox",
-      "name": "Estudiantes",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": true,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -30822,45 +29977,6 @@
       "missing": [
         "league",
         "stadium",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "fc-ingolstadt-infobox",
-      "name": "FC Ingolstadt",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
         "honours",
         "squad",
         "legends",
@@ -30981,7 +30097,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -30998,7 +30114,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31016,11 +30131,11 @@
       "league": null,
       "fields": {
         "identity": false,
-        "route": false,
+        "route": true,
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31033,11 +30148,9 @@
       "substantive": false,
       "missing": [
         "identity",
-        "route",
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31058,7 +30171,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31075,7 +30188,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31136,7 +30248,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31153,7 +30265,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31175,7 +30286,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31192,7 +30303,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31214,7 +30324,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31231,7 +30341,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31253,7 +30362,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31270,7 +30379,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31292,7 +30400,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31309,85 +30417,6 @@
         "league",
         "country",
         "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "montpellier-infobox",
-      "name": "Montpellier",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "murcia-infobox",
-      "name": "Murcia",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31409,7 +30438,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31426,46 +30455,6 @@
         "league",
         "country",
         "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "nancy-infobox",
-      "name": "Nancy",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31591,7 +30580,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31608,46 +30597,6 @@
         "league",
         "country",
         "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "oviedo-infobox",
-      "name": "Oviedo",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31735,11 +30684,11 @@
       "league": null,
       "fields": {
         "identity": false,
-        "route": false,
+        "route": true,
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -31752,11 +30701,9 @@
       "substantive": false,
       "missing": [
         "identity",
-        "route",
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -31791,45 +30738,6 @@
       "missing": [
         "route",
         "league",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "salernitana-infobox",
-      "name": "Salernitana",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
         "city",
         "stadium",
         "founded",
@@ -32007,44 +30915,6 @@
       ]
     },
     {
-      "id": "velez-sarsfield-infobox",
-      "name": "Vélez Sarsfield",
-      "playerCount": 2,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": true,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "waldhof-mannheim-infobox",
       "name": "Waldhof Mannheim",
       "playerCount": 2,
@@ -32055,7 +30925,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -32072,7 +30942,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -32125,7 +30994,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -32142,7 +31011,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -32199,7 +31067,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -32216,7 +31084,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -40403,7 +39270,7 @@
         "league": false,
         "country": false,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -40420,7 +39287,6 @@
         "league",
         "country",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -41780,45 +40646,6 @@
     {
       "id": "lugo-infobox",
       "name": "Lugo",
-      "playerCount": 1,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "lyngby-infobox",
-      "name": "Lyngby",
       "playerCount": 1,
       "league": null,
       "fields": {
@@ -44051,45 +42878,6 @@
         "legends",
         "manager",
         "guide",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "portuguesa-santista-infobox",
-      "name": "Portuguesa Santista",
-      "playerCount": 1,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
         "stadiumPhoto"
       ]
     },
@@ -47855,45 +46643,6 @@
       ]
     },
     {
-      "id": "vasco-da-gama-infobox",
-      "name": "Vasco da Gama",
-      "playerCount": 1,
-      "league": null,
-      "fields": {
-        "identity": false,
-        "route": false,
-        "league": false,
-        "country": false,
-        "city": false,
-        "stadium": false,
-        "founded": false,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "identity",
-        "route",
-        "league",
-        "country",
-        "city",
-        "stadium",
-        "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "vejle-boldklub",
       "name": "Vejle Boldklub",
       "playerCount": 1,
@@ -50697,7 +49446,7 @@
         "league": false,
         "country": true,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -50713,7 +49462,6 @@
         "route",
         "league",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -51317,7 +50065,7 @@
         "league": false,
         "country": true,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -51333,7 +50081,6 @@
         "route",
         "league",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -53024,7 +51771,7 @@
         "league": false,
         "country": true,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -53040,7 +51787,6 @@
         "route",
         "league",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -54004,7 +52750,7 @@
         "league": false,
         "country": true,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -54020,7 +52766,6 @@
         "route",
         "league",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",
@@ -54891,7 +53636,7 @@
         "league": false,
         "country": true,
         "city": false,
-        "stadium": false,
+        "stadium": true,
         "founded": false,
         "honours": false,
         "squad": false,
@@ -54907,7 +53652,6 @@
         "route",
         "league",
         "city",
-        "stadium",
         "founded",
         "honours",
         "squad",

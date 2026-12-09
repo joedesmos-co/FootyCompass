@@ -2,7 +2,7 @@
 
 Generated: 2026-12-09
 
-Clubs: **30/30**. Full field coverage: **25/30**.
+Clubs: **30/30**. Full field coverage: **27/30**.
 
 | Club | Founded | Stadium | Capacity | Photo | Honours | Titles | Managers | Legends | Rivals | Seasons | Defining seasons | Guide | Fields |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -30,9 +30,9 @@ Clubs: **30/30**. Full field coverage: **25/30**.
 | Napoli | 1926 | Stadio Diego Armando Maradona | 76,000 | Y | 4 | 14 | 3 | 3 | 1 | 13 | 3 | Y | 16/16 |
 | Atlético Madrid | 1903 | Riyadh Air Metropolitano | 70,692 | Y | 7 | 32 | 3 | 5 | 1 | 14 | 3 | Y | 16/16 |
 | Sevilla | 1905 | Ramón Sánchez-Pizjuán | 43,751 | Y | 5 | 15 | 3 | 2 | 1 | 14 | 3 | Y | 16/16 |
-| Flamengo | 1895 | Maracanã | 78,838 | Y | 6 | 19 | 3 | 5 | 2 | 0 | 3 | Y | 15/16 |
+| Flamengo | 1895 | Maracanã | 78,838 | Y | 6 | 19 | 3 | 5 | 2 | 7 | 3 | Y | 16/16 |
 | Boca Juniors | 1905 | La Bombonera | 58,840 | Y | 6 | 69 | 3 | 2 | 1 | 2 | 3 | Y | 16/16 |
-| Palmeiras | 1914 | Allianz Parque | 27,650 | Y | 6 | 24 | 3 | 5 | 1 | 0 | 3 | Y | 15/16 |
+| Palmeiras | 1914 | Allianz Parque | 27,650 | Y | 6 | 24 | 3 | 5 | 1 | 7 | 3 | Y | 16/16 |
 | Inter Miami | 2018 | Chase Stadium | 18,000 | Y | 4 | 4 | 3 | 5 | 1 | 0 | 3 | Y | 15/16 |
 | LA Galaxy | 1995 | Dignity Health Sports Park | 30,510 | Y | 4 | 13 | 3 | 5 | 1 | 0 | 3 | Y | 15/16 |
 | Al Hilal | 1957 | King Fahd Sports City | 70,200 | Y | 7 | 57 | 3 | 1 | 1 | 0 | 3 | Y | 15/16 |

@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { test, expect } from '@playwright/test';
+import { test, expect } from './base.js';
 import { waitForApp } from './helpers.js';
 
 test.describe('Touchline coverage', () => {
