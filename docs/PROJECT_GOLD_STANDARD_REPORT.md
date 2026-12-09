@@ -67,6 +67,22 @@ Row count and award count are different things. A row is one competition/award r
 
 `qa/gold-honours-summary.json` records the reconciliation.
 
+### Exact public vs development coverage
+
+| Field (players with field) | Development | Commercial-safe public |
+|---|---:|---:|
+| Appearances | 1,621 | **1,475** |
+| Goals | 1,552 | **1,461** |
+| Assists | 642 | **1** |
+| Minutes | 842 | **0** |
+| International appearances | 732 | **732** |
+| International goals | 732 | **732** |
+| Honours | 777 | **777** |
+| Season rows | 1,402 | **1,402** |
+| Career totals | 1,461 | **1,461** |
+
+The single public assists record is Jenni Hermoso’s 78 career assists. Official overlay and squad data remain development-only.
+
 ### Statistics and portraits
 
 - The four explicit zero-appearance records are stored only because the source records a zero row: Jayden Lienou, Jaydan Kamason, Illia Voloshyn and Tynan Thompson. Absent statistics are not converted to zero.
@@ -106,13 +122,30 @@ Row count and award count are different things. A row is one competition/award r
 | Accessibility | **0 violations across 14 surfaces** |
 | Flagship club matrix | **27/30 fully complete** |
 | Next-30 matrix | **16/30 fully complete** |
-| Safe build | *to be measured* |
-| Safe Flair suite | *to be measured* |
-| Live Lighthouse | *to be measured* |
+| Safe build | **4,521 routes / 2,627 indexable; 171,196 internal links; 0 errors** |
+| Safe Flair suite | **85 passed** |
+| Safe AdSense audit | **4,521 checked; 2,017 eligible; 0 errors; ads.txt exact** |
+| Live AdSense audit | **0 errors; publisher script exactly once on eligible pages; zero excluded-page scripts/artefacts** |
+| Live Lighthouse — Flair player | **100 performance / 100 accessibility / 1.1 s LCP / 0 CLS** |
+| Live Lighthouse — Flair home | **97–99 performance / 100 accessibility / 2.1–2.5 s LCP / 0 CLS** |
 
-## 10. Deployment
+No rendered `adsbygoogle` DOM, `aswift` iframe, `show_ads_impl` script or ad-quality/reCAPTCHA residual is present in the static HTML. Advertising requests are blocked during prerendering, and the clean step removes any captured artefacts.
 
-*Filled after deployment.*
+## 10. Deployment and live verification
+
+- **Production deployment:** `18d6dd79-3897-4293-896f-106bc614ad83`
+- **Deployment URL:** `https://18d6dd79.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `64642eb9`
+- **Rollback point:** previous production deployment `92a7273a-d9ab-4a80-bc32-15ebd832fff2` (`dd187b6f`)
+
+Live checks passed:
+
+- `/ads.txt` returns HTTP 200 with `Content-Type: text/plain; charset=utf-8` and the exact authorised entry.
+- `/`, `/players/carlos-tevez`, `/clubs/arsenal`, `/learn/club-guides/arsenal` and `/leagues/premier-league` each contain the publisher script exactly once.
+- `/privacy`, `/play/club-mastery`, `/design-lab/flair` and `/design-lab/flair/player/lionel-messi` contain zero publisher scripts and zero rendered ad artefacts.
+- The deployed Tevez HTML is byte-identical to the safe build and Cloudflare reports `cf-cache-status: DYNAMIC`.
 
 ## 11. Remaining blockers
 
