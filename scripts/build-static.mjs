@@ -4,6 +4,15 @@ import { spawn, execFileSync } from 'node:child_process';
 import { chromium } from 'playwright';
 import { injectAdsense, isAdEligible, stripAdsense } from './adsense.mjs';
 
+const AD_BLOCK_PATTERNS = [
+  '**/pagead2.googlesyndication.com/**',
+  '**/googleads.g.doubleclick.net/**',
+  '**/fundingchoicesmessages.google.com/**',
+  '**/googletagservices.com/**',
+  '**/adservice.google.com/**',
+  '**/tpc.googlesyndication.com/**',
+];
+
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, 'dist');
 const BASE = 'http://127.0.0.1:4174';
@@ -71,7 +80,13 @@ async function main() {
   const report = { generatedAt: new Date().toISOString(), routes: routes.length, errors: [], missingH1: [], missingCanonical: [], files: [] };
   const concurrency = 3;
   const pages = await Promise.all(
-    Array.from({ length: concurrency }, () => browser.newPage({ viewport: { width: 1440, height: 1000 } })),
+    Array.from({ length: concurrency }, async () => {
+      const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+      for (const pattern of AD_BLOCK_PATTERNS) {
+        await page.route(pattern, (route) => route.fulfill({ status: 200, contentType: 'application/javascript', body: '/* advertising blocked during prerender */' }));
+      }
+      return page;
+    }),
   );
 
   async function writeRoute(page, route) {

@@ -28,6 +28,9 @@ test('eligible public pages carry exactly one AdSense script in the head', () =>
     expect(count, `${route.path} should contain one AdSense script`).toBe(1);
     const head = html.match(/<head>([\s\S]*?)<\/head>/)?.[1] || '';
     expect(head, `${route.path} script should be in the head`).toContain(SCRIPT);
+    expect(html).not.toContain('class="adsbygoogle');
+    expect(html).not.toContain('aswift');
+    expect(html).not.toContain('googleads.g.doubleclick.net');
   }
 });
 
@@ -42,7 +45,9 @@ test('representative public pages carry the correct publisher ID', () => {
 test('experimental, legal, game and thin pages are ad-excluded', () => {
   for (const routePath of ['/privacy', '/terms', '/play/club-mastery', '/tools/xi-builder', '/search', '/design-lab/flair/player/lionel-messi', '/players/safouane-benzahra']) {
     const html = fs.readFileSync(fileFor(routePath), 'utf8');
-    expect(html).not.toContain('adsbygoogle.js');
+    expect(html).not.toContain('adsbygoogle');
+    expect(html).not.toContain('aswift');
+    expect(html).not.toContain('googleads.g.doubleclick.net');
   }
 });
 
@@ -53,5 +58,7 @@ test('built HTML contains no duplicate script and no ad-unit push calls', () => 
     const scriptCount = (html.match(/<script[^>]+adsbygoogle\.js\?client=/g) || []).length;
     expect(scriptCount, `${route.path} duplicate script`).toBe(1);
     expect(html).not.toContain('adsbygoogle.push');
+    expect(html).not.toContain('class="adsbygoogle');
+    expect(html).not.toContain('aswift');
   }
 });

@@ -14,8 +14,18 @@ export function isAdEligible(route) {
   return ELIGIBLE_TYPES.has(route.type);
 }
 
+export function stripAdsenseArtifacts(html) {
+  return html
+    .replace(/<ins[^>]*class="[^"]*adsbygoogle[^"]*"[\s\S]*?<\/ins>/gi, '')
+    .replace(/<iframe[^>]*(?:aswift|googleads\.g\.doubleclick\.net|pagead2\.googlesyndication\.com|fundingchoicesmessages\.google\.com)[\s\S]*?<\/iframe>/gi, '')
+    .replace(/<div[^>]*id="aswift_[^"]*"[\s\S]*?<\/div>/gi, '')
+    .replace(/<script[^>]*(?:adsbygoogle|googletag|googleads)[\s\S]*?<\/script>/gi, '')
+    .replace(/\sdata-adsbygoogle-status="[^"]*"/g, '')
+    .replace(/\sdata-ad-hi="[^"]*"/g, '');
+}
+
 export function stripAdsense(html) {
-  return html.replace(/<script[^>]+adsbygoogle\.js\?client=[^>]+><\/script>\s*/g, '');
+  return stripAdsenseArtifacts(html.replace(/<script[^>]+adsbygoogle\.js\?client=[^>]+><\/script>\s*/g, ''));
 }
 
 export function injectAdsense(html) {
