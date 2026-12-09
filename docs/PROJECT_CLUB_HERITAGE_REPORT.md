@@ -119,6 +119,35 @@ Official overlay data remains development-only. The public build keeps Wikipedia
 
 The field totals are: identity, founding, stadium, capacity, colours, former-name state, honours, managers, former players, rivalries, guide, original analysis and defining seasons **30/30**; legends **29/30**; match-derived seasons **25/30**; licensed stadium photograph **19/30**.
 
-## 8. Deployment
+## 8. Deployment and live verification
 
-Filled after the commercial-safe build is deployed and verified.
+- **Production deployment:** `67668961-6db9-480f-9853-609390b895e9`
+- **Deployment URL:** `https://67668961.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `8fde495d`
+- **Rollback point:** previous production deployment `53fd2434-0ce6-4d97-8148-74faf5e217a5` (`60958d1e`)
+
+Live checks passed for Arsenal, Palmeiras and Al Hilal: honours counts, manager eras, rivalries, former names, defining seasons and club-history source links. The deployed Arsenal HTML is byte-identical to the built file and Cloudflare reports `cf-cache-status: DYNAMIC`. No stale-CDN issue was found.
+
+### Live Lighthouse (mobile emulation)
+
+| Surface | Performance | Accessibility | LCP | CLS |
+|---|---:|---:|---:|---:|
+| Flair home | **99** | 100 | **1.8–2.1 s** | 0 |
+| Flair player | **100** | 100 | **1.2–1.3 s** | 0 |
+
+## 9. Remaining blockers
+
+- **15/30** flagship clubs have every field in the 16-field matrix; the rest are missing one or more of licensed stadium photography, match-derived season sets or legends.
+- **11** flagship clubs still lack licensed stadium photographs.
+- **Five** flagship clubs (Flamengo, Palmeiras, Inter Miami, LA Galaxy, Al Hilal) have defining seasons but no OpenFootball match-derived season set.
+- Al Hilal has no legendary-player record in the current player graph.
+- Club honours counts are **attributed source records**, not independently verified totals.
+- Player honours remain unchanged at **218 core players**; 14 prominent players still lack honours rows. No honours were inferred from club dates.
+- The 11 missing player statistics records and four absent prominent players (Tevez, Formiga, Cristiane, Sissi) remain unresolved.
+- 357 core portraits, 2 biographies and 485 basic identities remain.
+- No new historical match data, cup results or lineups were imported; Time Machine is unchanged.
+- No new substantive club routes were created. No completeness definition was changed.
+- Manual VoiceOver/NVDA testing was not completed.
+- No AdSense application was submitted and no approval is claimed.

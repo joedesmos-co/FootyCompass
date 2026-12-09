@@ -1,6 +1,6 @@
 # Field-level statistics coverage
 
-Generated: 2026-12-08
+Generated: 2026-12-09
 
 This audit measures actual recorded fields, not whether a player has a generic statistics flag. Official league overlays and Wikipedia all-competition tables remain separate definitions.
 
