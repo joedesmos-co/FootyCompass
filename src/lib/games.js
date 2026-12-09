@@ -1,6 +1,7 @@
 import { clubGuides, rivalries } from '../content/articles.js';
 import playerCareerIndex from '../data/playerCareerIndex.json';
 import clubKnowledge from '../data/clubKnowledge.json';
+import clubHeritage from '../data/clubHeritage.json';
 import {
   formatSpellRange,
   getClub,
@@ -674,6 +675,70 @@ function buildClubQuestions(club, rng) {
         options: shuffledOptions,
         correctIndex,
         explanation: culture.explanation,
+        entity: { type: 'club', id: club.id },
+      });
+    }
+  }
+
+
+  const heritage = clubHeritage.clubs?.[club.id] || null;
+  const heritageRivalries = (heritage?.rivalries || []).filter((rival) => rival.name);
+  if (heritageRivalries.length) {
+    const allRivalryNames = uniqueBy(Object.values(clubHeritage.clubs || {}).flatMap((entry) => (entry.rivalries || []).map((rival) => rival.name)).filter(Boolean), (name) => name);
+    for (const rival of shuffle(heritageRivalries, rng).slice(0, 2)) {
+      const opponent = rival.opponentId ? getClub(rival.opponentId) : null;
+      const correctName = opponent?.name || rival.name;
+      const distractors = shuffle(allRivalryNames.filter((name) => name !== correctName && name !== rival.name), rng).slice(0, 3).map((name) => ({ id: name, label: name }));
+      if (distractors.length < 3) continue;
+      const { options, correctIndex } = toOptions({ id: correctName, label: correctName }, distractors, rng, (item) => item.id);
+      questions.push({
+        id: `heritage-rival-${club.id}-${correctName}`,
+        type: 'club-rival',
+        prompt: `Which club is recorded as a rivalry for ${club.name} in the club heritage record?`,
+        detail: 'Rivalry record from the club heritage layer.',
+        options,
+        correctIndex,
+        explanation: `${rival.name}: ${rival.description}`,
+        entity: { type: 'club', id: rival.opponentId || club.id },
+      });
+    }
+  }
+
+  const heritageSeasons = heritage?.notableSeasons || [];
+  if (heritageSeasons.length) {
+    const allNotes = uniqueBy(Object.values(clubHeritage.clubs || {}).flatMap((entry) => (entry.notableSeasons || []).map((season) => season.note)).filter(Boolean), (note) => note);
+    for (const item of shuffle(heritageSeasons, rng).slice(0, 2)) {
+      const distractors = shuffle(allNotes.filter((note) => note !== item.note), rng).slice(0, 3).map((note) => ({ id: note, label: note }));
+      if (distractors.length < 3) continue;
+      const { options, correctIndex } = toOptions({ id: item.note, label: item.note }, distractors, rng, (option) => option.id);
+      questions.push({
+        id: `heritage-season-${club.id}-${item.season}`,
+        type: 'club-year',
+        prompt: `Which note is attached to ${club.name}’s ${item.season} season in the heritage record?`,
+        detail: 'Defining-season note from the club heritage layer.',
+        options,
+        correctIndex,
+        explanation: `${item.season}: ${item.note}`,
+        entity: { type: 'club', id: club.id },
+      });
+    }
+  }
+
+  const heritageHonours = heritage?.honours || [];
+  if (heritageHonours.length) {
+    const [competition, , count] = pick(heritageHonours, rng);
+    const values = uniqueBy([count, count + 1, Math.max(1, count - 1), count + 2, Math.max(1, count - 2)].filter((value) => value > 0), (value) => value);
+    if (values.length >= 4) {
+      const distractors = shuffle(values.filter((value) => value !== count), rng).slice(0, 3).map((value) => ({ id: String(value), label: String(value) }));
+      const { options, correctIndex } = toOptions({ id: String(count), label: String(count) }, distractors, rng, (item) => item.id);
+      questions.push({
+        id: `heritage-honour-${club.id}-${competition}`,
+        type: 'club-honour',
+        prompt: `How many ${competition} titles are recorded for ${club.name} in the heritage layer?`,
+        detail: 'Attributed source count, not an independently verified complete cabinet.',
+        options,
+        correctIndex,
+        explanation: `${club.name} has ${count} recorded ${competition} title${count === 1 ? '' : 's'} in the heritage source.`,
         entity: { type: 'club', id: club.id },
       });
     }

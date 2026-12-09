@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-08T23:12:01.284Z",
+  "generatedAt": "2026-12-09T00:40:25.970Z",
   "requested": 30,
   "found": 30,
-  "fullyComplete": 15,
+  "fullyComplete": 25,
   "fieldTotals": {
     "identity": 30,
     "founding": 30,
     "stadium": 30,
     "capacity": 30,
+    "stadiumPhoto": 30,
     "colours": 30,
     "formerNames": 30,
     "honours": 30,
     "managers": 30,
-    "legends": 29,
+    "legends": 30,
     "formerPlayers": 30,
     "rivalries": 30,
     "seasons": 25,
     "notableSeasons": 30,
     "guide": 30,
-    "originalAnalysis": 30,
-    "stadiumPhoto": 19
+    "originalAnalysis": 30
   },
   "rows": [
     {
@@ -42,7 +42,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -55,7 +55,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -150,7 +150,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -163,7 +163,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -186,7 +186,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -199,7 +199,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -208,7 +208,7 @@
       "league": "Bundesliga",
       "foundedYear": 1900,
       "stadium": "Allianz Arena",
-      "capacity": 15000,
+      "capacity": 75024,
       "honours": 7,
       "honourTotal": 76,
       "managers": 3,
@@ -222,7 +222,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -235,7 +235,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -366,7 +366,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -379,7 +379,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -402,7 +402,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -415,7 +415,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -474,7 +474,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -487,7 +487,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -654,7 +654,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -667,7 +667,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -690,7 +690,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -703,7 +703,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -820,7 +820,7 @@
       "league": "La Liga",
       "foundedYear": 1903,
       "stadium": "Riyadh Air Metropolitano",
-      "capacity": 35800,
+      "capacity": 70692,
       "honours": 7,
       "honourTotal": 32,
       "managers": 3,
@@ -834,7 +834,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -847,7 +847,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 15,
+      "complete": 16,
       "totalFields": 16
     },
     {
@@ -906,7 +906,7 @@
         "founding": true,
         "stadium": true,
         "capacity": true,
-        "stadiumPhoto": false,
+        "stadiumPhoto": true,
         "colours": true,
         "formerNames": true,
         "honours": true,
@@ -919,7 +919,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 14,
+      "complete": 15,
       "totalFields": 16
     },
     {
@@ -1076,7 +1076,7 @@
       "honours": 7,
       "honourTotal": 57,
       "managers": 3,
-      "legends": 0,
+      "legends": 1,
       "rivalries": 1,
       "seasons": 0,
       "notableSeasons": 3,
@@ -1091,7 +1091,7 @@
         "formerNames": true,
         "honours": true,
         "managers": true,
-        "legends": false,
+        "legends": true,
         "formerPlayers": true,
         "rivalries": true,
         "seasons": false,
@@ -1099,7 +1099,7 @@
         "guide": true,
         "originalAnalysis": true
       },
-      "complete": 14,
+      "complete": 15,
       "totalFields": 16
     }
   ]

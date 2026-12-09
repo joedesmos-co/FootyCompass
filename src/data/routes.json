@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T23:59:41.651Z",
+  "generatedAt": "2026-12-09T01:22:04.217Z",
   "dataAsOf": "2026-11-29",
-  "total": 4969,
-  "indexable": 2615,
+  "total": 4979,
+  "indexable": 2623,
   "routes": [
     {
       "path": "/",
@@ -5219,7 +5219,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "player",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/design-lab/flair/player/alexander-shaw",
@@ -23107,6 +23107,76 @@
       "indexable": false
     },
     {
+      "path": "/players/carlos-tevez",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player",
+      "indexable": true
+    },
+    {
+      "path": "/design-lab/flair/player/carlos-tevez",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/players/formiga",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player",
+      "indexable": true
+    },
+    {
+      "path": "/design-lab/flair/player/formiga",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/players/cristiane",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player",
+      "indexable": true
+    },
+    {
+      "path": "/design-lab/flair/player/cristiane",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/players/sissi",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player",
+      "indexable": true
+    },
+    {
+      "path": "/design-lab/flair/player/sissi",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
+      "path": "/players/sami-al-jaber",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "type": "player",
+      "indexable": true
+    },
+    {
+      "path": "/design-lab/flair/player/sami-al-jaber",
+      "priority": 0.01,
+      "changefreq": "yearly",
+      "type": "design-lab",
+      "indexable": false
+    },
+    {
       "path": "/players/squad-arsenal-marcell-washington",
       "priority": 0.1,
       "changefreq": "monthly",
@@ -26916,7 +26986,7 @@
     },
     {
       "path": "/clubs/sao-paulo",
-      "priority": 0.7,
+      "priority": 0.8,
       "changefreq": "monthly",
       "type": "club",
       "indexable": true
@@ -28270,7 +28340,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/rosengard",
@@ -29411,7 +29481,7 @@
       "priority": 0.7,
       "changefreq": "monthly",
       "type": "club",
-      "indexable": false
+      "indexable": true
     },
     {
       "path": "/clubs/houston-dash",

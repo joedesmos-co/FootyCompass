@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T23:59:41.507Z",
-  "clubs": 1398,
-  "indexable": 771,
+  "generatedAt": "2026-12-09T01:22:04.066Z",
+  "clubs": 1424,
+  "indexable": 773,
   "withGuide": 177,
   "withSquad": 60,
   "shards": [
@@ -34,7 +34,7 @@
     },
     {
       "id": "manchester-united",
-      "players": 85,
+      "players": 86,
       "current": 33,
       "legends": 6,
       "guide": true,
@@ -54,14 +54,14 @@
       "id": "sporting-cp",
       "players": 26,
       "current": 0,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 5,
       "indexable": true
     },
     {
       "id": "juventus",
-      "players": 72,
+      "players": 73,
       "current": 29,
       "legends": 5,
       "guide": true,
@@ -72,7 +72,7 @@
       "id": "al-nassr",
       "players": 5,
       "current": 0,
-      "legends": 0,
+      "legends": 3,
       "guide": false,
       "seasons": 0,
       "indexable": true
@@ -99,7 +99,7 @@
       "id": "monaco",
       "players": 49,
       "current": 32,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 12,
       "indexable": true
@@ -142,7 +142,7 @@
     },
     {
       "id": "manchester-city",
-      "players": 78,
+      "players": 79,
       "current": 28,
       "legends": 5,
       "guide": true,
@@ -160,7 +160,7 @@
     },
     {
       "id": "flamengo",
-      "players": 10,
+      "players": 11,
       "current": 0,
       "legends": 5,
       "guide": true,
@@ -234,7 +234,7 @@
       "id": "werder-bremen",
       "players": 34,
       "current": 36,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 16,
       "indexable": true
@@ -261,7 +261,7 @@
       "id": "villarreal",
       "players": 61,
       "current": 31,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 14,
       "indexable": true
@@ -324,7 +324,7 @@
       "id": "leicester-city",
       "players": 24,
       "current": 0,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 16,
       "indexable": true
@@ -405,7 +405,7 @@
       "id": "bayer-leverkusen",
       "players": 52,
       "current": 31,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 16,
       "indexable": true
@@ -432,7 +432,7 @@
       "id": "lyon",
       "players": 51,
       "current": 34,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 12,
       "indexable": true
@@ -448,9 +448,9 @@
     },
     {
       "id": "al-hilal-sfc",
-      "players": 8,
+      "players": 9,
       "current": 0,
-      "legends": 0,
+      "legends": 1,
       "guide": true,
       "seasons": 0,
       "indexable": true
@@ -601,9 +601,9 @@
     },
     {
       "id": "sao-paulo",
-      "players": 9,
+      "players": 12,
       "current": 0,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 0,
       "indexable": true
@@ -621,7 +621,7 @@
       "id": "schalke-04",
       "players": 37,
       "current": 33,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 16,
       "indexable": true
@@ -711,14 +711,14 @@
       "id": "real-sociedad",
       "players": 46,
       "current": 32,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 8,
       "indexable": true
     },
     {
       "id": "west-ham-united",
-      "players": 19,
+      "players": 20,
       "current": 0,
       "legends": 3,
       "guide": true,
@@ -774,7 +774,7 @@
       "id": "lille",
       "players": 49,
       "current": 29,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 12,
       "indexable": true
@@ -844,9 +844,9 @@
     },
     {
       "id": "corinthians",
-      "players": 7,
+      "players": 9,
       "current": 0,
-      "legends": 0,
+      "legends": 3,
       "guide": true,
       "seasons": 0,
       "indexable": true
@@ -1051,7 +1051,7 @@
     },
     {
       "id": "boca-juniors",
-      "players": 10,
+      "players": 11,
       "current": 0,
       "legends": 2,
       "guide": true,
@@ -1071,7 +1071,7 @@
       "id": "psv",
       "players": 20,
       "current": 0,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 8,
       "indexable": true
@@ -1107,7 +1107,7 @@
       "id": "fluminense",
       "players": 7,
       "current": 0,
-      "legends": 0,
+      "legends": 3,
       "guide": true,
       "seasons": 0,
       "indexable": true
@@ -1125,7 +1125,7 @@
       "id": "valencia",
       "players": 52,
       "current": 33,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 14,
       "indexable": true
@@ -1204,7 +1204,7 @@
     },
     {
       "id": "palmeiras",
-      "players": 7,
+      "players": 8,
       "current": 0,
       "legends": 5,
       "guide": true,
@@ -1323,7 +1323,7 @@
       "id": "everton",
       "players": 48,
       "current": 25,
-      "legends": 2,
+      "legends": 3,
       "guide": true,
       "seasons": 16,
       "indexable": true
@@ -1359,7 +1359,7 @@
       "id": "feyenoord",
       "players": 22,
       "current": 0,
-      "legends": 2,
+      "legends": 3,
       "guide": true,
       "seasons": 8,
       "indexable": true
@@ -1663,7 +1663,7 @@
     },
     {
       "id": "shanghai-shenhua",
-      "players": 1,
+      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -2034,7 +2034,7 @@
       "id": "newcastle-united",
       "players": 51,
       "current": 30,
-      "legends": 4,
+      "legends": 3,
       "guide": true,
       "seasons": 15,
       "indexable": true
@@ -2241,7 +2241,7 @@
       "id": "fulham",
       "players": 42,
       "current": 30,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 14,
       "indexable": true
@@ -2428,7 +2428,7 @@
     },
     {
       "id": "gold-pride",
-      "players": 2,
+      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -2437,12 +2437,12 @@
     },
     {
       "id": "santos-q1321034",
-      "players": 1,
+      "players": 3,
       "current": 0,
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "rosengard",
@@ -2554,7 +2554,7 @@
     },
     {
       "id": "chicago-stars",
-      "players": 3,
+      "players": 5,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -2590,7 +2590,7 @@
     },
     {
       "id": "1-ffc-turbine-potsdam",
-      "players": 2,
+      "players": 3,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -2797,7 +2797,7 @@
     },
     {
       "id": "wolfsburg-q285131",
-      "players": 8,
+      "players": 9,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -2997,7 +2997,7 @@
       "id": "brighton",
       "players": 51,
       "current": 34,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 15,
       "indexable": true
@@ -3076,7 +3076,7 @@
     },
     {
       "id": "wolves",
-      "players": 13,
+      "players": 14,
       "current": 0,
       "legends": 5,
       "guide": true,
@@ -3204,7 +3204,7 @@
       "id": "eintracht-frankfurt",
       "players": 32,
       "current": 28,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 15,
       "indexable": true
@@ -3654,7 +3654,7 @@
       "id": "atalanta",
       "players": 15,
       "current": 0,
-      "legends": 2,
+      "legends": 3,
       "guide": true,
       "seasons": 13,
       "indexable": true
@@ -3933,7 +3933,7 @@
       "id": "nottingham-forest",
       "players": 41,
       "current": 24,
-      "legends": 5,
+      "legends": 3,
       "guide": true,
       "seasons": 14,
       "indexable": true
@@ -4039,12 +4039,12 @@
     },
     {
       "id": "new-jersey-wildcats",
-      "players": 1,
+      "players": 2,
       "current": 0,
       "legends": 0,
       "guide": false,
       "seasons": 0,
-      "indexable": false
+      "indexable": true
     },
     {
       "id": "houston-dash",
@@ -4831,7 +4831,7 @@
     },
     {
       "id": "paris-saint-germain-feminine",
-      "players": 2,
+      "players": 4,
       "current": 0,
       "legends": 0,
       "guide": false,
@@ -5256,7 +5256,7 @@
       "id": "athletic-club",
       "players": 4,
       "current": 0,
-      "legends": 0,
+      "legends": 3,
       "guide": true,
       "seasons": 14,
       "indexable": true
@@ -12581,6 +12581,240 @@
     {
       "id": "villanovense-infobox",
       "players": 1,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "euroexport",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "saad",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "portuguesa",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "santa-isabel",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "santa-cruz",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "independente",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "malmo-ff-dam",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "jersey-sky-blue",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "botucatu",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "sao-jose",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "america-de-natal",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "sao-francisco-do-conde",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "juventus-sp",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "linkopings-fc",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "rossiyanka",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "sao-jose-sp",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "icheon-daekyo",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "centro-olimpico",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "changchun-zhuoyue",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "san-jose-cyberrays",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "california-storm",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "sao-paulo-women",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "corinthians-women",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "flamengo-women",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "palmeiras-women",
+      "players": 0,
+      "current": 0,
+      "legends": 0,
+      "guide": false,
+      "seasons": 0,
+      "indexable": false
+    },
+    {
+      "id": "vasco-da-gama-women",
+      "players": 0,
       "current": 0,
       "legends": 0,
       "guide": false,

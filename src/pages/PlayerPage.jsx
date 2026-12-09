@@ -6,6 +6,7 @@ import CountryFlag from '../components/ui/CountryFlag.jsx';
 import PlayerMark from '../components/ui/PlayerMark.jsx';
 import CareerChart from '../components/football/CareerChart.jsx';
 import { getClubColors } from '../data/brand.js';
+import { honourKind, honourKindLabel, honourName as honourLabel, honourYears as honourSeasonLabel, sortHonours, summariseHonours } from '../lib/honours.js';
 import {
   formatSpellRange,
   getAge,
@@ -31,6 +32,8 @@ import { getCachedPlayerStats, loadPlayerStats } from '../lib/playerStatsShards.
 import { getCachedPlayerProfile, loadPlayerProfile } from '../lib/playerProfileData.js';
 import { loadPlayerExtract } from '../lib/playerExtracts.js';
 import styles from '../styles/player.module.css';
+
+const careerScopeLabel = (scope) => scope === 'league' ? 'league' : scope === 'recordedClubRows' ? 'recorded club row' : 'career';
 
 const TABS = [
   { id: 'overview', label: 'Overview' },
@@ -81,12 +84,15 @@ function careerShapeCopy(player) {
     return (bEnd - Number(b.start.slice(0, 4))) - (aEnd - Number(a.start.slice(0, 4)));
   })[0];
   const youth = (player.development || []).length;
-  const honours = (player.honours || []).reduce((total, honour) => total + (honour.count || 1), 0);
+  const playerHonours = (player.honours || []).filter((honour) => honour.capacity !== 'manager');
+  const honourSummary = summariseHonours(playerHonours);
   const clubPhrase = clubs.size === 1 ? 'one senior club' : `${clubs.size} senior clubs`;
   const countryPhrase = countries.size === 1 ? 'one country' : `${countries.size} countries`;
   const longestPhrase = longest ? `The longest recorded spell is ${longest.clubName}${longest.start ? ` from ${longest.start.slice(0, 4)}` : ''}${longest.end ? ` to ${longest.end.slice(0, 4)}` : longest.ongoing ? ' to the present' : ''}.` : 'No dated senior spell is recorded.';
   const youthPhrase = youth ? ` ${youth} development ${youth === 1 ? 'entry is' : 'entries are'} kept separately from the senior path.` : '';
-  const honourPhrase = honours ? ` The source records ${honours} honour${honours === 1 ? '' : 's'}.` : ' No honours are recorded in the current source.';
+  const honourPhrase = honourSummary.rows
+    ? ` The source records ${honourSummary.teamTitles} team title${honourSummary.teamTitles === 1 ? '' : 's'} (squad rows) and ${honourSummary.individualAwards} individual award${honourSummary.individualAwards === 1 ? '' : 's'}.`
+    : ' No honours are recorded in the current source.';
   return `${player.name} has a documented senior career across ${clubPhrase} in ${countryPhrase}. ${longestPhrase}${youthPhrase}${honourPhrase} This is a reading of the sourced record, not a claim that the career is complete.`;
 }
 
@@ -242,7 +248,11 @@ function PlayerProfile({ player, stats, indexable }) {
   const leagueComparison = selectedSeason?.scopes?.league;
   const allClubComparison = selectedSeason?.scopes?.allClub;
   const showScopeComparison = Boolean(leagueComparison && allClubComparison && (leagueComparison.apps !== allClubComparison.apps || leagueComparison.goals !== allClubComparison.goals || leagueComparison.assists !== allClubComparison.assists));
-  const honourItems = player.honours || [];
+  const managerHonourItems = sortHonours((player.honours || []).filter((honour) => honour.capacity === 'manager'));
+  const honourItems = sortHonours((player.honours || []).filter((honour) => honour.capacity !== 'manager'));
+  const honourSummary = summariseHonours(honourItems);
+  const careerTotals = stats?.career?.allClub || stats?.career || {};
+  const internationalTotals = stats?.career?.international || stats?.international || {};
   useEffect(() => {
     setTab('overview');
     setSelectedSpellIndex(0);
@@ -273,7 +283,7 @@ function PlayerProfile({ player, stats, indexable }) {
   }, [club, player.id]);
 
   const honourPriority = (honour) => {
-    const name = honour.label || honour.name || '';
+    const name = honourLabel(honour);
     const youth = /U-?\d{2}|youth|junior/i.test(name);
     if (!youth && /FIFA World Cup|World Cup$/i.test(name)) return 0;
     if (/Champions League/i.test(name)) return 1;
@@ -281,9 +291,9 @@ function PlayerProfile({ player, stats, indexable }) {
     if (/Copa América|European Championship|Premier League|La Liga|Serie A|Bundesliga|Ligue 1|Eredivisie|Primeira Liga/i.test(name)) return 3;
     return 4;
   };
-  const highlights = [...honourItems].sort((a, b) => honourPriority(a) - honourPriority(b) || (b.count || 0) - (a.count || 0)).filter((honour) => !/Dream Team/i.test(honour.label || honour.name || '')).slice(0, 3).map((honour) => ({
-    title: honour.count > 1 ? `${honour.count}× ${honour.label || honour.name}` : (honour.label || honour.name),
-    subtitle: honour.years || 'Recorded honour',
+  const highlights = [...honourItems].sort((a, b) => honourPriority(a) - honourPriority(b) || (b.count || 0) - (a.count || 0)).filter((honour) => !/Dream Team/i.test(honourLabel(honour)) && !['nomination', 'recognition'].includes(honourKind(honour))).slice(0, 3).map((honour) => ({
+    title: honour.count > 1 ? `${honour.count}× ${honourLabel(honour)}` : honourLabel(honour),
+    subtitle: `${honourSeasonLabel(honour)} · ${honourKindLabel(honour)}`,
     icon: honourPriority(honour) <= 1 ? 'trophy' : 'medal',
   }));
 
@@ -543,11 +553,11 @@ function PlayerProfile({ player, stats, indexable }) {
                       </div>
                     ) : null}
                     <div className={styles.careerSummary}>
-                      <div><strong>{formatMetric(stats.career.allClub?.apps)}</strong><span>{stats.careerScope === 'league' ? 'league appearances' : 'career appearances'}</span></div>
-                      <div><strong>{formatMetric(stats.career.allClub?.goals)}</strong><span>{stats.careerScope === 'league' ? 'league goals' : 'career goals'}</span></div>
-                      <div><strong>{formatMetric(stats.career.allClub?.assists)}</strong><span>career assists</span></div>
-                      <div><strong>{formatMetric(stats.career.international?.apps)}</strong><span>international caps</span></div>
-                      <div><strong>{formatMetric(stats.career.international?.goals)}</strong><span>international goals</span></div>
+                      <div><strong>{formatMetric(careerTotals.apps)}</strong><span>{careerScopeLabel(stats.careerScope)} appearances</span></div>
+                      <div><strong>{formatMetric(careerTotals.goals)}</strong><span>{careerScopeLabel(stats.careerScope)} goals</span></div>
+                      <div><strong>{formatMetric(careerTotals.assists)}</strong><span>career assists</span></div>
+                      <div><strong>{formatMetric(internationalTotals.apps)}</strong><span>international caps</span></div>
+                      <div><strong>{formatMetric(internationalTotals.goals)}</strong><span>international goals</span></div>
                     </div>
                     <p className={styles.sourceLine}>Career totals are the source table’s own total rows, not a sum of the season rows. A dash means the field is not recorded for that scope; it is not zero.</p>
                     <div className={styles.tableWrap}>
@@ -600,13 +610,13 @@ function PlayerProfile({ player, stats, indexable }) {
                   ) : (
                     <div>
                       <div className={styles.careerSummary}>
-                        <div><strong>{formatMetric(stats.career?.allClub?.apps)}</strong><span>{stats.careerScope === 'league' ? 'league appearances' : 'career appearances'}</span></div>
-                        <div><strong>{formatMetric(stats.career?.allClub?.goals)}</strong><span>{stats.careerScope === 'league' ? 'league goals' : 'career goals'}</span></div>
-                        <div><strong>{formatMetric(stats.career?.allClub?.assists)}</strong><span>career assists</span></div>
-                        <div><strong>{formatMetric(stats.career?.international?.apps)}</strong><span>international caps</span></div>
-                        <div><strong>{formatMetric(stats.career?.international?.goals)}</strong><span>international goals</span></div>
+                        <div><strong>{formatMetric(careerTotals.apps)}</strong><span>{careerScopeLabel(stats.careerScope)} appearances</span></div>
+                        <div><strong>{formatMetric(careerTotals.goals)}</strong><span>{careerScopeLabel(stats.careerScope)} goals</span></div>
+                        <div><strong>{formatMetric(careerTotals.assists)}</strong><span>career assists</span></div>
+                        <div><strong>{formatMetric(internationalTotals.apps)}</strong><span>international caps</span></div>
+                        <div><strong>{formatMetric(internationalTotals.goals)}</strong><span>international goals</span></div>
                       </div>
-                      <p className={styles.sourceLine}>{stats.careerScope === 'league' ? 'These are league appearances and goals from the source infobox. They are not all-competition totals. ' : 'These are the source table’s own career total rows. '}The source does not provide a compatible season-by-season breakdown, so no season rows or competition split are shown. A dash is not zero.</p>{stats.rawSource?.note ? <p className={styles.sourceLine}>{stats.rawSource.note}</p> : null}
+                      <p className={styles.sourceLine}>{stats.careerScope === 'league' ? 'These are league appearances and goals from the source infobox. They are not all-competition totals. ' : stats.careerScope === 'recordedClubRows' ? 'These are the sum of the source infobox club rows that record totals. Rows without totals are excluded, so this is not a complete career total. ' : 'These are the source table’s own career total rows. '}The source does not provide a compatible season-by-season breakdown, so no season rows or competition split are shown. A dash is not zero.</p>{stats.rawSource?.note ? <p className={styles.sourceLine}>{stats.rawSource.note}</p> : null}
                       {stats.verification ? <div className={styles.sourcePanel}>
                         <div className={styles.sectionHead}><h2>Independent verification</h2><span>Checked 2026-12-08</span></div>
                         {['international', 'club'].map((scope) => { const item = stats.verification[scope]; if (!item) return null; return <div key={scope} className={styles.sourceRow}><div><strong>{scope === 'international' ? 'International record' : 'Club record'}</strong><span>{item.value || 'Not available'}</span></div><div><small>{item.status.replace('-', ' ')}</small><small>{item.retrievedAt ? `retrieved ${item.retrievedAt}` : ''}</small></div>{item.sources?.[0] ? <a href={item.sources[0]} target="_blank" rel="noreferrer">Open source ↗</a> : null}</div>; })}
@@ -655,17 +665,18 @@ function PlayerProfile({ player, stats, indexable }) {
 
             {tab === 'honours' ? (
               <div className={styles.detailPanel}>
-                <div className={styles.detailHead}><div><span className={styles.kicker}>Honours</span><h2>Recorded achievements</h2></div><p>Counts and years stay together so the record can be checked. This is a summary, not a deduplicated official roll.</p></div>
+                <div className={styles.detailHead}><div><span className={styles.kicker}>Honours</span><h2>Recorded achievements</h2></div><p>{honourSummary.teamTitles} team titles in squad rows · {honourSummary.individualAwards} individual awards · {honourSummary.recognitionRows} wider recognitions · {honourSummary.nominationRows} nomination rows. Counts and years stay together so each record can be checked.</p></div>
                 <div className={styles.honoursList}>
                   {honourItems.map((honour, index) => (
-                    <div key={honour.label || honour.name} className={styles.honourRow}>
+                    <div key={`${honourLabel(honour)}-${index}`} className={styles.honourRow}>
                       <span className={styles.honourIndex}>{String(index + 1).padStart(2, '0')}</span>
-                      <span><strong>{honour.label || honour.name}</strong><small>{honour.years || 'Recorded honour'}</small></span>
+                      <span><strong>{honourLabel(honour)}</strong><small>{honourSeasonLabel(honour)} · {honourKindLabel(honour)}</small></span>
                       <strong className={styles.honourCount}>{honour.count}×</strong>
                     </div>
                   ))}
                 </div>
-                <p className={styles.sourceLine}>Award records from the FootyCompass dataset. They are not a definitive, deduplicated win count.</p>
+                {managerHonourItems.length ? <div className={styles.subSection}><h3>Managerial honours</h3><p className={styles.sourceLine}>{managerHonourItems.length} rows are kept separate from the playing record and are not added to the player totals.</p>{managerHonourItems.slice(0, 12).map((honour, index) => <div key={`manager-${honourLabel(honour)}-${index}`} className={styles.honourRow}><span className={styles.honourIndex}>{String(index + 1).padStart(2, '0')}</span><span><strong>{honourLabel(honour)}</strong><small>{honourSeasonLabel(honour)} · managerial record</small></span><strong className={styles.honourCount}>{honour.count}×</strong></div>)}</div> : null}
+                <p className={styles.sourceLine}>Award records from the FootyCompass dataset. Team rows record winning-squad membership, not an appearance. Individual awards and wider recognitions are not added to the team total. Managerial honours are shown separately. This is not a definitive official roll.</p>
               </div>
             ) : null}
 

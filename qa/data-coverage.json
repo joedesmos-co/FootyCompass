@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:31:26.754Z",
+  "generatedAt": "2026-12-09T00:40:26.233Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -18,17 +18,17 @@
     "officialCrests": 0
   },
   "after": {
-    "players": 1617,
-    "clubProfiles": 771,
+    "players": 1622,
+    "clubProfiles": 773,
     "leagues": 12,
-    "playerPortraits": 1260,
-    "portraitCoveragePct": 77.9,
-    "playerSeasonStatPlayers": 1460,
-    "playerCareerTotalPlayers": 1460,
-    "playerInternationalStats": 723,
+    "playerPortraits": 1266,
+    "portraitCoveragePct": 78.1,
+    "playerSeasonStatPlayers": 1475,
+    "playerCareerTotalPlayers": 1475,
+    "playerInternationalStats": 731,
     "seasonRows": 16113,
-    "clubProfilesWithStadiumPhoto": 79,
-    "stadiumPhotosAccepted": 79,
+    "clubProfilesWithStadiumPhoto": 90,
+    "stadiumPhotosAccepted": 90,
     "clubSeasonRecords": 423,
     "clubSeasonClubs": 423,
     "clubSeasonMatches": 127016,
@@ -38,19 +38,15 @@
     "officialCrests": 0
   },
   "identityAndCareer": {
-    "playersWithQid": 1617,
-    "playersWithBirthDate": 1617,
-    "playersWithBirthPlace": 1601,
-    "playersWithHeight": 1528,
-    "playersWithNationality": 1617,
-    "playersWithDatedSpells": 1617,
-    "documentedSpells": 6578,
-    "playersWithHonours": 218,
+    "playersWithQid": 1622,
+    "playersWithBirthDate": 1622,
+    "playersWithBirthPlace": 1606,
+    "playersWithHeight": 1533,
+    "playersWithNationality": 1622,
+    "playersWithDatedSpells": 1622,
+    "documentedSpells": 6636,
+    "playersWithHonours": 512,
     "playersWithoutPortrait": [
-      {
-        "id": "michel-platini",
-        "name": "Michel Platini"
-      },
       {
         "id": "aaron-escandell",
         "name": "Aarón Escandell"
@@ -1478,25 +1474,25 @@
     ]
   },
   "clubs": {
-    "totalInGraph": 1398,
-    "profiles": 771,
+    "totalInGraph": 1424,
+    "profiles": 773,
     "withHonours": 139,
     "withStadiumName": 889,
-    "withFoundingYear": 971,
+    "withFoundingYear": 992,
     "withSeasonRecords": 423,
-    "profilesWithFoundingYear": 750,
-    "profilesWithStadiumPhoto": 79,
+    "profilesWithFoundingYear": 773,
+    "profilesWithStadiumPhoto": 90,
     "profilesWithSeasonRecords": 358,
     "profilesWithGuide": 177,
-    "missingProfileCoverage": 627
+    "missingProfileCoverage": 651
   },
   "portraits": {
-    "accepted": 1260,
+    "accepted": 1266,
     "rejected": 838,
     "licences": {
       "CC BY 4.0": 70,
-      "CC BY-SA 4.0": 589,
-      "CC BY 3.0": 80,
+      "CC BY-SA 4.0": 592,
+      "CC BY 3.0": 82,
       "CC BY-SA 3.0": 111,
       "CC BY 2.0": 72,
       "CC BY-SA 2.0": 45,
@@ -1504,7 +1500,7 @@
       "CC0": 233,
       "CC BY 2.5": 5,
       "CC BY-SA 2.5 es": 1,
-      "CC BY 3.0 br": 4,
+      "CC BY 3.0 br": 5,
       "CC BY-SA 3.0 at": 8,
       "CC BY-SA 3.0 nl": 1
     },
@@ -1585,19 +1581,20 @@
   },
   "stadiums": {
     "checked": 102,
-    "accepted": 79,
+    "accepted": 90,
     "rejected": 23,
     "licences": {
       "CC BY 3.0": 8,
-      "CC BY-SA 2.0": 7,
+      "CC BY-SA 2.0": 8,
       "CC BY 4.0": 7,
       "CC BY 2.0": 11,
-      "CC BY-SA 4.0": 25,
+      "CC BY-SA 4.0": 27,
       "CC BY-SA 3.0": 11,
-      "CC0": 3,
+      "CC0": 4,
       "CC BY 2.5": 2,
       "Public domain": 4,
-      "CC BY-SA 2.5": 1
+      "CC BY-SA 2.5": 1,
+      "CC BY-SA 3.0 de": 7
     },
     "manifest": "src/data/stadiumPhotos.json",
     "files": "public/images/stadiums/",
@@ -2046,7 +2043,7 @@
     "careerVersusLatestSeasonValidation": {
       "failures": [],
       "checked": 1402,
-      "careerTotalsOnly": 58
+      "careerTotalsOnly": 73
     },
     "currentClubConflicts": [
       {
@@ -2986,7 +2983,7 @@
         "latestClubId": "union-berlin"
       }
     ],
-    "missingSeasonStats": 157,
+    "missingSeasonStats": 147,
     "manifest": "src/data/playerStats.generated.json",
     "importScript": "scripts/import-player-stats.mjs",
     "coverageNote": "Only players with a standard Wikipedia club/season table were imported. The profile uses the table total row; incomplete competition breakdowns are labelled “source total only”."
@@ -2999,10 +2996,10 @@
   },
   "contradictionsAndGaps": [
     "156 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
-    "357 players have no accepted portrait; profiles use an original type fallback.",
+    "356 players have no accepted portrait; profiles use an original type fallback.",
     "3517 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
-    "21 profile clubs have no founded year in the dataset.",
-    "509 clubs in the full graph have no recorded stadium name.",
+    "0 profile clubs have no founded year in the dataset.",
+    "535 clubs in the full graph have no recorded stadium name.",
     "423 clubs have league records from OpenFootball 2021–2026 (127016 matches). 2025–26 files are partial and labelled; these are not lifetime club records. All-time appearance leader tables remain unavailable.",
     "No official crests are used. The approved reference uses crests, but no commercial permission is recorded; original circular monograms are used.",
     "No live squads, fixtures, results or transfer data are included."

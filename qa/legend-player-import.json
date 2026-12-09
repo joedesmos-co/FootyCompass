@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-12-09T00:23:21.990Z",
+  "policy": "English Wikipedia infobox and career-statistics rows, source-attributed. No appearances, transfers or honours are inferred from overlapping dates. Team honours are squad rows, not appearance claims.",
+  "players": [
+    {
+      "id": "sami-al-jaber",
+      "name": "Sami Al-Jaber",
+      "spells": 2,
+      "honoursRows": 20,
+      "career": {
+        "apps": 274,
+        "goals": 101,
+        "scope": "allClub",
+        "label": "Wikipedia infobox club rows",
+        "note": "Club rows: 270 appearances and 101 goals for Al-Hilal, plus 4 appearances for Wolverhampton Wanderers on loan. National-team total is shown separately."
+      },
+      "international": {
+        "apps": 156,
+        "goals": 46
+      },
+      "portrait": "File:Sami09.JPG",
+      "biographyParagraphs": 1
+    },
+    {
+      "id": "carlos-tevez",
+      "name": "Carlos Tevez",
+      "spells": 9,
+      "honoursRows": 38,
+      "career": {
+        "apps": 746,
+        "goals": 308,
+        "scope": "allClub",
+        "label": "Wikipedia club career total row",
+        "note": "Club career total row: 746 appearances, 308 goals across all competitions. National-team total is shown separately."
+      },
+      "international": {
+        "apps": 76,
+        "goals": 13
+      },
+      "portrait": "File:Carlos Tevez with Argentina November 2014 (cropped).jpg",
+      "biographyParagraphs": 1
+    },
+    {
+      "id": "formiga",
+      "name": "Formiga",
+      "spells": 22,
+      "honoursRows": 12,
+      "career": {
+        "apps": 164,
+        "goals": 20,
+        "scope": "recordedClubRows",
+        "label": "Wikipedia infobox recorded club rows",
+        "note": "Sum of recorded infobox club rows (164 appearances, 20 goals). Several early Brazilian and United States club rows have no appearance totals, so this is not a complete career total."
+      },
+      "international": {
+        "apps": 206,
+        "goals": 29
+      },
+      "portrait": "File:Formiga na NBR, preparação Rio 2016.png",
+      "biographyParagraphs": 1
+    },
+    {
+      "id": "cristiane",
+      "name": "Cristiane",
+      "spells": 18,
+      "honoursRows": 14,
+      "career": {
+        "apps": 229,
+        "goals": 138,
+        "scope": "recordedClubRows",
+        "label": "Wikipedia infobox recorded club rows",
+        "note": "Sum of recorded infobox club rows (229 appearances, 138 goals). Brazilian and United States club rows without appearance totals are excluded, so this is not a complete career total."
+      },
+      "international": {
+        "apps": 157,
+        "goals": 97
+      },
+      "portrait": "File:Cristiane Rozeira 2016.jpg",
+      "biographyParagraphs": 1
+    },
+    {
+      "id": "sissi",
+      "name": "Sissi",
+      "spells": 7,
+      "honoursRows": 8,
+      "career": {
+        "apps": 65,
+        "goals": 5,
+        "scope": "recordedClubRows",
+        "label": "Wikipedia infobox recorded club rows",
+        "note": "Recorded league rows: 62 appearances and 5 goals for San Jose CyberRays, plus 3 appearances for FC Gold Pride. Other club rows do not record totals, so this is not a complete career total."
+      },
+      "international": {
+        "apps": 47,
+        "goals": 33
+      },
+      "portrait": "File:Seleção Brasileira Feminina nos Jogos Olímpicos de Sydney, 2000, Acervo do Museu do Futebol (cropped Sissi).tif",
+      "biographyParagraphs": 1
+    }
+  ],
+  "createdStubClubs": []
+}

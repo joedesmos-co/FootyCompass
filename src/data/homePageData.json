@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T23:59:41.792Z",
+  "generatedAt": "2026-12-09T01:22:04.364Z",
   "stats": {
-    "players": 1617,
-    "clubs": 771,
-    "allClubs": 1398,
+    "players": 1622,
+    "clubs": 773,
+    "allClubs": 1424,
     "leagues": 12,
-    "spells": 6578
+    "spells": 6636
   },
   "coverage": {
-    "players": 1617,
+    "players": 1622,
     "officialOverlays": 843,
     "clubsWithSquads": 60
   },
@@ -42,7 +42,7 @@
       "file": "/images/players/lionel-messi.jpg",
       "thumb": "/images/players/thumbs/lionel-messi.jpg"
     },
-    "honours": 36
+    "honours": 151
   },
   "messiLeague": {
     "season": "2026",
@@ -84,17 +84,17 @@
     }
   },
   "decorated": {
-    "id": "mohamed-salah",
-    "name": "Mohamed Salah",
-    "total": 43
+    "id": "zlatan-ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "total": 198
   },
   "longest": {
-    "id": "gianluigi-buffon",
-    "name": "Gianluigi Buffon",
-    "first": 1995,
-    "last": 2023,
-    "span": 28,
-    "firstClub": "Parma",
+    "id": "formiga",
+    "name": "Formiga",
+    "first": 1993,
+    "last": 2022,
+    "span": 29,
+    "firstClub": "Euroexport",
     "open": false
   },
   "deepestClub": {
@@ -139,7 +139,7 @@
         "file": "/images/players/erling-haaland.jpg",
         "thumb": "/images/players/thumbs/erling-haaland.jpg"
       },
-      "honours": 13
+      "honours": 91
     },
     {
       "id": "marta",
@@ -177,7 +177,7 @@
         "file": "/images/players/marta.jpg",
         "thumb": "/images/players/thumbs/marta.jpg"
       },
-      "honours": 0
+      "honours": 47
     },
     {
       "id": "jude-bellingham",
@@ -203,7 +203,7 @@
         "file": "/images/players/jude-bellingham.jpg",
         "thumb": "/images/players/thumbs/jude-bellingham.jpg"
       },
-      "honours": 1
+      "honours": 50
     },
     {
       "id": "kylian-mbappe",
@@ -235,7 +235,7 @@
         "file": "/images/players/kylian-mbappe.jpg",
         "thumb": "/images/players/thumbs/kylian-mbappe.jpg"
       },
-      "honours": 5
+      "honours": 91
     },
     {
       "id": "mohamed-salah",
@@ -273,7 +273,7 @@
         "file": "/images/players/mohamed-salah.jpg",
         "thumb": "/images/players/thumbs/mohamed-salah.jpg"
       },
-      "honours": 43
+      "honours": 113
     },
     {
       "id": "sam-kerr",
@@ -311,7 +311,7 @@
         "file": "/images/players/sam-kerr.jpg",
         "thumb": "/images/players/thumbs/sam-kerr.jpg"
       },
-      "honours": 5
+      "honours": 105
     },
     {
       "id": "vinicius-junior",
@@ -337,7 +337,7 @@
         "file": "/images/players/vinicius-junior.jpg",
         "thumb": "/images/players/thumbs/vinicius-junior.jpg"
       },
-      "honours": 0
+      "honours": 41
     },
     {
       "id": "william-saliba",
@@ -413,7 +413,7 @@
         "file": "/images/players/david-raya.jpg",
         "thumb": "/images/players/thumbs/david-raya.jpg"
       },
-      "honours": 0
+      "honours": 21
     },
     {
       "id": "harry-kane",
@@ -451,7 +451,7 @@
         "file": "/images/players/harry-kane.jpg",
         "thumb": "/images/players/thumbs/harry-kane.jpg"
       },
-      "honours": 3
+      "honours": 71
     }
   ],
   "dailyConnections": [
@@ -560,7 +560,7 @@
       "name": "Manchester United",
       "leagueName": "Premier League",
       "country": "England",
-      "playerCount": 85,
+      "playerCount": 86,
       "honoursCount": 3,
       "hasGuide": true,
       "legendName": "George Best"
@@ -570,10 +570,20 @@
       "name": "Manchester City",
       "leagueName": "Premier League",
       "country": "England",
-      "playerCount": 78,
+      "playerCount": 79,
       "honoursCount": 2,
       "hasGuide": true,
       "legendName": "Sergio Agüero"
+    },
+    {
+      "id": "juventus",
+      "name": "Juventus",
+      "leagueName": "Serie A",
+      "country": "Italy",
+      "playerCount": 73,
+      "honoursCount": 2,
+      "hasGuide": true,
+      "legendName": "Alessandro Del Piero"
     },
     {
       "id": "bayern-munich",
@@ -584,16 +594,6 @@
       "honoursCount": 2,
       "hasGuide": true,
       "legendName": "Franz Beckenbauer"
-    },
-    {
-      "id": "juventus",
-      "name": "Juventus",
-      "leagueName": "Serie A",
-      "country": "Italy",
-      "playerCount": 72,
-      "honoursCount": 2,
-      "hasGuide": true,
-      "legendName": "Alessandro Del Piero"
     },
     {
       "id": "ac-milan",
@@ -643,7 +643,7 @@
       "playerCount": 61,
       "honoursCount": 1,
       "hasGuide": true,
-      "legendName": "Gerard Moreno"
+      "legendName": "Santi Cazorla"
     },
     {
       "id": "borussia-dortmund",
@@ -793,7 +793,7 @@
       "playerCount": 48,
       "honoursCount": 0,
       "hasGuide": true,
-      "legendName": "Gary Lineker"
+      "legendName": "Wayne Rooney"
     },
     {
       "id": "hull-city-a",
@@ -873,7 +873,7 @@
       "playerCount": 42,
       "honoursCount": 0,
       "hasGuide": true,
-      "legendName": "Antonee Robinson"
+      "legendName": "Bobby Moore"
     },
     {
       "id": "girona",
@@ -1185,20 +1185,20 @@
       "legendName": "Sergio Agüero"
     },
     {
-      "id": "bayern-munich",
-      "name": "Bayern Munich",
-      "leagueName": "Bundesliga",
-      "country": "Germany",
-      "hasGuide": true,
-      "legendName": "Franz Beckenbauer"
-    },
-    {
       "id": "juventus",
       "name": "Juventus",
       "leagueName": "Serie A",
       "country": "Italy",
       "hasGuide": true,
       "legendName": "Alessandro Del Piero"
+    },
+    {
+      "id": "bayern-munich",
+      "name": "Bayern Munich",
+      "leagueName": "Bundesliga",
+      "country": "Germany",
+      "hasGuide": true,
+      "legendName": "Franz Beckenbauer"
     },
     {
       "id": "ac-milan",
@@ -1238,7 +1238,7 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "legendName": "Gerard Moreno"
+      "legendName": "Santi Cazorla"
     },
     {
       "id": "borussia-dortmund",
@@ -1358,7 +1358,7 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "legendName": "Gary Lineker"
+      "legendName": "Wayne Rooney"
     },
     {
       "id": "hull-city-a",
@@ -1422,7 +1422,7 @@
       "leagueName": "Premier League",
       "country": "United Kingdom",
       "hasGuide": true,
-      "legendName": "Antonee Robinson"
+      "legendName": "Bobby Moore"
     },
     {
       "id": "girona",
@@ -1486,7 +1486,7 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "legendName": "Manuel Neuer"
+      "legendName": "Raúl González"
     },
     {
       "id": "nice",
@@ -1518,7 +1518,7 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "legendName": "Marco Friedl"
+      "legendName": "Miroslav Klose"
     },
     {
       "id": "rayo-vallecano",
@@ -1542,7 +1542,7 @@
       "leagueName": "Bundesliga",
       "country": "Germany",
       "hasGuide": true,
-      "legendName": "Daichi Kamada"
+      "legendName": "Jay-Jay Okocha"
     },
     {
       "id": "ipswich-town",
@@ -1630,7 +1630,7 @@
       "leagueName": "Primeira Liga",
       "country": "Portugal",
       "hasGuide": true,
-      "legendName": "Cristiano Ronaldo"
+      "legendName": "Luís Figo"
     },
     {
       "id": "las-palmas",
@@ -1662,7 +1662,7 @@
       "leagueName": "Eredivisie",
       "country": "Netherlands",
       "hasGuide": true,
-      "legendName": "Robin van Persie"
+      "legendName": "Johan Cruyff"
     },
     {
       "id": "leganes",
@@ -1705,6 +1705,14 @@
       "legendName": "Ronaldo Nazário"
     },
     {
+      "id": "west-ham-united",
+      "name": "West Ham United",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "hasGuide": true,
+      "legendName": "Bobby Moore"
+    },
+    {
       "id": "r-c-lens",
       "name": "R.C. Lens",
       "leagueName": "Ligue 2",
@@ -1719,14 +1727,6 @@
       "country": "France",
       "hasGuide": true,
       "legendName": "Matz Sels"
-    },
-    {
-      "id": "west-ham-united",
-      "name": "West Ham United",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "hasGuide": true,
-      "legendName": "Frank Lampard"
     },
     {
       "id": "fiorentina",
@@ -1806,7 +1806,7 @@
       "leagueName": "Süper Lig",
       "country": "Turkey",
       "hasGuide": true,
-      "legendName": "Didier Drogba"
+      "legendName": "Gheorghe Hagi"
     },
     {
       "id": "lazio",
@@ -1897,6 +1897,14 @@
       "legendName": null
     },
     {
+      "id": "wolves",
+      "name": "Wolves",
+      "leagueName": "Premier League",
+      "country": "United Kingdom",
+      "hasGuide": true,
+      "legendName": "Rayan Aït-Nouri"
+    },
+    {
       "id": "1-nurnberg",
       "name": "1. FC Nürnberg",
       "leagueName": "Bundesliga",
@@ -1953,14 +1961,6 @@
       "legendName": null
     },
     {
-      "id": "wolves",
-      "name": "Wolves",
-      "leagueName": "Premier League",
-      "country": "United Kingdom",
-      "hasGuide": true,
-      "legendName": "Rayan Aït-Nouri"
-    },
-    {
       "id": "club-atletico-river-plate",
       "name": "Club Atlético River Plate",
       "leagueName": "Argentine Primera División",
@@ -1985,12 +1985,28 @@
       "legendName": null
     },
     {
+      "id": "sao-paulo",
+      "name": "São Paulo",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "hasGuide": true,
+      "legendName": "Kaká"
+    },
+    {
       "id": "west-bromwich-albion",
       "name": "West Bromwich Albion",
       "leagueName": "EFL Championship",
       "country": "United Kingdom",
       "hasGuide": true,
       "legendName": null
+    },
+    {
+      "id": "boca-juniors",
+      "name": "Boca Juniors",
+      "leagueName": "Argentine Primera División",
+      "country": "Argentina",
+      "hasGuide": true,
+      "legendName": "Diego Maradona"
     },
     {
       "id": "brest",
@@ -2015,6 +2031,14 @@
       "country": "Italy",
       "hasGuide": true,
       "legendName": null
+    },
+    {
+      "id": "flamengo",
+      "name": "Flamengo",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "hasGuide": true,
+      "legendName": "Zico"
     },
     {
       "id": "real-oviedo",
@@ -2057,14 +2081,6 @@
       "legendName": null
     },
     {
-      "id": "boca-juniors",
-      "name": "Boca Juniors",
-      "leagueName": "Argentine Primera División",
-      "country": "Argentina",
-      "hasGuide": true,
-      "legendName": "Diego Maradona"
-    },
-    {
       "id": "charlton-athletic",
       "name": "Charlton Athletic",
       "leagueName": "EFL Championship",
@@ -2087,14 +2103,6 @@
       "country": "Denmark",
       "hasGuide": true,
       "legendName": null
-    },
-    {
-      "id": "flamengo",
-      "name": "Flamengo",
-      "leagueName": "Campeonato Brasileiro Série A",
-      "country": "Brazil",
-      "hasGuide": true,
-      "legendName": "Zico"
     },
     {
       "id": "fortuna-dusseldorf",
@@ -2201,6 +2209,14 @@
       "legendName": "Kiko Femenía"
     },
     {
+      "id": "al-hilal-sfc",
+      "name": "Al Hilal",
+      "leagueName": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "hasGuide": true,
+      "legendName": "Sami Al-Jaber"
+    },
+    {
       "id": "alaves",
       "name": "Alavés",
       "leagueName": "La Liga",
@@ -2215,6 +2231,14 @@
       "country": "Italy",
       "hasGuide": true,
       "legendName": null
+    },
+    {
+      "id": "corinthians",
+      "name": "Corinthians",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "hasGuide": true,
+      "legendName": "Ronaldo Nazário"
     },
     {
       "id": "elche",
@@ -2249,14 +2273,6 @@
       "legendName": null
     },
     {
-      "id": "sao-paulo",
-      "name": "São Paulo",
-      "leagueName": "Campeonato Brasileiro Série A",
-      "country": "Brazil",
-      "hasGuide": true,
-      "legendName": "Cafu"
-    },
-    {
       "id": "twente",
       "name": "Twente",
       "leagueName": "Eredivisie",
@@ -2281,11 +2297,11 @@
       "legendName": null
     },
     {
-      "id": "al-hilal-sfc",
-      "name": "Al Hilal",
-      "leagueName": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "hasGuide": true,
+      "id": "wolfsburg-q285131",
+      "name": "Wolfsburg (women)",
+      "leagueName": "Frauen-Bundesliga",
+      "country": "Germany",
+      "hasGuide": false,
       "legendName": null
     },
     {
@@ -2345,6 +2361,14 @@
       "legendName": "Benjamin Lecomte"
     },
     {
+      "id": "palmeiras",
+      "name": "Palmeiras",
+      "leagueName": "Campeonato Brasileiro Série A",
+      "country": "Brazil",
+      "hasGuide": true,
+      "legendName": "Roberto Carlos"
+    },
+    {
       "id": "royale-union-saint-gilloise",
       "name": "Royale Union Saint-Gilloise",
       "leagueName": "Belgian First Division B",
@@ -2382,14 +2406,6 @@
       "leagueName": "LaLiga 2",
       "country": "Spain",
       "hasGuide": true,
-      "legendName": null
-    },
-    {
-      "id": "wolfsburg-q285131",
-      "name": "Wolfsburg (women)",
-      "leagueName": "Frauen-Bundesliga",
-      "country": "Germany",
-      "hasGuide": false,
       "legendName": null
     },
     {
@@ -2433,20 +2449,12 @@
       "legendName": null
     },
     {
-      "id": "corinthians",
-      "name": "Corinthians",
-      "leagueName": "Campeonato Brasileiro Série A",
-      "country": "Brazil",
-      "hasGuide": true,
-      "legendName": null
-    },
-    {
       "id": "fluminense",
       "name": "Fluminense",
       "leagueName": "Campeonato Brasileiro Série A",
       "country": "Brazil",
       "hasGuide": true,
-      "legendName": null
+      "legendName": "Thiago Silva"
     },
     {
       "id": "hannover-96",
@@ -2479,14 +2487,6 @@
       "country": "United Kingdom",
       "hasGuide": true,
       "legendName": null
-    },
-    {
-      "id": "palmeiras",
-      "name": "Palmeiras",
-      "leagueName": "Campeonato Brasileiro Série A",
-      "country": "Brazil",
-      "hasGuide": true,
-      "legendName": "Roberto Carlos"
     },
     {
       "id": "queens-park-rangers",
@@ -2726,7 +2726,7 @@
       "leagueName": "Saudi Pro League",
       "country": "Saudi Arabia",
       "hasGuide": false,
-      "legendName": null
+      "legendName": "Cristiano Ronaldo"
     },
     {
       "id": "arminia-bielefeld",
@@ -2797,6 +2797,14 @@
       "name": "CF Rayo Majadahonda",
       "leagueName": "Primera Federación",
       "country": "Spain",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "chicago-stars",
+      "name": "Chicago Stars",
+      "leagueName": "National Women's Soccer League",
+      "country": "United States",
       "hasGuide": false,
       "legendName": null
     },
@@ -3062,7 +3070,7 @@
       "leagueName": "La Liga",
       "country": "Spain",
       "hasGuide": true,
-      "legendName": null
+      "legendName": "Kepa Arrizabalaga"
     },
     {
       "id": "atletico-mineiro",
@@ -3173,6 +3181,14 @@
       "name": "ES Troyes AC",
       "leagueName": "Ligue 2",
       "country": "France",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "gold-pride",
+      "name": "FC Gold Pride",
+      "leagueName": "Women's Professional Soccer",
+      "country": "United States",
       "hasGuide": false,
       "legendName": null
     },
@@ -3321,6 +3337,14 @@
       "legendName": null
     },
     {
+      "id": "paris-saint-germain-feminine",
+      "name": "Paris Saint-Germain Féminine",
+      "leagueName": "Première Ligue",
+      "country": "France",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "plymouth-argyle",
       "name": "Plymouth Argyle",
       "leagueName": "EFL League One",
@@ -3465,6 +3489,14 @@
       "legendName": null
     },
     {
+      "id": "1-ffc-turbine-potsdam",
+      "name": "1. FFC Turbine Potsdam",
+      "leagueName": "Frauen-Bundesliga",
+      "country": "Germany",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "ajaccio",
       "name": "A.C. Ajaccio",
       "leagueName": "Ligue 2",
@@ -3557,14 +3589,6 @@
       "name": "Chemnitzer",
       "leagueName": "Regionalliga Nordost",
       "country": "Germany",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "chicago-stars",
-      "name": "Chicago Stars",
-      "leagueName": "National Women's Soccer League",
-      "country": "United States",
       "hasGuide": false,
       "legendName": null
     },
@@ -3897,6 +3921,14 @@
       "legendName": null
     },
     {
+      "id": "santos-q1321034",
+      "name": "Santos Women",
+      "leagueName": null,
+      "country": "Brazil",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "seattle-sounders-women",
       "name": "Seattle Sounders Women",
       "leagueName": "USL W-League",
@@ -4020,14 +4052,6 @@
       "id": "1-heidenheim-1846",
       "name": "1. FC Heidenheim 1846",
       "leagueName": "3. Liga",
-      "country": "Germany",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "1-ffc-turbine-potsdam",
-      "name": "1. FFC Turbine Potsdam",
-      "leagueName": "Frauen-Bundesliga",
       "country": "Germany",
       "hasGuide": false,
       "legendName": null
@@ -4473,14 +4497,6 @@
       "legendName": null
     },
     {
-      "id": "gold-pride",
-      "name": "FC Gold Pride",
-      "leagueName": "Women's Professional Soccer",
-      "country": "United States",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
       "id": "halifax-town",
       "name": "FC Halifax Town",
       "leagueName": "National League",
@@ -4809,6 +4825,14 @@
       "legendName": null
     },
     {
+      "id": "new-jersey-wildcats",
+      "name": "New Jersey Wildcats",
+      "leagueName": "USL W-League",
+      "country": "United States",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
       "id": "notts-county",
       "name": "Notts County",
       "leagueName": "EFL League Two",
@@ -4845,14 +4869,6 @@
       "name": "Paradou AC",
       "leagueName": "Algerian Ligue Professionnelle 2",
       "country": "Algeria",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "paris-saint-germain-feminine",
-      "name": "Paris Saint-Germain Féminine",
-      "leagueName": "Première Ligue",
-      "country": "France",
       "hasGuide": false,
       "legendName": null
     },
@@ -5005,6 +5021,14 @@
       "name": "Shabab AlAhli Dubai Club",
       "leagueName": "UAE Pro League",
       "country": "United Arab Emirates",
+      "hasGuide": false,
+      "legendName": null
+    },
+    {
+      "id": "shanghai-shenhua",
+      "name": "Shanghai Shenhua",
+      "leagueName": "Chinese Super League",
+      "country": "People's Republic of China",
       "hasGuide": false,
       "legendName": null
     },
@@ -6957,14 +6981,6 @@
       "name": "Shamrock Rovers",
       "leagueName": "League of Ireland Premier Division",
       "country": "Ireland",
-      "hasGuide": false,
-      "legendName": null
-    },
-    {
-      "id": "shanghai-shenhua",
-      "name": "Shanghai Shenhua",
-      "leagueName": "Chinese Super League",
-      "country": "People's Republic of China",
       "hasGuide": false,
       "legendName": null
     },

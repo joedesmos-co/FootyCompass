@@ -77,7 +77,7 @@ for (const club of DATA.clubs) {
   const honours = club.honours || [];
   const heritage = HERITAGE[club.id] || null;
   const heritageRivalries = heritage?.rivalries || [];
-  const mergedRivalries = [...(rivalries[club.id] || []), ...heritageRivalries.filter((item) => !(rivalries[club.id] || []).some((existing) => existing.name === item.name))];
+  const mergedRivalries = [...(rivalries[club.id] || []), ...heritageRivalries.filter((item) => !(rivalries[club.id] || []).some((existing) => existing.name === item.name || (item.opponentId && existing.opponentId === item.opponentId)))];
   const heritageHonours = heritage?.honours?.map((row) => {
     const category = /league titles/i.test(row[0]) ? 'league' : /domestic cups/i.test(row[0]) ? 'domestic-cup' : null;
     const exact = honours.find((item) => item.competition === row[0]);

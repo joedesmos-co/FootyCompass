@@ -9,6 +9,8 @@ export const clubsByName = new Map(data.clubs.map((club) => [club.name, club]));
 export const roles = { Goalkeeper: 'GK', Defender: 'DF', Midfielder: 'MF', Forward: 'FW' };
 const knowledgeFile = fileURLToPath(new URL('../src/data/clubKnowledge.json', import.meta.url));
 export const clubKnowledge = JSON.parse(fs.readFileSync(knowledgeFile, 'utf8'));
+const heritageFile = fileURLToPath(new URL('../src/data/clubHeritage.json', import.meta.url));
+export const clubHeritage = JSON.parse(fs.readFileSync(heritageFile, 'utf8'));
 
 export async function waitForApp(page) {
   await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true);
@@ -64,6 +66,22 @@ export function correctOptionIndex(prompt, optionTexts) {
   if ((match = prompt.match(/^Which of these competitions has (.+) won\?/))) {
     const club = clubsByName.get(match[1]);
     return options.findIndex((option) => (club?.honours || []).some((honour) => honour.competition === option));
+  }
+  if ((match = prompt.match(/^Which note is attached to (.+)’s (.+) season in the heritage record\?/))) {
+    const club = clubsByName.get(match[1]);
+    const season = (clubHeritage.clubs?.[club?.id]?.notableSeasons || []).find((item) => item.season === match[2]);
+    return options.findIndex((option) => option === season?.note);
+  }
+  if ((match = prompt.match(/^How many (.+) titles are recorded for (.+) in the heritage layer\?/))) {
+    const club = clubsByName.get(match[2]);
+    const honour = (clubHeritage.clubs?.[club?.id]?.honours || []).find((row) => row[0] === match[1]);
+    return options.findIndex((option) => option === String(honour?.[2]));
+  }
+  if ((match = prompt.match(/^Which club is recorded as a rivalry for (.+) in the club heritage record\?/))) {
+    const club = clubsByName.get(match[1]);
+    const rivalry = (clubHeritage.clubs?.[club?.id]?.rivalries || [])[0];
+    const opponent = rivalry?.opponentId ? data.clubs.find((item) => item.id === rivalry.opponentId) : null;
+    return options.findIndex((option) => option === (opponent?.name || rivalry?.name));
   }
   if ((match = prompt.match(/^Which club is a documented rival of (.+)\?/))) {
     const club = clubsByName.get(match[1]);

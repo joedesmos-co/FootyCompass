@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-09T00:35:58.401Z",
+  "policy": "Representative cross-checks only. Most honours remain attributed source records, not independently verified complete cabinets.",
+  "checks": [
+    {
+      "id": "ballon-dor-messi",
+      "claim": "Lionel Messi has 8 Ballon d’Or wins.",
+      "status": "confirmed",
+      "sources": [
+        "https://www.ballondor.com/en/winners"
+      ],
+      "note": "Official winners list: 2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023."
+    },
+    {
+      "id": "ballon-dor-ronaldo",
+      "claim": "Cristiano Ronaldo has 5 Ballon d’Or wins.",
+      "status": "confirmed",
+      "sources": [
+        "https://www.ballondor.com/en/winners"
+      ],
+      "note": "Official winners list: 2008, 2013, 2014, 2016, 2017."
+    },
+    {
+      "id": "carli-lloyd-caps",
+      "claim": "Carli Lloyd: 316 caps and 134 goals for the United States.",
+      "status": "confirmed",
+      "sources": [
+        "https://www.ussoccer.com/players/l/carli-lloyd"
+      ],
+      "note": "U.S. Soccer player page shows Appearances 316, Goals 134."
+    },
+    {
+      "id": "jenni-hermoso-assists",
+      "claim": "Jenni Hermoso: 78 career club assists.",
+      "status": "source-attributed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jenni_Hermoso"
+      ],
+      "note": "Wikipedia career total row. Previously omitted because the audit only counted season rows and official overlays. The audit now includes career totals."
+    },
+    {
+      "id": "jenni-hermoso-caps",
+      "claim": "Jenni Hermoso: 129 caps / 59 goals.",
+      "status": "unreconciled",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jenni_Hermoso",
+        "https://rfef.es/en/noticias/Jenni-Hermoso-Football-as-a-Lifelong-Passion"
+      ],
+      "note": "RFEF stated 124 caps / 57 goals on 2 December 2025. The 2026 Wikipedia revision adds 5 caps / 2 goals; no independent 2026 source was found."
+    },
+    {
+      "id": "bayern-capacity",
+      "claim": "Bayern Munich: Allianz Arena capacity 75,024.",
+      "status": "corrected",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Allianz_Arena"
+      ],
+      "note": "The previous 15,000 record pointed at the Grünwalder Stadion and was the wrong venue."
+    },
+    {
+      "id": "atletico-capacity",
+      "claim": "Atlético Madrid: Riyadh Air Metropolitano capacity 70,692.",
+      "status": "corrected",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metropolitano_Stadium"
+      ],
+      "note": "The previous 35,800 record pointed at the old Estadio Metropolitano de Madrid."
+    },
+    {
+      "id": "formiga-caps",
+      "claim": "Formiga: 206 caps / 29 goals for Brazil.",
+      "status": "source-attributed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Formiga_(footballer,_born_1978)"
+      ],
+      "note": "Wikipedia infobox, sourced to 2021 retirement coverage. Not independently re-checked against a federation table."
+    },
+    {
+      "id": "cristiane-caps",
+      "claim": "Cristiane: 157 caps / 97 goals for Brazil.",
+      "status": "source-attributed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cristiane_(footballer)"
+      ],
+      "note": "Wikipedia infobox. Not independently re-checked against a federation table."
+    },
+    {
+      "id": "sissi-caps",
+      "claim": "Sissi: 47 caps / 33 goals for Brazil.",
+      "status": "source-attributed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sissi_(footballer)"
+      ],
+      "note": "Wikipedia infobox. Not independently re-checked against a federation table."
+    }
+  ]
+}

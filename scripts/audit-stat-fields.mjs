@@ -31,6 +31,8 @@ function unionScope(entry, key) {
 function buildRecord(player) {
   const stats = STATS.players?.[player.id] || null;
   const verified = VERIFIED.players?.[player.id] || null;
+  const career = stats?.career?.allClub || stats?.career || {};
+  const international = stats?.career?.international || stats?.international || {};
   const seasons = stats?.seasons || [];
   const hasSeason = (path) => seasons.some((season) => path(season));
   return {
@@ -38,21 +40,21 @@ function buildRecord(player) {
     position: player.role || 'Unknown',
     league: player.lastClubName || 'Unknown',
     era: eraFor(player.careerStartYear),
-    appearances: stats?.career?.apps != null || hasSeason((season) => season.total?.apps != null) || unionScope(verified, 'apps'),
-    goals: stats?.career?.goals != null || hasSeason((season) => season.total?.goals != null) || unionScope(verified, 'goals'),
-    assists: hasSeason((season) => season.total?.assists != null) || unionScope(verified, 'assists'),
-    minutes: hasSeason((season) => season.total?.minutes != null) || unionScope(verified, 'minutes'),
-    starts: unionScope(verified, 'starts'),
-    yellowCards: unionScope(verified, 'yellowCards'),
-    redCards: unionScope(verified, 'redCards'),
-    internationalApps: stats?.international?.apps != null || verified?.career?.international?.apps != null,
-    internationalGoals: stats?.international?.goals != null || verified?.career?.international?.goals != null,
-    cleanSheets: unionScope(verified, 'cleanSheets'),
-    saves: unionScope(verified, 'saves'),
-    goalsConceded: unionScope(verified, 'goalsConceded'),
+    appearances: career.apps != null || hasSeason((season) => season.total?.apps != null) || unionScope(verified, 'apps'),
+    goals: career.goals != null || hasSeason((season) => season.total?.goals != null) || unionScope(verified, 'goals'),
+    assists: career.assists != null || hasSeason((season) => season.total?.assists != null) || unionScope(verified, 'assists'),
+    minutes: career.minutes != null || hasSeason((season) => season.total?.minutes != null) || unionScope(verified, 'minutes'),
+    starts: career.starts != null || unionScope(verified, 'starts'),
+    yellowCards: career.yellowCards != null || unionScope(verified, 'yellowCards'),
+    redCards: career.redCards != null || unionScope(verified, 'redCards'),
+    internationalApps: international.apps != null || verified?.career?.international?.apps != null,
+    internationalGoals: international.goals != null || verified?.career?.international?.goals != null,
+    cleanSheets: career.cleanSheets != null || unionScope(verified, 'cleanSheets'),
+    saves: career.saves != null || unionScope(verified, 'saves'),
+    goalsConceded: career.goalsConceded != null || unionScope(verified, 'goalsConceded'),
     honours: (player.honours || []).length > 0,
     seasonRows: seasons.length > 0,
-    careerTotals: stats?.career?.apps != null && stats?.career?.goals != null,
+    careerTotals: career.apps != null && career.goals != null,
   };
 }
 const records = DATA.players.map(buildRecord);
@@ -91,8 +93,8 @@ const report = {
   definitions: {
     appearances: 'Career total or at least one season total with appearances.',
     goals: 'Career total or at least one season total with goals.',
-    assists: 'Season total or official overlay with assists.',
-    minutes: 'Season total or official overlay with minutes.',
+    assists: 'Career total, season total or official overlay with assists.',
+    minutes: 'Career total, season total or official overlay with minutes.',
     starts: 'Official overlay with starts.',
     yellowCards: 'Official overlay with yellow cards.',
     redCards: 'Official overlay with red cards.',

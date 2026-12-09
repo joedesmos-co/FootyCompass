@@ -6,6 +6,7 @@ import { getClubColors } from '../../data/brand.js';
 import { loadPlayerProfile } from '../../lib/playerProfileData.js';
 import { loadPlayerStats } from '../../lib/playerStatsShards.js';
 import { loadPlayerExtract } from '../../lib/playerExtracts.js';
+import { honourKindLabel, honourName, honourYears, sortHonours, summariseHonours } from '../../lib/honours.js';
 import styles from './flair.module.css';
 
 const ROLE_LABEL = { GK: 'Goalkeeper', DF: 'Defender', MF: 'Midfielder', FW: 'Forward' };
@@ -24,15 +25,16 @@ function StatisticsTab({ stats }) {
   const [limit, setLimit] = useState(24);
   const seasons = stats?.seasons || [];
   const rows = seasons.filter((season) => season.scopes?.[scope]);
-  const career = stats?.career?.allClub;
-  const international = stats?.career?.international;
+  const career = stats?.career?.allClub || stats?.career || null;
+  const international = stats?.career?.international || stats?.international || null;
   const sourceRef = career?.sourceRef || rows[0]?.scopes?.[scope]?.sourceRef;
   const careerScope = stats?.careerScope || 'allClub';
+  const scopeWord = careerScope === 'league' ? 'league' : careerScope === 'recordedClubRows' ? 'recorded club row' : 'career';
   return <div>
     <div className={styles.sectionHead}><div><span className={styles.kicker}>Statistics · read the scope</span><h2>Read the scope.</h2></div><p>All-club totals where the source provides them. League-only totals stay league-only; an infobox total is never presented as an all-competition total.</p></div>
     <div className={styles.factGrid}>
-      <div><span>{careerScope === 'league' ? 'Career league apps' : 'Career apps · all club'}</span><strong>{formatValue(career?.apps)}</strong></div>
-      <div><span>{careerScope === 'league' ? 'Career league goals' : 'Career goals · all club'}</span><strong>{formatValue(career?.goals)}</strong></div>
+      <div><span>{scopeWord === 'league' ? 'Career league apps' : scopeWord === 'recorded club row' ? 'Recorded club apps' : 'Career apps · all club'}</span><strong>{formatValue(career?.apps)}</strong></div>
+      <div><span>{scopeWord === 'league' ? 'Career league goals' : scopeWord === 'recorded club row' ? 'Recorded club goals' : 'Career goals · all club'}</span><strong>{formatValue(career?.goals)}</strong></div>
       <div><span>International caps</span><strong>{formatValue(international?.apps)}</strong></div>
       <div><span>International goals</span><strong>{formatValue(international?.goals)}</strong></div>
     </div>
@@ -43,7 +45,7 @@ function StatisticsTab({ stats }) {
     {rows.length ? <div className={`${styles.seasonTable} ${styles.statsTable}`}><div><strong>Season</strong><span>Club</span><span>Apps</span><span>Goals</span><span>Assists</span><span>Minutes</span></div>{rows.slice(0, limit).map((season) => { const row = season.scopes?.[scope] || {}; return <div key={season.id || `${season.season}-${season.club}`}><strong>{season.season}</strong><span>{season.club}</span><span>{formatValue(row.apps)}</span><span>{formatValue(row.goals)}</span><span>{formatValue(row.assists)}</span><span>{formatValue(row.minutes)}</span></div>; })}</div> : <p className={styles.copy}>No {scope === 'league' ? 'league-only' : 'all-club'} season rows are recorded in this snapshot.</p>}
     {rows.length > limit ? <button type="button" className={styles.loadButton} onClick={() => setLimit((value) => value + 24)}>Show more seasons →</button> : null}
     <div className={styles.statsNotes}>
-      <p className={styles.copy}>A dash is unavailable, not zero. {careerScope === 'league' ? 'The career totals above are league appearances/goals from the source infobox, not all-competition totals. ' : 'Career totals are not a sum of the season rows. '}{sourceRef ? `Source row: ${sourceRef}. ` : ''}{stats?.rawSource?.note || ''} {stats?.verification ? 'Club totals remain source totals; international totals are independently checked where shown below.' : (career?.verified ? 'Marked verified by the source pipeline.' : 'Not independently verified.')}</p>
+      <p className={styles.copy}>A dash is unavailable, not zero. {careerScope === 'league' ? 'The career totals above are league appearances/goals from the source infobox, not all-competition totals. ' : careerScope === 'recordedClubRows' ? 'The totals above sum only the source infobox club rows that record appearances. Rows without totals are excluded, so this is not a complete career total. ' : 'Career totals are not a sum of the season rows. '}{sourceRef ? `Source row: ${sourceRef}. ` : ''}{stats?.rawSource?.note || ''} {stats?.verification ? 'Club totals remain source totals; international totals are independently checked where shown below.' : (career?.verified ? 'Marked verified by the source pipeline.' : 'Not independently verified.')}</p>
       <div className={styles.intlBox}><span className={styles.kicker}>International record</span>{international ? <><strong>{formatValue(international.apps)} caps · {formatValue(international.goals)} goals{international.assists != null ? ` · ${formatValue(international.assists)} assists` : ''}</strong><p>{international.coverage || 'National-team totals from the source table.'}</p></> : <p className={styles.copy}>No international total is recorded in this snapshot. That is a missing value, not a zero.</p>}</div>
     </div>
     {stats?.verification ? <div className={styles.verificationBox}><span className={styles.kicker}>Verification · checked {stats.verification.international?.retrievedAt || '2026-12-08'}</span>{['international', 'club'].map((scope) => { const item = stats.verification[scope]; if (!item) return null; return <div key={scope}><strong>{scope === 'international' ? 'International' : 'Club'}: {item.value || 'not available'}</strong><small>{item.status.replace('-', ' ')}{item.confirmedValue ? ` · independent snapshot ${item.confirmedValue}` : ''}</small>{item.note ? <p>{item.note}</p> : null}{item.sources?.length ? <div className={styles.verificationLinks}>{item.sources.slice(0, 3).map((url, index) => <a key={url} href={url} target="_blank" rel="noreferrer">Source {index + 1} ↗</a>)}</div> : null}</div>; })}</div> : null}
@@ -114,9 +116,12 @@ export function PlayerFile({ id, onReady }) {
   const club = profile.clubs?.[player.lastClubId] || null;
   const current = profile.currentClub;
   const related = Object.values(profile.relatedByClub || {}).flat().slice(0, 8);
-  const career = profile.career || stats?.career?.allClub || null;
+  const career = profile.career || stats?.career?.allClub || stats?.career || null;
   const careerScope = profile.careerScope || stats?.careerScope || 'allClub';
-  const seoDescription = `${player.name}: ${[player.nationality, ROLE_LABEL[player.role], club?.name].filter(Boolean).join(', ')}. ${career?.apps != null ? `${career.apps} ${careerScope === 'league' ? 'league' : 'career'} appearances and ${career.goals} goals from the source total.` : 'Career totals where the source records them.'} Documented spells, honours and attributed biography.`;
+  const managerHonourItems = sortHonours((player.honours || []).filter((honour) => honour.capacity === 'manager'));
+  const honourItems = sortHonours((player.honours || []).filter((honour) => honour.capacity !== 'manager'));
+  const honourSummary = summariseHonours(honourItems);
+  const seoDescription = `${player.name}: ${[player.nationality, ROLE_LABEL[player.role], club?.name].filter(Boolean).join(', ')}. ${career?.apps != null ? `${career.apps} ${careerScope === 'league' ? 'league' : careerScope === 'recordedClubRows' ? 'recorded club-row' : 'career'} appearances and ${career.goals} goals from the source total.` : 'Career totals where the source records them.'} Documented spells, honours and attributed biography.`;
   return <>
     <Seo title={`${player.name} — Flair player file`} description={seoDescription} path={pathname} noindex />
     <section className={styles.pageSection}>
@@ -124,7 +129,7 @@ export function PlayerFile({ id, onReady }) {
     <div className={styles.profileHero} style={{ '--club': getClubColors(club || player).primary }}>
       <div className={styles.profilePortrait}><Portrait player={{ ...player, portrait: profile.portrait?.file }} size="profile" /></div>
       <div className={styles.profileCopy}><span className={styles.kicker}>Player file · {player.role}</span><h1>{player.name}</h1><p>{[player.nationality, player.birthDate?.slice(0, 4) || player.birthYear, club?.name].filter(Boolean).join(' · ')}</p>
-        <div className={styles.profileStats}><div><strong>{career?.apps ?? '—'}</strong><span>{careerScope === 'league' ? 'league apps' : 'career apps'}</span></div><div><strong>{career?.goals ?? '—'}</strong><span>{careerScope === 'league' ? 'league goals' : 'career goals'}</span></div><div><strong>{player.honours?.length || 0}</strong><span>honours</span></div><div><strong>{player.spells?.length || 0}</strong><span>club spells</span></div></div>
+        <div className={styles.profileStats}><div><strong>{career?.apps ?? '—'}</strong><span>{careerScope === 'league' ? 'league apps' : careerScope === 'recordedClubRows' ? 'recorded club apps' : 'career apps'}</span></div><div><strong>{career?.goals ?? '—'}</strong><span>{careerScope === 'league' ? 'league goals' : careerScope === 'recordedClubRows' ? 'recorded club goals' : 'career goals'}</span></div><div><strong>{honourSummary.teamTitles}</strong><span>team titles</span></div><div><strong>{honourSummary.individualAwards}</strong><span>individual awards</span></div><div><strong>{player.spells?.length || 0}</strong><span>club spells</span></div></div>
         <div className={styles.profileLinks}><Link to={`/players/${player.id}`}>Full statistics →</Link><Link to="/design-lab/flair/players">Back to atlas</Link>{club ? <Link to={`/design-lab/flair/clubs?id=${club.id}`}>Club file →</Link> : null}</div>{profile.portrait?.credit ? <p className={styles.portraitCredit}>Portrait: {profile.portrait.credit}{profile.portrait.license ? ` · ${profile.portrait.license}` : ''}</p> : null}
       </div>
     </div>
@@ -133,7 +138,7 @@ export function PlayerFile({ id, onReady }) {
     {tab === 'statistics' ? (stats ? <StatisticsTab stats={stats} /> : <div className={styles.loading}>Loading the statistics shard…</div>) : null}
     {tab === 'career' ? <div><span className={styles.kicker}>Career ribbon</span><div className={styles.careerRibbon}>{player.spells.filter((spell) => spell.start).map((spell) => <div key={`${spell.clubId}-${spell.start}`}><span>{spell.start?.slice(0, 4)}{spell.end ? `–${spell.end.slice(2, 4)}` : spell.ongoing ? '–now' : ''}</span><strong>{spell.clubName}</strong></div>)}</div></div> : null}
     {tab === 'about' ? <AboutTab player={player} bio={bio} /> : null}
-    {tab === 'honours' ? <div className={styles.honoursGrid}>{(player.honours || []).map((honour) => <div key={honour.competition}><strong>{honour.count}×</strong><span>{honour.competition}</span></div>)}{!(player.honours || []).length ? <p className={styles.copy}>No honours are recorded in the current source.</p> : null}</div> : null}
+    {tab === 'honours' ? <div><p className={styles.copy}>{honourSummary.teamTitles} team titles in squad rows · {honourSummary.individualAwards} individual awards · {honourSummary.recognitionRows} wider recognitions · {honourSummary.nominationRows} nomination rows.</p><div className={styles.honoursGrid}>{honourItems.map((honour, index) => <div key={`${honourName(honour)}-${index}`}><span>{honourKindLabel(honour)}</span><strong>{honour.count}×</strong><h3>{honourName(honour)}</h3>{honour.seasons?.length ? <p>{honourYears(honour).split(', ').slice(-6).join(' · ')}</p> : null}</div>)}{!honourItems.length ? <p className={styles.copy}>No honours are recorded in the current source.</p> : null}</div>{managerHonourItems.length ? <div><h3>Managerial honours</h3><p className={styles.copy}>{managerHonourItems.length} rows are kept separate from the playing record.</p><div className={styles.honoursGrid}>{managerHonourItems.slice(0, 12).map((honour, index) => <div key={`manager-${honourName(honour)}-${index}`}><span>managerial record</span><strong>{honour.count}×</strong><h3>{honourName(honour)}</h3></div>)}</div></div> : null}<p className={styles.copy}>Team rows record winning-squad membership, not an appearance. Individual awards and wider recognitions are not added to the team total. Managerial honours are separate. Counts are source rows, not a definitive official roll.</p></div> : null}
     </section>
   </>;
 }

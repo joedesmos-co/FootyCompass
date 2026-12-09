@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-08T21:47:43.381Z",
+  "generatedAt": "2026-12-09T00:40:26.263Z",
   "players": {
-    "total": 2102,
-    "core": 1617,
+    "total": 2107,
+    "core": 1622,
     "basic": 485,
-    "comprehensive": 1257,
-    "substantive": 360,
-    "full": 1257,
-    "partial": 845,
-    "missingStatistics": 11,
-    "missingPortrait": 842,
+    "comprehensive": 1266,
+    "substantive": 356,
+    "full": 1266,
+    "partial": 841,
+    "missingStatistics": 1,
+    "missingPortrait": 841,
     "missingBirth": 174,
-    "missingHonours": 1884,
+    "missingHonours": 1595,
     "withOfficialOverlay": 843,
-    "coreWithBiography": 1615,
-    "coreMissingBiography": 2,
+    "coreWithBiography": 1621,
+    "coreMissingBiography": 1,
     "basicWithStatistics": 141,
     "basicWithOfficialOverlay": 141,
     "missingDatedCareer": 485,
-    "coreMissingPortrait": 357,
+    "coreMissingPortrait": 356,
     "basicMissingPortrait": 485,
     "coreMissingBirth": 0,
     "basicMissingBirth": 174,
@@ -26,12 +26,12 @@
     "basicMissingDatedCareer": 485
   },
   "clubs": {
-    "total": 1398,
+    "total": 1424,
     "substantive": 690,
-    "routed": 771,
+    "routed": 773,
     "withSquad": 60,
     "withGuide": 177,
-    "withLegends": 101,
+    "withLegends": 106,
     "withSeasonRecords": 423,
     "withStadium": 889
   },
@@ -5867,6 +5867,160 @@
   ],
   "playerGaps": [
     {
+      "id": "abdon-prats",
+      "name": "Abdón Prats",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 4,
+      "level": "substantive"
+    },
+    {
+      "id": "aitor-ruibal",
+      "name": "Aitor Ruibal",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 7,
+      "level": "substantive"
+    },
+    {
+      "id": "ephron-mason-clark",
+      "name": "Ephron Mason-Clark",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "fran-beltran",
+      "name": "Fran Beltrán",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 3,
+      "level": "substantive"
+    },
+    {
+      "id": "javi-galan",
+      "name": "Javi Galán",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "jefte-betancor",
+      "name": "Jefté Betancor",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 21,
+      "level": "substantive"
+    },
+    {
+      "id": "santi-comesana",
+      "name": "Santi Comesaña",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": true,
+        "officialOverlay": true,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait"
+      ],
+      "clubCount": 2,
+      "level": "substantive"
+    },
+    {
       "id": "a-campos",
       "name": "A. Campos",
       "fields": {
@@ -5936,29 +6090,6 @@
       "level": "substantive"
     },
     {
-      "id": "abdon-prats",
-      "name": "Abdón Prats",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 4,
-      "level": "substantive"
-    },
-    {
       "id": "abdoulaye-faye",
       "name": "Abdoulaye Faye",
       "fields": {
@@ -6025,29 +6156,6 @@
         "honours"
       ],
       "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "aitor-ruibal",
-      "name": "Aitor Ruibal",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 7,
       "level": "substantive"
     },
     {
@@ -6163,29 +6271,6 @@
         "honours"
       ],
       "clubCount": 6,
-      "level": "substantive"
-    },
-    {
-      "id": "alexandra-popp",
-      "name": "Alexandra Popp",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
-      ],
-      "clubCount": 2,
       "level": "substantive"
     },
     {
@@ -6580,29 +6665,6 @@
       "level": "substantive"
     },
     {
-      "id": "carli-lloyd",
-      "name": "Carli Lloyd",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
-      ],
-      "clubCount": 9,
-      "level": "substantive"
-    },
-    {
       "id": "carlos-romero",
       "name": "Carlos Romero",
       "fields": {
@@ -6994,29 +7056,6 @@
       "level": "substantive"
     },
     {
-      "id": "ephron-mason-clark",
-      "name": "Ephron Mason-Clark",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "f-bernal",
       "name": "F. Bernal",
       "fields": {
@@ -7083,29 +7122,6 @@
         "honours"
       ],
       "clubCount": 2,
-      "level": "substantive"
-    },
-    {
-      "id": "fran-beltran",
-      "name": "Fran Beltrán",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -7592,29 +7608,6 @@
       "level": "substantive"
     },
     {
-      "id": "javi-galan",
-      "name": "Javi Galán",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "javi-puado",
       "name": "Javi Puado",
       "fields": {
@@ -7658,29 +7651,6 @@
         "honours"
       ],
       "clubCount": 3,
-      "level": "substantive"
-    },
-    {
-      "id": "jefte-betancor",
-      "name": "Jefté Betancor",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 21,
       "level": "substantive"
     },
     {
@@ -8351,29 +8321,6 @@
       "level": "substantive"
     },
     {
-      "id": "michel-platini",
-      "name": "Michel Platini",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "officialOverlay"
-      ],
-      "clubCount": 3,
-      "level": "substantive"
-    },
-    {
       "id": "miguel-atienza",
       "name": "Miguel Atienza",
       "fields": {
@@ -8532,29 +8479,6 @@
         "honours"
       ],
       "clubCount": 7,
-      "level": "substantive"
-    },
-    {
-      "id": "nadine-angerer",
-      "name": "Nadine Angerer",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": true,
-        "honours": true,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "officialOverlay"
-      ],
-      "clubCount": 10,
       "level": "substantive"
     },
     {
@@ -9156,29 +9080,6 @@
       "level": "substantive"
     },
     {
-      "id": "santi-comesana",
-      "name": "Santi Comesaña",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": true,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": true,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "portrait",
-        "honours"
-      ],
-      "clubCount": 2,
-      "level": "substantive"
-    },
-    {
       "id": "santiago-mourino",
       "name": "Santiago Mouriño",
       "fields": {
@@ -9665,6 +9566,30 @@
         "officialOverlay"
       ],
       "clubCount": 6,
+      "level": "substantive"
+    },
+    {
+      "id": "alexander-shaw",
+      "name": "Alexander Shaw",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
       "level": "substantive"
     },
     {
@@ -11228,6 +11153,30 @@
       "level": "substantive"
     },
     {
+      "id": "illia-voloshyn",
+      "name": "Illia Voloshyn",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "isaac-cossier",
       "name": "Isaac Cossier",
       "fields": {
@@ -11273,6 +11222,30 @@
         "officialOverlay"
       ],
       "clubCount": 6,
+      "level": "substantive"
+    },
+    {
+      "id": "ismail-diallo",
+      "name": "Ismaïl Diallo",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 3,
       "level": "substantive"
     },
     {
@@ -11540,8 +11513,56 @@
       "level": "substantive"
     },
     {
+      "id": "jaydan-kamason",
+      "name": "Jaydan Kamason",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
       "id": "jayden-danns",
       "name": "Jayden Danns",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "jayden-lienou",
+      "name": "Jayden Lienou",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -12305,6 +12326,30 @@
         "officialOverlay"
       ],
       "clubCount": 2,
+      "level": "substantive"
+    },
+    {
+      "id": "mael-gernigon",
+      "name": "Maël Gernigon",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
       "level": "substantive"
     },
     {
@@ -13822,6 +13867,30 @@
     {
       "id": "tyler-hall",
       "name": "Tyler Hall",
+      "fields": {
+        "identity": true,
+        "nationality": true,
+        "position": true,
+        "birth": true,
+        "career": true,
+        "statistics": true,
+        "portrait": false,
+        "honours": false,
+        "officialOverlay": false,
+        "biography": true
+      },
+      "full": false,
+      "missing": [
+        "portrait",
+        "honours",
+        "officialOverlay"
+      ],
+      "clubCount": 1,
+      "level": "substantive"
+    },
+    {
+      "id": "united-tynan-thompson",
+      "name": "Tynan Thompson",
       "fields": {
         "identity": true,
         "nationality": true,
@@ -15864,31 +15933,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "illia-voloshyn",
-      "name": "Illia Voloshyn",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-las-palmas-inaki-gonzalez",
       "name": "Iñaki González",
       "fields": {
@@ -15943,31 +15987,6 @@
       "club": "Sevilla",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "ismail-diallo",
-      "name": "Ismaïl Diallo",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 3,
-      "level": "substantive"
     },
     {
       "id": "squad-ipswich-town-issa-diop",
@@ -16192,56 +16211,6 @@
       "club": "Girona",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "jaydan-kamason",
-      "name": "Jaydan Kamason",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
-      "id": "jayden-lienou",
-      "name": "Jayden Lienou",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "squad-getafe-jean-valou",
@@ -16914,31 +16883,6 @@
       "club": "Brighton & Hove Albion",
       "league": "Premier League",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "mael-gernigon",
-      "name": "Maël Gernigon",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "squad-sevilla-manu-bueno",
@@ -17893,31 +17837,6 @@
       "sourceType": "official squad roster"
     },
     {
-      "id": "united-tynan-thompson",
-      "name": "Tynan Thompson",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": true
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
-    },
-    {
       "id": "squad-espanyol-de-barcelona-urko-gonzalez-de-zarate-quiros",
       "name": "Urko González de Zárate Quirós",
       "fields": {
@@ -18252,32 +18171,6 @@
       "club": "Leganés",
       "league": "La Liga",
       "sourceType": "official squad roster"
-    },
-    {
-      "id": "alexander-shaw",
-      "name": "Alexander Shaw",
-      "fields": {
-        "identity": true,
-        "nationality": true,
-        "position": true,
-        "birth": true,
-        "career": true,
-        "statistics": false,
-        "portrait": false,
-        "honours": false,
-        "officialOverlay": false,
-        "biography": false
-      },
-      "full": false,
-      "missing": [
-        "statistics",
-        "portrait",
-        "honours",
-        "officialOverlay",
-        "biography"
-      ],
-      "clubCount": 1,
-      "level": "substantive"
     },
     {
       "id": "safouane-benzahra",
@@ -29258,6 +29151,72 @@
       ]
     },
     {
+      "id": "gold-pride",
+      "name": "FC Gold Pride",
+      "playerCount": 4,
+      "league": "Women's Professional Soccer",
+      "fields": {
+        "identity": true,
+        "route": true,
+        "league": true,
+        "country": true,
+        "city": false,
+        "stadium": true,
+        "founded": true,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "city",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "paris-saint-germain-feminine",
+      "name": "Paris Saint-Germain Féminine",
+      "playerCount": 4,
+      "league": "Première Ligue",
+      "fields": {
+        "identity": true,
+        "route": true,
+        "league": true,
+        "country": true,
+        "city": false,
+        "stadium": true,
+        "founded": true,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "city",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "ponferradina-infobox",
       "name": "Ponferradina",
       "playerCount": 4,
@@ -29776,6 +29735,40 @@
         "city",
         "stadium",
         "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "santos-q1321034",
+      "name": "Santos Women",
+      "playerCount": 3,
+      "league": null,
+      "fields": {
+        "identity": true,
+        "route": true,
+        "league": false,
+        "country": true,
+        "city": false,
+        "stadium": true,
+        "founded": true,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "league",
+        "city",
         "honours",
         "squad",
         "legends",
@@ -30805,39 +30798,6 @@
       ]
     },
     {
-      "id": "gold-pride",
-      "name": "FC Gold Pride",
-      "playerCount": 2,
-      "league": "Women's Professional Soccer",
-      "fields": {
-        "identity": true,
-        "route": true,
-        "league": true,
-        "country": true,
-        "city": false,
-        "stadium": true,
-        "founded": true,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "city",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "horsens",
       "name": "FC Horsens",
       "playerCount": 2,
@@ -31555,6 +31515,40 @@
       ]
     },
     {
+      "id": "new-jersey-wildcats",
+      "name": "New Jersey Wildcats",
+      "playerCount": 2,
+      "league": "USL W-League",
+      "fields": {
+        "identity": true,
+        "route": true,
+        "league": true,
+        "country": true,
+        "city": false,
+        "stadium": false,
+        "founded": true,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "city",
+        "stadium",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "novara",
       "name": "Novara",
       "playerCount": 2,
@@ -31655,39 +31649,6 @@
         "city",
         "stadium",
         "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "paris-saint-germain-feminine",
-      "name": "Paris Saint-Germain Féminine",
-      "playerCount": 2,
-      "league": "Première Ligue",
-      "fields": {
-        "identity": true,
-        "route": true,
-        "league": true,
-        "country": true,
-        "city": false,
-        "stadium": true,
-        "founded": true,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "city",
         "honours",
         "squad",
         "legends",
@@ -42966,41 +42927,6 @@
       ]
     },
     {
-      "id": "new-jersey-wildcats",
-      "name": "New Jersey Wildcats",
-      "playerCount": 1,
-      "league": "USL W-League",
-      "fields": {
-        "identity": true,
-        "route": false,
-        "league": true,
-        "country": true,
-        "city": false,
-        "stadium": false,
-        "founded": true,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "route",
-        "city",
-        "stadium",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
       "id": "nk-maribor-infobox",
       "name": "NK Maribor",
       "playerCount": 1,
@@ -45523,41 +45449,6 @@
         "city",
         "stadium",
         "founded",
-        "honours",
-        "squad",
-        "legends",
-        "manager",
-        "guide",
-        "seasonRecords",
-        "stadiumPhoto"
-      ]
-    },
-    {
-      "id": "santos-q1321034",
-      "name": "Santos Women",
-      "playerCount": 1,
-      "league": null,
-      "fields": {
-        "identity": true,
-        "route": false,
-        "league": false,
-        "country": true,
-        "city": false,
-        "stadium": true,
-        "founded": true,
-        "honours": false,
-        "squad": false,
-        "legends": false,
-        "manager": false,
-        "guide": false,
-        "seasonRecords": false,
-        "stadiumPhoto": false
-      },
-      "substantive": false,
-      "missing": [
-        "route",
-        "league",
-        "city",
         "honours",
         "squad",
         "legends",
@@ -49277,6 +49168,45 @@
       ]
     },
     {
+      "id": "america-de-natal",
+      "name": "América de Natal",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "amiens-b-infobox",
       "name": "Amiens B",
       "playerCount": 0,
@@ -49885,6 +49815,45 @@
       ]
     },
     {
+      "id": "botucatu",
+      "name": "Botucatu",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "braga-b-infobox",
       "name": "Braga B",
       "playerCount": 0,
@@ -50016,6 +49985,45 @@
         "honours",
         "squad",
         "legends",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "california-storm",
+      "name": "California Storm",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
         "guide",
         "seasonRecords",
         "stadiumPhoto"
@@ -50377,6 +50385,45 @@
       ]
     },
     {
+      "id": "centro-olimpico",
+      "name": "Centro Olímpico",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "andorinha",
       "name": "CF Andorinha",
       "playerCount": 0,
@@ -50433,6 +50480,45 @@
       },
       "substantive": false,
       "missing": [
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "changchun-zhuoyue",
+      "name": "Changchun Zhuoyue",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
         "route",
         "league",
         "country",
@@ -50591,6 +50677,44 @@
         "route",
         "league",
         "stadium",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "corinthians-women",
+      "name": "Corinthians (women)",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": true,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "city",
+        "stadium",
+        "founded",
         "honours",
         "squad",
         "legends",
@@ -50894,6 +51018,45 @@
       ]
     },
     {
+      "id": "euroexport",
+      "name": "Euroexport",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "evian-ii-infobox",
       "name": "Evian II",
       "playerCount": 0,
@@ -51134,6 +51297,44 @@
         "route",
         "city",
         "stadium",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "flamengo-women",
+      "name": "Flamengo (women)",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": true,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "city",
+        "stadium",
+        "founded",
         "honours",
         "squad",
         "legends",
@@ -51632,6 +51833,45 @@
       ]
     },
     {
+      "id": "icheon-daekyo",
+      "name": "Icheon Daekyo",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "ifk-aspudden-tellus",
       "name": "IFK Aspudden-Tellus",
       "playerCount": 0,
@@ -51657,6 +51897,45 @@
         "route",
         "city",
         "stadium",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "independente",
+      "name": "Independente",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
         "honours",
         "squad",
         "legends",
@@ -51736,6 +52015,45 @@
       ]
     },
     {
+      "id": "jersey-sky-blue",
+      "name": "Jersey Sky Blue",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "jmg-academy-infobox",
       "name": "JMG Academy",
       "playerCount": 0,
@@ -51777,6 +52095,45 @@
     {
       "id": "juventus-u23-infobox",
       "name": "Juventus U23",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "juventus-sp",
+      "name": "Juventus-SP",
       "playerCount": 0,
       "league": null,
       "fields": {
@@ -52039,6 +52396,45 @@
       ]
     },
     {
+      "id": "linkopings-fc",
+      "name": "Linköpings FC",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "logrones-b-infobox",
       "name": "Logroñés B",
       "playerCount": 0,
@@ -52236,6 +52632,45 @@
     {
       "id": "lyon-ii-infobox",
       "name": "Lyon II",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "malmo-ff-dam",
+      "name": "Malmö FF Dam",
       "playerCount": 0,
       "league": null,
       "fields": {
@@ -52579,6 +53014,44 @@
       ]
     },
     {
+      "id": "palmeiras-women",
+      "name": "Palmeiras (women)",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": true,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "paris-fc-ii-infobox",
       "name": "Paris FC II",
       "playerCount": 0,
@@ -52620,6 +53093,45 @@
     {
       "id": "pau-b-infobox",
       "name": "Pau B",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "portuguesa",
+      "name": "Portuguesa",
       "playerCount": 0,
       "league": null,
       "fields": {
@@ -53029,6 +53541,45 @@
       ]
     },
     {
+      "id": "rossiyanka",
+      "name": "Rossiyanka",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "rozwoj-katowice",
       "name": "Rozwój Katowice",
       "playerCount": 0,
@@ -53096,8 +53647,86 @@
       ]
     },
     {
+      "id": "saad",
+      "name": "Saad",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
       "id": "saint-etienne-ii-infobox",
       "name": "Saint-Étienne II",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "san-jose-cyberrays",
+      "name": "San Jose CyberRays",
       "playerCount": 0,
       "league": null,
       "fields": {
@@ -53160,6 +53789,239 @@
         "route",
         "city",
         "stadium",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "santa-cruz",
+      "name": "Santa Cruz",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "santa-isabel",
+      "name": "Santa Isabel",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "sao-francisco-do-conde",
+      "name": "São Francisco do Conde",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "sao-jose",
+      "name": "São José",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "sao-jose-sp",
+      "name": "São José-SP",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": false,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "sao-paulo-women",
+      "name": "São Paulo FC (women)",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": true,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
+        "city",
+        "stadium",
+        "founded",
         "honours",
         "squad",
         "legends",
@@ -54006,6 +54868,44 @@
         "route",
         "league",
         "country",
+        "city",
+        "stadium",
+        "founded",
+        "honours",
+        "squad",
+        "legends",
+        "manager",
+        "guide",
+        "seasonRecords",
+        "stadiumPhoto"
+      ]
+    },
+    {
+      "id": "vasco-da-gama-women",
+      "name": "Vasco da Gama (women)",
+      "playerCount": 0,
+      "league": null,
+      "fields": {
+        "identity": false,
+        "route": false,
+        "league": false,
+        "country": true,
+        "city": false,
+        "stadium": false,
+        "founded": false,
+        "honours": false,
+        "squad": false,
+        "legends": false,
+        "manager": false,
+        "guide": false,
+        "seasonRecords": false,
+        "stadiumPhoto": false
+      },
+      "substantive": false,
+      "missing": [
+        "identity",
+        "route",
+        "league",
         "city",
         "stadium",
         "founded",

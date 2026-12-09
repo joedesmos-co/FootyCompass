@@ -7,7 +7,11 @@
   "cristiano-ronaldo": {
     "apps": 1114,
     "goals": 840,
-    "international": null
+    "international": {
+      "apps": 234,
+      "goals": 146,
+      "coverage": "Senior national-team totals from the infobox: Portugal (2003–2026)."
+    }
   },
   "kylian-mbappe": {
     "apps": 503,
@@ -92,12 +96,20 @@
   "neymar": {
     "apps": 649,
     "goals": 383,
-    "international": null
+    "international": {
+      "apps": 130,
+      "goals": 80,
+      "coverage": "Senior national-team totals from the infobox: Brazil (2010–2026)."
+    }
   },
   "marta": {
     "apps": 462,
     "goals": 323,
-    "international": null
+    "international": {
+      "apps": 214,
+      "goals": 122,
+      "coverage": "Senior national-team totals from the infobox: Brazil (2002–)."
+    }
   },
   "alexia-putellas": {
     "apps": 581,
@@ -238,12 +250,20 @@
   "andres-iniesta": {
     "apps": 885,
     "goals": 93,
-    "international": null
+    "international": {
+      "apps": 131,
+      "goals": 13,
+      "coverage": "Senior national-team totals from the infobox: Spain (2006–2018)."
+    }
   },
   "xavi": {
     "apps": 945,
     "goals": 113,
-    "international": null
+    "international": {
+      "apps": 133,
+      "goals": 13,
+      "coverage": "Senior national-team totals from the infobox: Spain (2000–2014)."
+    }
   },
   "gerard-pique": {
     "apps": 667,
@@ -488,17 +508,29 @@
   "diego-maradona": {
     "apps": 589,
     "goals": 311,
-    "international": null
+    "international": {
+      "apps": 91,
+      "goals": 34,
+      "coverage": "Senior national-team totals from the infobox: Argentina (1977–1994)."
+    }
   },
   "ronaldo-nazario": {
     "apps": 518,
     "goals": 352,
-    "international": null
+    "international": {
+      "apps": 98,
+      "goals": 62,
+      "coverage": "Senior national-team totals from the infobox: Brazil (1994–2011)."
+    }
   },
   "ronaldinho": {
     "apps": 700,
     "goals": 266,
-    "international": null
+    "international": {
+      "apps": 97,
+      "goals": 33,
+      "coverage": "Senior national-team totals from the infobox: Brazil (1999–2013)."
+    }
   },
   "romario": {
     "apps": 893,
@@ -527,7 +559,11 @@
   "zinedine-zidane": {
     "apps": 695,
     "goals": 125,
-    "international": null
+    "international": {
+      "apps": 108,
+      "goals": 31,
+      "coverage": "Senior national-team totals from the infobox: France (1994–2006)."
+    }
   },
   "thierry-henry": {
     "apps": 813,
@@ -998,12 +1034,20 @@
   "abby-wambach": {
     "apps": 126,
     "goals": 74,
-    "international": null
+    "international": {
+      "apps": 255,
+      "goals": 184,
+      "coverage": "Senior national-team totals from the infobox: United States (2001–2015)."
+    }
   },
   "megan-rapinoe": {
     "apps": 203,
     "goals": 71,
-    "international": null
+    "international": {
+      "apps": 203,
+      "goals": 63,
+      "coverage": "Senior national-team totals from the infobox: United States (2006–2023)."
+    }
   },
   "ada-hegerberg": {
     "apps": 408,
@@ -1032,7 +1076,11 @@
   "lucy-bronze": {
     "apps": 436,
     "goals": 41,
-    "international": null
+    "international": {
+      "apps": 150,
+      "goals": 22,
+      "coverage": "Senior national-team totals from the infobox: England (2013–)."
+    }
   },
   "mary-earps": {
     "apps": 289,
@@ -2333,7 +2381,7 @@
     "international": null
   },
   "alberto-moreno": {
-    "apps": 4,
+    "apps": 425,
     "goals": 23,
     "international": null
   },
@@ -4300,8 +4348,8 @@
     "international": null
   },
   "julio-soler": {
-    "apps": 1,
-    "goals": 83,
+    "apps": 83,
+    "goals": 1,
     "international": null
   },
   "jurrien-timber": {
@@ -6724,5 +6772,2838 @@
       "apps": 34,
       "goals": 1
     }
+  },
+  "wilson-odobert": {
+    "apps": 120,
+    "goals": 14,
+    "international": null
+  },
+  "marli-salmon": {
+    "apps": 7,
+    "goals": 0,
+    "international": null
+  },
+  "james-wright": {
+    "apps": 40,
+    "goals": 0,
+    "international": null
+  },
+  "modou-keba-cisse": {
+    "apps": 50,
+    "goals": 4,
+    "international": null
+  },
+  "joao-gomes": {
+    "apps": 268,
+    "goals": 14,
+    "international": {
+      "apps": 12,
+      "goals": 0
+    }
+  },
+  "alysson": {
+    "apps": 66,
+    "goals": 6,
+    "international": null
+  },
+  "antonio-silva": {
+    "apps": 207,
+    "goals": 10,
+    "international": {
+      "apps": 21,
+      "goals": 0
+    }
+  },
+  "alex-scott": {
+    "apps": 201,
+    "goals": 13,
+    "international": null
+  },
+  "alex-toth": {
+    "apps": 96,
+    "goals": 4,
+    "international": {
+      "apps": 16,
+      "goals": 0
+    }
+  },
+  "ellery-balcombe": {
+    "apps": 115,
+    "goals": 0,
+    "international": null
+  },
+  "michael-kayode": {
+    "apps": 146,
+    "goals": 5,
+    "international": null
+  },
+  "kevin-schade": {
+    "apps": 195,
+    "goals": 43,
+    "international": null
+  },
+  "mamadou-sangare": {
+    "apps": 188,
+    "goals": 16,
+    "international": {
+      "apps": 19,
+      "goals": 0
+    }
+  },
+  "jaidon-anthony": {
+    "apps": 224,
+    "goals": 32,
+    "international": null
+  },
+  "gustavo-nunes": {
+    "apps": 51,
+    "goals": 7,
+    "international": null
+  },
+  "kaye-furo": {
+    "apps": 50,
+    "goals": 10,
+    "international": null
+  },
+  "steven-hall": {
+    "apps": 7,
+    "goals": 0,
+    "international": null
+  },
+  "nehemiah-oriola": {
+    "apps": 4,
+    "goals": 0,
+    "international": null
+  },
+  "ibrahim-osman": {
+    "apps": 130,
+    "goals": 18,
+    "international": null
+  },
+  "femi-azeez": {
+    "apps": 196,
+    "goals": 31,
+    "international": null
+  },
+  "teddy-sharman-lowe": {
+    "apps": 104,
+    "goals": 0,
+    "international": null
+  },
+  "gabriel-slonina": {
+    "apps": 93,
+    "goals": 0,
+    "international": null
+  },
+  "reggie-watson": {
+    "apps": 1,
+    "goals": 0,
+    "international": null
+  },
+  "mahdi-nicoll-jazuli": {
+    "apps": 1,
+    "goals": 0,
+    "international": null
+  },
+  "carl-rushworth": {
+    "apps": 236,
+    "goals": 0,
+    "international": null
+  },
+  "bobby-thomas": {
+    "apps": 201,
+    "goals": 16,
+    "international": null
+  },
+  "stephen-mfuni": {
+    "apps": 18,
+    "goals": 1,
+    "international": null
+  },
+  "aurele-amenda": {
+    "apps": 129,
+    "goals": 1,
+    "international": null
+  },
+  "victor-torp": {
+    "apps": 237,
+    "goals": 41,
+    "international": null
+  },
+  "ellis-simms": {
+    "apps": 230,
+    "goals": 67,
+    "international": null
+  },
+  "loum-tchaouna": {
+    "apps": 153,
+    "goals": 13,
+    "international": null
+  },
+  "jaydee-canvot": {
+    "apps": 73,
+    "goals": 0,
+    "international": null
+  },
+  "caleb-kporha": {
+    "apps": 4,
+    "goals": 0,
+    "international": null
+  },
+  "dean-benamar": {
+    "apps": 1,
+    "goals": 0,
+    "international": null
+  },
+  "george-king": {
+    "apps": 1,
+    "goals": 0,
+    "international": null
+  },
+  "hayden-hackney": {
+    "apps": 194,
+    "goals": 17,
+    "international": null
+  },
+  "merlin-rohl": {
+    "apps": 149,
+    "goals": 8,
+    "international": null
+  },
+  "harrison-armstrong": {
+    "apps": 63,
+    "goals": 2,
+    "international": null
+  },
+  "tyrique-george": {
+    "apps": 59,
+    "goals": 7,
+    "international": null
+  },
+  "oscar-bobb": {
+    "apps": 77,
+    "goals": 5,
+    "international": {
+      "apps": 32,
+      "goals": 4
+    }
+  },
+  "shea-charles": {
+    "apps": 139,
+    "goals": 7,
+    "international": {
+      "apps": 41,
+      "goals": 2
+    }
+  },
+  "manuel-angel": {
+    "apps": 74,
+    "goals": 3,
+    "international": null
+  },
+  "rodrigo-muniz": {
+    "apps": 192,
+    "goals": 46,
+    "international": null
+  },
+  "kevin": {
+    "apps": 109,
+    "goals": 20,
+    "international": null
+  },
+  "kasey-mcateer": {
+    "apps": 123,
+    "goals": 12,
+    "international": null
+  },
+  "emersonn": {
+    "apps": 77,
+    "goals": 12,
+    "international": null
+  },
+  "harvey-davies": {
+    "apps": 57,
+    "goals": 0,
+    "international": null
+  },
+  "luke-chambers": {
+    "apps": 76,
+    "goals": 2,
+    "international": null
+  },
+  "james-mcconnell": {
+    "apps": 29,
+    "goals": 0,
+    "international": null
+  },
+  "lewis-koumas": {
+    "apps": 117,
+    "goals": 12,
+    "international": {
+      "apps": 18,
+      "goals": 1
+    }
+  },
+  "vitor-reis": {
+    "apps": 68,
+    "goals": 4,
+    "international": null
+  },
+  "floyd-samba": {
+    "apps": 4,
+    "goals": 2,
+    "international": null
+  },
+  "ryan-mcaidoo": {
+    "apps": 11,
+    "goals": 2,
+    "international": null
+  },
+  "harry-amass": {
+    "apps": 34,
+    "goals": 1,
+    "international": null
+  },
+  "jack-fletcher": {
+    "apps": 7,
+    "goals": 3,
+    "international": null
+  },
+  "tyler-fletcher": {
+    "apps": 5,
+    "goals": 0,
+    "international": null
+  },
+  "shea-lacey": {
+    "apps": 16,
+    "goals": 2,
+    "international": null
+  },
+  "john-victor": {
+    "apps": 169,
+    "goals": 0,
+    "international": null
+  },
+  "murillo": {
+    "apps": 150,
+    "goals": 4,
+    "international": null
+  },
+  "james-mcatee": {
+    "apps": 144,
+    "goals": 22,
+    "international": null
+  },
+  "trai-hume": {
+    "apps": 248,
+    "goals": 16,
+    "international": {
+      "apps": 37,
+      "goals": 1
+    }
+  },
+  "chris-rigg": {
+    "apps": 104,
+    "goals": 8,
+    "international": null
+  },
+  "habib-diarra": {
+    "apps": 133,
+    "goals": 14,
+    "international": {
+      "apps": 24,
+      "goals": 6
+    }
+  },
+  "nilson-angulo": {
+    "apps": 177,
+    "goals": 26,
+    "international": {
+      "apps": 21,
+      "goals": 3
+    }
+  },
+  "jocelin-ta-bi": {
+    "apps": 45,
+    "goals": 7,
+    "international": null
+  },
+  "jan-paul-van-hecke": {
+    "apps": 218,
+    "goals": 12,
+    "international": {
+      "apps": 20,
+      "goals": 1
+    }
+  },
+  "callum-olusesi": {
+    "apps": 7,
+    "goals": 0,
+    "international": null
+  },
+  "brian": {
+    "apps": 45,
+    "goals": 5,
+    "international": null
+  },
+  "c-espi": {
+    "apps": 96,
+    "goals": 28,
+    "international": null
+  },
+  "alexis-ciria": {
+    "apps": 43,
+    "goals": 4,
+    "international": null
+  },
+  "costa": {
+    "apps": 157,
+    "goals": 9,
+    "international": {
+      "apps": 23,
+      "goals": 0
+    }
+  },
+  "a-moleiro": {
+    "apps": 222,
+    "goals": 25,
+    "international": null
+  },
+  "macia": {
+    "apps": 46,
+    "goals": 0,
+    "international": null
+  },
+  "iglesias": {
+    "apps": 222,
+    "goals": 6,
+    "international": null
+  },
+  "julio-diaz": {
+    "apps": 60,
+    "goals": 2,
+    "international": null
+  },
+  "fran-gonzalez": {
+    "apps": 71,
+    "goals": 0,
+    "international": null
+  },
+  "carmona": {
+    "apps": 132,
+    "goals": 5,
+    "international": null
+  },
+  "recoba": {
+    "apps": 74,
+    "goals": 14,
+    "international": null
+  },
+  "bonfanti": {
+    "apps": 82,
+    "goals": 3,
+    "international": null
+  },
+  "c-rivero": {
+    "apps": 95,
+    "goals": 0,
+    "international": null
+  },
+  "van-oevelen": {
+    "apps": 95,
+    "goals": 0,
+    "international": null
+  },
+  "ndukwe": {
+    "apps": 10,
+    "goals": 1,
+    "international": null
+  },
+  "guillermo": {
+    "apps": 67,
+    "goals": 8,
+    "international": null
+  },
+  "david-lopez": {
+    "apps": 75,
+    "goals": 1,
+    "international": null
+  },
+  "alex-sala": {
+    "apps": 152,
+    "goals": 9,
+    "international": null
+  },
+  "arnau": {
+    "apps": 208,
+    "goals": 24,
+    "international": null
+  },
+  "josep-cerda": {
+    "apps": 119,
+    "goals": 22,
+    "international": null
+  },
+  "soumahoro": {
+    "apps": 39,
+    "goals": 1,
+    "international": null
+  },
+  "orejuela": {
+    "apps": 18,
+    "goals": 4,
+    "international": null
+  },
+  "calatayud": {
+    "apps": 49,
+    "goals": 4,
+    "international": null
+  },
+  "m-roman": {
+    "apps": 170,
+    "goals": 10,
+    "international": null
+  },
+  "sazonov": {
+    "apps": 88,
+    "goals": 6,
+    "international": null
+  },
+  "mario-martin": {
+    "apps": 150,
+    "goals": 4,
+    "international": null
+  },
+  "satriano": {
+    "apps": 148,
+    "goals": 24,
+    "international": null
+  },
+  "andres-garcia": {
+    "apps": 108,
+    "goals": 6,
+    "international": null
+  },
+  "o-lopez": {
+    "apps": 27,
+    "goals": 1,
+    "international": null
+  },
+  "fran-perez": {
+    "apps": 187,
+    "goals": 24,
+    "international": null
+  },
+  "oscar-v": {
+    "apps": 361,
+    "goals": 6,
+    "international": null
+  },
+  "jozhua-v": {
+    "apps": 124,
+    "goals": 2,
+    "international": null
+  },
+  "j-bonar": {
+    "apps": 121,
+    "goals": 10,
+    "international": null
+  },
+  "pyshchur": {
+    "apps": 109,
+    "goals": 31,
+    "international": null
+  },
+  "asprilla": {
+    "apps": 195,
+    "goals": 23,
+    "international": {
+      "apps": 14,
+      "goals": 2
+    }
+  },
+  "izan": {
+    "apps": 115,
+    "goals": 5,
+    "international": null
+  },
+  "krapyvtsov": {
+    "apps": 7,
+    "goals": 0,
+    "international": null
+  },
+  "a-valles": {
+    "apps": 231,
+    "goals": 0,
+    "international": null
+  },
+  "f-bernal": {
+    "apps": 173,
+    "goals": 3,
+    "international": null
+  },
+  "v-gomez": {
+    "apps": 171,
+    "goals": 5,
+    "international": null
+  },
+  "riquelme": {
+    "apps": 247,
+    "goals": 38,
+    "international": null
+  },
+  "n-deossa": {
+    "apps": 227,
+    "goals": 24,
+    "international": null
+  },
+  "antonin-kinsky": {
+    "apps": 132,
+    "goals": 0,
+    "international": null
+  },
+  "patrik-schick": {
+    "apps": 389,
+    "goals": 161,
+    "international": {
+      "apps": 56,
+      "goals": 26
+    }
+  },
+  "pavel-sulc": {
+    "apps": 298,
+    "goals": 73,
+    "international": {
+      "apps": 27,
+      "goals": 5
+    }
+  },
+  "pierre-kalulu": {
+    "apps": 257,
+    "goals": 6,
+    "international": null
+  },
+  "pierre-emile-hojbjerg": {
+    "apps": 521,
+    "goals": 38,
+    "international": {
+      "apps": 103,
+      "goals": 13
+    }
+  },
+  "piotr-zielinski": {
+    "apps": 555,
+    "goals": 68,
+    "international": {
+      "apps": 114,
+      "goals": 18
+    }
+  },
+  "ramy-bensebaini": {
+    "apps": 382,
+    "goals": 42,
+    "international": {
+      "apps": 90,
+      "goals": 11
+    }
+  },
+  "raul-asencio": {
+    "apps": 158,
+    "goals": 2,
+    "international": null
+  },
+  "ritsu-doan": {
+    "apps": 361,
+    "goals": 71,
+    "international": {
+      "apps": 75,
+      "goals": 12
+    }
+  },
+  "robin-gosens": {
+    "apps": 463,
+    "goals": 62,
+    "international": {
+      "apps": 24,
+      "goals": 2
+    }
+  },
+  "ruben-loftus-cheek": {
+    "apps": 320,
+    "goals": 29,
+    "international": {
+      "apps": 11,
+      "goals": 0
+    }
+  },
+  "samuel-chukwueze": {
+    "apps": 330,
+    "goals": 52,
+    "international": {
+      "apps": 60,
+      "goals": 7
+    }
+  },
+  "sergi-canos": {
+    "apps": 341,
+    "goals": 47,
+    "international": null
+  },
+  "sergio-reguilon": {
+    "apps": 289,
+    "goals": 16,
+    "international": null
+  },
+  "serhou-guirassy": {
+    "apps": 424,
+    "goals": 193,
+    "international": {
+      "apps": 30,
+      "goals": 12
+    }
+  },
+  "strahinja-pavlovic": {
+    "apps": 249,
+    "goals": 16,
+    "international": {
+      "apps": 59,
+      "goals": 5
+    }
+  },
+  "takumi-minamino": {
+    "apps": 470,
+    "goals": 118,
+    "international": {
+      "apps": 75,
+      "goals": 26
+    }
+  },
+  "tanner-tessmann": {
+    "apps": 239,
+    "goals": 15,
+    "international": {
+      "apps": 14,
+      "goals": 1
+    }
+  },
+  "telasco-segovia": {
+    "apps": 187,
+    "goals": 24,
+    "international": {
+      "apps": 21,
+      "goals": 2
+    }
+  },
+  "teun-koopmeiners": {
+    "apps": 415,
+    "goals": 85,
+    "international": {
+      "apps": 35,
+      "goals": 4
+    }
+  },
+  "vladimir-coufal": {
+    "apps": 500,
+    "goals": 15,
+    "international": {
+      "apps": 69,
+      "goals": 2
+    }
+  },
+  "wataru-endo": {
+    "apps": 528,
+    "goals": 48,
+    "international": {
+      "apps": 73,
+      "goals": 4
+    }
+  },
+  "yukhym-konoplia": {
+    "apps": 169,
+    "goals": 8,
+    "international": {
+      "apps": 27,
+      "goals": 2
+    }
+  },
+  "raul-de-tomas": {
+    "apps": 381,
+    "goals": 144,
+    "international": null
+  },
+  "robert-andrich": {
+    "apps": 443,
+    "goals": 55,
+    "international": {
+      "apps": 19,
+      "goals": 0
+    }
+  },
+  "robin-koch": {
+    "apps": 386,
+    "goals": 20,
+    "international": {
+      "apps": 15,
+      "goals": 0
+    }
+  },
+  "rodrigo-de-paul": {
+    "apps": 547,
+    "goals": 66,
+    "international": {
+      "apps": 95,
+      "goals": 2
+    }
+  },
+  "roony-bardghji": {
+    "apps": 112,
+    "goals": 17,
+    "international": null
+  },
+  "sacha-boey": {
+    "apps": 173,
+    "goals": 7,
+    "international": null
+  },
+  "senne-lynen": {
+    "apps": 259,
+    "goals": 9,
+    "international": null
+  },
+  "senny-mayulu": {
+    "apps": 97,
+    "goals": 17,
+    "international": null
+  },
+  "silas-ostrzinski": {
+    "apps": 53,
+    "goals": 0,
+    "international": null
+  },
+  "sven-ulreich": {
+    "apps": 420,
+    "goals": 0,
+    "international": null
+  },
+  "tadeo-allende": {
+    "apps": 68,
+    "goals": 27,
+    "international": null
+  },
+  "tim-kleindienst": {
+    "apps": 318,
+    "goals": 117,
+    "international": null
+  },
+  "tom-heaton": {
+    "apps": 380,
+    "goals": 0,
+    "international": null
+  },
+  "valentin-rongier": {
+    "apps": 417,
+    "goals": 21,
+    "international": null
+  },
+  "willian-pacho": {
+    "apps": 255,
+    "goals": 2,
+    "international": {
+      "apps": 41,
+      "goals": 2
+    }
+  },
+  "yunus-musah": {
+    "apps": 251,
+    "goals": 8,
+    "international": {
+      "apps": 50,
+      "goals": 1
+    }
+  },
+  "zeki-celik": {
+    "apps": 412,
+    "goals": 15,
+    "international": {
+      "apps": 68,
+      "goals": 3
+    }
+  },
+  "quentin-ndjantou": {
+    "apps": 21,
+    "goals": 1,
+    "international": null
+  },
+  "raffaele-di-gennaro": {
+    "apps": 217,
+    "goals": 0,
+    "international": null
+  },
+  "tobias-sippel": {
+    "apps": 266,
+    "goals": 0,
+    "international": null
+  },
+  "tom-bischof": {
+    "apps": 147,
+    "goals": 16,
+    "international": null
+  },
+  "tom-mcgill": {
+    "apps": 64,
+    "goals": 0,
+    "international": null
+  },
+  "gary-lineker": {
+    "apps": 573,
+    "goals": 283,
+    "international": {
+      "apps": 80,
+      "goals": 48
+    }
+  },
+  "michael-owen": {
+    "apps": 482,
+    "goals": 222,
+    "international": {
+      "apps": 89,
+      "goals": 40
+    }
+  },
+  "ryan-giggs": {
+    "apps": 963,
+    "goals": 168,
+    "international": null
+  },
+  "hristo-stoichkov": {
+    "apps": 617,
+    "goals": 298,
+    "international": {
+      "apps": 83,
+      "goals": 37
+    }
+  },
+  "alex-cairns": {
+    "apps": 361,
+    "goals": 0,
+    "international": null
+  },
+  "mapi-leon": {
+    "apps": 511,
+    "goals": 37,
+    "international": null
+  },
+  "rocco-rios-novo": {
+    "apps": 129,
+    "goals": 0,
+    "international": null
+  },
+  "vitezslav-jaros": {
+    "apps": 118,
+    "goals": 0,
+    "international": null
+  },
+  "sven-botman": {
+    "apps": 259,
+    "goals": 12,
+    "international": null
+  },
+  "amar-dedic": {
+    "apps": 252,
+    "goals": 14,
+    "international": {
+      "apps": 33,
+      "goals": 1
+    }
+  },
+  "nico-gonzalez": {
+    "apps": 227,
+    "goals": 16,
+    "international": null
+  },
+  "lukas-hornicek": {
+    "apps": 140,
+    "goals": 0,
+    "international": null
+  },
+  "yehor-yarmoliuk": {
+    "apps": 137,
+    "goals": 3,
+    "international": {
+      "apps": 11,
+      "goals": 0
+    }
+  },
+  "emmanuel-emegha": {
+    "apps": 165,
+    "goals": 49,
+    "international": null
+  },
+  "vitalii-mykolenko": {
+    "apps": 298,
+    "goals": 11,
+    "international": {
+      "apps": 57,
+      "goals": 1
+    }
+  },
+  "charly-alcaraz": {
+    "apps": 208,
+    "goals": 27,
+    "international": null
+  },
+  "united-vakhtang-salia": {
+    "apps": 57,
+    "goals": 8,
+    "international": null
+  },
+  "wellity-lucky": {
+    "apps": 3,
+    "goals": 0,
+    "international": null
+  },
+  "united-harry-maguire": {
+    "apps": 621,
+    "goals": 38,
+    "international": {
+      "apps": 66,
+      "goals": 7
+    }
+  },
+  "united-benjamin-sesko": {
+    "apps": 248,
+    "goals": 104,
+    "international": {
+      "apps": 45,
+      "goals": 16
+    }
+  },
+  "djordje-petrovic": {
+    "apps": 253,
+    "goals": 0,
+    "international": {
+      "apps": 14,
+      "goals": 0
+    }
+  },
+  "gonzalo-garcia": {
+    "apps": 138,
+    "goals": 45,
+    "international": null
+  },
+  "jack-hinshelwood": {
+    "apps": 98,
+    "goals": 16,
+    "international": null
+  },
+  "city-a-oliver-mcburnie": {
+    "apps": 374,
+    "goals": 107,
+    "international": {
+      "apps": 22,
+      "goals": 0
+    }
+  },
+  "palace-dario-osorio": {
+    "apps": 183,
+    "goals": 36,
+    "international": {
+      "apps": 30,
+      "goals": 3
+    }
+  },
+  "town-sasa-lukic": {
+    "apps": 371,
+    "goals": 28,
+    "international": {
+      "apps": 67,
+      "goals": 2
+    }
+  },
+  "jannik-schuster": {
+    "apps": 75,
+    "goals": 3,
+    "international": null
+  },
+  "stefanos-tzimas": {
+    "apps": 76,
+    "goals": 27,
+    "international": null
+  },
+  "town-abdoul-ouattara": {
+    "apps": 91,
+    "goals": 8,
+    "international": null
+  },
+  "munich-jannis-bartl": {
+    "apps": 35,
+    "goals": 0,
+    "international": null
+  },
+  "munich-jonas-urbig": {
+    "apps": 133,
+    "goals": 0,
+    "international": null
+  },
+  "munich-cassiano-kiala": {
+    "apps": 13,
+    "goals": 0,
+    "international": null
+  },
+  "munich-erblin-osmani": {
+    "apps": 5,
+    "goals": 0,
+    "international": null
+  },
+  "munich-bara-sapoko-ndiaye": {
+    "apps": 8,
+    "goals": 0,
+    "international": null
+  },
+  "munich-david-santos-daiber": {
+    "apps": 15,
+    "goals": 2,
+    "international": null
+  },
+  "munich-maycon-cardozo": {
+    "apps": 10,
+    "goals": 2,
+    "international": null
+  },
+  "munich-bastian-assomo": {
+    "apps": 14,
+    "goals": 7,
+    "international": null
+  },
+  "munich-tim-binder": {
+    "apps": 30,
+    "goals": 9,
+    "international": null
+  },
+  "dortmund-waldemar-anton": {
+    "apps": 377,
+    "goals": 16,
+    "international": {
+      "apps": 17,
+      "goals": 0
+    }
+  },
+  "dortmund-joane-gadou": {
+    "apps": 72,
+    "goals": 0,
+    "international": null
+  },
+  "dortmund-kaua-prates": {
+    "apps": 21,
+    "goals": 1,
+    "international": null
+  },
+  "dortmund-filippo-mane": {
+    "apps": 24,
+    "goals": 3,
+    "international": null
+  },
+  "dortmund-luca-reggiani": {
+    "apps": 19,
+    "goals": 1,
+    "international": null
+  },
+  "dortmund-felix-nmecha": {
+    "apps": 190,
+    "goals": 23,
+    "international": {
+      "apps": 15,
+      "goals": 3
+    }
+  },
+  "dortmund-konstantinos-karetsas": {
+    "apps": 122,
+    "goals": 13,
+    "international": {
+      "apps": 14,
+      "goals": 3
+    }
+  },
+  "dortmund-justin-lerma": {
+    "apps": 31,
+    "goals": 1,
+    "international": null
+  },
+  "dortmund-mussa-kaba": {
+    "apps": 8,
+    "goals": 0,
+    "international": null
+  },
+  "dortmund-samuele-inacio": {
+    "apps": 16,
+    "goals": 4,
+    "international": null
+  },
+  "dortmund-mathis-albert": {
+    "apps": 17,
+    "goals": 3,
+    "international": null
+  },
+  "stuttgart-marius-funk": {
+    "apps": 206,
+    "goals": 0,
+    "international": null
+  },
+  "stuttgart-dennis-seimen": {
+    "apps": 98,
+    "goals": 0,
+    "international": null
+  },
+  "stuttgart-stefan-drljaca": {
+    "apps": 118,
+    "goals": 0,
+    "international": null
+  },
+  "stuttgart-ramon-hendriks": {
+    "apps": 162,
+    "goals": 0,
+    "international": null
+  },
+  "stuttgart-josha-vagnoman": {
+    "apps": 217,
+    "goals": 20,
+    "international": null
+  },
+  "stuttgart-luca-jaquez": {
+    "apps": 101,
+    "goals": 4,
+    "international": null
+  },
+  "stuttgart-leonidas-stergiou": {
+    "apps": 207,
+    "goals": 3,
+    "international": null
+  },
+  "stuttgart-lorenz-assignon": {
+    "apps": 193,
+    "goals": 13,
+    "international": null
+  },
+  "stuttgart-dan-axel-zagadou": {
+    "apps": 158,
+    "goals": 6,
+    "international": null
+  },
+  "stuttgart-finn-jeltsch": {
+    "apps": 95,
+    "goals": 1,
+    "international": null
+  },
+  "stuttgart-nikolas-nartey": {
+    "apps": 148,
+    "goals": 9,
+    "international": null
+  },
+  "stuttgart-jarzinho-malanga": {
+    "apps": 41,
+    "goals": 4,
+    "international": null
+  },
+  "stuttgart-yanik-spalt": {
+    "apps": 28,
+    "goals": 0,
+    "international": null
+  },
+  "stuttgart-dzenan-pejcinovic": {
+    "apps": 73,
+    "goals": 21,
+    "international": null
+  },
+  "stuttgart-jamie-leweling": {
+    "apps": 247,
+    "goals": 32,
+    "international": null
+  },
+  "robin-hranac": {
+    "apps": 167,
+    "goals": 7,
+    "international": {
+      "apps": 20,
+      "goals": 1
+    }
+  },
+  "valentin-gendrey": {
+    "apps": 211,
+    "goals": 6,
+    "international": null
+  },
+  "albian-hajdari": {
+    "apps": 164,
+    "goals": 6,
+    "international": null
+  },
+  "mats-rots": {
+    "apps": 72,
+    "goals": 7,
+    "international": null
+  },
+  "leon-avdullahu": {
+    "apps": 154,
+    "goals": 4,
+    "international": {
+      "apps": 13,
+      "goals": 0
+    }
+  },
+  "nathan-de-cat": {
+    "apps": 90,
+    "goals": 7,
+    "international": null
+  },
+  "wouter-burger": {
+    "apps": 249,
+    "goals": 19,
+    "international": null
+  },
+  "bambase-conte": {
+    "apps": 94,
+    "goals": 13,
+    "international": null
+  },
+  "alexander-prass": {
+    "apps": 260,
+    "goals": 29,
+    "international": {
+      "apps": 24,
+      "goals": 1
+    }
+  },
+  "max-moerstedt": {
+    "apps": 57,
+    "goals": 9,
+    "international": null
+  },
+  "adam-hlozek": {
+    "apps": 266,
+    "goals": 69,
+    "international": {
+      "apps": 52,
+      "goals": 6
+    }
+  },
+  "fisnik-asllani": {
+    "apps": 166,
+    "goals": 53,
+    "international": {
+      "apps": 22,
+      "goals": 5
+    }
+  },
+  "adam-daghim": {
+    "apps": 134,
+    "goals": 17,
+    "international": null
+  },
+  "tim-lemperle": {
+    "apps": 175,
+    "goals": 44,
+    "international": null
+  },
+  "leverkusen-janis-blaswich": {
+    "apps": 413,
+    "goals": 0,
+    "international": null
+  },
+  "leverkusen-facundo-medina": {
+    "apps": 244,
+    "goals": 11,
+    "international": {
+      "apps": 15,
+      "goals": 0
+    }
+  },
+  "leverkusen-loic-bade": {
+    "apps": 225,
+    "goals": 7,
+    "international": null
+  },
+  "leverkusen-tim-oermann": {
+    "apps": 93,
+    "goals": 1,
+    "international": null
+  },
+  "leverkusen-ibrahim-maza": {
+    "apps": 121,
+    "goals": 21,
+    "international": {
+      "apps": 25,
+      "goals": 3
+    }
+  },
+  "leverkusen-afonso-moreira": {
+    "apps": 108,
+    "goals": 18,
+    "international": null
+  },
+  "leverkusen-martin-terrier": {
+    "apps": 340,
+    "goals": 87,
+    "international": null
+  },
+  "leverkusen-victor-boniface": {
+    "apps": 192,
+    "goals": 72,
+    "international": {
+      "apps": 13,
+      "goals": 1
+    }
+  },
+  "leverkusen-eliesse-ben-seghir": {
+    "apps": 101,
+    "goals": 15,
+    "international": {
+      "apps": 20,
+      "goals": 3
+    }
+  },
+  "leverkusen-christian-kofane": {
+    "apps": 70,
+    "goals": 18,
+    "international": null
+  },
+  "leverkusen-montrell-culbreath": {
+    "apps": 16,
+    "goals": 1,
+    "international": null
+  },
+  "frankfurt-kaua-santos": {
+    "apps": 44,
+    "goals": 0,
+    "international": null
+  },
+  "frankfurt-elias-baum": {
+    "apps": 92,
+    "goals": 5,
+    "international": null
+  },
+  "frankfurt-nnamdi-collins": {
+    "apps": 91,
+    "goals": 2,
+    "international": null
+  },
+  "frankfurt-oscar-hojlund": {
+    "apps": 72,
+    "goals": 2,
+    "international": null
+  },
+  "frankfurt-fares-chaibi": {
+    "apps": 182,
+    "goals": 19,
+    "international": null
+  },
+  "frankfurt-raphael-onyedika": {
+    "apps": 278,
+    "goals": 17,
+    "international": {
+      "apps": 27,
+      "goals": 3
+    }
+  },
+  "frankfurt-younes-ebnoutalib": {
+    "apps": 64,
+    "goals": 26,
+    "international": null
+  },
+  "frankfurt-malik-pimpong": {
+    "apps": 4,
+    "goals": 1,
+    "international": null
+  },
+  "frankfurt-jessic-ngankam": {
+    "apps": 131,
+    "goals": 26,
+    "international": null
+  },
+  "monchengladbach-daniel-batz": {
+    "apps": 335,
+    "goals": 0,
+    "international": null
+  },
+  "monchengladbach-fabio-chiarodia": {
+    "apps": 80,
+    "goals": 1,
+    "international": null
+  },
+  "monchengladbach-kevin-diks": {
+    "apps": 372,
+    "goals": 39,
+    "international": {
+      "apps": 16,
+      "goals": 3
+    }
+  },
+  "monchengladbach-daiki-hashioka": {
+    "apps": 250,
+    "goals": 9,
+    "international": {
+      "apps": 12,
+      "goals": 0
+    }
+  },
+  "monchengladbach-kevin-stoger": {
+    "apps": 394,
+    "goals": 35,
+    "international": null
+  },
+  "monchengladbach-enzo-leopold": {
+    "apps": 168,
+    "goals": 11,
+    "international": null
+  },
+  "monchengladbach-franck-honorat": {
+    "apps": 402,
+    "goals": 56,
+    "international": null
+  },
+  "monchengladbach-jens-castrop": {
+    "apps": 153,
+    "goals": 13,
+    "international": null
+  },
+  "monchengladbach-nicolas-kuhn": {
+    "apps": 254,
+    "goals": 46,
+    "international": null
+  },
+  "monchengladbach-robin-hack": {
+    "apps": 245,
+    "goals": 51,
+    "international": null
+  },
+  "monchengladbach-wael-mohya": {
+    "apps": 29,
+    "goals": 5,
+    "international": null
+  },
+  "monchengladbach-zento-uno": {
+    "apps": 97,
+    "goals": 6,
+    "international": null
+  },
+  "monchengladbach-isac-lidberg": {
+    "apps": 281,
+    "goals": 88,
+    "international": null
+  },
+  "bremen-markus-kolke": {
+    "apps": 461,
+    "goals": 0,
+    "international": null
+  },
+  "bremen-amos-pieper": {
+    "apps": 227,
+    "goals": 4,
+    "international": null
+  },
+  "bremen-mick-schmetgens": {
+    "apps": 23,
+    "goals": 0,
+    "international": null
+  },
+  "bremen-jens-stage": {
+    "apps": 332,
+    "goals": 59,
+    "international": null
+  },
+  "bremen-ludovit-reis": {
+    "apps": 269,
+    "goals": 25,
+    "international": null
+  },
+  "bremen-eren-dinkci": {
+    "apps": 153,
+    "goals": 27,
+    "international": null
+  },
+  "bremen-dariusz-stalmach": {
+    "apps": 90,
+    "goals": 6,
+    "international": null
+  },
+  "bremen-skelly-alvero": {
+    "apps": 94,
+    "goals": 6,
+    "international": null
+  },
+  "bremen-youri-regeer": {
+    "apps": 223,
+    "goals": 10,
+    "international": null
+  },
+  "bremen-justin-njinmah": {
+    "apps": 171,
+    "goals": 50,
+    "international": null
+  },
+  "bremen-marco-grull": {
+    "apps": 290,
+    "goals": 87,
+    "international": {
+      "apps": 10,
+      "goals": 0
+    }
+  },
+  "bremen-kenny-quetant": {
+    "apps": 16,
+    "goals": 1,
+    "international": null
+  },
+  "hasan-kurucay": {
+    "apps": 265,
+    "goals": 19,
+    "international": null
+  },
+  "timo-becker": {
+    "apps": 281,
+    "goals": 19,
+    "international": null
+  },
+  "tomas-kalas": {
+    "apps": 418,
+    "goals": 6,
+    "international": {
+      "apps": 31,
+      "goals": 2
+    }
+  },
+  "anton-donkor": {
+    "apps": 236,
+    "goals": 16,
+    "international": null
+  },
+  "vitalie-becker": {
+    "apps": 48,
+    "goals": 3,
+    "international": null
+  },
+  "mertcan-ayhan": {
+    "apps": 37,
+    "goals": 0,
+    "international": null
+  },
+  "ron-schallenberg": {
+    "apps": 291,
+    "goals": 20,
+    "international": null
+  },
+  "satoshi-tanaka": {
+    "apps": 216,
+    "goals": 11,
+    "international": null
+  },
+  "janik-bachmann": {
+    "apps": 309,
+    "goals": 23,
+    "international": null
+  },
+  "soufiane-el-faouzi": {
+    "apps": 148,
+    "goals": 13,
+    "international": null
+  },
+  "adil-aouchiche": {
+    "apps": 193,
+    "goals": 14,
+    "international": null
+  },
+  "junior-dina-ebimbe": {
+    "apps": 216,
+    "goals": 26,
+    "international": null
+  },
+  "max-gruger": {
+    "apps": 39,
+    "goals": 1,
+    "international": null
+  },
+  "emil-hojlund": {
+    "apps": 19,
+    "goals": 0,
+    "international": null
+  },
+  "kenan-karaman": {
+    "apps": 363,
+    "goals": 84,
+    "international": {
+      "apps": 31,
+      "goals": 6
+    }
+  },
+  "junior-adamu": {
+    "apps": 235,
+    "goals": 67,
+    "international": {
+      "apps": 11,
+      "goals": 1
+    }
+  },
+  "zaid-tchibara": {
+    "apps": 15,
+    "goals": 1,
+    "international": null
+  },
+  "milan-pietro-terracciano": {
+    "apps": 310,
+    "goals": 0,
+    "international": null
+  },
+  "milan-davide-bartesaghi": {
+    "apps": 91,
+    "goals": 3,
+    "international": null
+  },
+  "milan-sankhoun-diawara": {
+    "apps": 59,
+    "goals": 2,
+    "international": null
+  },
+  "milan-matteo-gabbia": {
+    "apps": 189,
+    "goals": 7,
+    "international": null
+  },
+  "milan-alphadjo-cisse": {
+    "apps": 43,
+    "goals": 16,
+    "international": null
+  },
+  "milan-christian-comotto": {
+    "apps": 35,
+    "goals": 0,
+    "international": null
+  },
+  "milan-francesco-camarda": {
+    "apps": 66,
+    "goals": 8,
+    "international": null
+  },
+  "milan-ivan-provedel": {
+    "apps": 388,
+    "goals": 2,
+    "international": null
+  },
+  "milan-petar-sucic": {
+    "apps": 185,
+    "goals": 17,
+    "international": {
+      "apps": 27,
+      "goals": 3
+    }
+  },
+  "milan-andy-diouf": {
+    "apps": 176,
+    "goals": 9,
+    "international": null
+  },
+  "milan-ange-yoan-bonny": {
+    "apps": 189,
+    "goals": 26,
+    "international": null
+  },
+  "milan-pio-esposito": {
+    "apps": 147,
+    "goals": 42,
+    "international": {
+      "apps": 15,
+      "goals": 10
+    }
+  },
+  "timothy-weah": {
+    "apps": 281,
+    "goals": 29,
+    "international": {
+      "apps": 53,
+      "goals": 7
+    }
+  },
+  "ulisses-garcia": {
+    "apps": 279,
+    "goals": 15,
+    "international": {
+      "apps": 11,
+      "goals": 0
+    }
+  },
+  "tochukwu-nnadi": {
+    "apps": 132,
+    "goals": 2,
+    "international": null
+  },
+  "himad-abdelli": {
+    "apps": 259,
+    "goals": 33,
+    "international": null
+  },
+  "nouhoum-kamissoko": {
+    "apps": 37,
+    "goals": 1,
+    "international": null
+  },
+  "neal-maupay": {
+    "apps": 441,
+    "goals": 119,
+    "international": null
+  },
+  "faris-moumbagna": {
+    "apps": 184,
+    "goals": 52,
+    "international": null
+  },
+  "alexi-koum": {
+    "apps": 1,
+    "goals": 0,
+    "international": null
+  },
+  "nicolas-lemaitre": {
+    "apps": 210,
+    "goals": 0,
+    "international": null
+  },
+  "anthony-rouault": {
+    "apps": 155,
+    "goals": 8,
+    "international": null
+  },
+  "mahdi-camara": {
+    "apps": 115,
+    "goals": 15,
+    "international": null
+  },
+  "henrick-do-marcolino": {
+    "apps": 47,
+    "goals": 9,
+    "international": null
+  },
+  "arnaud-nordin": {
+    "apps": 325,
+    "goals": 54,
+    "international": null
+  },
+  "berke-ozer": {
+    "apps": 199,
+    "goals": 0,
+    "international": null
+  },
+  "romain-perraud": {
+    "apps": 273,
+    "goals": 17,
+    "international": null
+  },
+  "tiago-santos": {
+    "apps": 124,
+    "goals": 5,
+    "international": null
+  },
+  "calvin-verdonk": {
+    "apps": 279,
+    "goals": 10,
+    "international": {
+      "apps": 20,
+      "goals": 0
+    }
+  },
+  "isaac-cossier": {
+    "apps": 48,
+    "goals": 2,
+    "international": null
+  },
+  "maxima-goffi": {
+    "apps": 28,
+    "goals": 1,
+    "international": null
+  },
+  "hakon-haraldsson": {
+    "apps": 197,
+    "goals": 32,
+    "international": {
+      "apps": 37,
+      "goals": 3
+    }
+  },
+  "osame-sahraoui": {
+    "apps": 220,
+    "goals": 28,
+    "international": null
+  },
+  "ngal-ayel-mukau": {
+    "apps": 129,
+    "goals": 4,
+    "international": {
+      "apps": 20,
+      "goals": 0
+    }
+  },
+  "basar-onal": {
+    "apps": 159,
+    "goals": 29,
+    "international": null
+  },
+  "dilane-bakwa": {
+    "apps": 171,
+    "goals": 18,
+    "international": null
+  },
+  "gaetan-perrin": {
+    "apps": 331,
+    "goals": 61,
+    "international": null
+  },
+  "hamza-igamane": {
+    "apps": 125,
+    "goals": 41,
+    "international": {
+      "apps": 10,
+      "goals": 2
+    }
+  },
+  "soriba-diaoune": {
+    "apps": 53,
+    "goals": 12,
+    "international": null
+  },
+  "justin-bengui": {
+    "apps": 43,
+    "goals": 0,
+    "international": null
+  },
+  "lassine-diarra": {
+    "apps": 34,
+    "goals": 0,
+    "international": null
+  },
+  "zachary-athekame": {
+    "apps": 138,
+    "goals": 7,
+    "international": null
+  },
+  "felix-bacher": {
+    "apps": 212,
+    "goals": 8,
+    "international": null
+  },
+  "ruben-kluivert": {
+    "apps": 152,
+    "goals": 5,
+    "international": null
+  },
+  "clinton-mata": {
+    "apps": 507,
+    "goals": 8,
+    "international": {
+      "apps": 18,
+      "goals": 0
+    }
+  },
+  "steeve-kango": {
+    "apps": 61,
+    "goals": 1,
+    "international": null
+  },
+  "mads-bidstrup": {
+    "apps": 192,
+    "goals": 4,
+    "international": null
+  },
+  "khalis-merah": {
+    "apps": 51,
+    "goals": 2,
+    "international": null
+  },
+  "tyler-morton": {
+    "apps": 158,
+    "goals": 6,
+    "international": null
+  },
+  "noah-nartey": {
+    "apps": 99,
+    "goals": 16,
+    "international": null
+  },
+  "ernest-nuamah": {
+    "apps": 127,
+    "goals": 34,
+    "international": {
+      "apps": 24,
+      "goals": 5
+    }
+  },
+  "julien-duranville": {
+    "apps": 72,
+    "goals": 5,
+    "international": null
+  },
+  "adil-hamdani": {
+    "apps": 21,
+    "goals": 4,
+    "international": null
+  },
+  "remi-himbert": {
+    "apps": 28,
+    "goals": 7,
+    "international": null
+  },
+  "guillaume-restes": {
+    "apps": 137,
+    "goals": 0,
+    "international": {
+      "apps": 38,
+      "goals": 0
+    }
+  },
+  "rasmus-nicolaisen": {
+    "apps": 224,
+    "goals": 14,
+    "international": null
+  },
+  "david-odogu": {
+    "apps": 9,
+    "goals": 0,
+    "international": null
+  },
+  "niko-sigur": {
+    "apps": 131,
+    "goals": 5,
+    "international": {
+      "apps": 27,
+      "goals": 2
+    }
+  },
+  "niklas-schmidt": {
+    "apps": 224,
+    "goals": 23,
+    "international": null
+  },
+  "mathis-amougou": {
+    "apps": 61,
+    "goals": 3,
+    "international": null
+  },
+  "casper-tengstedt": {
+    "apps": 166,
+    "goals": 55,
+    "international": null
+  },
+  "ilyas-azizi": {
+    "apps": 10,
+    "goals": 2,
+    "international": null
+  },
+  "yehvann-diouf": {
+    "apps": 228,
+    "goals": 0,
+    "international": null
+  },
+  "mohamed-abdelmonem": {
+    "apps": 193,
+    "goals": 14,
+    "international": {
+      "apps": 38,
+      "goals": 3
+    }
+  },
+  "niels-nkounkou": {
+    "apps": 200,
+    "goals": 13,
+    "international": null
+  },
+  "youssouf-ndayishimiye": {
+    "apps": 180,
+    "goals": 16,
+    "international": {
+      "apps": 30,
+      "goals": 1
+    }
+  },
+  "hamza-koutoune": {
+    "apps": 12,
+    "goals": 0,
+    "international": null
+  },
+  "hicham-boudaoui": {
+    "apps": 253,
+    "goals": 15,
+    "international": {
+      "apps": 37,
+      "goals": 0
+    }
+  },
+  "laurent-abergel": {
+    "apps": 421,
+    "goals": 14,
+    "international": null
+  },
+  "issiaga-camara": {
+    "apps": 7,
+    "goals": 0,
+    "international": null
+  },
+  "nathan-ngoumou": {
+    "apps": 177,
+    "goals": 28,
+    "international": null
+  },
+  "alidu-seidu": {
+    "apps": 151,
+    "goals": 0,
+    "international": {
+      "apps": 25,
+      "goals": 1
+    }
+  },
+  "salis-abdul-samed": {
+    "apps": 163,
+    "goals": 2,
+    "international": {
+      "apps": 22,
+      "goals": 0
+    }
+  },
+  "sofiane-diop": {
+    "apps": 274,
+    "goals": 40,
+    "international": null
+  },
+  "elye-wahi": {
+    "apps": 208,
+    "goals": 69,
+    "international": null
+  },
+  "isak-jansson": {
+    "apps": 216,
+    "goals": 23,
+    "international": null
+  },
+  "melvin-zinga": {
+    "apps": 43,
+    "goals": 0,
+    "international": null
+  },
+  "oumar-pona": {
+    "apps": 44,
+    "goals": 0,
+    "international": null
+  },
+  "carlens-arcus": {
+    "apps": 338,
+    "goals": 6,
+    "international": {
+      "apps": 62,
+      "goals": 1
+    }
+  },
+  "jordan-lefort": {
+    "apps": 299,
+    "goals": 4,
+    "international": null
+  },
+  "anthony-bermont": {
+    "apps": 71,
+    "goals": 8,
+    "international": null
+  },
+  "jim-allevinah": {
+    "apps": 291,
+    "goals": 41,
+    "international": {
+      "apps": 36,
+      "goals": 10
+    }
+  },
+  "philipp-kohn": {
+    "apps": 202,
+    "goals": 0,
+    "international": null
+  },
+  "christian-mawissa": {
+    "apps": 96,
+    "goals": 2,
+    "international": null
+  },
+  "flavio-nazinho": {
+    "apps": 144,
+    "goals": 10,
+    "international": null
+  },
+  "lamine-camara": {
+    "apps": 144,
+    "goals": 11,
+    "international": {
+      "apps": 52,
+      "goals": 7
+    }
+  },
+  "pape-cabral": {
+    "apps": 7,
+    "goals": 0,
+    "international": null
+  },
+  "mathys-detourbet": {
+    "apps": 77,
+    "goals": 12,
+    "international": null
+  },
+  "mika-biereth": {
+    "apps": 142,
+    "goals": 51,
+    "international": null
+  },
+  "paris-brunner": {
+    "apps": 45,
+    "goals": 13,
+    "international": null
+  },
+  "gleison-bremer": {
+    "apps": 283,
+    "goals": 29,
+    "international": null
+  },
+  "andrea-cambiaso": {
+    "apps": 282,
+    "goals": 11,
+    "international": {
+      "apps": 19,
+      "goals": 3
+    }
+  },
+  "edon-zhegrova": {
+    "apps": 246,
+    "goals": 44,
+    "international": {
+      "apps": 51,
+      "goals": 6
+    }
+  },
+  "city-a-oscar-zambrano": {
+    "apps": 73,
+    "goals": 3,
+    "international": null
+  },
+  "city-a-elliot-stroud": {
+    "apps": 174,
+    "goals": 40,
+    "international": null
+  },
+  "city-a-darko-gyabi": {
+    "apps": 91,
+    "goals": 3,
+    "international": null
+  },
+  "city-a-matt-crooks": {
+    "apps": 432,
+    "goals": 77,
+    "international": null
+  },
+  "city-a-kieran-dowell": {
+    "apps": 244,
+    "goals": 40,
+    "international": null
+  },
+  "city-a-regan-slater": {
+    "apps": 298,
+    "goals": 15,
+    "international": null
+  },
+  "city-a-lucas-gourna-douath": {
+    "apps": 199,
+    "goals": 4,
+    "international": null
+  },
+  "city-a-christos-mouzakitis": {
+    "apps": 97,
+    "goals": 3,
+    "international": null
+  },
+  "city-a-tim-iroegbunam": {
+    "apps": 116,
+    "goals": 3,
+    "international": null
+  },
+  "city-a-sorba-thomas": {
+    "apps": 326,
+    "goals": 27,
+    "international": {
+      "apps": 32,
+      "goals": 3
+    }
+  },
+  "city-a-mohamed-belloumi": {
+    "apps": 122,
+    "goals": 19,
+    "international": null
+  },
+  "city-a-joe-gelhardt": {
+    "apps": 169,
+    "goals": 30,
+    "international": null
+  },
+  "city-a-ilyas-ansah": {
+    "apps": 121,
+    "goals": 24,
+    "international": null
+  },
+  "city-a-robinio-vaz": {
+    "apps": 54,
+    "goals": 11,
+    "international": null
+  },
+  "city-a-mohamed-ali-cho": {
+    "apps": 195,
+    "goals": 19,
+    "international": null
+  },
+  "a-diatta": {
+    "apps": 63,
+    "goals": 6,
+    "international": null
+  },
+  "christantus-uche": {
+    "apps": 119,
+    "goals": 7,
+    "international": null
+  },
+  "zico": {
+    "apps": 700,
+    "goals": 469,
+    "international": null
+  },
+  "david-ayala": {
+    "apps": 126,
+    "goals": 4,
+    "international": null
+  },
+  "gonzalo-lujan": {
+    "apps": 106,
+    "goals": 0,
+    "international": null
+  },
+  "orlando-gill": {
+    "apps": 66,
+    "goals": 0,
+    "international": null
+  },
+  "timothy-chandler": {
+    "apps": 370,
+    "goals": 26,
+    "international": null
+  },
+  "yannick-bright": {
+    "apps": 34,
+    "goals": 1,
+    "international": null
+  },
+  "benjamin-fredrick": {
+    "apps": 9,
+    "goals": 0,
+    "international": null
+  },
+  "gabri-valero": {
+    "apps": 5,
+    "goals": 0,
+    "international": null
+  },
+  "sergio": {
+    "apps": 45,
+    "goals": 1,
+    "international": null
+  },
+  "esquivel": {
+    "apps": 30,
+    "goals": 0,
+    "international": null
+  },
+  "adrien-thomasson": {
+    "apps": 482,
+    "goals": 76,
+    "international": null
+  },
+  "santiago-hidalgo": {
+    "apps": 74,
+    "goals": 8,
+    "international": null
+  },
+  "matthis-abline": {
+    "apps": 172,
+    "goals": 41,
+    "international": null
+  },
+  "city-a-abdulkadir-omur": {
+    "apps": 284,
+    "goals": 25,
+    "international": null
+  },
+  "alex-morgan": {
+    "apps": 215,
+    "goals": 94,
+    "international": {
+      "apps": 224,
+      "goals": 123,
+      "coverage": "Independently checked: 224 caps / 123 goals (FIFA, U.S. Soccer)."
+    }
+  },
+  "asisat-oshoala": {
+    "apps": 268,
+    "goals": 175,
+    "international": null
+  },
+  "jenni-hermoso": {
+    "apps": 627,
+    "goals": 349,
+    "international": {
+      "apps": 129,
+      "goals": 59,
+      "assists": 23,
+      "coverage": "Wikipedia 2026 total row; RFEF independently stated 124 caps / 57 goals on 2 December 2025. The 5-cap / 2-goal difference is unreconciled."
+    }
+  },
+  "lindsey-horan": {
+    "apps": 311,
+    "goals": 124,
+    "international": {
+      "apps": 183,
+      "goals": 40,
+      "coverage": "Independently checked: 183 caps / 40 goals (U.S. Soccer, Lindsey Heaps)."
+    }
+  },
+  "amandine-henry": {
+    "apps": 452,
+    "goals": 112,
+    "international": {
+      "apps": 109,
+      "goals": 14,
+      "coverage": "Independently checked: 109 caps / 14 goals (FIFA, BBC, Reuters; corrected from the Wikipedia 92 / 13 row)."
+    }
+  },
+  "pele": {
+    "apps": 647,
+    "goals": 606,
+    "international": {
+      "apps": 92,
+      "goals": 77,
+      "coverage": "Senior national-team totals from the infobox row: Brazil (1957–1971)."
+    }
+  },
+  "ferenc-puskas": {
+    "apps": 659,
+    "goals": 670,
+    "international": {
+      "apps": 85,
+      "goals": 84,
+      "coverage": "Senior national-team totals from the infobox row: Hungary (1945–1956)."
+    }
+  },
+  "mia-hamm": {
+    "apps": 49,
+    "goals": 28,
+    "international": {
+      "apps": 276,
+      "goals": 158,
+      "coverage": "Senior national-team totals from the infobox row: United States (1987–2004)."
+    }
+  },
+  "hope-solo": {
+    "apps": 134,
+    "goals": 0,
+    "international": {
+      "apps": 202,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the infobox row: United States (2000–2016)."
+    }
+  },
+  "gheorghe-hagi": {
+    "apps": 516,
+    "goals": 237,
+    "international": {
+      "apps": 124,
+      "goals": 35,
+      "coverage": "Senior national-team totals from the infobox row: Romania (1983–2000)."
+    }
+  },
+  "birgit-prinz": {
+    "apps": 282,
+    "goals": 282,
+    "international": {
+      "apps": 214,
+      "goals": 128,
+      "coverage": "Senior national-team totals from the infobox row: Germany (1994–2011)."
+    }
+  },
+  "amine-sbai": {
+    "apps": 157,
+    "goals": 30,
+    "international": {
+      "apps": 3,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the infobox row: Morocco (2026–)."
+    }
+  },
+  "christ-tape": {
+    "apps": 58,
+    "goals": 3,
+    "international": {
+      "apps": 1,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the infobox row: Ivory Coast (2026–)."
+    }
+  },
+  "daniel-pinter": {
+    "apps": 21,
+    "goals": 10,
+    "international": null
+  },
+  "david-hamansenya": {
+    "apps": 3,
+    "goals": null,
+    "international": {
+      "apps": 2,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the infobox row: Zambia (2025–)."
+    }
+  },
+  "fricio-caicedo": {
+    "apps": 5,
+    "goals": null,
+    "international": {
+      "apps": 2,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the infobox row: Ecuador (2026–)."
+    }
+  },
+  "german-berterame": {
+    "apps": 238,
+    "goals": 91,
+    "international": {
+      "apps": 11,
+      "goals": 2,
+      "coverage": "Senior national-team totals from the infobox row: Mexico (2024–)."
+    }
+  },
+  "israel-boatwright": {
+    "apps": 29,
+    "goals": 2,
+    "international": null
+  },
+  "julian-ryerson": {
+    "apps": 255,
+    "goals": 16,
+    "international": {
+      "apps": 52,
+      "goals": 1,
+      "coverage": "Senior national-team totals from the infobox row: Norway (2020–)."
+    }
+  },
+  "mateo-silvetti": {
+    "apps": 54,
+    "goals": 11,
+    "international": null
+  },
+  "paul-erevbenagie": {
+    "apps": 23,
+    "goals": 4,
+    "international": null
+  },
+  "preston-plambeck": {
+    "apps": 31,
+    "goals": 4,
+    "international": null
+  },
+  "santiago-morales": {
+    "apps": 46,
+    "goals": 6,
+    "international": null
+  },
+  "sean-dulic": {
+    "apps": 62,
+    "goals": 3,
+    "international": null
+  },
+  "teddy-boulhendi": {
+    "apps": 54,
+    "goals": null,
+    "international": null
+  },
+  "tyler-hall": {
+    "apps": 46,
+    "goals": 2,
+    "international": null
+  },
+  "jake-bidwell": {
+    "apps": 538,
+    "goals": 11,
+    "international": null
+  },
+  "braiden-graham": {
+    "apps": 10,
+    "goals": 1,
+    "international": null
+  },
+  "dermot-mee": {
+    "apps": 17,
+    "goals": null,
+    "international": null
+  },
+  "bisiwu": {
+    "apps": 45,
+    "goals": 2,
+    "international": null
+  },
+  "guillem-victor": {
+    "apps": 24,
+    "goals": null,
+    "international": null
+  },
+  "mestre": {
+    "apps": 28,
+    "goals": null,
+    "international": null
+  },
+  "javi-navarro": {
+    "apps": 6,
+    "goals": null,
+    "international": null
+  },
+  "ibra": {
+    "apps": 85,
+    "goals": 7,
+    "international": null
+  },
+  "adam-arvelo": {
+    "apps": 7,
+    "goals": null,
+    "international": null
+  },
+  "sergi-puig": {
+    "apps": 163,
+    "goals": null,
+    "international": null
+  },
+  "stuttgart-dominik-nothnagel": {
+    "apps": 354,
+    "goals": 17,
+    "international": null
+  },
+  "lukas-petersson": {
+    "apps": 64,
+    "goals": null,
+    "international": null
+  },
+  "luis-engelns": {
+    "apps": 53,
+    "goals": 6,
+    "international": null
+  },
+  "cajetan-lenz": {
+    "apps": 33,
+    "goals": 2,
+    "international": null
+  },
+  "frankfurt-jeremiaha-maluze": {
+    "apps": 84,
+    "goals": 11,
+    "international": null
+  },
+  "monchengladbach-iaia-manco-danfa": {
+    "apps": 18,
+    "goals": 6,
+    "international": null
+  },
+  "bremen-ramiz-hamouda": {
+    "apps": 43,
+    "goals": null,
+    "international": null
+  },
+  "kelyann-bezahaf": {
+    "apps": 26,
+    "goals": 1,
+    "international": null
+  },
+  "mathys-niflore": {
+    "apps": 40,
+    "goals": null,
+    "international": null
+  },
+  "alexis-vossah": {
+    "apps": 27,
+    "goals": 1,
+    "international": null
+  },
+  "abu-francis": {
+    "apps": 145,
+    "goals": 10,
+    "international": {
+      "apps": 6,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the infobox row: Ghana (2024–)."
+    }
+  },
+  "rafik-messali": {
+    "apps": 53,
+    "goals": null,
+    "international": null
+  },
+  "sion-oppong": {
+    "apps": 29,
+    "goals": 6,
+    "international": null
+  },
+  "joseph-kalulu": {
+    "apps": 92,
+    "goals": 2,
+    "international": null
+  },
+  "emmanuel-biumla": {
+    "apps": 56,
+    "goals": 4,
+    "international": null
+  },
+  "lilian-raolisoa": {
+    "apps": 158,
+    "goals": 5,
+    "international": null
+  },
+  "louis-mouton": {
+    "apps": 130,
+    "goals": 8,
+    "international": null
+  },
+  "yassin-belkhdim": {
+    "apps": 131,
+    "goals": 8,
+    "international": null
+  },
+  "marius-louer": {
+    "apps": 38,
+    "goals": null,
+    "international": null
+  },
+  "usman-simbakoli": {
+    "apps": 126,
+    "goals": 51,
+    "international": null
+  },
+  "prosper-peter": {
+    "apps": 53,
+    "goals": 15,
+    "international": null
+  },
+  "harouna-djibirin": {
+    "apps": 18,
+    "goals": 2,
+    "international": {
+      "apps": 1,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the infobox row: Cameroon (2026–)."
+    }
+  },
+  "carlos-tevez": {
+    "apps": 746,
+    "goals": 308,
+    "international": {
+      "apps": 76,
+      "goals": 13,
+      "coverage": "Senior national-team totals from the Wikipedia infobox (2004–2015)."
+    }
+  },
+  "formiga": {
+    "apps": 164,
+    "goals": 20,
+    "international": {
+      "apps": 206,
+      "goals": 29,
+      "coverage": "Senior national-team totals from the Wikipedia infobox (1995–2021)."
+    }
+  },
+  "cristiane": {
+    "apps": 229,
+    "goals": 138,
+    "international": {
+      "apps": 157,
+      "goals": 97,
+      "coverage": "Senior national-team totals from the Wikipedia infobox (2003–present)."
+    }
+  },
+  "sissi": {
+    "apps": 65,
+    "goals": 5,
+    "international": {
+      "apps": 47,
+      "goals": 33,
+      "coverage": "Senior national-team totals from the Wikipedia infobox (1988–2000)."
+    }
+  },
+  "sami-al-jaber": {
+    "apps": 274,
+    "goals": 101,
+    "international": {
+      "apps": 156,
+      "goals": 46,
+      "coverage": "Senior national-team totals from the Wikipedia infobox (1992–2006)."
+    }
+  },
+  "carli-lloyd": {
+    "apps": 132,
+    "goals": 47,
+    "international": {
+      "apps": 316,
+      "goals": 134,
+      "coverage": "Senior national-team totals from the Wikipedia infobox."
+    }
+  },
+  "nadine-angerer": {
+    "apps": 295,
+    "goals": 0,
+    "international": {
+      "apps": 146,
+      "goals": 0,
+      "coverage": "Senior national-team totals from the Wikipedia infobox."
+    }
+  },
+  "alexandra-popp": {
+    "apps": 299,
+    "goals": 143,
+    "international": {
+      "apps": 145,
+      "goals": 67,
+      "coverage": "Senior national-team totals from the Wikipedia infobox."
+    }
+  },
+  "ismail-diallo": {
+    "apps": 74,
+    "goals": 4,
+    "international": null
+  },
+  "alexander-shaw": {
+    "apps": 6,
+    "goals": 1,
+    "international": null
+  },
+  "mael-gernigon": {
+    "apps": 2,
+    "goals": 0,
+    "international": null
+  },
+  "jayden-lienou": {
+    "apps": 0,
+    "goals": 0,
+    "international": null
+  },
+  "jaydan-kamason": {
+    "apps": 0,
+    "goals": 0,
+    "international": null
+  },
+  "illia-voloshyn": {
+    "apps": 0,
+    "goals": 0,
+    "international": null
+  },
+  "united-tynan-thompson": {
+    "apps": 0,
+    "goals": 0,
+    "international": null
   }
 }

@@ -5,6 +5,8 @@
  * Run: node scripts/build-experience-data.mjs
  */
 import fs from 'node:fs';
+import KNOWLEDGE from '../src/data/clubKnowledge.json' with { type: 'json' };
+import HERITAGE from '../src/data/clubHeritage.json' with { type: 'json' };
 import path from 'node:path';
 
 const DATA = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
@@ -104,7 +106,7 @@ for (const [clubId, coverage] of Object.entries(SEASONS.clubs || {})) {
     return { id: player.id, name: player.name, nationality: player.nationality, role: player.role, spell, seasonStats };
   });
   const shard = {
-    club: { id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, stadium: club.stadium, honours: club.honours || [] },
+    club: { id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, stadium: club.stadium, honours: club.honours || [], heritageHonours: (HERITAGE.clubs?.[club.id]?.honours || []).map(([competition, type, count]) => ({ competition, type, count })), managers: KNOWLEDGE.clubs?.[club.id]?.managers || [], rivalries: HERITAGE.clubs?.[club.id]?.rivalries || [], notableSeasons: HERITAGE.clubs?.[club.id]?.notableSeasons || [] },
     seasons: coverage.seasons,
     players,
   };

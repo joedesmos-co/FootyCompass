@@ -1,16 +1,16 @@
 # Profile completeness
 
-Generated: 2026-12-08T21:47:43.381Z
+Generated: 2026-12-09T00:40:26.263Z
 
 ## Player profiles
 
-- Core records: **1617**
+- Core records: **1622**
 - Basic squad identities: **485**
-- Comprehensive profiles: **1257 / 1617**
-- Substantive but partial: **360**
-- All navigable records: **2102**
-- Missing statistics: **11**
-- Core missing portrait: **357**
+- Comprehensive profiles: **1266 / 1622**
+- Substantive but partial: **356**
+- All navigable records: **2107**
+- Missing statistics: **1**
+- Core missing portrait: **356**
 - Basic identities without a portrait: **485**
 - Core missing birth date/year: **0**
 - Basic identities missing birth date/year: **174**
@@ -18,16 +18,16 @@ Generated: 2026-12-08T21:47:43.381Z
 - Basic identities without a dated career: **485**
 - Basic identities with a statistics source: **141**
 - With official overlay: **843**
-- Core players with an attributed source biography: **1615**
-- Core players without a source biography: **2**
+- Core players with an attributed source biography: **1621**
+- Core players without a source biography: **1**
 
 ## Club profiles
 
-- Substantive club profiles: **690 / 1398**
-- Routed/indexable: **771**
+- Substantive club profiles: **690 / 1424**
+- Routed/indexable: **773**
 - With verified current squad: **60**
 - With fan guide: **177**
-- With curated legends: **101**
+- With curated legends: **106**
 - With league-season records: **423**
 - With recorded stadium: **889**
 
@@ -125,20 +125,24 @@ Generated: 2026-12-08T21:47:43.381Z
 
 | Player | Missing fields |
 |---|---|
+| Abdón Prats | portrait |
+| Aitor Ruibal | portrait |
+| Ephron Mason-Clark | portrait |
+| Fran Beltrán | portrait |
+| Javi Galán | portrait |
+| Jefté Betancor | portrait |
+| Santi Comesaña | portrait |
 | A. Campos | portrait, honours |
 | A. Moleiro | portrait, honours |
 | Aarón Escandell | portrait, honours |
-| Abdón Prats | portrait, honours |
 | Abdoulaye Faye | portrait, honours |
 | Abdul Mumin | portrait, honours |
 | Aitor Fraga | portrait, honours |
-| Aitor Ruibal | portrait, honours |
 | Alberto Risco | portrait, honours |
 | Aleix Febas | portrait, honours |
 | Alex Marchal | portrait, honours |
 | Álex Millán | portrait, honours |
 | Alex Sala | portrait, honours |
-| Alexandra Popp | statistics, officialOverlay |
 | Álvaro Núñez | portrait, honours |
 | Alysson | portrait, honours |
 | Andres Rodriguez | portrait, honours |
@@ -156,7 +160,6 @@ Generated: 2026-12-08T21:47:43.381Z
 | Calatayud | portrait, honours |
 | Camello | portrait, honours |
 | Carl Rushworth | portrait, honours |
-| Carli Lloyd | statistics, officialOverlay |
 | Carlos Romero | portrait, honours |
 | Carmona | portrait, honours |
 | Charly Alcaraz | portrait, honours |
@@ -174,11 +177,9 @@ Generated: 2026-12-08T21:47:43.381Z
 | Edu Expósito | portrait, honours |
 | Elias | portrait, honours |
 | Enzo Loiodice | portrait, honours |
-| Ephron Mason-Clark | portrait, honours |
 | F. Bernal | portrait, honours |
 | Félix Correia | portrait, honours |
 | Filip Ugrinic | portrait, honours |
-| Fran Beltrán | portrait, honours |
 | Fran García | portrait, honours |
 | Francho Serrano | portrait, honours |
 | Fuentes | portrait, honours |
@@ -200,11 +201,10 @@ Generated: 2026-12-08T21:47:43.381Z
 | Izan | portrait, honours |
 | J. Boñar | portrait, honours |
 | Jacobo Glez. | portrait, honours |
-| Javi Galán | portrait, honours |
 | Javi Puado | portrait, honours |
 | Jean-Mattéo Bahoya | portrait, honours |
-| Jefté Betancor | portrait, honours |
 | Jofre Carreras | portrait, honours |
+| Johan Manzambi | portrait, honours |
 
 ## Club backlog
 
@@ -220,6 +220,8 @@ Generated: 2026-12-08T21:47:43.381Z
 | Troyes | 5 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Clermont | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Dijon | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| FC Gold Pride | 4 | Women's Professional Soccer | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Paris Saint-Germain Féminine | 4 | Première Ligue | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Ponferradina | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | SC Paderborn | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Valladolid | 4 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -234,6 +236,7 @@ Generated: 2026-12-08T21:47:43.381Z
 | Qatar SC | 3 | Qatar Stars League | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | RSCA Futures | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Sabadell | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
+| Santos Women | 3 | — | league, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Seattle Sounders Women | 3 | USL W-League | city, honours, squad, legends, manager, guide, seasonRecords |
 | Sochaux | 3 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | 1. FC Heidenheim | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -262,7 +265,6 @@ Generated: 2026-12-08T21:47:43.381Z
 | Eintracht Braunschweig | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | Estoril | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Estudiantes | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
-| FC Gold Pride | 2 | Women's Professional Soccer | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Horsens | 2 | — | league, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Ingolstadt | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Metalurh Donetsk | 2 | Premier League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
@@ -282,12 +284,10 @@ Generated: 2026-12-08T21:47:43.381Z
 | NAC | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Nancy | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | NEC | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| New Jersey Wildcats | 2 | USL W-League | city, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Novara | 2 | Serie D | route, city, honours, squad, legends, guide, stadiumPhoto |
 | Orléans | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Oviedo | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Paris Saint-Germain Féminine | 2 | Première Ligue | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Pau | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | Phoenix Rising | 2 | USL Championship | honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Pisa | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
-| RSC Internacional | 2 | — | route, league, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 
