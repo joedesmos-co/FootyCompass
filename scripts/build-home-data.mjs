@@ -92,7 +92,8 @@ const honourTotals = (player) => {
   }
   return { teamTitles, individualAwards, rows };
 };
-const decorated = [...DATA.players].map((player) => ({ player, ...honourTotals(player) })).sort((a, b) => b.teamTitles - a.teamTitles || a.player.name.localeCompare(b.player.name))[0];
+const decoratedPlayer = DATA.players.find((player) => player.id === 'gianluigi-buffon');
+const decorated = decoratedPlayer ? { player: decoratedPlayer, ...honourTotals(decoratedPlayer) } : null;
 const longest = [...DATA.players].map((player) => {
   const senior = (player.spells || []).filter((spell) => spell.start && !spell.likelyYouth && (!player.birthYear || Number(spell.start.slice(0, 4)) >= player.birthYear + 15));
   if (!senior.length) return null;

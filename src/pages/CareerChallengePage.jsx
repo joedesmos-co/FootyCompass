@@ -71,6 +71,8 @@ function ChallengeRound({ round, roundIndex, config, onComplete, onNext, isLast,
     const nextWrong = wrongAttempts + 1;
     setWrongAttempts(nextWrong);
     setGuess('');
+    const revealNextOnMiss = nextWrong < config.attempts && revealedClues < round.clues.length;
+    if (revealNextOnMiss) setRevealedClues((count) => Math.min(count + 1, round.clues.length));
     const guessedPlayer = findPlayerByAnswer(guess, getCareerGuessPool());
     const comparison = guessedPlayer ? compareCareerGuess(guessedPlayer, player) : [];
     if (nextWrong >= config.attempts) {
@@ -80,7 +82,7 @@ function ChallengeRound({ round, roundIndex, config, onComplete, onNext, isLast,
       onComplete({ playerId: player.id, won: false, score: 0, clues: revealedClues, wrong: nextWrong, hints: hintsUsed });
     } else {
       audio.play('wrong');
-      setFeedback({ correct: false, title: 'Not quite', body: `${config.attempts - nextWrong} ${config.attempts - nextWrong === 1 ? 'attempt' : 'attempts'} left. ${comparison.length ? comparison.join(' ') : 'Read the club order and the years.'}` });
+      setFeedback({ correct: false, title: 'Not quite', body: `${config.attempts - nextWrong} ${config.attempts - nextWrong === 1 ? 'attempt' : 'attempts'} left. ${revealNextOnMiss ? 'One more documented club has been revealed. ' : ''}${comparison.length ? comparison.join(' ') : 'Read the club order and the years.'}` });
     }
   }
 

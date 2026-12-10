@@ -209,15 +209,15 @@ export default function HomePage() {
         <div className="container">
           <div className={styles.sectionIntro}>
             <div><span className="eyebrow">Record book</span><h2>The record book.</h2></div>
-            <p>Three records from different dimensions: team titles in winning-squad rows, the longest documented career and the deepest club register.</p>
+            <p>Three records from different dimensions: honours kept separate, the longest documented career and the deepest club register.</p>
           </div>
           <div className={styles.recordGrid}>
             {decorated ? (
               <Link to={`/players/${decorated.id}`} className={styles.recordCard}>
                 <span className={styles.recordNumber}>01</span>
-                <span className={styles.recordLabel}>Most recorded team titles</span>
+                <span className={styles.recordLabel}>Honours, separated</span>
                 <strong>{decorated.name}</strong>
-                <p>{decorated.teamTitles} team title{decorated.teamTitles === 1 ? '' : 's'} in winning-squad rows and {decorated.individualAwards} individual award{decorated.individualAwards === 1 ? '' : 's'}. Individual awards are not added to the team total.</p>
+                <p>{decorated.name}: {decorated.teamTitles} team titles in winning-squad rows and {decorated.individualAwards} individual awards. They are different quantities and are never combined into one score.</p>
                 <span className={styles.recordLink}>Open profile →</span>
               </Link>
             ) : null}

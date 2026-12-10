@@ -1,26 +1,22 @@
 {
-  "generatedAt": "2026-12-10T11:22:04.188Z",
+  "generatedAt": "2026-12-10T13:33:14.023Z",
   "players": 1269,
   "rows": 11719,
   "tierRows": {
-    "team": 4196,
-    "individual": 5198,
+    "team": 3892,
+    "individual": 5370,
     "recognition": 390,
-    "other-team": 1934,
+    "other-team": 1708,
+    "youth-team": 343,
+    "record": 15,
     "nomination": 1
   },
-  "playerTeamTitleQuantity": 6606,
-  "playerIndividualAwardQuantity": 7818,
+  "playerTeamTitleQuantity": 6233,
+  "playerIndividualAwardQuantity": 8172,
   "managerTeamTitleQuantity": 208,
-  "managerIndividualAwardQuantity": 32,
-  "teamTitleQuantity": 6814,
-  "individualAwardQuantity": 7850,
+  "managerIndividualAwardQuantity": 38,
+  "teamTitleQuantity": 6441,
+  "individualAwardQuantity": 8210,
   "managerRows": 236,
-  "definitions": {
-    "row": "One competition/award record for one player.",
-    "tierRows": "Count of rows by tier; sums to total rows.",
-    "teamTitleQuantity": "Sum of count values on team rows; player and manager separated.",
-    "individualAwardQuantity": "Sum of count values on individual rows; nominations excluded.",
-    "managerRows": "Rows with capacity=manager; excluded from player totals."
-  }
+  "notes": "Record and youth-team rows are separate tiers and are not added to team/individual totals."
 }

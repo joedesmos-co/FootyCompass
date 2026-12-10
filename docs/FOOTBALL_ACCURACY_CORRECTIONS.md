@@ -9,7 +9,7 @@ The previous homepage “Most decorated in coverage” card used Zlatan Ibrahimo
 Correction:
 
 - The card now uses **recorded team titles in winning-squad rows**, with individual awards shown separately.
-- The current leader is **Gianluigi Buffon: 48 team titles, 56 individual awards**.
+- The card uses a fixed example, **Gianluigi Buffon: 28 team titles, 69 individual awards**, rather than a ranking.
 - The labels “Most decorated” and “Record to beat” were removed from production and Flair.
 - No ranking combines team trophies, individual awards, nominations or recognitions.
 
@@ -39,7 +39,7 @@ Verified against current Wikipedia infoboxes:
 | Club | Before | After |
 |---|---|---|
 | Al Hilal | King Fahd Sports City, 70,200 | **Kingdom Arena, 26,000** |
-| Inter Miami | 18,000 | **Chase Stadium, 26,700** |
+| Inter Miami | Chase Stadium, 18,000 | **Nu Stadium, 26,700; opened 4 April 2026** |
 | Palmeiras | Allianz Parque, 27,650 | **Nubank Parque, 43,713** |
 | Napoli | 76,000 | **54,732** |
 | Sevilla | 43,751 | **42,714** |
@@ -48,7 +48,7 @@ Verified against current Wikipedia infoboxes:
 | Al Nassr | KSU Stadium | **Al-Awwal Park, 25,000** |
 | LA Galaxy | 30,510 | **Dignity Health Sports Park, 27,000** |
 
-The Al Hilal stadium photograph was replaced with a CC0 Kingdom Arena image.
+The Al Hilal stadium photograph was replaced with a CC0 Kingdom Arena image. Inter Miami’s photo was replaced with a CC0 Nu Stadium image, and Chase Stadium is recorded as the former venue.
 
 ## Stadium-name progress reconciliation
 

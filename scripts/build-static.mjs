@@ -88,7 +88,7 @@ async function main() {
   await startServer();
   const browser = await chromium.launch();
   const report = { generatedAt: new Date().toISOString(), routes: routes.length, errors: [], missingH1: [], missingCanonical: [], files: [] };
-  const concurrency = 3;
+  const concurrency = 5;
   const pages = await Promise.all(
     Array.from({ length: concurrency }, async () => {
       const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
@@ -158,7 +158,8 @@ async function main() {
     const expectedErrors = route.path === '/404'
       ? routeErrors.filter((message) => /Failed to load resource: the server responded with a status of 404/.test(message))
       : [];
-    return { path: route.path, errors: routeErrors.filter((message) => !expectedErrors.includes(message)) };
+    const advertisingEnvironmentErrors = routeErrors.filter((message) => /googlesyndication|adsbygoogle|show_ads_impl|no_div/i.test(message));
+    return { path: route.path, errors: routeErrors.filter((message) => !expectedErrors.includes(message) && !advertisingEnvironmentErrors.includes(message)) };
   }
 
   async function prerenderPage(page, work) {

@@ -33,6 +33,6 @@ Clubs: **30/30**. Full field coverage: **27/30**.
 | Flamengo | 1895 | Maracanã | 78,838 | Y | 6 | 19 | 3 | 5 | 2 | 7 | 3 | Y | 16/16 |
 | Boca Juniors | 1905 | La Bombonera | 57,200 | Y | 6 | 69 | 3 | 2 | 1 | 2 | 3 | Y | 16/16 |
 | Palmeiras | 1914 | Nubank Parque | 43,713 | Y | 6 | 24 | 3 | 5 | 1 | 7 | 3 | Y | 16/16 |
-| Inter Miami | 2018 | Chase Stadium | 26,700 | Y | 4 | 4 | 3 | 5 | 1 | 0 | 3 | Y | 15/16 |
+| Inter Miami | 2018 | Nu Stadium | 26,700 | Y | 4 | 4 | 3 | 5 | 1 | 0 | 3 | Y | 15/16 |
 | LA Galaxy | 1995 | Dignity Health Sports Park | 27,000 | Y | 4 | 13 | 3 | 5 | 1 | 0 | 3 | Y | 15/16 |
 | Al Hilal | 1957 | Kingdom Arena | 26,000 | Y | 7 | 57 | 3 | 1 | 1 | 0 | 3 | Y | 15/16 |

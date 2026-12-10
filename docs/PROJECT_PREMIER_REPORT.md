@@ -10,12 +10,12 @@ Status: public-beta release candidate. Website-only. No native app, PWA, fabrica
 ## 1. Football accuracy corrections
 
 - Removed the misleading homepage claim that Zlatan Ibrahimović had **198 honours**. The previous figure summed team titles, individual awards, nominations and recognitions.
-- Homepage record card now uses **recorded team titles in winning-squad rows**, with individual awards separate. Current leader: **Gianluigi Buffon — 48 team titles, 56 individual awards**.
+- Homepage record card now uses **recorded team titles in winning-squad rows**, with individual awards separate. Example: **Gianluigi Buffon — 28 team titles, 69 individual awards**.
 - Removed “most decorated” and “record to beat” framing from production and Flair.
 - Homepage Messi ticker now says **2026 MLS regular season**, matching the card scope.
 - Removed three stat-record rows misclassified as honours: David Villa’s scoring streak, Beth Mead’s all-time assists, Javier Hernández’s Mexico goals record.
 - Reconciled current honour rows to **11,719**: team 4,196; individual 5,198; other team 1,934; recognition 390; nomination 1.
-- Corrected venues/capacities: Al Hilal Kingdom Arena 26,000; Inter Miami 26,700; Palmeiras Nubank Parque 43,713; Napoli 54,732; Sevilla 42,714; Boca 57,200; Ajax 55,865; Al Nassr Al-Awwal Park 25,000; LA Galaxy 27,000.
+- Corrected venues/capacities: Al Hilal Kingdom Arena 26,000; Inter Miami Nu Stadium 26,700; Palmeiras Nubank Parque 43,713; Napoli 54,732; Sevilla 42,714; Boca 57,200; Ajax 55,865; Al Nassr Al-Awwal Park 25,000; LA Galaxy 27,000.
 - Replaced Al Hilal’s stadium photo with a CC0 Kingdom Arena image.
 - Stadium-name gap is **394**, unchanged from `ab7acd1e5`; the 466 figure was an earlier baseline.
 
@@ -110,7 +110,7 @@ Live checks:
 
 - Deployment marker `accb12bc`.
 - `ads.txt` HTTP 200, `text/plain`, exact entry.
-- Homepage shows **Buffon 48 team titles**, no 198 claim, and Messi’s **2026 All club competitions** scope consistently in static and hydrated HTML.
+- Homepage shows **Buffon 28 team titles and 69 individual awards**, no 198 claim, and Messi’s **2026 All club competitions** scope consistently in static and hydrated HTML.
 - Al Hilal, Inter Miami, Palmeiras, Napoli, Sevilla and Boca pages show the corrected venues.
 - Navigating homepage → privacy forced a full document load, removed the script and produced **zero advertising requests after navigation**.
 - Public player Lighthouse 100/1.1 s/0 CLS; Flair home 99/2.1 s/0 CLS.

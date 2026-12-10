@@ -14,6 +14,9 @@ const RETRIEVED_AT = new Date().toISOString().slice(0, 10);
 
 const CIVIL = /(time 100|time athlete|goodwill ambassador|order of|creu de sant|presidential medal|princess of asturias|laureus|bbc sports personality|sports illustrated|espn|forbes|hall of fame|globe soccer|golden foot|honorary|citizen of|freedom of the city|keys to the city|doctor honoris|honoris causa|star on the hollywood|sports illustrated sportsperson|bbc sports personality)/i;
 const NOMINATION = /(nomination|nominated|shortlist|finalist|runner[- ]up|second place|third place)/i;
+const RECORD = /^(one of|joint|longest|shortest|third[- ]|second[- ]|most |fewest |highest |youngest |oldest |only |record )/i;
+const YOUTH = /(under[- ]?\d{1,2}\b|u[- ]?\d{1,2}\b|youth|junior)/i;
+const SELECTION = /(squad of the season|team of the (year|tournament|season)|all[- ]star team|world team|greatest xi|hall of fame|best .*goalkeeper|goalkeeper of the year|player of the year|footballer of the year|pallone|premio|award|medal|trophy)/i;
 const INDIVIDUAL = /(ballon d'or|fifa world player|the best fifa|player of the (year|season|tournament|match|game)|footballer of the year|sportsman of the year|sportsperson of the year|athlete of the year|golden (boot|shoe|glove|ball)|top scorer|top goalscorer|pichichi|puskas|laureus|mvp|most valuable|best (player|goalkeeper|defender|midfielder|forward|young|xi)|team of the (tournament|year|season|the year)|all[- ]star|world (xi|11)|fifa fifpro|uefa (team|club footballer|men's player|women's player)|hall of fame|award|medal|order of|footballer of the year|goal of the|golden foot|dream team|playmaker|best xi|rookie|comeback|breakthrough|young player|player of the month|player of the round|top assist|assist provider|golden boy|talent|bola de (ouro|prata)|hammer of the year|guerin|all-time xi|supporter'?s? player|players'? player)/i;
 const NATIONAL = /(fifa world cup|uefa european championship|uefa euro|copa am[eé]rica|sudamericano|africa cup of nations|afcon|concacaf gold cup|ofc nations cup|afc asian cup|uefa nations league|confederations cup|olympic|pan american|south american championship|conmebol|women's world cup|world cup|pan american games)/i;
 const CONTINENTAL = /(uefa champions league|european cup|uefa europa league|uefa cup|cup winners' cup|uefa super cup|copa libertadores|copa sudamericana|recopa sudamericana|afc champions league|asian cup winners|african cup winners|afc cup|caf champions league|caf confederation|concacaf champions|leagues cup|copa mercosul|intertoto|fifa club world cup|intercontinental cup|conmebol libertadores|uefa women's cup|international women's club championship)/i;
@@ -52,15 +55,22 @@ function normaliseRow(player, row, fallbackSource) {
   if (!Number.isFinite(count) || count < 1) count = 1;
   const civil = CIVIL.test(competition);
   const nomination = NOMINATION.test(competition);
-  const individual = nomination || row.scope === 'individual' || civil || INDIVIDUAL.test(competition);
-  const scope = individual ? 'individual' : 'team-squad';
-  const type = individual ? 'individual' : classifyTeam(competition);
+  const record = RECORD.test(competition);
+  const youth = !record && YOUTH.test(competition);
+  const selection = !record && !youth && SELECTION.test(competition);
+  const individual = nomination || (!record && !youth) && (row.scope === 'individual' || civil || selection || INDIVIDUAL.test(competition));
+  const scope = record || individual ? 'individual' : 'team-squad';
+  const type = record ? 'record' : individual ? 'individual' : classifyTeam(competition);
   const domain = civil ? 'civil' : 'football';
-  const tier = nomination
-    ? 'nomination'
-    : scope === 'individual'
-      ? (domain === 'football' ? 'individual' : 'recognition')
-      : (type === 'other' ? 'other-team' : 'team');
+  const tier = record
+    ? 'record'
+    : youth
+      ? 'youth-team'
+      : nomination
+        ? 'nomination'
+        : scope === 'individual'
+          ? (domain === 'football' ? 'individual' : 'recognition')
+          : (type === 'other' ? 'other-team' : 'team');
   return {
     competition,
     count,

@@ -272,6 +272,7 @@ function ClubProfileView({ profile }) {
                         <div><dt>League</dt><dd>{league ? <Link to={`/leagues/${league.id}`}>{league.name}</Link> : club.leagueName || 'Not recorded'}</dd></div>
                         <div><dt>Stadium</dt><dd>{club.stadium || 'Not recorded'}</dd></div>
                         {club.capacity ? <div><dt>Capacity</dt><dd>{club.capacity.toLocaleString('en-GB')}</dd></div> : null}
+                        {club.formerStadiums?.length ? <div><dt>Former stadiums</dt><dd>{club.formerStadiums.map((venue) => `${venue.name} (${venue.years})`).join(' · ')}</dd></div> : null}
                         <div><dt>City</dt><dd>{club.city || 'Not recorded'}</dd></div>
                         <div><dt>Country</dt><dd>{club.country || 'Not recorded'}</dd></div>
                         {club.foundedYear ? <div><dt>Founded</dt><dd>{club.foundedYear}</dd></div> : null}

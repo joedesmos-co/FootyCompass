@@ -750,7 +750,7 @@ function buildClubQuestions(club, rng) {
 const LEVEL_TYPES = {
   beginner: ['club-player', 'position', 'country', 'club-stadium', 'club-founded'],
   intermediate: ['club-year', 'club-title', 'club-honour', 'club-manager', 'position', 'country'],
-  expert: ['club-rival', 'club-culture', 'club-title', 'club-honour', 'club-year', 'club-manager', 'club-stadium'],
+  expert: ['club-rival', 'club-culture', 'club-title', 'club-honour', 'club-year', 'club-manager'],
 };
 
 const LEVEL_LENGTH = { beginner: 5, intermediate: 7, expert: 10 };

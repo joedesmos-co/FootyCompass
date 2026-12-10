@@ -632,3 +632,57 @@
 .managerGrid strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.4rem; line-height: 0.95; text-transform: uppercase; }
 .managerGrid p { margin: 0; color: var(--muted); font-size: 0.7rem; line-height: 1.45; }
 @media (max-width: 620px) { .managerGrid { grid-template-columns: 1fr; } }
+
+/* Project Identity: player file composition */
+.profileClub { display: flex; align-items: center; gap: 0.7rem; margin: 0.7rem 0 0.5rem; padding: 0.55rem 0.65rem; border-left: 3px solid var(--club); background: rgba(18,19,15,0.06); }
+.profileClub > div { display: grid; gap: 0.1rem; }
+.profileClub span { font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.profileClub strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.35rem; line-height: 0.95; text-transform: uppercase; }
+.profileClub small { font-size: 0.62rem; color: var(--muted); }
+.overviewFacts { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1px; margin-top: 1rem; background: var(--line); }
+.overviewFacts > div { display: grid; gap: 0.15rem; padding: 0.6rem; background: var(--paper-2); }
+.overviewFacts span { font-size: 0.55rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.overviewFacts strong { font-size: 0.76rem; line-height: 1.3; }
+.cabinetPreview { margin-top: 1rem; }
+.textTab { margin-top: 0.6rem; border: 0; background: none; padding: 0; color: var(--red); font: inherit; font-size: 0.7rem; font-weight: 700; text-decoration: underline; cursor: pointer; }
+.overviewTrack { display: flex; gap: 0.4rem; overflow-x: auto; margin: 0.8rem 0 0; background: transparent; }
+.overviewStop { flex: 1 1 0; min-width: 7.5rem; display: grid; gap: 0.15rem; padding: 0.55rem; background: var(--paper-2); border-left: 3px solid var(--club); }
+.overviewStop span { font-size: 0.56rem; color: var(--muted); }
+.overviewStop strong { font-size: 0.72rem; line-height: 1.15; }
+.sectionHeadInline { display: flex; justify-content: space-between; gap: 1rem; align-items: end; padding: 1.2rem 0 0.8rem; border-bottom: 1px solid var(--line); }
+.sectionHeadInline h2 { margin: 0.2rem 0 0; font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2rem,4vw,3rem); line-height: 0.9; text-transform: uppercase; }
+.sectionHeadInline p { max-width: 26rem; margin: 0; color: var(--muted); font-size: 0.72rem; line-height: 1.5; }
+.careerTrack { display: grid; gap: 0.55rem; padding: 1rem 0; }
+.careerStop { position: relative; display: grid; grid-template-columns: 7rem minmax(0,1fr); gap: 0.8rem; align-items: center; border: 1px solid var(--line); background: var(--paper); padding: 0.65rem; }
+.careerYear { font-family: 'Barlow Condensed', sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--red); letter-spacing: 0.02em; }
+.careerClub { display: flex; align-items: center; gap: 0.65rem; }
+.careerClub > div { display: grid; gap: 0.15rem; }
+.careerClub strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.25rem; line-height: 1; text-transform: uppercase; }
+.careerClub small { font-size: 0.6rem; color: var(--muted); }
+.careerConnector { position: absolute; left: 3.4rem; bottom: -0.55rem; width: 1px; height: 0.55rem; background: var(--red); }
+.careerDot { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--red); display: inline-block; }
+.cabinetHead { display: flex; justify-content: space-between; gap: 1rem; align-items: end; padding: 1rem 0 1.2rem; border-bottom: 1px solid var(--line); }
+.cabinetHead h2 { margin: 0.2rem 0 0; font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2rem,4vw,3.2rem); line-height: 0.9; text-transform: uppercase; }
+.cabinetTotals { display: flex; gap: 1.2rem; }
+.cabinetTotals div { display: grid; gap: 0.1rem; text-align: right; }
+.cabinetTotals strong { font-family: 'Barlow Condensed', sans-serif; font-size: 2.3rem; line-height: 0.9; }
+.cabinetTotals span { font-size: 0.56rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.cabinetSection { padding-top: 1rem; }
+.cabinetSectionHead { display: flex; justify-content: space-between; align-items: end; margin-bottom: 0.5rem; }
+.cabinetSectionHead h3 { margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 1.6rem; text-transform: uppercase; }
+.cabinetSectionHead span { font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.trophyGrid { display: grid; grid-template-columns: repeat(auto-fit,minmax(12rem,1fr)); gap: 1px; background: var(--line); }
+.trophyCard { background: var(--paper); padding: 0.7rem; border-top: 3px solid var(--club); }
+.trophyCard strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; line-height: 0.9; color: var(--red); }
+.trophyCard h4 { margin: 0.2rem 0; font-size: 0.86rem; line-height: 1.2; }
+.trophyCard p { margin: 0; color: var(--muted); font-size: 0.64rem; line-height: 1.4; }
+@media (max-width: 620px) {
+  .overviewFacts { grid-template-columns: 1fr 1fr; }
+  .profileClub { align-items: flex-start; }
+  .sectionHeadInline, .cabinetHead { display: block; }
+  .sectionHeadInline p { margin-top: 0.5rem; }
+  .cabinetTotals { margin-top: 0.6rem; justify-content: flex-start; }
+  .careerStop { grid-template-columns: 5.5rem minmax(0,1fr); }
+  .careerYear { font-size: 1.1rem; }
+  .careerConnector { left: 2.9rem; }
+}

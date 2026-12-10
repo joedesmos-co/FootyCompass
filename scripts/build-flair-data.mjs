@@ -47,7 +47,7 @@ const home = {
   counts: { players: DATA.players.length, clubs: clubs.length, guides: clubGuides.length, games: 5 },
   featuredPlayers: featuredPlayerIds.map((id) => players.find((player) => player.id === id)).filter(Boolean),
   featuredClubs: featuredClubIds.map((id) => clubs.find((club) => club.id === id)).filter(Boolean),
-  topPlayers: [...players].sort((a, b) => b.teamTitles - a.teamTitles || b.individualAwards - a.individualAwards || a.name.localeCompare(b.name)).slice(0, 6),
+  topPlayers: ['lionel-messi', 'gianluigi-buffon', 'marta', 'pele', 'dani-alves', 'carli-lloyd'].map((id) => players.find((player) => player.id === id)).filter(Boolean),
   daily: {
     players: [...players].filter((player) => player.hasPortrait && player.careerApps != null).sort((a, b) => b.teamTitles - a.teamTitles || b.individualAwards - a.individualAwards || a.name.localeCompare(b.name)).slice(0, 12).map((player) => ({ id: player.id, name: player.name, nationality: player.nationality, role: player.role, portrait: player.portrait, careerApps: player.careerApps, careerGoals: player.careerGoals, teamTitles: player.teamTitles, individualAwards: player.individualAwards })),
     clubs: [...clubs].sort((a, b) => b.playerCount - a.playerCount || a.name.localeCompare(b.name)).slice(0, 12).map((club) => ({ id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, playerCount: club.playerCount, hasGuide: club.hasGuide, stadium: club.stadium })),

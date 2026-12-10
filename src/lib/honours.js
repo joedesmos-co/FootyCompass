@@ -3,6 +3,8 @@ const KIND_LABEL = {
   individual: 'individual award',
   recognition: 'recognition',
   nomination: 'nomination / shortlist',
+  record: 'record / statistical feat',
+  'youth-team': 'youth team honour',
   'other-team': 'other team honour',
 };
 
@@ -36,6 +38,8 @@ export function summariseHonours(honours = []) {
     recognitionRows: 0,
     nominationRows: 0,
     otherRows: 0,
+    recordRows: 0,
+    youthTeamRows: 0,
     managerRows: 0,
     managerTitles: 0,
   };
@@ -57,6 +61,10 @@ export function summariseHonours(honours = []) {
       summary.recognitionRows += 1;
     } else if (kind === 'nomination') {
       summary.nominationRows += 1;
+    } else if (kind === 'record') {
+      summary.recordRows += 1;
+    } else if (kind === 'youth-team') {
+      summary.youthTeamRows += 1;
     } else {
       summary.otherRows += 1;
     }
@@ -65,7 +73,7 @@ export function summariseHonours(honours = []) {
 }
 
 export function sortHonours(honours = []) {
-  const order = { team: 0, individual: 1, 'other-team': 2, recognition: 3, nomination: 4 };
+  const order = { team: 0, individual: 1, 'other-team': 2, recognition: 3, nomination: 4, record: 5, 'youth-team': 6 };
   return [...honours].sort((a, b) => {
     const kind = (order[honourKind(a)] ?? 5) - (order[honourKind(b)] ?? 5);
     if (kind) return kind;

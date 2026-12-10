@@ -98,11 +98,16 @@ export default function MysteryPlayerPage() {
       return;
     }
     const next = wrong + 1;
+    const guessedPlayer = findPlayerByAnswer(value, getMysteryPool());
+    const comparison = guessedPlayer ? compareCareerGuess(guessedPlayer, player) : [];
+    const revealNextOnMiss = next < config.attempts && hiddenClues > 0;
     setWrong(next);
     setGuesses((previous) => [...previous, { name: value, comparison }]);
     setGuess('');
-    const guessedPlayer = findPlayerByAnswer(value, getMysteryPool());
-    const comparison = guessedPlayer ? compareCareerGuess(guessedPlayer, player) : [];
+    if (revealNextOnMiss) {
+      const nextClue = round.clues.findIndex((_, clueIndex) => !visible.has(clueIndex));
+      if (nextClue >= 0) setVisible((current) => new Set([...current, nextClue]));
+    }
     if (next >= config.attempts) {
       setStatus('lost');
       finishRound(false);
@@ -112,7 +117,7 @@ export default function MysteryPlayerPage() {
       setFeedback({
         correct: false,
         title: 'Not quite',
-        body: `${config.attempts - next} ${config.attempts - next === 1 ? 'attempt' : 'attempts'} left. ${comparison.length ? comparison.join(' ') : 'Reveal another clue if you want a wider view.'}`,
+        body: `${config.attempts - next} ${config.attempts - next === 1 ? 'attempt' : 'attempts'} left. ${revealNextOnMiss ? 'One more clue has been revealed. ' : ''}${comparison.length ? comparison.join(' ') : 'Reveal another clue if you want a wider view.'}`,
       });
     }
   }
