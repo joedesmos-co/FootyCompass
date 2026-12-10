@@ -10,6 +10,7 @@ const DATA = JSON.parse(fs.readFileSync('src/data/football.json', 'utf8'));
 const LEGENDS = JSON.parse(fs.readFileSync('src/data/clubLegends.json', 'utf8'));
 const PORTRAITS = JSON.parse(fs.readFileSync('src/data/playerPortraits.json', 'utf8'));
 const SPOTLIGHT = JSON.parse(fs.readFileSync('src/data/homeSpotlight.json', 'utf8'));
+const STADIUMS = JSON.parse(fs.readFileSync('src/data/stadiumPhotos.json', 'utf8')).clubs || {};
 const COVERAGE = JSON.parse(fs.readFileSync('src/data/coverageSummary.json', 'utf8'));
 const ROUTES = JSON.parse(fs.readFileSync('src/data/routes.json', 'utf8'));
 const READ_SEASONS = JSON.parse(fs.readFileSync('src/data/clubSeasons.json', 'utf8')).clubs || {};
@@ -79,7 +80,19 @@ const summary = (player) => ({
   portrait: portrait(player),
   honours: (player.honours || []).reduce((sum, honour) => sum + (honour.count || 1), 0),
 });
-const decorated = [...DATA.players].map((player) => ({ player, total: (player.honours || []).reduce((sum, honour) => sum + (honour.count || 1), 0) })).sort((a, b) => b.total - a.total || a.player.name.localeCompare(b.player.name))[0];
+const honourTotals = (player) => {
+  let teamTitles = 0;
+  let individualAwards = 0;
+  let rows = 0;
+  for (const honour of player.honours || []) {
+    if (honour.capacity === 'manager') continue;
+    rows += 1;
+    if (honour.tier === 'team') teamTitles += Number(honour.count) || 1;
+    if (honour.tier === 'individual') individualAwards += Number(honour.count) || 1;
+  }
+  return { teamTitles, individualAwards, rows };
+};
+const decorated = [...DATA.players].map((player) => ({ player, ...honourTotals(player) })).sort((a, b) => b.teamTitles - a.teamTitles || a.player.name.localeCompare(b.player.name))[0];
 const longest = [...DATA.players].map((player) => {
   const senior = (player.spells || []).filter((spell) => spell.start && !spell.likelyYouth && (!player.birthYear || Number(spell.start.slice(0, 4)) >= player.birthYear + 15));
   if (!senior.length) return null;
@@ -89,7 +102,7 @@ const longest = [...DATA.players].map((player) => {
   return { player, first, last, span: last - first, firstClub: senior[0].clubName, open };
 }).filter(Boolean).sort((a, b) => b.span - a.span || a.player.name.localeCompare(b.player.name))[0];
 const deepestClub = [...DATA.clubs].filter((club) => profileClubIds.has(club.id)).sort((a, b) => (b.playerCount || 0) - (a.playerCount || 0) || a.name.localeCompare(b.name))[0];
-const dailyPoolIds = ['erling-haaland', 'lamine-yamal', 'marta', 'bukayo-saka', 'jude-bellingham', 'aitana-bonmati', 'kylian-mbappe', 'mohamed-salah', 'sam-kerr', 'pedri', 'vinicius-junior', 'william-saliba', 'david-raya', 'harry-kane'];
+const dailyPoolIds = ['erling-haaland', 'lamine-yamal', 'marta', 'bukayo-saka', 'jude-bellingham', 'aitana-bonmati', 'kylian-mbappe', 'mohamed-salah', 'sam-kerr', 'pedri', 'vinicius-junior', 'william-saliba', 'david-raya', 'harry-kane', 'formiga', 'cristiane', 'sissi', 'carlos-tevez', 'sami-al-jaber', 'lauren-james', 'trinity-rodman', 'asisat-oshoala', 'khvicha-kvaratskhelia', 'zico', 'garrincha', 'bobby-moore', 'george-best', 'alan-shearer', 'gabriel-batistuta', 'juan-roman-riquelme', 'didier-drogba', 'samuel-etoo', 'yaya-toure', 'sadio-mane', 'roberto-firmino', 'son-heung-min', 'kim-min-jae', 'takefusa-kubo', 'jonathan-david', 'alphonso-davies', 'christian-pulisic', 'luis-diaz', 'frenkie-de-jong', 'wendie-renard', 'eugenie-le-sommer', 'amandine-henry', 'lieke-martens', 'vivianne-miedema', 'beth-mead', 'lena-oberdorf', 'mapi-leon', 'alexia-putellas'];
 const dailyPlayers = dailyPoolIds.map((id) => playerById.get(id)).filter((player) => player && player.spells?.length >= 2).map(summary);
 const connectionPairs = [['lionel-messi', 'cristiano-ronaldo'], ['lionel-messi', 'erling-haaland'], ['lionel-messi', 'mohamed-salah'], ['lamine-yamal', 'kylian-mbappe'], ['bukayo-saka', 'jude-bellingham'], ['marta', 'sam-kerr']];
 const dailyConnections = connectionPairs.map(([a, b]) => findConnection(a, b)).filter((result) => result?.type === 'two-step');
@@ -115,12 +128,12 @@ const payload = {
   messiLeague: SPOTLIGHT['lionel-messi'] || null,
   haalandLeague: SPOTLIGHT['erling-haaland'] || null,
   kdbSeason: SPOTLIGHT['kevin-de-bruyne'] || null,
-  decorated: decorated ? { id: decorated.player.id, name: decorated.player.name, total: decorated.total } : null,
+  decorated: decorated ? { id: decorated.player.id, name: decorated.player.name, teamTitles: decorated.teamTitles, individualAwards: decorated.individualAwards, rows: decorated.rows } : null,
   longest: longest ? { id: longest.player.id, name: longest.player.name, first: longest.first, last: longest.last, span: longest.span, firstClub: longest.firstClub, open: longest.open } : null,
   deepestClub: deepestClub ? { id: deepestClub.id, name: deepestClub.name, playerCount: deepestClub.playerCount } : null,
   dailyPlayers,
   dailyConnections,
-  dailyClubs: [...DATA.clubs].filter((club) => profileClubIds.has(club.id)).map((club) => ({ id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, playerCount: club.playerCount || 0, honoursCount: (club.honours || []).length, hasGuide: guideIds.has(club.id), legendName: (LEGENDS.clubs?.[club.id] || []).map((entry) => playerById.get(entry.playerId)?.name).filter(Boolean)[0] || null })).sort((a, b) => b.playerCount - a.playerCount || a.name.localeCompare(b.name)).slice(0, 40),
+  dailyClubs: [...DATA.clubs].filter((club) => profileClubIds.has(club.id)).map((club) => ({ id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, playerCount: club.playerCount || 0, honoursCount: (club.honours || []).length, hasGuide: guideIds.has(club.id), stadiumPhoto: STADIUMS[club.id]?.file || null, legendName: (LEGENDS.clubs?.[club.id] || []).map((entry) => playerById.get(entry.playerId)?.name).filter(Boolean)[0] || null })).sort((a, b) => b.playerCount - a.playerCount || a.name.localeCompare(b.name)).slice(0, 40),
   featuredSeasons: FEATURED.slice(0, 8).map((season) => ({ id: season.id, clubId: season.clubId, clubName: season.clubName, season: season.season, title: season.title, manager: season.manager, summary: season.summary, achievement: season.achievement, keyPlayers: (season.keyPlayerIds || []).map((id) => playerById.get(id)?.name).filter(Boolean) })),
   leagueAtlas,
   barcelona: barcelona ? { id: barcelona.id, name: barcelona.name, stadium: barcelona.stadium, honours: (HERITAGE[barcelona.id]?.honours?.length || (barcelona.honours || []).length), playerCount: barcelona.playerCount || 0, guide: barcelonaGuide ? { title: barcelonaGuide.title, dek: barcelonaGuide.dek, slug: barcelonaGuide.slug, href: barcelonaGuide.href } : null } : null,

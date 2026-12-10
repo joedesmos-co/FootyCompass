@@ -68,7 +68,7 @@ export default function ClubGuidePage() {
                   <Link to="/explore/players">Browse players →</Link>
                 </div>
               </>
-            ) : <p className={styles.sideCopy}>Club profile not available in the current dataset.</p>}
+            ) : <p className={styles.sideCopy}>Club profile not available in the current archive.</p>}
           </div>
         )}
         bottom={(

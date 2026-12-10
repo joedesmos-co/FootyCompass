@@ -9,7 +9,7 @@ Generated: 2026-12-09. This is an internal readiness assessment, not a guarantee
 - `ads.txt` at the site root, plain text, exact authorised entry.
 - No ad units, no `adsbygoogle.push` calls, no Auto Ads code in the repository.
 - Advertising requests are blocked during prerendering and removed from the built HTML.
-- A route guard removes the script/ad DOM when SPA navigation enters an excluded screen. It also removes the script when the production layout unmounts for Flair.
+- A route guard removes the script/ad DOM when SPA navigation enters an excluded screen. In production it forces a full document load into the excluded route when the script is already present, so already-executed advertising code is stopped. Live test: homepage → privacy produced a full document load, removed the script and generated zero advertising requests after navigation. It also removes the script when the production layout unmounts for Flair.
 - Automated browser tests block advertising requests, so no test impression is generated.
 
 ## 2. Original content quality

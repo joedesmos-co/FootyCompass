@@ -1427,9 +1427,18 @@
 .dailyConnection,
 .dailyClub {
   display: flex;
+  flex-direction: column;
   min-width: 0;
   text-decoration: none;
   color: var(--ink);
+}
+
+.dailyClubPhoto {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  margin-bottom: 0.6rem;
+  background: var(--surface-soft);
 }
 
 .dailyPlayer {

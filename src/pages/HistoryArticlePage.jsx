@@ -48,7 +48,7 @@ export default function HistoryArticlePage() {
           <div className={styles.sideBlock}>
             <span className="eyebrow">Take it further</span>
             <h2 className={styles.asideTitle}>Ideas connect to careers.</h2>
-            <p className={styles.sideCopy}>The players and clubs in this feature link back to the sourced dataset. Follow a name, or test the history in the daily challenge.</p>
+            <p className={styles.sideCopy}>The players and clubs in this feature link back to the sourced archive. Follow a name, or test the history in the daily challenge.</p>
             <div className={styles.asideLinks}>
               <Link to="/explore/players">Player directory →</Link>
               <Link to="/play/daily">Daily Challenge →</Link>

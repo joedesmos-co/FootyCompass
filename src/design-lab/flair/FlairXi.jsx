@@ -37,7 +37,7 @@ export default function FlairXi() {
   const filled = slots.filter((slot) => picks[slot.id]).length;
   const choices = useMemo(() => players
     .filter((player) => (!activeSlot || player.role === activeSlot.role) && (!query || `${player.name} ${player.nationality} ${player.lastClubName || ''}`.toLowerCase().includes(query.toLowerCase())))
-    .sort((a, b) => (b.honoursCount || 0) - (a.honoursCount || 0))
+    .sort((a, b) => (b.teamTitles || 0) - (a.teamTitles || 0) || (b.individualAwards || 0) - (a.individualAwards || 0))
     .slice(0, 60), [activeSlot, query]);
 
   useEffect(() => {

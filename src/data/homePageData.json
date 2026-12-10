@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:33:52.629Z",
+  "generatedAt": "2026-12-10T12:17:26.909Z",
   "stats": {
     "players": 1622,
     "clubs": 792,
@@ -84,9 +84,11 @@
     }
   },
   "decorated": {
-    "id": "zlatan-ibrahimovic",
-    "name": "Zlatan Ibrahimović",
-    "total": 198
+    "id": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "teamTitles": 48,
+    "individualAwards": 56,
+    "rows": 57
   },
   "longest": {
     "id": "formiga",
@@ -452,6 +454,1176 @@
         "thumb": "/images/players/thumbs/harry-kane.jpg"
       },
       "honours": 71
+    },
+    {
+      "id": "formiga",
+      "name": "Formiga",
+      "nationality": "Brazil",
+      "role": "MF",
+      "birthYear": 1978,
+      "spells": [
+        {
+          "clubName": "São José",
+          "start": "2013-01-01",
+          "end": "2015-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "São Francisco do Conde",
+          "start": "2016-01-01",
+          "end": "2016-12-31",
+          "ongoing": false
+        },
+        {
+          "clubName": "Paris Saint-Germain Féminine",
+          "start": "2017-01-01",
+          "end": "2021-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "São Paulo FC (women)",
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/formiga.jpg",
+        "thumb": "/images/players/thumbs/formiga.jpg"
+      },
+      "honours": 27
+    },
+    {
+      "id": "cristiane",
+      "name": "Cristiane",
+      "nationality": "Brazil",
+      "role": "FW",
+      "birthYear": 1985,
+      "spells": [
+        {
+          "clubName": "Changchun Zhuoyue",
+          "start": "2017-01-01",
+          "end": "2019-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "São Paulo FC (women)",
+          "start": "2019-01-01",
+          "end": null,
+          "ongoing": true
+        },
+        {
+          "clubName": "Santos Women",
+          "start": "2020-01-01",
+          "end": "2023-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Flamengo (women)",
+          "start": "2024-01-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/cristiane.jpg",
+        "thumb": "/images/players/thumbs/cristiane.jpg"
+      },
+      "honours": 17
+    },
+    {
+      "id": "sissi",
+      "name": "Sissi",
+      "nationality": "Brazil",
+      "role": "MF",
+      "birthYear": 1967,
+      "spells": [
+        {
+          "clubName": "Vasco da Gama (women)",
+          "start": "2000-01-01",
+          "end": "2000-12-31",
+          "ongoing": false
+        },
+        {
+          "clubName": "San Jose CyberRays",
+          "start": "2001-01-01",
+          "end": "2003-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "California Storm",
+          "start": "2004-01-01",
+          "end": "2008-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "FC Gold Pride",
+          "start": "2009-01-01",
+          "end": "2009-12-31",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/sissi.jpg",
+        "thumb": "/images/players/thumbs/sissi.jpg"
+      },
+      "honours": 11
+    },
+    {
+      "id": "carlos-tevez",
+      "name": "Carlos Tevez",
+      "nationality": "Argentina",
+      "role": "FW",
+      "birthYear": 1984,
+      "spells": [
+        {
+          "clubName": "Juventus",
+          "start": "2013-01-01",
+          "end": "2015-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Boca Juniors",
+          "start": "2015-01-01",
+          "end": "2016-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Shanghai Shenhua",
+          "start": "2016-01-01",
+          "end": "2018-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Boca Juniors",
+          "start": "2018-01-01",
+          "end": "2021-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/carlos-tevez.jpg",
+        "thumb": "/images/players/thumbs/carlos-tevez.jpg"
+      },
+      "honours": 55
+    },
+    {
+      "id": "sami-al-jaber",
+      "name": "Sami Al-Jaber",
+      "nationality": "Saudi Arabia",
+      "role": "FW",
+      "birthYear": 1972,
+      "spells": [
+        {
+          "clubName": "Al Hilal",
+          "start": "1989-01-01",
+          "end": "2007-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Wolves",
+          "start": "2000-01-01",
+          "end": "2000-12-31",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/sami-al-jaber.jpg",
+        "thumb": "/images/players/thumbs/sami-al-jaber.jpg"
+      },
+      "honours": 36
+    },
+    {
+      "id": "asisat-oshoala",
+      "name": "Asisat Oshoala",
+      "nationality": "Nigeria",
+      "role": "FW",
+      "birthYear": 1994,
+      "spells": [
+        {
+          "clubName": "Arsenal W.F.C.",
+          "start": "2016-01-01",
+          "end": "2016-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Dalian Quanjian",
+          "start": "2017-01-01",
+          "end": "2018-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Barcelona Femení",
+          "start": "2019-01-01",
+          "end": "2024-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Bay",
+          "start": "2024-01-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/asisat-oshoala.jpg",
+        "thumb": "/images/players/thumbs/asisat-oshoala.jpg"
+      },
+      "honours": 43
+    },
+    {
+      "id": "khvicha-kvaratskhelia",
+      "name": "Khvicha Kvaratskhelia",
+      "nationality": "Georgia",
+      "role": "FW",
+      "birthYear": 2001,
+      "spells": [
+        {
+          "clubName": "Rubin Kazan",
+          "start": "2019-01-01",
+          "end": "2022-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "FC Dinamo Batumi",
+          "start": "2022-03-24",
+          "end": "2022-06-30",
+          "ongoing": false
+        },
+        {
+          "clubName": "Napoli",
+          "start": "2022-07-01",
+          "end": "2025-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Paris Saint-Germain",
+          "start": "2025-01-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/khvicha-kvaratskhelia.jpg",
+        "thumb": "/images/players/thumbs/khvicha-kvaratskhelia.jpg"
+      },
+      "honours": 35
+    },
+    {
+      "id": "zico",
+      "name": "Zico",
+      "nationality": "Brazil",
+      "role": "MF",
+      "birthYear": 1953,
+      "spells": [
+        {
+          "clubName": "Flamengo",
+          "start": "1971-01-01",
+          "end": "1983-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Udinese",
+          "start": "1983-01-01",
+          "end": "1985-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Flamengo",
+          "start": "1985-01-01",
+          "end": "1989-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Kashima Antlers",
+          "start": "1991-01-01",
+          "end": "1994-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/zico.jpg",
+        "thumb": "/images/players/thumbs/zico.jpg"
+      },
+      "honours": 71
+    },
+    {
+      "id": "garrincha",
+      "name": "Garrincha",
+      "nationality": "Brazil",
+      "role": "FW",
+      "birthYear": 1933,
+      "spells": [
+        {
+          "clubName": "CR Vasco da Gama",
+          "start": "1967-01-01",
+          "end": "1967-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Flamengo",
+          "start": "1968-01-01",
+          "end": "1969-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Junior de Barranquilla",
+          "start": "1968-01-01",
+          "end": "1968-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Olaria Atlético Clube",
+          "start": "1972-01-01",
+          "end": "1972-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/garrincha.jpg",
+        "thumb": "/images/players/thumbs/garrincha.jpg"
+      },
+      "honours": 40
+    },
+    {
+      "id": "bobby-moore",
+      "name": "Bobby Moore",
+      "nationality": "England",
+      "role": "DF",
+      "birthYear": 1941,
+      "spells": [
+        {
+          "clubName": "San Antonio Thunder",
+          "start": "1976-01-01",
+          "end": "1976-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Seattle Sounders",
+          "start": "1978-01-01",
+          "end": "1978-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "FC Midtjylland",
+          "start": "1978-01-01",
+          "end": "1978-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Seattle Sounders",
+          "start": "1978-01-01",
+          "end": "1979-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/bobby-moore.jpg",
+        "thumb": "/images/players/thumbs/bobby-moore.jpg"
+      },
+      "honours": 44
+    },
+    {
+      "id": "george-best",
+      "name": "George Best",
+      "nationality": "Northern Ireland",
+      "role": "FW",
+      "birthYear": 1946,
+      "spells": [
+        {
+          "clubName": "Nuneaton Town",
+          "start": "1983-01-01",
+          "end": "1983-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Bournemouth",
+          "start": "1983-01-01",
+          "end": "1983-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Queensland Lions",
+          "start": "1983-01-01",
+          "end": "1983-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Tobermore United",
+          "start": "1984-01-01",
+          "end": "1984-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/george-best.jpg",
+        "thumb": "/images/players/thumbs/george-best.jpg"
+      },
+      "honours": 25
+    },
+    {
+      "id": "alan-shearer",
+      "name": "Alan Shearer",
+      "nationality": "England",
+      "role": "FW",
+      "birthYear": 1970,
+      "spells": [
+        {
+          "clubName": "Southampton",
+          "start": "1988-01-01",
+          "end": "1992-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Blackburn Rovers",
+          "start": "1992-01-01",
+          "end": "1996-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Newcastle United",
+          "start": "1996-01-01",
+          "end": "2006-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/alan-shearer.jpg",
+        "thumb": "/images/players/thumbs/alan-shearer.jpg"
+      },
+      "honours": 31
+    },
+    {
+      "id": "gabriel-batistuta",
+      "name": "Gabriel Batistuta",
+      "nationality": "Argentina",
+      "role": "FW",
+      "birthYear": 1969,
+      "spells": [
+        {
+          "clubName": "Fiorentina",
+          "start": "1991-01-01",
+          "end": "2000-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Roma",
+          "start": "2000-01-01",
+          "end": "2003-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Inter Milan",
+          "start": "2003-01-01",
+          "end": "2003-06-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Al-Arabi SC",
+          "start": "2003-01-01",
+          "end": "2005-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/gabriel-batistuta.jpg",
+        "thumb": "/images/players/thumbs/gabriel-batistuta.jpg"
+      },
+      "honours": 27
+    },
+    {
+      "id": "juan-roman-riquelme",
+      "name": "Juan Román Riquelme",
+      "nationality": "Argentina",
+      "role": "MF",
+      "birthYear": 1978,
+      "spells": [
+        {
+          "clubName": "Barcelona",
+          "start": "2002-01-01",
+          "end": "2005-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Villarreal",
+          "start": "2003-01-01",
+          "end": "2007-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Boca Juniors",
+          "start": "2007-01-01",
+          "end": "2014-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Argentinos Juniors",
+          "start": "2014-01-01",
+          "end": "2015-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/juan-roman-riquelme.jpg",
+        "thumb": "/images/players/thumbs/juan-roman-riquelme.jpg"
+      },
+      "honours": 36
+    },
+    {
+      "id": "didier-drogba",
+      "name": "Didier Drogba",
+      "nationality": "Côte d’Ivoire",
+      "role": "FW",
+      "birthYear": 1978,
+      "spells": [
+        {
+          "clubName": "Galatasaray",
+          "start": "2013-01-01",
+          "end": "2014-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Chelsea",
+          "start": "2014-07-25",
+          "end": "2015-07-27",
+          "ongoing": false
+        },
+        {
+          "clubName": "CF Montréal",
+          "start": "2015-07-27",
+          "end": "2016-12-31",
+          "ongoing": false
+        },
+        {
+          "clubName": "Phoenix Rising",
+          "start": "2017-01-01",
+          "end": "2018-11-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/didier-drogba.jpg",
+        "thumb": "/images/players/thumbs/didier-drogba.jpg"
+      },
+      "honours": 58
+    },
+    {
+      "id": "samuel-etoo",
+      "name": "Samuel Eto'o",
+      "nationality": "Cameroon",
+      "role": "FW",
+      "birthYear": 1981,
+      "spells": [
+        {
+          "clubName": "Sampdoria",
+          "start": "2015-01-01",
+          "end": "2015-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Antalyaspor",
+          "start": "2015-01-01",
+          "end": "2018-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Konyaspor",
+          "start": "2018-01-01",
+          "end": "2018-08-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Qatar SC",
+          "start": "2018-08-01",
+          "end": "2019-09-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/samuel-etoo.jpg",
+        "thumb": "/images/players/thumbs/samuel-etoo.jpg"
+      },
+      "honours": 52
+    },
+    {
+      "id": "yaya-toure",
+      "name": "Yaya Touré",
+      "nationality": "Côte d’Ivoire",
+      "role": "MF",
+      "birthYear": 1983,
+      "spells": [
+        {
+          "clubName": "Barcelona",
+          "start": "2007-01-01",
+          "end": "2010-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Manchester City",
+          "start": "2010-01-01",
+          "end": "2018-06-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Olympiacos",
+          "start": "2018-09-01",
+          "end": "2018-12-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Qingdao",
+          "start": "2019-07-01",
+          "end": "2019-12-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/yaya-toure.jpg",
+        "thumb": "/images/players/thumbs/yaya-toure.jpg"
+      },
+      "honours": 38
+    },
+    {
+      "id": "sadio-mane",
+      "name": "Sadio Mané",
+      "nationality": "Senegal",
+      "role": "FW",
+      "birthYear": 1992,
+      "spells": [
+        {
+          "clubName": "Southampton",
+          "start": "2014-01-01",
+          "end": "2016-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Liverpool",
+          "start": "2016-07-01",
+          "end": "2022-06-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Bayern Munich",
+          "start": "2022-07-01",
+          "end": "2023-08-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Al-Nassr",
+          "start": "2023-08-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/sadio-mane.jpg",
+        "thumb": "/images/players/thumbs/sadio-mane.jpg"
+      },
+      "honours": 49
+    },
+    {
+      "id": "roberto-firmino",
+      "name": "Roberto Firmino",
+      "nationality": "Brazil",
+      "role": "FW",
+      "birthYear": 1991,
+      "spells": [
+        {
+          "clubName": "Hoffenheim",
+          "start": "2011-01-01",
+          "end": "2015-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Liverpool",
+          "start": "2015-01-01",
+          "end": "2023-06-14",
+          "ongoing": false
+        },
+        {
+          "clubName": "Al Ahli",
+          "start": "2023-07-04",
+          "end": "2025-07-23",
+          "ongoing": false
+        },
+        {
+          "clubName": "Al Sadd",
+          "start": "2025-07-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/roberto-firmino.jpg",
+        "thumb": "/images/players/thumbs/roberto-firmino.jpg"
+      },
+      "honours": 16
+    },
+    {
+      "id": "son-heung-min",
+      "name": "Son Heung-min",
+      "nationality": "South Korea",
+      "role": "FW",
+      "birthYear": 1992,
+      "spells": [
+        {
+          "clubName": "Hamburger SV",
+          "start": "2010-01-01",
+          "end": "2013-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Bayer Leverkusen",
+          "start": "2013-01-01",
+          "end": "2015-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Tottenham Hotspur",
+          "start": "2015-01-01",
+          "end": "2025-08-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "LAFC",
+          "start": "2025-08-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/son-heung-min.jpg",
+        "thumb": "/images/players/thumbs/son-heung-min.jpg"
+      },
+      "honours": 97
+    },
+    {
+      "id": "kim-min-jae",
+      "name": "Kim Min-jae",
+      "nationality": "South Korea",
+      "role": "DF",
+      "birthYear": 1996,
+      "spells": [
+        {
+          "clubName": "Beijing Guoan",
+          "start": "2019-01-01",
+          "end": "2021-08-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Fenerbahçe Istanbul",
+          "start": "2021-08-16",
+          "end": "2022-07-27",
+          "ongoing": false
+        },
+        {
+          "clubName": "Napoli",
+          "start": "2022-07-27",
+          "end": "2023-07-18",
+          "ongoing": false
+        },
+        {
+          "clubName": "Bayern Munich",
+          "start": "2023-07-18",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/kim-min-jae.jpg",
+        "thumb": "/images/players/thumbs/kim-min-jae.jpg"
+      },
+      "honours": 29
+    },
+    {
+      "id": "takefusa-kubo",
+      "name": "Takefusa Kubo",
+      "nationality": "Japan",
+      "role": "MF",
+      "birthYear": 2001,
+      "spells": [
+        {
+          "clubName": "Villarreal",
+          "start": "2020-08-10",
+          "end": "2021-01-07",
+          "ongoing": false
+        },
+        {
+          "clubName": "Getafe",
+          "start": "2021-01-08",
+          "end": "2021-06-30",
+          "ongoing": false
+        },
+        {
+          "clubName": "Mallorca",
+          "start": "2021-08-11",
+          "end": "2022-06-30",
+          "ongoing": false
+        },
+        {
+          "clubName": "Real Sociedad",
+          "start": "2022-07-19",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/takefusa-kubo.jpg",
+        "thumb": "/images/players/thumbs/takefusa-kubo.jpg"
+      },
+      "honours": 10
+    },
+    {
+      "id": "jonathan-david",
+      "name": "Jonathan David",
+      "nationality": "Canada",
+      "role": "FW",
+      "birthYear": 2000,
+      "spells": [
+        {
+          "clubName": "KAA Gent",
+          "start": "2018-07-01",
+          "end": "2020-08-10",
+          "ongoing": false
+        },
+        {
+          "clubName": "Lille",
+          "start": "2020-08-11",
+          "end": "2025-06-30",
+          "ongoing": false
+        },
+        {
+          "clubName": "Juventus",
+          "start": "2025-07-04",
+          "end": "2026-09-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Atlético Madrid",
+          "start": "2026-09-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/jonathan-david.jpg",
+        "thumb": "/images/players/thumbs/jonathan-david.jpg"
+      },
+      "honours": 12
+    },
+    {
+      "id": "christian-pulisic",
+      "name": "Christian Pulisic",
+      "nationality": "United States",
+      "role": "MF",
+      "birthYear": 1998,
+      "spells": [
+        {
+          "clubName": "Borussia Dortmund",
+          "start": "2016-01-01",
+          "end": "2019-01-02",
+          "ongoing": false
+        },
+        {
+          "clubName": "Chelsea",
+          "start": "2019-01-02",
+          "end": "2023-07-11",
+          "ongoing": false
+        },
+        {
+          "clubName": "Borussia Dortmund",
+          "start": "2019-01-03",
+          "end": "2019-06-30",
+          "ongoing": false
+        },
+        {
+          "clubName": "AC Milan",
+          "start": "2023-07-12",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/christian-pulisic.jpg",
+        "thumb": "/images/players/thumbs/christian-pulisic.jpg"
+      },
+      "honours": 0
+    },
+    {
+      "id": "luis-diaz",
+      "name": "Luis Díaz",
+      "nationality": "Colombia",
+      "role": "FW",
+      "birthYear": 1997,
+      "spells": [
+        {
+          "clubName": "Junior de Barranquilla",
+          "start": "2017-01-01",
+          "end": "2019-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Porto",
+          "start": "2019-01-01",
+          "end": "2022-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Liverpool",
+          "start": "2022-01-01",
+          "end": "2025-07-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Bayern Munich",
+          "start": "2025-07-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/luis-diaz.jpg",
+        "thumb": "/images/players/thumbs/luis-diaz.jpg"
+      },
+      "honours": 30
+    },
+    {
+      "id": "frenkie-de-jong",
+      "name": "Frenkie de Jong",
+      "nationality": "Netherlands",
+      "role": "MF",
+      "birthYear": 1997,
+      "spells": [
+        {
+          "clubName": "Ajax",
+          "start": "2016-01-01",
+          "end": "2019-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Barcelona",
+          "start": "2019-01-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/frenkie-de-jong.jpg",
+        "thumb": "/images/players/thumbs/frenkie-de-jong.jpg"
+      },
+      "honours": 24
+    },
+    {
+      "id": "eugenie-le-sommer",
+      "name": "Eugénie Le Sommer",
+      "nationality": "France",
+      "role": "MF",
+      "birthYear": 1989,
+      "spells": [
+        {
+          "clubName": "En avant Guingamp",
+          "start": "2007-01-01",
+          "end": "2010-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Lyon Féminin",
+          "start": "2010-01-01",
+          "end": "2021-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Seattle Reign",
+          "start": "2021-01-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/eugenie-le-sommer.jpg",
+        "thumb": "/images/players/thumbs/eugenie-le-sommer.jpg"
+      },
+      "honours": 54
+    },
+    {
+      "id": "amandine-henry",
+      "name": "Amandine Henry",
+      "nationality": "France",
+      "role": "MF",
+      "birthYear": 1989,
+      "spells": [
+        {
+          "clubName": "Lyon Féminin",
+          "start": "2007-01-01",
+          "end": "2016-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Portland Thorns",
+          "start": "2016-01-01",
+          "end": "2017-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Lyon",
+          "start": "2018-01-01",
+          "end": "2023-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/amandine-henry.jpg",
+        "thumb": "/images/players/thumbs/amandine-henry.jpg"
+      },
+      "honours": 37
+    },
+    {
+      "id": "lieke-martens",
+      "name": "Lieke Martens",
+      "nationality": "Netherlands",
+      "role": "FW",
+      "birthYear": 1992,
+      "spells": [
+        {
+          "clubName": "BK Häcken FF",
+          "start": "2014-01-01",
+          "end": "2015-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "FC Rosengård",
+          "start": "2016-01-01",
+          "end": "2017-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Barcelona Femení",
+          "start": "2017-01-01",
+          "end": "2022-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Paris Saint-Germain Féminine",
+          "start": "2022-01-01",
+          "end": "2025-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/lieke-martens.jpg",
+        "thumb": "/images/players/thumbs/lieke-martens.jpg"
+      },
+      "honours": 36
+    },
+    {
+      "id": "vivianne-miedema",
+      "name": "Vivianne Miedema",
+      "nationality": "Netherlands",
+      "role": "FW",
+      "birthYear": 1996,
+      "spells": [
+        {
+          "clubName": "FC Bayern Munich Women",
+          "start": "2014-01-01",
+          "end": "2017-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Arsenal W.F.C.",
+          "start": "2017-01-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/vivianne-miedema.jpg",
+        "thumb": "/images/players/thumbs/vivianne-miedema.jpg"
+      },
+      "honours": 38
+    },
+    {
+      "id": "beth-mead",
+      "name": "Beth Mead",
+      "nationality": "United Kingdom",
+      "role": "FW",
+      "birthYear": 1995,
+      "spells": [
+        {
+          "clubName": "Sunderland A.F.C. Women",
+          "start": "2011-01-01",
+          "end": "2017-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Arsenal W.F.C.",
+          "start": "2017-01-01",
+          "end": "2026-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/beth-mead.jpg",
+        "thumb": "/images/players/thumbs/beth-mead.jpg"
+      },
+      "honours": 70
+    },
+    {
+      "id": "mapi-leon",
+      "name": "Mapi León",
+      "nationality": "Spain",
+      "role": "DF",
+      "birthYear": 1995,
+      "spells": [
+        {
+          "clubName": "Atlético de Madrid Femenino",
+          "start": "2014-01-01",
+          "end": "2017-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Barcelona Femení",
+          "start": "2017-01-01",
+          "end": "2026-01-01",
+          "ongoing": false
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/mapi-leon.jpg",
+        "thumb": "/images/players/thumbs/mapi-leon.jpg"
+      },
+      "honours": 39
+    },
+    {
+      "id": "alexia-putellas",
+      "name": "Alexia Putellas",
+      "nationality": "Spain",
+      "role": "FW",
+      "birthYear": 1994,
+      "spells": [
+        {
+          "clubName": "Levante UD Women",
+          "start": "2011-01-01",
+          "end": "2012-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "Barcelona Femení",
+          "start": "2012-01-01",
+          "end": "2026-01-01",
+          "ongoing": false
+        },
+        {
+          "clubName": "London City Lionesses",
+          "start": "2026-01-01",
+          "end": null,
+          "ongoing": true
+        }
+      ],
+      "portrait": {
+        "file": "/images/players/alexia-putellas.jpg",
+        "thumb": "/images/players/thumbs/alexia-putellas.jpg"
+      },
+      "honours": 110
     }
   ],
   "dailyConnections": [
@@ -533,6 +1705,7 @@
       "playerCount": 106,
       "honoursCount": 3,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/chelsea.jpg",
       "legendName": "Frank Lampard"
     },
     {
@@ -543,6 +1716,7 @@
       "playerCount": 104,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/real-madrid.jpg",
       "legendName": "Alfredo Di Stéfano"
     },
     {
@@ -553,6 +1727,7 @@
       "playerCount": 98,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": null,
       "legendName": "Lionel Messi"
     },
     {
@@ -563,6 +1738,7 @@
       "playerCount": 86,
       "honoursCount": 3,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/manchester-united.jpg",
       "legendName": "George Best"
     },
     {
@@ -573,6 +1749,7 @@
       "playerCount": 79,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/manchester-city.jpg",
       "legendName": "Sergio Agüero"
     },
     {
@@ -583,6 +1760,7 @@
       "playerCount": 73,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/juventus.jpg",
       "legendName": "Alessandro Del Piero"
     },
     {
@@ -593,6 +1771,7 @@
       "playerCount": 72,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/bayern-munich.jpg",
       "legendName": "Franz Beckenbauer"
     },
     {
@@ -603,6 +1782,7 @@
       "playerCount": 69,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/ac-milan.jpg",
       "legendName": "Paolo Maldini"
     },
     {
@@ -613,6 +1793,7 @@
       "playerCount": 69,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/arsenal.jpg",
       "legendName": "Thierry Henry"
     },
     {
@@ -623,6 +1804,7 @@
       "playerCount": 68,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/liverpool.jpg",
       "legendName": "Steven Gerrard"
     },
     {
@@ -633,6 +1815,7 @@
       "playerCount": 62,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/paris-saint-germain.jpg",
       "legendName": "Ronaldinho"
     },
     {
@@ -643,6 +1826,7 @@
       "playerCount": 61,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/villarreal.jpg",
       "legendName": "Santi Cazorla"
     },
     {
@@ -653,6 +1837,7 @@
       "playerCount": 59,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/borussia-dortmund.jpg",
       "legendName": "Robert Lewandowski"
     },
     {
@@ -663,6 +1848,7 @@
       "playerCount": 59,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/tottenham-hotspur.jpg",
       "legendName": "Harry Kane"
     },
     {
@@ -673,6 +1859,7 @@
       "playerCount": 57,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/inter-milan.jpg",
       "legendName": "Javier Zanetti"
     },
     {
@@ -683,6 +1870,7 @@
       "playerCount": 55,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/atletico-madrid.jpg",
       "legendName": "Fernando Torres"
     },
     {
@@ -693,6 +1881,7 @@
       "playerCount": 54,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/aston-villa.jpg",
       "legendName": "John McGinn"
     },
     {
@@ -703,6 +1892,7 @@
       "playerCount": 52,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/bayer-leverkusen.jpg",
       "legendName": "Michael Ballack"
     },
     {
@@ -713,6 +1903,7 @@
       "playerCount": 52,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/leeds-united.jpg",
       "legendName": "Eric Cantona"
     },
     {
@@ -723,6 +1914,7 @@
       "playerCount": 52,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/valencia.jpg",
       "legendName": "David Villa"
     },
     {
@@ -733,6 +1925,7 @@
       "playerCount": 51,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/brighton.jpg",
       "legendName": "Lewis Dunk"
     },
     {
@@ -743,6 +1936,7 @@
       "playerCount": 51,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/lyon.jpg",
       "legendName": "Karim Benzema"
     },
     {
@@ -753,6 +1947,7 @@
       "playerCount": 51,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/newcastle-united.jpg",
       "legendName": "Alan Shearer"
     },
     {
@@ -763,6 +1958,7 @@
       "playerCount": 49,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/lille.jpg",
       "legendName": "Eden Hazard"
     },
     {
@@ -773,6 +1969,7 @@
       "playerCount": 49,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/marseille.jpg",
       "legendName": "Didier Drogba"
     },
     {
@@ -783,6 +1980,7 @@
       "playerCount": 49,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/monaco.jpg",
       "legendName": "Thierry Henry"
     },
     {
@@ -793,6 +1991,7 @@
       "playerCount": 48,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/everton.jpg",
       "legendName": "Wayne Rooney"
     },
     {
@@ -803,6 +2002,7 @@
       "playerCount": 48,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/hull-city-a.jpg",
       "legendName": "Lewie Coyle"
     },
     {
@@ -813,6 +2013,7 @@
       "playerCount": 48,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/vfb-stuttgart.jpg",
       "legendName": "Sven Ulreich"
     },
     {
@@ -823,6 +2024,7 @@
       "playerCount": 47,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/ajax.jpg",
       "legendName": "Johan Cruyff"
     },
     {
@@ -833,6 +2035,7 @@
       "playerCount": 47,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/bournemouth.jpg",
       "legendName": "Adam Smith"
     },
     {
@@ -843,6 +2046,7 @@
       "playerCount": 46,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/brentford.jpg",
       "legendName": "Mathias Jensen"
     },
     {
@@ -853,6 +2057,7 @@
       "playerCount": 46,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/real-sociedad.jpg",
       "legendName": "Xabi Alonso"
     },
     {
@@ -863,6 +2068,7 @@
       "playerCount": 45,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/crystal-palace.jpg",
       "legendName": "Jean-Philippe Mateta"
     },
     {
@@ -873,6 +2079,7 @@
       "playerCount": 42,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/fulham.jpg",
       "legendName": "Bobby Moore"
     },
     {
@@ -883,6 +2090,7 @@
       "playerCount": 42,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/girona.jpg",
       "legendName": "Cristhian Stuani"
     },
     {
@@ -893,6 +2101,7 @@
       "playerCount": 41,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/hoffenheim.jpg",
       "legendName": "Oliver Baumann"
     },
     {
@@ -903,6 +2112,7 @@
       "playerCount": 41,
       "honoursCount": 1,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/nottingham-forest.jpg",
       "legendName": "Ryan Yates"
     },
     {
@@ -913,6 +2123,7 @@
       "playerCount": 40,
       "honoursCount": 0,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/rennes.jpg",
       "legendName": "Adrien Truffert"
     },
     {
@@ -923,6 +2134,7 @@
       "playerCount": 39,
       "honoursCount": 2,
       "hasGuide": true,
+      "stadiumPhoto": "/images/stadiums/sevilla.jpg",
       "legendName": "Sergio Ramos"
     }
   ],

@@ -635,7 +635,7 @@ function PlayerProfile({ player, stats, indexable }) {
 
             {tab === 'career' ? (
               <div className={styles.detailPanel}>
-                <div className={styles.detailHead}><div><span className={styles.kicker}>Career</span><h2>The documented path</h2></div><p>Dated spells from the FootyCompass dataset. An open-ended spell is the last recorded club, not a claim of current registration.</p></div>
+                <div className={styles.detailHead}><div><span className={styles.kicker}>Career</span><h2>The documented path</h2></div><p>Dated spells from the FootyCompass archive. An open-ended spell is the last recorded club, not a claim of current registration.</p></div>
                 <div className={styles.careerList}>
                   {player.spells.map((spell, index) => {
                     const itemClub = getClub(spell.clubId);
@@ -676,7 +676,7 @@ function PlayerProfile({ player, stats, indexable }) {
                   ))}
                 </div>
                 {managerHonourItems.length ? <div className={styles.subSection}><h3>Managerial honours</h3><p className={styles.sourceLine}>{managerHonourItems.length} rows are kept separate from the playing record and are not added to the player totals.</p>{managerHonourItems.slice(0, 12).map((honour, index) => <div key={`manager-${honourLabel(honour)}-${index}`} className={styles.honourRow}><span className={styles.honourIndex}>{String(index + 1).padStart(2, '0')}</span><span><strong>{honourLabel(honour)}</strong><small>{honourSeasonLabel(honour)} · managerial record</small></span><strong className={styles.honourCount}>{honour.count}×</strong></div>)}</div> : null}
-                <p className={styles.sourceLine}>Award records from the FootyCompass dataset. Team rows record winning-squad membership, not an appearance. Individual awards and wider recognitions are not added to the team total. Managerial honours are shown separately. This is not a definitive official roll.</p>
+                <p className={styles.sourceLine}>Award records from the FootyCompass archive. Team rows record winning-squad membership, not an appearance. Individual awards and wider recognitions are not added to the team total. Managerial honours are shown separately. This is not a definitive official roll.</p>
               </div>
             ) : null}
 
@@ -687,10 +687,10 @@ function PlayerProfile({ player, stats, indexable }) {
                   <div className={styles.aboutCopy}>
                     <p className={styles.careerShape}>{careerShapeCopy(player)}</p>
                     {sourceBio ? <div className={styles.sourceBio}><span className={styles.kicker}>Source biography</span>{sourceBio.paragraphs.slice(0, 2).map((paragraph) => <p key={paragraph.slice(0, 48)}>{paragraph}</p>)}<p className={styles.sourceLine}>Source summary: <a href={sourceBio.url} target="_blank" rel="noreferrer">Wikipedia — {sourceBio.title} ↗</a> · {sourceBio.license} · retrieved {sourceBio.retrievedAt}. This is an attributed source summary, not original FootyCompass editorial.</p></div> : null}
-                    <p>{player.name} is a {roleLabel(player.role).toLowerCase()} from {nationality}, recorded across {player.spells.length} senior club {player.spells.length === 1 ? 'spell' : 'spells'} in the FootyCompass dataset. The last club in the source is {player.lastClubName || 'not recorded'}.</p>
+                    <p>{player.name} is a {roleLabel(player.role).toLowerCase()} from {nationality}, recorded across {player.spells.length} senior club {player.spells.length === 1 ? 'spell' : 'spells'} in the FootyCompass archive. The last club in the source is {player.lastClubName || 'not recorded'}.</p>
                     <p>This profile separates the identity and career record from the statistics layer. Where a season table exists, appearances, goals, assists and minutes are shown with their source and scope. Where a field is missing, the page says so instead of filling the gap.</p>
                     <p>FootyCompass is an independent football archive. The aim is a readable, sourced profile — not a ratings product or a live registration feed.</p>
-                    <p className={styles.sourceLine}>Biographical framing is original FootyCompass copy. It is based on the linked dataset and source records, not copied article text.</p>
+                    <p className={styles.sourceLine}>Biographical framing is original FootyCompass copy. It is based on the linked archive and source records, not copied article text.</p>
                   </div>
                   <aside className={styles.aboutFacts}>
                     <div><span>Full name</span><strong>{player.fullName || player.name}</strong></div>

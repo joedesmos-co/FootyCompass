@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-10T11:21:57.677Z",
+  "policy": "Removed stat-record rows misclassified as honours. Counts represented career statistics or records, not award quantities.",
+  "removed": [
+    {
+      "id": "david-villa",
+      "competition": "Largest streak of games having scored (by a Spanish international)",
+      "removed": 1
+    },
+    {
+      "id": "beth-mead",
+      "competition": "All-time most assists",
+      "removed": 1
+    },
+    {
+      "id": "javier-hernandez",
+      "competition": "Mexico all-time top goalscorer",
+      "removed": 1
+    }
+  ]
+}

@@ -16,10 +16,21 @@ const PUZZLES = JSON.parse(fs.readFileSync('src/data/connectionsPuzzles.json', '
 const { clubGuides } = await import(new URL('../src/content/articles.js', import.meta.url));
 const guideIds = new Set(clubGuides.map((guide) => guide.clubId));
 const routable = new Set(ROUTES.routes.filter((route) => route.type === 'club').map((route) => route.path.split('/').pop()));
+const honourTotals = (player) => {
+  let teamTitles = 0;
+  let individualAwards = 0;
+  for (const honour of player.honours || []) {
+    if (honour.capacity === 'manager') continue;
+    if (honour.tier === 'team') teamTitles += Number(honour.count) || 1;
+    if (honour.tier === 'individual') individualAwards += Number(honour.count) || 1;
+  }
+  return { teamTitles, individualAwards };
+};
 const players = DATA.players.map((player) => ({
+  ...honourTotals(player),
   id: player.id, name: player.name, nationality: player.nationality, role: player.role,
   lastClubId: player.lastClubId, lastClubName: player.lastClubName, birthYear: player.birthYear,
-  honoursCount: (player.honours || []).length, hasPortrait: Boolean(PORTRAITS.players?.[player.id]?.file),
+  honoursCount: honourTotals(player).teamTitles, hasPortrait: Boolean(PORTRAITS.players?.[player.id]?.file),
   portrait: PORTRAITS.players?.[player.id]?.file || null, careerApps: CAREER[player.id]?.apps ?? STATS.players?.[player.id]?.career?.allClub?.apps ?? null, careerGoals: CAREER[player.id]?.goals ?? STATS.players?.[player.id]?.career?.allClub?.goals ?? null,
   internationalApps: CAREER[player.id]?.international?.apps ?? null, internationalGoals: CAREER[player.id]?.international?.goals ?? null,
   gender: player.gender || 'men',
@@ -36,9 +47,9 @@ const home = {
   counts: { players: DATA.players.length, clubs: clubs.length, guides: clubGuides.length, games: 5 },
   featuredPlayers: featuredPlayerIds.map((id) => players.find((player) => player.id === id)).filter(Boolean),
   featuredClubs: featuredClubIds.map((id) => clubs.find((club) => club.id === id)).filter(Boolean),
-  topPlayers: [...players].sort((a, b) => b.honoursCount - a.honoursCount || a.name.localeCompare(b.name)).slice(0, 6),
+  topPlayers: [...players].sort((a, b) => b.teamTitles - a.teamTitles || b.individualAwards - a.individualAwards || a.name.localeCompare(b.name)).slice(0, 6),
   daily: {
-    players: [...players].filter((player) => player.hasPortrait && player.careerApps != null).sort((a, b) => b.honoursCount - a.honoursCount || a.name.localeCompare(b.name)).slice(0, 12).map((player) => ({ id: player.id, name: player.name, nationality: player.nationality, role: player.role, portrait: player.portrait, careerApps: player.careerApps, careerGoals: player.careerGoals, honoursCount: player.honoursCount })),
+    players: [...players].filter((player) => player.hasPortrait && player.careerApps != null).sort((a, b) => b.teamTitles - a.teamTitles || b.individualAwards - a.individualAwards || a.name.localeCompare(b.name)).slice(0, 12).map((player) => ({ id: player.id, name: player.name, nationality: player.nationality, role: player.role, portrait: player.portrait, careerApps: player.careerApps, careerGoals: player.careerGoals, teamTitles: player.teamTitles, individualAwards: player.individualAwards })),
     clubs: [...clubs].sort((a, b) => b.playerCount - a.playerCount || a.name.localeCompare(b.name)).slice(0, 12).map((club) => ({ id: club.id, name: club.name, leagueName: club.leagueName, country: club.country, playerCount: club.playerCount, hasGuide: club.hasGuide, stadium: club.stadium })),
     seasons: FEATURED.slice(0, 8).map((season) => ({ id: season.id, clubId: season.clubId, clubName: season.clubName, season: season.season, title: season.title, manager: season.manager, summary: season.summary, achievement: season.achievement, keyPlayers: (season.keyPlayerIds || []).map((id) => players.find((player) => player.id === id)?.name).filter(Boolean) })),
     connections: PUZZLES.slice(0, 8).map((puzzle) => ({ id: puzzle.id, type: puzzle.connectionType, difficulty: puzzle.difficulty, a: { id: puzzle.a.id, name: puzzle.a.name, clubs: puzzle.a.clubs?.slice(0, 3) || [] }, b: { id: puzzle.b.id, name: puzzle.b.name, clubs: puzzle.b.clubs?.slice(0, 3) || [] } })),

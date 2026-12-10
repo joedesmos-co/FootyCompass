@@ -1,6 +1,6 @@
 # Profile completeness
 
-Generated: 2026-12-10T02:24:08.494Z
+Generated: 2026-12-10T11:27:45.984Z
 
 ## Player profiles
 

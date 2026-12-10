@@ -115,11 +115,17 @@ const server = http.createServer(async (req, res) => {
     const compressible = /^(text\/|application\/(json|xml|javascript|manifest)|image\/svg)/.test(mime);
     if (compressible && String(req.headers['accept-encoding'] || '').includes('gzip')) {
       res.writeHead(status, { ...headers, 'Content-Encoding': 'gzip', Vary: 'Accept-Encoding' });
-      fs.createReadStream(filePath).pipe(zlib.createGzip({ level: 6 })).pipe(res);
+      const source = fs.createReadStream(filePath);
+      const gzip = zlib.createGzip({ level: 6 });
+      source.on('error', () => { try { res.destroy(); } catch { /* closed */ } });
+      gzip.on('error', () => { try { res.destroy(); } catch { /* closed */ } });
+      source.pipe(gzip).pipe(res);
       return;
     }
     res.writeHead(status, headers);
-    fs.createReadStream(filePath).pipe(res);
+    const stream = fs.createReadStream(filePath);
+    stream.on('error', () => { try { res.destroy(); } catch { /* closed */ } });
+    stream.pipe(res);
   } catch (error) {
     res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Internal server error');
@@ -127,6 +133,10 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
+server.on('clientError', (_error, socket) => {
+  try { socket.end('HTTP/1.1 400 Bad Request\r\n\r\n'); } catch { /* closed */ }
+});
+server.on('error', (error) => { console.error(error); });
 server.listen(port, '127.0.0.1', () => {
   console.log(`FootyCompass preview: http://127.0.0.1:${port} (${root})`);
 });

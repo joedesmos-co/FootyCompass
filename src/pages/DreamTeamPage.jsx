@@ -70,7 +70,7 @@ export default function DreamTeamPage() {
               <span className="eyebrow">Starting point</span>
               <h2>Choose a direction.</h2>
             </div>
-            <span className={styles.presetNote}>Presets fill a 4-3-3 from the current dataset. Edit anything after loading.</span>
+            <span className={styles.presetNote}>Presets fill a 4-3-3 from the current archive. Edit anything after loading.</span>
           </div>
           <div className={styles.presetGrid}>
             <div className={`${styles.presetCard} ${mode === 'alltime' ? styles.presetActive : ''}`}>

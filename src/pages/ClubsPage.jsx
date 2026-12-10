@@ -119,7 +119,7 @@ export default function ClubsPage() {
 
           <div className={styles.activeFilterRow}>
             <span className={styles.filterMeta}>{filtered.length} profiles · {allClubs.reduce((sum, club) => sum + club.playerCount, 0)} club-player links</span>
-            <span className={styles.filterNote}>Profiles are snapshots of our dataset, not live squad lists.</span>
+            <span className={styles.filterNote}>Profiles are snapshots of the archive, not live squad lists.</span>
           </div>
 
           {filtered.length ? (

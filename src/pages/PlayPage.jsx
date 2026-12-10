@@ -73,7 +73,7 @@ export default function PlayPage() {
               <span className="eyebrow">Play / four games</span>
               <h1 className={playStyles.heroTitle}>Football knowledge, without the trick questions.</h1>
               <p className={playStyles.heroLede}>
-                Every question is generated from the same sourced dataset as the profiles. No invented players, no ambiguous answers, no placeholder modes. Choose a game and start playing immediately.
+                Every question is generated from the same sourced archive as the profiles. No invented players, no ambiguous answers, no placeholder modes. Choose a game and start playing immediately.
               </p>
               <div className={playStyles.heroActions}>
                 <ButtonLink to="/play/daily" size="lg">Play today’s challenge</ButtonLink>
@@ -82,7 +82,7 @@ export default function PlayPage() {
             </div>
             <div className={playStyles.heroMark} aria-hidden="true">
               <CompassMark size={170} title={null} />
-              <span>04 games · one dataset</span>
+              <span>04 games · one archive</span>
             </div>
           </div>
         </div>

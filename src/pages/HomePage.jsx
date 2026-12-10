@@ -103,7 +103,7 @@ export default function HomePage() {
         </div>
         <div className={`container ${styles.coverTicker}`} aria-label="Football records">
           <span className={styles.tickerLabel}>On the record</span>
-          <p><b>Messi</b> {messiLeague?.apps} / {messiLeague?.goals} / {messiLeague?.assists} <small>2026 MLS</small></p>
+          <p><b>Messi</b> {messiLeague?.apps} / {messiLeague?.goals} / {messiLeague?.assists} <small>2026 MLS regular season</small></p>
           {haalandLeague ? <p><b>Haaland</b> {haalandLeague.apps} / {haalandLeague.goals} / {haalandLeague.assists} <small>2026–27 PL</small></p> : null}
           {kdbSeason ? <p><b>De Bruyne</b> {kdbSeason.goals} goals · {kdbSeason.assists} assists <small>2019–20 PL</small></p> : null}
           <Link to="/explore/players">Open the register →</Link>
@@ -170,9 +170,10 @@ export default function HomePage() {
             ) : null}
             {dailyClub ? (
               <Link to={`/clubs/${dailyClub.id}`} className={styles.dailyClub}>
+                {dailyClub.stadiumPhoto ? <img className={styles.dailyClubPhoto} src={dailyClub.stadiumPhoto} alt={`${dailyClub.name} stadium`} loading="lazy" decoding="async" /> : null}
                 <div className={styles.dailyClubTop}><ClubMark club={dailyClub} size={56} /><span className={styles.dailyLabel}>Club to explore</span></div>
                 <h3>{dailyClub.name}</h3>
-                <p>{dailyClub.playerCount} career links · {dailyClub.honoursCount} recorded honour rows</p>
+                <p>{dailyClub.playerCount} career links · {dailyClub.honoursCount} recorded honour competitions</p>
                 {dailyClub.legendName ? <div className={styles.dailyLegend}><span>Legend file</span><strong>{dailyClub.legendName}</strong></div> : null}
                 <strong>Open the clubhouse →</strong>
               </Link>
@@ -208,15 +209,15 @@ export default function HomePage() {
         <div className="container">
           <div className={styles.sectionIntro}>
             <div><span className="eyebrow">Record book</span><h2>The record book.</h2></div>
-            <p>Three placed to begin: the most decorated record in coverage, the longest documented career and the deepest club register.</p>
+            <p>Three records from different dimensions: team titles in winning-squad rows, the longest documented career and the deepest club register.</p>
           </div>
           <div className={styles.recordGrid}>
             {decorated ? (
               <Link to={`/players/${decorated.id}`} className={styles.recordCard}>
                 <span className={styles.recordNumber}>01</span>
-                <span className={styles.recordLabel}>Most decorated in coverage</span>
+                <span className={styles.recordLabel}>Most recorded team titles</span>
                 <strong>{decorated.name}</strong>
-                <p>{decorated.total} recorded honour{decorated.total === 1 ? '' : 's'} in the dataset. Counts are the source’s own rows, not a claim to a complete medal cabinet.</p>
+                <p>{decorated.teamTitles} team title{decorated.teamTitles === 1 ? '' : 's'} in winning-squad rows and {decorated.individualAwards} individual award{decorated.individualAwards === 1 ? '' : 's'}. Individual awards are not added to the team total.</p>
                 <span className={styles.recordLink}>Open profile →</span>
               </Link>
             ) : null}
@@ -340,7 +341,7 @@ export default function HomePage() {
         <div className={`container ${styles.trustGrid}`}>
           <div><span className="eyebrow">Trust</span><h2>Built on records, not assumptions.</h2></div>
           <div className={styles.trustItems}>
-            <div><strong>Sourced</strong><p>Identity and career spells come from the FootyCompass dataset, built from Wikidata.</p><Link to="/sources">Data sources →</Link></div>
+            <div><strong>Sourced</strong><p>Identity and career spells come from the FootyCompass archive, built from Wikidata.</p><Link to="/sources">Data sources →</Link></div>
             <div><strong>Honest</strong><p>Season statistics are shown only where a validated source exists. Unavailable numbers stay unavailable.</p><Link to="/sources">Coverage notes →</Link></div>
             <div><strong>Correctable</strong><p>Every profile has a corrections route. We show the date and limits of the snapshot.</p><Link to="/contact">Corrections →</Link></div>
           </div>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:24:08.866Z",
+  "generatedAt": "2026-12-10T11:27:46.401Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -27,8 +27,8 @@
     "playerCareerTotalPlayers": 1475,
     "playerInternationalStats": 731,
     "seasonRows": 16113,
-    "clubProfilesWithStadiumPhoto": 103,
-    "stadiumPhotosAccepted": 103,
+    "clubProfilesWithStadiumPhoto": 116,
+    "stadiumPhotosAccepted": 116,
     "clubSeasonRecords": 428,
     "clubSeasonClubs": 428,
     "clubSeasonMatches": 128346,
@@ -1233,7 +1233,7 @@
     "withFoundingYear": 997,
     "withSeasonRecords": 428,
     "profilesWithFoundingYear": 792,
-    "profilesWithStadiumPhoto": 103,
+    "profilesWithStadiumPhoto": 116,
     "profilesWithSeasonRecords": 368,
     "profilesWithGuide": 177,
     "missingProfileCoverage": 601
@@ -1331,20 +1331,20 @@
   },
   "stadiums": {
     "checked": 102,
-    "accepted": 103,
+    "accepted": 116,
     "rejected": 23,
     "licences": {
-      "CC BY 3.0": 8,
-      "CC BY-SA 2.0": 8,
+      "CC BY 3.0": 9,
+      "CC BY-SA 2.0": 10,
       "CC BY 4.0": 9,
       "CC BY 2.0": 12,
-      "CC BY-SA 4.0": 31,
-      "CC BY-SA 3.0": 11,
-      "CC0": 5,
+      "CC BY-SA 4.0": 36,
+      "CC BY-SA 3.0": 13,
+      "CC0": 6,
       "CC BY 2.5": 2,
       "Public domain": 4,
       "CC BY-SA 2.5": 1,
-      "CC BY-SA 3.0 de": 12
+      "CC BY-SA 3.0 de": 14
     },
     "manifest": "src/data/stadiumPhotos.json",
     "files": "public/images/stadiums/",

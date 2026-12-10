@@ -6,20 +6,20 @@ Selected from existing original club guides by documented player coverage. This 
 
 | Club | Players | Guide | Stadium | Photo | Honours | Managers | Legends | Rivals | Seasons | Culture |
 |---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Manchester City | 79 | Y | Y | Y | Y | — | Y | Y | Y | — |
-| Hull City | 48 | Y | Y | — | — | — | Y | — | Y | — |
-| VfB Stuttgart | 48 | Y | Y | — | Y | — | Y | — | Y | — |
-| Bournemouth | 47 | Y | Y | — | — | — | Y | — | Y | — |
-| Brentford | 46 | Y | Y | — | — | — | Y | — | Y | — |
-| Crystal Palace | 45 | Y | Y | — | — | — | Y | — | Y | — |
-| Girona | 42 | Y | Y | — | — | — | Y | — | Y | — |
-| Hoffenheim | 41 | Y | Y | — | — | — | Y | — | Y | — |
-| Rennes | 40 | Y | Y | — | — | — | Y | — | Y | — |
-| Sunderland | 38 | Y | Y | — | — | — | Y | — | Y | — |
+| Manchester City | 79 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Hull City | 48 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| VfB Stuttgart | 48 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Bournemouth | 47 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Brentford | 46 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Crystal Palace | 45 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Girona | 42 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Hoffenheim | 41 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Rennes | 40 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| Sunderland | 38 | Y | Y | Y | Y | Y | Y | Y | Y | Y |
 | Borussia Mönchengladbach | 37 | Y | Y | — | Y | — | Y | — | Y | — |
 | Coventry City | 37 | Y | Y | — | — | — | Y | — | Y | — |
-| Nice | 36 | Y | Y | — | Y | — | Y | — | Y | — |
-| Getafe | 35 | Y | Y | — | — | — | Y | — | Y | — |
+| Nice | 36 | Y | Y | Y | Y | — | Y | — | Y | — |
+| Getafe | 35 | Y | Y | Y | — | — | Y | — | Y | — |
 | Mallorca | 34 | Y | Y | — | — | — | Y | — | Y | — |
 | Rayo Vallecano | 33 | Y | Y | — | — | — | Y | — | Y | — |
 | Ipswich Town | 32 | Y | Y | — | — | — | Y | — | Y | — |
@@ -38,13 +38,13 @@ Selected from existing original club guides by documented player coverage. This 
 | R.C. Lens | 19 | Y | Y | — | Y | — | Y | — | Y | — |
 | Strasbourg | 19 | Y | Y | — | Y | — | Y | — | Y | — |
 | Blackburn Rovers | 17 | Y | Y | — | Y | — | Y | — | Y | — |
-| Club Brugge K.V. | 17 | Y | Y | — | — | — | Y | — | — | — |
+| Club Brugge K.V. | 17 | Y | Y | Y | — | — | Y | — | — | — |
 | K.R.C. Genk | 16 | Y | Y | — | — | — | Y | — | — | — |
 | Middlesbrough | 16 | Y | Y | — | — | — | Y | — | Y | — |
 | R.S.C. Anderlecht | 16 | Y | Y | — | — | — | Y | — | Y | — |
-| FC Basel | 15 | Y | Y | — | — | — | Y | — | — | — |
+| FC Basel | 15 | Y | Y | Y | — | — | Y | — | — | — |
 | Norwich City | 15 | Y | Y | — | — | — | Y | — | Y | — |
 | Parma | 15 | Y | Y | Y | — | — | Y | — | Y | — |
 | Real Valladolid | 15 | Y | Y | — | — | — | Y | — | Y | — |
 
-Documented legend sets added in the initial selection pass: **11**. Later reruns found no additional clubs needing a legend set.
+Documented legend sets added: **0**.

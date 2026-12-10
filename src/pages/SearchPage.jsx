@@ -143,7 +143,7 @@ export default function SearchPage() {
               ) : (
                 <EmptyState
                   title="No results in this section."
-                  description="Try the Everything filter, a shorter name, or a different spelling. If the entity is not in our dataset, it will not appear — we do not generate placeholder profiles."
+                  description="Try the Everything filter, a shorter name, or a different spelling. If the entity is not in the archive, it will not appear — we do not generate placeholder profiles."
                   action={<button type="button" className={styles.filterReset} onClick={() => setFilter('all')}>Search everything</button>}
                 />
               )}
@@ -172,7 +172,7 @@ export default function SearchPage() {
                     </button>
                   ))}
                 </div>
-                <p className={styles.startNote}>Try a surname, a club city, a competition, or a phrase like “total football”. The index covers the full dataset and all original guides.</p>
+                <p className={styles.startNote}>Try a surname, a club city, a competition, or a phrase like “total football”. The index covers the full archive and all original guides.</p>
               </div>
               <div className={styles.startPanel}>
                 <span className="eyebrow">Browse instead</span>

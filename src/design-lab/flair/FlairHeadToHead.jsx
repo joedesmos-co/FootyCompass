@@ -28,7 +28,8 @@ export default function FlairHeadToHead() {
     { label: 'Career goals', a: a?.careerGoals, b: b?.careerGoals },
     { label: 'International caps', a: a?.internationalApps, b: b?.internationalApps },
     { label: 'International goals', a: a?.internationalGoals, b: b?.internationalGoals },
-    { label: 'Recorded honours', a: a?.honoursCount, b: b?.honoursCount },
+    { label: 'Team titles', a: a?.teamTitles, b: b?.teamTitles },
+    { label: 'Individual awards', a: a?.individualAwards, b: b?.individualAwards },
   ], [a, b]);
   const portraitA = players.find((player) => player.id === aId)?.portrait;
   const portraitB = players.find((player) => player.id === bId)?.portrait;

@@ -57,7 +57,7 @@ export default function ExplorePage() {
         <div className="container">
           <div className={styles.tableHeading}>
             <div><span className="eyebrow">Games, tools and reading</span><h2>Use the archive.</h2></div>
-            <p>The dataset is the foundation. These surfaces turn it into questions, tactics and stories.</p>
+            <p>The archive is the foundation. These surfaces turn it into questions, tactics and stories.</p>
           </div>
           <div className={styles.collectionGrid}>
             {DESTINATIONS.map((item) => (

@@ -87,7 +87,7 @@ function ResultCard({ result }) {
         <span>In the current data</span>
       </div>
       <h3>No link found between {result.a.name} and {result.b.name}.</h3>
-      <p>They may still be connected through a player or club outside our dataset. We do not invent a path to fill the gap.</p>
+      <p>They may still be connected through a player or club outside the archive. We do not invent a path to fill the gap.</p>
     </div>
   );
 }

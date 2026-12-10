@@ -41,7 +41,7 @@ export default function LeaguesPage() {
               <span className="eyebrow">Explore / leagues</span>
               <h1 className={styles.directoryTitle}>Nine leagues. Different football arguments.</h1>
               <p className={styles.directoryLede}>
-                Each league page collects the clubs, players and recorded title history in our dataset. We do not publish live tables, fixtures or results; those need a different data source and a different freshness standard.
+                Each league page collects the clubs, players and recorded title history in the archive. We do not publish live tables, fixtures or results; those need a different data source and a different freshness standard.
               </p>
             </div>
             <div className={styles.directoryCount}>
@@ -106,7 +106,7 @@ export default function LeaguesPage() {
           </div>
 
           <div className={styles.coverageFooter}>
-            <span>{players.length} players in the shared dataset · {clubs.filter((c) => c.playerCount >= 3).length} club profiles</span>
+            <span>{players.length} players in the shared archive · {clubs.filter((c) => c.playerCount >= 3).length} club profiles</span>
             <Link to="/explore/clubs">Browse clubs instead →</Link>
           </div>
         </div>

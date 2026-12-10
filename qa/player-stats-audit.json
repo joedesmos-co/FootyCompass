@@ -1,63 +1,18 @@
 {
-  "generatedAt": "2026-12-08T11:50:23.255Z",
+  "generatedAt": "2026-12-10T11:20:39.087Z",
   "datasetRetrievedAt": "2026-12-06",
   "totals": {
-    "players": 1617,
-    "withStatistics": 1407,
-    "withoutStatistics": 210,
+    "players": 1622,
+    "withStatistics": 1475,
+    "withoutStatistics": 147,
     "withOfficialOverlay": 843,
-    "withInternational": 697,
+    "withInternational": 731,
     "seasonRows": 16113,
     "withAssists": 554,
     "withMinutes": 696,
     "verifiedCurrentPlayers": 1884
   },
   "missing": [
-    {
-      "id": "pele",
-      "name": "Pelé",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "ferenc-puskas",
-      "name": "Ferenc Puskás",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "mia-hamm",
-      "name": "Mia Hamm",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "hope-solo",
-      "name": "Hope Solo",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "gheorghe-hagi",
-      "name": "Gheorghe Hagi",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "carli-lloyd",
-      "name": "Carli Lloyd",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "birgit-prinz",
-      "name": "Birgit Prinz",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "nadine-angerer",
-      "name": "Nadine Angerer",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "alexandra-popp",
-      "name": "Alexandra Popp",
-      "reason": "No compatible career table"
-    },
     {
       "id": "aitor-fraga",
       "name": "Aitor Fraga",
@@ -66,16 +21,6 @@
     {
       "id": "alberto-risco",
       "name": "Alberto Risco",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "alexander-shaw",
-      "name": "Alexander Shaw",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "amine-sbai",
-      "name": "Amine Sbaï",
       "reason": "No compatible career table"
     },
     {
@@ -89,43 +34,13 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "christ-tape",
-      "name": "Christ Tape",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "daniel-pinter",
-      "name": "Daniel Pinter",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "david-hamansenya",
-      "name": "David Hamansenya",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "diego-llorente",
       "name": "Diego Llorente",
       "reason": "No compatible career table"
     },
     {
-      "id": "fricio-caicedo",
-      "name": "Fricio Caicedo",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "german-berterame",
-      "name": "Germán Berterame",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "ilyas-chaira",
       "name": "Ilyas Chaira",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "israel-boatwright",
-      "name": "Israel Boatwright",
       "reason": "No compatible career table"
     },
     {
@@ -139,23 +54,8 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "julian-ryerson",
-      "name": "Julian Ryerson",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "mael-gernigon",
-      "name": "Maël Gernigon",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "marcos-fernandez",
       "name": "Marcos Fernández",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "mateo-silvetti",
-      "name": "Mateo Silvetti",
       "reason": "No compatible career table"
     },
     {
@@ -171,11 +71,6 @@
     {
       "id": "pau-torres",
       "name": "Pau Torres",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "paul-erevbenagie",
-      "name": "Paul Erevbenagie",
       "reason": "No compatible career table"
     },
     {
@@ -206,11 +101,6 @@
     {
       "id": "pol-lozano",
       "name": "Pol Lozano",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "preston-plambeck",
-      "name": "Preston Plambeck",
       "reason": "No compatible career table"
     },
     {
@@ -324,18 +214,8 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "santiago-morales",
-      "name": "Santiago Morales",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "savinho",
       "name": "Savinho",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "sean-dulic",
-      "name": "Sean Dulic",
       "reason": "No compatible career table"
     },
     {
@@ -404,11 +284,6 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "teddy-boulhendi",
-      "name": "Teddy Boulhendi",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "thiago-pitarch",
       "name": "Thiago Pitarch",
       "reason": "No compatible career table"
@@ -451,11 +326,6 @@
     {
       "id": "tyler-adams",
       "name": "Tyler Adams",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "tyler-hall",
-      "name": "Tyler Hall",
       "reason": "No compatible career table"
     },
     {
@@ -609,11 +479,6 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "jake-bidwell",
-      "name": "Jake Bidwell",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "jose-manuel-arias-copete",
       "name": "José Manuel Arias Copete",
       "reason": "No compatible career table"
@@ -659,53 +524,8 @@
       "reason": "No compatible career table"
     },
     {
-      "id": "braiden-graham",
-      "name": "Braiden Graham",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "jayden-lienou",
-      "name": "Jayden Lienou",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "dermot-mee",
-      "name": "Dermot Mee",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "jaydan-kamason",
-      "name": "Jaydan Kamason",
-      "reason": "No compatible career table"
-    },
-    {
       "id": "andrey-santos",
       "name": "Andrey Santos",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "bisiwu",
-      "name": "Bisiwu",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "guillem-victor",
-      "name": "Guillem Victor",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "mestre",
-      "name": "Mestre",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "javi-navarro",
-      "name": "Javi Navarro",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "illia-voloshyn",
-      "name": "Illia Voloshyn",
       "reason": "No compatible career table"
     },
     {
@@ -726,11 +546,6 @@
     {
       "id": "miguel-sierra",
       "name": "Miguel Sierra",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "ibra",
-      "name": "Ibra",
       "reason": "No compatible career table"
     },
     {
@@ -756,11 +571,6 @@
     {
       "id": "ivan-medina",
       "name": "Ivan Medina",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "adam-arvelo",
-      "name": "Adam Arvelo",
       "reason": "No compatible career table"
     },
     {
@@ -816,11 +626,6 @@
     {
       "id": "united-jaka-bijol",
       "name": "Jaka Bijol",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "united-tynan-thompson",
-      "name": "Tynan Thompson",
       "reason": "No compatible career table"
     },
     {
@@ -936,126 +741,6 @@
     {
       "id": "vallecano-emil-audero",
       "name": "Emil Audero",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "sergi-puig",
-      "name": "Sergi Puig",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "stuttgart-dominik-nothnagel",
-      "name": "Dominik Nothnagel",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "lukas-petersson",
-      "name": "Lúkas Petersson",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "luis-engelns",
-      "name": "Luis Engelns",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "cajetan-lenz",
-      "name": "Cajetan Lenz",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "frankfurt-jeremiaha-maluze",
-      "name": "Jeremiaha Maluze",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "monchengladbach-iaia-manco-danfa",
-      "name": "Iaia Manco Danfa",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "bremen-ramiz-hamouda",
-      "name": "Ramiz Hamouda",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "kelyann-bezahaf",
-      "name": "Kelyann Bezahaf",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "mathys-niflore",
-      "name": "Mathys Niflore",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "ismail-diallo",
-      "name": "Ismaïl Diallo",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "alexis-vossah",
-      "name": "Alexis Vossah",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "abu-francis",
-      "name": "Abu Francis",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "rafik-messali",
-      "name": "Rafik Messali",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "sion-oppong",
-      "name": "Sion Oppong",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "joseph-kalulu",
-      "name": "Joseph Kalulu",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "emmanuel-biumla",
-      "name": "Emmanuel Biumla",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "lilian-raolisoa",
-      "name": "Lilian Raolisoa",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "louis-mouton",
-      "name": "Louis Mouton",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "yassin-belkhdim",
-      "name": "Yassin Belkhdim",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "marius-louer",
-      "name": "Marius Louër",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "usman-simbakoli",
-      "name": "Usman Simbakoli",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "prosper-peter",
-      "name": "Prosper Peter",
-      "reason": "No compatible career table"
-    },
-    {
-      "id": "harouna-djibirin",
-      "name": "Harouna Djibirin",
       "reason": "No compatible career table"
     },
     {
@@ -1995,7 +1680,7 @@
       "name": "F. Bernal",
       "latestSeason": "2026–27",
       "latestSeasonClub": "fluminense",
-      "datasetLastClub": "betis-infobox"
+      "datasetLastClub": "real-betis-balompie"
     },
     {
       "id": "united-vakhtang-salia",
@@ -2036,14 +1721,14 @@
       "id": "bambase-conte",
       "name": "Bambasé Conté",
       "latestSeason": "2026–27",
-      "latestSeasonClub": "tsg-hoffenheim-infobox",
+      "latestSeasonClub": "hoffenheim",
       "datasetLastClub": "elversberg"
     },
     {
       "id": "fisnik-asllani",
       "name": "Fisnik Asllani",
       "latestSeason": "2026–27",
-      "latestSeasonClub": "tsg-hoffenheim-infobox",
+      "latestSeasonClub": "hoffenheim",
       "datasetLastClub": "elversberg"
     },
     {
@@ -2071,7 +1756,7 @@
       "id": "nicolas-lemaitre",
       "name": "Nicolas Lemaître",
       "latestSeason": "2025–26",
-      "latestSeasonClub": "troyes-infobox",
+      "latestSeasonClub": "es-troyes",
       "datasetLastClub": "rennes"
     },
     {
@@ -2225,6 +1910,12 @@
       "name": "Fraser Forster",
       "verifiedCurrentClub": "bournemouth",
       "latestSeasonClub": "tottenham-hotspur"
+    },
+    {
+      "id": "german-berterame",
+      "name": "Germán Berterame",
+      "verifiedCurrentClub": "inter-miami",
+      "latestSeasonClub": "san-lorenzo-de-almagro"
     },
     {
       "id": "giannis-konstantelias",
@@ -2425,6 +2116,12 @@
       "latestSeasonClub": "botafogo-infobox"
     },
     {
+      "id": "bisiwu",
+      "name": "Bisiwu",
+      "verifiedCurrentClub": "barcelona",
+      "latestSeasonClub": "club-nxt-infobox"
+    },
+    {
       "id": "sergio",
       "name": "Sergio",
       "verifiedCurrentClub": "real-madrid",
@@ -2461,46 +2158,16 @@
       "latestSeasonClub": "volendam-infobox"
     },
     {
-      "id": "m-roman",
-      "name": "M. Román",
-      "verifiedCurrentClub": "celta-vigo",
-      "latestSeasonClub": "celta-infobox"
-    },
-    {
       "id": "sazonov",
       "name": "Sazonov",
       "verifiedCurrentClub": "getafe",
       "latestSeasonClub": "torino"
     },
     {
-      "id": "a-valles",
-      "name": "Á.valles",
-      "verifiedCurrentClub": "real-betis-balompie",
-      "latestSeasonClub": "betis-infobox"
-    },
-    {
       "id": "f-bernal",
       "name": "F. Bernal",
       "verifiedCurrentClub": "real-betis-balompie",
       "latestSeasonClub": "fluminense"
-    },
-    {
-      "id": "v-gomez",
-      "name": "V. Gómez",
-      "verifiedCurrentClub": "real-betis-balompie",
-      "latestSeasonClub": "betis-infobox"
-    },
-    {
-      "id": "riquelme",
-      "name": "Riquelme",
-      "verifiedCurrentClub": "real-betis-balompie",
-      "latestSeasonClub": "betis-infobox"
-    },
-    {
-      "id": "n-deossa",
-      "name": "N. Deossa",
-      "verifiedCurrentClub": "real-betis-balompie",
-      "latestSeasonClub": "betis-infobox"
     },
     {
       "id": "united-vakhtang-salia",
@@ -2539,70 +2206,16 @@
       "latestSeasonClub": "dynamo-dresden"
     },
     {
-      "id": "robin-hranac",
-      "name": "Robin Hranáč",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
+      "id": "stuttgart-dominik-nothnagel",
+      "name": "Dominik Nothnagel",
+      "verifiedCurrentClub": "vfb-stuttgart",
+      "latestSeasonClub": "fsv-frankfurt"
     },
     {
-      "id": "valentin-gendrey",
-      "name": "Valentin Gendrey",
+      "id": "luis-engelns",
+      "name": "Luis Engelns",
       "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "mats-rots",
-      "name": "Mats Rots",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "leon-avdullahu",
-      "name": "Leon Avdullahu",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "nathan-de-cat",
-      "name": "Nathan De Cat",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "bambase-conte",
-      "name": "Bambasé Conté",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "alexander-prass",
-      "name": "Alexander Prass",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "max-moerstedt",
-      "name": "Max Moerstedt",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "adam-hlozek",
-      "name": "Adam Hložek",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "fisnik-asllani",
-      "name": "Fisnik Asllani",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
-    },
-    {
-      "id": "adam-daghim",
-      "name": "Adam Daghim",
-      "verifiedCurrentClub": "hoffenheim",
-      "latestSeasonClub": "tsg-hoffenheim-infobox"
+      "latestSeasonClub": "paderborn-07"
     },
     {
       "id": "monchengladbach-zento-uno",
@@ -2617,6 +2230,12 @@
       "latestSeasonClub": "hansa-rostock-infobox"
     },
     {
+      "id": "bremen-ramiz-hamouda",
+      "name": "Ramiz Hamouda",
+      "verifiedCurrentClub": "werder-bremen",
+      "latestSeasonClub": "birmingham-legion-infobox"
+    },
+    {
       "id": "bremen-youri-regeer",
       "name": "Youri Regeer",
       "verifiedCurrentClub": "werder-bremen",
@@ -2626,7 +2245,7 @@
       "id": "nicolas-lemaitre",
       "name": "Nicolas Lemaître",
       "verifiedCurrentClub": "rennes",
-      "latestSeasonClub": "troyes-infobox"
+      "latestSeasonClub": "es-troyes"
     },
     {
       "id": "anthony-rouault",

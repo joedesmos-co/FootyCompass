@@ -12,9 +12,9 @@ Status: public-beta release candidate. Website-only. No native app, PWA, fabrica
 | Measure | Before | After |
 |---|---:|---:|
 | Players with recorded honours | 1,162 | **1,269** |
-| Honour rows | 11,341 | **11,722** |
+| Honour rows | 11,341 | **11,719** |
 | Major team-title quantity | 6,392 | **6,606** |
-| Individual-award quantity | 7,708 | **7,870** |
+| Individual-award quantity | 7,708 | **7,818** |
 | Core players without honours | 460 | **353** |
 | Core players missing portraits | 303 | **294** |
 | Basic identities | 485 | **485** |
@@ -39,10 +39,21 @@ Safouane Benzahra remains the one missing statistics source and source biography
 ## 3. Honours and portrait coverage
 
 - **1,269 players** with attributed honours.
-- **11,722 rows**.
-- **6,606 team-title quantity** and **7,870 individual-award quantity**.
+- **11,719 rows**.
+- **6,606 team-title quantity** and **7,818 individual-award quantity**.
 - **0 duplicate keys; 0 missing sources; 7 aggregate-only rows.**
-- Nominations, recognitions and managerial rows remain separate.
+Tier-row reconciliation:
+
+| Tier | Rows |
+|---|---:|
+| Team / squad | 4,196 |
+| Individual award | 5,198 |
+| Other team honour | 1,934 |
+| Wider recognition | 390 |
+| Nomination | 1 |
+| **Total** | **11,719** |
+
+Managerial rows inside those tiers: **208 team-title quantity** and **32 individual-award quantity**. Player-only totals are **6,606 team titles** and **7,818 individual awards**. Nominations, recognitions and managerial rows remain separate. The previous 11,341-row tier table was the pre-expansion snapshot and is no longer the current total.
 - New records are source-attributed; representative checks remain in `qa/world-class-honours-crosschecks.json`.
 
 ## 4. Sixty-page quality audit
@@ -139,7 +150,7 @@ Full assessment: `docs/ADSENSE_REVIEW_READINESS.md`.
 | ARIA snapshots | **6 representative pages captured** |
 | Keyboard pass | **Focus moved on all 6 representative pages** |
 | 60-page audit | **54 class 1; 2 class 2; 3 class 3; 1 class 4** |
-| Honours audit | **1,269 players; 11,722 rows; 0 duplicate keys; 0 missing sources** |
+| Honours audit | **1,269 players; 11,719 rows; 0 duplicate keys; 0 missing sources** |
 | Safe build | **4,537 routes / 2,643 indexable; 171,856 links; 0 errors** |
 | Safe Flair suite | **85 passed** |
 | Safe AdSense audit | **4,537 checked; 1,614 eligible; 0 errors; ads.txt exact** |

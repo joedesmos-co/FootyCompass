@@ -227,7 +227,7 @@ function ClubProfileView({ profile }) {
                     <div className={styles.sectionHead}><h2>About the club</h2><span>{guide?.readingTime ? `${guide.readingTime} min read` : 'Sourced club file'}</span></div>
                     <div className={styles.prose}>
                       {players.length < 2 ? <p className={styles.note}>Limited player coverage: this is a source-history profile with verified identity, ground and competition, but only {players.length} player{players.length === 1 ? '' : 's'} in the career graph.</p> : null}
-                      <p>{guide?.sections?.[0]?.paragraphs?.[0] || sourceHistory?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass dataset with ${players.length} players in career coverage.`}</p>
+                      <p>{guide?.sections?.[0]?.paragraphs?.[0] || sourceHistory?.paragraphs?.[0] || `${club.name} is recorded in the FootyCompass archive with ${players.length} players in career coverage.`}</p>
                       <p>{guide?.sections?.[0]?.paragraphs?.[1] || 'The club profile separates identity and recorded honours from the players whose documented careers pass through the club.'}</p>
                       {club.metaSource === 'wikidata' ? <p className={styles.note}>Ground and city are Wikidata source values. Curated overrides replace them for clubs where the historical first value would be misleading.</p> : null}
                     </div>
@@ -433,7 +433,7 @@ function ClubProfileView({ profile }) {
 
               {tab === 'history' ? (
                 <div>
-                  <div className={styles.detailHead}><div><span className={styles.kicker}>History</span><h2>How the club was made</h2></div><p>{guide?.sections?.length ? 'Original FootyCompass editorial with sources on the page.' : 'The dedicated history guide is still being written. These are the recorded identity facts in the dataset.'}</p></div>
+                  <div className={styles.detailHead}><div><span className={styles.kicker}>History</span><h2>How the club was made</h2></div><p>{guide?.sections?.length ? 'Original FootyCompass editorial with sources on the page.' : 'The dedicated history guide is still being written. These are the recorded identity facts in the archive.'}</p></div>
                   {notableSeasons?.length ? <p className={styles.note}><strong>Defining seasons:</strong> {notableSeasons.map((season) => `${season.season} — ${season.note}`).join(' · ')}</p> : null}
                   {guide?.sections?.length ? (
                     <div className={styles.guideLayout}>
@@ -457,7 +457,7 @@ function ClubProfileView({ profile }) {
                 <div>
                   <div className={styles.detailHead}><div><span className={styles.kicker}>Honours</span><h2>The recorded cabinet</h2></div><p>Counts and season labels stay together so the record can be checked.</p></div>
                   <div className={styles.honoursList}>{honours.map((honour, index) => <div key={honour.competition} className={styles.honourDetail}><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{honour.competition}</h3><small>{honour.type}</small><div className={styles.chips}>{(honour.seasons || []).slice(0, 8).map((season) => <span key={season.label}>{season.label}</span>)}</div></div><strong>{honour.count}×</strong></div>)}</div>
-                  <p className={styles.note}>Recorded honours from the FootyCompass dataset. This is not an official complete honours history. {club.heritageSource ? <a href={club.heritageSource} target="_blank" rel="noreferrer">Club history source ↗</a> : null}</p>
+                  <p className={styles.note}>Recorded honours from the FootyCompass archive. This is not an official complete honours history. {club.heritageSource ? <a href={club.heritageSource} target="_blank" rel="noreferrer">Club history source ↗</a> : null}</p>
                 </div>
               ) : null}
 

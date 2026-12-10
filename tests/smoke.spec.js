@@ -46,7 +46,7 @@ test.describe('route smoke tests', () => {
     const response = await page.goto('/this-page-does-not-exist');
     await waitForApp(page);
     expect(response?.status()).toBe(404);
-    await expect(page.locator('h1')).toContainText('not in the dataset');
+    await expect(page.locator('h1')).toContainText('not in the archive');
   });
 
   test('skip link moves keyboard focus to main', async ({ page }) => {

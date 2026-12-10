@@ -75,7 +75,7 @@ export default function ToolsPage() {
           <SectionHeading eyebrow="What works" title="A tool, not a mockup." description="Every control changes the lineup. Every save persists. Every export is generated from the same data you see on screen." />
           <div className={styles.features}>
             <div className={styles.feature}><span>01</span><h3>Seven formations</h3><p>4-3-3, 4-2-3-1, 4-4-2, 3-5-2, 3-4-3, 4-1-4-1 and 5-3-2. Change shape without losing your players.</p></div>
-            <div className={styles.feature}><span>02</span><h3>Searchable pool</h3><p>Filter by role or club, search by name, and see recommendations based on the broad position in the dataset.</p></div>
+            <div className={styles.feature}><span>02</span><h3>Searchable pool</h3><p>Filter by role or club, search by name, and see recommendations based on the broad position in the archive.</p></div>
             <div className={styles.feature}><span>03</span><h3>Local saves</h3><p>Saved lineups stay in your browser. No account, no server, no marketing list. Clear them any time.</p></div>
             <div className={styles.feature}><span>04</span><h3>PNG export</h3><p>Export a 1200×1600 image with your title, formation, players and subtle FootyCompass branding.</p></div>
             <div className={styles.feature}><span>05</span><h3>Touch and keyboard</h3><p>Tap a position on mobile, use the picker on desktop, or tab through the pitch and controls. Touch targets are sized for real use.</p></div>

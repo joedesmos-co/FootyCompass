@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T02:24:08.335Z",
+  "generatedAt": "2026-12-10T11:27:45.804Z",
   "policy": "Attributed Wikipedia Honours sections. Team rows are winning-squad membership, not appearance claims. Individual awards and wider recognitions are counted separately from team titles. No honour is inferred from overlapping club dates.",
   "baselinePlayers": 218,
   "playersWithHonours": 1269,
   "newPlayersBeyondBaseline": 1051,
-  "rows": 11722,
+  "rows": 11719,
   "teamTitles": 6606,
-  "individualAwards": 7870,
+  "individualAwards": 7818,
   "playersWithMissingSource": 0,
   "managerRows": 236,
-  "aggregateOnlyRows": 7,
+  "aggregateOnlyRows": 4,
   "duplicateRows": [],
   "suspicious": [
     {
@@ -77,17 +77,6 @@
       "managerRows": 0,
       "missingSource": 0,
       "aggregateOnly": 0
-    },
-    {
-      "id": "javier-hernandez",
-      "name": "Javier Hernández",
-      "rows": 33,
-      "teamTitles": 10,
-      "individualAwards": 82,
-      "otherRows": 6,
-      "managerRows": 0,
-      "missingSource": 0,
-      "aggregateOnly": 1
     }
   ],
   "topTeamTitles": [
@@ -358,17 +347,6 @@
       "aggregateOnly": 0
     },
     {
-      "id": "javier-hernandez",
-      "name": "Javier Hernández",
-      "rows": 33,
-      "teamTitles": 10,
-      "individualAwards": 82,
-      "otherRows": 6,
-      "managerRows": 0,
-      "missingSource": 0,
-      "aggregateOnly": 1
-    },
-    {
       "id": "son-heung-min",
       "name": "Son Heung-min",
       "rows": 42,
@@ -529,6 +507,17 @@
       "teamTitles": 23,
       "individualAwards": 49,
       "otherRows": 7,
+      "managerRows": 0,
+      "missingSource": 0,
+      "aggregateOnly": 0
+    },
+    {
+      "id": "eden-hazard",
+      "name": "Eden Hazard",
+      "rows": 42,
+      "teamTitles": 14,
+      "individualAwards": 48,
+      "otherRows": 5,
       "managerRows": 0,
       "missingSource": 0,
       "aggregateOnly": 0

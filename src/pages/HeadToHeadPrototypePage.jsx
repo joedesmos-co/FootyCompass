@@ -33,7 +33,7 @@ function formatValue(value) {
   return Number(value).toLocaleString('en-GB');
 }
 function honoursTotal(player) {
-  return player?.honoursCount || 0;
+  return player?.teamTitles ?? player?.honoursCount ?? 0;
 }
 function countries(player) {
   return player?.countriesCount || 0;
@@ -48,7 +48,7 @@ function PlayerSide({ player, side, onOpen }) {
       <h2>{player?.name}</h2>
       <p>{player?.nationality} · {player?.role} · {player?.birthDate?.slice(0, 4) || player?.birthYear || 'birth not recorded'}</p>
       <div className={styles.clubLine}>{club ? <><ClubMark club={club} size={28} /><span>{club.name}</span></> : <span>Club not recorded</span>}</div>
-      <div className={styles.sideStats}><div><strong>{player?.careerApps ?? '—'}</strong><span>career apps</span></div><div><strong>{player?.careerGoals ?? '—'}</strong><span>career goals</span></div><div><strong>{honoursTotal(player)}</strong><span>honours</span></div><div><strong>{countries(player)}</strong><span>countries</span></div></div>
+      <div className={styles.sideStats}><div><strong>{player?.careerApps ?? '—'}</strong><span>career apps</span></div><div><strong>{player?.careerGoals ?? '—'}</strong><span>career goals</span></div><div><strong>{honoursTotal(player)}</strong><span>team titles</span></div><div><strong>{countries(player)}</strong><span>countries</span></div></div>
       <button type="button" className={styles.changeButton} onClick={onOpen}>Change player</button>
     </article>
   );
@@ -81,7 +81,8 @@ export default function HeadToHeadPrototypePage() {
   const contextRows = [
     { label: 'Career clubs', a: a?.spellsCount ?? null, b: b?.spellsCount ?? null },
     { label: 'Countries played in', a: countries(a), b: countries(b) },
-    { label: 'Recorded honours', a: honoursTotal(a), b: honoursTotal(b) },
+    { label: 'Team titles', a: honoursTotal(a), b: honoursTotal(b) },
+    { label: 'Individual awards', a: a?.individualAwards ?? null, b: b?.individualAwards ?? null },
     { label: 'International apps', a: comparisonA?.international?.apps ?? null, b: comparisonB?.international?.apps ?? null },
     { label: 'International goals', a: comparisonA?.international?.goals ?? null, b: comparisonB?.international?.goals ?? null },
   ];

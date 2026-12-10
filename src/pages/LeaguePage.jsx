@@ -43,7 +43,7 @@ export default function LeaguePage() {
                 <div>
                   <h1>{league.name}</h1>
                   <p>{league.country} · {clubs.length} club profiles · {league.playerIds?.length || 0} players in coverage</p>
-                  <p className={styles.dek}>{editorial?.dek || `${league.name} is represented through the clubs and players in the FootyCompass dataset.`}</p>
+                  <p className={styles.dek}>{editorial?.dek || `${league.name} is represented through the clubs and players in the FootyCompass archive.`}</p>
                 </div>
               </div>
               <aside className={styles.leaderCard}>
@@ -82,7 +82,7 @@ export default function LeaguePage() {
             </section>
 
             <section className={styles.section}>
-              <div className={styles.sectionHead}><h2>Recorded title history</h2><span>Season winners in the dataset</span></div>
+              <div className={styles.sectionHead}><h2>Recorded title history</h2><span>Season winners in the archive</span></div>
               {titleLeaders.length ? (
                 <div className={styles.titleTable}>
                   {titleLeaders.map(({ club, honour }, index) => (

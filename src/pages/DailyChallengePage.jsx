@@ -242,7 +242,7 @@ export default function DailyChallengePage() {
             </div>
           </>
         ) : (
-          <p className={styles.dailyResultNote}>Today’s puzzle could not be generated from the current dataset. The rest of the games are still available.</p>
+          <p className={styles.dailyResultNote}>Today’s puzzle could not be generated from the current archive. The rest of the games are still available.</p>
         )}
       </GameShell>
     </>

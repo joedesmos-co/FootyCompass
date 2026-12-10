@@ -37,7 +37,7 @@ export default function LearnPage() {
     <>
       <Seo
         title="Learn football — club guides, history and beginner explainers"
-        description="Original football guides that explain clubs, history and the basics of the game. Specific angles, visible sources and links into the FootyCompass dataset."
+        description="Original football guides that explain clubs, history and the basics of the game. Specific angles, visible sources and links into the FootyCompass archive."
         path="/learn"
         jsonLd={{
           '@context': 'https://schema.org',
