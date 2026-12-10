@@ -79,11 +79,41 @@ Source evaluation and the owner decision are in `docs/STATS_SOURCE_EVALUATION.md
 
 ## 7. QA and performance
 
-*Filled after the final build, safe build and live checks.*
+| Check | Result |
+|---|---|
+| Production build | **5,022 routes / 2,643 indexable** |
+| Static audit | **0 errors, 0 warnings; 195,472 internal links; 0 missing; 0 duplicate titles/descriptions; 0 JSON-LD errors** |
+| Full browser matrix | **718 passed, 27 skipped, 0 failures** |
+| AdSense suite | **30 passed** |
+| AdSense built audit | **5,022 checked; 1,614 eligible; 0 errors; no rendered ad artefacts** |
+| Accessibility | **0 axe violations across 14 surfaces** |
+| 60-page audit | **54 class 1; 2 class 2; 3 class 3; 1 class 4** |
+| Safe build | **4,537 routes / 2,643 indexable; 171,856 links; 0 errors** |
+| Safe Flair suite | **85 passed** |
+| Safe AdSense audit | **4,537 checked; 1,614 eligible; 0 errors** |
+| Live public player (ad hosts blocked) | **100 / 1.1 s LCP / 0 CLS** |
+| Live Flair home | **99 / 2.1 s LCP / 0 CLS** |
+| Live Flair player | **92–95 / 2.9–3.0 s LCP; 0.098 CLS in one run, 0 in the next** |
 
-## 8. Deployment
+The Flair player improvement is real but not perfectly stable across runs; the remaining 0.098 shift is under the 0.1 “good” threshold but remains a known issue.
 
-*Filled after deployment.*
+## 8. Deployment and live verification
+
+- **Production deployment:** `dce6cbe3-37f6-42fb-96cc-f26611e4da6b`
+- **Deployment URL:** `https://dce6cbe3.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `accb12bc`
+- **Rollback point:** `618dcbfc-84a3-484b-acd2-83f19386436e` (`d3196f246`)
+
+Live checks:
+
+- Deployment marker `accb12bc`.
+- `ads.txt` HTTP 200, `text/plain`, exact entry.
+- Homepage shows **Buffon 48 team titles**, no 198 claim, and Messi’s **2026 All club competitions** scope consistently in static and hydrated HTML.
+- Al Hilal, Inter Miami, Palmeiras, Napoli, Sevilla and Boca pages show the corrected venues.
+- Navigating homepage → privacy forced a full document load, removed the script and produced **zero advertising requests after navigation**.
+- Public player Lighthouse 100/1.1 s/0 CLS; Flair home 99/2.1 s/0 CLS.
 
 ## 9. Remaining blockers
 
