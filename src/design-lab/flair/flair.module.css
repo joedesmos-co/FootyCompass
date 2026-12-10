@@ -62,7 +62,7 @@
 .wayCard strong { font-family: 'Barlow Condensed', sans-serif; font-size: 1.7rem; text-transform: uppercase; line-height: 0.95; }
 .wayCard p { margin: 0; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
 .wayCard b { margin-top: 0.4rem; font-size: 0.7rem; }
-.clubStrip, .pageSection { max-width: 1280px; margin: 0 auto; padding: 2rem 1.2rem 3rem; min-height: 72vh; }
+.clubStrip, .pageSection { max-width: 1280px; margin: 0 auto; padding: 2rem 1.2rem 3rem; min-height: 100vh; }
 .sectionHead { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; margin-bottom: 1rem; }
 .sectionHead h1, .sectionHead h2 { margin: 0.2rem 0 0; font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2.1rem,5vw,4rem); line-height: 0.9; text-transform: uppercase; letter-spacing: -0.04em; }
 .sectionHead p { max-width: 44ch; margin: 0; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
