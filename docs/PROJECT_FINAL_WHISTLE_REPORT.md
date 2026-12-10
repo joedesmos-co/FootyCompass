@@ -145,13 +145,27 @@ Full assessment: `docs/ADSENSE_REVIEW_READINESS.md`.
 | Safe AdSense audit | **4,537 checked; 1,614 eligible; 0 errors; ads.txt exact** |
 | Live Lighthouse — public player (ad hosts blocked) | **100 / 1.1 s / 0 CLS** |
 | Live Lighthouse — Flair home | **99 / 1.9–2.0 s / 0 CLS** |
-| Live Lighthouse — Flair player | **94–100 / 1.1–3.0 s / 0 CLS in the latest three runs; one earlier run 0.098** |
+| Live Lighthouse — Flair player | **100 / 1.1–1.2 s / 0 CLS** |
 
 The Flair footer shift was addressed with reserved page height; the latest runs record 0 CLS. Manual VoiceOver/NVDA testing remains outstanding.
 
-## 10. Deployment
+## 10. Deployment and live verification
 
-*Filled after deployment.*
+- **Production deployment:** `40d9f7ea-8daa-4618-a88a-c025c1b0ede3`
+- **Deployment URL:** `https://40d9f7ea.footybrain.pages.dev`
+- **Custom domain:** `https://footycompass.com`
+- **Branch:** `master`
+- **Commit:** `ab7acd1e5`
+- **Rollback point:** previous production deployment `27daa7d9-4eb7-414b-a429-48120dbfe991` (`390111c9`)
+
+Live checks passed:
+
+- `ads.txt` HTTP 200, `text/plain`, exact entry.
+- Eligible pages contain the script exactly once; privacy, games and Flair contain none.
+- No ad DOM/iframes in static HTML.
+- Navigating from the homepage to `/privacy` triggered a full document load (3 main-frame navigations), removed the script and produced **zero advertising requests after navigation**.
+- Deployed Tevez HTML is byte-identical to the safe build; Cloudflare reports `cf-cache-status: DYNAMIC`.
+- Flair player now records **0 CLS** after the reserved-height fix.
 
 ## 11. Remaining blockers
 

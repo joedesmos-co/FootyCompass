@@ -16,7 +16,7 @@ Generated: 2026-12-09. This is an internal release-readiness document, not a cla
 | SEO | Good | 2,643 indexable; canonicals, sitemap, robots and JSON-LD clean |
 | AdSense integration | Technically clean | Script, ads.txt, exclusions and route isolation verified |
 | Privacy and consent | Partial | Policy updated; certified consent message not live |
-| Performance | Strong | Public player 100/1.2–1.3 s ad-host-blocked; Flair home 99 |
+| Performance | Strong | Public player 100/1.1 s / 0 CLS ad-host-blocked; Flair home 99/2.1 s / 0 CLS; Flair player 100/1.1–1.2 s / 0 CLS |
 
 ## Confirmed defects fixed in this release
 
@@ -44,6 +44,12 @@ Generated: 2026-12-09. This is an internal release-readiness document, not a cla
 - Continue portrait acquisition from identity-matched, licensed sources.
 - Complete basic identities with youth/reserve context where available.
 - Consider Flair as the primary visual direction only after owner review.
+
+## Deployment
+
+- Commit: `ab7acd1e5`
+- Production deployment: `40d9f7ea-8daa-4618-a88a-c025c1b0ede3`
+- Rollback: `27daa7d9-4eb7-414b-a429-48120dbfe991` (`390111c9`)
 
 ## Release recommendation
 
