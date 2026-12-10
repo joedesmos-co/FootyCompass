@@ -1,6 +1,6 @@
 # Field-level statistics coverage
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
 This audit measures actual recorded fields, not whether a player has a generic statistics flag. Official league overlays and Wikipedia all-competition tables remain separate definitions.
 
@@ -20,7 +20,7 @@ This audit measures actual recorded fields, not whether a player has a generic s
 | cleanSheets | 0 | 0% |
 | saves | 0 | 0% |
 | goalsConceded | 0 | 0% |
-| honours | 1162 | 71.6% |
+| honours | 1269 | 78.2% |
 | seasonRows | 1402 | 86.4% |
 | careerTotals | 1461 | 90.1% |
 
@@ -28,18 +28,18 @@ This audit measures actual recorded fields, not whether a player has a generic s
 
 | Position | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Intl goals | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| FW | 450 | 411 | 410 | 0 | 0 | 0 | 243 | 243 | 339 | 388 |
-| MF | 540 | 485 | 485 | 1 | 0 | 0 | 245 | 245 | 367 | 466 |
-| DF | 467 | 424 | 418 | 0 | 0 | 0 | 199 | 199 | 335 | 403 |
-| GK | 165 | 155 | 148 | 0 | 0 | 0 | 45 | 45 | 121 | 145 |
+| FW | 450 | 411 | 410 | 0 | 0 | 0 | 243 | 243 | 365 | 388 |
+| MF | 540 | 485 | 485 | 1 | 0 | 0 | 245 | 245 | 403 | 466 |
+| DF | 467 | 424 | 418 | 0 | 0 | 0 | 199 | 199 | 370 | 403 |
+| GK | 165 | 155 | 148 | 0 | 0 | 0 | 45 | 45 | 131 | 145 |
 
 ## By era
 
 | Era | Players | Apps | Goals | Assists | Minutes | Starts | Intl apps | Honours | Season rows |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2000s | 126 | 121 | 121 | 0 | 0 | 0 | 95 | 118 | 111 |
-| 2010s | 729 | 663 | 662 | 1 | 0 | 0 | 383 | 591 | 655 |
-| 2020s | 659 | 583 | 570 | 0 | 0 | 0 | 152 | 345 | 537 |
+| 2000s | 126 | 121 | 121 | 0 | 0 | 0 | 95 | 123 | 111 |
+| 2010s | 729 | 663 | 662 | 1 | 0 | 0 | 383 | 637 | 655 |
+| 2020s | 659 | 583 | 570 | 0 | 0 | 0 | 152 | 401 | 537 |
 | 1990s | 53 | 53 | 53 | 0 | 0 | 0 | 51 | 53 | 49 |
 | Pre-1980 | 25 | 25 | 25 | 0 | 0 | 0 | 24 | 25 | 23 |
 | 1980s | 29 | 29 | 29 | 0 | 0 | 0 | 27 | 29 | 27 |
@@ -75,24 +75,24 @@ This audit measures actual recorded fields, not whether a player has a generic s
 | League | Players | Apps | Goals | Assists | Minutes | Starts | Honours |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Hull City | 33 | 33 | 33 | 0 | 0 | 0 | 26 |
-| Real Madrid | 32 | 29 | 27 | 0 | 0 | 0 | 24 |
-| Barcelona | 31 | 29 | 28 | 0 | 0 | 0 | 27 |
-| Bayern Munich | 31 | 31 | 31 | 0 | 0 | 0 | 23 |
-| Liverpool | 31 | 27 | 27 | 0 | 0 | 0 | 23 |
-| Manchester United | 31 | 28 | 27 | 0 | 0 | 0 | 22 |
-| Crystal Palace | 31 | 26 | 26 | 0 | 0 | 0 | 22 |
+| Real Madrid | 32 | 29 | 27 | 0 | 0 | 0 | 28 |
+| Barcelona | 31 | 29 | 28 | 0 | 0 | 0 | 29 |
+| Bayern Munich | 31 | 31 | 31 | 0 | 0 | 0 | 25 |
+| Liverpool | 31 | 27 | 27 | 0 | 0 | 0 | 28 |
+| Manchester United | 31 | 28 | 27 | 0 | 0 | 0 | 25 |
+| Crystal Palace | 31 | 26 | 26 | 0 | 0 | 0 | 27 |
 | AC Milan | 30 | 30 | 30 | 0 | 0 | 0 | 26 |
-| Manchester City | 28 | 26 | 26 | 0 | 0 | 0 | 23 |
-| Aston Villa | 28 | 21 | 21 | 0 | 0 | 0 | 21 |
-| Brighton & Hove Albion | 28 | 26 | 26 | 0 | 0 | 0 | 21 |
+| Manchester City | 28 | 26 | 26 | 0 | 0 | 0 | 24 |
+| Aston Villa | 28 | 21 | 21 | 0 | 0 | 0 | 27 |
+| Brighton & Hove Albion | 28 | 26 | 26 | 0 | 0 | 0 | 23 |
 | VfB Stuttgart | 27 | 27 | 27 | 0 | 0 | 0 | 18 |
-| Coventry City | 27 | 25 | 25 | 0 | 0 | 0 | 23 |
-| Brentford | 27 | 25 | 25 | 0 | 0 | 0 | 16 |
-| Inter Miami | 26 | 26 | 25 | 0 | 0 | 0 | 23 |
-| Arsenal | 26 | 24 | 24 | 0 | 0 | 0 | 21 |
-| Chelsea | 26 | 22 | 22 | 0 | 0 | 0 | 19 |
-| Newcastle United | 26 | 22 | 22 | 0 | 0 | 0 | 18 |
-| Lyon | 26 | 26 | 26 | 0 | 0 | 0 | 16 |
+| Coventry City | 27 | 25 | 25 | 0 | 0 | 0 | 24 |
+| Brentford | 27 | 25 | 25 | 0 | 0 | 0 | 18 |
+| Inter Miami | 26 | 26 | 25 | 0 | 0 | 0 | 25 |
+| Arsenal | 26 | 24 | 24 | 0 | 0 | 0 | 24 |
+| Chelsea | 26 | 22 | 22 | 0 | 0 | 0 | 22 |
+| Newcastle United | 26 | 22 | 22 | 0 | 0 | 0 | 21 |
+| Lyon | 26 | 26 | 26 | 0 | 0 | 0 | 17 |
 | Bayer Leverkusen | 26 | 26 | 26 | 0 | 0 | 0 | 18 |
 
 ## Limits

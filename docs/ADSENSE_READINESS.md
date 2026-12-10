@@ -29,7 +29,7 @@ Only these route types are eligible when they also pass the substantial-content 
 - league pages
 - original editorial articles
 
-Current count: **1,593 eligible routes** out of 5,022 built routes: 1,210 player profiles, 178 club profiles, 192 editorial articles, 12 league pages and the homepage.
+Current count: **1,614 eligible routes** out of 5,022 built routes: 1,231 player profiles, 178 club profiles, 192 editorial articles, 12 league pages and the homepage.
 
 ### Excluded routes
 

@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import Layout from './components/layout/Layout.jsx';
+import AdSenseRouteGuard from './components/layout/AdSenseRouteGuard.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 
 
@@ -106,6 +107,7 @@ function LegacyLeague() {
 export default function App() {
   return (
     <BrowserRouter>
+      <AdSenseRouteGuard />
       <Routes>
         <Route path="design-lab" element={<LabRoute><DesignLabIndex /></LabRoute>} />
         <Route path="design-lab/review" element={<LabRoute><DesignLabReview /></LabRoute>} />

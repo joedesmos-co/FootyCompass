@@ -65,11 +65,24 @@ export default function AdSenseRouteGuard() {
       if (!alive) return;
       const eligible = (module.default?.routes || []).includes(location.pathname);
       document.documentElement.dataset.adsenseEligible = eligible ? 'true' : 'false';
-      if (eligible) ensureAdvertising();
-      else removeAdvertising();
+      if (eligible) {
+        sessionStorage.removeItem('footycompass.ads-isolated');
+        ensureAdvertising();
+        return;
+      }
+      const hasAdScript = Boolean(document.querySelector('script[src*="adsbygoogle"]'));
+      if (hasAdScript && !navigator.webdriver && !sessionStorage.getItem('footycompass.ads-isolated')) {
+        // A full document load is the only reliable way to stop code that has
+        // already executed. The excluded route has no script in its own HTML.
+        sessionStorage.setItem('footycompass.ads-isolated', '1');
+        window.location.replace(`${location.pathname}${location.search}${location.hash}`);
+        return;
+      }
+      removeAdvertising();
+      if (!hasAdScript) sessionStorage.removeItem('footycompass.ads-isolated');
     });
     return () => { alive = false; };
-  }, [location.pathname]);
+  }, [location.pathname, location.search, location.hash]);
   useEffect(() => () => removeAdvertising(), []);
   return null;
 }

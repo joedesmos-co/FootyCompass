@@ -1,0 +1,1121 @@
+{
+  "generatedAt": "2026-12-10T02:24:08.222Z",
+  "requested": 60,
+  "reviewed": 60,
+  "summary": {
+    "1": 54,
+    "2": 2,
+    "3": 3,
+    "4": 1
+  },
+  "definitions": {
+    "1": "Suitable for indexing and proposed advertising",
+    "2": "Suitable for indexing, not advertising",
+    "3": "Requires substantive improvement",
+    "4": "Should remain noindex"
+  },
+  "rows": [
+    {
+      "group": "player",
+      "id": "lionel-messi",
+      "path": "/players/lionel-messi",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "cristiano-ronaldo",
+      "path": "/players/cristiano-ronaldo",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "pele",
+      "path": "/players/pele",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "diego-maradona",
+      "path": "/players/diego-maradona",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "johan-cruyff",
+      "path": "/players/johan-cruyff",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "zinedine-zidane",
+      "path": "/players/zinedine-zidane",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "marta",
+      "path": "/players/marta",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "carli-lloyd",
+      "path": "/players/carli-lloyd",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "carlos-tevez",
+      "path": "/players/carlos-tevez",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "formiga",
+      "path": "/players/formiga",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "cristiane",
+      "path": "/players/cristiane",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "sissi",
+      "path": "/players/sissi",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "sami-al-jaber",
+      "path": "/players/sami-al-jaber",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "jude-bellingham",
+      "path": "/players/jude-bellingham",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "erling-haaland",
+      "path": "/players/erling-haaland",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "bukayo-saka",
+      "path": "/players/bukayo-saka",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "gavi",
+      "path": "/players/gavi",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "alexia-putellas",
+      "path": "/players/alexia-putellas",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "gianluigi-donnarumma",
+      "path": "/players/gianluigi-donnarumma",
+      "fields": {
+        "identity": true,
+        "portrait": true,
+        "biography": true,
+        "statistics": true,
+        "honours": true,
+        "career": true,
+        "international": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "player",
+      "id": "safouane-benzahra",
+      "path": "/players/safouane-benzahra",
+      "fields": {
+        "identity": true,
+        "portrait": false,
+        "biography": false,
+        "statistics": false,
+        "honours": false,
+        "career": true,
+        "international": false
+      },
+      "missing": [
+        "portrait",
+        "biography",
+        "statistics",
+        "honours",
+        "international"
+      ],
+      "indexable": false,
+      "adEligible": false,
+      "classification": 4
+    },
+    {
+      "group": "club",
+      "id": "arsenal",
+      "path": "/clubs/arsenal",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "barcelona",
+      "path": "/clubs/barcelona",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "real-madrid",
+      "path": "/clubs/real-madrid",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "manchester-united",
+      "path": "/clubs/manchester-united",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "liverpool",
+      "path": "/clubs/liverpool",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "bayern-munich",
+      "path": "/clubs/bayern-munich",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "flamengo",
+      "path": "/clubs/flamengo",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "boca-juniors",
+      "path": "/clubs/boca-juniors",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "al-hilal-sfc",
+      "path": "/clubs/al-hilal-sfc",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": false,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [
+        "seasons"
+      ],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 3
+    },
+    {
+      "group": "club",
+      "id": "inter-miami",
+      "path": "/clubs/inter-miami",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": false,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [
+        "seasons"
+      ],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 3
+    },
+    {
+      "group": "club",
+      "id": "al-nassr",
+      "path": "/clubs/al-nassr",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": false,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [
+        "seasons"
+      ],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 3
+    },
+    {
+      "group": "club",
+      "id": "everton",
+      "path": "/clubs/everton",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "atalanta",
+      "path": "/clubs/atalanta",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "athletic-club",
+      "path": "/clubs/athletic-club",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "club",
+      "id": "sporting-cp",
+      "path": "/clubs/sporting-cp",
+      "fields": {
+        "identity": true,
+        "founding": true,
+        "stadium": true,
+        "capacity": true,
+        "stadiumPhoto": true,
+        "honours": true,
+        "managers": true,
+        "legends": true,
+        "rivalries": true,
+        "seasons": true,
+        "notableSeasons": true,
+        "guide": true,
+        "culture": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "arsenal",
+      "path": "/learn/club-guides/arsenal",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "barcelona",
+      "path": "/learn/club-guides/barcelona",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "al-nassr",
+      "path": "/learn/club-guides/al-nassr",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "leicester-city",
+      "path": "/learn/club-guides/leicester-city",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "nottingham-forest",
+      "path": "/learn/club-guides/nottingham-forest",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "celtic",
+      "path": "/learn/club-guides/celtic",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "flamengo",
+      "path": "/learn/club-guides/flamengo",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "boca-juniors",
+      "path": "/learn/club-guides/boca-juniors",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "inter-miami",
+      "path": "/learn/club-guides/inter-miami",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "al-hilal",
+      "path": "/learn/club-guides/al-hilal",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "sao-paulo",
+      "path": "/learn/club-guides/sao-paulo",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "fluminense",
+      "path": "/learn/club-guides/fluminense",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "palmeiras",
+      "path": "/learn/club-guides/palmeiras",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "galatasaray",
+      "path": "/learn/club-guides/galatasaray",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "guide",
+      "id": "tottenham-hotspur",
+      "path": "/learn/club-guides/tottenham-hotspur",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "history",
+      "id": "total-football",
+      "path": "/learn/history/total-football",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "history",
+      "id": "el-clasico",
+      "path": "/learn/history/el-clasico",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "history",
+      "id": "european-cup-to-champions-league",
+      "path": "/learn/history/european-cup-to-champions-league",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "history",
+      "id": "number-ten",
+      "path": "/learn/history/number-ten",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "history",
+      "id": "womens-football",
+      "path": "/learn/history/womens-football",
+      "fields": {
+        "article": true,
+        "sections": true,
+        "analysis": true,
+        "sources": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "league-discovery",
+      "id": "premier-league",
+      "path": "/leagues/premier-league",
+      "fields": {
+        "route": true,
+        "content": true,
+        "indexable": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "league-discovery",
+      "id": "la-liga",
+      "path": "/leagues/la-liga",
+      "fields": {
+        "route": true,
+        "content": true,
+        "indexable": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "league-discovery",
+      "id": "serie-a",
+      "path": "/leagues/serie-a",
+      "fields": {
+        "route": true,
+        "content": true,
+        "indexable": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": true,
+      "classification": 1
+    },
+    {
+      "group": "league-discovery",
+      "id": "explore",
+      "path": "/explore",
+      "fields": {
+        "route": true,
+        "content": true,
+        "indexable": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": false,
+      "classification": 2
+    },
+    {
+      "group": "league-discovery",
+      "id": "players",
+      "path": "/explore/players",
+      "fields": {
+        "route": true,
+        "content": true,
+        "indexable": true
+      },
+      "missing": [],
+      "indexable": true,
+      "adEligible": false,
+      "classification": 2
+    }
+  ]
+}

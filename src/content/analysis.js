@@ -243,6 +243,46 @@ export const editorialAnalysis = {
     ],
     note: 'Original analysis by FootyCompass. Factual claims are supported by the article sources.',
   },
+  'club-guide:al-nassr': {
+    heading: 'Original analysis: a historic club in a new football economy',
+    paragraphs: [
+      'Al Nassr’s modern visibility is usually explained by one signing, but the club’s identity was already built on domestic competition with Al Hilal and a 1990s Asian record. The difference now is the scale of the audience and the speed with which the squad can be rebuilt.',
+      'The useful question is not whether the project is authentic; it is whether the club can convert attention into a stable football structure. A historic Saudi club with a global spotlight has to balance star recruitment, domestic title pressure and the Asian competition that made its name. That balance, not the headline signing, will decide the next era.',
+    ],
+    note: 'Original analysis by FootyCompass. Factual claims are supported by the article sources.',
+  },
+  'club-guide:tottenham-hotspur': {
+    heading: 'Original analysis: the Glory Game and the cost of waiting',
+    paragraphs: [
+      'Tottenham’s modern story is often told as a long wait for a trophy, but the club’s identity was formed by a different kind of ambition. Bill Nicholson’s side won the double and the first British European trophy, and the Glory Game era gave Tottenham a reputation for attacking football that outlived the results.',
+      'The later decades show how difficult it is to sustain that identity without the resources of the biggest clubs. Tottenham built a new stadium and a strong squad, but the gap between playing well and winning a final remained the central tension. The 2024–25 Europa League win finally closed the wait, but it did not settle the question of what Tottenham should be.',
+    ],
+    note: 'Original analysis by FootyCompass. Factual claims are supported by the article sources.',
+  },
+  'club-guide:newcastle-united': {
+    heading: 'Original analysis: one city, one stand, two eras',
+    paragraphs: [
+      'Newcastle’s identity is unusually concentrated: one city, one main stand and a support that treats the club as a civic institution. The Entertainers of the 1990s expressed that identity through attacking football and a title race, but the side did not have the defensive structure to finish the job.',
+      'The post-takeover era is a different kind of project. Newcastle now have resources, a modern manager and a squad built for European competition. The challenge is to keep the club’s local character while becoming a regular top-four side. The 2025 League Cup win mattered because it turned progress into a trophy.',
+    ],
+    note: 'Original analysis by FootyCompass. Factual claims are supported by the article sources.',
+  },
+  'club-guide:aston-villa': {
+    heading: 'Original analysis: Victorian roots and a European crown',
+    paragraphs: [
+      'Aston Villa’s place in English football history is older and stranger than most summaries suggest. A founder member of the Football League, the club won the league and FA Cup in the Victorian era, then added the European Cup in 1982 under Tony Barton.',
+      'The modern Villa have rebuilt around a clear recruitment and coaching structure. Unai Emery’s side is not a copy of the 1982 team, but it shares the same underlying idea: a club with a large local support can compete at the top if the football structure is coherent. The Champions League return is the clearest sign that the structure is working.',
+    ],
+    note: 'Original analysis by FootyCompass. Factual claims are supported by the article sources.',
+  },
+  'club-guide:west-ham-united': {
+    heading: 'Original analysis: the academy, the Ironworks and the 2023 trophy',
+    paragraphs: [
+      'West Ham’s identity is built on two things that do not always fit together: a famous academy and a working-class docklands support. The 1964–65 Cup Winners’ Cup side and the 1966 England core came from that academy, while the club’s songs and stadium culture came from the surrounding community.',
+      'The 2022–23 Conference League win was a different kind of achievement: a modern squad, a pragmatic manager and a European run that gave the club its first major trophy in decades. It did not resolve the tension between West Ham’s traditions and the economics of the London Stadium, but it gave the support a tangible reward.',
+    ],
+    note: 'Original analysis by FootyCompass. Factual claims are supported by the article sources.',
+  },
 };
 
 export function analysisFor(kind, slug) {

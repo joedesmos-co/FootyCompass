@@ -2,7 +2,7 @@
 
 Generated: 2026-12-09
 
-Thirty existing editorial pages received a new original-analysis section. The analysis is interpretation, not an attributed source summary; factual claims remain supported by the sources listed on each article.
+Thirty-five editorial pages received a new original-analysis section (30 existing pages plus five additional club guides). The analysis is interpretation, not an attributed source summary; factual claims remain supported by the sources listed on each article.
 
 | # | Page | Original contribution |
 |---:|---|---|
@@ -36,5 +36,11 @@ Thirty existing editorial pages received a new original-analysis section. The an
 | 28 | `history-feature:european-cup-to-champions-league` | How format and economics changed the kinds of teams that can win. |
 | 29 | `history-feature:number-ten` | The creator’s role as a structural question, not a shirt number. |
 | 30 | `history-feature:womens-football` | Growth, professionalism and the historical data gap. |
+| 31 | `club-guide:al-nassr` | A historic Saudi club in the new football economy; attention versus sporting structure. |
+| 32 | `club-guide:tottenham-hotspur` | The Glory Game identity and the cost of the long wait for a trophy. |
+| 33 | `club-guide:newcastle-united` | One-city identity, the Entertainers and the post-takeover project. |
+| 34 | `club-guide:aston-villa` | Victorian roots, the 1982 European Cup and the modern rebuild. |
+| 35 | `club-guide:west-ham-united` | Academy identity, docklands culture and the 2023 European trophy. |
 
-The rendered section is labelled “Original analysis”, and each page retains its existing source list. No page count was increased by the 30 improvements; these are substantial improvements to existing pages. Separately, one new Al Nassr club guide was added to complete the next-30 guide/analysis fields.
+
+The rendered section is labelled “Original analysis”, and each page retains its existing source list. No page count was increased by the 30 existing-page improvements; these are substantial improvements to existing pages. Separately, one new Al Nassr club guide was added to complete the next-30 guide/analysis fields.

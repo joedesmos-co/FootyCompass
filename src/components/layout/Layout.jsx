@@ -3,7 +3,6 @@ import { recordPassport } from '../../lib/passport.js';
 import { Outlet, useLocation } from 'react-router-dom';
 import SiteHeader from './SiteHeader.jsx';
 import SiteFooter from './SiteFooter.jsx';
-import AdSenseRouteGuard from './AdSenseRouteGuard.jsx';
 import styles from '../../styles/layout.module.css';
 
 function ScrollManager() {
@@ -75,7 +74,6 @@ export default function Layout() {
       <PageReady />
       <RouteAnnouncer />
       <PassportTracker />
-      <AdSenseRouteGuard />
       <SiteHeader />
       <main id="main" className={styles.main} tabIndex={-1}>
         <Outlet />

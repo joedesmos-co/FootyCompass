@@ -1,102 +1,17 @@
 {
-  "generatedAt": "2026-12-07T23:54:02.750Z",
-  "candidates": 64,
-  "added": 45,
+  "generatedAt": "2026-12-10T02:19:10.239Z",
+  "candidates": 11,
+  "added": 9,
   "rejected": [
-    {
-      "id": "abdul-mumin",
-      "name": "Abdul Mumin",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "alberto-risco",
-      "name": "Alberto Risco",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "alexander-shaw",
-      "name": "Alexander Shaw",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "alvaro-nunez",
-      "name": "Álvaro Núñez",
-      "reason": "download HTTP 429"
-    },
     {
       "id": "facundo-mura",
       "name": "Facundo Mura",
       "reason": "no valid cached file"
     },
     {
-      "id": "giovanni-leoni",
-      "name": "Giovanni Leoni",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "lennart-karl",
-      "name": "Lennart Karl",
-      "reason": "download HTTP 429"
-    },
-    {
       "id": "luca-zidane",
       "name": "Luca Zidane",
       "reason": "no valid cached file"
-    },
-    {
-      "id": "miguel-gutierrez",
-      "name": "Miguel Gutiérrez",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "xavi-espart",
-      "name": "Xavi Espart",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "abdoulaye-faye",
-      "name": "Abdoulaye Faye",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "alex-millan",
-      "name": "Álex Millán",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "angel-arcos",
-      "name": "Ángel Arcos",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "arnau-martinez",
-      "name": "Arnau Martínez",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "costinha",
-      "name": "Costinha",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "james-wright",
-      "name": "James Wright",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "george-king",
-      "name": "George King",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "esquivel",
-      "name": "Esquivel",
-      "reason": "download HTTP 429"
-    },
-    {
-      "id": "david-lopez",
-      "name": "David López",
-      "reason": "download HTTP 429"
     }
   ]
 }

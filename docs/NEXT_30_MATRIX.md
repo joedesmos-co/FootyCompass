@@ -1,6 +1,6 @@
 # Next 30 clubs — field completion
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
 Clubs: **30/30**. Fully complete: **29**.
 

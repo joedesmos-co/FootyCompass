@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:47:49.091Z",
+  "generatedAt": "2026-12-10T02:24:08.866Z",
   "before": {
     "players": 142,
     "clubProfiles": 41,
@@ -21,8 +21,8 @@
     "players": 1622,
     "clubProfiles": 792,
     "leagues": 12,
-    "playerPortraits": 1319,
-    "portraitCoveragePct": 81.3,
+    "playerPortraits": 1328,
+    "portraitCoveragePct": 81.9,
     "playerSeasonStatPlayers": 1475,
     "playerCareerTotalPlayers": 1475,
     "playerInternationalStats": 731,
@@ -45,7 +45,7 @@
     "playersWithNationality": 1622,
     "playersWithDatedSpells": 1622,
     "documentedSpells": 6636,
-    "playersWithHonours": 1162,
+    "playersWithHonours": 1269,
     "playersWithoutPortrait": [
       {
         "id": "aaron-escandell",
@@ -364,16 +364,8 @@
         "name": "Aleix Febas"
       },
       {
-        "id": "alex-millan",
-        "name": "Álex Millán"
-      },
-      {
         "id": "alvaro-cortes",
         "name": "Álvaro Cortés"
-      },
-      {
-        "id": "angel-arcos",
-        "name": "Ángel Arcos"
       },
       {
         "id": "anis-mehmeti",
@@ -382,14 +374,6 @@
       {
         "id": "antoniu-roca",
         "name": "Antoniu Roca"
-      },
-      {
-        "id": "arnau-martinez",
-        "name": "Arnau Martínez"
-      },
-      {
-        "id": "costinha",
-        "name": "Costinha"
       },
       {
         "id": "dani-raba",
@@ -556,10 +540,6 @@
         "name": "Marli Salmon"
       },
       {
-        "id": "james-wright",
-        "name": "James Wright"
-      },
-      {
         "id": "alysson",
         "name": "Alysson"
       },
@@ -598,10 +578,6 @@
       {
         "id": "dean-benamar",
         "name": "Dean Benamar"
-      },
-      {
-        "id": "george-king",
-        "name": "George King"
       },
       {
         "id": "merlin-rohl",
@@ -664,10 +640,6 @@
         "name": "Illia Voloshyn"
       },
       {
-        "id": "esquivel",
-        "name": "Esquivel"
-      },
-      {
         "id": "julio-diaz",
         "name": "Julio Díaz"
       },
@@ -710,14 +682,6 @@
       {
         "id": "lalo",
         "name": "Lalo"
-      },
-      {
-        "id": "guillermo",
-        "name": "Guillermo"
-      },
-      {
-        "id": "david-lopez",
-        "name": "David López"
       },
       {
         "id": "davinchi",
@@ -1275,16 +1239,16 @@
     "missingProfileCoverage": 601
   },
   "portraits": {
-    "accepted": 1319,
+    "accepted": 1328,
     "rejected": 838,
     "licences": {
       "CC BY 4.0": 73,
       "CC BY-SA 4.0": 612,
       "CC BY 3.0": 86,
-      "CC BY-SA 3.0": 116,
-      "CC BY 2.0": 77,
-      "CC BY-SA 2.0": 47,
-      "Public domain": 52,
+      "CC BY-SA 3.0": 117,
+      "CC BY 2.0": 78,
+      "CC BY-SA 2.0": 49,
+      "Public domain": 57,
       "CC0": 236,
       "CC BY 2.5": 5,
       "CC BY-SA 2.5 es": 1,
@@ -2782,7 +2746,7 @@
   },
   "contradictionsAndGaps": [
     "156 stats-covered players have a latest-season club that differs from the older dataset lastClub field; the profile shows the source-table latest club and labels it “Latest season club”.",
-    "303 players have no accepted portrait; profiles use an original type fallback.",
+    "294 players have no accepted portrait; profiles use an original type fallback.",
     "3517 season rows have source columns outside the normalized schema; the UI labels these “source total only” instead of presenting a false breakdown.",
     "0 profile clubs have no founded year in the dataset.",
     "394 clubs in the full graph have no recorded stadium name.",

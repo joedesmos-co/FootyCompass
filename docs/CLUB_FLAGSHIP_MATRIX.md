@@ -1,6 +1,6 @@
 # Flagship club completion matrix
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
 Clubs: **30/30**. Full field coverage: **27/30**.
 

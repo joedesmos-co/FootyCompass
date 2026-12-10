@@ -71,11 +71,21 @@ async function main() {
   await fs.mkdir(path.join(DIST, 'data'), { recursive: true });
   await fs.copyFile(path.join(ROOT, 'src/data/football.json'), path.join(DIST, 'data/football.json'));
 
-  const server = spawn(process.execPath, ['scripts/serve.mjs', 'dist', '4174'], {
-    cwd: ROOT,
-    env: { ...process.env, SPA_FALLBACK: '1' },
-    stdio: 'ignore',
-  });
+  let server = null;
+  async function startServer() {
+    server = spawn(process.execPath, ['scripts/serve.mjs', 'dist', '4174'], {
+      cwd: ROOT,
+      env: { ...process.env, SPA_FALLBACK: '1' },
+      stdio: 'ignore',
+    });
+    await waitForServer(BASE);
+    return server;
+  }
+  async function restartServer() {
+    try { server?.kill('SIGTERM'); } catch { /* already gone */ }
+    await startServer();
+  }
+  await startServer();
   const browser = await chromium.launch();
   const report = { generatedAt: new Date().toISOString(), routes: routes.length, errors: [], missingH1: [], missingCanonical: [], files: [] };
   const concurrency = 3;
@@ -98,7 +108,19 @@ async function main() {
     page.on('console', onConsole);
     page.on('pageerror', onPageError);
     try {
-      const response = await page.goto(`${BASE}${route.path}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+      let response;
+      for (let attempt = 0; attempt < 2; attempt += 1) {
+        try {
+          response = await page.goto(`${BASE}${route.path}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+          break;
+        } catch (error) {
+          if (attempt === 0 && /ERR_CONNECTION_REFUSED/.test(error.message)) {
+            await restartServer();
+            continue;
+          }
+          throw error;
+        }
+      }
       await page.waitForFunction(() => window.__FOOTYCOMPASS_READY__ === true, { timeout: 45000 });
       const expectedCanonical = `${SITE}${route.path === '/' ? '/' : route.path}`;
       await page.waitForFunction((expected) => document.querySelector('link[rel="canonical"]')?.href === expected, expectedCanonical, { timeout: 45000 }).catch(() => {});
@@ -133,7 +155,10 @@ async function main() {
       page.off('console', onConsole);
       page.off('pageerror', onPageError);
     }
-    return { path: route.path, errors: routeErrors };
+    const expectedErrors = route.path === '/404'
+      ? routeErrors.filter((message) => /Failed to load resource: the server responded with a status of 404/.test(message))
+      : [];
+    return { path: route.path, errors: routeErrors.filter((message) => !expectedErrors.includes(message)) };
   }
 
   async function prerenderPage(page, work) {
@@ -163,7 +188,7 @@ async function main() {
   } finally {
     await Promise.all(pages.map((page) => page.close().catch(() => {})));
     await browser.close().catch(() => {});
-    server.kill('SIGTERM');
+    server?.kill('SIGTERM');
     await wait(300);
   }
 

@@ -22,7 +22,7 @@ Generated: 2026-12-09. This is an internal readiness assessment, not a guarantee
 
 ## 3. Thin-content risk
 
-The build has **2,643 indexable routes** and **1,593 advertising-eligible routes**.
+The build has **2,643 indexable routes** and **1,614 advertising-eligible routes**.
 
 Advertising eligibility is stricter than indexing:
 

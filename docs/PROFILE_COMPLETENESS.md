@@ -1,16 +1,16 @@
 # Profile completeness
 
-Generated: 2026-12-09T11:47:34.573Z
+Generated: 2026-12-10T02:24:08.494Z
 
 ## Player profiles
 
 - Core records: **1622**
 - Basic squad identities: **485**
-- Comprehensive profiles: **1319 / 1622**
-- Substantive but partial: **303**
+- Comprehensive profiles: **1328 / 1622**
+- Substantive but partial: **294**
 - All navigable records: **2107**
 - Missing statistics: **1**
-- Core missing portrait: **303**
+- Core missing portrait: **294**
 - Basic identities without a portrait: **485**
 - Core missing birth date/year: **0**
 - Basic identities missing birth date/year: **174**
@@ -27,7 +27,7 @@ Generated: 2026-12-09T11:47:34.573Z
 - Routed/indexable: **792**
 - With verified current squad: **60**
 - With fan guide: **177**
-- With curated legends: **106**
+- With curated legends: **117**
 - With league-season records: **423**
 - With recorded stadium: **999**
 
@@ -130,15 +130,18 @@ Generated: 2026-12-09T11:47:34.573Z
 | Alysson | portrait |
 | Asprilla | portrait |
 | Aurèle Amenda | portrait |
+| Axel Tape | portrait |
 | Bryan Zaragoza | portrait |
+| Camello | portrait |
 | Carl Rushworth | portrait |
 | Charly Alcaraz | portrait |
 | Chema Andrés | portrait |
 | Christos Mouzakitis | portrait |
-| Costinha | portrait |
 | Dani Raba | portrait |
+| De Haas | portrait |
 | Ephron Mason-Clark | portrait |
 | F. Bernal | portrait |
+| Félix Correia | portrait |
 | Filip Ugrinic | portrait |
 | Fran Beltrán | portrait |
 | Geovany Quenda | portrait |
@@ -146,72 +149,69 @@ Generated: 2026-12-09T11:47:34.573Z
 | Hugo Duro | portrait |
 | Iván Jaime | portrait |
 | Javi Galán | portrait |
+| Javi Puado | portrait |
 | Jefté Betancor | portrait |
 | Johan Manzambi | portrait |
 | Jon Gorrotxategi | portrait |
 | Josh Acheampong | portrait |
 | Julio Díaz | portrait |
+| Krapyvtsov | portrait |
+| L. Rioja | portrait |
 | Luca Zidane | portrait |
 | Luken Beitia Aguirregomezcorta | portrait |
 | Malick Yalcouyé | portrait |
 | Manu Morlanes | portrait |
 | Mateu Morey | portrait |
 | Milan van Ewijk | portrait |
+| Morante | portrait |
+| Mujaid | portrait |
 | N. Deossa | portrait |
 | Nicolás Domínguez | portrait |
+| Orri Óskarsson | portrait |
+| Pol Lozano | portrait |
 | Randy Nteka | portrait |
+| Rayane Belaid | portrait |
+| Roger Brugué | portrait |
 | Romaine Mundle | portrait |
+| Ryunosuke Sato | portrait |
 | Santi Comesaña | portrait |
 | Santiago Mouriño | portrait |
+| Sergi Cardona | portrait |
 | Taisei Miyashiro | portrait |
+| Thiago Pitarch | portrait |
+| Unai Hernández | portrait |
+| Unai Núñez | portrait |
 | Zaid Romero | portrait |
 | Zavier Gozo | portrait |
 | Aarón Escandell | portrait, honours |
 | Aitor Fraga | portrait, honours |
 | Aleix Febas | portrait, honours |
 | Alex Marchal | portrait, honours |
-| Álex Millán | portrait, honours |
 | Álvaro Cortés | portrait, officialOverlay |
 | Amos Pieper | portrait, officialOverlay |
 | Andres Rodriguez | portrait, honours |
-| Ángel Arcos | portrait, honours |
 | Antoniu Roca | portrait, honours |
-| Arnau Martínez | portrait, honours |
-| Axel Tape | portrait, honours |
 | Bisiwu | portrait, officialOverlay |
 | Brian | portrait, honours |
-| Camello | portrait, honours |
+| Callum Olusesi | portrait, officialOverlay |
 | Carmona | portrait, honours |
 | Carney Chukwuemeka | portrait, officialOverlay |
 | Casper Tengstedt | portrait, officialOverlay |
 | Dani Díaz | portrait, honours |
 | Dani Villahermosa | portrait, honours |
+| Daniel Pinter | portrait, officialOverlay |
+| David Boly | portrait, officialOverlay |
+| David Odogu | portrait, officialOverlay |
 | Davide Bartesaghi | portrait, officialOverlay |
 | Davinchi | portrait, honours |
 | De Frutos | portrait, honours |
-| De Haas | portrait, honours |
-| Edu Expósito | portrait, honours |
-| Edward Cedeño | portrait, officialOverlay |
-| Emmanuel Biumla | portrait, officialOverlay |
-| Enzo Loiodice | portrait, honours |
-| Ermedin Demirović | portrait, officialOverlay |
-| Fabio Chiarodia | portrait, officialOverlay |
-| Faris Moumbagna | portrait, officialOverlay |
-| Félix Correia | portrait, honours |
-| Finn Jeltsch | portrait, officialOverlay |
-| Francesco Camarda | portrait, officialOverlay |
-| Francho Serrano | portrait, honours |
-| Fuentes | portrait, honours |
-| Gabriel Slonina | portrait, officialOverlay |
-| Gorka Carrera | portrait, honours |
-| Guillermo | portrait, honours |
 
 ## Club backlog
 
 | Club | Players | League | Missing fields |
 |---|---:|---|---|
 | CD Berio FT | 15 | Primera Federación | route, city, stadium, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
-| Hansa Rostock | 6 | — | identity, league, country, city, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Hansa Rostock | 6 | — | identity, league, country, city, honours, squad, legends, manager, guide, stadiumPhoto |
 | CD Baskonia | 5 | Tercera Federación | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Milan Futuro | 5 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Gold Pride | 4 | Women's Professional Soccer | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -243,13 +243,13 @@ Generated: 2026-12-09T11:47:34.573Z
 | Danubio | 2 | Uruguayan Primera División | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | Dynamo Moscow | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Dynamo-2 Moscow | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Eintracht Braunschweig | 2 | — | identity, league, country, city, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Eintracht Braunschweig | 2 | — | identity, league, country, city, honours, squad, legends, manager, guide, stadiumPhoto |
 | FC Horsens | 2 | — | league, stadium, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FC Metalurh Donetsk | 2 | Premier League | route, city, honours, squad, legends, guide, seasonRecords, stadiumPhoto |
 | FC Rosengård | 2 | Damallsvenskan | city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | FK Teleoptik | 2 | Serbian First League | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Fredericia | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Gil Vicente | 2 | — | identity, league, country, city, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Gil Vicente | 2 | — | identity, league, country, city, honours, squad, legends, manager, guide, stadiumPhoto |
 | HamKam | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Hospitalet | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Jong AZ | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
@@ -264,7 +264,7 @@ Generated: 2026-12-09T11:47:34.573Z
 | Orléans | 2 | — | identity, route, league, country, city, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | Pau | 2 | — | identity, route, league, country, city, stadium, founded, honours, squad, legends, manager, guide, stadiumPhoto |
 | Phoenix Rising | 2 | USL Championship | honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
-| Pisa | 2 | — | identity, league, country, city, founded, honours, squad, legends, manager, guide, stadiumPhoto |
+| Pisa | 2 | — | identity, league, country, city, honours, squad, legends, manager, guide, stadiumPhoto |
 | RSC Internacional | 2 | — | route, league, city, stadium, founded, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | San Antonio | 2 | USL Championship | route, city, honours, squad, legends, manager, guide, seasonRecords, stadiumPhoto |
 | SFC Opava | 2 | Czech FNL | route, city, honours, squad, legends, guide, stadiumPhoto |

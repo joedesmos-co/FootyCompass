@@ -1,25 +1,13 @@
 {
-  "generatedAt": "2026-12-08T00:17:51.090Z",
-  "candidates": 23,
-  "added": 10,
+  "generatedAt": "2026-12-10T02:18:57.963Z",
+  "candidates": 10,
+  "added": 0,
   "rejected": [
-    {
-      "id": "michel-platini",
-      "name": "Michel Platini",
-      "reason": "licence GFDL 1.2",
-      "image": "Michel Platini 2010 (cropped).jpg"
-    },
     {
       "id": "facundo-mura",
       "name": "Facundo Mura",
       "reason": "source too small",
       "image": "Facundo Mura.jpg"
-    },
-    {
-      "id": "gerard-martin",
-      "name": "Gerard Martín",
-      "reason": "source too small",
-      "image": "2025 04 26 Final de la Copa del Rey - 54482387776 - Gerard Martín.jpg"
     },
     {
       "id": "luca-zidane",
@@ -74,12 +62,6 @@
       "name": "Charly Alcaraz",
       "reason": "source too small",
       "image": "Charly Alcaraz (cropped).jpg"
-    },
-    {
-      "id": "oviedo-jacobo-gonzalez",
-      "name": "Jacobo Glez.",
-      "reason": "download HTTP 429",
-      "image": "Jacobo González Rodrigáñez CES.jpg"
     }
   ]
 }

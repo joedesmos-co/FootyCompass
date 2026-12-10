@@ -1,0 +1,348 @@
+{
+  "generatedAt": "2026-12-10T03:08:29.059Z",
+  "note": "Automated keyboard pass. Manual VoiceOver/NVDA testing remains outstanding.",
+  "pages": [
+    {
+      "name": "home",
+      "path": "/",
+      "steps": [
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "FootyCompass home",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Players",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Clubs",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Leagues",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Games",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Tools",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Learn",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Flair",
+          "visible": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Search FootyCompass",
+          "visible": true
+        }
+      ],
+      "focusMoved": true
+    },
+    {
+      "name": "player",
+      "path": "/players/carlos-tevez",
+      "steps": [
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "FootyCompass home",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Players",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Clubs",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Leagues",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Games",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Tools",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Learn",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Flair",
+          "visible": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Search FootyCompass",
+          "visible": true
+        }
+      ],
+      "focusMoved": true
+    },
+    {
+      "name": "club",
+      "path": "/clubs/arsenal",
+      "steps": [
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "FootyCompass home",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Players",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Clubs",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Leagues",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Games",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Tools",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Learn",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Flair",
+          "visible": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Search FootyCompass",
+          "visible": true
+        }
+      ],
+      "focusMoved": true
+    },
+    {
+      "name": "guide",
+      "path": "/learn/club-guides/arsenal",
+      "steps": [
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "FootyCompass home",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Players",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Clubs",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Leagues",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Games",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Tools",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Learn",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Flair",
+          "visible": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Search FootyCompass",
+          "visible": true
+        }
+      ],
+      "focusMoved": true
+    },
+    {
+      "name": "game",
+      "path": "/play/club-mastery",
+      "steps": [
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "FootyCompass home",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Players",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Clubs",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Leagues",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Games",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Tools",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Learn",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Flair",
+          "visible": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Search FootyCompass",
+          "visible": true
+        }
+      ],
+      "focusMoved": true
+    },
+    {
+      "name": "xi",
+      "path": "/tools/xi-builder",
+      "steps": [
+        {
+          "tag": "A",
+          "text": "Skip to content",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "FootyCompass home",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Players",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Clubs",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Leagues",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Games",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Tools",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Learn",
+          "visible": true
+        },
+        {
+          "tag": "A",
+          "text": "Flair",
+          "visible": true
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Search FootyCompass",
+          "visible": true
+        }
+      ],
+      "focusMoved": true
+    }
+  ]
+}

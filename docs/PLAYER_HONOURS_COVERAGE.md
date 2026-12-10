@@ -1,6 +1,6 @@
 # Player honours coverage
 
-Generated: 2026-12-09
+Generated: 2026-12-10
 
 This layer records attributed achievements from each player’s English Wikipedia Honours section. It is not an independent complete medal cabinet.
 
@@ -8,12 +8,12 @@ This layer records attributed achievements from each player’s English Wikipedi
 
 | Measure | Value |
 |---|---:|
-| Players with recorded honours | **1162** |
+| Players with recorded honours | **1269** |
 | Baseline before campaign | 218 |
-| New players beyond baseline | **944** |
-| Honour rows | **11341** |
-| Team titles in squad rows | **6392** |
-| Individual awards | **7708** |
+| New players beyond baseline | **1051** |
+| Honour rows | **11722** |
+| Team titles in squad rows | **6606** |
+| Individual awards | **7870** |
 | Players with a row missing source | 0 |
 | Aggregate-only rows (count without years) | 7 |
 | Managerial rows kept separate | 236 |
