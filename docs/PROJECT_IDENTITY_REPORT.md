@@ -97,6 +97,11 @@ No new reusable source was cleared. No official overlays published.
 
 ## 8. QA and deployment
 
+- **Production deployment:** `3f156b52-4cc9-4668-a37b-caaa2f3ed02e`
+- **Deployment URL:** `https://3f156b52.footybrain.pages.dev`
+- **Commit:** `77fe56c46`
+- **Rollback point:** `dce6cbe3-37f6-42fb-96cc-f26611e4da6b` (`accb12bc`)
+
 | Check | Result |
 |---|---|
 | Production build | **5,022 routes / 2,643 indexable** |
@@ -106,11 +111,21 @@ No new reusable source was cleared. No official overlays published.
 | AdSense built audit | **5,022 checked; 1,614 eligible; 0 errors** |
 | Accessibility | **0 axe violations across 14 surfaces** |
 | 60-page audit | **54 class 1; 2 class 2; 3 class 3; 1 class 4** |
-| Safe build | *pending final safe build* |
-| Safe Flair suite | *pending* |
-| Live Lighthouse | *pending deployment* |
+| Safe build | **4,537 routes / 2,643 indexable; 171,856 links; 0 errors** |
+| Safe Flair suite | **85 passed** |
+| Live public player (ad hosts blocked) | **98–99 / 1.9–2.2 s LCP / 0 CLS** (one throttled run 81 / 4.0 s) |
+| Live Flair home | **99 / 1.9 s LCP / 0 CLS** |
+| Live Flair player | **94 / 3.1 s LCP / 0 CLS** |
 
 Visual evidence is stored in `qa/visual-before-*` and `qa/visual-after-*`. The owner review is in `docs/OWNER_ACCEPTANCE_PACKAGE.md`.
+
+Live checks:
+
+- Nu Stadium and the former Chase Stadium render on the Inter Miami page.
+- Buffon shows **28 team titles and 69 individual awards**.
+- Homepage shows the Buffon example and no 198 claim.
+- Flair player shows the current/last club block, overview facts, trophy cabinet and career timeline.
+- AdSense eligible pages contain one script; privacy and Flair contain none.
 
 ## 9. Remaining blockers
 
