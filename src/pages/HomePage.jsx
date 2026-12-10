@@ -103,7 +103,7 @@ export default function HomePage() {
         </div>
         <div className={`container ${styles.coverTicker}`} aria-label="Football records">
           <span className={styles.tickerLabel}>On the record</span>
-          <p><b>Messi</b> {messiLeague?.apps} / {messiLeague?.goals} / {messiLeague?.assists} <small>2026 MLS regular season</small></p>
+          <p><b>Messi</b> {messiLeague?.apps} / {messiLeague?.goals} / {messiLeague?.assists} <small>{messiLeague?.season} {messiLeague?.competition || 'scope not recorded'}</small></p>
           {haalandLeague ? <p><b>Haaland</b> {haalandLeague.apps} / {haalandLeague.goals} / {haalandLeague.assists} <small>2026–27 PL</small></p> : null}
           {kdbSeason ? <p><b>De Bruyne</b> {kdbSeason.goals} goals · {kdbSeason.assists} assists <small>2019–20 PL</small></p> : null}
           <Link to="/explore/players">Open the register →</Link>
